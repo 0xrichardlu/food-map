@@ -1,0 +1,2170 @@
+{
+ "id": "dortmund",
+ "name": "多特蒙德",
+ "nameEn": "Dortmund",
+ "updated": "2026-12-22",
+ "minRating": 4.0,
+ "sources": [
+  "Google Maps",
+  "MICHELIN Guide 2026"
+ ],
+ "shops": [
+  {
+   "id": "m-schwarzgold",
+   "name": "SchwarzGold",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "地方菜",
+   "address": "Emscherallee 11, 44369 Huckarde",
+   "lat": 51.5430168,
+   "lng": 7.4104998,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "咖喱香肠",
+     "nameEn": "Currywurst",
+     "must": false
+    },
+    {
+     "name": "五道菜套餐",
+     "nameEn": "5-course menu",
+     "must": false
+    },
+    {
+     "name": "素食套餐",
+     "nameEn": "Vegetarian menu",
+     "must": false
+    }
+   ],
+   "note": "米其林一星，谷歌评论常提到：咖喱香肠、五道菜套餐、素食套餐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Regional",
+    "note": "MICHELIN 1 Star 2026. Google reviewers often mention: Currywurst, 5-course menu, Vegetarian menu",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 137,
+    "checked": "2026-12",
+    "topics": [
+     "Currywurst (7)",
+     "butter room (4)",
+     "salmon trout (2)",
+     "aperitif (6)",
+     "candyshop kiosk (2)",
+     "wine advice (2)",
+     "5-course menu (2)",
+     "vegetarian menu (5)",
+     "Food presentation (4)",
+     "open kitchen (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=SchwarzGold%20Emscherallee%2011%2C%2044369%20Huckarde"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20SchwarzGold"
+   }
+  },
+  {
+   "id": "overkamp",
+   "name": "Overkamp",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "餐厅",
+   "address": "Am Ellberg 1, 44265 Dortmund",
+   "lat": 51.4497107,
+   "lng": 7.5058727,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.7 分（3,171 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google 4.7 (3,171 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 3171,
+    "checked": "2026-12",
+    "topics": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Overkamp%20Am%20Ellberg%201%2C%2044265%20Dortmund"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Overkamp"
+   }
+  },
+  {
+   "id": "restaurant-jgerheim",
+   "name": "Restaurant Jägerheim",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Niederhofer Kohlenweg 170, 44265 Dortmund-Hörde",
+   "lat": 51.4617645,
+   "lng": 7.5010505,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "小牛脸",
+     "nameEn": "Veal cheeks",
+     "must": false
+    },
+    {
+     "name": "皇帝煎饼",
+     "nameEn": "Kaiserschmarrn",
+     "must": false
+    },
+    {
+     "name": "醋焖牛肉 Sauerbraten",
+     "nameEn": "Sauerbraten",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：小牛脸、皇帝煎饼、醋焖牛肉 Sauerbraten",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": "Google reviewers often mention: Veal cheeks, Kaiserschmarrn, Sauerbraten",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1552,
+    "checked": "2026-12",
+    "topics": [
+     "Zurich-style sliced meat (8)",
+     "outdoor area (16)",
+     "veal cheeks (6)",
+     "venison goulash (5)",
+     "roast goose (4)",
+     "Kaiserschmarrn (6)",
+     "goose breast (4)",
+     "calf's liver (3)",
+     "sauerbraten (12)",
+     "roast beef with onions (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20J%C3%A4gerheim%20Niederhofer%20Kohlenweg%20170%2C%2044265%20Dortmund-H%C3%B6rde"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Restaurant%20J%C3%A4gerheim"
+   }
+  },
+  {
+   "id": "klubhaus-dortmund",
+   "name": "KLUBHAUS Dortmund",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "餐厅",
+   "address": "Kleppingstraße 37, 44135 Dortmund",
+   "lat": 51.5110549,
+   "lng": 7.46741,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：鸡尾酒、炸肉排",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google reviewers often mention: Cocktails, Schnitzel",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1488,
+    "checked": "2026-12",
+    "topics": [
+     "cocktails (251)",
+     "karaoke (61)",
+     "watching football (20)",
+     "schnitzel (29)",
+     "foosball (12)",
+     "happy hour (5)",
+     "outdoor area (5)",
+     "table tennis (16)",
+     "darts (11)",
+     "karaoke on Friday (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=KLUBHAUS%20Dortmund%20Kleppingstra%C3%9Fe%2037%2C%2044135%20Dortmund"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20KLUBHAUS%20Dortmund"
+   }
+  },
+  {
+   "id": "altes-brauhaus",
+   "name": "Altes Brauhaus",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Martener Str. 297, 44379 Dortmund-Lütgendortmund",
+   "lat": 51.5099284,
+   "lng": 7.3834377,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "匈牙利牛肉汤",
+     "nameEn": "Goulash soup",
+     "must": false
+    },
+    {
+     "name": "苹果卷",
+     "nameEn": "Apple strudel",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：烤肉拼盘、匈牙利牛肉汤、苹果卷",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": "Google reviewers often mention: Grill platter, Goulash soup, Apple strudel",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 529,
+    "checked": "2026-12",
+    "topics": [
+     "salad bar (13)",
+     "Pljeskavica (4)",
+     "grill platter (9)",
+     "paprika schnitzel (3)",
+     "Amuse-bouche (3)",
+     "calf's liver (2)",
+     "traditional dishes (10)",
+     "well-tapped beer (2)",
+     "goulash soup (2)",
+     "apple strudel (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Altes%20Brauhaus%20Martener%20Str.%20297%2C%2044379%20Dortmund-L%C3%BCtgendortmund"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Altes%20Brauhaus"
+   }
+  },
+  {
+   "id": "mit-schmackes",
+   "name": "Mit Schmackes",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Hohe Str. 61A, 44139 Dortmund-Innenstadt-West",
+   "lat": 51.5042025,
+   "lng": 7.4584473,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "咖喱香肠",
+     "nameEn": "Currywurst",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：咖喱香肠",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": "Google reviewers often mention: Currywurst",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 4247,
+    "checked": "2026-12",
+    "topics": [
+     "vegetarian schnitzel (22)",
+     "Pfefferpotthast Westphalian goulash (9)",
+     "watch football (24)",
+     "fairy tales in the bathroom (15)",
+     "outdoor area (13)",
+     "currywurst (24)",
+     "Pilsner (6)",
+     "football pub (13)",
+     "Potthucke (3)",
+     "vegetarian dishes (26)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mit%20Schmackes%20Hohe%20Str.%2061A%2C%2044139%20Dortmund-Innenstadt-West"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Mit%20Schmackes"
+   }
+  },
+  {
+   "id": "ong-bui-asia-fusion-dortmund",
+   "name": "Ong Bui Asia Fusion - Dortmund",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Kuckelke 20, 44135 Dortmund",
+   "lat": 51.51631,
+   "lng": 7.4683619,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": true
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：寿司、越南河粉 Pho、越南春卷",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": "Google reviewers often mention: Sushi, Pho, Summer rolls",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1257,
+    "checked": "2026-12",
+    "topics": [
+     "Vietnamese cuisine (40)",
+     "sushi (232)",
+     "Pho (18)",
+     "summer rolls (8)",
+     "homemade lemonade (4)",
+     "presentation (62)",
+     "fresh ingredients (32)",
+     "vegetarian options (13)",
+     "Ong Bui soup (2)",
+     "crunchy rolls (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ong%20Bui%20Asia%20Fusion%20-%20Dortmund%20Kuckelke%2020%2C%2044135%20Dortmund"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Ong%20Bui%20Asia%20Fusion%20-%20Dortmund"
+   }
+  },
+  {
+   "id": "dylan-s-sushi-vietnam",
+   "name": "DYLAN'S Sushi & Vietnam",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "Schwanenwall 3, 44135 Dortmund",
+   "lat": 51.5143596,
+   "lng": 7.4735459,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": true
+    },
+    {
+     "name": "饭碗",
+     "nameEn": "Bowls",
+     "must": true
+    },
+    {
+     "name": "乌冬面",
+     "nameEn": "Udon",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：越南河粉 Pho、饭碗、乌冬面",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": "Google reviewers often mention: Pho, Bowls, Udon",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 399,
+    "checked": "2026-12",
+    "topics": [
+     "Pho (14)",
+     "salmon bowl (4)",
+     "flambéed salmon (2)",
+     "mango curry (3)",
+     "Vietnamese food (8)",
+     "authentic food (8)",
+     "bowls (21)",
+     "cozy interior (2)",
+     "quick preparation (7)",
+     "udon (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=DYLAN%27S%20Sushi%20%26%20Vietnam%20Schwanenwall%203%2C%2044135%20Dortmund"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20DYLAN%27S%20Sushi%20%26%20Vietnam"
+   }
+  },
+  {
+   "id": "ami-restaurant",
+   "name": "AMI Restaurant",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "Kaiserstraße 54, 44135 Innenstadt-Ost",
+   "lat": 51.5136317,
+   "lng": 7.4785355,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": true
+    },
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": true
+    },
+    {
+     "name": "寿司拼盘",
+     "nameEn": "Sushi platter",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：越南春卷、越南河粉 Pho、寿司拼盘",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": "Google reviewers often mention: Summer rolls, Pho, Sushi platter",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1154,
+    "checked": "2026-12",
+    "topics": [
+     "summer rolls (9)",
+     "Pho (9)",
+     "outdoor area (8)",
+     "short wait time (8)",
+     "sushi platter (4)",
+     "mango curry (4)",
+     "Vietnamese cuisine (11)",
+     "attentive staff (14)",
+     "cramped tables (3)",
+     "cozy restaurant (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=AMI%20Restaurant%20Kaiserstra%C3%9Fe%2054%2C%2044135%20Innenstadt-Ost"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20AMI%20Restaurant"
+   }
+  },
+  {
+   "id": "jia-the-taste-of-home",
+   "name": "JIA - the taste of home",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Kaiserstraße 14, 44135 Dortmund",
+   "lat": 51.5141659,
+   "lng": 7.4739686,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": true
+    },
+    {
+     "name": "包子",
+     "nameEn": "Baozi",
+     "must": true
+    },
+    {
+     "name": "手工面",
+     "nameEn": "Homemade noodles",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：饺子 / 丸子、包子、手工面",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": "Google reviewers often mention: Dumplings, Baozi, Homemade noodles",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1088,
+    "checked": "2026-12",
+    "topics": [
+     "dumplings (217)",
+     "baozi (29)",
+     "craft beer (93)",
+     "beer selection (70)",
+     "homemade noodles (24)",
+     "authentic food (33)",
+     "fried dumplings (4)",
+     "vegan options (11)",
+     "duck with pancakes (3)",
+     "glass noodle salad (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=JIA%20-%20the%20taste%20of%20home%20Kaiserstra%C3%9Fe%2014%2C%2044135%20Dortmund"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20JIA%20-%20the%20taste%20of%20home"
+   }
+  },
+  {
+   "id": "restaurant-namu",
+   "name": "Restaurant Namu",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "韩餐",
+   "address": "Olpe 14, 44135 Dortmund-Innenstadt-West",
+   "lat": 51.5127831,
+   "lng": 7.4700789,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "炸鸡",
+     "nameEn": "Fried chicken",
+     "must": true
+    },
+    {
+     "name": "韩式炸鸡",
+     "nameEn": "Korean fried chicken",
+     "must": true
+    },
+    {
+     "name": "韩式饺子",
+     "nameEn": "Mandu",
+     "must": false
+    },
+    {
+     "name": "烤牛肉 Bulgogi",
+     "nameEn": "Bulgogi",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：炸鸡、韩式炸鸡、韩式饺子",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean",
+    "note": "Google reviewers often mention: Fried chicken, Korean fried chicken, Mandu",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1574,
+    "checked": "2026-12",
+    "topics": [
+     "fried chicken (55)",
+     "vegan options (30)",
+     "outdoor area (10)",
+     "Kimchi stew (16)",
+     "Korean fried chicken (16)",
+     "mandu (9)",
+     "portions (67)",
+     "bulgogi (13)",
+     "authentic food (40)",
+     "Udon Noodles (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Namu%20Olpe%2014%2C%2044135%20Dortmund-Innenstadt-West"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Restaurant%20Namu"
+   }
+  },
+  {
+   "id": "takumi-dortmund",
+   "name": "Takumi Dortmund",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "拉面",
+   "address": "Brückstraße 32, 44135 Dortmund",
+   "lat": 51.5159952,
+   "lng": 7.4660604,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": true
+    },
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：唐扬炸鸡、章鱼烧",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ramen",
+    "note": "Google reviewers often mention: Karaage, Takoyaki",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1569,
+    "checked": "2026-12",
+    "topics": [
+     "homemade iced tea (9)",
+     "karaage (19)",
+     "Japanese music (3)",
+     "aromatic broth (2)",
+     "vegan ramen (10)",
+     "portions (52)",
+     "Takumi (7)",
+     "vegan options (20)",
+     "Takoyaki (9)",
+     "Shio ramen (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Takumi%20Dortmund%20Br%C3%BCckstra%C3%9Fe%2032%2C%2044135%20Dortmund"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Takumi%20Dortmund"
+   }
+  },
+  {
+   "id": "huong-sen-fine-sushi-viet-cu",
+   "name": "Huong Sen - Fine Sushi & Viet Cuisine",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Ludwigstraße 6, 44135 Dortmund",
+   "lat": 51.516619,
+   "lng": 7.466327,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "拉西",
+     "nameEn": "Lassi",
+     "must": true
+    },
+    {
+     "name": "咖喱",
+     "nameEn": "Curries",
+     "must": true
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": false
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    },
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：拉西、咖喱、寿司",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": "Google reviewers often mention: Lassi, Curries, Sushi",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 755,
+    "checked": "2026-12",
+    "topics": [
+     "lassi (8)",
+     "curries (25)",
+     "outdoor area (4)",
+     "flying noodles (20)",
+     "mango curry (9)",
+     "vegan dishes (12)",
+     "sushi (40)",
+     "udon noodles (2)",
+     "summer rolls (9)",
+     "crispy duck (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Huong%20Sen%20-%20Fine%20Sushi%20%26%20Viet%20Cuisine%20Ludwigstra%C3%9Fe%206%2C%2044135%20Dortmund"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Huong%20Sen%20-%20Fine%20Sushi%20%26%20Viet%20Cuisine"
+   }
+  },
+  {
+   "id": "memoriez",
+   "name": "MemorieZ",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "自助餐",
+   "address": "Brennaborstraße 12, 44149 Dortmund",
+   "lat": 51.4939382,
+   "lng": 7.380252,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：寿司",
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Buffet",
+    "note": "Google reviewers often mention: Sushi",
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 5772,
+    "checked": "2026-12",
+    "topics": [
+     "robot (292)",
+     "drink ordering via tablet (47)",
+     "live music (6)",
+     "indoor playground (37)",
+     "Volume (95)",
+     "fresh ingredients (87)",
+     "child-friendly (109)",
+     "all-you-can-eat (37)",
+     "cat robot (8)",
+     "sushi (82)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=MemorieZ%20Brennaborstra%C3%9Fe%2012%2C%2044149%20Dortmund"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20MemorieZ"
+   }
+  },
+  {
+   "id": "mu-kii-dortmund-phnixsee",
+   "name": "Mu-Kii Dortmund Phönixsee",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Am Kai 8, 44263 Dortmund-Hörde",
+   "lat": 51.4910597,
+   "lng": 7.5064056,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：Tapas",
+   "warn": "比较吵；高峰要等位",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": "Google reviewers often mention: Tapas",
+    "warn": "Can be loud; Expect a wait at peak times",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 3382,
+    "checked": "2026-12",
+    "topics": [
+     "tablet ordering (67)",
+     "all-you-can-eat (92)",
+     "lake view (6)",
+     "tapas (52)",
+     "outdoor area (9)",
+     "Asian tapas (15)",
+     "view of Lake Phoenix (4)",
+     "Volume (46)",
+     "shrimp skewer (3)",
+     "wait time (48)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mu-Kii%20Dortmund%20Ph%C3%B6nixsee%20Am%20Kai%208%2C%2044263%20Dortmund-H%C3%B6rde"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Mu-Kii%20Dortmund%20Ph%C3%B6nixsee"
+   }
+  },
+  {
+   "id": "kimbabbox-len",
+   "name": "KimBaBBox LEN",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "韩餐",
+   "address": "Hohe Str. 57, 44139 Dortmund-Innenstadt-West",
+   "lat": 51.5048954,
+   "lng": 7.4590914,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "韩式饺子",
+     "nameEn": "Mandu",
+     "must": false
+    },
+    {
+     "name": "寿司卷",
+     "nameEn": "Maki",
+     "must": false
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：寿司、韩式饺子、寿司卷",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean",
+    "note": "Google reviewers often mention: Sushi, Mandu, Maki",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 353,
+    "checked": "2026-12",
+    "topics": [
+     "sushi (104)",
+     "mandu (2)",
+     "yuzu lemonade (2)",
+     "Miso soup (7)",
+     "Coziness (2)",
+     "maki (2)",
+     "ramen (11)",
+     "fresh ingredients (12)",
+     "fast orders (5)",
+     "wasabi (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=KimBaBBox%20LEN%20Hohe%20Str.%2057%2C%2044139%20Dortmund-Innenstadt-West"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20KimBaBBox%20LEN"
+   }
+  },
+  {
+   "id": "sonamu",
+   "name": "Sonamu",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "韩餐",
+   "address": "Kuckelke 8, 44135 Dortmund",
+   "lat": 51.515622,
+   "lng": 7.4683041,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "辣炒年糕",
+     "nameEn": "Tteokbokki",
+     "must": true
+    },
+    {
+     "name": "韩式炸鸡",
+     "nameEn": "Korean fried chicken",
+     "must": false
+    },
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：辣炒年糕、韩式炸鸡、脆皮鸡",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean",
+    "note": "Google reviewers often mention: Tteokbokki, Korean fried chicken, Crispy chicken",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 225,
+    "checked": "2026-12",
+    "topics": [
+     "Korean street food (10)",
+     "tteokbokki (9)",
+     "Korean fried chicken (5)",
+     "pork bulgogi deopbap (2)",
+     "crispy chicken (4)",
+     "Chicken ramen (2)",
+     "juicy chicken (2)",
+     "Korean snack bar (2)",
+     "portions (10)",
+     "atmosphere (22)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sonamu%20Kuckelke%208%2C%2044135%20Dortmund"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Sonamu"
+   }
+  },
+  {
+   "id": "m-vida",
+   "name": "Vida",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "创意料理",
+   "address": "Hagener Str. 231, 44229 Hombruch",
+   "lat": 51.4612931,
+   "lng": 7.4564943,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Crème brûlée",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐，谷歌评论常提到：焦糖布丁",
+   "warn": "高峰要等位",
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Creative",
+    "note": "MICHELIN Selected 2026. Google reviewers often mention: Crème brûlée",
+    "warn": "Expect a wait at peak times",
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 317,
+    "checked": "2026-12",
+    "topics": [
+     "Amuse-bouche (8)",
+     "5-course vegetarian menu (2)",
+     "lounge bar (2)",
+     "wine recommendations (2)",
+     "food presentation (4)",
+     "crème brûlée (2)",
+     "fine dining (3)",
+     "attentive staff (4)",
+     "gourmets (2)",
+     "wait time (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Vida%20Hagener%20Str.%20231%2C%2044229%20Hombruch"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Vida"
+   }
+  },
+  {
+   "id": "m-la-cuisine-mario-kalweit",
+   "name": "La cuisine Mario Kalweit",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "经典法餐",
+   "address": "Lübkestraße 21, 44141 Innenstadt-Ost",
+   "lat": 51.5053217,
+   "lng": 7.5081907,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "三道菜套餐",
+     "nameEn": "3-course menu",
+     "must": false
+    },
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": false
+    },
+    {
+     "name": "惊喜套餐",
+     "nameEn": "Surprise menu",
+     "must": false
+    },
+    {
+     "name": "素食套餐",
+     "nameEn": "Vegetarian menu",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐，谷歌评论常提到：三道菜套餐、牛里脊、惊喜套餐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Classic French",
+    "note": "MICHELIN Selected 2026. Google reviewers often mention: 3-course menu, Beef fillet, Surprise menu",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 116,
+    "checked": "2026-12",
+    "topics": [
+     "3-course menu (6)",
+     "beef fillet (2)",
+     "Christmas menu (2)",
+     "surprise menu (2)",
+     "vegetarian menu (2)",
+     "wine pairing (2)",
+     "freshly prepared food (2)",
+     "drink selection (2)",
+     "mousse (2)",
+     "atmosphere (14)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20cuisine%20Mario%20Kalweit%20L%C3%BCbkestra%C3%9Fe%2021%2C%2044141%20Innenstadt-Ost"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20La%20cuisine%20Mario%20Kalweit"
+   }
+  },
+  {
+   "id": "big-boost-burger",
+   "name": "Big Boost Burger",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "汉堡",
+   "address": "Klönnestraße 94, 44143 Innenstadt-Ost",
+   "lat": 51.5197797,
+   "lng": 7.4880796,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "红薯条",
+     "nameEn": "Sweet potato fries",
+     "must": true
+    },
+    {
+     "name": "咖喱香肠",
+     "nameEn": "Currywurst",
+     "must": true
+    },
+    {
+     "name": "培根汉堡",
+     "nameEn": "Bacon burger",
+     "must": false
+    },
+    {
+     "name": "素汉堡",
+     "nameEn": "Veggie burger",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：红薯条、咖喱香肠、培根汉堡",
+   "warn": "高峰要等位；常要排队",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hamburger",
+    "note": "Google reviewers often mention: Sweet potato fries, Currywurst, Bacon burger",
+    "warn": "Expect a wait at peak times; Often a queue",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 23043,
+    "checked": "2026-12",
+    "topics": [
+     "sweet potato fries (165)",
+     "JP Performance (394)",
+     "seating (23)",
+     "currywurst (76)",
+     "bacon burger (79)",
+     "super burger (56)",
+     "veggie burger (57)",
+     "wait time (989)",
+     "Queue (204)",
+     "Nacho Burger Narcos Burger (20)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Big%20Boost%20Burger%20Kl%C3%B6nnestra%C3%9Fe%2094%2C%2044143%20Innenstadt-Ost"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Big%20Boost%20Burger"
+   }
+  },
+  {
+   "id": "mafia-burger",
+   "name": "Mafia Burger",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "汉堡",
+   "address": "Wambeler Hellweg 95, 44143 Brackel",
+   "lat": 51.520628,
+   "lng": 7.520263,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "红薯条",
+     "nameEn": "Sweet potato fries",
+     "must": true
+    },
+    {
+     "name": "压扁汉堡",
+     "nameEn": "Smash burger",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：红薯条、压扁汉堡",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hamburger",
+    "note": "Google reviewers often mention: Sweet potato fries, Smash burger",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 787,
+    "checked": "2026-12",
+    "topics": [
+     "sweet potato fries (11)",
+     "juicy burgers (11)",
+     "seating (3)",
+     "chili cheese nuggets (5)",
+     "super burger (7)",
+     "Pablo Escobar burger (4)",
+     "smash burger (7)",
+     "Gambino fries (3)",
+     "halal (12)",
+     "fresh ingredients (39)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mafia%20Burger%20Wambeler%20Hellweg%2095%2C%2044143%20Brackel"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Mafia%20Burger"
+   }
+  },
+  {
+   "id": "kohinoor-indian-restaurant",
+   "name": "Kohinoor Indian Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "印度菜",
+   "address": "Wittekindstraße 35, 44139 Dortmund",
+   "lat": 51.4998157,
+   "lng": 7.4504577,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Indian",
+    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1787,
+    "checked": "2026-12",
+    "topics": [
+     "spice level (55)",
+     "dips (11)",
+     "outdoor area (8)",
+     "Chole bhature (4)",
+     "fresh ingredients (36)",
+     "kulfi (3)",
+     "Lamb Tikka Masala (3)",
+     "Gobi Manchurian (3)",
+     "chicken korma (4)",
+     "attentive staff (19)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kohinoor%20Indian%20Restaurant%20Wittekindstra%C3%9Fe%2035%2C%2044139%20Dortmund"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Kohinoor%20Indian%20Restaurant"
+   }
+  },
+  {
+   "id": "trattoria-da-nino",
+   "name": "Trattoria Da Nino",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "Edelstahlweg 1, 44287 Aplerbeck",
+   "lat": 51.4879788,
+   "lng": 7.5542553,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "披萨卷",
+     "nameEn": "Pizza rolls",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：披萨卷",
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": "Google reviewers often mention: Pizza rolls",
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1500,
+    "checked": "2026-12",
+    "topics": [
+     "open kitchen (17)",
+     "Nino (5)",
+     "fresh preparation (25)",
+     "sea bream (2)",
+     "gluten-free pizza (2)",
+     "cozy back area (2)",
+     "pizza rolls (3)",
+     "tortellini (2)",
+     "Volume (12)",
+     "non-pushy staff (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Trattoria%20Da%20Nino%20Edelstahlweg%201%2C%2044287%20Aplerbeck"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Trattoria%20Da%20Nino"
+   }
+  },
+  {
+   "id": "hafen-restaurant",
+   "name": "Hafen Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Palestinian restaurant",
+   "address": "Feldherrnstraße 41, 44147 Dortmund",
+   "lat": 51.521515,
+   "lng": 7.4492123,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "压力炸鸡",
+     "nameEn": "Broasted chicken",
+     "must": false
+    },
+    {
+     "name": "沙威玛",
+     "nameEn": "Shawarma",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：压力炸鸡、沙威玛",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Palestinian",
+    "note": "Google reviewers often mention: Broasted chicken, Shawarma",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1484,
+    "checked": "2026-12",
+    "topics": [
+     "Aboud (3)",
+     "Broasted chicken (2)",
+     "tabouleh (2)",
+     "half chicken (3)",
+     "shawarma (17)",
+     "pickled vegetables (2)",
+     "high-quality ingredients (4)",
+     "Friendly treatment (3)",
+     "Grilled chicken (2)",
+     "fresh ingredients (23)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Hafen%20Restaurant%20Feldherrnstra%C3%9Fe%2041%2C%2044147%20Dortmund"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Hafen%20Restaurant"
+   }
+  },
+  {
+   "id": "restaurant-rabbie-alscham",
+   "name": "Restaurant Rabbie Alscham",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Shawarma restaurant",
+   "address": "Brückstraße 60, 44135 Dortmund",
+   "lat": 51.517092,
+   "lng": 7.4650288,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "压力炸鸡",
+     "nameEn": "Broasted chicken",
+     "must": true
+    },
+    {
+     "name": "沙威玛",
+     "nameEn": "Shawarma",
+     "must": false
+    },
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：压力炸鸡、沙威玛、脆皮鸡",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Shawarma",
+    "note": "Google reviewers often mention: Broasted chicken, Shawarma, Crispy chicken",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1079,
+    "checked": "2026-12",
+    "topics": [
+     "Broasted chicken (17)",
+     "shawarma (3)",
+     "Beef Shawarma (12)",
+     "Syrian food (10)",
+     "shawarma roll (2)",
+     "Rabie Al Sham Restaurant (3)",
+     "friendly team (7)",
+     "Abu Rabee (2)",
+     "crispy chicken (2)",
+     "Respectful staff (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Rabbie%20Alscham%20Br%C3%BCckstra%C3%9Fe%2060%2C%2044135%20Dortmund"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Restaurant%20Rabbie%20Alscham"
+   }
+  },
+  {
+   "id": "meierabend-dortmund",
+   "name": "meierabend. / Dortmund",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "现代欧陆菜",
+   "address": "Große Heimstraße 45, 44137 Dortmund-Innenstadt-West",
+   "lat": 51.5040089,
+   "lng": 7.4493243,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon rolls",
+     "must": false
+    },
+    {
+     "name": "松露意面",
+     "nameEn": "Truffle pasta",
+     "must": false
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado toast",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：蛋糕、肉桂卷、松露意面",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Modern European",
+    "note": "Google reviewers often mention: Cake, Cinnamon rolls, Truffle pasta",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 748,
+    "checked": "2026-12",
+    "topics": [
+     "cake (92)",
+     "outdoor area (4)",
+     "cinnamon rolls (3)",
+     "cafe in Kreuzviertel (3)",
+     "cake to go (2)",
+     "truffle pasta (2)",
+     "cozy cafe (6)",
+     "avocado toast (2)",
+     "friendly operators (5)",
+     "new concept (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=meierabend.%20/%20Dortmund%20Gro%C3%9Fe%20Heimstra%C3%9Fe%2045%2C%2044137%20Dortmund-Innenstadt-West"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20meierabend.%20/%20Dortmund"
+   }
+  },
+  {
+   "id": "taberna-andaluza",
+   "name": "Taberna Andaluza",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "西班牙菜",
+   "address": "Danewerkstraße 1, 44145 Dortmund-Innenstadt-Nord",
+   "lat": 51.5232115,
+   "lng": 7.4726484,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Spanish",
+    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1226,
+    "checked": "2026-12",
+    "topics": [
+     "aioli (23)",
+     "Spanish tapas (12)",
+     "Coziness (6)",
+     "tapas bar (7)",
+     "tavern (4)",
+     "Crema Catalana Dessert (2)",
+     "squid rings (2)",
+     "homemade sangria (2)",
+     "Fish platter (2)",
+     "grilled squid (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Taberna%20Andaluza%20Danewerkstra%C3%9Fe%201%2C%2044145%20Dortmund-Innenstadt-Nord"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Taberna%20Andaluza"
+   }
+  },
+  {
+   "id": "toni-s-gusto-italiano",
+   "name": "TONI'S Gusto Italiano",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "Hörder Phoenixseeallee 164, 44263 Dortmund",
+   "lat": 51.486239,
+   "lng": 7.5150491,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": false
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "must": false
+    },
+    {
+     "name": "多宝鱼",
+     "nameEn": "Turbot",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：牛里脊、扇贝、多宝鱼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": "Google reviewers often mention: Beef fillet, Scallops, Turbot",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 460,
+    "checked": "2026-12",
+    "topics": [
+     "beef fillet (6)",
+     "monkfish (3)",
+     "conservatory (5)",
+     "fine dining (9)",
+     "prawns (2)",
+     "scallops (2)",
+     "friendly reception (4)",
+     "turbot (2)",
+     "cozy evening (2)",
+     "Italian restaurant in Dortmund (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=TONI%27S%20Gusto%20Italiano%20H%C3%B6rder%20Phoenixseeallee%20164%2C%2044263%20Dortmund"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20TONI%27S%20Gusto%20Italiano"
+   }
+  },
+  {
+   "id": "atlantico-caf",
+   "name": "Atlantico Café",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "墨西哥菜",
+   "address": "Weißenburger Str. 35-37, 44135 Innenstadt-Ost",
+   "lat": 51.5164198,
+   "lng": 7.4749657,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mexican",
+    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 2539,
+    "checked": "2026-12",
+    "topics": [
+     "cocktails (438)",
+     "beer garden (23)",
+     "outdoor area (3)",
+     "cocktail selection (11)",
+     "Coziness (6)",
+     "happy hour (6)",
+     "Angus Burger (4)",
+     "JGA (9)",
+     "Tisi (3)",
+     "Enchiladas Mix (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Atlantico%20Caf%C3%A9%20Wei%C3%9Fenburger%20Str.%2035-37%2C%2044135%20Innenstadt-Ost"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Atlantico%20Caf%C3%A9"
+   }
+  },
+  {
+   "id": "the-schrener-backparadies",
+   "name": "The Schürener Backparadies",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "面包房",
+   "address": "Gevelsbergstraße 26, 44269 Aplerbeck",
+   "lat": 51.4968948,
+   "lng": 7.5367426,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "小面包",
+     "nameEn": "Bread rolls",
+     "must": true
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cakes",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：小面包、蛋糕",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bakery",
+    "note": "Google reviewers often mention: Bread rolls, Cakes",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 796,
+    "checked": "2026-12",
+    "topics": [
+     "wedding cake (36)",
+     "bread rolls (66)",
+     "cakes (205)",
+     "birthday cake (22)",
+     "taste of the cake (14)",
+     "cake appearance (7)",
+     "cake pops (4)",
+     "selection of bread rolls (5)",
+     "fondant (3)",
+     "custom cakes (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Sch%C3%BCrener%20Backparadies%20Gevelsbergstra%C3%9Fe%2026%2C%2044269%20Aplerbeck"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20The%20Sch%C3%BCrener%20Backparadies"
+   }
+  },
+  {
+   "id": "caf-bernstein",
+   "name": "Café Bernstein",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Kampstraße 45, 44137 Dortmund-Innenstadt-West",
+   "lat": 51.515171,
+   "lng": 7.459766,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": false
+    },
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": false
+    },
+    {
+     "name": "扁豆汤",
+     "nameEn": "Lentil soup",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：蛋糕、芝士蛋糕、可颂",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": "Google reviewers often mention: Cake, Cheesecake, Croissants",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1374,
+    "checked": "2026-12",
+    "topics": [
+     "cake (73)",
+     "cheesecake (8)",
+     "croissants (7)",
+     "friendly reception (13)",
+     "cozy cafe (15)",
+     "flammkuchen (3)",
+     "lentil soup (3)",
+     "central location (11)",
+     "Nutella Cheesecake (4)",
+     "salads (16)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Bernstein%20Kampstra%C3%9Fe%2045%2C%2044137%20Dortmund-Innenstadt-West"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Caf%C3%A9%20Bernstein"
+   }
+  },
+  {
+   "id": "simitci-dnyasi-cafe-brunch",
+   "name": "Simitci Dünyasi Cafe Brunch",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "早餐",
+   "address": "Kuckelke 3, 44135 Dortmund",
+   "lat": 51.5160454,
+   "lng": 7.4688565,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "土耳其炒蛋",
+     "nameEn": "Menemen",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：土耳其炒蛋",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Breakfast",
+    "note": "Google reviewers often mention: Menemen",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 522,
+    "checked": "2026-12",
+    "topics": [
+     "simit (18)",
+     "borek (10)",
+     "Menemen (9)",
+     "kuymak (3)",
+     "gözleme (4)",
+     "fresh ingredients (22)",
+     "Turkish coffee (2)",
+     "relaxed start to the day (2)",
+     "eggs with sucuk (2)",
+     "adequate portions (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Simitci%20D%C3%BCnyasi%20Cafe%20Brunch%20Kuckelke%203%2C%2044135%20Dortmund"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Simitci%20D%C3%BCnyasi%20Cafe%20Brunch"
+   }
+  },
+  {
+   "id": "meeting-die-brunchery-bar",
+   "name": "MEETING – Die Brunchery & Bar",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "早餐",
+   "address": "Hoher Wall 30, 44137 Dortmund",
+   "lat": 51.5128397,
+   "lng": 7.456093,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "松饼",
+     "nameEn": "Pancakes",
+     "must": true
+    },
+    {
+     "name": "土耳其炒蛋",
+     "nameEn": "Menemen",
+     "must": false
+    },
+    {
+     "name": "巴西莓碗",
+     "nameEn": "Acai bowl",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：松饼、土耳其炒蛋、巴西莓碗",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Breakfast",
+    "note": "Google reviewers often mention: Pancakes, Menemen, Acai bowl",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 509,
+    "checked": "2026-12",
+    "topics": [
+     "cocktails (51)",
+     "pancakes (12)",
+     "sucuk (5)",
+     "Menemen (5)",
+     "cozy interior (5)",
+     "acai bowl (2)",
+     "all-you-can-eat prawns (2)",
+     "bueno pancakes (2)",
+     "covered terrace (2)",
+     "homemade cakes (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=MEETING%20%E2%80%93%20Die%20Brunchery%20%26%20Bar%20Hoher%20Wall%2030%2C%2044137%20Dortmund"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20MEETING%20%E2%80%93%20Die%20Brunchery%20%26%20Bar"
+   }
+  },
+  {
+   "id": "wonder-waffel-dortmund",
+   "name": "Wonder Waffel Dortmund",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Ludwigstraße 9, 44135 Dortmund-Innenstadt-West",
+   "lat": 51.5172432,
+   "lng": 7.4672203,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": true
+    },
+    {
+     "name": "冰淇淋",
+     "nameEn": "Ice cream",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：华夫饼、冰淇淋",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": "Google reviewers often mention: Waffles, Ice cream",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1036,
+    "checked": "2026-12",
+    "topics": [
+     "waffles (190)",
+     "fresh waffle (3)",
+     "toppings (18)",
+     "Wonder Waffel (3)",
+     "ice cream (37)",
+     "waffle quality (2)",
+     "fresh fruit (6)",
+     "children's birthday party (2)",
+     "short wait time (3)",
+     "small café (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Wonder%20Waffel%20Dortmund%20Ludwigstra%C3%9Fe%209%2C%2044135%20Dortmund-Innenstadt-West"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Wonder%20Waffel%20Dortmund"
+   }
+  },
+  {
+   "id": "volto-larva-restaurant-bar",
+   "name": "Volto Larva Restaurant & Bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "餐吧",
+   "address": "Hoher Wall 25, 44137 Dortmund",
+   "lat": 51.5135271,
+   "lng": 7.456078,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.9 分（634 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar & grill",
+    "note": "Google 4.9 (634 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 634,
+    "checked": "2026-12",
+    "topics": [
+     "shisha (48)",
+     "hookah lounge (25)",
+     "friendly staff (23)",
+     "Chef Mounir (2)",
+     "tobacco quality (2)",
+     "fresh ingredients (7)",
+     "polite staff (9)",
+     "dedicated staff (2)",
+     "warm treatment (2)",
+     "warm welcome (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Volto%20Larva%20Restaurant%20%26%20Bar%20Hoher%20Wall%2025%2C%2044137%20Dortmund"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Volto%20Larva%20Restaurant%20%26%20Bar"
+   }
+  },
+  {
+   "id": "the-londoner",
+   "name": "The Londoner",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒馆",
+   "address": "Sonnenstraße 74, 44139 Dortmund",
+   "lat": 51.5063855,
+   "lng": 7.4598575,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.8 分（808 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pub",
+    "note": "Google 4.8 (808 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 808,
+    "checked": "2026-12",
+    "topics": [
+     "cider selection (17)",
+     "whisky selection (17)",
+     "watching football (5)",
+     "English pub (14)",
+     "rustic pub (11)",
+     "live music (12)",
+     "draft beer (12)",
+     "cozy pub (11)",
+     "outdoor area (4)",
+     "English flair (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Londoner%20Sonnenstra%C3%9Fe%2074%2C%2044139%20Dortmund"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20The%20Londoner"
+   }
+  }
+ ]
+}

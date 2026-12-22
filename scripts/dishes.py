@@ -124,3 +124,9 @@ TRANS.update({'cheese schnitzel': '芝士炸肉排', 'kohlrabi schnitzel': '大�
 KIND_EN.update({v: k.title() for k, v in KIND.items() if v not in KIND_EN and not any(ch in k for ch in 'äöüß')})
 TRANS.update({'schweinshaxe': '烤猪肘', 'himmel un ääd': '苹果土豆泥配血肠 Himmel un Ääd', 'minced pork roll': '生猪肉面包 Mett'})
 WARN.update({'volume': '比较吵'})
+TRANS.update({'doner kebab': '旋转烤肉 Döner', 'momos': '尼泊尔饺子 Momo', 'grill platter': '烤肉拼盘', 'cupcakes': '纸杯蛋糕', 'tartlets': '小挞', 'bacon burger': '培根汉堡',
+ 'empanadas': '阿根廷馅饼', 'rump steak': '西冷牛排', 'manakish': '黎巴嫩薄饼 Manakish', 'porridge': '燕麦粥', 'broasted chicken': '压力炸鸡', 'fruit salad': '水果沙拉', 'mandu': '韩式饺子',
+ 'herrencreme': '朗姆奶油布丁 Herrencreme', 'mashed potatoes': '土豆泥', 'curries': '咖喱', 'jjamppong': '韩式海鲜辣汤面', 'menemen': '土耳其炒蛋', 'beef fillet': '牛里脊',
+ 'eggdrop sandwich': 'Eggdrop 鸡蛋三明治', 'töttchen': '明斯特炖小牛肉 Töttchen', 'pizza rolls': '披萨卷', 'bingsu': '韩式刨冰', 'garlic fries': '蒜香薯条', 'veggie burger': '素汉堡',
+ 'vegan sushi': '纯素寿司', 'baguettes': '法棍', 'house-brewed beer': '自酿啤酒', 'mead': '蜂蜜酒', 'beer tasting': '啤酒品鉴', 'country bread': '乡村面包', 'dips': None, 'aioli': None,
+ 'conveyor belt sushi': '回转寿司', 'super burger': None, 'tasting': None})

@@ -5,3 +5,7 @@ CENTERS = {  # lat, lng, radius km
 CITY_NAMES = {'koeln': ('科隆', 'Köln'), 'bonn': ('波恩', 'Bonn'), 'essen': ('埃森', 'Essen'), 'dortmund': ('多特蒙德', 'Dortmund'),
  'muenster': ('明斯特', 'Münster'), 'aachen': ('亚琛', 'Aachen'), 'duisburg': ('杜伊斯堡', 'Duisburg'), 'bochum': ('波鸿', 'Bochum'),
  'wuppertal': ('乌珀塔尔', 'Wuppertal'), 'bielefeld': ('比勒费尔德', 'Bielefeld'), 'duesseldorf': ('杜塞尔多夫', 'Düsseldorf')}
+# postcode ranges per city (inclusive), used to drop neighbours like Herne/Mülheim/Wülfrath
+PLZ = {'koeln': [(50667, 51149)], 'bonn': [(53111, 53229)], 'essen': [(45127, 45359)], 'dortmund': [(44135, 44388)], 'muenster': [(48143, 48167)],
+       'aachen': [(52062, 52080)], 'duisburg': [(47051, 47279)], 'bochum': [(44787, 44894)], 'wuppertal': [(42103, 42399)], 'bielefeld': [(33602, 33739)],
+       'duesseldorf': [(40210, 40629)]}

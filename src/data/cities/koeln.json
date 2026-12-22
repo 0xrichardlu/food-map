@@ -940,6 +940,79 @@
    }
   },
   {
+   "id": "vellini-kln",
+   "name": "Vellini Köln",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "Eclectic restaurant",
+   "address": "Eigelstein 143, 50668 Köln",
+   "lat": 50.9497825,
+   "lng": 6.9567392,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": false
+    },
+    {
+     "name": "松露意面",
+     "nameEn": "Truffle pasta",
+     "must": false
+    },
+    {
+     "name": "芝士火腿肉排",
+     "nameEn": "Cordon bleu",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：Tapas、鸡尾酒、章鱼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Eclectic",
+    "note": "Google reviewers often mention: Tapas, Cocktails, Octopus",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 640,
+    "checked": "2026-12",
+    "topics": [
+     "tapas (65)",
+     "tapas platter (14)",
+     "happy hour (10)",
+     "all-you-can-eat prawns (2)",
+     "cocktails (127)",
+     "outdoor area (3)",
+     "all-you-can-eat tapas (3)",
+     "octopus (6)",
+     "truffle pasta (2)",
+     "cordon bleu (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Vellini%20K%C3%B6ln%20Eigelstein%20143%2C%2050668%20K%C3%B6ln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Vellini%20K%C3%B6ln"
+   }
+  },
+  {
    "id": "kaiser-konstantin-klsches-br",
    "name": "Kaiser Konstantin - Kölsches Brauhaus",
    "nameZh": "",
@@ -954,15 +1027,20 @@
      "name": "Kölsch 啤酒",
      "nameEn": "Kölsch",
      "must": true
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
     }
    ],
-   "note": "谷歌评论常提到：Kölsch 啤酒",
+   "note": "谷歌评论常提到：Kölsch 啤酒、西冷牛排",
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Kölsch",
+    "note": "Google reviewers often mention: Kölsch, Rump steak",
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1066,79 +1144,6 @@
    }
   },
   {
-   "id": "bei-oma-kleinmann",
-   "name": "Bei Oma Kleinmann",
-   "nameZh": "",
-   "category": "german",
-   "cuisine": "餐厅",
-   "address": "Zülpicher Str. 9, 50674 Köln",
-   "lat": 50.92961,
-   "lng": 6.9382783,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "炸小牛排",
-     "nameEn": "Veal schnitzel",
-     "must": true
-    },
-    {
-     "name": "煎土豆",
-     "nameEn": "Pan-fried potatoes",
-     "must": true
-    },
-    {
-     "name": "猎人酱肉排",
-     "nameEn": "Hunter sauce",
-     "must": false
-    },
-    {
-     "name": "芝士炸肉排",
-     "nameEn": "Cheese schnitzel",
-     "must": false
-    },
-    {
-     "name": "纯素炸肉排",
-     "nameEn": "Vegan schnitzel",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：炸小牛排、煎土豆、猎人酱肉排",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Veal schnitzel, Pan-fried potatoes, Hunter sauce",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 4827,
-    "checked": "2026-12",
-    "topics": [
-     "schnitzel, mentioned in 1,504 reviews",
-     "bar seating (46)",
-     "veal schnitzel (38)",
-     "portions (243)",
-     "outdoor area (17)",
-     "pan-fried potatoes (84)",
-     "hunter sauce (13)",
-     "cheese schnitzel (11)",
-     "vegan schnitzel (10)",
-     "cordon bleu (14)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Bei%20Oma%20Kleinmann%20Z%C3%BClpicher%20Str.%209%2C%2050674%20K%C3%B6ln"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Bei%20Oma%20Kleinmann"
-   }
-  },
-  {
    "id": "alim-uyghur-restaurant",
    "name": "Alim Uyghur Restaurant",
    "nameZh": "",
@@ -1209,64 +1214,6 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Alim%20Uyghur%20Restaurant"
-   }
-  },
-  {
-   "id": "zen-chay-asian-vegan-restaur",
-   "name": "Zen Chay - Asian Vegan Restaurant",
-   "nameZh": "",
-   "category": "chinese",
-   "cuisine": "纯素餐厅",
-   "address": "Apostelnstraße 2, 50667 Köln",
-   "lat": 50.9369261,
-   "lng": 6.945489,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "自制柠檬水",
-     "nameEn": "Lemonades",
-     "must": true
-    },
-    {
-     "name": "Tapas",
-     "nameEn": "Tapas",
-     "must": true
-    }
-   ],
-   "note": "谷歌评论常提到：自制柠檬水、Tapas",
-   "warn": "只收现金",
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Vegan",
-    "note": "Google reviewers often mention: Lemonades, Tapas",
-    "warn": "Cash only",
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 1061,
-    "checked": "2026-12",
-    "topics": [
-     "homemade drinks (7)",
-     "Pagoda Dream (9)",
-     "outdoor area (6)",
-     "lemonades (12)",
-     "Buddha Bowl (7)",
-     "vegan shrimp (6)",
-     "buddha rolls (4)",
-     "tapas (18)",
-     "Hanoi soup (4)",
-     "cash-only (17)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Zen%20Chay%20-%20Asian%20Vegan%20Restaurant%20Apostelnstra%C3%9Fe%202%2C%2050667%20K%C3%B6ln"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Zen%20Chay%20-%20Asian%20Vegan%20Restaurant"
    }
   },
   {
@@ -1683,61 +1630,71 @@
    }
   },
   {
-   "id": "m-henne-weinbar",
-   "name": "HENNE. Weinbar",
+   "id": "daimyo-ramen-sushi-bowls",
+   "name": "Daimyo - Ramen",
    "nameZh": "",
-   "category": "world",
-   "cuisine": "国际料理",
-   "address": "Pfeilstraße 31-35, 50672 Köln",
-   "lat": 50.9376055,
-   "lng": 6.9414396,
+   "category": "japanese",
+   "cuisine": "拉面",
+   "address": "Friesenwall 116, 50672 Köln",
+   "lat": 50.9404722,
+   "lng": 6.9413426,
    "price": "€",
    "dishes": [
     {
-     "name": "Tapas",
-     "nameEn": "Tapas",
+     "name": "波奇饭",
+     "nameEn": "Poke bowl",
      "must": true
     },
     {
-     "name": "惊喜套餐",
-     "nameEn": "Surprise menu",
+     "name": "寿司",
+     "nameEn": "Sushi",
      "must": true
+    },
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": false
+    },
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": false
     }
    ],
-   "note": "米其林必比登，谷歌评论常提到：Tapas、惊喜套餐",
+   "note": "谷歌评论常提到：波奇饭、寿司、章鱼烧",
    "warn": null,
    "tip": null,
-   "michelin": "米其林必比登 2026",
+   "michelin": null,
    "en": {
-    "cuisine": "International",
-    "note": "MICHELIN Bib Gourmand 2026. Google reviewers often mention: Tapas, Surprise menu",
+    "cuisine": "Ramen",
+    "note": "Google reviewers often mention: Poke bowl, Sushi, Takoyaki",
     "warn": null,
     "tip": null,
-    "michelin": "MICHELIN Bib Gourmand 2026"
+    "michelin": null
    },
    "google": {
-    "rating": 4.6,
-    "count": 1234,
+    "rating": 4.8,
+    "count": 1394,
     "checked": "2026-12",
     "topics": [
-     "wines (248)",
-     "wine bar (41)",
-     "outdoor area (5)",
-     "tapas (44)",
-     "sommelier (17)",
-     "courtyard (11)",
-     "surprise menu (11)",
-     "tapas concept (5)",
-     "wine pairing (8)",
-     "meagre (3)"
+     "poke bowl (33)",
+     "sushi (170)",
+     "outdoor area (9)",
+     "Takoyaki (5)",
+     "tofu curry (5)",
+     "fresh ingredients (26)",
+     "salmon (14)",
+     "Tiger roll (4)",
+     "short wait time (8)",
+     "Chashu (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=HENNE.%20Weinbar%20Pfeilstra%C3%9Fe%2031-35%2C%2050672%20K%C3%B6ln"
+    "url": "https://www.google.com/maps/search/?api=1&query=Daimyo%20-%20Ramen%20Friesenwall%20116%2C%2050672%20K%C3%B6ln"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20HENNE.%20Weinbar"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Daimyo%20-%20Ramen"
    }
   },
   {
@@ -1814,74 +1771,6 @@
    }
   },
   {
-   "id": "m-puls",
-   "name": "PULS - Restaurant & Bar",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "现代料理",
-   "address": "Bürgerstraße 2, 50667 Köln",
-   "lat": 50.9385694,
-   "lng": 6.959323,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "章鱼",
-     "nameEn": "Octopus",
-     "must": true
-    },
-    {
-     "name": "浓缩咖啡马天尼",
-     "nameEn": "Espresso martini",
-     "must": false
-    },
-    {
-     "name": "惊喜套餐",
-     "nameEn": "Surprise menu",
-     "must": false
-    },
-    {
-     "name": "鞑靼生牛肉",
-     "nameEn": "Steak Tartare",
-     "must": false
-    }
-   ],
-   "note": "米其林推荐，谷歌评论常提到：章鱼、浓缩咖啡马天尼、惊喜套餐",
-   "warn": null,
-   "tip": null,
-   "michelin": "米其林推荐 2026",
-   "en": {
-    "cuisine": "Modern cuisine",
-    "note": "MICHELIN Selected 2026. Google reviewers often mention: Octopus, Espresso martini, Surprise menu",
-    "warn": null,
-    "tip": null,
-    "michelin": "MICHELIN Selected 2026"
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 353,
-    "checked": "2026-12",
-    "topics": [
-     "cocktails (78)",
-     "chef’s choice menu (8)",
-     "octopus (8)",
-     "espresso martini (4)",
-     "cauliflower (5)",
-     "wine pairing (6)",
-     "surprise menu (6)",
-     "Arancini (5)",
-     "creative dishes (11)",
-     "Steak Tartare (8)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=PULS%20-%20Restaurant%20%26%20Bar%20B%C3%BCrgerstra%C3%9Fe%202%2C%2050667%20K%C3%B6ln"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20PULS%20-%20Restaurant%20%26%20Bar"
-   }
-  },
-  {
    "id": "m-otto-fr-dich",
    "name": "OTTO Für Dich Köln",
    "nameZh": "",
@@ -1946,18 +1835,18 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
+     "name": "黎巴嫩薄饼 Manakish",
+     "nameEn": "Manakish",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "note": "谷歌评论常提到：黎巴嫩薄饼 Manakish",
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Syrian",
-    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "note": "Google reviewers often mention: Manakish",
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2169,6 +2058,59 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%2011%20Burgers%20%26%20Bar"
+   }
+  },
+  {
+   "id": "pizz-neapolitanisches-rezept",
+   "name": "PiZz Neapolitanisches Rezept",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "Friesenwall 54, 50672 Köln",
+   "lat": 50.9385684,
+   "lng": 6.9409142,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：那不勒斯披萨",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": "Google reviewers often mention: Neapolitan pizza",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 619,
+    "checked": "2026-12",
+    "topics": [
+     "Neapolitan pizza (29)",
+     "quality of toppings (6)",
+     "outdoor area (10)",
+     "airy crust (3)",
+     "espresso on the house (3)",
+     "buffalo mozzarella (3)",
+     "Italian soda (2)",
+     "Italian beer (4)",
+     "Montanara (2)",
+     "pork pizza (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=PiZz%20Neapolitanisches%20Rezept%20Friesenwall%2054%2C%2050672%20K%C3%B6ln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20PiZz%20Neapolitanisches%20Rezept"
    }
   },
   {
@@ -2449,6 +2391,142 @@
    }
   },
   {
+   "id": "m-henne-weinbar",
+   "name": "HENNE. Weinbar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "国际料理",
+   "address": "Pfeilstraße 31-35, 50672 Köln",
+   "lat": 50.9376055,
+   "lng": 6.9414396,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wines",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "惊喜套餐",
+     "nameEn": "Surprise menu",
+     "must": false
+    }
+   ],
+   "note": "米其林必比登，谷歌评论常提到：葡萄酒、Tapas、惊喜套餐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林必比登 2026",
+   "en": {
+    "cuisine": "International",
+    "note": "MICHELIN Bib Gourmand 2026. Google reviewers often mention: Wines, Tapas, Surprise menu",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Bib Gourmand 2026"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1234,
+    "checked": "2026-12",
+    "topics": [
+     "wines (248)",
+     "wine bar (41)",
+     "outdoor area (5)",
+     "tapas (44)",
+     "sommelier (17)",
+     "courtyard (11)",
+     "surprise menu (11)",
+     "tapas concept (5)",
+     "wine pairing (8)",
+     "meagre (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=HENNE.%20Weinbar%20Pfeilstra%C3%9Fe%2031-35%2C%2050672%20K%C3%B6ln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20HENNE.%20Weinbar"
+   }
+  },
+  {
+   "id": "m-puls",
+   "name": "PULS - Restaurant & Bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "现代料理",
+   "address": "Bürgerstraße 2, 50667 Köln",
+   "lat": 50.9385694,
+   "lng": 6.959323,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    },
+    {
+     "name": "浓缩咖啡马天尼",
+     "nameEn": "Espresso martini",
+     "must": false
+    },
+    {
+     "name": "惊喜套餐",
+     "nameEn": "Surprise menu",
+     "must": false
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Steak Tartare",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐，谷歌评论常提到：鸡尾酒、章鱼、浓缩咖啡马天尼",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026. Google reviewers often mention: Cocktails, Octopus, Espresso martini",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 353,
+    "checked": "2026-12",
+    "topics": [
+     "cocktails (78)",
+     "chef’s choice menu (8)",
+     "octopus (8)",
+     "espresso martini (4)",
+     "cauliflower (5)",
+     "wine pairing (6)",
+     "surprise menu (6)",
+     "Arancini (5)",
+     "creative dishes (11)",
+     "Steak Tartare (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=PULS%20-%20Restaurant%20%26%20Bar%20B%C3%BCrgerstra%C3%9Fe%202%2C%2050667%20K%C3%B6ln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20PULS%20-%20Restaurant%20%26%20Bar"
+   }
+  },
+  {
    "id": "woods",
    "name": "Woods",
    "nameZh": "",
@@ -2567,64 +2645,6 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Grace%20%26%20Grape"
-   }
-  },
-  {
-   "id": "craftbeer-corner",
-   "name": "Craftbeer Corner",
-   "nameZh": "",
-   "category": "bar",
-   "cuisine": "自酿啤酒屋",
-   "address": "Martinstraße 32, 50667 Köln",
-   "lat": 50.9372589,
-   "lng": 6.9588672,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "生啤",
-     "nameEn": "Beers on tap",
-     "must": true
-    },
-    {
-     "name": "Kölsch 啤酒",
-     "nameEn": "Kölsch",
-     "must": true
-    }
-   ],
-   "note": "谷歌评论常提到：生啤、Kölsch 啤酒",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Brewpub",
-    "note": "Google reviewers often mention: Beers on tap, Kölsch",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 1845,
-    "checked": "2026-12",
-    "topics": [
-     "german craft beer (8)",
-     "board games (15)",
-     "balcony (12)",
-     "rooftop terrace (5)",
-     "rotating beers (8)",
-     "beers on tap (13)",
-     "IPA selection (3)",
-     "tap takeover (9)",
-     "can and bottle selection (5)",
-     "Kölsch (48)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Craftbeer%20Corner%20Martinstra%C3%9Fe%2032%2C%2050667%20K%C3%B6ln"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Craftbeer%20Corner"
    }
   }
  ]
