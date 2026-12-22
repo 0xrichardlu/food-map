@@ -116,6 +116,75 @@
    }
   },
   {
+   "id": "x-aachener-brauhaus",
+   "name": "Aachener Brauhaus",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Kapuzinergraben 4, 52062 Aachen",
+   "lat": 50.7732968,
+   "lng": 6.0864998,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "Kölsch 啤酒",
+     "nameEn": "Kölsch",
+     "must": true
+    },
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": false
+    },
+    {
+     "name": "匈牙利牛肉汤",
+     "nameEn": "Goulash Soup",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：烤猪肘、Kölsch 啤酒、青口贝",
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": "Google reviewers often mention: Pork knuckle, Kölsch, Mussels",
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 3285,
+    "checked": "2026-12",
+    "topics": [
+     "pork knuckle (127)",
+     "cash only (17)",
+     "Kölsch (11)",
+     "Pork knuckles (8)",
+     "mussels (9)",
+     "cozy brewery (8)",
+     "Aachener Sauerbraten (5)",
+     "Aachen beer (4)",
+     "Goulash Soup (5)",
+     "Roast pork with crackling (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Aachener%20Brauhaus%20Kapuzinergraben%204%2C%2052062%20Aachen"
+   },
+   "xhs": {
+    "summary": "小红书热门笔记推荐",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Aachener%20Brauhaus"
+   }
+  },
+  {
    "id": "brau-stberl",
    "name": "Brau-Stüberl",
    "nameZh": "",
@@ -428,6 +497,232 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Am%20Knipp"
+   }
+  },
+  {
+   "id": "x-chick",
+   "name": "Chic Town",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "中餐",
+   "address": "Templergraben 25, 52062 Aachen",
+   "lat": 50.7763647,
+   "lng": 6.0761901,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "辣子鸡",
+     "nameEn": "Spicy chicken",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：辣子鸡",
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chinese",
+    "note": "Google reviewers often mention: Spicy chicken",
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 436,
+    "checked": "2026-12",
+    "topics": [
+     "sichuan food (6)",
+     "Dry pot chicken (5)",
+     "authentic food (22)",
+     "authentic chinese food (14)",
+     "portion size (28)",
+     "Sautéed Pork Fillet (2)",
+     "cash-only (4)",
+     "Friendly owner (9)",
+     "spicy chicken (2)",
+     "spice level (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Chic%20Town%20Templergraben%2025%2C%2052062%20Aachen"
+   },
+   "xhs": {
+    "summary": "小红书热门笔记推荐",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Chic%20Town"
+   }
+  },
+  {
+   "id": "x-warteg",
+   "name": "Warteg Restaurant",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "印尼菜",
+   "address": "Alexianergraben 47, 52062 Aachen",
+   "lat": 50.7723028,
+   "lng": 6.0809234,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：鸭肉",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Indonesian",
+    "note": "Google reviewers often mention: Duck",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 404,
+    "checked": "2026-12",
+    "topics": [
+     "Grilled ribs (19)",
+     "Nasi Padang (9)",
+     "happy soda (8)",
+     "rendang (14)",
+     "Madura duck (10)",
+     "duck (24)",
+     "sosis solo (6)",
+     "Tempeh mendoan (5)",
+     "sambal matah (3)",
+     "portions (21)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Warteg%20Restaurant%20Alexianergraben%2047%2C%2052062%20Aachen"
+   },
+   "xhs": {
+    "summary": "小红书热门笔记推荐",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Warteg%20Restaurant"
+   }
+  },
+  {
+   "id": "x-oraya",
+   "name": "Oraya Thai Cuisine",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "泰国菜",
+   "address": "Hauptstraße 4, 52066 Aachen",
+   "lat": 50.7634898,
+   "lng": 6.092514,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "马沙文咖喱",
+     "nameEn": "Massaman curry",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：马沙文咖喱",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Thai",
+    "note": "Google reviewers often mention: Massaman curry",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1053,
+    "checked": "2026-12",
+    "topics": [
+     "mango sticky rice (5)",
+     "Phad Krapao (5)",
+     "asset to Burtscheid (3)",
+     "crispy tofu (3)",
+     "authentic food (60)",
+     "Pad see ew (2)",
+     "nice owner (39)",
+     "short wait times (2)",
+     "fresh ingredients (42)",
+     "massaman curry (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Oraya%20Thai%20Cuisine%20Hauptstra%C3%9Fe%204%2C%2052066%20Aachen"
+   },
+   "xhs": {
+    "summary": "小红书热门笔记推荐",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Oraya%20Thai%20Cuisine"
+   }
+  },
+  {
+   "id": "x-daydu",
+   "name": "DAY DU AACHEN",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Kleinmarschierstraße 74, 52062 Aachen",
+   "lat": 50.7723131,
+   "lng": 6.0843821,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "刺身",
+     "nameEn": "Sashimi",
+     "must": false
+    },
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：寿司、刺身、三文鱼",
+   "warn": "服务态度有差评",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": "Google reviewers often mention: Sushi, Sashimi, Salmon",
+    "warn": "Some complaints about service",
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 886,
+    "checked": "2026-12",
+    "topics": [
+     "sushi (159)",
+     "curry with duck (2)",
+     "noodles with duck (2)",
+     "sashimi (6)",
+     "unfriendly waiter (4)",
+     "vegetarian options (7)",
+     "day du curry (2)",
+     "shrimp curry (2)",
+     "salmon (7)",
+     "fine sushi (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=DAY%20DU%20AACHEN%20Kleinmarschierstra%C3%9Fe%2074%2C%2052062%20Aachen"
+   },
+   "xhs": {
+    "summary": "小红书热门笔记推荐",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20DAY%20DU%20AACHEN"
    }
   },
   {

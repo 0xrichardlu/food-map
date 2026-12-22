@@ -158,6 +158,134 @@
    }
   },
   {
+   "id": "x-the1",
+   "name": "The1 Uyghur Cuisine",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "新疆菜",
+   "address": "Massenbergstraße 19 21, 44787 Bochum",
+   "lat": 51.4802405,
+   "lng": 7.2229631,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "大盘鸡",
+     "nameEn": "Big Plate Chicken",
+     "must": false
+    },
+    {
+     "name": "汤面",
+     "nameEn": "Noodle soup",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：大盘鸡、汤面",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Uyghur cuisine",
+    "note": "Google reviewers often mention: Big Plate Chicken, Noodle soup",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 515,
+    "checked": "2026-12",
+    "topics": [
+     "wok-fried laghman (2)",
+     "chili chicken (3)",
+     "fried dumplings (2)",
+     "Xinjiang noodles (2)",
+     "fresh ingredients (11)",
+     "Xinjiang cuisine (2)",
+     "Big Plate Chicken (3)",
+     "friendly owner (3)",
+     "loving preparation (2)",
+     "noodle soup (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The1%20Uyghur%20Cuisine%20Massenbergstra%C3%9Fe%2019%2021%2C%2044787%20Bochum"
+   },
+   "xhs": {
+    "summary": "小红书热门笔记推荐",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E9%B8%BF%20The1%20Uyghur%20Cuisine"
+   }
+  },
+  {
+   "id": "x-hanoi",
+   "name": "Hanoi October",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Kortumstraße 140, 44787 Bochum",
+   "lat": 51.4847396,
+   "lng": 7.2192985,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "乌冬面",
+     "nameEn": "Udon",
+     "must": false
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：寿司、乌冬面、煎饺",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": "Google reviewers often mention: Sushi, Udon, Gyoza",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 409,
+    "checked": "2026-12",
+    "topics": [
+     "vegan duck (12)",
+     "sushi (38)",
+     "vegan chicken (4)",
+     "udon (7)",
+     "homemade lemonades (3)",
+     "fried udon noodles (2)",
+     "crisp vegetables (5)",
+     "gyoza (3)",
+     "summer rolls (6)",
+     "vegan dishes (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Hanoi%20October%20Kortumstra%C3%9Fe%20140%2C%2044787%20Bochum"
+   },
+   "xhs": {
+    "summary": "小红书热门笔记推荐",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E9%B8%BF%20Hanoi%20October"
+   }
+  },
+  {
    "id": "yasaki-sushi-und-grill",
    "name": "Yasaki Sushi und Grill",
    "nameZh": "",
@@ -1320,6 +1448,80 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E9%B8%BF%20Pablo"
+   }
+  },
+  {
+   "id": "x-wsten",
+   "name": "Café Wüsten Brot",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Südring 15, 44787 Bochum",
+   "lat": 51.4783684,
+   "lng": 7.2192938,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "巴西莓碗",
+     "nameEn": "Acai bowl",
+     "must": true
+    },
+    {
+     "name": "皇帝煎饼",
+     "nameEn": "Kaiserschmarrn",
+     "must": true
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": false
+    },
+    {
+     "name": "黎巴嫩薄饼 Manakish",
+     "nameEn": "Manakish",
+     "must": false
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：巴西莓碗、皇帝煎饼、抹茶",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": "Google reviewers often mention: Acai bowl, Kaiserschmarrn, Matcha",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 287,
+    "checked": "2026-12",
+    "topics": [
+     "acai bowl (20)",
+     "Kaiserschmarrn (13)",
+     "matcha (23)",
+     "manakish (6)",
+     "desert bread (6)",
+     "egg drop sandwich (3)",
+     "falafel (4)",
+     "San Sebastian cheesecake (2)",
+     "fresh ingredients (11)",
+     "spinach pockets (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20W%C3%BCsten%20Brot%20S%C3%BCdring%2015%2C%2044787%20Bochum"
+   },
+   "xhs": {
+    "summary": "小红书热门笔记推荐",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E9%B8%BF%20Caf%C3%A9%20W%C3%BCsten%20Brot"
    }
   },
   {

@@ -77,15 +77,17 @@ for sid, r in scan.items():
     if is_m:  # Michelin lookups were by name: require the name to match
         a, b = norm(m['name']), norm(r['name'] or '')
         if not (a[:6] in b or b[:6] in a): continue
-    elif sid in extra: pass
+    elif sid in extra:
+        if extra[sid].get('match') and norm(extra[sid]['match'])[:8] not in norm(r['name'] or ''): continue  # Google hit is a different shop
+        if extra[sid].get('match') and (r.get('count') or 0) < 50: continue  # too few reviews to trust
     elif sid not in picked: continue
     elif km((r['lat'], r['lng']), (picked[sid]['lat'], picked[sid]['lng'])) > 0.5: continue  # search hit a different shop
     if r['rating'] <= 4.0 or r.get('closed'): continue
     if re.search(r'catering|baristakurs|cloud kitchen|museum|health|sports club|hochzeitstorten|maschinen|lieferservice|delikatessen|feinkost|\\bhotel\\b', (r['name'] or '').lower()) or re.search(r'caterer|museum|gym|store|supermarket|grocery|wedding|pool hall|bowling|event venue|night club|entertainment|hotel', (r.get('kind') or '').lower()):
         if sid not in extra: continue
-    if km((r['lat'], r['lng']), (lat0, lng0)) > R + (6 if is_m else 0): continue
+    if km((r['lat'], r['lng']), (lat0, lng0)) > R + (6 if is_m or sid in extra else 0): continue
     plz = re.search(r'\b(\d{5})\b', r.get('address') or '')
-    if not is_m and sid not in extra and not (plz and any(a <= int(plz.group(1)) <= b for a, b in PLZ[city])): continue  # e.g. Herne/Mülheim shop in a neighbour's search
+    if not is_m and not (sid in extra and 'match' not in extra[sid]) and not (plz and any(a <= int(plz.group(1)) <= b for a, b in PLZ[city])): continue  # e.g. Herne/Mülheim shop in a neighbour's search
     level = m['level'] if m else None
     cat = category(r.get('kind'), level, r['name'] or '', picked[sid]['cat'] if sid in picked and not is_m else extra.get(sid, {}).get('cat', 'world'), r.get('topics', []))
     topics = [parse_topic(t) for t in r.get('topics', [])]
@@ -116,8 +118,12 @@ for sid, r in scan.items():
     noteEn = (f"{LEVEL_EN[level]}. " if level else '') + (f"Google reviewers often mention: {topEn}" if food else f"Google {r['rating']} ({r['count']:,} reviews)")
     addr = (r.get('address') or '').replace(', Germany', '').replace(', Deutschland', '')
     nm = re.split(r' \| | • ', r['name'])[0].strip()
+    zh = ''
+    mz = re.search(r'[（(]?([\u4e00-\u9fff][\u4e00-\u9fff\w]*)[）)]?', nm)
+    if mz:  # Google name carries a Chinese name: move it to nameZh
+        zh = re.sub(r'(杜塞|科隆|波恩|埃森)?店$', '', mz.group(1)); zh = '' if zh in ('食堂', '餐厅', '中餐') else zh; nm = (nm[:mz.start()] + nm[mz.end():]).strip(' -–（()）')
     shops.append({
-        'id': sid, 'name': nm, 'nameZh': '', 'category': cat, 'cuisine': kind_zh or '餐厅', 'address': addr,
+        'id': sid, 'name': nm, 'nameZh': zh, 'category': cat, 'cuisine': kind_zh or '餐厅', 'address': addr,
         'lat': r['lat'], 'lng': r['lng'], 'price': price(r.get('price'), m and m['meta']), 'dishes': dishes,
         'note': note, 'warn': '；'.join(warns) or None, 'tip': None, 'michelin': level,
         'en': {'cuisine': re.sub(r'\s+restaurant$', '', kind_en or '', flags=re.I) or 'Restaurant', 'note': noteEn, 'warn': '; '.join(warnsEn) or None, 'tip': None, 'michelin': LEVEL_EN.get(level)},
@@ -154,9 +160,16 @@ for x in must:  # hand-written notes for user-requested shops
     e = extra[x['id']]
     if e.get('note'): x['note'] = e['note']; x['en']['note'] = e.get('noteEn', x['en']['note'])
     if e.get('warn'): x['warn'] = e['warn']; x['en']['warn'] = e.get('warnEn')
+    if e.get('xhs'): x['xhs']['summary'] = e['xhs']; x['xhs']['checked'] = '2026-12'; x['en']['xhsSummary'] = 'Recommended in popular Xiaohongshu notes'
 final.sort(key=lambda s: ['fine', 'german', 'chinese', 'japanese', 'world', 'cafe', 'bar'].index(s['category']))
 data = {'id': city, 'name': CITY_NAMES[city][0], 'nameEn': CITY_NAMES[city][1], 'updated': '2026-12-22', 'minRating': 4.0,
         'sources': ['Google Maps', 'MICHELIN Guide 2026'], 'shops': final}
+if city == 'duesseldorf':
+    cur = json.load(open(f'{ROOT}/src/data/cities/duesseldorf.json'))
+    base = [x for x in cur['shops'] if not x['id'].startswith('x-')]
+    have = {norm(x['name'])[:10] for x in base}
+    cur['shops'] = base + [x for x in final if norm(x['name'])[:10] not in have]
+    data = cur; final = cur['shops']
 json.dump(data, open(f'{ROOT}/src/data/cities/{city}.json', 'w'), ensure_ascii=False, indent=1)
 from collections import Counter
 print(city, len(final), dict(Counter(s['category'] for s in final)))

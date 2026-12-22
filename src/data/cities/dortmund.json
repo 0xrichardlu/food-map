@@ -73,6 +73,65 @@
    }
   },
   {
+   "id": "x-alten-markt",
+   "name": "Zum Alten Markt",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Markt 3, 44137 Dortmund",
+   "lat": 51.5140166,
+   "lng": 7.4664226,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "生猪肉面包 Mett",
+     "nameEn": "Minced pork roll",
+     "must": true
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：生猪肉面包 Mett、烤猪肘",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": "Google reviewers often mention: Minced pork roll, Pork knuckle",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 7008,
+    "checked": "2026-12",
+    "topics": [
+     "minced pork roll (42)",
+     "Christmas market (30)",
+     "outdoor area (61)",
+     "Westphalian cuisine (56)",
+     "savory cake (30)",
+     "pork knuckle (60)",
+     "mulled wine (20)",
+     "salzkuchen with minced pork (12)",
+     "Pilsner (12)",
+     "Dortmunder beer (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Zum%20Alten%20Markt%20Markt%203%2C%2044137%20Dortmund"
+   },
+   "xhs": {
+    "summary": "小红书热门笔记推荐",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Zum%20Alten%20Markt"
+   }
+  },
+  {
    "id": "overkamp",
    "name": "Overkamp",
    "nameZh": "",
@@ -349,6 +408,139 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Mit%20Schmackes"
+   }
+  },
+  {
+   "id": "x-qiuhe",
+   "name": "Qiuhe Chinese Cuisine",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "中餐",
+   "address": "Kaiserstraße 95, 44135 Innenstadt-Ost",
+   "lat": 51.5130606,
+   "lng": 7.4847254,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "五花肉",
+     "nameEn": "Pork belly",
+     "must": false
+    },
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：五花肉、饺子 / 丸子",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chinese",
+    "note": "Google reviewers often mention: Pork belly, Dumplings",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 139,
+    "checked": "2026-12",
+    "topics": [
+     "authentic chinese food (18)",
+     "pork belly (2)",
+     "friendly staff (28)",
+     "Fish with pickled mustard greens (2)",
+     "dumplings (5)",
+     "authentic cuisine (10)",
+     "fresh ingredients (7)",
+     "kind staff (5)",
+     "portions (5)",
+     "Cooked with care (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Qiuhe%20Chinese%20Cuisine%20Kaiserstra%C3%9Fe%2095%2C%2044135%20Innenstadt-Ost"
+   },
+   "xhs": {
+    "summary": "小红书热门笔记推荐",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Qiuhe%20Chinese%20Cuisine"
+   }
+  },
+  {
+   "id": "x-nomorerice",
+   "name": "NoMoreRice",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "中餐",
+   "address": "Märkische Str. 62, 44141 Innenstadt-Ost",
+   "lat": 51.5061894,
+   "lng": 7.4736814,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "北京烤鸭",
+     "nameEn": "Peking duck",
+     "must": false
+    },
+    {
+     "name": "五花肉",
+     "nameEn": "Pork belly",
+     "must": false
+    },
+    {
+     "name": "手拉面",
+     "nameEn": "Hand-pulled noodles",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：饺子 / 丸子、Tapas、北京烤鸭",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chinese",
+    "note": "Google reviewers often mention: Dumplings, Tapas, Peking duck",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 828,
+    "checked": "2026-12",
+    "topics": [
+     "dumplings (76)",
+     "tapas (53)",
+     "Peking duck (9)",
+     "Chinese tapas (8)",
+     "umbrellas on the ceiling (6)",
+     "pork belly (4)",
+     "fresh ingredients (16)",
+     "vegan options (7)",
+     "hand-pulled noodles (2)",
+     "duck strips (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=NoMoreRice%20M%C3%A4rkische%20Str.%2062%2C%2044141%20Innenstadt-Ost"
+   },
+   "xhs": {
+    "summary": "小红书热门笔记推荐",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20NoMoreRice"
    }
   },
   {
@@ -1042,6 +1234,60 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Sonamu"
+   }
+  },
+  {
+   "id": "x-khareba",
+   "name": "Georgisches Restaurant Khareba",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "格鲁吉亚菜",
+   "address": "Hohe Str. 16, 44139 Dortmund",
+   "lat": 51.5084289,
+   "lng": 7.4614545,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.9 分（2,160 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Georgian",
+    "note": "Google 4.9 (2,160 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 2160,
+    "checked": "2026-12",
+    "topics": [
+     "attentive staff (63)",
+     "friendly waitress (28)",
+     "live music (79)",
+     "Georgian beer (9)",
+     "lüle kebab (4)",
+     "Chakapuli (5)",
+     "honey cake (6)",
+     "Khareba (3)",
+     "Waitress Olga (24)",
+     "Giorgi (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Georgisches%20Restaurant%20Khareba%20Hohe%20Str.%2016%2C%2044139%20Dortmund"
+   },
+   "xhs": {
+    "summary": "小红书热门笔记推荐",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E7%89%B9%E8%92%99%E5%BE%B7%20Georgisches%20Restaurant%20Khareba"
    }
   },
   {
