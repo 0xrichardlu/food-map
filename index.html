@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+<title>美食地图 · Food Map</title>
+<meta name="description" content="按城市整理的美食地图：必点菜、谷歌评分、小红书口碑。" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍜</text></svg>" />
+</head>
+<body>
+<div id="map" aria-label="美食地图"></div>
+
+<header class="topbar">
+  <div class="brand"><span class="logo">🍜</span><div><b>美食地图</b><select id="city" aria-label="选择城市"></select></div></div>
+  <div class="chips" id="chips"></div>
+</header>
+
+<button class="list-toggle" id="listToggle" aria-expanded="false">☰ 列表 <span id="count"></span></button>
+
+<aside class="panel" id="panel">
+  <div class="grab" id="grab"></div>
+  <div class="panel-head">
+    <input id="q" type="search" placeholder="搜店名、菜名…" />
+    <label class="must-only"><input type="checkbox" id="mustOnly" /> 评分 4.6+</label>
+  </div>
+  <ul id="list"></ul>
+  <footer class="credits" id="credits"></footer>
+</aside>
+
+<article class="card" id="card" hidden></article>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

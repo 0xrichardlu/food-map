@@ -1,0 +1,931 @@
+{
+ "id": "duesseldorf",
+ "name": "杜塞尔多夫",
+ "nameEn": "Düsseldorf",
+ "center": [
+  51.2255,
+  6.785
+ ],
+ "zoom": 14,
+ "updated": "2026-12-22",
+ "sources": [
+  "Google Maps",
+  "Visit Düsseldorf",
+  "Falstaff",
+  "Rausgegangen",
+  "Wanderlog",
+  "Foursquare",
+  "小红书"
+ ],
+ "shops": [
+  {
+   "id": "takumi",
+   "name": "Takumi",
+   "nameZh": "匠",
+   "category": "japanese",
+   "cuisine": "日式拉面",
+   "address": "Immermannstraße 28",
+   "lat": 51.2236177,
+   "lng": 6.788777,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "炸鸡担担面 Karaage Tan Tan Men",
+     "must": true
+    },
+    {
+     "name": "豪华酱油拉面 Shoyu",
+     "must": true
+    },
+    {
+     "name": "豚骨拉面",
+     "must": false
+    },
+    {
+     "name": "唐扬炸鸡",
+     "must": false
+    }
+   ],
+   "note": "小东京排队最长的拉面店，2007 年开业的本店",
+   "warn": "不订位，饭点排队 15–25 分钟；中国胃普遍觉得偏咸",
+   "google": {
+    "rating": 4.5,
+    "count": 9005,
+    "url": "https://www.google.com/maps/search/?api=1&query=Takumi%20Immermannstra%C3%9Fe%2028%20D%C3%BCsseldorf",
+    "checked": "2026-12"
+   },
+   "tip": "想吃鸡汤/蔬菜汤底的去分店 Takumi 3rd Chicken & Veggie（Klosterstraße 72，谷歌 4.7）",
+   "xhs": {
+    "summary": "口碑两极：不少人吐槽面偏咸、上菜快像预制、排队太久；也有人力荐酱油拉面和炸鸡担担面，配菜和炸鸡稳定。",
+    "mentions": [
+     "炸鸡担担面",
+     "酱油拉面",
+     "偏咸"
+    ],
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E5%8C%A0",
+    "checked": "2026-12"
+   }
+  },
+  {
+   "id": "naniwa",
+   "name": "Naniwa Noodles & Soups",
+   "nameZh": "浪花",
+   "category": "japanese",
+   "cuisine": "日式面馆",
+   "address": "Oststraße 55",
+   "lat": 51.2249515,
+   "lng": 6.7881079,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "泡菜拉面（加溏心蛋）",
+     "must": true
+    },
+    {
+     "name": "麻婆豆腐面",
+     "must": true
+    },
+    {
+     "name": "煎饺 · 炸鸡 · 菠菜",
+     "must": false
+    },
+    {
+     "name": "大阪烧",
+     "must": false
+    }
+   ],
+   "note": "1986 年开业的老字号，本地日本人也常去",
+   "google": {
+    "rating": 4.5,
+    "count": 5309,
+    "url": "https://www.google.com/maps/search/?api=1&query=Naniwa%20Noodles%20%26%20Soups%20Oststra%C3%9Fe%2055%20D%C3%BCsseldorf",
+    "checked": "2026-12"
+   },
+   "warn": null,
+   "tip": "隔壁同名的 Naniwa 寿司店是另一家，评价一般",
+   "xhs": {
+    "summary": "日本街开了几十年的老铺，面都不踩雷，量大实惠；11:30 开门前就有人排队，翻台快。",
+    "mentions": [
+     "泡菜拉面",
+     "麻婆豆腐面",
+     "煎饺"
+    ],
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E6%B5%AA%E8%8A%B1",
+    "checked": "2026-12"
+   }
+  },
+  {
+   "id": "takeichi",
+   "name": "Tokyo Ramen Takeichi",
+   "nameZh": "竹市",
+   "category": "japanese",
+   "cuisine": "日式拉面",
+   "address": "Immermannstraße 18",
+   "lat": 51.22434,
+   "lng": 6.7872424,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "浓厚鸡白汤拉面",
+     "must": true
+    },
+    {
+     "name": "鸡肉拌面 Mazesoba",
+     "must": false
+    },
+    {
+     "name": "鸡肉饺子",
+     "must": false
+    }
+   ],
+   "note": "东京风浓厚鸡白汤，喜欢浓汤的首选",
+   "google": {
+    "rating": 4.5,
+    "count": 3495,
+    "url": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Ramen%20Takeichi%20Immermannstra%C3%9Fe%2018%20D%C3%BCsseldorf",
+    "checked": "2026-12"
+   },
+   "warn": null,
+   "tip": "Bismarckstraße 67 还有一家分店",
+   "xhs": {
+    "summary": "德国少见的鸡白汤，汤浓不咸，被评为德国拉面第一梯队；面条被吐槽偏普通。",
+    "mentions": [
+     "鸡白汤",
+     "特上拉面",
+     "拌面"
+    ],
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E7%AB%B9%E5%B8%82",
+    "checked": "2026-12"
+   }
+  },
+  {
+   "id": "sobaan",
+   "name": "Soba-An",
+   "nameZh": "蕎麦庵",
+   "category": "japanese",
+   "cuisine": "手打荞麦面",
+   "address": "Klosterstraße 68",
+   "lat": 51.2249778,
+   "lng": 6.7878511,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "热汤荞麦面配天妇罗",
+     "must": true
+    },
+    {
+     "name": "荞麦豆腐",
+     "must": true
+    },
+    {
+     "name": "油豆腐荞麦面",
+     "must": false
+    },
+    {
+     "name": "黑糖布丁",
+     "must": false
+    }
+   ],
+   "note": "德国少见的手打荞麦面专门店，想吃清爽的来这",
+   "google": {
+    "rating": 4.5,
+    "count": 970,
+    "url": "https://www.google.com/maps/search/?api=1&query=Soba-An%20Klosterstra%C3%9Fe%2068%20D%C3%BCsseldorf",
+    "checked": "2026-12"
+   },
+   "warn": null,
+   "tip": null,
+   "xhs": {
+    "summary": "关东风荞麦专门店，冬天一碗热汤荞麦很舒服；天妇罗面衣略厚，只点一碗面可能吃不饱。",
+    "mentions": [
+     "荞麦豆腐",
+     "油豆腐荞麦",
+     "黑糖布丁"
+    ],
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E8%95%8E%E9%BA%A6%E5%BA%B5",
+    "checked": "2026-12"
+   }
+  },
+  {
+   "id": "bingo",
+   "name": "Bing Go",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日式甜品",
+   "address": "Immermannstraße 27",
+   "lat": 51.2236139,
+   "lng": 6.7875905,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "Taiyaki Cup（鲷鱼烧 + 冰淇淋 + 红豆）",
+     "must": true
+    },
+    {
+     "name": "抹茶红豆鲷鱼烧",
+     "must": true
+    },
+    {
+     "name": "各种茶味软冰淇淋",
+     "must": false
+    }
+   ],
+   "note": "逛日本街随手买，鲷鱼烧可以夹冰淇淋",
+   "google": {
+    "rating": 4.4,
+    "count": 1046,
+    "url": "https://www.google.com/maps/search/?api=1&query=Bing%20Go%20Immermannstra%C3%9Fe%2027%20D%C3%BCsseldorf",
+    "checked": "2026-12"
+   },
+   "warn": null,
+   "tip": null,
+   "xhs": {
+    "summary": "现做鲷鱼烧，排队约 20 分钟；抹茶馅浓、红豆绵密，冰淇淋奶味重、抹茶味偏淡。",
+    "mentions": [
+     "Taiyaki Cup",
+     "抹茶红豆"
+    ],
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Bing%20Go",
+    "checked": "2026-12"
+   }
+  },
+  {
+   "id": "wakaba",
+   "name": "Wakaba Japan Shop & Cafe",
+   "nameZh": "若叶",
+   "category": "japanese",
+   "cuisine": "抹茶咖啡",
+   "address": "Marienstraße 26",
+   "lat": 51.2239515,
+   "lng": 6.785789,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "抹茶栗子蛋糕",
+     "must": true
+    },
+    {
+     "name": "抹茶拿铁 / 季节限定饮品",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "must": false
+    }
+   ],
+   "note": "日本人圈子里人气很高的抹茶店，也卖日式杂货",
+   "google": {
+    "rating": 4.4,
+    "count": 645,
+    "url": "https://www.google.com/maps/search/?api=1&query=Wakaba%20Japan%20Shop%20And%20Cafe%20Marienstra%C3%9Fe%2026%20D%C3%BCsseldorf",
+    "checked": "2026-12"
+   },
+   "warn": "团子被吐槽偏硬；人多，不适合久坐",
+   "tip": "Hansaallee 113 有一家更安静的 Matcha Café Wakaba",
+   "xhs": {
+    "summary": "抹茶控高赞：抹茶来自京都和鹿儿岛，栗子蛋糕和圣诞限定饮品被夸；也有人觉得抹茶味淡。",
+    "mentions": [
+     "栗子蛋糕",
+     "圣诞限定",
+     "团子避雷"
+    ],
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E8%8B%A5%E5%8F%B6",
+    "checked": "2026-12"
+   }
+  },
+  {
+   "id": "seoul",
+   "name": "Restaurant Seoul",
+   "nameZh": "首尔",
+   "category": "japanese",
+   "cuisine": "韩餐",
+   "address": "Klosterstraße 45",
+   "lat": 51.2249869,
+   "lng": 6.7871114,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "石锅拌饭 Bibimbap",
+     "must": true
+    },
+    {
+     "name": "韩式炸鸡",
+     "must": true
+    }
+   ],
+   "note": "1987 年开业的老牌韩餐，经典菜稳定",
+   "google": {
+    "rating": 4.4,
+    "count": 1474,
+    "url": "https://www.google.com/maps/search/?api=1&query=Seoul%20Restaurant%20Klosterstra%C3%9Fe%20D%C3%BCsseldorf",
+    "checked": "2026-12"
+   },
+   "warn": null,
+   "tip": "小红书上韩餐更推荐 Bismarckstraße「小首尔」的 Gogi（烤肉、猪蹄）和 YoGi",
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E9%A6%96%E5%B0%94",
+    "checked": null
+   }
+  },
+  {
+   "id": "hanoipho",
+   "name": "Ha Noi Pho",
+   "nameZh": "河内河粉",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Graf-Adolf-Straße",
+   "lat": 51.2189893,
+   "lng": 6.7844622,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "春卷",
+     "must": true
+    },
+    {
+     "name": "拌米粉 Bun",
+     "must": true
+    },
+    {
+     "name": "牛肉河粉 Pho Bo",
+     "must": false
+    },
+    {
+     "name": "红咖喱",
+     "must": false
+    }
+   ],
+   "note": "常被评为杜塞最好的河粉之一",
+   "google": {
+    "rating": 4.4,
+    "count": 879,
+    "url": "https://www.google.com/maps/search/?api=1&query=Ha%20Noi%20Pho%20Graf-Adolf-Stra%C3%9Fe%20D%C3%BCsseldorf",
+    "checked": "2026-12"
+   },
+   "warn": "小红书反馈只收现金，偶有服务态度差的差评",
+   "tip": null,
+   "xhs": {
+    "summary": "春卷和拌米粉的酱汁被夸，平价份量足；河粉汤底偏淡。",
+    "mentions": [
+     "春卷",
+     "拌米粉",
+     "汤底偏淡"
+    ],
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E6%B2%B3%E5%86%85%E6%B2%B3%E7%B2%89",
+    "checked": "2026-12"
+   }
+  },
+  {
+   "id": "xiaolongkan",
+   "name": "Xiao Long Kan",
+   "nameZh": "小龙坎",
+   "category": "chinese",
+   "cuisine": "川式火锅",
+   "address": "Friedrich-Ebert-Straße 31",
+   "lat": 51.2214687,
+   "lng": 6.7893511,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "麻辣牛油锅底",
+     "must": true
+    },
+    {
+     "name": "鸳鸯 / 三格锅（第一次去推荐）",
+     "must": true
+    },
+    {
+     "name": "火锅配点心",
+     "must": false
+    }
+   ],
+   "note": "杜塞最热门的火锅店，谷歌 4.8 分",
+   "warn": "周末建议订位；人均 50–100 欧",
+   "google": {
+    "rating": 4.8,
+    "count": 4540,
+    "url": "https://www.google.com/maps/search/?api=1&query=Xiao%20Long%20Kan%20Friedrich-Ebert-Stra%C3%9Fe%2031%20D%C3%BCsseldorf",
+    "checked": "2026-12"
+   },
+   "tip": null,
+   "xhs": {
+    "summary": "公认杜塞最正宗的川渝火锅，味道和国内差不多，就是贵；有人嫌锅底偏咸，可以加汤。",
+    "mentions": [
+     "麻辣锅底",
+     "双色腐竹",
+     "贵"
+    ],
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E5%B0%8F%E9%BE%99%E5%9D%8E",
+    "checked": "2026-12"
+   }
+  },
+  {
+   "id": "dongwu",
+   "name": "DongWu Chinese Kitchen",
+   "nameZh": "东吴廖李",
+   "category": "chinese",
+   "cuisine": "重庆风味",
+   "address": "Kaiserstraße",
+   "lat": 51.2333108,
+   "lng": 6.7788968,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "豌杂面",
+     "must": true
+    },
+    {
+     "name": "蒜泥白肉",
+     "must": true
+    },
+    {
+     "name": "老麻 / 红油抄手",
+     "must": true
+    },
+    {
+     "name": "回锅肉",
+     "must": false
+    },
+    {
+     "name": "咸豆花",
+     "must": false
+    }
+   ],
+   "note": "华人口碑很好的重庆小面馆，适合一人食；Oststraße 也有分店",
+   "google": {
+    "rating": 4.6,
+    "count": 674,
+    "url": "https://www.google.com/maps/search/?api=1&query=DongWu%20Chinese%20Kitchen%20Kaiserstra%C3%9Fe%20D%C3%BCsseldorf",
+    "checked": "2026-12"
+   },
+   "warn": null,
+   "tip": null,
+   "xhs": {
+    "summary": "小红书常被称作杜塞中餐天花板：豌杂面、蒜泥白肉、抄手必点；近期有人反馈涨价、豌杂偶有失手。",
+    "mentions": [
+     "豌杂面",
+     "蒜泥白肉",
+     "老麻抄手"
+    ],
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E4%B8%9C%E5%90%B4%E5%BB%96%E6%9D%8E",
+    "checked": "2026-12"
+   }
+  },
+  {
+   "id": "chinahaus",
+   "name": "China Haus",
+   "nameZh": "中国之家",
+   "category": "chinese",
+   "cuisine": "中餐",
+   "address": "Kölner Landstraße 115, Wersten",
+   "lat": 51.1918739,
+   "lng": 6.8149968,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "小笼包",
+     "must": true
+    },
+    {
+     "name": "烤鸭",
+     "must": true
+    },
+    {
+     "name": "麻辣牛肉",
+     "must": false
+    }
+   ],
+   "note": "离市中心稍远，但正宗菜单口碑好",
+   "warn": "有两套菜单，一定要点「正宗中餐菜单」",
+   "google": {
+    "rating": 4.2,
+    "count": 423,
+    "url": "https://www.google.com/maps/search/?api=1&query=China%20Restaurant%20China%20Haus%20K%C3%B6lner%20Landstra%C3%9Fe%20115%20D%C3%BCsseldorf",
+    "checked": "2026-12"
+   },
+   "tip": null,
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E4%B8%AD%E5%9B%BD%E4%B9%8B%E5%AE%B6",
+    "checked": null
+   }
+  },
+  {
+   "id": "tao",
+   "name": "Tao China Bistro Dim Sum",
+   "nameZh": "稻香",
+   "category": "chinese",
+   "cuisine": "粤式点心",
+   "address": "Collenbachstraße 73, Derendorf",
+   "lat": 51.245502,
+   "lng": 6.7835417,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "虾饺",
+     "must": true
+    },
+    {
+     "name": "肠粉（炸两 / 鲜虾）",
+     "must": true
+    },
+    {
+     "name": "烧鸭叉烧双拼",
+     "must": false
+    },
+    {
+     "name": "叉烧包 · 马拉糕",
+     "must": false
+    }
+   ],
+   "note": "多个榜单反复提到的杜塞点心首选",
+   "google": {
+    "rating": 4.4,
+    "count": 692,
+    "url": "https://www.google.com/maps/search/?api=1&query=Tao%20China%20Bistro%20Dim%20Sum%20Collenbachstra%C3%9Fe%2073%20D%C3%BCsseldorf",
+    "checked": "2026-12"
+   },
+   "warn": null,
+   "tip": null,
+   "xhs": {
+    "summary": "香港师傅每天早上现做虾饺皮和肠粉，老顾客多年回头，适合家庭聚餐。",
+    "mentions": [
+     "虾饺",
+     "肠粉",
+     "叉烧"
+    ],
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E7%A8%BB%E9%A6%99",
+    "checked": "2026-12"
+   }
+  },
+  {
+   "id": "hashi",
+   "name": "Hashi, petite chinoiserie",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "新派点心",
+   "address": "Ackerstraße, Flingern",
+   "lat": 51.2310253,
+   "lng": 6.8099414,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "手工饺子 / 点心拼盘",
+     "must": false
+    }
+   ],
+   "note": "偏 fine dining 风格，适合约会；可订位",
+   "google": {
+    "rating": 4.7,
+    "count": 144,
+    "url": "https://www.google.com/maps/search/?api=1&query=Hashi%20petite%20chinoiserie%20Ackerstra%C3%9Fe%20D%C3%BCsseldorf",
+    "checked": "2026-12"
+   },
+   "warn": "想吃正宗中餐不推荐",
+   "tip": null,
+   "xhs": {
+    "summary": "中法融合的小馆，德国食客评价高，但华人笔记偏低：价格偏贵、味道偏西式。",
+    "mentions": [
+     "中法融合",
+     "偏贵"
+    ],
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Hashi%2C%20petite%20chinoiserie",
+    "checked": "2026-12"
+   }
+  },
+  {
+   "id": "littlelamb",
+   "name": "Little Lamb",
+   "nameZh": "小尾羊",
+   "category": "chinese",
+   "cuisine": "火锅",
+   "address": "Kölner Straße 14",
+   "lat": 51.2278316,
+   "lng": 6.7927894,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "羊肉 / 牛肉火锅",
+     "must": true
+    },
+    {
+     "name": "烤羊腿 · 烤串",
+     "must": true
+    },
+    {
+     "name": "羊蝎子锅",
+     "must": false
+    },
+    {
+     "name": "番茄锅（不吃辣选它）",
+     "must": false
+    }
+   ],
+   "note": "涮羊肉爱好者的选择，也有烧烤",
+   "google": {
+    "rating": 4.6,
+    "count": 1371,
+    "url": "https://www.google.com/maps/search/?api=1&query=Little%20Lamb%20HotPot%20D%C3%BCsseldorf",
+    "checked": "2026-12"
+   },
+   "warn": null,
+   "tip": null,
+   "xhs": {
+    "summary": "小红书上多是店家自己发的宣传；食客提到烧烤和烤羊腿好吃；集点卡满 3 次送一份肉。",
+    "mentions": [
+     "烤羊腿",
+     "羊蝎子锅",
+     "集点卡"
+    ],
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E5%B0%8F%E5%B0%BE%E7%BE%8A",
+    "checked": "2026-12"
+   }
+  },
+  {
+   "id": "vier",
+   "name": "Rösterei VIER",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "精品咖啡",
+   "address": "Wallstraße 10",
+   "lat": 51.2244977,
+   "lng": 6.7735698,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "液氮冰拿铁 Nitro Latte",
+     "must": true
+    },
+    {
+     "name": "手冲（可自选豆子）",
+     "must": true
+    },
+    {
+     "name": "杏仁巧克力可颂",
+     "must": false
+    },
+    {
+     "name": "香蕉蛋糕",
+     "must": false
+    }
+   ],
+   "note": "被誉为城里最好的咖啡馆之一，店小很温馨",
+   "google": {
+    "rating": 4.7,
+    "count": 1330,
+    "url": "https://www.google.com/maps/search/?api=1&query=R%C3%B6sterei%20VIER%20Wallstra%C3%9Fe%2010%20D%C3%BCsseldorf",
+    "checked": "2026-12"
+   },
+   "warn": null,
+   "tip": "日本街 Me And All Hotel 里的 Brew Bar 也是 VIER，冷萃很受好评",
+   "xhs": {
+    "summary": "老城人气咖啡店，开门就排队；液氮咖啡和现烤可颂被推荐，所有咖啡都能做低因。",
+    "mentions": [
+     "液氮拿铁",
+     "可颂",
+     "低因"
+    ],
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20R%C3%B6sterei%20VIER",
+    "checked": "2026-12"
+   }
+  },
+  {
+   "id": "brew",
+   "name": "BREW Specialty Coffee",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "精品咖啡",
+   "address": "Aachener Straße 58, Bilk",
+   "lat": 51.2044697,
+   "lng": 6.7736843,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "手冲（自选豆子）",
+     "must": true
+    },
+    {
+     "name": "烤芝士三明治",
+     "must": true
+    },
+    {
+     "name": "周日早午餐（10:00–13:00）",
+     "must": false
+    }
+   ],
+   "note": "自家烘焙，咖啡控必去",
+   "google": {
+    "rating": 4.7,
+    "count": 244,
+    "url": "https://www.google.com/maps/search/?api=1&query=BREW%20Specialty%20Coffee%20Aachener%20Stra%C3%9Fe%2058%20D%C3%BCsseldorf",
+    "checked": "2026-12"
+   },
+   "warn": null,
+   "tip": null,
+   "xhs": {
+    "summary": "离市中心远一点，却被不少人评为最喜欢的咖啡店：装修好看、主打手冲，适合带电脑。",
+    "mentions": [
+     "手冲",
+     "芝士三明治",
+     "适合办公"
+    ],
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20BREW%20Specialty%20Coffee",
+    "checked": "2026-12"
+   }
+  },
+  {
+   "id": "coffe",
+   "name": "CØFFE",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡",
+   "address": "Benrather Straße 6B, Altstadt",
+   "lat": 51.2231311,
+   "lng": 6.7728537,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "澳白 / 拿铁",
+     "must": true
+    },
+    {
+     "name": "开心果可颂（Pure Pastry 供应）",
+     "must": true
+    }
+   ],
+   "note": "逛老城时歇脚的老牌咖啡角",
+   "google": {
+    "rating": 4.5,
+    "count": 948,
+    "url": "https://www.google.com/maps/search/?api=1&query=C%C3%98FFE%20Benrather%20Stra%C3%9Fe%206B%20D%C3%BCsseldorf",
+    "checked": "2026-12"
+   },
+   "warn": null,
+   "tip": null,
+   "xhs": {
+    "summary": "Carlsplatz 旁的日式咖啡小店，本地人也常来；可颂来自集市里很火的 Pure Pastry，周日也开门。",
+    "mentions": [
+     "澳白",
+     "开心果可颂"
+    ],
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20C%C3%98FFE",
+    "checked": "2026-12"
+   }
+  },
+  {
+   "id": "zicke",
+   "name": "Bistro Zicke",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "早午餐",
+   "address": "Altstadt",
+   "lat": 51.2225,
+   "lng": 6.7694444,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "早餐套餐（Hinkel 面包）",
+     "must": true
+    }
+   ],
+   "note": "老城区周末早午餐的经典之选",
+   "google": {
+    "rating": 4.6,
+    "count": 1935,
+    "url": "https://www.google.com/maps/search/?api=1&query=Bistro%20Zicke%20D%C3%BCsseldorf",
+    "checked": "2026-12"
+   },
+   "warn": null,
+   "tip": null,
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Bistro%20Zicke",
+    "checked": null
+   }
+  },
+  {
+   "id": "hinkel",
+   "name": "Bäckerei Hinkel",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "面包房",
+   "address": "Hohe Straße 31, Carlstadt",
+   "lat": 51.2212007,
+   "lng": 6.7740151,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "Feuriges 辣味面包",
+     "must": true
+    },
+    {
+     "name": "杂粮碱水结",
+     "must": true
+    },
+    {
+     "name": "核桃全麦包",
+     "must": false
+    },
+    {
+     "name": "黑森林黑麦面包",
+     "must": false
+    }
+   ],
+   "note": "杜塞人心中的面包标杆，常排长队",
+   "google": {
+    "rating": 4.8,
+    "count": 802,
+    "url": "https://www.google.com/maps/search/?api=1&query=B%C3%A4ckerei%20Hinkel%20Hohe%20Stra%C3%9Fe%2031%20D%C3%BCsseldorf",
+    "checked": "2026-12"
+   },
+   "warn": null,
+   "tip": null,
+   "xhs": {
+    "summary": "百年家族老店，天然酸种手工发酵，本地人排队买；辣味 Feuriges 被反复推荐。",
+    "mentions": [
+     "Feuriges",
+     "碱水结",
+     "黑麦面包"
+    ],
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20B%C3%A4ckerei%20Hinkel",
+    "checked": "2026-12"
+   }
+  },
+  {
+   "id": "hueftgold",
+   "name": "Café Hüftgold",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "蛋糕咖啡",
+   "address": "Ackerstraße 113, Flingern",
+   "lat": 51.2286364,
+   "lng": 6.8037087,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "自制蛋糕",
+     "must": true
+    },
+    {
+     "name": "纯素蛋糕 · 烤三明治",
+     "must": false
+    }
+   ],
+   "note": "复古温馨风，下午茶首选",
+   "google": {
+    "rating": 4.4,
+    "count": 1708,
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20H%C3%BCftgold%20Ackerstra%C3%9Fe%20113%20D%C3%BCsseldorf",
+    "checked": "2026-12"
+   },
+   "warn": null,
+   "tip": null,
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Caf%C3%A9%20H%C3%BCftgold",
+    "checked": null
+   }
+  },
+  {
+   "id": "kyto",
+   "name": "KYTO Coffee",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡",
+   "address": "Am Wehrhahn 42",
+   "lat": 51.2284494,
+   "lng": 6.7912231,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "咖啡",
+     "must": true
+    },
+    {
+     "name": "早餐",
+     "must": false
+    }
+   ],
+   "note": "小而精的高分咖啡店",
+   "google": {
+    "rating": 4.7,
+    "count": 604,
+    "url": "https://www.google.com/maps/search/?api=1&query=KYTO%20Coffee%20Am%20Wehrhahn%2042%20D%C3%BCsseldorf",
+    "checked": "2026-12"
+   },
+   "warn": null,
+   "tip": null,
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20KYTO%20Coffee",
+    "checked": null
+   }
+  }
+ ]
+}
