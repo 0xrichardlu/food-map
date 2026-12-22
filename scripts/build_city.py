@@ -4,7 +4,7 @@ Inputs: scripts/out/<city>.json (gmaps-scan), scripts/out/<city>-pick.json (sele
 Rules: Google rating must be > 4.0, not closed, inside the city radius, Michelin names must match.
 """
 import json, math, re, sys, urllib.parse
-from select_lib import CENTERS, CITY_NAMES, PLZ  # noqa
+from select_lib import CENTERS, CITY_NAMES, PLZ, CAP, STATE  # noqa
 from dishes import TRANS, WARN, KIND, WARN_EN, KIND_EN, LEVEL_EN, DRINK
 
 ROOT = '/Users/richard/Projects/food-map'
@@ -144,10 +144,10 @@ def sc(s): return (s['google']['rating'] * s['google']['count'] + 4.3 * 250) / (
 must = [s for s in shops if s['id'] in extra]
 shops = [s for s in shops if s['id'] not in extra]
 star = [s for s in shops if s['michelin'] and '推荐' not in s['michelin']]
-rec = sorted([s for s in shops if s['michelin'] and '推荐' in s['michelin']], key=sc, reverse=True)[:4]
+rec = sorted([s for s in shops if s['michelin'] and '推荐' in s['michelin']], key=sc, reverse=True)[:6 if CAP[city] >= 100 else 4]
 rest = sorted([s for s in shops if not s['michelin']], key=sc, reverse=True)
 # fill remaining slots round-robin over categories so beer halls, Chinese etc. aren't crowded out
-slots = 60 - len(star) - len(rec)
+slots = CAP[city] - len(star) - len(rec)
 bycat = {}
 for x in rest: bycat.setdefault(x['category'], []).append(x)
 order = ['german', 'japanese', 'world', 'chinese', 'cafe', 'bar', 'fine']
@@ -162,7 +162,7 @@ for x in must:  # hand-written notes for user-requested shops
     if e.get('warn'): x['warn'] = e['warn']; x['en']['warn'] = e.get('warnEn')
     if e.get('xhs'): x['xhs']['summary'] = e['xhs']; x['xhs']['checked'] = '2026-12'; x['en']['xhsSummary'] = 'Recommended in popular Xiaohongshu notes'
 final.sort(key=lambda s: ['fine', 'german', 'chinese', 'japanese', 'world', 'cafe', 'bar'].index(s['category']))
-data = {'id': city, 'name': CITY_NAMES[city][0], 'nameEn': CITY_NAMES[city][1], 'updated': '2026-12-22', 'minRating': 4.0,
+data = {'id': city, 'name': CITY_NAMES[city][0], 'nameEn': CITY_NAMES[city][1], 'state': STATE[city], 'updated': '2026-12-22', 'minRating': 4.0,
         'sources': ['Google Maps', 'MICHELIN Guide 2026'], 'shops': final}
 if city == 'duesseldorf':
     cur = json.load(open(f'{ROOT}/src/data/cities/duesseldorf.json'))

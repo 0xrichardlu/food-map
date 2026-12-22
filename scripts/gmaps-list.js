@@ -20,6 +20,13 @@ const CATS = {
   cafe2: ["Frühstückscafé", "Patisserie Torten", "Rösterei Kaffee"],
   bar2: ["Rooftop Bar", "Speakeasy", "Gin Bar Whisky Bar"],
 };
+// big cities: extra district-scoped searches so results aren't all from the centre
+const DISTRICTS = {
+  berlin: ["Kreuzberg", "Neukölln", "Prenzlauer Berg", "Friedrichshain", "Mitte", "Charlottenburg", "Schöneberg", "Wedding"],
+  hamburg: ["Schanzenviertel", "St. Pauli", "Ottensen", "Eimsbüttel", "St. Georg", "HafenCity", "Winterhude"],
+  muenchen: ["Maxvorstadt", "Glockenbachviertel", "Schwabing", "Haidhausen", "Westend", "Altstadt", "Neuhausen"],
+}[CITY] || [];
+for (const d of DISTRICTS) { CATS.world2.push(`Restaurant ${d}`); CATS.cafe2.push(`Café ${d}`); CATS.bar2.push(`Bar ${d}`); }
 const NAME = "food map __WORKER__";
 const entry = (await listTaskSpaces()).find((s) => s.name === NAME);
 const task = entry ? (entry.ownership === "user" ? await claimTaskSpace(NAME) : await useTaskSpace(NAME)) : await createTaskSpace(NAME);

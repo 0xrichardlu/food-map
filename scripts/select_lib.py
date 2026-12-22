@@ -9,3 +9,46 @@ CITY_NAMES = {'koeln': ('科隆', 'Köln'), 'bonn': ('波恩', 'Bonn'), 'essen':
 PLZ = {'koeln': [(50667, 51149)], 'bonn': [(53111, 53229)], 'essen': [(45127, 45359)], 'dortmund': [(44135, 44388)], 'muenster': [(48143, 48167)],
        'aachen': [(52062, 52080)], 'duisburg': [(47051, 47279)], 'bochum': [(44787, 44894)], 'wuppertal': [(42103, 42399)], 'bielefeld': [(33602, 33739)],
        'duesseldorf': [(40210, 40629)]}
+
+# ---- Germany-wide expansion (cities over 200k people) ----
+_NEW = {  # id: (zh, en, lat, lng, radius km, [(plz from, plz to)], state, cap, michelin slug candidates)
+ 'berlin': ('柏林', 'Berlin', 52.5170, 13.3889, 13, [(10115, 14199)], 'BE', 100, ['berlin-region/berlin']),
+ 'hamburg': ('汉堡', 'Hamburg', 53.5511, 9.9937, 11, [(20095, 22769)], 'HH', 100, ['hamburg-region/hamburg']),
+ 'muenchen': ('慕尼黑', 'München', 48.1374, 11.5755, 10, [(80331, 81929)], 'BY', 100, ['bayern/mnchen', 'bayern/munchen']),
+ 'frankfurt': ('法兰克福', 'Frankfurt am Main', 50.1109, 8.6821, 8, [(60306, 60599), (65929, 65936)], 'HE', 70, ['hessen/frankfurt-am-main']),
+ 'stuttgart': ('斯图加特', 'Stuttgart', 48.7758, 9.1829, 8, [(70173, 70629)], 'BW', 70, ['baden-wurttemberg/stuttgart', 'baden-wrttemberg/stuttgart']),
+ 'leipzig': ('莱比锡', 'Leipzig', 51.3397, 12.3731, 8, [(4103, 4357)], 'SN', 70, ['sachsen/leipzig']),
+ 'dresden': ('德累斯顿', 'Dresden', 51.0504, 13.7373, 8, [(1067, 1328)], 'SN', 70, ['sachsen/dresden']),
+ 'hannover': ('汉诺威', 'Hannover', 52.3759, 9.7320, 8, [(30159, 30659)], 'NI', 70, ['niedersachsen/hannover']),
+ 'nuernberg': ('纽伦堡', 'Nürnberg', 49.4521, 11.0767, 8, [(90402, 90491)], 'BY', 70, ['bayern/nurnberg', 'bayern/nrnberg']),
+ 'bremen': ('不来梅', 'Bremen', 53.0793, 8.8017, 9, [(28195, 28779)], 'HB', 70, ['bremen-region/bremen']),
+ 'mannheim': ('曼海姆', 'Mannheim', 49.4875, 8.4660, 7, [(68159, 68309)], 'BW', 60, ['baden-wurttemberg/mannheim']),
+ 'karlsruhe': ('卡尔斯鲁厄', 'Karlsruhe', 49.0069, 8.4037, 7, [(76131, 76229)], 'BW', 60, ['baden-wurttemberg/karlsruhe']),
+ 'freiburg': ('弗赖堡', 'Freiburg im Breisgau', 47.9990, 7.8421, 6, [(79098, 79117)], 'BW', 60, ['baden-wurttemberg/freiburg-im-breisgau', 'baden-wurttemberg/freiburg']),
+ 'augsburg': ('奥格斯堡', 'Augsburg', 48.3705, 10.8978, 7, [(86150, 86199)], 'BY', 60, ['bayern/augsburg']),
+ 'wiesbaden': ('威斯巴登', 'Wiesbaden', 50.0782, 8.2398, 7, [(65183, 65207)], 'HE', 60, ['hessen/wiesbaden']),
+ 'kassel': ('卡塞尔', 'Kassel', 51.3127, 9.4797, 6, [(34117, 34134)], 'HE', 60, ['hessen/kassel']),
+ 'mainz': ('美因茨', 'Mainz', 49.9929, 8.2473, 6, [(55116, 55131)], 'RP', 60, ['rheinland-pfalz/mainz']),
+ 'chemnitz': ('开姆尼茨', 'Chemnitz', 50.8278, 12.9214, 7, [(9111, 9247)], 'SN', 60, ['sachsen/chemnitz']),
+ 'halle': ('哈雷', 'Halle (Saale)', 51.4825, 11.9697, 7, [(6108, 6132)], 'ST', 60, ['sachsen-anhalt/halle-saale']),
+ 'magdeburg': ('马格德堡', 'Magdeburg', 52.1205, 11.6276, 7, [(39104, 39130)], 'ST', 60, ['sachsen-anhalt/magdeburg']),
+ 'erfurt': ('爱尔福特', 'Erfurt', 50.9848, 11.0299, 6, [(99084, 99099)], 'TH', 60, ['thuringen/erfurt']),
+ 'braunschweig': ('不伦瑞克', 'Braunschweig', 52.2689, 10.5268, 7, [(38100, 38126)], 'NI', 60, ['niedersachsen/braunschweig']),
+ 'kiel': ('基尔', 'Kiel', 54.3233, 10.1228, 7, [(24103, 24159)], 'SH', 60, ['schleswig-holstein/kiel']),
+ 'luebeck': ('吕贝克', 'Lübeck', 53.8655, 10.6866, 8, [(23552, 23570)], 'SH', 60, ['schleswig-holstein/lubeck', 'schleswig-holstein/lbeck']),
+ 'rostock': ('罗斯托克', 'Rostock', 54.0924, 12.0991, 9, [(18055, 18147)], 'MV', 60, ['mecklenburg-vorpommern/rostock']),
+ 'moenchengladbach': ('门兴格拉德巴赫', 'Mönchengladbach', 51.1805, 6.4428, 7, [(41061, 41239)], 'NW', 60, ['nordrhein-westfalen/monchengladbach']),
+ 'gelsenkirchen': ('盖尔森基兴', 'Gelsenkirchen', 51.5177, 7.0857, 6, [(45879, 45899)], 'NW', 60, ['nordrhein-westfalen/gelsenkirchen']),
+ 'krefeld': ('克雷费尔德', 'Krefeld', 51.3388, 6.5853, 6, [(47798, 47839)], 'NW', 60, ['nordrhein-westfalen/krefeld']),
+ 'oberhausen': ('奥伯豪森', 'Oberhausen', 51.4963, 6.8638, 6, [(46045, 46149)], 'NW', 60, ['nordrhein-westfalen/oberhausen']),
+}
+STATES = {'NW': ('北莱茵-威斯特法伦州', 'North Rhine-Westphalia'), 'BE': ('柏林', 'Berlin'), 'HH': ('汉堡', 'Hamburg'), 'HB': ('不来梅', 'Bremen'),
+          'BY': ('巴伐利亚州', 'Bavaria'), 'BW': ('巴登-符腾堡州', 'Baden-Württemberg'), 'HE': ('黑森州', 'Hesse'), 'RP': ('莱茵兰-普法尔茨州', 'Rhineland-Palatinate'),
+          'SN': ('萨克森州', 'Saxony'), 'ST': ('萨克森-安哈尔特州', 'Saxony-Anhalt'), 'TH': ('图林根州', 'Thuringia'), 'NI': ('下萨克森州', 'Lower Saxony'),
+          'SH': ('石勒苏益格-荷尔斯泰因州', 'Schleswig-Holstein'), 'MV': ('梅克伦堡-前波莫瑞州', 'Mecklenburg-Western Pomerania')}
+STATE = {c: 'NW' for c in CENTERS}
+CAP = {c: 60 for c in CENTERS}
+MICHELIN_SLUGS = {}
+for _id, (_zh, _en, _lat, _lng, _r, _plz, _st, _cap, _slugs) in _NEW.items():
+    CENTERS[_id] = (_lat, _lng, _r); CITY_NAMES[_id] = (_zh, _en); PLZ[_id] = _plz
+    STATE[_id] = _st; CAP[_id] = _cap; MICHELIN_SLUGS[_id] = _slugs

@@ -95,7 +95,7 @@ KIND_EN = {v: k.title() for k, v in KIND.items() if not any(ch in k for ch in '�
 KIND_EN.update({'现代料理': 'Modern cuisine', '创意料理': 'Creative', '现代法餐': 'Modern French', '经典法餐': 'Classic French', '法国菜': 'French', '经典料理': 'Classic cuisine',
  '国际料理': 'International', '意大利菜': 'Italian', '日料': 'Japanese', '亚洲料理': 'Asian', '地中海菜': 'Mediterranean', '奥地利菜': 'Austrian', '地方菜': 'Regional',
  '时令料理': 'Seasonal', '市场料理': 'Market cuisine', '传统料理': 'Traditional', '海鲜': 'Seafood', '融合菜': 'Fusion'})
-LEVEL_EN = {None: None, '米其林二星 2026': 'MICHELIN 2 Stars 2026', '米其林一星 2026': 'MICHELIN 1 Star 2026', '米其林必比登 2026': 'MICHELIN Bib Gourmand 2026', '米其林推荐 2026': 'MICHELIN Selected 2026'}
+LEVEL_EN = {None: None, '米其林三星 2026': 'MICHELIN 3 Stars 2026', '米其林二星 2026': 'MICHELIN 2 Stars 2026', '米其林一星 2026': 'MICHELIN 1 Star 2026', '米其林必比登 2026': 'MICHELIN Bib Gourmand 2026', '米其林推荐 2026': 'MICHELIN Selected 2026'}
 
 TRANS.update({
  'wine pairing': None, 'kaiserschmarren': '皇帝煎饼', 'pistachio ice cream': '开心果冰淇淋', 'snails': '焗蜗牛', 'samsa': '新疆烤包子', 'plov': '手抓饭', 'waffle': '华夫饼',

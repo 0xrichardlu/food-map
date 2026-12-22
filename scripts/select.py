@@ -3,14 +3,17 @@ Usage: python3 scripts/select.py <cityId>  -> writes scripts/queries/<cityId>.js
 """
 import json, math, sys, re
 ROOT = '/Users/richard/Projects/food-map/scripts'
-from select_lib import CENTERS
+from select_lib import CENTERS, CITY_NAMES, CAP
 CHAINS = re.compile(r"mcdonald|burger king|starbucks|vapiano|l'osteria|five guys|hans im gl|peter pane|dean ?& ?david|coffee fellows|tim hortons|kfc|subway|sausalitos|cafe del sol|extrablatt|block house|maredo|jim block|nordsee|backwerk|kamps|le crobag|ditsch|wienerwald|enchilada|frittenwerk|bäckerei schüren|yormas|sushi circle|asia gourmet|mongo's|miss pepper|pottsalat|ristorante da vinci restaurant & bar|bulls ?& ?bears|nooch|cotidiano|green ?gold|immergrün|ruff's|batman|alex |cafe & bar celona|celona|bonchon|tantris|mongos|xiao |^xiao|markt|market|supermarkt|超市|asia ?shop|lieferservice|gmbh", re.I)
 QUOTA = {'german': 6, 'chinese': 5, 'japanese': 8, 'world': 8, 'cafe': 6, 'bar': 4, 'german2': 4, 'chinese2': 4, 'japanese2': 5, 'world2': 14, 'cafe2': 4, 'bar2': 4}
 MINCOUNT = {'german': 300, 'chinese': 150, 'japanese': 150, 'world': 200, 'cafe': 120, 'bar': 120, 'german2': 250, 'chinese2': 100, 'japanese2': 120, 'world2': 150, 'cafe2': 100, 'bar2': 100}
 city = sys.argv[1]
+QUOTA = {k: round(v * CAP[city] / 60) for k, v in QUOTA.items()}  # bigger cities get more candidates
 lat0, lng0, R = CENTERS[city]
 L = json.load(open(f'{ROOT}/out/{city}-list.json'))
-mich = json.load(open(f'{ROOT}/out/michelin-levels.json')).get(city, [])
+import os
+_mp = f'{ROOT}/out/{city}-michelin.json'  # written by scripts/michelin.js (new cities)
+mich = json.load(open(_mp)) if os.path.exists(_mp) else json.load(open(f'{ROOT}/out/michelin-levels.json')).get(city, [])
 michnames = [m['name'].lower() for m in mich]
 def km(a, b): return 6371 * math.hypot(math.radians(a[0]-b[0]), math.radians(a[1]-b[1]) * math.cos(math.radians(a[0])))
 def score(r, n): return (r * n + 4.3 * 250) / (n + 250)
@@ -37,7 +40,7 @@ for cat, lists in pick.items():
                 seen.add(l[i]['href']); seen.add(l[i]['name']); chosen.append(l[i])
         i += 1
     out[cat] = chosen
-CNAME = {'koeln': 'Köln', 'muenster': 'Münster', 'duesseldorf': 'Düsseldorf'}.get(city, city.capitalize())
+CNAME = CITY_NAMES[city][1]
 Q = {}
 for cat, items in out.items():
     for it in items:

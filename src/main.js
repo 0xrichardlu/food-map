@@ -3,6 +3,7 @@ import 'leaflet/dist/leaflet.css';
 import 'leaflet.markercluster';
 import './style.css';
 import cityIndex from './data/cities/index.json';
+import MARKERS from './data/markers.json'; // slim per-shop records (written by scripts/finalize.py)
 
 const CATS = {
   japanese: { zh: '日韩 · 亚洲', en: 'Japanese · Asian', color: '#c8553d', icon: '🍜' },
@@ -15,17 +16,17 @@ const CATS = {
 };
 const UI = {
   zh: {
-    title: '北威州美食地图', list: '列表', search: '搜店名、菜名、城市…', high: '评分 4.6+', all: '北威州全部 NRW', mustTitle: '必点 / 推荐', rec: '推荐：',
-    inView: (n, m) => `视野内 ${n} 家 · 全州 ${m} 家`, results: (n) => `全州搜索结果 ${n} 家`, none: '没有符合条件的店', noneHere: '这片区域还没有收录，缩小地图看看',
+    title: '德国美食地图', list: '列表', search: '搜店名、菜名、城市…', high: '评分 4.6+', all: '德国全部', mustTitle: '必点 / 推荐', rec: '推荐：',
+    inView: (n, m) => `视野内 ${n} 家 · 全德 ${m} 家`, results: (n) => `全德搜索结果 ${n} 家`, none: '没有符合条件的店', noneHere: '这片区域还没有收录，缩小地图看看',
     reviews: (n) => `${n} 条评价`, checked: (d) => `${d} 查询`, xhsEmpty: '点下方按钮看最新笔记', gmaps: '谷歌地图', xhs: '小红书', nav: '导航', close: '关闭',
-    credits: (c, n, min) => `北威州 ${c} 座城市 · 共 ${n} 家（只收谷歌评分高于 ${min} 的店）<br>评分为查询时快照，菜品来自谷歌评论高频词、米其林指南与网络口碑，出发前请在地图上确认营业时间。`,
+    credits: (c, n, min, st) => `德国 ${st} 个州 ${c} 座城市 · 共 ${n} 家（只收谷歌评分高于 ${min} 的店）<br>评分为查询时快照，菜品来自谷歌评论高频词、米其林指南与网络口碑，出发前请在地图上确认营业时间。`,
     lang: 'EN', htmlLang: 'zh',
   },
   en: {
-    title: 'NRW Food Map', list: 'List', search: 'Search shop, dish, city…', high: 'Rated 4.6+', all: 'All of NRW', mustTitle: 'Must-try / Recommended', rec: 'Try: ',
-    inView: (n, m) => `${n} in view · ${m} in NRW`, results: (n) => `${n} results across NRW`, none: 'No matching places', noneHere: 'Nothing listed here yet — zoom out',
+    title: 'Germany Food Map', list: 'List', search: 'Search shop, dish, city…', high: 'Rated 4.6+', all: 'All of Germany', mustTitle: 'Must-try / Recommended', rec: 'Try: ',
+    inView: (n, m) => `${n} in view · ${m} in Germany`, results: (n) => `${n} results across Germany`, none: 'No matching places', noneHere: 'Nothing listed here yet — zoom out',
     reviews: (n) => `${n} reviews`, checked: (d) => `checked ${d}`, xhsEmpty: 'Tap below for the latest notes', gmaps: 'Google Maps', xhs: 'Xiaohongshu', nav: 'Directions', close: 'Close',
-    credits: (c, n, min) => `${c} ${c === 1 ? "city" : "cities"} in NRW · ${n} places (only Google rating above ${min})<br>Ratings are snapshots; dishes come from Google review topics, the MICHELIN Guide and online reviews. Check opening hours before you go.`,
+    credits: (c, n, min, st) => `${c} ${c === 1 ? "city" : "cities"} in ${st} German states · ${n} places (only Google rating above ${min})<br>Ratings are snapshots; dishes come from Google review topics, the MICHELIN Guide and online reviews. Check opening hours before you go.`,
     lang: '中文', htmlLang: 'en',
   },
 };
@@ -45,21 +46,25 @@ const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const isMobile = () => matchMedia('(max-width: 720px)').matches;
 
-// ---- data: every city file, merged ----
-const files = import.meta.glob('./data/cities/*.json', { eager: true, import: 'default' });
+// ---- data: slim records for map/list/search; full city files are loaded on demand when a card opens ----
+const detailFiles = import.meta.glob(['./data/cities/*.json', '!./data/cities/index.json'], { import: 'default' });
+const detailCache = new Map();
+const loadCity = (id) => {
+  if (!detailCache.has(id)) detailCache.set(id, detailFiles[`./data/cities/${id}.json`]().then((raw) => new Map(raw.shops.map((s) => [s.id, s]))));
+  return detailCache.get(id);
+};
 const cities = cityIndex.map((c) => {
-  const raw = files[`./data/cities/${c.id}.json`];
-  const min = raw.minRating ?? DEFAULT_MIN_RATING;
-  const shops = raw.shops.filter((s) => (s.google?.rating ?? 0) > min).map((s) => ({ ...s, cityId: c.id, cityName: c.name, cityNameEn: c.nameEn, uid: `${c.id}:${s.id}` }));
-  return { ...c, updated: raw.updated, min, shops };
+  const shops = (MARKERS[c.id] || []).filter((s) => (s.google?.rating ?? 0) > DEFAULT_MIN_RATING).map((s) => ({ ...s, cityId: c.id, cityName: c.name, cityNameEn: c.nameEn, uid: `${c.id}:${s.id}` }));
+  return { ...c, shops };
 });
+const STATE_COUNT = new Set(cityIndex.map((c) => c.state)).size;
 const ALL = cities.flatMap((c) => c.shops);
 const byUid = new Map(ALL.map((s) => [s.uid, s]));
 
 const state = { cats: new Set(Object.keys(CATS)), q: '', high: false, active: null };
 
 // ---- map ----
-const map = L.map('map', { zoomControl: false, tap: true, worldCopyJump: true, minZoom: 7 });
+const map = L.map('map', { zoomControl: false, tap: true, worldCopyJump: true, minZoom: 5 });
 L.control.zoom({ position: 'bottomright' }).addTo(map);
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
   maxZoom: 19,
@@ -155,9 +160,14 @@ function setActiveIcon(uid, on) {
   if (s && m) m.setIcon(pinIcon(s, on)).setZIndexOffset(on ? 1000 : 0);
 }
 
-function openCard(uid, { fly = true } = {}) {
-  const s = byUid.get(uid);
-  if (!s) return;
+let cardToken = 0;
+async function openCard(uid, { fly = true } = {}) {
+  const lite = byUid.get(uid);
+  if (!lite) return;
+  const token = ++cardToken;
+  const full = (await loadCity(lite.cityId)).get(lite.id) || {};
+  if (token !== cardToken) return; // a newer card was opened meanwhile
+  const s = { ...full, ...lite, google: { ...full.google, ...lite.google } };
   if (state.active) setActiveIcon(state.active, false);
   state.active = uid;
   setActiveIcon(uid, true);
@@ -247,7 +257,7 @@ $('#city').addEventListener('change', (e) => showCity(e.target.value));
 function applyLang() {
   const t = T();
   document.documentElement.lang = t.htmlLang;
-  document.title = lang === 'en' ? 'NRW Food Map' : '北威州美食地图 · NRW Food Map';
+  document.title = lang === 'en' ? 'Germany Food Map' : '德国美食地图 · Germany Food Map';
   $('#brandTitle').textContent = t.title;
   $('#listLabel').textContent = t.list;
   $('#q').placeholder = t.search;
@@ -256,9 +266,12 @@ function applyLang() {
   const cur = $('#city').value || startId;
   $('#city').innerHTML =
     `<option value="all">${t.all}（${ALL.length}）</option>` +
-    cities.map((c) => `<option value="${c.id}">${esc(cityLabel(c))}（${c.shops.length}）</option>`).join('');
+    [...new Set(cities.map((c) => c.state))].map((st) => {
+      const cs = cities.filter((c) => c.state === st);
+      return `<optgroup label="${esc(EN() ? cs[0].stateEn : cs[0].stateZh)}">${cs.map((c) => `<option value="${c.id}">${esc(cityLabel(c))}（${c.shops.length}）</option>`).join('')}</optgroup>`;
+    }).join('');
   $('#city').value = cur;
-  $('#credits').innerHTML = t.credits(cities.length, ALL.length, DEFAULT_MIN_RATING.toFixed(1));
+  $('#credits').innerHTML = t.credits(cities.length, ALL.length, DEFAULT_MIN_RATING.toFixed(1), STATE_COUNT);
   for (const s of ALL) markers.get(s.uid).setIcon(pinIcon(s, s.uid === state.active));
 }
 $('#lang').addEventListener('click', () => {

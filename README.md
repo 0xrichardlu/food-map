@@ -20,17 +20,17 @@ npm run build    # 输出到 dist/
 
 地图数据 © OpenStreetMap contributors.
 
-## 加城市 / 更新数据流程（北威州）
+## 加城市 / 更新数据流程（全德国）
 
-依赖 ego-browser（Google Maps 抓取）。所有步骤可中断续跑，输出在 `scripts/out/`（不进仓库）。
+依赖 ego-browser（Google Maps / 米其林抓取）。所有步骤可中断续跑，输出在 `scripts/out/`（不进仓库）。
 
-1. `scripts/select_lib.py` 里加城市：中心坐标、半径、中英文名、邮编范围
-2. 米其林名单放进 `scripts/out/michelin-levels.json`（官网 `guide.michelin.com/de/de/nordrhein-westfalen/<city>/restaurants/{1-star-michelin,2-stars-michelin,bib-gourmand}`）
-3. 抓取（可多城并行，每个 worker 一个 TaskSpace）：`scripts/run_some.sh w1 koeln:Köln bonn:Bonn`
-   - `list.sh` 按类别搜 Google Maps 列表 → `select.py` 选候选 → `scan.sh` 逐家抓评分/地址/坐标/评论高频词
-4. 手动必收的店写在 `scripts/queries/<city>-extra.json`（可附中英文 note/warn），会额外扫描且不受每城 40 家上限限制
-5. `python3 scripts/build_city.py <city> --report` 生成 `src/data/cities/<city>.json`（中英双语字段）
-6. `python3 scripts/finalize.py` 重建 `index.json` 并校验（评分 > 4.0、坐标在北威州、id 唯一、有英文字段）
-7. `npx vite build` + `node scripts/cdp-test.mjs <输出目录>`（需先 `npx vite preview --port 4719`）
+1. `scripts/select_lib.py` 的 `_NEW` 里加一行：中英文名、中心坐标、半径、邮编范围、所属州（`STATES` 代码）、上限 `CAP`（大城 100 / 中城 70 / 其余 60）、米其林网址 slug 候选（如 `bayern/mnchen`，官网 slug 不统一，可写多个）
+2. 抓取（可多城并行，每个 worker 一个 TaskSpace）：`scripts/run_some.sh w1 berlin:Berlin hamburg:Hamburg`
+   - `michelin.sh` 读米其林城市页（只留离市中心半径 +2 km 内的）→ `out/<city>-michelin.json`
+   - `list.sh` 按类别搜 Google Maps 列表（柏林/汉堡/慕尼黑另按街区搜）→ `select.py` 选候选 → `scan.sh` 逐家抓评分/地址/坐标/评论高频词
+3. 手动必收的店写在 `scripts/queries/<city>-extra.json`（可附中英文 note/warn），会额外扫描且不占每城上限
+4. `python3 scripts/build_city.py <city> --report` 生成 `src/data/cities/<city>.json`（中英双语字段）
+5. `python3 scripts/finalize.py`：写回小红书摘要（`scripts/xhs-summaries.json`），重建 `index.json`（含州）和 `src/data/markers.json`（地图/列表/搜索用的精简数据；店铺详情按城市懒加载），并校验（评分 > 4.0、坐标在德国境内、id 唯一、有英文字段、不超上限）
+6. `npx vite build` + `node scripts/cdp-test.mjs <输出目录>`（需先 `npx vite preview --port 4719`）
 
 规则：谷歌评分必须严格大于 4.0；菜名来自谷歌评论高频词（`scripts/dishes.py` 词典翻译）。
