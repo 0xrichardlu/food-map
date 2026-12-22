@@ -231,6 +231,122 @@
    }
   },
   {
+   "id": "restaurant-mpken-bielefeld",
+   "name": "Restaurant Möpken Bielefeld",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Im Stift 5, 33611 Bielefeld-Schildesche",
+   "lat": 52.0560419,
+   "lng": 8.5485722,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：提拉米苏",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": "Google reviewers often mention: Tiramisu",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 422,
+    "checked": "2026-12",
+    "topics": [
+     "half-timbered house (13)",
+     "pepper steak (2)",
+     "post-funeral reception (2)",
+     "tiramisu (2)",
+     "pleasant staff (5)",
+     "Westphalian cuisine (2)",
+     "Mediterranean food (4)",
+     "down-to-earth food (2)",
+     "beer selection (3)",
+     "weekly menu (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20M%C3%B6pken%20Bielefeld%20Im%20Stift%205%2C%2033611%20Bielefeld-Schildesche"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Restaurant%20M%C3%B6pken%20Bielefeld"
+   }
+  },
+  {
+   "id": "glckundseligkeit",
+   "name": "GlückundSeligkeit",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "餐厅",
+   "address": "Artur-Ladebeck-Straße 57, 33617 Bielefeld",
+   "lat": 52.0114561,
+   "lng": 8.520097,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "生牛肉片",
+     "nameEn": "Carpaccio",
+     "must": true
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    },
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：生牛肉片、西冷牛排、牛里脊",
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google reviewers often mention: Carpaccio, Rump steak, Beef fillet",
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 2960,
+    "checked": "2026-12",
+    "topics": [
+     "beer garden (34)",
+     "outdoor area (10)",
+     "carpaccio (13)",
+     "atmosphere (463)",
+     "tuna steak (7)",
+     "rump steak (6)",
+     "vegan options (16)",
+     "Volume (20)",
+     "beef fillet (9)",
+     "restaurant in an old church (11)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gl%C3%BCckundSeligkeit%20Artur-Ladebeck-Stra%C3%9Fe%2057%2C%2033617%20Bielefeld"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Gl%C3%BCckundSeligkeit"
+   }
+  },
+  {
    "id": "hofbru-am-alten-rathaus",
    "name": "Hofbräu am Alten Rathaus",
    "nameZh": "",
@@ -735,6 +851,11 @@
      "name": "石锅拌饭",
      "nameEn": "Bibimbap",
      "must": false
+    },
+    {
+     "name": "炒面",
+     "nameEn": "Fried noodles",
+     "must": false
     }
    ],
    "note": "谷歌评论常提到：韩式饺子、烤牛肉 Bulgogi、石锅拌饭",
@@ -884,7 +1005,7 @@
    "name": "Pho Ba Gai",
    "nameZh": "",
    "category": "japanese",
-   "cuisine": "Soup restaurant",
+   "cuisine": "汤品",
    "address": "August-Bebel-Straße 122, 33602 Bielefeld",
    "lat": 52.017619,
    "lng": 8.5395464,
@@ -1011,6 +1132,64 @@
    }
   },
   {
+   "id": "sushifreunde-bielefeld",
+   "name": "SUSHIFREUNDE Bielefeld",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "Beckhausstraße 118, 33611 Bielefeld-Schildesche",
+   "lat": 52.0450945,
+   "lng": 8.5443059,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "春卷",
+     "nameEn": "Spring rolls",
+     "must": false
+    },
+    {
+     "name": "寿司卷",
+     "nameEn": "Maki",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：春卷、寿司卷",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": "Google reviewers often mention: Spring rolls, Maki",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 182,
+    "checked": "2026-12",
+    "topics": [
+     "vegan options (6)",
+     "salmon bowl (2)",
+     "buffet (6)",
+     "sushi selection (3)",
+     "all-you-can-eat (3)",
+     "friendly team (3)",
+     "polite staff (5)",
+     "spring rolls (2)",
+     "maki (2)",
+     "punctuality (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=SUSHIFREUNDE%20Bielefeld%20Beckhausstra%C3%9Fe%20118%2C%2033611%20Bielefeld-Schildesche"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20SUSHIFREUNDE%20Bielefeld"
+   }
+  },
+  {
    "id": "wok-roll",
    "name": "Wok & Roll",
    "nameZh": "",
@@ -1119,6 +1298,69 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20SUMO"
+   }
+  },
+  {
+   "id": "seoul-grillhaus-bielefeld",
+   "name": "Seoul Grillhaus Bielefeld",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "韩式烤肉",
+   "address": "Feilenstraße 31, 33602 Bielefeld",
+   "lat": 52.0272407,
+   "lng": 8.5329963,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "羊肉",
+     "nameEn": "Lamb",
+     "must": false
+    },
+    {
+     "name": "甜点",
+     "nameEn": "Desserts",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：寿司、羊肉、甜点",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean barbecue",
+    "note": "Google reviewers often mention: Sushi, Lamb, Desserts",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 141,
+    "checked": "2026-12",
+    "topics": [
+     "fish selection (11)",
+     "sushi (20)",
+     "Tabletop grilling (2)",
+     "drink selection (6)",
+     "all-you-can-eat (3)",
+     "lamb (5)",
+     "hot dishes (2)",
+     "desserts (2)",
+     "beer and wine (2)",
+     "halal (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Seoul%20Grillhaus%20Bielefeld%20Feilenstra%C3%9Fe%2031%2C%2033602%20Bielefeld"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Seoul%20Grillhaus%20Bielefeld"
    }
   },
   {
@@ -1257,6 +1499,11 @@
      "name": "松露意面",
      "nameEn": "Truffle pasta",
      "must": false
+    },
+    {
+     "name": "石板烤肉",
+     "nameEn": "Hot stone",
+     "must": false
     }
    ],
    "note": "谷歌评论常提到：西冷牛排、牛里脊、和牛",
@@ -1312,18 +1559,23 @@
      "must": true
     },
     {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    },
+    {
      "name": "意式奶冻",
      "nameEn": "Panna cotta",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：Tapas、意式奶冻",
+   "note": "谷歌评论常提到：Tapas、自制面包、意式奶冻",
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Mediterranean",
-    "note": "Google reviewers often mention: Tapas, Panna cotta",
+    "note": "Google reviewers often mention: Tapas, Homemade bread, Panna cotta",
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1358,7 +1610,7 @@
    "name": "Rachids Kitchen - Tacos de Lyon",
    "nameZh": "",
    "category": "world",
-   "cuisine": "Fast food restaurant",
+   "cuisine": "快餐",
    "address": "August-Bebel-Straße 84, 33602 Bielefeld",
    "lat": 52.0247696,
    "lng": 8.539554,
@@ -1422,29 +1674,155 @@
    }
   },
   {
+   "id": "antep-grillhaus-bielefeld",
+   "name": "Antep Grillhaus Bielefeld",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "土耳其菜",
+   "address": "Herforder Str. 108, 33602 Bielefeld",
+   "lat": 52.0327433,
+   "lng": 8.5413258,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "阿达纳烤串",
+     "nameEn": "Adana",
+     "must": true
+    },
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": false
+    },
+    {
+     "name": "炭烤",
+     "nameEn": "Charcoal grill",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：烤肉拼盘、阿达纳烤串、旋转烤肉 Döner",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": "Google reviewers often mention: Grill platter, Adana, Doner kebab",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1115,
+    "checked": "2026-12",
+    "topics": [
+     "grill platter (19)",
+     "Adana (16)",
+     "doner kebab (15)",
+     "charcoal grill (5)",
+     "Halal (14)",
+     "bulgur (4)",
+     "chicken skewer (2)",
+     "tzatziki (2)",
+     "Antep platter (2)",
+     "no long wait times (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Antep%20Grillhaus%20Bielefeld%20Herforder%20Str.%20108%2C%2033602%20Bielefeld"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Antep%20Grillhaus%20Bielefeld"
+   }
+  },
+  {
+   "id": "best-dner-bielefeld",
+   "name": "BEST DÖNER BIELEFELD",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Döner",
+   "address": "Amtmann-Bullrich-Straße 8, 33719 Bielefeld-Heepen",
+   "lat": 52.0309048,
+   "lng": 8.6088325,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "土耳其薄饼",
+     "nameEn": "Lahmacun",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：土耳其薄饼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Doner kebab",
+    "note": "Google reviewers often mention: Lahmacun",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 679,
+    "checked": "2026-12",
+    "topics": [
+     "mango sauce (10)",
+     "veal doner (6)",
+     "falafel wrap (3)",
+     "XL döner (2)",
+     "doner sauces (2)",
+     "lahmacun (5)",
+     "crisp salad (2)",
+     "short wait time (3)",
+     "fresh salads (3)",
+     "crispy bread (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=BEST%20D%C3%96NER%20BIELEFELD%20Amtmann-Bullrich-Stra%C3%9Fe%208%2C%2033719%20Bielefeld-Heepen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20BEST%20D%C3%96NER%20BIELEFELD"
+   }
+  },
+  {
    "id": "cosa-nostra-bielefeld",
    "name": "Cosa Nostra Bielefeld",
    "nameZh": "",
    "category": "world",
-   "cuisine": "Pizza takeaway",
+   "cuisine": "披萨外卖",
    "address": "Herforder Str. 162, 33609 Bielefeld",
    "lat": 52.0355556,
    "lng": 8.5536111,
    "price": "€",
    "dishes": [
     {
+     "name": "纯素披萨",
+     "nameEn": "Vegan pizza",
+     "must": false
+    },
+    {
      "name": "披萨卷",
      "nameEn": "Pizza rolls",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：披萨卷",
+   "note": "谷歌评论常提到：纯素披萨、披萨卷",
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Pizza takeaway",
-    "note": "Google reviewers often mention: Pizza rolls",
+    "note": "Google reviewers often mention: Vegan pizza, Pizza rolls",
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1498,6 +1876,11 @@
     {
      "name": "前菜拼盘",
      "nameEn": "Antipasti",
+     "must": false
+    },
+    {
+     "name": "纯素披萨",
+     "nameEn": "Vegan pizza",
      "must": false
     },
     {
@@ -1712,6 +2095,286 @@
    }
   },
   {
+   "id": "yalla-habibi-restaurant",
+   "name": "Yalla Habibi Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "中东菜",
+   "address": "Kesselbrink 3, 33602 Bielefeld",
+   "lat": 52.0240125,
+   "lng": 8.5368301,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.8 分（725 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Middle Eastern",
+    "note": "Google 4.8 (725 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 725,
+    "checked": "2026-12",
+    "topics": [
+     "halloumi burger (5)",
+     "Yalla Habibi platter (2)",
+     "homemade falafel (2)",
+     "shawarma plate (3)",
+     "authentic shawarma (2)",
+     "chicken burrito (2)",
+     "Arabic cuisine (8)",
+     "friendly team (9)",
+     "Mandi (3)",
+     "homey feeling (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Yalla%20Habibi%20Restaurant%20Kesselbrink%203%2C%2033602%20Bielefeld"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Yalla%20Habibi%20Restaurant"
+   }
+  },
+  {
+   "id": "christos-restaurant",
+   "name": "Christos Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "希腊菜",
+   "address": "Otto-Brenner-Straße 81, 33607 Bielefeld",
+   "lat": 52.0171819,
+   "lng": 8.5666175,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Greek",
+    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 715,
+    "checked": "2026-12",
+    "topics": [
+     "Potato gratin (3)",
+     "lamb dishes (4)",
+     "handshake (10)",
+     "Galaktoboureko (2)",
+     "upscale Greek cuisine (3)",
+     "great (2)",
+     "meat platter (2)",
+     "beer garden (3)",
+     "Amuse-bouche (2)",
+     "mocha (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Christos%20Restaurant%20Otto-Brenner-Stra%C3%9Fe%2081%2C%2033607%20Bielefeld"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Christos%20Restaurant"
+   }
+  },
+  {
+   "id": "argentina-steakhouse",
+   "name": "Argentina Steakhouse",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "牛排馆",
+   "address": "Niederwall 47, 33602 Bielefeld",
+   "lat": 52.0179465,
+   "lng": 8.5340124,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：西冷牛排",
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Steak house",
+    "note": "Google reviewers often mention: Rump steak",
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 3007,
+    "checked": "2026-12",
+    "topics": [
+     "rump steak (7)",
+     "Chateaubriand (4)",
+     "escargots (3)",
+     "salad bar (31)",
+     "Volume (25)",
+     "Potato gratin (2)",
+     "beans with bacon (3)",
+     "Coziness (4)",
+     "platter for 2 people (2)",
+     "Argentine meat (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Argentina%20Steakhouse%20Niederwall%2047%2C%2033602%20Bielefeld"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Argentina%20Steakhouse"
+   }
+  },
+  {
+   "id": "habichtshhe-restaurant-event",
+   "name": "Habichtshöhe Restaurant & Events",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "Bodelschwinghstraße 79, 33604 Bielefeld",
+   "lat": 51.9928021,
+   "lng": 8.5457564,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": false
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：牛里脊、炸肉排",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": "Google reviewers often mention: Beef fillet, Schnitzel",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1999,
+    "checked": "2026-12",
+    "topics": [
+     "wedding reception (54)",
+     "outdoor area (14)",
+     "beer garden (24)",
+     "herb butter (11)",
+     "wedding venue (11)",
+     "beef fillet (7)",
+     "secular wedding ceremony (3)",
+     "chanterelles (3)",
+     "covered terrace (3)",
+     "schnitzel (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Habichtsh%C3%B6he%20Restaurant%20%26%20Events%20Bodelschwinghstra%C3%9Fe%2079%2C%2033604%20Bielefeld"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Habichtsh%C3%B6he%20Restaurant%20%26%20Events"
+   }
+  },
+  {
+   "id": "fontana-restaurant",
+   "name": "Fontana Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "东欧菜",
+   "address": "Cheruskerstraße 82, 33647 Bielefeld",
+   "lat": 51.9891318,
+   "lng": 8.4979044,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "巴尔干肉馅酥饼 Burek",
+     "nameEn": "Burek",
+     "must": true
+    },
+    {
+     "name": "巴尔干烤肉卷",
+     "nameEn": "Cevapcici",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：烤肉拼盘、巴尔干肉馅酥饼 Burek、巴尔干烤肉卷",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Eastern European",
+    "note": "Google reviewers often mention: Grill platter, Burek, Cevapcici",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 571,
+    "checked": "2026-12",
+    "topics": [
+     "grill platter (12)",
+     "burek (48)",
+     "Cevapcici (32)",
+     "Balkan cuisine (13)",
+     "mixed grill for 3 people (3)",
+     "köfte (3)",
+     "Balkan special burger (2)",
+     "lamb chop (2)",
+     "Trileçe (2)",
+     "ground meat dishes (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Fontana%20Restaurant%20Cheruskerstra%C3%9Fe%2082%2C%2033647%20Bielefeld"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Fontana%20Restaurant"
+   }
+  },
+  {
    "id": "la-bodega",
    "name": "La Bodega",
    "nameZh": "",
@@ -1762,6 +2425,185 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20La%20Bodega"
+   }
+  },
+  {
+   "id": "restaurant-kdw",
+   "name": "Restaurant KDW",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "希腊菜",
+   "address": "Wertherstraße 58, 33615 Bielefeld",
+   "lat": 52.0239088,
+   "lng": 8.5172974,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": false
+    },
+    {
+     "name": "肋眼牛排",
+     "nameEn": "Entrecôte",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：牛里脊、肋眼牛排",
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Greek",
+    "note": "Google reviewers often mention: Beef fillet, Entrecôte",
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1031,
+    "checked": "2026-12",
+    "topics": [
+     "free appetizers (6)",
+     "beef fillet (7)",
+     "rack of lamb (2)",
+     "entrecôte (3)",
+     "Greek coffee (2)",
+     "vegetarian main course (2)",
+     "rib eye (5)",
+     "fine dining (5)",
+     "cozy interior (2)",
+     "Volume (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20KDW%20Wertherstra%C3%9Fe%2058%2C%2033615%20Bielefeld"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Restaurant%20KDW"
+   }
+  },
+  {
+   "id": "syrtaki-bei-meister",
+   "name": "Syrtaki bei Meister",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "希腊菜",
+   "address": "Potsdamer Str. 121, 33719 Bielefeld",
+   "lat": 52.0140432,
+   "lng": 8.5984969,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：西冷牛排、烤肉拼盘",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Greek",
+    "note": "Google reviewers often mention: Rump steak, Grill platter",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 888,
+    "checked": "2026-12",
+    "topics": [
+     "ouzo on the house (9)",
+     "Greek yogurt with honey (3)",
+     "live music (14)",
+     "rump steak (2)",
+     "free ouzo (3)",
+     "sea bream (2)",
+     "rustic decor (2)",
+     "outdoor area (8)",
+     "grill platter (2)",
+     "complimentary dessert (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Syrtaki%20bei%20Meister%20Potsdamer%20Str.%20121%2C%2033719%20Bielefeld"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Syrtaki%20bei%20Meister"
+   }
+  },
+  {
+   "id": "medivino-bielefeld",
+   "name": "MEDIVINO - Bielefeld",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "地中海菜",
+   "address": "Klosterpl. 13, 33602 Bielefeld",
+   "lat": 52.02084,
+   "lng": 8.5277878,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "金枪鱼酱小牛肉",
+     "nameEn": "Vitello tonnato",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "炸鱿鱼",
+     "nameEn": "Calamari",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：金枪鱼酱小牛肉、Tapas、炸鱿鱼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mediterranean",
+    "note": "Google reviewers often mention: Vitello tonnato, Tapas, Calamari",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 690,
+    "checked": "2026-12",
+    "topics": [
+     "vitello tonnato (15)",
+     "outdoor area (16)",
+     "wine advice (23)",
+     "tapas (88)",
+     "Iberico pork cheeks (4)",
+     "sea bream (6)",
+     "goat cheese (5)",
+     "calamari (10)",
+     "porcini ravioli (3)",
+     "pistachio tiramisu (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=MEDIVINO%20-%20Bielefeld%20Klosterpl.%2013%2C%2033602%20Bielefeld"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20MEDIVINO%20-%20Bielefeld"
    }
   },
   {
@@ -1833,56 +2675,56 @@
    }
   },
   {
-   "id": "scaraba",
-   "name": "Scarabaé",
+   "id": "kostas-restaurant-greek-medi",
+   "name": "Kostas Restaurant greek mediterran cuisine",
    "nameZh": "",
    "category": "world",
-   "cuisine": "地中海菜",
-   "address": "Bleichstraße 41, 33607 Bielefeld",
-   "lat": 52.0231654,
-   "lng": 8.5458825,
-   "price": "€€",
+   "cuisine": "希腊菜",
+   "address": "Salzufler Str. 108, 33719 Bielefeld-Heepen",
+   "lat": 52.02772,
+   "lng": 8.61734,
+   "price": "€€€",
    "dishes": [
     {
-     "name": "羊腿",
-     "nameEn": "Lamb shank",
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：羊腿",
+   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Mediterranean",
-    "note": "Google reviewers often mention: Lamb shank",
+    "cuisine": "Greek",
+    "note": "Google reviewers often mention: House specialties (see Google review topics)",
     "warn": null,
     "tip": null,
     "michelin": null
    },
    "google": {
-    "rating": 4.6,
-    "count": 927,
+    "rating": 4.7,
+    "count": 671,
     "checked": "2026-12",
     "topics": [
-     "belly dancer (27)",
-     "Tagliata (3)",
-     "Shish tawook (2)",
-     "lamb shank (4)",
-     "king prawns (2)",
-     "corn-fed chicken (2)",
-     "friendly reception (11)",
-     "mezze platter (2)",
-     "well-maintained restrooms (2)",
-     "stylish decor (5)"
+     "Potato gratin (4)",
+     "fine dining (12)",
+     "outdoor area (5)",
+     "Amuse-bouche (2)",
+     "upscale Greek cuisine (4)",
+     "sea bream (2)",
+     "beer garden (5)",
+     "Greek wines (2)",
+     "2-course menu (2)",
+     "changing menu (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Scaraba%C3%A9%20Bleichstra%C3%9Fe%2041%2C%2033607%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Kostas%20Restaurant%20greek%20mediterran%20cuisine%20Salzufler%20Str.%20108%2C%2033719%20Bielefeld-Heepen"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Scaraba%C3%A9"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Kostas%20Restaurant%20greek%20mediterran%20cuisine"
    }
   },
   {
@@ -1977,6 +2819,11 @@
     {
      "name": "炸鹰嘴豆丸 Falafel",
      "nameEn": "Falafel",
+     "must": false
+    },
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
      "must": false
     }
    ],
@@ -2075,6 +2922,69 @@
    }
   },
   {
+   "id": "cerdo-breakfast-gelato-club-",
+   "name": "Cerdo •Breakfast & Gelato Club• (Giovanni L.)",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "早餐",
+   "address": "Heeperholz 10, 33719 Bielefeld",
+   "lat": 52.0200695,
+   "lng": 8.6005405,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "小面包",
+     "nameEn": "Bread rolls",
+     "must": true
+    },
+    {
+     "name": "土耳其炒蛋",
+     "nameEn": "Menemen",
+     "must": false
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：小面包、土耳其炒蛋、蛋糕",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Breakfast",
+    "note": "Google reviewers often mention: Bread rolls, Menemen, Cake",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 378,
+    "checked": "2026-12",
+    "topics": [
+     "bread rolls (14)",
+     "Mediterranean scrambled eggs (4)",
+     "Coziness (4)",
+     "fresh ingredients (17)",
+     "borek (2)",
+     "Menemen (2)",
+     "attentive staff (12)",
+     "cake (6)",
+     "friendly reception (7)",
+     "relaxed start to the day (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cerdo%20%E2%80%A2Breakfast%20%26%20Gelato%20Club%E2%80%A2%20%28Giovanni%20L.%29%20Heeperholz%2010%2C%2033719%20Bielefeld"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Cerdo%20%E2%80%A2Breakfast%20%26%20Gelato%20Club%E2%80%A2%20%28Giovanni%20L.%29"
+   }
+  },
+  {
    "id": "caf-gemach",
    "name": "Café Gemach",
    "nameZh": "",
@@ -2135,6 +3045,238 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Caf%C3%A9%20Gemach"
+   }
+  },
+  {
+   "id": "caf-knstlerei",
+   "name": "Café Künstlerei",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Turmstraße 10, 33615 Bielefeld",
+   "lat": 52.0301436,
+   "lng": 8.524489,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：蛋糕",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": "Google reviewers often mention: Cake",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 240,
+    "checked": "2026-12",
+    "topics": [
+     "homemade cakes (13)",
+     "cake (34)",
+     "Art exhibition (10)",
+     "gluten-free cakes (3)",
+     "homemade cakes (2)",
+     "cute tableware (2)",
+     "vegan options (5)",
+     "cozy cafe (6)",
+     "quiet coffee break (2)",
+     "Small bites (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20K%C3%BCnstlerei%20Turmstra%C3%9Fe%2010%2C%2033615%20Bielefeld"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Caf%C3%A9%20K%C3%BCnstlerei"
+   }
+  },
+  {
+   "id": "all-day-caf-bistro-papilio",
+   "name": "All-Day-Café & Bistro Papilio",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Im Marktkauf, Oldentruper Str. 236, 33719 Bielefeld",
+   "lat": 52.0099152,
+   "lng": 8.5954119,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "罗马披萨 Pinsa",
+     "nameEn": "Pinsa",
+     "must": true
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "柠檬水",
+     "nameEn": "Lemonade",
+     "must": false
+    },
+    {
+     "name": "松饼",
+     "nameEn": "Pancakes",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：罗马披萨 Pinsa、抹茶、柠檬水",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": "Google reviewers often mention: Pinsa, Matcha, Lemonade",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 131,
+    "checked": "2026-12",
+    "topics": [
+     "pinsa (29)",
+     "bubble waffles with ice cream (18)",
+     "cozy atmosphere (13)",
+     "soft serve (9)",
+     "matcha (8)",
+     "lemonade (8)",
+     "fresh ingredients (2)",
+     "topping (3)",
+     "pancakes (9)",
+     "nice team (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=All-Day-Caf%C3%A9%20%26%20Bistro%20Papilio%20Im%20Marktkauf%2C%20Oldentruper%20Str.%20236%2C%2033719%20Bielefeld"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20All-Day-Caf%C3%A9%20%26%20Bistro%20Papilio"
+   }
+  },
+  {
+   "id": "japanische-crepes-bubble-tea",
+   "name": "Japanische Crepes & Bubble Tea",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "可丽饼",
+   "address": "Bahnhofstraße 15, 33602 Bielefeld",
+   "lat": 52.0241407,
+   "lng": 8.5318962,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "珍珠奶茶",
+     "nameEn": "Bubble tea",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：珍珠奶茶",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Creperie",
+    "note": "Google reviewers often mention: Bubble tea",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 317,
+    "checked": "2026-12",
+    "topics": [
+     "bubble tea (65)",
+     "Japanese crepes (10)",
+     "crepe with cheesecake (5)",
+     "fresh preparation (13)",
+     "student discount (2)",
+     "vegan options (2)",
+     "friendly staff (10)",
+     "milk tea (2)",
+     "friendly staff (72)",
+     "caramel sauce (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Japanische%20Crepes%20%26%20Bubble%20Tea%20Bahnhofstra%C3%9Fe%2015%2C%2033602%20Bielefeld"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Japanische%20Crepes%20%26%20Bubble%20Tea"
+   }
+  },
+  {
+   "id": "torsten-schade-cafe-schumach",
+   "name": "Torsten Schade Cafe Schumacher",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Oldentruper Str. 56, 33604 Bielefeld",
+   "lat": 52.0130961,
+   "lng": 8.5585396,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "小面包",
+     "nameEn": "Bread rolls",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：蛋糕、小面包",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": "Google reviewers often mention: Cake, Bread rolls",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 268,
+    "checked": "2026-12",
+    "topics": [
+     "cake (51)",
+     "bread rolls (14)",
+     "homemade cake (4)",
+     "artisan bakery (4)",
+     "retro cafe (5)",
+     "marzipan cake (2)",
+     "wedding cake (2)",
+     "Cakes and tarts (2)",
+     "real bakery (2)",
+     "iced cocoa (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Torsten%20Schade%20Cafe%20Schumacher%20Oldentruper%20Str.%2056%2C%2033604%20Bielefeld"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Torsten%20Schade%20Cafe%20Schumacher"
    }
   },
   {
@@ -2294,6 +3436,175 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Irish%20Pub%20Bielefeld"
+   }
+  },
+  {
+   "id": "die-villa",
+   "name": "Die Villa",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Beckhausstraße 76, 33611 Bielefeld",
+   "lat": 52.0412356,
+   "lng": 8.5444854,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：自制柠檬水",
+   "warn": "高峰要等位",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": "Google reviewers often mention: Homemade lemonade",
+    "warn": "Expect a wait at peak times",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 580,
+    "checked": "2026-12",
+    "topics": [
+     "shisha (70)",
+     "shisha bar (15)",
+     "outdoor area (3)",
+     "albanian waitress (3)",
+     "terrace (8)",
+     "homemade lemonade (2)",
+     "Pipes (25)",
+     "very polite (5)",
+     "wait time (4)",
+     "bouncer (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Die%20Villa%20Beckhausstra%C3%9Fe%2076%2C%2033611%20Bielefeld"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Die%20Villa"
+   }
+  },
+  {
+   "id": "plan-b-bielefeld",
+   "name": "Plan B Bielefeld",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Friedrichstraße 65, 33615 Bielefeld",
+   "lat": 52.029408,
+   "lng": 8.5287654,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    },
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "must": false
+    },
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：汉堡、苹果酒、薯条",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": "Google reviewers often mention: Burger, Cider, Fries",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 523,
+    "checked": "2026-12",
+    "topics": [
+     "beer selection (31)",
+     "live acts (10)",
+     "fresh draft beers (3)",
+     "cozy pub (4)",
+     "burger (12)",
+     "cider (2)",
+     "fries (7)",
+     "regional beers (2)",
+     "concerts (2)",
+     "rock music (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Plan%20B%20Bielefeld%20Friedrichstra%C3%9Fe%2065%2C%2033615%20Bielefeld"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Plan%20B%20Bielefeld"
+   }
+  },
+  {
+   "id": "faces-lounge-bar-bielefeld",
+   "name": "Faces Lounge & Bar - Bielefeld",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "@ Légère Hotel, Neumarkt 2, 33602 Bielefeld",
+   "lat": 52.0257573,
+   "lng": 8.5366025,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：鸡尾酒",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": "Google reviewers often mention: Cocktails",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 185,
+    "checked": "2026-12",
+    "topics": [
+     "cocktail selection (29)",
+     "iPad menu (5)",
+     "cocktails (30)",
+     "cocktail bar (3)",
+     "Bar of the Year (3)",
+     "gin menu (2)",
+     "attentive team (4)",
+     "portions (3)",
+     "friendly team (2)",
+     "atmosphere (17)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Faces%20Lounge%20%26%20Bar%20-%20Bielefeld%20%40%20L%C3%A9g%C3%A8re%20Hotel%2C%20Neumarkt%202%2C%2033602%20Bielefeld"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Faces%20Lounge%20%26%20Bar%20-%20Bielefeld"
    }
   }
  ]

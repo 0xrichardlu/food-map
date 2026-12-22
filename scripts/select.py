@@ -5,8 +5,8 @@ import json, math, sys, re
 ROOT = '/Users/richard/Projects/food-map/scripts'
 from select_lib import CENTERS
 CHAINS = re.compile(r"mcdonald|burger king|starbucks|vapiano|l'osteria|five guys|hans im gl|peter pane|dean ?& ?david|coffee fellows|tim hortons|kfc|subway|sausalitos|cafe del sol|extrablatt|block house|maredo|jim block|nordsee|backwerk|kamps|le crobag|ditsch|wienerwald|enchilada|frittenwerk|bäckerei schüren|yormas|sushi circle|asia gourmet|mongo's|miss pepper|pottsalat|ristorante da vinci restaurant & bar|bulls ?& ?bears|nooch|cotidiano|green ?gold|immergrün|ruff's|batman|alex |cafe & bar celona|celona|bonchon|tantris|mongos|xiao |^xiao|markt|market|supermarkt|超市|asia ?shop|lieferservice|gmbh", re.I)
-QUOTA = {'german': 6, 'chinese': 5, 'japanese': 8, 'world': 8, 'cafe': 6, 'bar': 4}
-MINCOUNT = {'german': 300, 'chinese': 150, 'japanese': 150, 'world': 200, 'cafe': 120, 'bar': 120}
+QUOTA = {'german': 6, 'chinese': 5, 'japanese': 8, 'world': 8, 'cafe': 6, 'bar': 4, 'german2': 4, 'chinese2': 4, 'japanese2': 5, 'world2': 14, 'cafe2': 4, 'bar2': 4}
+MINCOUNT = {'german': 300, 'chinese': 150, 'japanese': 150, 'world': 200, 'cafe': 120, 'bar': 120, 'german2': 250, 'chinese2': 100, 'japanese2': 120, 'world2': 150, 'cafe2': 100, 'bar2': 100}
 city = sys.argv[1]
 lat0, lng0, R = CENTERS[city]
 L = json.load(open(f'{ROOT}/out/{city}-list.json'))
@@ -37,13 +37,13 @@ for cat, lists in pick.items():
                 seen.add(l[i]['href']); seen.add(l[i]['name']); chosen.append(l[i])
         i += 1
     out[cat] = chosen
-CNAME = {'koeln': 'Köln', 'muenster': 'Münster'}.get(city, city.capitalize())
+CNAME = {'koeln': 'Köln', 'muenster': 'Münster', 'duesseldorf': 'Düsseldorf'}.get(city, city.capitalize())
 Q = {}
 for cat, items in out.items():
     for it in items:
         sid = re.sub(r'[^a-z0-9]+', '-', it['name'].lower().encode('ascii', 'ignore').decode()).strip('-')[:28] or f'{cat}-{len(Q)}'
         while sid in Q: sid += 'x'
-        Q[sid] = f"{it['name']} {CNAME}"; it['cat'] = cat; it['sid'] = sid
+        Q[sid] = f"{it['name']} {CNAME}"; it['cat'] = cat.rstrip('2'); it['sid'] = sid
 for m in mich:
     sid = 'm-' + re.sub(r'[^a-z0-9]+', '-', m['name'].lower().encode('ascii', 'ignore').decode()).strip('-')[:26]
     Q[sid] = f"{m['name']} Restaurant {CNAME}"

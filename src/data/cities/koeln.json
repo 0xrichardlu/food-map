@@ -1003,7 +1003,7 @@
    "name": "Vellini Köln",
    "nameZh": "",
    "category": "german",
-   "cuisine": "Eclectic restaurant",
+   "cuisine": "创意料理",
    "address": "Eigelstein 143, 50668 Köln",
    "lat": 50.9497825,
    "lng": 6.9567392,
@@ -1130,14 +1130,150 @@
    }
   },
   {
-   "id": "augustiner-am-heumarkt",
-   "name": "Augustiner am Heumarkt",
+   "id": "bei-oma-kleinmann",
+   "name": "Bei Oma Kleinmann",
    "nameZh": "",
    "category": "german",
-   "cuisine": "巴伐利亚菜",
-   "address": "Heumarkt 42-44, 50667 Köln",
-   "lat": 50.9367429,
-   "lng": 6.9611552,
+   "cuisine": "餐厅",
+   "address": "Zülpicher Str. 9, 50674 Köln",
+   "lat": 50.92961,
+   "lng": 6.9382783,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "炸小牛排",
+     "nameEn": "Veal schnitzel",
+     "must": true
+    },
+    {
+     "name": "煎土豆",
+     "nameEn": "Pan-fried potatoes",
+     "must": true
+    },
+    {
+     "name": "猎人酱肉排",
+     "nameEn": "Hunter sauce",
+     "must": false
+    },
+    {
+     "name": "芝士炸肉排",
+     "nameEn": "Cheese schnitzel",
+     "must": false
+    },
+    {
+     "name": "纯素炸肉排",
+     "nameEn": "Vegan schnitzel",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：炸小牛排、煎土豆、猎人酱肉排",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google reviewers often mention: Veal schnitzel, Pan-fried potatoes, Hunter sauce",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 4827,
+    "checked": "2026-12",
+    "topics": [
+     "schnitzel, mentioned in 1,504 reviews",
+     "bar seating (46)",
+     "veal schnitzel (38)",
+     "portions (243)",
+     "outdoor area (17)",
+     "pan-fried potatoes (84)",
+     "hunter sauce (13)",
+     "cheese schnitzel (11)",
+     "vegan schnitzel (10)",
+     "cordon bleu (14)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bei%20Oma%20Kleinmann%20Z%C3%BClpicher%20Str.%209%2C%2050674%20K%C3%B6ln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Bei%20Oma%20Kleinmann"
+   }
+  },
+  {
+   "id": "gaststtte-lommerzheim",
+   "name": "Gaststätte Lommerzheim",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德式酒馆",
+   "address": "Siegesstraße 18, 50679 Köln",
+   "lat": 50.9386073,
+   "lng": 6.9736668,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "猪排",
+     "nameEn": "Pork chop",
+     "must": true
+    },
+    {
+     "name": "烤香肠",
+     "nameEn": "Bratwurst",
+     "must": true
+    },
+    {
+     "name": "土豆沙拉",
+     "nameEn": "Potato salad",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：猪排、烤香肠、土豆沙拉",
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Gastropub",
+    "note": "Google reviewers often mention: Pork chop, Bratwurst, Potato salad",
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 4695,
+    "checked": "2026-12",
+    "topics": [
+     "pork chop (637)",
+     "bratwurst (36)",
+     "vaulted cellar (27)",
+     "beer garden (19)",
+     "potato salad (58)",
+     "Lommi (19)",
+     "Cologne pub (21)",
+     "quaint pub (35)",
+     "cult pub (23)",
+     "cash only (18)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gastst%C3%A4tte%20Lommerzheim%20Siegesstra%C3%9Fe%2018%2C%2050679%20K%C3%B6ln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Gastst%C3%A4tte%20Lommerzheim"
+   }
+  },
+  {
+   "id": "gilden-brauhaus",
+   "name": "Gilden Brauhaus",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "自酿啤酒屋",
+   "address": "Clevischer Ring 121, 51063 Mülheim",
+   "lat": 50.9711343,
+   "lng": 7.0062689,
    "price": "€€",
    "dishes": [
     {
@@ -1146,8 +1282,8 @@
      "must": true
     },
     {
-     "name": "奥古斯丁啤酒",
-     "nameEn": "Augustiner beer",
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
      "must": true
     },
     {
@@ -1156,50 +1292,171 @@
      "must": false
     },
     {
-     "name": "大头菜炸排",
-     "nameEn": "Kohlrabi schnitzel",
+     "name": "醋焖牛肉 Sauerbraten",
+     "nameEn": "Sauerbraten",
      "must": false
     },
     {
-     "name": "牛脸肉",
-     "nameEn": "Beef cheeks",
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：Kölsch 啤酒、奥古斯丁啤酒、烤猪肘",
-   "warn": "比较吵",
+   "note": "谷歌评论常提到：Kölsch 啤酒、炸肉排、烤猪肘",
+   "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Bavarian",
-    "note": "Google reviewers often mention: Kölsch, Augustiner beer, Pork knuckle",
-    "warn": "Can be loud",
+    "cuisine": "Brewpub",
+    "note": "Google reviewers often mention: Kölsch, Schnitzel, Pork knuckle",
+    "warn": null,
     "tip": null,
     "michelin": null
    },
    "google": {
     "rating": 4.7,
-    "count": 6999,
+    "count": 3845,
     "checked": "2026-12",
     "topics": [
-     "Kölsch (72)",
-     "Augustiner beer (79)",
-     "outdoor area (36)",
-     "pork knuckle (227)",
-     "Kohlrabi schnitzel (10)",
-     "Bavarian brewery (44)",
-     "beef cheeks (29)",
-     "morning drinks (32)",
-     "Helles (37)",
-     "Volume (260)"
+     "Kölsch (128)",
+     "schnitzel (43)",
+     "outdoor area (12)",
+     "beer garden (45)",
+     "pork knuckle (25)",
+     "portions (157)",
+     "sauerbraten (14)",
+     "grill platter (18)",
+     "cordon bleu (13)",
+     "traditional home cooking (17)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Augustiner%20am%20Heumarkt%20Heumarkt%2042-44%2C%2050667%20K%C3%B6ln"
+    "url": "https://www.google.com/maps/search/?api=1&query=Gilden%20Brauhaus%20Clevischer%20Ring%20121%2C%2051063%20M%C3%BClheim"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Augustiner%20am%20Heumarkt"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Gilden%20Brauhaus"
+   }
+  },
+  {
+   "id": "craftbeer-corner",
+   "name": "Craftbeer Corner",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "自酿啤酒屋",
+   "address": "Martinstraße 32, 50667 Köln",
+   "lat": 50.9372589,
+   "lng": 6.9588672,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "生啤",
+     "nameEn": "Beers on tap",
+     "must": true
+    },
+    {
+     "name": "Kölsch 啤酒",
+     "nameEn": "Kölsch",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：生啤、Kölsch 啤酒",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Brewpub",
+    "note": "Google reviewers often mention: Beers on tap, Kölsch",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1845,
+    "checked": "2026-12",
+    "topics": [
+     "german craft beer (8)",
+     "board games (15)",
+     "balcony (12)",
+     "rooftop terrace (5)",
+     "rotating beers (8)",
+     "beers on tap (13)",
+     "IPA selection (3)",
+     "tap takeover (9)",
+     "can and bottle selection (5)",
+     "Kölsch (48)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Craftbeer%20Corner%20Martinstra%C3%9Fe%2032%2C%2050667%20K%C3%B6ln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Craftbeer%20Corner"
+   }
+  },
+  {
+   "id": "club-astoria",
+   "name": "Club Astoria",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "餐厅",
+   "address": "Guts-Muths-Weg 3, 50933 Lindenthal",
+   "lat": 50.9311075,
+   "lng": 6.8777103,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "烤鹅",
+     "nameEn": "Goose",
+     "must": true
+    },
+    {
+     "name": "维也纳炸小牛排",
+     "nameEn": "Wiener Schnitzel",
+     "must": true
+    },
+    {
+     "name": "Kölsch 啤酒",
+     "nameEn": "Kölsch",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：烤鹅、维也纳炸小牛排、Kölsch 啤酒",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google reviewers often mention: Goose, Wiener Schnitzel, Kölsch",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 2070,
+    "checked": "2026-12",
+    "topics": [
+     "lake view (151)",
+     "beer garden (163)",
+     "view of the pond (24)",
+     "terrace (47)",
+     "goose (17)",
+     "view of Adenauerweiher (9)",
+     "outdoor area (18)",
+     "Wiener Schnitzel (9)",
+     "Kölsch (13)",
+     "wedding reception (29)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Club%20Astoria%20Guts-Muths-Weg%203%2C%2050933%20Lindenthal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Club%20Astoria"
    }
   },
   {
@@ -1340,7 +1597,7 @@
    "name": "Bambuu Steamed Noodles",
    "nameZh": "",
    "category": "chinese",
-   "cuisine": "Chinese noodle restaurant",
+   "cuisine": "中式面馆",
    "address": "Limburger Str. 5, 50672 Köln",
    "lat": 50.9390852,
    "lng": 6.9387635,
@@ -1503,6 +1760,60 @@
    }
   },
   {
+   "id": "x-noodle-inn",
+   "name": "Noodle Inn",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "中式面馆",
+   "address": "Ebertpl. 14-16, 50668 Köln",
+   "lat": 50.9499937,
+   "lng": 6.958218,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "Biangbiang 面",
+     "nameEn": "Biang Biang noodles",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：Biangbiang 面",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chinese noodle",
+    "note": "Google reviewers often mention: Biang Biang noodles",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 148,
+    "checked": "2026-12",
+    "topics": [
+     "hand pulled noodles (16)",
+     "Biang Biang noodles (3)",
+     "spicy noodles (2)",
+     "portions (9)",
+     "vegan options (2)",
+     "authentic chinese food (3)",
+     "Generous portions (2)",
+     "quick preparation (2)",
+     "ordering process (2)",
+     "fresh dishes (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Noodle%20Inn%20Ebertpl.%2014-16%2C%2050668%20K%C3%B6ln"
+   },
+   "xhs": {
+    "summary": "小红书热门笔记推荐",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Noodle%20Inn"
+   }
+  },
+  {
    "id": "x-lai-de",
    "name": "Lai de Hao",
    "nameZh": "",
@@ -1573,9 +1884,14 @@
      "must": true
     },
     {
+     "name": "手工面",
+     "nameEn": "Handmade noodles",
+     "must": true
+    },
+    {
      "name": "黄瓜沙拉",
      "nameEn": "Cucumber salad",
-     "must": true
+     "must": false
     },
     {
      "name": "牛肉面",
@@ -1583,13 +1899,13 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：馄饨、黄瓜沙拉、牛肉面",
+   "note": "谷歌评论常提到：馄饨、手工面、黄瓜沙拉",
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Chinese",
-    "note": "Google reviewers often mention: Wontons, Cucumber salad, Beef Noodle Soup",
+    "note": "Google reviewers often mention: Wontons, Handmade noodles, Cucumber salad",
     "warn": null,
     "tip": null,
     "michelin": null,
@@ -1632,6 +1948,11 @@
    "price": "€",
    "dishes": [
     {
+     "name": "新疆菜",
+     "nameEn": "Uyghur food",
+     "must": true
+    },
+    {
      "name": "手拉面",
      "nameEn": "Hand-pulled noodles",
      "must": true
@@ -1639,7 +1960,7 @@
     {
      "name": "手抓饭",
      "nameEn": "Plov",
-     "must": true
+     "must": false
     },
     {
      "name": "饺子 / 丸子",
@@ -1647,23 +1968,18 @@
      "must": false
     },
     {
-     "name": "土耳其饺子",
-     "nameEn": "Manti",
-     "must": false
-    },
-    {
-     "name": "新疆拌面 Laghman",
-     "nameEn": "Lagman",
+     "name": "炒面",
+     "nameEn": "Fried noodles",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：手拉面、手抓饭、饺子 / 丸子",
+   "note": "谷歌评论常提到：新疆菜、手拉面、手抓饭",
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Hand-pulled noodles, Plov, Dumplings",
+    "note": "Google reviewers often mention: Uyghur food, Hand-pulled noodles, Plov",
     "warn": null,
     "tip": null,
     "michelin": null,
@@ -1699,7 +2015,7 @@
    "name": "Dongwu Chinese Kitchen Köln",
    "nameZh": "",
    "category": "chinese",
-   "cuisine": "Chinese noodle restaurant",
+   "cuisine": "中式面馆",
    "address": "Roonstraße 8, 50674 Köln",
    "lat": 50.9297446,
    "lng": 6.9404841,
@@ -1711,18 +2027,23 @@
      "must": false
     },
     {
+     "name": "手工面",
+     "nameEn": "Handmade noodles",
+     "must": true
+    },
+    {
      "name": "黄瓜沙拉",
      "nameEn": "Cucumber salad",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：担担面、黄瓜沙拉",
+   "note": "谷歌评论常提到：担担面、手工面、黄瓜沙拉",
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Chinese noodle",
-    "note": "Google reviewers often mention: Dan dan noodles, Cucumber salad",
+    "note": "Google reviewers often mention: Dan dan noodles, Handmade noodles, Cucumber salad",
     "warn": null,
     "tip": null,
     "michelin": null,
@@ -1768,15 +2089,25 @@
      "name": "麻辣烫",
      "nameEn": "Malatang",
      "must": true
+    },
+    {
+     "name": "牛骨汤",
+     "nameEn": "Beef Broth",
+     "must": true
+    },
+    {
+     "name": "汤",
+     "nameEn": "Soups",
+     "must": false
     }
    ],
-   "note": "谷歌评论常提到：麻辣烫",
+   "note": "谷歌评论常提到：麻辣烫、牛骨汤、汤",
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Chinese",
-    "note": "Google reviewers often mention: Malatang",
+    "note": "Google reviewers often mention: Malatang, Beef Broth, Soups",
     "warn": null,
     "tip": null,
     "michelin": null,
@@ -1819,6 +2150,11 @@
    "price": "€",
    "dishes": [
     {
+     "name": "手工面",
+     "nameEn": "Handmade noodles",
+     "must": true
+    },
+    {
      "name": "Biangbiang 面",
      "nameEn": "Biang biang noodles",
      "must": true
@@ -1826,7 +2162,7 @@
     {
      "name": "珍珠奶茶",
      "nameEn": "Bubble tea",
-     "must": true
+     "must": false
     },
     {
      "name": "泡菜",
@@ -1834,13 +2170,13 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：Biangbiang 面、珍珠奶茶、泡菜",
+   "note": "谷歌评论常提到：手工面、Biangbiang 面、珍珠奶茶",
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Chinese",
-    "note": "Google reviewers often mention: Biang biang noodles, Bubble tea, Kimchi",
+    "note": "Google reviewers often mention: Handmade noodles, Biang biang noodles, Bubble tea",
     "warn": null,
     "tip": null,
     "michelin": null,
@@ -2687,6 +3023,268 @@
    }
   },
   {
+   "id": "tsukiji",
+   "name": "Tsukiji",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Zülpicher Pl. 4a, 50674 Köln",
+   "lat": 50.930927,
+   "lng": 6.9401784,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "寿司拼盘",
+     "nameEn": "Sushi platter",
+     "must": true
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": false
+    },
+    {
+     "name": "抹茶提拉米苏",
+     "nameEn": "Matcha Tiramisu",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：寿司拼盘、章鱼、抹茶提拉米苏",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": "Google reviewers often mention: Sushi platter, Octopus, Matcha Tiramisu",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1043,
+    "checked": "2026-12",
+    "topics": [
+     "sushi platter (11)",
+     "vegan gyoza (6)",
+     "outdoor area (6)",
+     "creative sushi (4)",
+     "courtyard (6)",
+     "octopus (6)",
+     "Matcha Tiramisu (5)",
+     "smoky duck (2)",
+     "spicy tofu (2)",
+     "shrimp tempura (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Tsukiji%20Z%C3%BClpicher%20Pl.%204a%2C%2050674%20K%C3%B6ln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Tsukiji"
+   }
+  },
+  {
+   "id": "minsu-restaurant-kln",
+   "name": "Minsu Restaurant Köln",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲融合菜",
+   "address": "Mindener Str. 2 ecke, 50679 Köln",
+   "lat": 50.9370542,
+   "lng": 6.9719766,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": true
+    },
+    {
+     "name": "红咖喱",
+     "nameEn": "Red curry",
+     "must": true
+    },
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    },
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "must": false
+    },
+    {
+     "name": "寿司拼盘",
+     "nameEn": "Sushi platter",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：越南河粉 Pho、红咖喱、鸭肉",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian fusion",
+    "note": "Google reviewers often mention: Pho, Red curry, Duck",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1009,
+    "checked": "2026-12",
+    "topics": [
+     "Pho (19)",
+     "red curry (13)",
+     "outdoor area (7)",
+     "duck (25)",
+     "Vietnamese food (11)",
+     "38 Surf & Turf (2)",
+     "crispy duck (2)",
+     "sushi platter (2)",
+     "beautiful presentation (16)",
+     "summer rolls (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Minsu%20Restaurant%20K%C3%B6ln%20Mindener%20Str.%202%20ecke%2C%2050679%20K%C3%B6ln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Minsu%20Restaurant%20K%C3%B6ln"
+   }
+  },
+  {
+   "id": "sushi-nakoyashi",
+   "name": "Sushi-Nakoyashi",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "Quincy Center, Breite Str. 80-90/1. OG, 50667 Köln",
+   "lat": 50.9390328,
+   "lng": 6.9487337,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 7929,
+    "checked": "2026-12",
+    "topics": [
+     "cat robot (138)",
+     "all-you-can-eat (581)",
+     "ordering via tablet (78)",
+     "vegetarian options (21)",
+     "hot food (61)",
+     "atmosphere (766)",
+     "all you can eat sushi (33)",
+     "attentive staff (31)",
+     "food quality (54)",
+     "central location (14)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sushi-Nakoyashi%20Quincy%20Center%2C%20Breite%20Str.%2080-90/1.%20OG%2C%2050667%20K%C3%B6ln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Sushi-Nakoyashi"
+   }
+  },
+  {
+   "id": "ramen-bar-takezo-kln",
+   "name": "Ramen Bar Takezo Köln",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "拉面",
+   "address": "Mathiasstraße 24-26, 50676 Köln",
+   "lat": 50.9334138,
+   "lng": 6.9595157,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "拉面",
+     "nameEn": "Authentic ramen",
+     "must": true
+    },
+    {
+     "name": "酱油拉面",
+     "nameEn": "Shoyu ramen",
+     "must": true
+    },
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": false
+    },
+    {
+     "name": "担担面",
+     "nameEn": "Tantanmen",
+     "must": false
+    },
+    {
+     "name": "五花肉",
+     "nameEn": "Pork belly",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：拉面、酱油拉面、唐扬炸鸡",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ramen",
+    "note": "Google reviewers often mention: Authentic ramen, Shoyu ramen, Karaage",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 3914,
+    "checked": "2026-12",
+    "topics": [
+     "authentic ramen (41)",
+     "vegan options (46)",
+     "shoyu ramen (26)",
+     "karaage (25)",
+     "tantanmen (10)",
+     "pork belly (13)",
+     "authentic food (50)",
+     "ramen bar (19)",
+     "Takezo Miso Ramen (8)",
+     "portions (51)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ramen%20Bar%20Takezo%20K%C3%B6ln%20Mathiasstra%C3%9Fe%2024-26%2C%2050676%20K%C3%B6ln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Ramen%20Bar%20Takezo%20K%C3%B6ln"
+   }
+  },
+  {
    "id": "x-tapeo",
    "name": "Tapeo & Co.",
    "nameZh": "",
@@ -2926,6 +3524,142 @@
    }
   },
   {
+   "id": "zaman-restaurant",
+   "name": "Zaman Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "清真餐厅",
+   "address": "Deutz-Kalker Str. 142, 50679 Köln",
+   "lat": 50.9364803,
+   "lng": 6.9920796,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "阿达纳烤串",
+     "nameEn": "Adana kebab",
+     "must": true
+    },
+    {
+     "name": "库纳法甜点",
+     "nameEn": "Kunafa",
+     "must": false
+    },
+    {
+     "name": "羊肉",
+     "nameEn": "Lamb",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：烤肉拼盘、阿达纳烤串、库纳法甜点",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Halal",
+    "note": "Google reviewers often mention: Grill platter, Adana kebab, Kunafa",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 8501,
+    "checked": "2026-12",
+    "topics": [
+     "grill platter (71)",
+     "Adana kebab (45)",
+     "Turkish restaurant (77)",
+     "attentive staff (128)",
+     "kunafa (13)",
+     "grill platter (32)",
+     "fresh bread (27)",
+     "restaurant in Cologne (25)",
+     "lamb (56)",
+     "fresh ingredients (133)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Zaman%20Restaurant%20Deutz-Kalker%20Str.%20142%2C%2050679%20K%C3%B6ln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Zaman%20Restaurant"
+   }
+  },
+  {
+   "id": "mde-restaurant",
+   "name": "ÂMÂDE Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "土耳其菜",
+   "address": "Rolshover Str. 233, 51105 Porz",
+   "lat": 50.9204909,
+   "lng": 6.999416,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": true
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "库纳法甜点",
+     "nameEn": "Kunafa",
+     "must": false
+    },
+    {
+     "name": "阿达纳烤串",
+     "nameEn": "Adana",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：西冷牛排、烤肉拼盘、库纳法甜点",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": "Google reviewers often mention: Rump steak, Grill platter, Kunafa",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 4675,
+    "checked": "2026-12",
+    "topics": [
+     "Hussam (50)",
+     "rump steak (10)",
+     "grill platter (14)",
+     "prayer room (10)",
+     "waiter Hussam (16)",
+     "friendly reception (30)",
+     "kunafa (13)",
+     "Beyti (6)",
+     "Veda (9)",
+     "Adana (12)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=%C3%82M%C3%82DE%20Restaurant%20Rolshover%20Str.%20233%2C%2051105%20Porz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20%C3%82M%C3%82DE%20Restaurant"
+   }
+  },
+  {
    "id": "emessa-cafe-restaurant",
    "name": "Emessa Cafe & Restaurant",
    "nameZh": "",
@@ -2976,6 +3710,79 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Emessa%20Cafe%20%26%20Restaurant"
+   }
+  },
+  {
+   "id": "mem-et",
+   "name": "MEM-ET",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "土耳其菜",
+   "address": "Aachener Str. 25, 50674 Köln",
+   "lat": 50.9363407,
+   "lng": 6.9352645,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": true
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": false
+    },
+    {
+     "name": "土耳其卷饼 Dürüm",
+     "nameEn": "Dürüm",
+     "must": false
+    },
+    {
+     "name": "小牛肉",
+     "nameEn": "Veal",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：旋转烤肉 Döner、自制面包、炸鹰嘴豆丸 Falafel",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": "Google reviewers often mention: Doner kebab, Homemade bread, Falafel",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1779,
+    "checked": "2026-12",
+    "topics": [
+     "doner kebab (423)",
+     "homemade bread (33)",
+     "freshly baked bread (26)",
+     "falafel (56)",
+     "doner kebab plate (26)",
+     "dürüm (54)",
+     "veal (24)",
+     "fresh salads (16)",
+     "beef doner (7)",
+     "vegetable döner (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=MEM-ET%20Aachener%20Str.%2025%2C%2050674%20K%C3%B6ln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20MEM-ET"
    }
   },
   {
@@ -3100,119 +3907,182 @@
    }
   },
   {
-   "id": "11-burgers-bar",
-   "name": "11 Burgers & Bar",
+   "id": "enat-thiopisches-restaurant",
+   "name": "Enat Äthiopisches Restaurant",
    "nameZh": "",
    "category": "world",
-   "cuisine": "汉堡",
-   "address": "Blaubach 6-8, 50676 Köln",
-   "lat": 50.9328456,
-   "lng": 6.955838,
+   "cuisine": "埃塞俄比亚菜",
+   "address": "Remscheider Str. 45, 51103 Köln-Kalk",
+   "lat": 50.9446569,
+   "lng": 7.0056225,
    "price": "€€",
    "dishes": [
     {
-     "name": "压扁汉堡",
-     "nameEn": "Smash burger",
-     "must": true
-    },
-    {
-     "name": "螺旋薯条",
-     "nameEn": "Curly Fries",
-     "must": true
-    },
-    {
-     "name": "松露薯条",
-     "nameEn": "Truffle fries",
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：压扁汉堡、螺旋薯条、松露薯条",
+   "note": "谷歌 4.9 分（806 条评价）",
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Hamburger",
-    "note": "Google reviewers often mention: Smash burger, Curly Fries, Truffle fries",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 1620,
-    "checked": "2026-12",
-    "topics": [
-     "smash burger (19)",
-     "new york burger (9)",
-     "paneer burger (8)",
-     "vegan burgers (9)",
-     "V11 burger (6)",
-     "juicy burgers (11)",
-     "Curly Fries (16)",
-     "crispy fries (9)",
-     "truffle fries (5)",
-     "samosas (3)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=11%20Burgers%20%26%20Bar%20Blaubach%206-8%2C%2050676%20K%C3%B6ln"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%2011%20Burgers%20%26%20Bar"
-   }
-  },
-  {
-   "id": "pizz-neapolitanisches-rezept",
-   "name": "PiZz Neapolitanisches Rezept",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "意大利菜",
-   "address": "Friesenwall 54, 50672 Köln",
-   "lat": 50.9385684,
-   "lng": 6.9409142,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "那不勒斯披萨",
-     "nameEn": "Neapolitan pizza",
-     "must": true
-    }
-   ],
-   "note": "谷歌评论常提到：那不勒斯披萨",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Italian",
-    "note": "Google reviewers often mention: Neapolitan pizza",
+    "cuisine": "Ethiopian",
+    "note": "Google 4.9 (806 reviews)",
     "warn": null,
     "tip": null,
     "michelin": null
    },
    "google": {
     "rating": 4.9,
-    "count": 619,
+    "count": 806,
     "checked": "2026-12",
     "topics": [
-     "Neapolitan pizza (29)",
-     "quality of toppings (6)",
-     "outdoor area (10)",
-     "airy crust (3)",
-     "espresso on the house (3)",
-     "buffalo mozzarella (3)",
-     "Italian soda (2)",
-     "Italian beer (4)",
-     "Montanara (2)",
-     "pork pizza (2)"
+     "coffee ceremony (41)",
+     "coffee roasting (13)",
+     "Ethiopian beer (8)",
+     "complimentary sparkling wine (3)",
+     "Enat platter (13)",
+     "gomen kitfo (2)",
+     "welcoming staff (21)",
+     "authentic decor (5)",
+     "coffee with incense (2)",
+     "warm welcome (30)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=PiZz%20Neapolitanisches%20Rezept%20Friesenwall%2054%2C%2050672%20K%C3%B6ln"
+    "url": "https://www.google.com/maps/search/?api=1&query=Enat%20%C3%84thiopisches%20Restaurant%20Remscheider%20Str.%2045%2C%2051103%20K%C3%B6ln-Kalk"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20PiZz%20Neapolitanisches%20Rezept"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Enat%20%C3%84thiopisches%20Restaurant"
+   }
+  },
+  {
+   "id": "hanedan-restaurant-kln-mlhei",
+   "name": "Hanedan Restaurant - Köln Mülheim",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "土耳其菜",
+   "address": "Peter-Huppertz-Straße 1-3, 51063 Mülheim",
+   "lat": 50.9689895,
+   "lng": 7.0111962,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": true
+    },
+    {
+     "name": "生牛肉片",
+     "nameEn": "Carpaccio",
+     "must": false
+    },
+    {
+     "name": "库纳法甜点",
+     "nameEn": "Kunafa",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：烤肉拼盘、西冷牛排、生牛肉片",
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": "Google reviewers often mention: Grill platter, Rump steak, Carpaccio",
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 2282,
+    "checked": "2026-12",
+    "topics": [
+     "grill platter (21)",
+     "rump steak (9)",
+     "attentive staff (45)",
+     "Volume (26)",
+     "friendly reception (25)",
+     "carpaccio (7)",
+     "kunafa (8)",
+     "meze (4)",
+     "Hanedan Restaurant (4)",
+     "staff attentiveness (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Hanedan%20Restaurant%20-%20K%C3%B6ln%20M%C3%BClheim%20Peter-Huppertz-Stra%C3%9Fe%201-3%2C%2051063%20M%C3%BClheim"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Hanedan%20Restaurant%20-%20K%C3%B6ln%20M%C3%BClheim"
+   }
+  },
+  {
+   "id": "the-namos-restaurant",
+   "name": "The Namos Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "地中海菜",
+   "address": "Maastrichter Str. 6-8, 50672 Köln",
+   "lat": 50.9384181,
+   "lng": 6.9382791,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "松露意面",
+     "nameEn": "Truffle pasta",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：松露意面、Tapas",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mediterranean",
+    "note": "Google reviewers often mention: Truffle pasta, Tapas",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1959,
+    "checked": "2026-12",
+    "topics": [
+     "truffle pasta (41)",
+     "live piano (5)",
+     "live music (30)",
+     "Cocomisu (9)",
+     "outdoor area (5)",
+     "tapas (49)",
+     "attentive staff (28)",
+     "background music (4)",
+     "comfortable chairs (3)",
+     "cocktails (81)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Namos%20Restaurant%20Maastrichter%20Str.%206-8%2C%2050672%20K%C3%B6ln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20The%20Namos%20Restaurant"
    }
   },
   {
@@ -3493,6 +4363,278 @@
    }
   },
   {
+   "id": "die-mehlwerkstatt",
+   "name": "Die Mehlwerkstatt",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "面包房",
+   "address": "Venloer Str. 202, 50823 Ehrenfeld",
+   "lat": 50.9463844,
+   "lng": 6.9253019,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon rolls",
+     "must": true
+    },
+    {
+     "name": "焗蜗牛",
+     "nameEn": "Snails",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：肉桂卷、焗蜗牛",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bakery",
+    "note": "Google reviewers often mention: Cinnamon rolls, Snails",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1886,
+    "checked": "2026-12",
+    "topics": [
+     "cinnamon rolls (65)",
+     "vegan options (35)",
+     "view into the bakery (6)",
+     "Baby changing (38)",
+     "walnut (11)",
+     "outdoor seating (4)",
+     "chocolate body wrap (9)",
+     "snails (36)",
+     "flour workshop (8)",
+     "yeast twist (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Die%20Mehlwerkstatt%20Venloer%20Str.%20202%2C%2050823%20Ehrenfeld"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Die%20Mehlwerkstatt"
+   }
+  },
+  {
+   "id": "caf-sisu",
+   "name": "Café Sisu",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "早餐",
+   "address": "Hohe Pforte 29, 50676 Köln",
+   "lat": 50.9340199,
+   "lng": 6.9561739,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "番茄炖蛋 Shakshuka",
+     "nameEn": "Shakshuka",
+     "must": true
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado toast",
+     "must": false
+    },
+    {
+     "name": "土耳其炒蛋",
+     "nameEn": "Menemen",
+     "must": false
+    },
+    {
+     "name": "土耳其饺子",
+     "nameEn": "Manti",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：蛋糕、番茄炖蛋 Shakshuka、牛油果吐司",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Breakfast",
+    "note": "Google reviewers often mention: Cake, Shakshuka, Avocado toast",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 671,
+    "checked": "2026-12",
+    "topics": [
+     "cake (43)",
+     "Shakshuka (15)",
+     "turkish eggs (4)",
+     "avocado toast (11)",
+     "homemade cake (7)",
+     "bienenstich pancakes (6)",
+     "family-run cafe (10)",
+     "Menemen (6)",
+     "fresh ingredients (34)",
+     "manti (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Sisu%20Hohe%20Pforte%2029%2C%2050676%20K%C3%B6ln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Caf%C3%A9%20Sisu"
+   }
+  },
+  {
+   "id": "meramanis-coffee-roaster",
+   "name": "Meramanis Coffee Roaster",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡烘焙",
+   "address": "Krefelder Str. 7-9, 50670 Köln",
+   "lat": 50.9497798,
+   "lng": 6.9526722,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
+     "must": true
+    },
+    {
+     "name": "手冲",
+     "nameEn": "Filter coffee",
+     "must": true
+    },
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": false
+    },
+    {
+     "name": "抹茶拿铁",
+     "nameEn": "Matcha latte",
+     "must": false
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：香蕉面包、手冲、Flat White",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee roastery",
+    "note": "Google reviewers often mention: Banana bread, Filter coffee, Flat white",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 534,
+    "checked": "2026-12",
+    "topics": [
+     "indonesian coffee (32)",
+     "taro latte (16)",
+     "banana bread (21)",
+     "pandan cheesecake (10)",
+     "filter coffee (20)",
+     "flat white (19)",
+     "matcha latte (7)",
+     "cappuccino (22)",
+     "indonesian snacks (9)",
+     "oat milk (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Meramanis%20Coffee%20Roaster%20Krefelder%20Str.%207-9%2C%2050670%20K%C3%B6ln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Meramanis%20Coffee%20Roaster"
+   }
+  },
+  {
+   "id": "st-louis-breakfast",
+   "name": "ST. LOUIS Breakfast",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "早餐",
+   "address": "Meister-Gerhard-Straße 30, 50674 Köln",
+   "lat": 50.9288739,
+   "lng": 6.9361586,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "班尼迪克蛋",
+     "nameEn": "Eggs benedict",
+     "must": true
+    },
+    {
+     "name": "番茄炖蛋 Shakshuka",
+     "nameEn": "Shakshuka",
+     "must": true
+    },
+    {
+     "name": "抹茶拿铁",
+     "nameEn": "Matcha latte",
+     "must": false
+    },
+    {
+     "name": "松饼",
+     "nameEn": "Pancakes",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：班尼迪克蛋、番茄炖蛋 Shakshuka、抹茶拿铁",
+   "warn": "高峰要等位",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Breakfast",
+    "note": "Google reviewers often mention: Eggs benedict, Shakshuka, Matcha latte",
+    "warn": "Expect a wait at peak times",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 4418,
+    "checked": "2026-12",
+    "topics": [
+     "eggs benedict (121)",
+     "shakshuka (49)",
+     "outdoor area (35)",
+     "vegan options (103)",
+     "conservatory (32)",
+     "portions (127)",
+     "crazy chicken waffle (15)",
+     "wait time (109)",
+     "matcha latte (9)",
+     "pancakes (65)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=ST.%20LOUIS%20Breakfast%20Meister-Gerhard-Stra%C3%9Fe%2030%2C%2050674%20K%C3%B6ln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20ST.%20LOUIS%20Breakfast"
+   }
+  },
+  {
    "id": "m-henne-weinbar",
    "name": "HENNE. Weinbar",
    "nameZh": "",
@@ -3747,6 +4889,248 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Grace%20%26%20Grape"
+   }
+  },
+  {
+   "id": "little-link",
+   "name": "Little Link",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "Maastrichter Str. 20, 50672 Köln",
+   "lat": 50.9385263,
+   "lng": 6.936951,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "创意鸡尾酒",
+     "nameEn": "Fancy cocktails",
+     "must": true
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：创意鸡尾酒、三明治",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": "Google reviewers often mention: Fancy cocktails, Sandwiches",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1435,
+    "checked": "2026-12",
+    "topics": [
+     "fancy cocktails (25)",
+     "cocktail class (11)",
+     "outdoor area (14)",
+     "truffle sandwich (6)",
+     "Ruby Sour (3)",
+     "mulled wine (3)",
+     "special cocktails (7)",
+     "sandwiches (39)",
+     "creative cocktails (35)",
+     "Bangkok Mule (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Little%20Link%20Maastrichter%20Str.%2020%2C%2050672%20K%C3%B6ln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Little%20Link"
+   }
+  },
+  {
+   "id": "seiberts-classic-bar-liquid-",
+   "name": "Seiberts - Classic Bar & Liquid Kitchen",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "Friesenwall 33, 50672 Köln",
+   "lat": 50.938829,
+   "lng": 6.940667,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "创意鸡尾酒",
+     "nameEn": "Fancy cocktails",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：创意鸡尾酒",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": "Google reviewers often mention: Fancy cocktails",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1269,
+    "checked": "2026-12",
+    "topics": [
+     "fancy cocktails (22)",
+     "drink quality (13)",
+     "courtyard (8)",
+     "terrace (20)",
+     "liquid garden (10)",
+     "stylish decor (7)",
+     "bar in Cologne (13)",
+     "new ginger mai tai (2)",
+     "Craftsmanship (25)",
+     "drink presentation (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Seiberts%20-%20Classic%20Bar%20%26%20Liquid%20Kitchen%20Friesenwall%2033%2C%2050672%20K%C3%B6ln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Seiberts%20-%20Classic%20Bar%20%26%20Liquid%20Kitchen"
+   }
+  },
+  {
+   "id": "aachen-pond-beer-garden",
+   "name": "Aachen Pond Beer Garden",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "啤酒花园",
+   "address": "Richard-Wagner-Str., 50667 Köln",
+   "lat": 50.9355929,
+   "lng": 6.9296902,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "Kölsch 啤酒",
+     "nameEn": "Kölsch",
+     "must": true
+    },
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": false
+    },
+    {
+     "name": "咖喱香肠",
+     "nameEn": "Currywurst",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：Kölsch 啤酒、火焰薄饼、咖喱香肠",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Beer garden",
+    "note": "Google reviewers often mention: Kölsch, Flammkuchen, Currywurst",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1420,
+    "checked": "2026-12",
+    "topics": [
+     "Aachener Weiher (14)",
+     "Kölsch (16)",
+     "watch football (5)",
+     "lakeside location (11)",
+     "flammkuchen (2)",
+     "outdoor seating (4)",
+     "currywurst (3)",
+     "public screening (5)",
+     "live music (3)",
+     "shaded spots (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Aachen%20Pond%20Beer%20Garden%20Richard-Wagner-Str.%2C%2050667%20K%C3%B6ln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Aachen%20Pond%20Beer%20Garden"
+   }
+  },
+  {
+   "id": "klsch-kultur",
+   "name": "Kölsch Kultur",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒馆",
+   "address": "Petersbergstraße 1, 50939 Lindenthal",
+   "lat": 50.914441,
+   "lng": 6.930353,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "Kölsch 啤酒",
+     "nameEn": "Kölsch",
+     "must": true
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "煎土豆",
+     "nameEn": "Pan-fried potatoes",
+     "must": false
+    },
+    {
+     "name": "苹果土豆泥配血肠 Himmel un Ääd",
+     "nameEn": "Himmel un Ääd",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：Kölsch 啤酒、炸肉排、煎土豆",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pub",
+    "note": "Google reviewers often mention: Kölsch, Schnitzel, Pan-fried potatoes",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 656,
+    "checked": "2026-12",
+    "topics": [
+     "Kölsch (27)",
+     "endive salad (12)",
+     "schnitzel (12)",
+     "traditional home cooking (8)",
+     "Cologne cuisine (5)",
+     "pan-fried potatoes (13)",
+     "Kölsch on tap (2)",
+     "Cologne songs (2)",
+     "Cologne pub (2)",
+     "Himmel un Ääd (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=K%C3%B6lsch%20Kultur%20Petersbergstra%C3%9Fe%201%2C%2050939%20Lindenthal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20K%C3%B6lsch%20Kultur"
    }
   }
  ]

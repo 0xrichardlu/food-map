@@ -12,6 +12,13 @@ const CATS = {
   world: ["italienisches Restaurant Pizza", "Burger", "libanesisch syrisch Restaurant", "indisches Restaurant", "spanisch Tapas"],
   cafe: ["Specialty Coffee Café", "Bäckerei Konditorei", "Brunch Frühstück", "Eiscafé"],
   bar: ["Cocktailbar", "Weinbar", "Craft Beer Bar"],
+  // round 2
+  german2: ["Biergarten", "Schnitzel Restaurant", "regionale Küche Gasthaus"],
+  chinese2: ["Sichuan Restaurant", "Nudeln chinesisch", "Taiwanesisch Bubble Tea"],
+  japanese2: ["Izakaya", "Udon Donburi", "Korean BBQ", "Indonesisch Malaysisch"],
+  world2: ["türkisches Restaurant", "griechisches Restaurant", "persisches afghanisches Restaurant", "mexikanisches Restaurant", "Steakhouse", "Fischrestaurant Meeresfrüchte", "veganes Restaurant", "Döner", "französisches Bistro", "portugiesisch", "äthiopisch afrikanisch"],
+  cafe2: ["Frühstückscafé", "Patisserie Torten", "Rösterei Kaffee"],
+  bar2: ["Rooftop Bar", "Speakeasy", "Gin Bar Whisky Bar"],
 };
 const NAME = "food map __WORKER__";
 const entry = (await listTaskSpaces()).find((s) => s.name === NAME);

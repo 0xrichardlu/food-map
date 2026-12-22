@@ -130,3 +130,17 @@ TRANS.update({'doner kebab': '旋转烤肉 Döner', 'momos': '尼泊尔饺子 Mo
  'eggdrop sandwich': 'Eggdrop 鸡蛋三明治', 'töttchen': '明斯特炖小牛肉 Töttchen', 'pizza rolls': '披萨卷', 'bingsu': '韩式刨冰', 'garlic fries': '蒜香薯条', 'veggie burger': '素汉堡',
  'vegan sushi': '纯素寿司', 'baguettes': '法棍', 'house-brewed beer': '自酿啤酒', 'mead': '蜂蜜酒', 'beer tasting': '啤酒品鉴', 'country bread': '乡村面包', 'dips': None, 'aioli': None,
  'conveyor belt sushi': '回转寿司', 'super burger': None, 'tasting': None})
+TRANS.update({'brisket': '烟熏牛胸肉', 'iskender kebab': '土耳其酸奶烤肉 İskender', 'burek': '巴尔干肉馅酥饼 Burek', 'beef döner': '牛肉 Döner', 'vegan doner': '纯素 Döner', 'pulled pork': '手撕猪肉',
+ 'dapanji': '大盘鸡', 'dürüm': '土耳其卷饼 Dürüm', 'burritos': '墨西哥卷', 'donuts': '甜甜圈', 'beef broth': '牛骨汤', 'pulled beef': '手撕牛肉', 'handmade noodles': '手工面', 'baked baozi': '烤包子',
+ 'fufu': '西非富富', 'coleslaw': '卷心菜沙拉', 'kunafa': '库纳法甜点', 'vegan pizza': '纯素披萨', 'adana': '阿达纳烤串', 'authentic ramen': '拉面', 'homemade bread': '自制面包',
+ 'biang biang noodles with chicken and tofu': 'Biangbiang 面', 'seafood boil': '海鲜大餐 Seafood Boil', 'fried noodles': '炒面', 'hot stone': '石板烤肉', 'applesauce': None, 'soups': '汤',
+ 'kerala food': '喀拉拉菜', 'south indian food': '南印度菜', 'uyghur food': '新疆菜', 'peruvian cuisine': '秘鲁菜', 'chinese food': None, 'turkish food': None})
+KIND.update({'döner': 'Döner 烤肉', 'arab restaurant': '阿拉伯菜', 'authentic japanese restaurant': '日料', 'barbecue restaurant': '烧烤', 'conveyor belt sushi restaurant': '回转寿司',
+ 'fast food restaurant': '快餐', 'mandarin restaurant': '中餐', 'creperie': '可丽饼', 'eastern european restaurant': '东欧菜', 'pizza takeaway': '披萨外卖', 'soup restaurant': '汤品',
+ 'burrito restaurant': '墨西哥卷', 'coffee roastery': '咖啡烘焙', 'hookah bar': '水烟吧', 'chinese takeaway': '中餐外卖', 'polish restaurant': '波兰菜', 'sushi takeaway': '寿司外卖',
+ 'takeout restaurant': '外卖小店', 'tibetan restaurant': '藏餐', 'argentinian restaurant': '阿根廷菜', 'palestinian restaurant': '巴勒斯坦菜', 'shawarma restaurant': '沙威玛',
+ 'swabian restaurant': '施瓦本菜', 'sweets and dessert buffet': '甜品', 'egyptian restaurant': '埃及菜', 'eritrean restaurant': '厄立特里亚菜', 'fruit parlor': '水果甜品',
+ 'japanized western restaurant': '日式洋食', 'brazilian restaurant': '巴西菜', 'chinese noodle restaurant': '中式面馆', 'hunan restaurant': '湘菜', 'eclectic restaurant': '创意料理',
+ 'halal restaurant': '清真餐厅', 'modern indian restaurant': '现代印度菜', 'african restaurant': '非洲菜', 'sicilian restaurant': '西西里菜', 'fine dining': 'Fine Dining',
+ 'korean restaurant': '韩餐', 'chinese restaurant': '中餐'})
+KIND_EN.update({v: k.title() for k, v in KIND.items() if v not in KIND_EN and not any(ch in k for ch in 'äöüß')})

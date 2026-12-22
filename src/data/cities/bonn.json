@@ -257,7 +257,7 @@
    "name": "Restauracja Polonia",
    "nameZh": "",
    "category": "german",
-   "cuisine": "Polish restaurant",
+   "cuisine": "波兰菜",
    "address": "ehem. Gasthaus Nolden, Magdalenenstraße 33, 53121 Bonn",
    "lat": 50.7251103,
    "lng": 7.0764889,
@@ -433,6 +433,142 @@
    }
   },
   {
+   "id": "bawabet-halep-restaurant",
+   "name": "Bawabet Halep Restaurant - مطعم بوابة حلب",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "餐厅",
+   "address": "Maximilianstraße 4, 53111 Bonn",
+   "lat": 50.7321497,
+   "lng": 7.1002112,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "沙威玛",
+     "nameEn": "Shawarma",
+     "must": true
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": true
+    },
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": false
+    },
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：沙威玛、炸鹰嘴豆丸 Falafel、旋转烤肉 Döner",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google reviewers often mention: Shawarma, Falafel, Doner kebab",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 353,
+    "checked": "2026-12",
+    "topics": [
+     "shawarma (31)",
+     "falafel (12)",
+     "doner kebab (5)",
+     "Crispy chicken (2)",
+     "Arabic cuisine (4)",
+     "shop in Bonn (2)",
+     "Grilled chicken (2)",
+     "meat quality (3)",
+     "portions (6)",
+     "free falafel (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bawabet%20Halep%20Restaurant%20-%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D9%88%D8%A7%D8%A8%D8%A9%20%D8%AD%D9%84%D8%A8%20Maximilianstra%C3%9Fe%204%2C%2053111%20Bonn"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Bawabet%20Halep%20Restaurant%20-%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D9%88%D8%A7%D8%A8%D8%A9%20%D8%AD%D9%84%D8%A8"
+   }
+  },
+  {
+   "id": "saporium-bonn",
+   "name": "Saporium Bonn",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "餐厅",
+   "address": "Euskirchener Str. 12, 53121 Bonn",
+   "lat": 50.7249715,
+   "lng": 7.0689132,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "土豆团子 Gnocchi",
+     "nameEn": "Gnocchi",
+     "must": true
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    },
+    {
+     "name": "意式奶冻",
+     "nameEn": "Panna cotta",
+     "must": false
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：土豆团子 Gnocchi、西冷牛排、意式奶冻",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google reviewers often mention: Gnocchi, Rump steak, Panna cotta",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 352,
+    "checked": "2026-12",
+    "topics": [
+     "gnocchi (8)",
+     "rump steak (3)",
+     "outdoor area (3)",
+     "panna cotta (2)",
+     "stylish decor (4)",
+     "tiramisu (2)",
+     "Primitivo (2)",
+     "fresh ingredients (11)",
+     "beer garden (2)",
+     "creative dishes (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Saporium%20Bonn%20Euskirchener%20Str.%2012%2C%2053121%20Bonn"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Saporium%20Bonn"
+   }
+  },
+  {
    "id": "harmonie",
    "name": "Harmonie",
    "nameZh": "",
@@ -488,6 +624,64 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Harmonie"
+   }
+  },
+  {
+   "id": "zumtreppchen-restaurant-kege",
+   "name": "ZumTreppchen",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Marktstraße 8, 53229 Bonn-Beuel",
+   "lat": 50.74353,
+   "lng": 7.15164,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "猪肋排",
+     "nameEn": "Spare ribs",
+     "must": false
+    },
+    {
+     "name": "Kölsch 啤酒",
+     "nameEn": "Kölsch",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：猪肋排、Kölsch 啤酒",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": "Google reviewers often mention: Spare ribs, Kölsch",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 372,
+    "checked": "2026-12",
+    "topics": [
+     "renovated restaurant (7)",
+     "modern counter (4)",
+     "outdoor seating (4)",
+     "spare ribs (2)",
+     "Kölsch (3)",
+     "modern decor (3)",
+     "cozy atmosphere (3)",
+     "own music (2)",
+     "traditional home cooking (6)",
+     "attentive service (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=ZumTreppchen%20Marktstra%C3%9Fe%208%2C%2053229%20Bonn-Beuel"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20ZumTreppchen"
    }
   },
   {
@@ -636,15 +830,20 @@
      "name": "大盘鸡",
      "nameEn": "Big Plate Chicken",
      "must": true
+    },
+    {
+     "name": "烤包子",
+     "nameEn": "Baked baozi",
+     "must": false
     }
    ],
-   "note": "谷歌评论常提到：手工面、大盘鸡",
+   "note": "谷歌评论常提到：手工面、大盘鸡、烤包子",
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Uyghur cuisine",
-    "note": "Google reviewers often mention: Homemade noodles, Big Plate Chicken",
+    "note": "Google reviewers often mention: Homemade noodles, Big Plate Chicken, Baked baozi",
     "warn": null,
     "tip": null,
     "michelin": null
@@ -738,11 +937,64 @@
    }
   },
   {
+   "id": "china-imbiss-kanton",
+   "name": "China Imbiss Kanton",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "中餐外卖",
+   "address": "Hohe Str. 69, 53119 Bonn",
+   "lat": 50.7439159,
+   "lng": 7.0537592,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "炒面",
+     "nameEn": "Fried noodles",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：炒面",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chinese takeaway",
+    "note": "Google reviewers often mention: Fried noodles",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 441,
+    "checked": "2026-12",
+    "topics": [
+     "Chinese fast food (11)",
+     "fried noodles (6)",
+     "quick preparation (5)",
+     "peanut sauce (4)",
+     "freshly cooked (6)",
+     "family business (2)",
+     "spiciness (2)",
+     "Asian flavor (3)",
+     "phone pre-order (2)",
+     "friendly (21)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=China%20Imbiss%20Kanton%20Hohe%20Str.%2069%2C%2053119%20Bonn"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20China%20Imbiss%20Kanton"
+   }
+  },
+  {
    "id": "kleiner-herd-groes-feuer",
    "name": "Kleiner Herd,Großes Feuer",
    "nameZh": "",
    "category": "japanese",
-   "cuisine": "Takeout restaurant",
+   "cuisine": "外卖小店",
    "address": "Wiesenweg 40, 53121 Bonn",
    "lat": 50.727367,
    "lng": 7.0807624,
@@ -803,6 +1055,59 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Kleiner%20Herd%2CGro%C3%9Fes%20Feuer"
+   }
+  },
+  {
+   "id": "haimi-sushi-to-go",
+   "name": "HAIMI Sushi to go",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司外卖",
+   "address": "Bonner Talweg 34, 53113 Bonn",
+   "lat": 50.7262329,
+   "lng": 7.1009623,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：煎饺",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi takeaway",
+    "note": "Google reviewers often mention: Gyoza",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 229,
+    "checked": "2026-12",
+    "topics": [
+     "short wait time (7)",
+     "fish quality (8)",
+     "quick preparation (11)",
+     "gyoza (2)",
+     "fresh ingredients (18)",
+     "delicious sushi (6)",
+     "pickup time (3)",
+     "expert advice (3)",
+     "spontaneous visit (2)",
+     "WhatsApp ordering (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=HAIMI%20Sushi%20to%20go%20Bonner%20Talweg%2034%2C%2053113%20Bonn"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20HAIMI%20Sushi%20to%20go"
    }
   },
   {
@@ -878,12 +1183,17 @@
    "name": "Osaka",
    "nameZh": "",
    "category": "japanese",
-   "cuisine": "Authentic Japanese restaurant",
+   "cuisine": "日料",
    "address": "Sandkaule 3, 53111 Bonn",
    "lat": 50.7380915,
    "lng": 7.1028815,
    "price": "€€",
    "dishes": [
+    {
+     "name": "炒面",
+     "nameEn": "Fried noodles",
+     "must": false
+    },
     {
      "name": "春卷",
      "nameEn": "Spring rolls",
@@ -892,16 +1202,16 @@
     {
      "name": "拉面",
      "nameEn": "Ramen",
-     "must": true
+     "must": false
     }
    ],
-   "note": "谷歌评论常提到：春卷、拉面",
+   "note": "谷歌评论常提到：炒面、春卷、拉面",
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Authentic Japanese",
-    "note": "Google reviewers often mention: Spring rolls, Ramen",
+    "note": "Google reviewers often mention: Fried noodles, Spring rolls, Ramen",
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1121,6 +1431,79 @@
    }
   },
   {
+   "id": "tibet-imbiss",
+   "name": "Tibet Imbiss",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "藏餐",
+   "address": "Clemens-August-Straße 39, 53115 Bonn",
+   "lat": 50.7230087,
+   "lng": 7.0893036,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "手拉面",
+     "nameEn": "Hand-pulled noodles",
+     "must": true
+    },
+    {
+     "name": "拉西",
+     "nameEn": "Lassi",
+     "must": true
+    },
+    {
+     "name": "汤面",
+     "nameEn": "Noodle soup",
+     "must": false
+    },
+    {
+     "name": "手工面",
+     "nameEn": "Homemade noodles",
+     "must": false
+    },
+    {
+     "name": "炒面",
+     "nameEn": "Fried noodles",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：手拉面、拉西、汤面",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Tibetan",
+    "note": "Google reviewers often mention: Hand-pulled noodles, Lassi, Noodle soup",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 767,
+    "checked": "2026-12",
+    "topics": [
+     "hand-pulled noodles (50)",
+     "lassi (8)",
+     "snack bar (22)",
+     "hot sauce (14)",
+     "noodle soup (12)",
+     "homemade noodles (3)",
+     "fried noodles (7)",
+     "vegetarian noodles (2)",
+     "portions (19)",
+     "freshly prepared (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Tibet%20Imbiss%20Clemens-August-Stra%C3%9Fe%2039%2C%2053115%20Bonn"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Tibet%20Imbiss"
+   }
+  },
+  {
    "id": "sushi-for-you-bonn",
    "name": "Sushi For You Bonn",
    "nameZh": "",
@@ -1261,15 +1644,20 @@
      "name": "手拉面",
      "nameEn": "Hand-pulled noodles",
      "must": false
+    },
+    {
+     "name": "炒面",
+     "nameEn": "Fried noodles",
+     "must": false
     }
    ],
-   "note": "谷歌评论常提到：尼泊尔饺子 Momo、手拉面",
+   "note": "谷歌评论常提到：尼泊尔饺子 Momo、手拉面、炒面",
    "warn": "只收现金",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Japanese",
-    "note": "Google reviewers often mention: Momos, Hand-pulled noodles",
+    "note": "Google reviewers often mention: Momos, Hand-pulled noodles, Fried noodles",
     "warn": "Cash only",
     "tip": null,
     "michelin": null
@@ -1614,18 +2002,23 @@
      "must": true
     },
     {
+     "name": "库纳法甜点",
+     "nameEn": "Kunafa",
+     "must": false
+    },
+    {
      "name": "牛里脊",
      "nameEn": "Beef fillet",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：烤肉拼盘、西冷牛排、牛里脊",
+   "note": "谷歌评论常提到：烤肉拼盘、西冷牛排、库纳法甜点",
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Turkish",
-    "note": "Google reviewers often mention: Grill platter, Rump steak, Beef fillet",
+    "note": "Google reviewers often mention: Grill platter, Rump steak, Kunafa",
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -1771,7 +2164,7 @@
    "name": "Nonna's",
    "nameZh": "",
    "category": "world",
-   "cuisine": "Pizza takeaway",
+   "cuisine": "披萨外卖",
    "address": "Siemensstraße 265, 53121 Bonn",
    "lat": 50.7359792,
    "lng": 7.0478952,
@@ -1880,6 +2273,64 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Mano%27s%20Burger"
+   }
+  },
+  {
+   "id": "sefa-beef-dner",
+   "name": "Sefa Beef Döner",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Döner",
+   "address": "Kaiserpl. 10, 53113 Bonn",
+   "lat": 50.732386,
+   "lng": 7.1010116,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "牛肉 Döner",
+     "nameEn": "Beef döner",
+     "must": true
+    },
+    {
+     "name": "土耳其薄饼",
+     "nameEn": "Lahmacun",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：牛肉 Döner、土耳其薄饼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Doner kebab",
+    "note": "Google reviewers often mention: Beef döner, Lahmacun",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 4159,
+    "checked": "2026-12",
+    "topics": [
+     "beef döner (183)",
+     "Iskender (47)",
+     "outdoor area (12)",
+     "steak döner (20)",
+     "tea on the house (17)",
+     "Doner sandwich (13)",
+     "yaprak döner (9)",
+     "attentive staff (44)",
+     "lahmacun (20)",
+     "crispy bread (20)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sefa%20Beef%20D%C3%B6ner%20Kaiserpl.%2010%2C%2053113%20Bonn"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Sefa%20Beef%20D%C3%B6ner"
    }
   },
   {
@@ -2009,6 +2460,59 @@
    }
   },
   {
+   "id": "greek-corner",
+   "name": "Greek Corner",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "希腊菜",
+   "address": "Römerstraße 29, 53111 Bonn",
+   "lat": 50.7429944,
+   "lng": 7.100337,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.8 分（659 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Greek",
+    "note": "Google 4.8 (659 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 659,
+    "checked": "2026-12",
+    "topics": [
+     "halloumi dishes (9)",
+     "snack bar (26)",
+     "outdoor area (4)",
+     "Gyros platter (8)",
+     "Greek restaurant in Bonn (2)",
+     "gyros box (2)",
+     "eggplant cream (2)",
+     "gyros meat (3)",
+     "chicken skewers (3)",
+     "friendly host (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Greek%20Corner%20R%C3%B6merstra%C3%9Fe%2029%2C%2053111%20Bonn"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Greek%20Corner"
+   }
+  },
+  {
    "id": "casa-del-gatto",
    "name": "Casa del Gatto",
    "nameZh": "",
@@ -2059,6 +2563,69 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Casa%20del%20Gatto"
+   }
+  },
+  {
+   "id": "mr-and-mrs-humus",
+   "name": "Mr and Mrs Humus",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "中东菜",
+   "address": "Kaiser-Karl-Ring 27, 53111 Bonn",
+   "lat": 50.74343,
+   "lng": 7.0900969,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "番茄炖蛋 Shakshuka",
+     "nameEn": "Shakshuka",
+     "must": true
+    },
+    {
+     "name": "中东拼盘 Mezze",
+     "nameEn": "Mezze",
+     "must": true
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：番茄炖蛋 Shakshuka、中东拼盘 Mezze、自制柠檬水",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Middle Eastern",
+    "note": "Google reviewers often mention: Shakshuka, Mezze, Homemade lemonade",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1645,
+    "checked": "2026-12",
+    "topics": [
+     "shakshuka (47)",
+     "mezze (61)",
+     "outdoor area (14)",
+     "vegan options (89)",
+     "Baba ganoush (22)",
+     "free tap water (22)",
+     "mezze for two (11)",
+     "homemade lemonade (10)",
+     "tabbouleh (7)",
+     "pomegranate seeds (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mr%20and%20Mrs%20Humus%20Kaiser-Karl-Ring%2027%2C%2053111%20Bonn"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Mr%20and%20Mrs%20Humus"
    }
   },
   {
@@ -2125,6 +2692,117 @@
    }
   },
   {
+   "id": "shiraz-restaurant",
+   "name": "Shiraz Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "伊朗菜",
+   "address": "Friedrichstraße 27, 53111 Bonn",
+   "lat": 50.7367003,
+   "lng": 7.1002152,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "羊肉串",
+     "nameEn": "Lamb skewers",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：羊肉串",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Persian",
+    "note": "Google reviewers often mention: Lamb skewers",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1224,
+    "checked": "2026-12",
+    "topics": [
+     "kubideh (8)",
+     "vegan dishes (11)",
+     "outdoor seating (4)",
+     "stew (9)",
+     "ice cream with rose water (2)",
+     "lamb skewers (2)",
+     "cozy interior (3)",
+     "soltani (2)",
+     "Fesenjan (2)",
+     "Doogh (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Shiraz%20Restaurant%20Friedrichstra%C3%9Fe%2027%2C%2053111%20Bonn"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Shiraz%20Restaurant"
+   }
+  },
+  {
+   "id": "karam-alsham-restaurant",
+   "name": "Karam Alsham Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "叙利亚菜",
+   "address": "Koblenzer Str. 55, 53173 Bonn",
+   "lat": 50.6840009,
+   "lng": 7.1557871,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": false
+    },
+    {
+     "name": "压力炸鸡",
+     "nameEn": "Broasted chicken",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：旋转烤肉 Döner、压力炸鸡",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Syrian",
+    "note": "Google reviewers often mention: Doner kebab, Broasted chicken",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 451,
+    "checked": "2026-12",
+    "topics": [
+     "Grills (10)",
+     "doner kebab (3)",
+     "chicken skewer (2)",
+     "garlic dip (2)",
+     "mutabbal (2)",
+     "half chicken (3)",
+     "Broasted chicken (2)",
+     "fresh ingredients (12)",
+     "attentive boss (2)",
+     "portions (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Karam%20Alsham%20Restaurant%20Koblenzer%20Str.%2055%2C%2053173%20Bonn"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Karam%20Alsham%20Restaurant"
+   }
+  },
+  {
    "id": "jessy-s-bonn-halal",
    "name": "Jessy's Bonn (Halal)",
    "nameZh": "",
@@ -2175,6 +2853,281 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Jessy%27s%20Bonn%20%28Halal%29"
+   }
+  },
+  {
+   "id": "tacos-mexican-streetfood-foo",
+   "name": "Tacos Mexican StreetFood (Foodtruck)",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "小吃",
+   "address": "Markt 11, 53113 Bonn",
+   "lat": 50.7350853,
+   "lng": 7.1021822,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "墨西哥卷",
+     "nameEn": "Burritos",
+     "must": true
+    },
+    {
+     "name": "塔可",
+     "nameEn": "Tacos",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：墨西哥卷、塔可",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Snack bar",
+    "note": "Google reviewers often mention: Burritos, Tacos",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 413,
+    "checked": "2026-12",
+    "topics": [
+     "Mexican food (25)",
+     "burritos (34)",
+     "tacos (119)",
+     "chorizo tacos (6)",
+     "authentic tacos (5)",
+     "Taco Tuesday (6)",
+     "chicken taco (3)",
+     "Mexican flair (5)",
+     "fresh ingredients (13)",
+     "cilantro (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Tacos%20Mexican%20StreetFood%20%28Foodtruck%29%20Markt%2011%2C%2053113%20Bonn"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Tacos%20Mexican%20StreetFood%20%28Foodtruck%29"
+   }
+  },
+  {
+   "id": "casa-d-olid",
+   "name": "CASA D'OLID",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "西班牙菜",
+   "address": "Endenicher Str. 268, 53121 Bonn",
+   "lat": 50.7271828,
+   "lng": 7.0726207,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：三文鱼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Spanish",
+    "note": "Google reviewers often mention: Salmon",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 379,
+    "checked": "2026-12",
+    "topics": [
+     "aioli (9)",
+     "beer garden (7)",
+     "outdoor area (8)",
+     "bacon-wrapped dates (3)",
+     "cozy interior (4)",
+     "lamb skewer (2)",
+     "black paella (2)",
+     "fish platter (2)",
+     "stylish decor (2)",
+     "salmon (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=CASA%20D%27OLID%20Endenicher%20Str.%20268%2C%2053121%20Bonn"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20CASA%20D%27OLID"
+   }
+  },
+  {
+   "id": "60-seconds-to-napoli-bonn",
+   "name": "60 seconds to napoli Bonn",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "Kaiserpl. 11, 53113 Bonn",
+   "lat": 50.7314697,
+   "lng": 7.1013481,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": true
+    },
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：那不勒斯披萨、布拉塔奶酪",
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": "Google reviewers often mention: Neapolitan pizza, Burrata",
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 7789,
+    "checked": "2026-12",
+    "topics": [
+     "Neapolitan pizza (124)",
+     "fluffy crust (31)",
+     "outdoor area (31)",
+     "vegan pizzas (23)",
+     "Volume (132)",
+     "truffle pizza (15)",
+     "pizza dough (57)",
+     "vegan options (41)",
+     "burrata (21)",
+     "Truffle pasta in a pizza bowl (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=60%20seconds%20to%20napoli%20Bonn%20Kaiserpl.%2011%2C%2053113%20Bonn"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%2060%20seconds%20to%20napoli%20Bonn"
+   }
+  },
+  {
+   "id": "tanger-seafood",
+   "name": "Tanger Seafood",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "鱼餐厅",
+   "address": "Hohe Str. 67, 53119 Bonn",
+   "lat": 50.7433239,
+   "lng": 7.0545818,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "海鲜大餐 Seafood Boil",
+     "nameEn": "Seafood boil",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：海鲜大餐 Seafood Boil",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Fish",
+    "note": "Google reviewers often mention: Seafood boil",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 345,
+    "checked": "2026-12",
+    "topics": [
+     "fish platter (35)",
+     "Moroccan tea (4)",
+     "seafood boil (3)",
+     "merguez baguette (2)",
+     "build your own fish plate (2)",
+     "bread with dips (2)",
+     "fresh ingredients (21)",
+     "fish counter (3)",
+     "fish species (6)",
+     "friendly reception (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Tanger%20Seafood%20Hohe%20Str.%2067%2C%2053119%20Bonn"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Tanger%20Seafood"
+   }
+  },
+  {
+   "id": "roha-caf-restaurant",
+   "name": "Roha Café & Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "埃塞俄比亚菜",
+   "address": "Oxfordstraße 18, 53111 Bonn",
+   "lat": 50.737592,
+   "lng": 7.098879,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.7 分（602 条评价）",
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ethiopian",
+    "note": "Google 4.7 (602 reviews)",
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 602,
+    "checked": "2026-12",
+    "topics": [
+     "mixed platter (11)",
+     "eating with fingers (18)",
+     "vegan platter (7)",
+     "hand washing before eating (14)",
+     "cash only (5)",
+     "sambusas (3)",
+     "Coziness (2)",
+     "honey wine (5)",
+     "hand washing at the table (4)",
+     "friendly waitress (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Roha%20Caf%C3%A9%20%26%20Restaurant%20Oxfordstra%C3%9Fe%2018%2C%2053111%20Bonn"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Roha%20Caf%C3%A9%20%26%20Restaurant"
    }
   },
   {
@@ -2514,64 +3467,6 @@
    }
   },
   {
-   "id": "kessel-s-espresso-studio",
-   "name": "Kessel's Espresso-Studio",
-   "nameZh": "",
-   "category": "cafe",
-   "cuisine": "Coffee machine supplier",
-   "address": "Friedrichstraße 54, 53111 Bonn",
-   "lat": 50.736772,
-   "lng": 7.103318,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "意式浓缩",
-     "nameEn": "Espresso",
-     "must": true
-    },
-    {
-     "name": "卡布奇诺",
-     "nameEn": "Cappuccino",
-     "must": true
-    }
-   ],
-   "note": "谷歌评论常提到：意式浓缩、卡布奇诺",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Coffee machine supplier",
-    "note": "Google reviewers often mention: Espresso, Cappuccino",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 485,
-    "checked": "2026-12",
-    "topics": [
-     "espresso (30)",
-     "portafilter espresso machine (8)",
-     "cappuccino (34)",
-     "coffee machine advice (3)",
-     "espresso machines (5)",
-     "friendly team (14)",
-     "coffee on site (5)",
-     "espresso bar (2)",
-     "coffee grinder (2)",
-     "coffee specialties (6)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Kessel%27s%20Espresso-Studio%20Friedrichstra%C3%9Fe%2054%2C%2053111%20Bonn"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Kessel%27s%20Espresso-Studio"
-   }
-  },
-  {
    "id": "caf-nova-bonn",
    "name": "Café Nova - Bonn",
    "nameZh": "",
@@ -2642,6 +3537,200 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Caf%C3%A9%20Nova%20-%20Bonn"
+   }
+  },
+  {
+   "id": "c-est-la-vie-bonn",
+   "name": "C'est la Vie - Bonn",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Kölnstraße 177, 53111 Bonn",
+   "lat": 50.7398245,
+   "lng": 7.0961475,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "小挞",
+     "nameEn": "Tartlets",
+     "must": true
+    },
+    {
+     "name": "法式咸派",
+     "nameEn": "Quiche",
+     "must": false
+    },
+    {
+     "name": "马卡龙",
+     "nameEn": "Macarons",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：可颂、小挞、法式咸派",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": "Google reviewers often mention: Croissants, Tartlets, Quiche",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 960,
+    "checked": "2026-12",
+    "topics": [
+     "croissants (53)",
+     "tartlets (58)",
+     "outdoor seating (3)",
+     "quiche (28)",
+     "macarons (7)",
+     "baguette (25)",
+     "French baked goods (12)",
+     "French food (34)",
+     "freshly squeezed orange juice (4)",
+     "sweet pastries (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=C%27est%20la%20Vie%20-%20Bonn%20K%C3%B6lnstra%C3%9Fe%20177%2C%2053111%20Bonn"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20C%27est%20la%20Vie%20-%20Bonn"
+   }
+  },
+  {
+   "id": "sweet-mudi-feinkonditorei",
+   "name": "Sweet Mudi Feinkonditorei",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "甜点店",
+   "address": "Moltkestraße 40, 53173 Bonn-Bad Godesberg",
+   "lat": 50.6851332,
+   "lng": 7.1564229,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    },
+    {
+     "name": "库纳法甜点",
+     "nameEn": "Kunafa",
+     "must": false
+    },
+    {
+     "name": "小挞",
+     "nameEn": "Tartlets",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：果仁蜜饼、库纳法甜点、小挞",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pastry shop",
+    "note": "Google reviewers often mention: Baklava, Kunafa, Tartlets",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 338,
+    "checked": "2026-12",
+    "topics": [
+     "baklava (14)",
+     "kunafa (5)",
+     "naked cake (3)",
+     "Syrian sweets (3)",
+     "strawberry heart (3)",
+     "tartlets (10)",
+     "eclairs (3)",
+     "Halawet el-jibn (2)",
+     "wedding cake (4)",
+     "caramel cake (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sweet%20Mudi%20Feinkonditorei%20Moltkestra%C3%9Fe%2040%2C%2053173%20Bonn-Bad%20Godesberg"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Sweet%20Mudi%20Feinkonditorei"
+   }
+  },
+  {
+   "id": "cafbar-macchiato",
+   "name": "Cafébar Macchiato",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Weberstraße 1, A, 53113 Bonn",
+   "lat": 50.727782,
+   "lng": 7.1091189,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": true
+    },
+    {
+     "name": "印度奶茶",
+     "nameEn": "Chai latte",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：蛋糕、三明治、印度奶茶",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": "Google reviewers often mention: Cake, Sandwiches, Chai latte",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 179,
+    "checked": "2026-12",
+    "topics": [
+     "panini (9)",
+     "cake (25)",
+     "outdoor area (3)",
+     "homemade cake (2)",
+     "quiet area (4)",
+     "Coziness (2)",
+     "Cozy seating (2)",
+     "sandwiches (8)",
+     "chai latte (2)",
+     "cozy cafe (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9bar%20Macchiato%20Weberstra%C3%9Fe%201%2C%20A%2C%2053113%20Bonn"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Caf%C3%A9bar%20Macchiato"
    }
   },
   {
@@ -2801,6 +3890,117 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Brix"
+   }
+  },
+  {
+   "id": "the-fiddlers-bonn",
+   "name": "The Fiddlers Bonn",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "爱尔兰酒馆",
+   "address": "Frongasse 9, 53121 Bonn",
+   "lat": 50.7274742,
+   "lng": 7.0746059,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "素汉堡",
+     "nameEn": "Veggie burger",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：素汉堡",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Irish pub",
+    "note": "Google reviewers often mention: Veggie burger",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 1566,
+    "checked": "2026-12",
+    "topics": [
+     "karaoke (33)",
+     "pub quiz (30)",
+     "outdoor area (5)",
+     "Fish & Chips with Mushy Peas (13)",
+     "pub in bonn (4)",
+     "live music (11)",
+     "beer garden (8)",
+     "deep-fried Mars bar (3)",
+     "goat cheese burger (2)",
+     "veggie burger (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Fiddlers%20Bonn%20Frongasse%209%2C%2053121%20Bonn"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20The%20Fiddlers%20Bonn"
+   }
+  },
+  {
+   "id": "vinothek-weinhandel-neun",
+   "name": "Vinothek Weinhandel NeuN",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Thomas-Mann-Straße 2-4, 53111 Bonn",
+   "lat": 50.7366491,
+   "lng": 7.0959908,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wines",
+     "must": true
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：葡萄酒、寿司",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": "Google reviewers often mention: Wines, Sushi",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 106,
+    "checked": "2026-12",
+    "topics": [
+     "wine bar (18)",
+     "wines (42)",
+     "wine recommendations (11)",
+     "sushi (11)",
+     "fine wines (3)",
+     "wines by the glass (3)",
+     "attentive staff (6)",
+     "cheese plate (2)",
+     "wine experience (3)",
+     "cozy evening (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Vinothek%20Weinhandel%20NeuN%20Thomas-Mann-Stra%C3%9Fe%202-4%2C%2053111%20Bonn"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Vinothek%20Weinhandel%20NeuN"
    }
   }
  ]

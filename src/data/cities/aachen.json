@@ -500,6 +500,74 @@
    }
   },
   {
+   "id": "goldener-schwan",
+   "name": "Goldener Schwan",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "餐厅",
+   "address": "Markt 37, 52062 Aachen",
+   "lat": 50.7765523,
+   "lng": 6.0834301,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "醋焖牛肉 Sauerbraten",
+     "nameEn": "Sauerbraten",
+     "must": true
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": false
+    },
+    {
+     "name": "啤酒",
+     "nameEn": "Beer",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：醋焖牛肉 Sauerbraten、炸肉排、火焰薄饼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google reviewers often mention: Sauerbraten, Schnitzel, Flammkuchen",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 777,
+    "checked": "2026-12",
+    "topics": [
+     "sauerbraten (36)",
+     "schnitzel (23)",
+     "view of the town hall (5)",
+     "German cuisine (27)",
+     "outdoor area (3)",
+     "roasted pork shoulder (8)",
+     "Pickled cabbage (6)",
+     "flammkuchen (4)",
+     "Königsberger Klopse (3)",
+     "beer (51)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Goldener%20Schwan%20Markt%2037%2C%2052062%20Aachen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Goldener%20Schwan"
+   }
+  },
+  {
    "id": "x-chick",
    "name": "Chic Town",
    "nameZh": "",
@@ -946,7 +1014,7 @@
    "name": "Sakura Restaurant",
    "nameZh": "",
    "category": "japanese",
-   "cuisine": "Authentic Japanese restaurant",
+   "cuisine": "日料",
    "address": "Trierer Str. 702, 52078 Aachen-Brand",
    "lat": 50.7515067,
    "lng": 6.1592676,
@@ -1007,6 +1075,69 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Sakura%20Restaurant"
+   }
+  },
+  {
+   "id": "mangold-aachen-brand-asian-p",
+   "name": "Mangold Aachen Brand",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "Trierer Str. 799, 52078 Aachen-Brand",
+   "lat": 50.7495159,
+   "lng": 6.1648044,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    },
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad Thai",
+     "must": false
+    },
+    {
+     "name": "炒面",
+     "nameEn": "Fried noodles",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：鸭肉、泰式炒河粉、炒面",
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": "Google reviewers often mention: Duck, Pad Thai, Fried noodles",
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1409,
+    "checked": "2026-12",
+    "topics": [
+     "baked sushi (8)",
+     "Volume (13)",
+     "outdoor area (4)",
+     "Thai red curry with duck (2)",
+     "duck (9)",
+     "terrace (3)",
+     "Pad Thai (2)",
+     "portions (21)",
+     "fried noodles (3)",
+     "competent staff (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mangold%20Aachen%20Brand%20Trierer%20Str.%20799%2C%2052078%20Aachen-Brand"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Mangold%20Aachen%20Brand"
    }
   },
   {
@@ -1125,7 +1256,7 @@
    "name": "Kanpai Sushi",
    "nameZh": "",
    "category": "japanese",
-   "cuisine": "Conveyor belt sushi restaurant",
+   "cuisine": "回转寿司",
    "address": "Alexanderstraße 17, 52062 Aachen",
    "lat": 50.77843,
    "lng": 6.088424,
@@ -1171,6 +1302,59 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Kanpai%20Sushi"
+   }
+  },
+  {
+   "id": "madame-tm-city",
+   "name": "Madame Tâm City",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Schildstraße 2, 52062 Aachen",
+   "lat": 50.7724508,
+   "lng": 6.0902517,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 811,
+    "checked": "2026-12",
+    "topics": [
+     "vegan dishes (56)",
+     "roasted duck (4)",
+     "cocktails (14)",
+     "friendly reception (4)",
+     "cozy restaurant (5)",
+     "takeout food (2)",
+     "well-seasoned (2)",
+     "dish selection (3)",
+     "authentic food (11)",
+     "phone reservation (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Madame%20T%C3%A2m%20City%20Schildstra%C3%9Fe%202%2C%2052062%20Aachen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Madame%20T%C3%A2m%20City"
    }
   },
   {
@@ -1383,76 +1567,177 @@
    }
   },
   {
-   "id": "sura",
-   "name": "Sura",
+   "id": "ma-s-monkie-aachen-brand",
+   "name": "Ma's Monkie",
    "nameZh": "",
    "category": "japanese",
-   "cuisine": "韩餐",
-   "address": "Pontstraße 11, 52062 Aachen",
-   "lat": 50.7771867,
-   "lng": 6.0828497,
-   "price": "€",
+   "cuisine": "越南菜",
+   "address": "Trierer Str. 800, 52078 Aachen",
+   "lat": 50.7489019,
+   "lng": 6.1652042,
+   "price": "€€",
    "dishes": [
     {
-     "name": "韩式刨冰",
-     "nameEn": "Bingsu",
+     "name": "寿司",
+     "nameEn": "Sushi",
      "must": true
     },
     {
-     "name": "韩式炸鸡",
-     "nameEn": "Korean fried chicken",
-     "must": true
-    },
-    {
-     "name": "石锅拌饭",
-     "nameEn": "Bibimbap",
-     "must": false
-    },
-    {
-     "name": "韩式饺子",
-     "nameEn": "Mandu",
-     "must": false
-    },
-    {
-     "name": "辣炒年糕",
-     "nameEn": "Tteokbokki",
+     "name": "手工面",
+     "nameEn": "Homemade noodles",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：韩式刨冰、韩式炸鸡、石锅拌饭",
+   "note": "谷歌评论常提到：寿司、手工面",
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Korean",
-    "note": "Google reviewers often mention: Bingsu, Korean fried chicken, Bibimbap",
+    "cuisine": "Vietnamese",
+    "note": "Google reviewers often mention: Sushi, Homemade noodles",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 426,
+    "checked": "2026-12",
+    "topics": [
+     "homemade lemonades (5)",
+     "sushi (58)",
+     "homemade spring rolls (3)",
+     "homemade noodles (3)",
+     "gluten-free dishes (4)",
+     "Dragon Burger (2)",
+     "fried banana (3)",
+     "homemade drinks (5)",
+     "friendly owners (11)",
+     "authentic decor (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ma%27s%20Monkie%20Trierer%20Str.%20800%2C%2052078%20Aachen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Ma%27s%20Monkie"
+   }
+  },
+  {
+   "id": "quynh-hoa",
+   "name": "Quynh Hoa",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Ungarnplatz 1, 52070 Aachen",
+   "lat": 50.7819399,
+   "lng": 6.0982705,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 408,
+    "checked": "2026-12",
+    "topics": [
+     "Bun nem (3)",
+     "Pho bo (7)",
+     "outdoor seating (16)",
+     "vegan options (8)",
+     "cash only (2)",
+     "insider tip (2)",
+     "casual spot (2)",
+     "friendly operators (3)",
+     "location by the city park (3)",
+     "snack bar (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Quynh%20Hoa%20Ungarnplatz%201%2C%2052070%20Aachen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Quynh%20Hoa"
+   }
+  },
+  {
+   "id": "wei-wei",
+   "name": "Wei&Wei",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "餐厅",
+   "address": "Karlsgraben 45, 52064 Aachen",
+   "lat": 50.7742697,
+   "lng": 6.0758159,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": true
+    },
+    {
+     "name": "点心",
+     "nameEn": "Dim sum",
+     "must": true
+    },
+    {
+     "name": "尼泊尔饺子 Momo",
+     "nameEn": "Momos",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：饺子 / 丸子、点心、尼泊尔饺子 Momo",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google reviewers often mention: Dumplings, Dim sum, Momos",
     "warn": null,
     "tip": null,
     "michelin": null
    },
    "google": {
     "rating": 4.6,
-    "count": 844,
+    "count": 1021,
     "checked": "2026-12",
     "topics": [
-     "bingsu (22)",
-     "korean fried chicken (24)",
-     "kimchi pancake (16)",
-     "bibimbap (37)",
-     "chicken teriyaki (5)",
-     "dolsot tofu rice bowl (3)",
-     "vegan options (11)",
-     "mandu (3)",
-     "Yangnyeom chicken (4)",
-     "tteokbokki (6)"
+     "dumplings (263)",
+     "vegan options (45)",
+     "dim sum (16)",
+     "dumpling class (8)",
+     "variety of dumplings (7)",
+     "birthday sauce (12)",
+     "momos (5)",
+     "dumpling presentation (2)",
+     "homemade dumplings (2)",
+     "fresh dumplings (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Sura%20Pontstra%C3%9Fe%2011%2C%2052062%20Aachen"
+    "url": "https://www.google.com/maps/search/?api=1&query=Wei%26Wei%20Karlsgraben%2045%2C%2052064%20Aachen"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Sura"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Wei%26Wei"
    }
   },
   {
@@ -1620,6 +1905,147 @@
    }
   },
   {
+   "id": "kebabc-halil",
+   "name": "Kebabcı Halil",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "土耳其菜",
+   "address": "Elsassstraße 45, 52068 Aachen",
+   "lat": 50.7733477,
+   "lng": 6.114969,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "阿达纳烤串",
+     "nameEn": "Adana",
+     "must": true
+    },
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "土耳其薄饼",
+     "nameEn": "Lahmacun",
+     "must": false
+    },
+    {
+     "name": "土耳其酸奶烤肉 İskender",
+     "nameEn": "Iskender kebab",
+     "must": false
+    },
+    {
+     "name": "汤",
+     "nameEn": "Soups",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：阿达纳烤串、旋转烤肉 Döner、土耳其薄饼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": "Google reviewers often mention: Adana, Doner kebab, Lahmacun",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1318,
+    "checked": "2026-12",
+    "topics": [
+     "Adana (59)",
+     "doner kebab (53)",
+     "lahmacun (94)",
+     "Çiğ köfte (8)",
+     "lamb head soup (6)",
+     "homemade ayran (4)",
+     "Iskender kebab (7)",
+     "soups (24)",
+     "baklava (16)",
+     "Mixed grill platter (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kebabc%C4%B1%20Halil%20Elsassstra%C3%9Fe%2045%2C%2052068%20Aachen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Kebabc%C4%B1%20Halil"
+   }
+  },
+  {
+   "id": "kebabci-halil-2",
+   "name": "Kebabci Halil 2",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "土耳其菜",
+   "address": "Roermonder Str. 335, 52072 Aachen-Laurensberg",
+   "lat": 50.7978777,
+   "lng": 6.0624942,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "阿达纳烤串",
+     "nameEn": "Adana kebab",
+     "must": true
+    },
+    {
+     "name": "土耳其薄饼",
+     "nameEn": "Lahmacun",
+     "must": false
+    },
+    {
+     "name": "羊肉串",
+     "nameEn": "Lamb skewers",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：烤肉拼盘、阿达纳烤串、土耳其薄饼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": "Google reviewers often mention: Grill platter, Adana kebab, Lahmacun",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 952,
+    "checked": "2026-12",
+    "topics": [
+     "grill platter (15)",
+     "Adana kebab (17)",
+     "meze (9)",
+     "lahmacun (17)",
+     "Kelle paça soup (2)",
+     "cig kofte (2)",
+     "attentive staff (15)",
+     "bread with dips (2)",
+     "Lamb skewers (2)",
+     "tea on the house (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kebabci%20Halil%202%20Roermonder%20Str.%20335%2C%2052072%20Aachen-Laurensberg"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Kebabci%20Halil%202"
+   }
+  },
+  {
    "id": "il-vegano",
    "name": "IL VEGANO",
    "nameZh": "",
@@ -1643,6 +2069,11 @@
     {
      "name": "土耳其船形饼",
      "nameEn": "Pide",
+     "must": false
+    },
+    {
+     "name": "土耳其卷饼 Dürüm",
+     "nameEn": "Dürüm",
      "must": false
     },
     {
@@ -1688,6 +2119,64 @@
    }
   },
   {
+   "id": "abacco-s-steakhouse-aachen",
+   "name": "ABACCO'S STEAKHOUSE Aachen",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "牛排馆",
+   "address": "Franzstraße 51, 52064 Aachen",
+   "lat": 50.7704886,
+   "lng": 6.0854424,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "石板烤肉",
+     "nameEn": "Hot stone",
+     "must": true
+    },
+    {
+     "name": "皇帝煎饼",
+     "nameEn": "Kaiserschmarrn",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：石板烤肉、皇帝煎饼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Steak house",
+    "note": "Google reviewers often mention: Hot stone, Kaiserschmarrn",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 3269,
+    "checked": "2026-12",
+    "topics": [
+     "hot stone (53)",
+     "steak on a hot stone (17)",
+     "Kaiserschmarrn (5)",
+     "Potato gratin (5)",
+     "Argentine rump steak (4)",
+     "friendly team (19)",
+     "dips (10)",
+     "filet steak (4)",
+     "meat quality (53)",
+     "sauces (20)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=ABACCO%27S%20STEAKHOUSE%20Aachen%20Franzstra%C3%9Fe%2051%2C%2052064%20Aachen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20ABACCO%27S%20STEAKHOUSE%20Aachen"
+   }
+  },
+  {
    "id": "al-patcho-ristorante-trattor",
    "name": "AL PATCHO",
    "nameZh": "",
@@ -1699,18 +2188,23 @@
    "price": "€€€",
    "dishes": [
     {
+     "name": "纯素披萨",
+     "nameEn": "Vegan pizza",
+     "must": false
+    },
+    {
      "name": "西冷牛排",
      "nameEn": "Rump steak",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：西冷牛排",
+   "note": "谷歌评论常提到：纯素披萨、西冷牛排",
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Italian",
-    "note": "Google reviewers often mention: Rump steak",
+    "note": "Google reviewers often mention: Vegan pizza, Rump steak",
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1738,6 +2232,79 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20AL%20PATCHO"
+   }
+  },
+  {
+   "id": "usta-kebap",
+   "name": "Usta Kebap",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "烤肉店",
+   "address": "Karlsgraben 10, 52064 Aachen",
+   "lat": 50.7733228,
+   "lng": 6.0766347,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": true
+    },
+    {
+     "name": "扁豆汤",
+     "nameEn": "Lentil soup",
+     "must": false
+    },
+    {
+     "name": "小牛肉",
+     "nameEn": "Veal",
+     "must": false
+    },
+    {
+     "name": "土耳其船形饼",
+     "nameEn": "Pide",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：旋转烤肉 Döner、自制面包、扁豆汤",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Kebab shop",
+    "note": "Google reviewers often mention: Doner kebab, Homemade bread, Lentil soup",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 731,
+    "checked": "2026-12",
+    "topics": [
+     "doner kebab (215)",
+     "homemade bread (48)",
+     "freshly baked bread (12)",
+     "lentil soup (8)",
+     "veal (17)",
+     "pide (7)",
+     "vegan options (10)",
+     "free baklava (3)",
+     "couscous (10)",
+     "lahmacun (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Usta%20Kebap%20Karlsgraben%2010%2C%2052064%20Aachen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Usta%20Kebap"
    }
   },
   {
@@ -1924,7 +2491,7 @@
    "name": "Orient",
    "nameZh": "",
    "category": "world",
-   "cuisine": "Arab restaurant",
+   "cuisine": "阿拉伯菜",
    "address": "Adalbertsteinweg 18-20, 52070 Aachen",
    "lat": 50.7743557,
    "lng": 6.0989998,
@@ -1982,7 +2549,7 @@
    "name": "Yangguofu Malatang",
    "nameZh": "",
    "category": "world",
-   "cuisine": "Mandarin restaurant",
+   "cuisine": "中餐",
    "address": "Peterstraße 36-38, 52062 Aachen",
    "lat": 50.776101,
    "lng": 6.0896035,
@@ -2036,56 +2603,293 @@
    }
   },
   {
-   "id": "zusje-aachen",
-   "name": "Zusje Aachen",
+   "id": "male-ma",
+   "name": "male'ma",
    "nameZh": "",
    "category": "world",
-   "cuisine": "Tapas",
-   "address": "Markt 52-54, 52062 Aachen",
-   "lat": 50.7766012,
-   "lng": 6.084474,
-   "price": "€€€",
+   "cuisine": "土耳其菜",
+   "address": "Wirichsbongardstraße 5-9, 52062 Aachen",
+   "lat": 50.7734861,
+   "lng": 6.0876919,
+   "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    },
+    {
+     "name": "炭烤",
+     "nameEn": "Charcoal grill",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "note": "谷歌评论常提到：烤肉拼盘、果仁蜜饼、炭烤",
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": "Google reviewers often mention: Grill platter, Baklava, Charcoal grill",
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1120,
+    "checked": "2026-12",
+    "topics": [
+     "bulgur (9)",
+     "Lamb soup (23)",
+     "grill platter (25)",
+     "baklava (48)",
+     "lamb ribs (9)",
+     "cash only (7)",
+     "appetizer platter (28)",
+     "bread with dips (3)",
+     "charcoal grill (4)",
+     "sea bream (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=male%27ma%20Wirichsbongardstra%C3%9Fe%205-9%2C%2052062%20Aachen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20male%27ma"
+   }
+  },
+  {
+   "id": "mr-greek-aachen",
+   "name": "Mr. Greek Aachen",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "希腊菜",
+   "address": "Wirichsbongardstraße 33-35, 52062 Aachen",
+   "lat": 50.7728714,
+   "lng": 6.088989,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "哈罗米芝士",
+     "nameEn": "Halloumi",
+     "must": false
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：哈罗米芝士、炸肉排",
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Tapas",
-    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "cuisine": "Greek",
+    "note": "Google reviewers often mention: Halloumi, Schnitzel",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 387,
+    "checked": "2026-12",
+    "topics": [
+     "snack bar (10)",
+     "vegan gyros (5)",
+     "outdoor area (4)",
+     "veggie pita (4)",
+     "cheesy gyros (2)",
+     "juicy gyros (2)",
+     "halloumi (4)",
+     "Greek street food (3)",
+     "schnitzel (4)",
+     "gyros meat (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mr.%20Greek%20Aachen%20Wirichsbongardstra%C3%9Fe%2033-35%2C%2052062%20Aachen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Mr.%20Greek%20Aachen"
+   }
+  },
+  {
+   "id": "fat-baby-rice-bowls",
+   "name": "Fat Baby - Rice Bowls",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "快餐",
+   "address": "Oppenhoffallee 109, 52066 Aachen",
+   "lat": 50.770461,
+   "lng": 6.1070417,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": false
+    },
+    {
+     "name": "韩式饺子",
+     "nameEn": "Mandu",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：脆皮鸡、韩式饺子",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Fast food",
+    "note": "Google reviewers often mention: Crispy chicken, Mandu",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 760,
+    "checked": "2026-12",
+    "topics": [
+     "toppings (16)",
+     "vegan options (16)",
+     "rice bowls (8)",
+     "crispy chicken (7)",
+     "fresh ingredients (26)",
+     "vegetarian bowls (5)",
+     "tofu (7)",
+     "portions (27)",
+     "marinades (6)",
+     "mandu (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Fat%20Baby%20-%20Rice%20Bowls%20Oppenhoffallee%20109%2C%2052066%20Aachen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Fat%20Baby%20-%20Rice%20Bowls"
+   }
+  },
+  {
+   "id": "tugusto",
+   "name": "TUGUSTO",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "墨西哥菜",
+   "address": "Bachstraße 30, 52066 Aachen",
+   "lat": 50.7680878,
+   "lng": 6.0980478,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "吉事果",
+     "nameEn": "Churros",
+     "must": false
+    },
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：吉事果、汉堡",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mexican",
+    "note": "Google reviewers often mention: Churros, Burger",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 484,
+    "checked": "2026-12",
+    "topics": [
+     "chicken bowl (9)",
+     "vegan options (13)",
+     "sweet potato burrito (2)",
+     "loaded fries (2)",
+     "spicy dishes (8)",
+     "Wait times (6)",
+     "churros (4)",
+     "welcoming staff (7)",
+     "burger (10)",
+     "dog-friendly (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=TUGUSTO%20Bachstra%C3%9Fe%2030%2C%2052066%20Aachen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20TUGUSTO"
+   }
+  },
+  {
+   "id": "haus-am-see",
+   "name": "Haus am See",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "现代欧陆菜",
+   "address": "Diepenbenden 61, 52076 Aachen",
+   "lat": 50.7439095,
+   "lng": 6.0802768,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：牛里脊",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Modern European",
+    "note": "Google reviewers often mention: Beef fillet",
     "warn": null,
     "tip": null,
     "michelin": null
    },
    "google": {
     "rating": 4.6,
-    "count": 1023,
+    "count": 1201,
     "checked": "2026-12",
     "topics": [
-     "Zusje experience (17)",
-     "all-you-can-eat (22)",
-     "Wait times (24)",
-     "tapas concept (7)",
-     "attentive staff (18)",
-     "Thai beef tenderloin tips (2)",
-     "kibbeling (2)",
-     "attentive waitress (5)",
-     "Waitress Marta (2)",
-     "Waiter Tolga (4)"
+     "lake view (131)",
+     "wedding reception (20)",
+     "house by the lake (5)",
+     "creative cuisine (5)",
+     "view of the pond (2)",
+     "lobster soup (2)",
+     "table with lake view (2)",
+     "beef fillet (4)",
+     "idyllic location (7)",
+     "3-course meal (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Zusje%20Aachen%20Markt%2052-54%2C%2052062%20Aachen"
+    "url": "https://www.google.com/maps/search/?api=1&query=Haus%20am%20See%20Diepenbenden%2061%2C%2052076%20Aachen"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Zusje%20Aachen"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Haus%20am%20See"
    }
   },
   {
@@ -2326,6 +3130,64 @@
    }
   },
   {
+   "id": "sweets-empire",
+   "name": "Sweets EMPIRE",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Bahnhofpl. 4, 52064 Aachen",
+   "lat": 50.7687971,
+   "lng": 6.0899566,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": true
+    },
+    {
+     "name": "甜甜圈",
+     "nameEn": "Donuts",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：华夫饼、甜甜圈",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": "Google reviewers often mention: Waffles, Donuts",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 463,
+    "checked": "2026-12",
+    "topics": [
+     "waffles (114)",
+     "donuts (82)",
+     "milkshakes (20)",
+     "fresh donuts (6)",
+     "fresh ingredients (13)",
+     "vegan options (7)",
+     "freshly baked waffles (2)",
+     "attentive staff (10)",
+     "Latte macchiato (2)",
+     "oat milk (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sweets%20EMPIRE%20Bahnhofpl.%204%2C%2052064%20Aachen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Sweets%20EMPIRE"
+   }
+  },
+  {
    "id": "middelberg-kg-pastry-and-caf",
    "name": "Middelberg KG Pastry and Cafe",
    "nameZh": "",
@@ -2384,6 +3246,69 @@
    }
   },
   {
+   "id": "caf-middelberg",
+   "name": "BASECOFFEE Aachen GmbH",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "早午餐",
+   "address": "Kapuzinergraben 12, 52062 Aachen",
+   "lat": 50.7728671,
+   "lng": 6.0861689,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "松饼",
+     "nameEn": "Pancakes",
+     "must": true
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：松饼、自制柠檬水、抹茶",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Brunch",
+    "note": "Google reviewers often mention: Pancakes, Homemade lemonade, Matcha",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 533,
+    "checked": "2026-12",
+    "topics": [
+     "grilled cheese sandwich (13)",
+     "pancakes (47)",
+     "outdoor area (3)",
+     "pastrami sandwich (8)",
+     "egg benedict (8)",
+     "homemade lemonade (4)",
+     "strawberry pancakes (3)",
+     "matcha (4)",
+     "asset to Aachen (3)",
+     "San Francisco club toast (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=BASECOFFEE%20Aachen%20GmbH%20Kapuzinergraben%2012%2C%2052062%20Aachen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20BASECOFFEE%20Aachen%20GmbH"
+   }
+  },
+  {
    "id": "bckerei-schauer",
    "name": "Bäckerei Schauer",
    "nameZh": "",
@@ -2434,6 +3359,79 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20B%C3%A4ckerei%20Schauer"
+   }
+  },
+  {
+   "id": "leni-loves-coffee",
+   "name": "Leni loves coffee",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Buchkremerstraße 6, 52062 Aachen",
+   "lat": 50.7752319,
+   "lng": 6.0860051,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownies",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "燕麦粥",
+     "nameEn": "Porridge",
+     "must": false
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": false
+    },
+    {
+     "name": "肉桂面包 Franzbrötchen",
+     "nameEn": "Franzbrötchen",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：布朗尼、卡布奇诺、燕麦粥",
+   "warn": "比较吵；高峰要等位",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": "Google reviewers often mention: Brownies, Cappuccino, Porridge",
+    "warn": "Can be loud; Expect a wait at peak times",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1771,
+    "checked": "2026-12",
+    "topics": [
+     "brownies (48)",
+     "cappuccino (50)",
+     "outdoor area (12)",
+     "vegan options (33)",
+     "Volume (18)",
+     "porridge (13)",
+     "cake (39)",
+     "Franzbrötchen (5)",
+     "wait time (50)",
+     "Egg Royal (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Leni%20loves%20coffee%20Buchkremerstra%C3%9Fe%206%2C%2052062%20Aachen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Leni%20loves%20coffee"
    }
   },
   {
@@ -2490,6 +3488,69 @@
    }
   },
   {
+   "id": "vaalser-grill",
+   "name": "Vaalser Grill",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "烧烤",
+   "address": "Vaalser Str. 439, 52074 Aachen",
+   "lat": 50.7695794,
+   "lng": 6.0393592,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "希腊烤肉 Gyros",
+     "nameEn": "Gyros",
+     "must": true
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：希腊烤肉 Gyros、炸肉排、可乐饼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Barbecue",
+    "note": "Google reviewers often mention: Gyros, Schnitzel, Croquettes",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 613,
+    "checked": "2026-12",
+    "topics": [
+     "gyros (114)",
+     "pita (21)",
+     "snack bar (24)",
+     "schnitzel (9)",
+     "tzatziki (6)",
+     "portions (34)",
+     "free ouzo (2)",
+     "croquettes (2)",
+     "Gyros platter (8)",
+     "friendly staff (87)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Vaalser%20Grill%20Vaalser%20Str.%20439%2C%2052074%20Aachen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Vaalser%20Grill"
+   }
+  },
+  {
    "id": "caf-bar-zuhause",
    "name": "Café & Bar zuhause",
    "nameZh": "",
@@ -2540,6 +3601,223 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Caf%C3%A9%20%26%20Bar%20zuhause"
+   }
+  },
+  {
+   "id": "the-gin-library",
+   "name": "The Gin Library",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Büchel 11, 52062 Aachen",
+   "lat": 50.7764842,
+   "lng": 6.0851537,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "创意鸡尾酒",
+     "nameEn": "Fancy cocktails",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：鸡尾酒、创意鸡尾酒",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": "Google reviewers often mention: Cocktails, Fancy cocktails",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 500,
+    "checked": "2026-12",
+    "topics": [
+     "cocktail bar (33)",
+     "cocktails (145)",
+     "whiskey selection (11)",
+     "original cocktails (8)",
+     "friendly owner (27)",
+     "custom cocktails (4)",
+     "bar in Aachen (5)",
+     "fancy cocktails (4)",
+     "free water and snacks (2)",
+     "welcoming staff (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Gin%20Library%20B%C3%BCchel%2011%2C%2052062%20Aachen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20The%20Gin%20Library"
+   }
+  },
+  {
+   "id": "hopfen-malz-beer-shop",
+   "name": "Hopfen+Malz Beer Shop",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Elisabethstraße 6, 52062 Aachen",
+   "lat": 50.773463,
+   "lng": 6.0857338,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：火焰薄饼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": "Google reviewers often mention: Flammkuchen",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1105,
+    "checked": "2026-12",
+    "topics": [
+     "bottle options (46)",
+     "beer brewing course (11)",
+     "QR code ordering (12)",
+     "draft beers (22)",
+     "bottled beers (12)",
+     "cell phone order (11)",
+     "special beers (8)",
+     "Flammkuchen (2)",
+     "24 taps (2)",
+     "freshly tapped beer (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Hopfen%2BMalz%20Beer%20Shop%20Elisabethstra%C3%9Fe%206%2C%2052062%20Aachen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Hopfen%2BMalz%20Beer%20Shop"
+   }
+  },
+  {
+   "id": "die-kiste-aachen",
+   "name": "Die Kiste - Aachen",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒馆",
+   "address": "Büchel 36, 52062 Aachen",
+   "lat": 50.7757178,
+   "lng": 6.0867124,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "Kölsch 啤酒",
+     "nameEn": "Kölsch",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：Kölsch 啤酒",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pub",
+    "note": "Google reviewers often mention: Kölsch",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 624,
+    "checked": "2026-12",
+    "topics": [
+     "rock music (31)",
+     "quaint pub (9)",
+     "Kölsch (4)",
+     "metal music (5)",
+     "hidey hole bar (2)",
+     "cult pub (3)",
+     "pub in Aachen (3)",
+     "dark pub (2)",
+     "christmas market (2)",
+     "cozy pub (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Die%20Kiste%20-%20Aachen%20B%C3%BCchel%2036%2C%2052062%20Aachen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20Die%20Kiste%20-%20Aachen"
+   }
+  },
+  {
+   "id": "dry-bar",
+   "name": "DRY Bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Kockerellstraße 15, 52062 Aachen",
+   "lat": 50.7763526,
+   "lng": 6.0813962,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：鸡尾酒",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": "Google reviewers often mention: Cocktails",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 479,
+    "checked": "2026-12",
+    "topics": [
+     "cocktails (135)",
+     "gin selection (17)",
+     "mezcal mule (3)",
+     "bar in Aachen (5)",
+     "creative cocktails (4)",
+     "whiskey sour (2)",
+     "gin advice (2)",
+     "signature cocktail (2)",
+     "cozy bar (3)",
+     "whiskies (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=DRY%20Bar%20Kockerellstra%C3%9Fe%2015%2C%2052062%20Aachen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%9A%E7%90%9B%20DRY%20Bar"
    }
   },
   {

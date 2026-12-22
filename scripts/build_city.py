@@ -83,7 +83,7 @@ for sid, r in scan.items():
     elif sid not in picked: continue
     elif km((r['lat'], r['lng']), (picked[sid]['lat'], picked[sid]['lng'])) > 0.5: continue  # search hit a different shop
     if r['rating'] <= 4.0 or r.get('closed'): continue
-    if re.search(r'catering|baristakurs|cloud kitchen|museum|health|sports club|hochzeitstorten|maschinen|lieferservice|delikatessen|feinkost|\\bhotel\\b', (r['name'] or '').lower()) or re.search(r'caterer|museum|gym|store|supermarket|grocery|wedding|pool hall|bowling|event venue|night club|entertainment|hotel', (r.get('kind') or '').lower()):
+    if re.search(r'catering|baristakurs|cloud kitchen|museum|health|sports club|hochzeitstorten|maschinen|lieferservice|delikatessen|feinkost|\\bhotel\\b', (r['name'] or '').lower()) or re.search(r'caterer|museum|gym|store|supermarket|grocery|wedding|pool hall|bowling|event venue|night club|entertainment|hotel|school|supplier|^park$|barbecue area|function room|wholesaler', (r.get('kind') or '').lower()):
         if sid not in extra: continue
     if km((r['lat'], r['lng']), (lat0, lng0)) > R + (6 if is_m or sid in extra else 0): continue
     plz = re.search(r'\b(\d{5})\b', r.get('address') or '')
@@ -104,7 +104,7 @@ for sid, r in scan.items():
     for t, n in topics:
         w = WARN.get(t.lower())
         if w and w not in warns and n >= 3: warns.append(w); warnsEn.append(WARN_EN[w])
-    kind_en = r.get('kind') or ''
+    kind_en = {'한식당': 'Korean restaurant', '中菜館': 'Chinese restaurant', '中餐馆': 'Chinese restaurant'}.get(r.get('kind') or '', r.get('kind') or '')
     kind_zh = KIND.get(kind_en.lower(), kind_en)
     if m:
         mkind = (m['meta'] or '').split('·')[-1].strip()
@@ -147,7 +147,7 @@ star = [s for s in shops if s['michelin'] and '推荐' not in s['michelin']]
 rec = sorted([s for s in shops if s['michelin'] and '推荐' in s['michelin']], key=sc, reverse=True)[:4]
 rest = sorted([s for s in shops if not s['michelin']], key=sc, reverse=True)
 # fill remaining slots round-robin over categories so beer halls, Chinese etc. aren't crowded out
-slots = 40 - len(star) - len(rec)
+slots = 60 - len(star) - len(rec)
 bycat = {}
 for x in rest: bycat.setdefault(x['category'], []).append(x)
 order = ['german', 'japanese', 'world', 'chinese', 'cafe', 'bar', 'fine']
@@ -166,9 +166,14 @@ data = {'id': city, 'name': CITY_NAMES[city][0], 'nameEn': CITY_NAMES[city][1], 
         'sources': ['Google Maps', 'MICHELIN Guide 2026'], 'shops': final}
 if city == 'duesseldorf':
     cur = json.load(open(f'{ROOT}/src/data/cities/duesseldorf.json'))
-    base = [x for x in cur['shops'] if not x['id'].startswith('x-')]
+    keep = set(json.load(open(f'{ROOT}/scripts/duesseldorf-base.json')))  # the 68 hand-curated shops
+    base = [x for x in cur['shops'] if x['id'] in keep]
     have = {norm(x['name'])[:10] for x in base}
     cur['shops'] = base + [x for x in final if norm(x['name'])[:10] not in have]
+    ids = set()
+    for x in cur['shops']:
+        while x['id'] in ids: x['id'] = 'g-' + x['id']
+        ids.add(x['id'])
     data = cur; final = cur['shops']
 json.dump(data, open(f'{ROOT}/src/data/cities/{city}.json', 'w'), ensure_ascii=False, indent=1)
 from collections import Counter
