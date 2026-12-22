@@ -32,19 +32,23 @@
    "dishes": [
     {
      "name": "炸鸡担担面 Karaage Tan Tan Men",
-     "must": true
+     "must": true,
+     "nameEn": "Karaage Tan Tan Men"
     },
     {
      "name": "豪华酱油拉面 Shoyu",
-     "must": true
+     "must": true,
+     "nameEn": "Deluxe Shoyu ramen"
     },
     {
      "name": "豚骨拉面",
-     "must": false
+     "must": false,
+     "nameEn": "Tonkotsu ramen"
     },
     {
      "name": "唐扬炸鸡",
-     "must": false
+     "must": false,
+     "nameEn": "Karaage"
     }
    ],
    "note": "小东京排队最长的拉面店，2007 年开业的本店",
@@ -66,7 +70,15 @@
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E5%8C%A0",
     "checked": "2026-12"
    },
-   "michelin": null
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese ramen",
+    "note": "The ramen shop with the longest queue in Little Tokyo; the original branch opened in 2007",
+    "warn": "No reservations, 15–25 min queue at mealtimes; many Chinese diners find it on the salty side",
+    "tip": "For chicken or veggie broth go to the branch Takumi 3rd Chicken & Veggie (Klosterstraße 72, Google 4.7)",
+    "michelin": null,
+    "xhsSummary": "Divided opinions: some say the noodles are salty, service is fast like pre-made and the queue is too long; others swear by the shoyu ramen and karaage tantanmen."
+   }
   },
   {
    "id": "naniwa",
@@ -81,19 +93,23 @@
    "dishes": [
     {
      "name": "泡菜拉面（加溏心蛋）",
-     "must": true
+     "must": true,
+     "nameEn": "Kimchi ramen (add soft egg)"
     },
     {
      "name": "麻婆豆腐面",
-     "must": true
+     "must": true,
+     "nameEn": "Mapo tofu noodles"
     },
     {
      "name": "煎饺 · 炸鸡 · 菠菜",
-     "must": false
+     "must": false,
+     "nameEn": "Gyoza · karaage · spinach"
     },
     {
      "name": "大阪烧",
-     "must": false
+     "must": false,
+     "nameEn": "Okonomiyaki"
     }
    ],
    "note": "1986 年开业的老字号，本地日本人也常去",
@@ -115,7 +131,15 @@
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E6%B5%AA%E8%8A%B1",
     "checked": "2026-12"
    },
-   "michelin": null
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese noodle bar",
+    "note": "Institution since 1986, popular with local Japanese too",
+    "warn": null,
+    "tip": "The Naniwa sushi shop next door is a different business with average reviews",
+    "michelin": null,
+    "xhsSummary": "Decades-old shop on Immermannstraße; none of the noodles disappoint, big portions; people queue before the 11:30 opening, tables turn fast."
+   }
   },
   {
    "id": "takeichi",
@@ -130,15 +154,18 @@
    "dishes": [
     {
      "name": "浓厚鸡白汤拉面",
-     "must": true
+     "must": true,
+     "nameEn": "Rich chicken paitan ramen"
     },
     {
      "name": "鸡肉拌面 Mazesoba",
-     "must": false
+     "must": false,
+     "nameEn": "Chicken mazesoba"
     },
     {
      "name": "鸡肉饺子",
-     "must": false
+     "must": false,
+     "nameEn": "Chicken gyoza"
     }
    ],
    "note": "东京风浓厚鸡白汤，喜欢浓汤的首选",
@@ -160,7 +187,15 @@
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E7%AB%B9%E5%B8%82",
     "checked": "2026-12"
    },
-   "michelin": null
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese ramen",
+    "note": "Tokyo-style rich chicken paitan — first choice if you like thick broth",
+    "warn": null,
+    "tip": "Second branch at Bismarckstraße 67",
+    "michelin": null,
+    "xhsSummary": "Rare chicken paitan in Germany: thick but not salty, counted among the top ramen in Germany; the noodles themselves are called ordinary."
+   }
   },
   {
    "id": "sobaan",
@@ -175,19 +210,23 @@
    "dishes": [
     {
      "name": "热汤荞麦面配天妇罗",
-     "must": true
+     "must": true,
+     "nameEn": "Hot soba with tempura"
     },
     {
      "name": "荞麦豆腐",
-     "must": true
+     "must": true,
+     "nameEn": "Soba tofu"
     },
     {
      "name": "油豆腐荞麦面",
-     "must": false
+     "must": false,
+     "nameEn": "Kitsune soba"
     },
     {
      "name": "黑糖布丁",
-     "must": false
+     "must": false,
+     "nameEn": "Brown-sugar pudding"
     }
    ],
    "note": "德国少见的手打荞麦面专门店，想吃清爽的来这",
@@ -209,7 +248,15 @@
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E8%95%8E%E9%BA%A6%E5%BA%B5",
     "checked": "2026-12"
    },
-   "michelin": null
+   "michelin": null,
+   "en": {
+    "cuisine": "Handmade soba",
+    "note": "A rare handmade soba specialist in Germany — come here for something light",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Kanto-style soba shop; a hot bowl is lovely in winter; tempura batter is a bit thick and one bowl may not fill you up."
+   }
   },
   {
    "id": "bingo",
@@ -224,15 +271,18 @@
    "dishes": [
     {
      "name": "Taiyaki Cup（鲷鱼烧 + 冰淇淋 + 红豆）",
-     "must": true
+     "must": true,
+     "nameEn": "Taiyaki Cup (taiyaki + ice cream + red bean)"
     },
     {
      "name": "抹茶红豆鲷鱼烧",
-     "must": true
+     "must": true,
+     "nameEn": "Matcha & red bean taiyaki"
     },
     {
      "name": "各种茶味软冰淇淋",
-     "must": false
+     "must": false,
+     "nameEn": "Tea-flavoured soft serve"
     }
    ],
    "note": "逛日本街随手买，鲷鱼烧可以夹冰淇淋",
@@ -253,7 +303,15 @@
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Bing%20Go",
     "checked": "2026-12"
    },
-   "michelin": null
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese sweets",
+    "note": "Grab one while strolling Little Tokyo — the taiyaki can be stuffed with ice cream",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Freshly made taiyaki, ~20 min queue; rich matcha filling and smooth red bean; the ice cream is milky, the matcha flavour mild."
+   }
   },
   {
    "id": "wakaba",
@@ -268,15 +326,18 @@
    "dishes": [
     {
      "name": "抹茶栗子蛋糕",
-     "must": true
+     "must": true,
+     "nameEn": "Matcha chestnut cake"
     },
     {
      "name": "抹茶拿铁 / 季节限定饮品",
-     "must": true
+     "must": true,
+     "nameEn": "Matcha latte / seasonal drinks"
     },
     {
      "name": "提拉米苏",
-     "must": false
+     "must": false,
+     "nameEn": "Tiramisu"
     }
    ],
    "note": "日本人圈子里人气很高的抹茶店，也卖日式杂货",
@@ -298,7 +359,15 @@
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E8%8B%A5%E5%8F%B6",
     "checked": "2026-12"
    },
-   "michelin": null
+   "michelin": null,
+   "en": {
+    "cuisine": "Matcha café",
+    "note": "Very popular matcha shop among the Japanese community, also sells Japanese goods",
+    "warn": "The dango are said to be hard; crowded, not for long stays",
+    "tip": "A quieter Matcha Café Wakaba is at Hansaallee 113",
+    "michelin": null,
+    "xhsSummary": "Matcha fans love it: matcha from Kyoto and Kagoshima, the chestnut cake and Christmas drinks get praise; some find the matcha mild."
+   }
   },
   {
    "id": "seoul",
@@ -313,11 +382,13 @@
    "dishes": [
     {
      "name": "石锅拌饭 Bibimbap",
-     "must": true
+     "must": true,
+     "nameEn": "Bibimbap"
     },
     {
      "name": "韩式炸鸡",
-     "must": true
+     "must": true,
+     "nameEn": "Korean fried chicken"
     }
    ],
    "note": "1987 年开业的老牌韩餐，经典菜稳定",
@@ -335,7 +406,15 @@
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E9%A6%96%E5%B0%94",
     "checked": null
    },
-   "michelin": null
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean",
+    "note": "Long-running Korean restaurant since 1987, reliable classics",
+    "warn": null,
+    "tip": "Xiaohongshu users prefer Gogi (BBQ, pork trotters) and YoGi in \"Little Seoul\" on Bismarckstraße",
+    "michelin": null,
+    "xhsSummary": null
+   }
   },
   {
    "id": "hanoipho",
@@ -350,19 +429,23 @@
    "dishes": [
     {
      "name": "春卷",
-     "must": true
+     "must": true,
+     "nameEn": "Spring rolls"
     },
     {
      "name": "拌米粉 Bun",
-     "must": true
+     "must": true,
+     "nameEn": "Bún noodle salad"
     },
     {
      "name": "牛肉河粉 Pho Bo",
-     "must": false
+     "must": false,
+     "nameEn": "Phở bò"
     },
     {
      "name": "红咖喱",
-     "must": false
+     "must": false,
+     "nameEn": "Red curry"
     }
    ],
    "note": "常被评为杜塞最好的河粉之一",
@@ -384,7 +467,15 @@
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E6%B2%B3%E5%86%85%E6%B2%B3%E7%B2%89",
     "checked": "2026-12"
    },
-   "michelin": null
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": "Often named one of the best phở places in Düsseldorf",
+    "warn": "Reported cash only; occasional complaints about service",
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "The sauces for the spring rolls and bún get praise; cheap and generous; the phở broth is on the light side."
+   }
   },
   {
    "id": "xiaolongkan",
@@ -399,15 +490,18 @@
    "dishes": [
     {
      "name": "麻辣牛油锅底",
-     "must": true
+     "must": true,
+     "nameEn": "Spicy beef-tallow broth"
     },
     {
      "name": "鸳鸯 / 三格锅（第一次去推荐）",
-     "must": true
+     "must": true,
+     "nameEn": "Yin-yang / three-section pot (best for first visit)"
     },
     {
      "name": "火锅配点心",
-     "must": false
+     "must": false,
+     "nameEn": "Dim sum with hot pot"
     }
    ],
    "note": "杜塞最热门的火锅店，谷歌 4.8 分",
@@ -429,7 +523,15 @@
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E5%B0%8F%E9%BE%99%E5%9D%8E",
     "checked": "2026-12"
    },
-   "michelin": null
+   "michelin": null,
+   "en": {
+    "cuisine": "Sichuan hot pot",
+    "note": "The most popular hot pot in Düsseldorf, Google 4.8",
+    "warn": "Book ahead at weekends; €50–100 per person",
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Widely seen as the most authentic Sichuan/Chongqing hot pot in town, tastes like back home but pricey; some find the broth salty — ask for more stock."
+   }
   },
   {
    "id": "dongwu",
@@ -444,23 +546,28 @@
    "dishes": [
     {
      "name": "豌杂面",
-     "must": true
+     "must": true,
+     "nameEn": "Wanza noodles (pea & minced pork)"
     },
     {
      "name": "蒜泥白肉",
-     "must": true
+     "must": true,
+     "nameEn": "Garlic pork slices"
     },
     {
      "name": "老麻 / 红油抄手",
-     "must": true
+     "must": true,
+     "nameEn": "Spicy / red-oil wontons"
     },
     {
      "name": "回锅肉",
-     "must": false
+     "must": false,
+     "nameEn": "Twice-cooked pork"
     },
     {
      "name": "咸豆花",
-     "must": false
+     "must": false,
+     "nameEn": "Savoury tofu pudding"
     }
    ],
    "note": "华人口碑很好的重庆小面馆，适合一人食；Oststraße 也有分店",
@@ -482,7 +589,15 @@
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E4%B8%9C%E5%90%B4%E5%BB%96%E6%9D%8E",
     "checked": "2026-12"
    },
-   "michelin": null
+   "michelin": null,
+   "en": {
+    "cuisine": "Chongqing street food",
+    "note": "Small Chongqing noodle shop loved by Chinese locals, good for solo meals; second branch on Oststraße",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Often called the best Chinese food in Düsseldorf: wanza noodles, garlic pork and wontons are musts; recent notes mention price rises and occasional misses."
+   }
   },
   {
    "id": "chinahaus",
@@ -497,15 +612,18 @@
    "dishes": [
     {
      "name": "小笼包",
-     "must": true
+     "must": true,
+     "nameEn": "Xiaolongbao"
     },
     {
      "name": "烤鸭",
-     "must": true
+     "must": true,
+     "nameEn": "Roast duck"
     },
     {
      "name": "麻辣牛肉",
-     "must": false
+     "must": false,
+     "nameEn": "Spicy beef"
     }
    ],
    "note": "离市中心稍远，但正宗菜单口碑好",
@@ -523,7 +641,15 @@
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E4%B8%AD%E5%9B%BD%E4%B9%8B%E5%AE%B6",
     "checked": null
    },
-   "michelin": null
+   "michelin": null,
+   "en": {
+    "cuisine": "Chinese",
+    "note": "A bit outside the centre, but the authentic menu is well regarded",
+    "warn": "There are two menus — ask for the \"authentic Chinese menu\"",
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
+   }
   },
   {
    "id": "tao",
@@ -538,19 +664,23 @@
    "dishes": [
     {
      "name": "虾饺",
-     "must": true
+     "must": true,
+     "nameEn": "Har gow (shrimp dumplings)"
     },
     {
      "name": "肠粉（炸两 / 鲜虾）",
-     "must": true
+     "must": true,
+     "nameEn": "Cheung fun (fried dough / shrimp)"
     },
     {
      "name": "烧鸭叉烧双拼",
-     "must": false
+     "must": false,
+     "nameEn": "Roast duck & char siu"
     },
     {
      "name": "叉烧包 · 马拉糕",
-     "must": false
+     "must": false,
+     "nameEn": "Char siu bao · steamed sponge cake"
     }
    ],
    "note": "多个榜单反复提到的杜塞点心首选",
@@ -572,7 +702,15 @@
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E7%A8%BB%E9%A6%99",
     "checked": "2026-12"
    },
-   "michelin": null
+   "michelin": null,
+   "en": {
+    "cuisine": "Cantonese dim sum",
+    "note": "Top pick for dim sum on many Düsseldorf lists",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Hong Kong chefs make the har gow wrappers and rice rolls fresh each morning; loyal regulars, good for family meals."
+   }
   },
   {
    "id": "hashi",
@@ -587,7 +725,8 @@
    "dishes": [
     {
      "name": "手工饺子 / 点心拼盘",
-     "must": false
+     "must": false,
+     "nameEn": "Handmade dumplings / dim sum platter"
     }
    ],
    "note": "偏 fine dining 风格，适合约会；可订位",
@@ -608,7 +747,15 @@
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Hashi%2C%20petite%20chinoiserie",
     "checked": "2026-12"
    },
-   "michelin": null
+   "michelin": null,
+   "en": {
+    "cuisine": "Modern dim sum",
+    "note": "Fine-dining style, good for a date; reservations possible",
+    "warn": "Not the place for authentic Chinese food",
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Chinese-French fusion bistro: German diners rate it highly, Chinese reviewers less so — pricey and Western-leaning flavours."
+   }
   },
   {
    "id": "littlelamb",
@@ -623,19 +770,23 @@
    "dishes": [
     {
      "name": "羊肉 / 牛肉火锅",
-     "must": true
+     "must": true,
+     "nameEn": "Lamb / beef hot pot"
     },
     {
      "name": "烤羊腿 · 烤串",
-     "must": true
+     "must": true,
+     "nameEn": "Roast leg of lamb · skewers"
     },
     {
      "name": "羊蝎子锅",
-     "must": false
+     "must": false,
+     "nameEn": "Lamb spine hot pot"
     },
     {
      "name": "番茄锅（不吃辣选它）",
-     "must": false
+     "must": false,
+     "nameEn": "Tomato broth (non-spicy)"
     }
    ],
    "note": "涮羊肉爱好者的选择，也有烧烤",
@@ -657,7 +808,15 @@
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E5%B0%8F%E5%B0%BE%E7%BE%8A",
     "checked": "2026-12"
    },
-   "michelin": null
+   "michelin": null,
+   "en": {
+    "cuisine": "Hot pot",
+    "note": "For fans of Mongolian lamb hot pot; BBQ too",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Xiaohongshu posts are mostly from the shop itself; diners mention the BBQ and roast lamb leg; loyalty card gives free meat after 3 visits."
+   }
   },
   {
    "id": "vier",
@@ -672,19 +831,23 @@
    "dishes": [
     {
      "name": "液氮冰拿铁 Nitro Latte",
-     "must": true
+     "must": true,
+     "nameEn": "Nitro latte"
     },
     {
      "name": "手冲（可自选豆子）",
-     "must": true
+     "must": true,
+     "nameEn": "Pour-over (choose your beans)"
     },
     {
      "name": "杏仁巧克力可颂",
-     "must": false
+     "must": false,
+     "nameEn": "Almond chocolate croissant"
     },
     {
      "name": "香蕉蛋糕",
-     "must": false
+     "must": false,
+     "nameEn": "Banana bread"
     }
    ],
    "note": "被誉为城里最好的咖啡馆之一，店小很温馨",
@@ -706,7 +869,15 @@
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20R%C3%B6sterei%20VIER",
     "checked": "2026-12"
    },
-   "michelin": null
+   "michelin": null,
+   "en": {
+    "cuisine": "Specialty coffee",
+    "note": "Called one of the best cafés in town — small and cosy",
+    "warn": null,
+    "tip": "The Brew Bar in the Me And All Hotel in Little Tokyo is also VIER, cold brew is well liked",
+    "michelin": null,
+    "xhsSummary": "Popular old-town café with a queue at opening; nitro coffee and fresh croissants recommended; every coffee can be made decaf."
+   }
   },
   {
    "id": "brew",
@@ -721,15 +892,18 @@
    "dishes": [
     {
      "name": "手冲（自选豆子）",
-     "must": true
+     "must": true,
+     "nameEn": "Pour-over (choose your beans)"
     },
     {
      "name": "烤芝士三明治",
-     "must": true
+     "must": true,
+     "nameEn": "Grilled cheese sandwich"
     },
     {
      "name": "周日早午餐（10:00–13:00）",
-     "must": false
+     "must": false,
+     "nameEn": "Sunday brunch (10:00–13:00)"
     }
    ],
    "note": "自家烘焙，咖啡控必去",
@@ -751,7 +925,15 @@
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20BREW%20Specialty%20Coffee",
     "checked": "2026-12"
    },
-   "michelin": null
+   "michelin": null,
+   "en": {
+    "cuisine": "Specialty coffee",
+    "note": "Roasts its own beans — a must for coffee lovers",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "A bit outside the centre but many people's favourite café: nice interior, pour-over focus, laptop-friendly."
+   }
   },
   {
    "id": "coffe",
@@ -766,11 +948,13 @@
    "dishes": [
     {
      "name": "澳白 / 拿铁",
-     "must": true
+     "must": true,
+     "nameEn": "Flat white / latte"
     },
     {
      "name": "开心果可颂（Pure Pastry 供应）",
-     "must": true
+     "must": true,
+     "nameEn": "Pistachio croissant (by Pure Pastry)"
     }
    ],
    "note": "逛老城时歇脚的老牌咖啡角",
@@ -791,7 +975,15 @@
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20C%C3%98FFE",
     "checked": "2026-12"
    },
-   "michelin": null
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee",
+    "note": "Long-standing coffee corner for a break in the old town",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Small Japanese-style coffee shop next to Carlsplatz, popular with locals; croissants from the hyped Pure Pastry stall, open Sundays."
+   }
   },
   {
    "id": "zicke",
@@ -806,7 +998,8 @@
    "dishes": [
     {
      "name": "早餐套餐（Hinkel 面包）",
-     "must": true
+     "must": true,
+     "nameEn": "Breakfast plates (Hinkel bread)"
     }
    ],
    "note": "老城区周末早午餐的经典之选",
@@ -824,7 +1017,15 @@
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Bistro%20Zicke",
     "checked": null
    },
-   "michelin": null
+   "michelin": null,
+   "en": {
+    "cuisine": "Brunch",
+    "note": "Classic weekend brunch spot in the old town",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
+   }
   },
   {
    "id": "hinkel",
@@ -839,19 +1040,23 @@
    "dishes": [
     {
      "name": "Feuriges 辣味面包",
-     "must": true
+     "must": true,
+     "nameEn": "Feuriges (spicy bread)"
     },
     {
      "name": "杂粮碱水结",
-     "must": true
+     "must": true,
+     "nameEn": "Multigrain pretzel"
     },
     {
      "name": "核桃全麦包",
-     "must": false
+     "must": false,
+     "nameEn": "Walnut wholemeal"
     },
     {
      "name": "黑森林黑麦面包",
-     "must": false
+     "must": false,
+     "nameEn": "Black Forest rye"
     }
    ],
    "note": "杜塞人心中的面包标杆，常排长队",
@@ -873,7 +1078,15 @@
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20B%C3%A4ckerei%20Hinkel",
     "checked": "2026-12"
    },
-   "michelin": null
+   "michelin": null,
+   "en": {
+    "cuisine": "Bakery",
+    "note": "Düsseldorf's benchmark bakery, often with a long queue",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Century-old family bakery with natural sourdough; locals queue for it; the spicy Feuriges is recommended again and again."
+   }
   },
   {
    "id": "hueftgold",
@@ -888,11 +1101,13 @@
    "dishes": [
     {
      "name": "自制蛋糕",
-     "must": true
+     "must": true,
+     "nameEn": "Homemade cakes"
     },
     {
      "name": "纯素蛋糕 · 烤三明治",
-     "must": false
+     "must": false,
+     "nameEn": "Vegan cakes · toasted sandwiches"
     }
    ],
    "note": "复古温馨风，下午茶首选",
@@ -910,7 +1125,15 @@
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Caf%C3%A9%20H%C3%BCftgold",
     "checked": null
    },
-   "michelin": null
+   "michelin": null,
+   "en": {
+    "cuisine": "Cake café",
+    "note": "Retro and cosy — first choice for afternoon cake",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
+   }
   },
   {
    "id": "kyto",
@@ -925,11 +1148,13 @@
    "dishes": [
     {
      "name": "咖啡",
-     "must": true
+     "must": true,
+     "nameEn": "Coffee"
     },
     {
      "name": "早餐",
-     "must": false
+     "must": false,
+     "nameEn": "Breakfast"
     }
    ],
    "note": "小而精的高分咖啡店",
@@ -947,7 +1172,15 @@
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20KYTO%20Coffee",
     "checked": null
    },
-   "michelin": null
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee",
+    "note": "Small, highly rated coffee shop",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
+   }
   },
   {
    "id": "lavie",
@@ -960,15 +1193,18 @@
    "dishes": [
     {
      "name": "晚餐品鉴套餐（杂食 / 纯素两套）",
-     "must": true
+     "must": true,
+     "nameEn": "Dinner tasting menu (omnivore / vegan)"
     },
     {
      "name": "炙烤鳕鱼配西洋菜与豌豆",
-     "must": true
+     "must": true,
+     "nameEn": "Seared cod with watercress & peas"
     },
     {
      "name": "周末午餐",
-     "must": false
+     "must": false,
+     "nameEn": "Weekend lunch"
     }
    ],
    "note": "Thomas Bühner（原 Osnabrück 三星 La Vie）的新店，主厨 Timo Fritsche",
@@ -988,6 +1224,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20LA%20VIE%20by%20Thomas%20B%C3%BChner",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "New restaurant by Thomas Bühner (formerly 3-star La Vie, Osnabrück), head chef Timo Fritsche",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -1001,7 +1245,8 @@
    "dishes": [
     {
      "name": "主厨品鉴套餐",
-     "must": true
+     "must": true,
+     "nameEn": "Chef's tasting menu"
     }
    ],
    "note": "主厨 Lukas Jakobi 的小型星级餐厅，谷歌 4.9 分",
@@ -1021,6 +1266,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Zwanzig23%20by%20Lukas%20Jakobi",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Creative",
+    "note": "Chef Lukas Jakobi's small starred restaurant, Google 4.9",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -1034,15 +1287,18 @@
    "dishes": [
     {
      "name": "晚间 6 道菜套餐",
-     "must": true
+     "must": true,
+     "nameEn": "6-course dinner menu"
     },
     {
      "name": "Chef's Table（可看厨房）",
-     "must": true
+     "must": true,
+     "nameEn": "Chef's Table (kitchen view)"
     },
     {
      "name": "午间 4 道菜套餐",
-     "must": false
+     "must": false,
+     "nameEn": "4-course lunch menu"
     }
    ],
    "note": "开在欧洲最大超市之一里的星级餐厅，主厨 Egor Hopp 融入哈萨克斯坦风味",
@@ -1062,6 +1318,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Setzkasten",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "Starred restaurant inside one of Europe's largest supermarkets; chef Egor Hopp adds Kazakh flavours",
+    "warn": null,
+    "tip": "You can buy wine in the supermarket and bring it in for corkage; park in the Crown car park",
+    "michelin": "MICHELIN 1 Star 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -1075,11 +1339,13 @@
    "dishes": [
     {
      "name": "品鉴套餐（大酱 Doenjang 黄油白酱等）",
-     "must": true
+     "must": true,
+     "nameEn": "Tasting menu (doenjang beurre blanc etc.)"
     },
     {
      "name": "素食套餐 · 无酒精配饮",
-     "must": false
+     "must": false,
+     "nameEn": "Vegetarian menu · non-alcoholic pairing"
     }
    ],
    "note": "主厨 Jörg Wissmann 有一半韩国血统，曾在 Vendôme、Nagaya 工作",
@@ -1099,6 +1365,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Jae",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Korean-French",
+    "note": "Chef Jörg Wissmann is half Korean, ex-Vendôme and Nagaya",
+    "warn": null,
+    "tip": "Book the counter to watch the open kitchen",
+    "michelin": "MICHELIN 1 Star 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -1112,11 +1386,13 @@
    "dishes": [
     {
      "name": "开胃小食 Cicchetti 1876",
-     "must": true
+     "must": true,
+     "nameEn": "Cicchetti 1876"
     },
     {
      "name": "熏鳗鱼卡内洛尼配卡普里泡沫",
-     "must": true
+     "must": true,
+     "nameEn": "Smoked eel cannelloni with Capri foam"
     }
    ],
    "note": "意、法风味为底，偶有日式点缀，用餐氛围私密",
@@ -1136,6 +1412,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%201876%20Daniel%20Dal-Ben",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Creative",
+    "note": "Italian and French base with Japanese touches; intimate atmosphere",
+    "warn": "Allow plenty of time — extra courses often arrive",
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -1149,11 +1433,13 @@
    "dishes": [
     {
      "name": "6–9 道菜品鉴套餐（有素食版）",
-     "must": true
+     "must": true,
+     "nameEn": "6–9 course tasting menu (vegetarian option)"
     },
     {
      "name": "雷司令配酒",
-     "must": true
+     "must": true,
+     "nameEn": "Riesling pairing"
     }
    ],
    "note": "老板 Agata Reul 亲自带领服务团队，装修温暖精致",
@@ -1173,6 +1459,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Agata%27s",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Creative",
+    "note": "Owner Agata Reul leads the service team herself; warm, refined interior",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -1186,15 +1480,18 @@
    "dishes": [
     {
      "name": "和牛",
-     "must": true
+     "must": true,
+     "nameEn": "Wagyu"
     },
     {
      "name": "寿司 · 刺身",
-     "must": true
+     "must": true,
+     "nameEn": "Sushi · sashimi"
     },
     {
      "name": "清酒配餐",
-     "must": false
+     "must": false,
+     "nameEn": "Sake pairing"
     }
    ],
    "note": "主厨长屋善澄把日式传统和西式技法结合，德国最早的日料星级店之一",
@@ -1214,6 +1511,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E9%95%BF%E5%B1%8B",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Japanese fusion",
+    "note": "Chef Yoshizumi Nagaya combines Japanese tradition with Western technique; one of Germany's first starred Japanese restaurants",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -1227,11 +1532,13 @@
    "dishes": [
     {
      "name": "Omakase 晚餐套餐",
-     "must": true
+     "must": true,
+     "nameEn": "Omakase dinner"
     },
     {
      "name": "周五、周六午餐套餐",
-     "must": false
+     "must": false,
+     "nameEn": "Friday & Saturday lunch menu"
     }
    ],
    "note": "Nagaya 在小东京开的第二家星级店，以食材为核心",
@@ -1251,6 +1558,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Yoshi%20by%20Nagaya",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Japanese omakase",
+    "note": "Nagaya's second starred restaurant in Little Tokyo, ingredient-focused",
+    "warn": "Open Tue–Sat from 18:30",
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -1266,15 +1581,18 @@
    "dishes": [
     {
      "name": "Uerige Altbier",
-     "must": true
+     "must": true,
+     "nameEn": "Uerige Altbier"
     },
     {
      "name": "烤猪肘 Schweinshaxe",
-     "must": true
+     "must": true,
+     "nameEn": "Roast pork knuckle (Schweinshaxe)"
     },
     {
      "name": "肉卷 · 匈牙利牛肉汤",
-     "must": false
+     "must": false,
+     "nameEn": "Roulade · goulash soup"
     }
    ],
    "note": "杜塞最有名的 Altbier 自酿啤酒屋，猪肘被提到 144 次",
@@ -1304,6 +1622,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Uerige",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Old-town brewhouse",
+    "note": "Düsseldorf's most famous Altbier brewpub; the pork knuckle is mentioned 144 times",
+    "warn": "Cash only; the waiters are famously gruff — part of the local charm",
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
    }
   },
   {
@@ -1319,15 +1645,18 @@
    "dishes": [
     {
      "name": "Füchschen Altbier",
-     "must": true
+     "must": true,
+     "nameEn": "Füchschen Altbier"
     },
     {
      "name": "烤猪肘",
-     "must": true
+     "must": true,
+     "nameEn": "Roast pork knuckle"
     },
     {
      "name": "炸肉排 · 家常德国菜",
-     "must": false
+     "must": false,
+     "nameEn": "Schnitzel · German home cooking"
     }
    ],
    "note": "Altbier 比 Uerige 柔和，猪肘口碑仅次于啤酒本身",
@@ -1357,6 +1686,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E5%B0%8F%E7%8B%90%E7%8B%B8",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Old-town brewhouse",
+    "note": "Softer Altbier than Uerige; the pork knuckle is almost as praised as the beer",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
    }
   },
   {
@@ -1372,15 +1709,18 @@
    "dishes": [
     {
      "name": "Schumacher Altbier",
-     "must": true
+     "must": true,
+     "nameEn": "Schumacher Altbier"
     },
     {
      "name": "烤猪肘",
-     "must": true
+     "must": true,
+     "nameEn": "Roast pork knuckle"
     },
     {
      "name": "Latzenbier（季节限定）",
-     "must": false
+     "must": false,
+     "nameEn": "Latzenbier (seasonal)"
     }
    ],
    "note": "1838 年开始酿酒，杜塞最古老的自酿啤酒屋",
@@ -1410,6 +1750,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Brauerei%20Schumacher",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Historic brewhouse",
+    "note": "Brewing since 1838 — Düsseldorf's oldest brewpub",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
    }
   },
   {
@@ -1425,19 +1773,23 @@
    "dishes": [
     {
      "name": "Altbier",
-     "must": true
+     "must": true,
+     "nameEn": "Altbier"
     },
     {
      "name": "烤猪肘",
-     "must": true
+     "must": true,
+     "nameEn": "Roast pork knuckle"
     },
     {
      "name": "莱茵醋焖牛肉 Sauerbraten",
-     "must": true
+     "must": true,
+     "nameEn": "Rhenish Sauerbraten"
     },
     {
      "name": "芥末烤牛肉 · 匈牙利牛肉汤",
-     "must": false
+     "must": false,
+     "nameEn": "Mustard roast beef · goulash soup"
     }
    ],
    "note": "德国菜做得最全的一家：猪肘和醋焖牛肉都常被点名",
@@ -1467,6 +1819,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E9%92%A5%E5%8C%99",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Old-town brewhouse",
+    "note": "The broadest German menu: pork knuckle and Sauerbraten are both often praised",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
    }
   },
   {
@@ -1482,7 +1842,8 @@
    "dishes": [
     {
      "name": "Kürzer Altbier",
-     "must": true
+     "must": true,
+     "nameEn": "Kürzer Altbier"
     }
    ],
    "note": "老城年轻人周末聚会的热门酒馆，站着喝也很热闹",
@@ -1512,6 +1873,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Brauerei%20K%C3%BCrzer",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Young brewhouse",
+    "note": "Popular weekend hangout for young people in the old town, lively even standing",
+    "warn": "Cash only; mainly for drinking — eat elsewhere",
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
    }
   },
   {
@@ -1527,15 +1896,18 @@
    "dishes": [
     {
      "name": "维也纳炸小牛排 Wiener Schnitzel",
-     "must": true
+     "must": true,
+     "nameEn": "Wiener Schnitzel"
     },
     {
      "name": "鱼汤",
-     "must": true
+     "must": true,
+     "nameEn": "Fish soup"
     },
     {
      "name": "咖喱香肠 · 黄瓜沙拉",
-     "must": false
+     "must": false,
+     "nameEn": "Currywurst · cucumber salad"
     }
    ],
    "note": "米其林必比登：高性价比的德式家常菜，开放厨房",
@@ -1565,6 +1937,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20M%C3%BCnstermanns%20Kontor",
     "checked": null
+   },
+   "en": {
+    "cuisine": "German bistro",
+    "note": "Bib Gourmand: great-value German home cooking, open kitchen",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Bib Gourmand 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -1580,15 +1960,18 @@
    "dishes": [
     {
      "name": "皇帝煎饼 Kaiserschmarrn",
-     "must": true
+     "must": true,
+     "nameEn": "Kaiserschmarrn"
     },
     {
      "name": "清炖牛肉 Tafelspitz",
-     "must": true
+     "must": true,
+     "nameEn": "Tafelspitz"
     },
     {
      "name": "奥地利炸鸡 · 菠菜团子",
-     "must": false
+     "must": false,
+     "nameEn": "Backhendl · spinach dumplings"
     }
    ],
    "note": "米其林推荐的奥地利餐厅，皇帝煎饼被提到 50 次；奥地利葡萄酒选择多",
@@ -1618,6 +2001,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Rubens",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Austrian",
+    "note": "MICHELIN-selected Austrian restaurant; Kaiserschmarrn mentioned 50 times; big Austrian wine list",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -1633,15 +2024,18 @@
    "dishes": [
     {
      "name": "烤鹅（季节）",
-     "must": true
+     "must": true,
+     "nameEn": "Roast goose (seasonal)"
     },
     {
      "name": "鹅肝",
-     "must": true
+     "must": true,
+     "nameEn": "Foie gras"
     },
     {
      "name": "田鸡腿 · 奶酪拼盘",
-     "must": false
+     "must": false,
+     "nameEn": "Frog legs · cheese platter"
     }
    ],
    "note": "米其林推荐，离市中心远的法式风味老馆，酒单出色",
@@ -1671,6 +2065,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Fleher%20Hof",
     "checked": null
+   },
+   "en": {
+    "cuisine": "French country cooking",
+    "note": "MICHELIN-selected traditional French-style house outside the centre, excellent wine list",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -1686,15 +2088,18 @@
    "dishes": [
     {
      "name": "鹅肝",
-     "must": true
+     "must": true,
+     "nameEn": "Foie gras"
     },
     {
      "name": "焗山羊奶酪",
-     "must": true
+     "must": true,
+     "nameEn": "Baked goat cheese"
     },
     {
      "name": "Cordon Bleu",
-     "must": false
+     "must": false,
+     "nameEn": "Cordon bleu"
     }
    ],
    "note": "米其林必比登：创意料理价格友好，酒单不错",
@@ -1724,6 +2129,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20EssBar%20fein%20%26%20pfiffig",
     "checked": null
+   },
+   "en": {
+    "cuisine": "International",
+    "note": "Bib Gourmand: creative cooking at friendly prices, good wine list",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Bib Gourmand 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -1739,19 +2152,23 @@
    "dishes": [
     {
      "name": "酸橘汁腌鱼 Ceviche",
-     "must": true
+     "must": true,
+     "nameEn": "Ceviche"
     },
     {
      "name": "慢烤猪肉 Cochinita",
-     "must": true
+     "must": true,
+     "nameEn": "Cochinita pibil"
     },
     {
      "name": "鸡肉莫莱 · 和牛 Tostada",
-     "must": false
+     "must": false,
+     "nameEn": "Chicken mole · wagyu tostada"
     },
     {
      "name": "洛神花水",
-     "must": false
+     "must": false,
+     "nameEn": "Agua de jamaica"
     }
    ],
    "note": "米其林推荐的现代墨西哥菜，菜单小而精",
@@ -1781,6 +2198,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Celia",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Mexican",
+    "note": "MICHELIN-selected modern Mexican with a small, focused menu",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -1796,15 +2221,18 @@
    "dishes": [
     {
      "name": "牛排薯条 Steak Frites",
-     "must": true
+     "must": true,
+     "nameEn": "Steak frites"
     },
     {
      "name": "橙香可丽饼 Crêpe Suzette",
-     "must": true
+     "must": true,
+     "nameEn": "Crêpe Suzette"
     },
     {
      "name": "巧克力舒芙蕾 · 拿破仑",
-     "must": false
+     "must": false,
+     "nameEn": "Chocolate soufflé · mille-feuille"
     }
    ],
    "note": "米其林推荐的经典法式小酒馆",
@@ -1834,6 +2262,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Bistro%20Fatal",
     "checked": null
+   },
+   "en": {
+    "cuisine": "French bistro",
+    "note": "MICHELIN-selected classic French bistro",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -1849,15 +2285,18 @@
    "dishes": [
     {
      "name": "生蚝",
-     "must": true
+     "must": true,
+     "nameEn": "Oysters"
     },
     {
      "name": "鞑靼牛肉",
-     "must": true
+     "must": true,
+     "nameEn": "Steak tartare"
     },
     {
      "name": "龙虾汤 · 肋眼牛排",
-     "must": false
+     "must": false,
+     "nameEn": "Lobster bisque · entrecôte"
     }
    ],
    "note": "米其林推荐，老城里的法式 Brasserie，有庭院座位",
@@ -1887,6 +2326,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Brasserie%20Stadthaus",
     "checked": null
+   },
+   "en": {
+    "cuisine": "French seafood brasserie",
+    "note": "MICHELIN-selected French brasserie in the old town with courtyard seating",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -1902,15 +2349,18 @@
    "dishes": [
     {
      "name": "松露意面",
-     "must": true
+     "must": true,
+     "nameEn": "Truffle pasta"
     },
     {
      "name": "牛里脊（开心果壳）",
-     "must": true
+     "must": true,
+     "nameEn": "Beef fillet in pistachio crust"
     },
     {
      "name": "生牛肉片 Carpaccio",
-     "must": false
+     "must": false,
+     "nameEn": "Carpaccio"
     }
    ],
    "note": "米其林推荐，葡萄酒窖是招牌（被提到 55 次）",
@@ -1940,6 +2390,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Saittavini",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Italian",
+    "note": "MICHELIN-selected; the wine cellar is the highlight (mentioned 55 times)",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -1955,11 +2413,13 @@
    "dishes": [
     {
      "name": "托斯卡纳风味套餐",
-     "must": true
+     "must": true,
+     "nameEn": "Tuscan set menu"
     },
     {
      "name": "羊肉 · 素食选项",
-     "must": false
+     "must": false,
+     "nameEn": "Lamb · vegetarian options"
     }
    ],
    "note": "米其林推荐的高级意大利菜，在 Gerresheim",
@@ -1989,6 +2449,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20L%27arte%20in%20cucina",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Tuscan",
+    "note": "MICHELIN-selected upscale Italian in Gerresheim",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -2004,15 +2472,18 @@
    "dishes": [
     {
      "name": "Tapas：可乐饼 · 蒜香虾",
-     "must": true
+     "must": true,
+     "nameEn": "Tapas: croquetas · garlic prawns"
     },
     {
      "name": "鸡尾酒",
-     "must": true
+     "must": true,
+     "nameEn": "Cocktails"
     },
     {
      "name": "布朗尼 · 烤乳猪",
-     "must": false
+     "must": false,
+     "nameEn": "Brownie · suckling pig"
     }
    ],
    "note": "米其林推荐，Tapas + 鸡尾酒，适合朋友小聚",
@@ -2042,6 +2513,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%2020%C2%B0%20RESTOBAR",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Spanish tapas",
+    "note": "MICHELIN-selected tapas + cocktails, good for groups of friends",
+    "warn": "Can be loud when busy",
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -2057,7 +2536,8 @@
    "dishes": [
     {
      "name": "8 道菜泰式品鉴套餐",
-     "must": true
+     "must": true,
+     "nameEn": "8-course Thai tasting menu"
     }
    ],
    "note": "米其林推荐，谷歌满分 5.0；主厨来自曼谷米其林餐厅",
@@ -2087,6 +2567,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20WELA",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Thai fine dining",
+    "note": "MICHELIN-selected, perfect 5.0 on Google; chef from a Michelin restaurant in Bangkok",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -2102,7 +2590,8 @@
    "dishes": [
     {
      "name": "主厨套餐 + 配酒",
-     "must": true
+     "must": true,
+     "nameEn": "Chef's menu + wine pairing"
     }
    ],
    "note": "米其林推荐，谷歌 4.9；小而温馨，可选 Omakase 式套餐",
@@ -2132,6 +2621,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20SCHORN%20by%20Lukas%20Schild",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN-selected, Google 4.9; small and warm, omakase-style menu available",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -2147,15 +2644,18 @@
    "dishes": [
     {
      "name": "5 道菜套餐",
-     "must": true
+     "must": true,
+     "nameEn": "5-course menu"
     },
     {
      "name": "素食套餐",
-     "must": true
+     "must": true,
+     "nameEn": "Vegetarian menu"
     },
     {
      "name": "配酒",
-     "must": false
+     "must": false,
+     "nameEn": "Wine pairing"
     }
    ],
    "note": "米其林推荐，侍酒师讲解细致",
@@ -2185,6 +2685,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Staudi%27s",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Creative",
+    "note": "MICHELIN-selected; the sommelier explains everything in detail",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -2200,15 +2708,18 @@
    "dishes": [
     {
      "name": "龙虾汤",
-     "must": true
+     "must": true,
+     "nameEn": "Lobster bisque"
     },
     {
      "name": "维也纳炸小牛排",
-     "must": true
+     "must": true,
+     "nameEn": "Wiener Schnitzel"
     },
     {
      "name": "生食吧 · 鱼子酱卡邦尼",
-     "must": false
+     "must": false,
+     "nameEn": "Raw bar · caviar carbonara"
     }
    ],
    "note": "米其林推荐，国王大道上奢华酒店里的餐厅",
@@ -2238,6 +2749,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20The%20Duchy",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Hotel restaurant",
+    "note": "MICHELIN-selected restaurant in a luxury hotel on Königsallee",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -2253,7 +2772,8 @@
    "dishes": [
     {
      "name": "那不勒斯披萨",
-     "must": true
+     "must": true,
+     "nameEn": "Neapolitan pizza"
     }
    ],
    "note": "本地评分很高的披萨店",
@@ -2272,6 +2792,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20The%20Way%20to%20Napoli",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Neapolitan pizza",
+    "note": "Very highly rated local pizzeria",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
    }
   },
   {
@@ -2287,19 +2815,23 @@
    "dishes": [
     {
      "name": "鳗鱼饭 / 鳗鱼三吃",
-     "must": true
+     "must": true,
+     "nameEn": "Unagi don / eel three ways"
     },
     {
      "name": "天妇罗拼盘",
-     "must": true
+     "must": true,
+     "nameEn": "Tempura platter"
     },
     {
      "name": "金枪鱼刺身",
-     "must": true
+     "must": true,
+     "nameEn": "Tuna sashimi"
     },
     {
      "name": "握寿司 · 散寿司",
-     "must": false
+     "must": false,
+     "nameEn": "Nigiri · chirashi"
     }
    ],
    "note": "米其林推荐，日本人常去的老派日料；小红书提到午餐排队严重",
@@ -2329,6 +2861,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E7%9F%A2%E5%9C%BA%E7%80%AC",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Japanese · sashimi",
+    "note": "MICHELIN-selected old-school Japanese, frequented by Japanese locals; long lunch queues",
+    "warn": "Arrive at opening for lunch or wait a long time",
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -2344,11 +2884,13 @@
    "dishes": [
     {
      "name": "Omakase 套餐",
-     "must": true
+     "must": true,
+     "nameEn": "Omakase menu"
     },
     {
      "name": "清酒配餐",
-     "must": false
+     "must": false,
+     "nameEn": "Sake pairing"
     }
    ],
    "note": "米其林推荐的日式创意料理，配清酒或葡萄酒",
@@ -2378,6 +2920,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E5%85%AD",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Japanese fine dining",
+    "note": "MICHELIN-selected creative Japanese, paired with sake or wine",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026",
+    "xhsSummary": null
    }
   },
   {
@@ -2393,15 +2943,18 @@
    "dishes": [
     {
      "name": "海鲜丼 Kaisen Don",
-     "must": true
+     "must": true,
+     "nameEn": "Kaisen don"
     },
     {
      "name": "焙茶奶冻",
-     "must": true
+     "must": true,
+     "nameEn": "Hojicha panna cotta"
     },
     {
      "name": "抹茶芝士蛋糕 · 牛肉饭",
-     "must": false
+     "must": false,
+     "nameEn": "Matcha cheesecake · gyudon"
     }
    ],
    "note": "小红书高赞「主火附近最完美的一人食」，饭和甜品都好",
@@ -2431,6 +2984,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Cobeya",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Japanese café",
+    "note": "Highly praised on Xiaohongshu as \"the perfect solo meal near the main station\" — rice bowls and desserts both good",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
    }
   },
   {
@@ -2446,15 +3007,18 @@
    "dishes": [
     {
      "name": "握寿司",
-     "must": true
+     "must": true,
+     "nameEn": "Nigiri"
     },
     {
      "name": "海鲜丼",
-     "must": true
+     "must": true,
+     "nameEn": "Kaisen don"
     },
     {
      "name": "煮海螺 · 亲子丼",
-     "must": false
+     "must": false,
+     "nameEn": "Simmered whelk · oyakodon"
     }
    ],
    "note": "饭点挤满日本上班族的居酒屋，小红书说「一秒魂穿东京」",
@@ -2484,6 +3048,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E5%92%8C",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Izakaya · sushi",
+    "note": "Packed with Japanese office workers at lunch — \"instantly transported to Tokyo\"",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
    }
   },
   {
@@ -2499,15 +3071,18 @@
    "dishes": [
     {
      "name": "炸猪排 Tonkatsu",
-     "must": true
+     "must": true,
+     "nameEn": "Tonkatsu"
     },
     {
      "name": "唐扬炸鸡",
-     "must": true
+     "must": true,
+     "nameEn": "Karaage"
     },
     {
      "name": "三文鱼籽土锅饭 · 茶荞麦",
-     "must": false
+     "must": false,
+     "nameEn": "Salmon roe donabe rice · cha soba"
     }
    ],
    "note": "居酒屋风格，炸猪排和唐扬炸鸡口碑好",
@@ -2537,6 +3112,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Izakaya%20Sushi%20Bar%20Takezo",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Izakaya",
+    "note": "Izakaya style; tonkatsu and karaage are well reviewed",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
    }
   },
   {
@@ -2552,15 +3135,18 @@
    "dishes": [
     {
      "name": "鸡白汤拉面",
-     "must": true
+     "must": true,
+     "nameEn": "Chicken paitan ramen"
     },
     {
      "name": "柚子盐拉面",
-     "must": true
+     "must": true,
+     "nameEn": "Yuzu shio ramen"
     },
     {
      "name": "纯素拉面 · 章鱼烧 · 咖喱猪排",
-     "must": false
+     "must": false,
+     "nameEn": "Vegan ramen · takoyaki · katsu curry"
     }
    ],
    "note": "Takumi 的鸡汤和素食分店，比本店口碑更好（4.7）",
@@ -2590,6 +3176,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E5%8C%A0%203rd",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Chicken / vegan ramen",
+    "note": "Takumi's chicken & veggie branch, rated higher than the original (4.7)",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
    }
   },
   {
@@ -2605,15 +3199,18 @@
    "dishes": [
     {
      "name": "韩式烤肉拼盘",
-     "must": true
+     "must": true,
+     "nameEn": "Korean BBQ platter"
     },
     {
      "name": "烤牛肉 Bulgogi",
-     "must": true
+     "must": true,
+     "nameEn": "Bulgogi"
     },
     {
      "name": "小菜自助",
-     "must": false
+     "must": false,
+     "nameEn": "Banchan refills"
     }
    ],
    "note": "谷歌 4.9；Bismarckstraße「小首尔」的韩式烤肉，晚上建议订位",
@@ -2643,6 +3240,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20BulGogi%20BBQ%20%28Gogi%29",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Korean BBQ",
+    "note": "Google 4.9; Korean BBQ in \"Little Seoul\" on Bismarckstraße — book for dinner",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
    }
   },
   {
@@ -2658,15 +3263,18 @@
    "dishes": [
     {
      "name": "鱼饼汤",
-     "must": true
+     "must": true,
+     "nameEn": "Fish cake soup"
     },
     {
      "name": "炒码面 Jjampong",
-     "must": true
+     "must": true,
+     "nameEn": "Jjamppong"
     },
     {
      "name": "辣鸡爪 · 辣炒年糕",
-     "must": false
+     "must": false,
+     "nameEn": "Spicy chicken feet · tteokbokki"
     }
    ],
    "note": "小红书「大惊艳」的韩餐，营业到午夜",
@@ -2696,6 +3304,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20YoGi",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Korean",
+    "note": "Korean spot Xiaohongshu calls \"a big surprise\", open until midnight",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
    }
   },
   {
@@ -2711,15 +3327,18 @@
    "dishes": [
     {
      "name": "北京烤鸭",
-     "must": true
+     "must": true,
+     "nameEn": "Peking duck"
     },
     {
      "name": "酸汤鱼",
-     "must": true
+     "must": true,
+     "nameEn": "Sour soup fish"
     },
     {
      "name": "钵钵鸡 · 老奶洋芋 · 油焖鸡",
-     "must": false
+     "must": false,
+     "nameEn": "Bobo chicken · grandma potatoes · braised chicken"
     }
    ],
    "note": "小红书高赞（270+）的云贵川 bistro，也有鸡尾酒",
@@ -2749,6 +3368,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E7%BA%A2%E7%81%AF%E5%8C%BA",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Yunnan/Guizhou/Sichuan bistro",
+    "note": "Highly liked (270+) on Xiaohongshu; southwest Chinese bistro with cocktails",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
    }
   },
   {
@@ -2764,15 +3391,18 @@
    "dishes": [
     {
      "name": "台式盐酥鸡",
-     "must": true
+     "must": true,
+     "nameEn": "Taiwanese popcorn chicken"
     },
     {
      "name": "三杯鸡",
-     "must": true
+     "must": true,
+     "nameEn": "Three-cup chicken"
     },
     {
      "name": "卤肉 · 咸蛋黄豆腐",
-     "must": false
+     "must": false,
+     "nameEn": "Braised pork · salted egg yolk tofu"
     }
    ],
    "note": "平价台湾家常菜，小红书说「没有踩雷」",
@@ -2802,6 +3432,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E7%BE%8E%E9%A3%9F%E5%9D%8A",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Taiwanese",
+    "note": "Affordable Taiwanese home cooking — \"no misses\" on Xiaohongshu",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
    }
   },
   {
@@ -2817,15 +3455,18 @@
    "dishes": [
     {
      "name": "菠萝油",
-     "must": true
+     "must": true,
+     "nameEn": "Pineapple bun with butter"
     },
     {
      "name": "葡挞 / 蛋挞",
-     "must": true
+     "must": true,
+     "nameEn": "Portuguese / classic egg tart"
     },
     {
      "name": "港式奶茶 · 椰挞",
-     "must": false
+     "must": false,
+     "nameEn": "HK milk tea · coconut tart"
     }
    ],
    "note": "正宗港式点心和奶茶，店小可能要排队",
@@ -2855,6 +3496,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E5%B0%8F%E5%B2%9B%E5%86%B0%E5%AE%A4",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Hong Kong café",
+    "note": "Authentic Hong Kong pastries and milk tea; small shop, may need to queue",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
    }
   },
   {
@@ -2870,11 +3519,13 @@
    "dishes": [
     {
      "name": "和牛串",
-     "must": true
+     "must": true,
+     "nameEn": "Wagyu skewers"
     },
     {
      "name": "牛舌串",
-     "must": true
+     "must": true,
+     "nameEn": "Beef tongue skewers"
     }
    ],
    "note": "延边老板的烤串店，原味串比调味串好",
@@ -2904,6 +3555,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20%E5%BB%B6%E5%90%89%E7%83%A4%E4%B8%B2",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Yanbian skewers",
+    "note": "Skewer bar run by a Yanbian owner; plain skewers beat the seasoned ones",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
    }
   },
   {
@@ -2919,15 +3578,18 @@
    "dishes": [
     {
      "name": "卡布奇诺（拉花）",
-     "must": true
+     "must": true,
+     "nameEn": "Cappuccino (latte art)"
     },
     {
      "name": "班尼迪克蛋",
-     "must": true
+     "must": true,
+     "nameEn": "Eggs Benedict"
     },
     {
      "name": "Shakshuka · 胡萝卜蛋糕",
-     "must": false
+     "must": false,
+     "nameEn": "Shakshuka · carrot cake"
     }
    ],
    "note": "老板是拉花圈名人，全城评论最多的咖啡店之一",
@@ -2957,6 +3619,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Dritan%20Alsela%20Coffee",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Specialty coffee · brunch",
+    "note": "The owner is a latte-art celebrity; one of the most-reviewed cafés in town",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
    }
   },
   {
@@ -2972,15 +3642,18 @@
    "dishes": [
     {
      "name": "开心果可颂",
-     "must": true
+     "must": true,
+     "nameEn": "Pistachio croissant"
     },
     {
      "name": "原味可颂",
-     "must": true
+     "must": true,
+     "nameEn": "Plain croissant"
     },
     {
      "name": "马卡龙 · 肉桂卷 · 柠檬挞",
-     "must": false
+     "must": false,
+     "nameEn": "Macarons · cinnamon roll · lemon tart"
     }
    ],
    "note": "Carlsplatz 集市里排队最长的甜点铺",
@@ -3010,6 +3683,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Pure%20Pastry",
     "checked": null
+   },
+   "en": {
+    "cuisine": "French pâtisserie",
+    "note": "The stall with the longest queue at the Carlsplatz market",
+    "warn": "Closed Sundays",
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
    }
   },
   {
@@ -3025,11 +3706,13 @@
    "dishes": [
     {
      "name": "招牌鸡尾酒（日式调酒）",
-     "must": true
+     "must": true,
+     "nameEn": "Signature cocktails (Japanese style)"
     },
     {
      "name": "猕猴桃马天尼",
-     "must": false
+     "must": false,
+     "nameEn": "Kiwi martini"
     }
    ],
    "note": "藏在普通公寓门后的日式鸡尾酒吧，调酒师拿过多项比赛冠军，放爵士乐",
@@ -3059,6 +3742,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Hideaway",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": "Japanese cocktail bar hidden behind an ordinary apartment door; award-winning bartenders, jazz",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
    }
   },
   {
@@ -3074,11 +3765,13 @@
    "dishes": [
     {
      "name": "D-Town Mule（杜塞本地谷物烈酒）",
-     "must": true
+     "must": true,
+     "nameEn": "D-Town Mule (local grain spirit)"
     },
     {
      "name": "Negroni",
-     "must": true
+     "must": true,
+     "nameEn": "Negroni"
     }
    ],
    "note": "谷歌 4.8，创意鸡尾酒，可上调酒课",
@@ -3108,6 +3801,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Square%20Bar",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": "Google 4.8, creative cocktails, offers cocktail classes",
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
    }
   },
   {
@@ -3123,11 +3824,13 @@
    "dishes": [
     {
      "name": "招牌鸡尾酒",
-     "must": true
+     "must": true,
+     "nameEn": "Signature cocktails"
     },
     {
      "name": "金酒 · 威士忌",
-     "must": false
+     "must": false,
+     "nameEn": "Gin · whisky"
     }
    ],
    "note": "老城里有地下酒吧氛围的小酒吧",
@@ -3157,6 +3860,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20BEUYS%20Bar",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": "Small bar in the old town with a speakeasy feel",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
    }
   },
   {
@@ -3172,11 +3883,13 @@
    "dishes": [
     {
      "name": "鸡尾酒（Indochine Daiquiri）",
-     "must": true
+     "must": true,
+     "nameEn": "Cocktails (Indochine Daiquiri)"
     },
     {
      "name": "生蚝 · 鞑靼牛肉",
-     "must": false
+     "must": false,
+     "nameEn": "Oysters · steak tartare"
     }
    ],
    "note": "能俯瞰莱茵塔的屋顶酒吧，看夜景首选",
@@ -3206,6 +3919,14 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20The%20Paris%20Club",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Rooftop bar · restaurant",
+    "note": "Rooftop bar overlooking the Rheinturm — best for night views",
+    "warn": null,
+    "tip": "Book a window seat",
+    "michelin": null,
+    "xhsSummary": null
    }
   },
   {
@@ -3221,15 +3942,18 @@
    "dishes": [
     {
      "name": "火焰薄饼 Flammkuchen",
-     "must": true
+     "must": true,
+     "nameEn": "Flammkuchen"
     },
     {
      "name": "葡萄酒",
-     "must": true
+     "must": true,
+     "nameEn": "Wine"
     },
     {
      "name": "Gin Basil Smash",
-     "must": false
+     "must": false,
+     "nameEn": "Gin Basil Smash"
     }
    ],
    "note": "老城葡萄酒吧，火焰薄饼配酒是标配",
@@ -3259,9 +3983,18 @@
     "mentions": [],
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E5%A1%9E%20Bar%20Cherie",
     "checked": null
+   },
+   "en": {
+    "cuisine": "Wine bar",
+    "note": "Old-town wine bar; Flammkuchen with wine is the classic order",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": null
    }
   }
  ],
  "minRating": 4.0,
- "ratingRule": "strictly greater than"
+ "ratingRule": "strictly greater than",
+ "nameEnFull": "Düsseldorf"
 }

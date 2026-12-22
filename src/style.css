@@ -99,3 +99,9 @@ html,body{margin:0;height:100%;overflow:hidden;background:var(--paper)}
 .mentions.g span{background:#eaf1fe;color:#2b5fc4}
 .chips{max-width:calc(100% - 260px)}
 @media (max-width:720px){.chips{max-width:none}}
+.scope{font-size:12.5px;color:var(--muted);padding:8px 14px 0}
+.bubble-wrap{background:none;border:0}
+.bubble{width:100%;height:100%;border-radius:50%;background:rgba(31,42,46,.88);border:3px solid var(--gold);box-shadow:0 3px 10px rgba(0,0,0,.3);display:grid;place-items:center;color:#fff;font-weight:800;font-size:14px}
+.marker-cluster-anim .leaflet-marker-icon,.marker-cluster-anim .leaflet-marker-shadow{transition:transform .3s ease-out,opacity .3s ease-in}
+.brand .lang{margin-left:4px;background:transparent;border:1px solid rgba(233,180,76,.6);color:var(--gold);border-radius:8px;padding:3px 8px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
+.brand .lang:hover{background:rgba(233,180,76,.15)}

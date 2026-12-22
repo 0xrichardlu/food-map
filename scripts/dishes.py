@@ -1,0 +1,98 @@
+# Google review topics (lower-case English) -> Chinese dish names. None = food word we skip.
+TRANS = {
+ # German / Austrian
+ 'pork knuckle': '烤猪肘', 'pork knuckles': '烤猪肘', 'schweinshaxe': '烤猪肘', 'haxe': '烤猪肘', 'schnitzel': '炸肉排', 'wiener schnitzel': '维也纳炸小牛排',
+ 'jägerschnitzel': '猎人炸肉排', 'jaegerschnitzel': '猎人炸肉排', 'cordon bleu': '芝士火腿肉排', 'sauerbraten': '醋焖牛肉 Sauerbraten', 'rhenish sauerbraten': '莱茵醋焖牛肉',
+ 'goulash': '匈牙利炖牛肉', 'goulash soup': '匈牙利牛肉汤', 'currywurst': '咖喱香肠', 'bratwurst': '烤香肠', 'sausage': '香肠', 'sausages': '香肠',
+ 'potato pancakes': '土豆饼 Reibekuchen', 'reibekuchen': '土豆饼 Reibekuchen', 'potato fritters': '土豆饼', 'himmel un ääd': '苹果土豆泥配血肠',
+ 'halve hahn': '黑麦面包配奶酪 Halve Hahn', 'mettbrötchen': '生猪肉面包 Mett', 'minced pork roll': '生猪肉面包 Mett', 'mett': '生猪肉 Mett', 'flammkuchen': '火焰薄饼',
+ 'spätzle': '德式面疙瘩', 'käsespätzle': '奶酪面疙瘩', 'cheese spaetzle': '奶酪面疙瘩', 'roulade': '牛肉卷', 'beef roulade': '牛肉卷', 'rinderroulade': '牛肉卷',
+ 'kaiserschmarrn': '皇帝煎饼', 'tafelspitz': '清炖牛肉', 'apple strudel': '苹果卷', 'strudel': '苹果卷', 'pork belly': '五花肉', 'roast pork': '烤猪肉',
+ 'kölsch': 'Kölsch 啤酒', 'kolsch': 'Kölsch 啤酒', 'altbier': 'Altbier 啤酒', 'beer': '啤酒', 'craft beer': '精酿啤酒', 'pils': '皮尔森啤酒', 'wheat beer': '小麦啤酒',
+ 'blood sausage': '血肠', 'black pudding': '血肠', 'sauerkraut': '酸菜', 'red cabbage': '紫甘蓝', 'dumplings': '饺子 / 丸子', 'potato salad': '土豆沙拉', 'fried potatoes': '煎土豆',
+ 'pork schnitzel': '炸猪排', 'veal schnitzel': '炸小牛排', 'pork roast': '烤猪肉', 'roast duck': '烤鸭', 'duck': '鸭肉', 'goose': '烤鹅', 'venison': '鹿肉', 'wild boar': '野猪肉',
+ 'onion rostbraten': '洋葱烤牛排', 'rostbraten': '烤牛排', 'pfefferpotthast': '胡椒炖牛肉', 'grünkohl': '羽衣甘蓝炖', 'kale': '羽衣甘蓝', 'pumpernickel': '黑麦面包',
+ 'westphalian ham': '威斯特法伦火腿', 'pickert': '土豆煎饼 Pickert', 'asparagus': '白芦笋', 'white asparagus': '白芦笋', 'mussels': '青口贝', 'herring': '鲱鱼',
+ # Chinese
+ 'dim sum': '点心', 'dumpling': '饺子', 'xiao long bao': '小笼包', 'xiaolongbao': '小笼包', 'soup dumplings': '小笼包', 'bao': '包子', 'baos': '包子', 'bao buns': '刈包',
+ 'peking duck': '北京烤鸭', 'hot pot': '火锅', 'hotpot': '火锅', 'mapo tofu': '麻婆豆腐', 'dan dan noodles': '担担面', 'kung pao chicken': '宫保鸡丁', 'fried rice': '炒饭',
+ 'hand-pulled noodles': '手拉面', 'noodles': '面条', 'noodle soup': '汤面', 'wonton': '馄饨', 'wontons': '馄饨', 'wonton soup': '馄饨汤', 'spring rolls': '春卷', 'spring roll': '春卷',
+ 'crispy duck': '香酥鸭', 'char siu': '叉烧', 'roast pork belly': '烧肉', 'sweet and sour': '糖醋', 'sichuan': '川菜', 'spicy chicken': '辣子鸡', 'lamb skewers': '羊肉串',
+ 'laghman': '新疆拌面 Laghman', 'lagman': '新疆拌面 Laghman', 'big plate chicken': '大盘鸡', 'jiaozi': '饺子', 'bubble tea': '珍珠奶茶', 'egg tarts': '蛋挞', 'egg tart': '蛋挞',
+ 'pineapple buns': '菠萝包', 'boiled fish': '水煮鱼', 'twice-cooked pork': '回锅肉', 'eggplant': '茄子', 'beef noodle soup': '牛肉面', 'rice noodles': '米粉', 'guobaorou': '锅包肉',
+ # Japanese / Korean / SE Asian
+ 'ramen': '拉面', 'tonkotsu ramen': '豚骨拉面', 'tonkotsu': '豚骨拉面', 'miso ramen': '味噌拉面', 'shoyu ramen': '酱油拉面', 'tantanmen': '担担面', 'gyoza': '煎饺', 'karaage': '唐扬炸鸡',
+ 'sushi': '寿司', 'nigiri': '握寿司', 'maki': '寿司卷', 'sashimi': '刺身', 'tempura': '天妇罗', 'udon': '乌冬面', 'soba': '荞麦面', 'donburi': '盖饭', 'katsu': '炸猪排',
+ 'tonkatsu': '炸猪排', 'katsu curry': '咖喱猪排', 'takoyaki': '章鱼烧', 'okonomiyaki': '大阪烧', 'edamame': '毛豆', 'matcha': '抹茶', 'matcha latte': '抹茶拿铁', 'mochi': '麻薯',
+ 'poke bowl': '波奇饭', 'poke': '波奇饭', 'bowls': '饭碗', 'omakase': 'Omakase', 'omakase menu': 'Omakase 套餐', 'wagyu': '和牛', 'eel': '鳗鱼', 'eel rice': '鳗鱼饭', 'chirashi': '散寿司',
+ 'bibimbap': '石锅拌饭', 'korean fried chicken': '韩式炸鸡', 'fried chicken': '炸鸡', 'bulgogi': '烤牛肉 Bulgogi', 'kimchi': '泡菜', 'korean bbq': '韩式烤肉', 'bbq': '烤肉',
+ 'tteokbokki': '辣炒年糕', 'japchae': '杂菜', 'kimbap': '紫菜包饭', 'corn dog': '韩式热狗', 'corn dogs': '韩式热狗', 'hotdog': '韩式热狗', 'hot dog': '热狗', 'banchan': '小菜',
+ 'pho': '越南河粉 Pho', 'banh mi': '越南法棍 Bánh mì', 'bánh mì': '越南法棍 Bánh mì', 'bun bo': '牛肉米粉', 'summer rolls': '越南春卷', 'pad thai': '泰式炒河粉', 'green curry': '泰式绿咖喱',
+ 'red curry': '红咖喱', 'curry': '咖喱', 'tom yum': '冬阴功', 'tom kha gai': '椰汁鸡汤', 'massaman curry': '马沙文咖喱', 'papaya salad': '青木瓜沙拉', 'laksa': '叻沙', 'satay': '沙爹',
+ 'rice paper rolls': '越南春卷', 'duck curry': '鸭肉咖喱', 'crispy duck': '香酥鸭', 'fish sauce': None,
+ # Western / world
+ 'pizza': '披萨', 'neapolitan pizza': '那不勒斯披萨', 'margherita': '玛格丽特披萨', 'pasta': '意面', 'carbonara': '卡邦尼意面', 'truffle pasta': '松露意面', 'lasagna': '千层面',
+ 'risotto': '烩饭', 'gnocchi': '土豆团子 Gnocchi', 'tiramisu': '提拉米苏', 'burrata': '布拉塔奶酪', 'carpaccio': '生牛肉片', 'vitello tonnato': '金枪鱼酱小牛肉', 'antipasti': '前菜拼盘',
+ 'burger': '汉堡', 'burgers': '汉堡', 'cheeseburger': '芝士汉堡', 'smash burger': '压扁汉堡', 'fries': '薯条', 'sweet potato fries': '红薯条', 'truffle fries': '松露薯条', 'onion rings': '洋葱圈',
+ 'steak': '牛排', 'ribs': '肋排', 'spare ribs': '猪肋排', 'tacos': '塔可', 'burrito': '墨西哥卷', 'nachos': '玉米片', 'ceviche': '酸橘汁腌鱼', 'falafel': '炸鹰嘴豆丸 Falafel',
+ 'hummus': '鹰嘴豆泥', 'shawarma': '沙威玛', 'kebab': '烤肉', 'doner': '旋转烤肉 Döner', 'döner': '旋转烤肉 Döner', 'mezze': '中东拼盘 Mezze', 'halloumi': '哈罗米芝士', 'baklava': '果仁蜜饼',
+ 'shakshuka': '番茄炖蛋 Shakshuka', 'mansaf': '约旦羊肉饭', 'butter chicken': '黄油鸡', 'chicken tikka masala': '咖喱鸡 Tikka Masala', 'tikka masala': 'Tikka Masala 咖喱', 'naan': '印度烤饼',
+ 'cheese naan': '芝士烤饼', 'garlic naan': '蒜香烤饼', 'biryani': '香料饭 Biryani', 'samosa': '咖喱角', 'mango lassi': '芒果拉西', 'lassi': '拉西', 'palak paneer': '菠菜奶酪', 'dal': '豆汤',
+ 'tapas': 'Tapas', 'paella': '西班牙海鲜饭', 'croquettes': '可乐饼', 'patatas bravas': '辣味土豆', 'churros': '吉事果', 'oysters': '生蚝', 'tartare': '鞑靼生牛肉', 'steak tartare': '鞑靼生牛肉',
+ 'beef tartare': '鞑靼生牛肉', 'lobster': '龙虾', 'fish': '鱼', 'seafood': '海鲜', 'scallops': '扇贝', 'octopus': '章鱼', 'calamari': '炸鱿鱼', 'tuna': '金枪鱼', 'salmon': '三文鱼',
+ 'lamb': '羊肉', 'lamb chops': '羊排', 'entrecôte': '肋眼牛排', 'entrecote': '肋眼牛排', 'foie gras': '鹅肝', 'goose liver': '鹅肝', 'creme brulee': '焦糖布丁', 'crème brûlée': '焦糖布丁',
+ 'chocolate mousse': '巧克力慕斯', 'soufflé': '舒芙蕾', 'souffle': '舒芙蕾', 'cheese platter': '奶酪拼盘', 'bread': '面包', 'sourdough': '酸种面包', 'tasting menu': '品鉴套餐',
+ 'surprise menu': '惊喜套餐', 'wine pairing': '配酒', 'amuse-bouche': None, 'menu': None, 'dessert': '甜点', 'desserts': '甜点', 'soup': '汤', 'salad': '沙拉', 'salads': '沙拉',
+ 'khinkali': '格鲁吉亚饺子', 'khachapuri': '格鲁吉亚奶酪饼', 'pierogi': '波兰饺子', 'pelmeni': '俄式饺子', 'borscht': '罗宋汤', 'gyros': '希腊烤肉 Gyros', 'souvlaki': '希腊烤串', 'moussaka': '茄子千层',
+ 'injera': '埃塞俄比亚薄饼', 'manti': '土耳其饺子', 'lahmacun': '土耳其薄饼', 'pide': '土耳其船形饼', 'adana kebab': '阿达纳烤串', 'ćevapčići': '巴尔干烤肉卷', 'cevapcici': '巴尔干烤肉卷',
+ # cafe / bakery / dessert
+ 'coffee': '咖啡', 'cappuccino': '卡布奇诺', 'flat white': 'Flat White', 'latte': '拿铁', 'espresso': '意式浓缩', 'filter coffee': '手冲', 'pour over': '手冲', 'cold brew': '冷萃', 'chai latte': '印度奶茶',
+ 'cortado': 'Cortado', 'latte art': None, 'cake': '蛋糕', 'cakes': '蛋糕', 'cheesecake': '芝士蛋糕', 'carrot cake': '胡萝卜蛋糕', 'banana bread': '香蕉面包', 'croissant': '可颂', 'croissants': '可颂',
+ 'pistachio croissant': '开心果可颂', 'cinnamon roll': '肉桂卷', 'cinnamon rolls': '肉桂卷', 'cinnamon buns': '肉桂卷', 'franzbrötchen': '肉桂面包 Franzbrötchen', 'pastries': '酥皮点心', 'pastry': '酥皮点心',
+ 'tarte': '挞', 'tarts': '挞', 'macarons': '马卡龙', 'brownie': '布朗尼', 'brownies': '布朗尼', 'cookies': '曲奇', 'waffles': '华夫饼', 'pancakes': '松饼', 'french toast': '法式吐司',
+ 'eggs benedict': '班尼迪克蛋', 'avocado toast': '牛油果吐司', 'avocado bread': '牛油果面包', 'scrambled eggs': '炒蛋', 'breakfast': '早餐', 'brunch': '早午餐', 'bagel': '贝果', 'bagels': '贝果',
+ 'ice cream': '冰淇淋', 'gelato': '意式冰淇淋', 'sorbet': '雪葩', 'spaghetti ice cream': '意面冰淇淋', 'chocolate': '巧克力', 'pralines': '夹心巧克力', 'hot chocolate': '热巧克力',
+ 'apple pie': '苹果派', 'black forest cake': '黑森林蛋糕', 'pretzel': '碱水结', 'pretzels': '碱水结', 'sandwich': '三明治', 'sandwiches': '三明治', 'bread rolls': '小面包', 'baked goods': '烘焙点心',
+ 'sourdough bread': '酸种面包', 'quiche': '法式咸派', 'granola': '格兰诺拉麦片', 'acai bowl': '巴西莓碗', 'matcha tiramisu': '抹茶提拉米苏',
+ # bar / drinks
+ 'cocktails': '鸡尾酒', 'cocktail': '鸡尾酒', 'signature cocktails': '招牌鸡尾酒', 'negroni': 'Negroni', 'gin': '金酒', 'gin tonic': '金汤力', 'whisky': '威士忌', 'whiskey': '威士忌', 'rum': '朗姆酒',
+ 'wine': '葡萄酒', 'wines': '葡萄酒', 'natural wine': '自然酒', 'riesling': '雷司令', 'sparkling wine': '起泡酒', 'champagne': '香槟', 'aperol spritz': 'Aperol Spritz', 'spritz': 'Spritz',
+ 'mojito': '莫吉托', 'old fashioned': 'Old Fashioned', 'espresso martini': '浓缩咖啡马天尼', 'margarita': '玛格丽特', 'pisco sour': 'Pisco Sour', 'sake': '清酒', 'mezcal': '梅斯卡尔',
+ 'belgian beers': '比利时啤酒', 'belgian beer': '比利时啤酒', 'ipa': 'IPA 精酿', 'cider': '苹果酒', 'lemonade': '柠檬水', 'homemade lemonade': '自制柠檬水', 'iced tea': '冰茶',
+}
+WARN = {
+ 'cash only': '只收现金', 'only cash': '只收现金', 'cash payment': '只收现金', 'rude staff': '服务态度有差评', 'rude waiter': '服务态度有差评', 'unfriendly staff': '服务态度有差评',
+ 'unfriendly waiter': '服务态度有差评', 'rude waitress': '服务态度有差评', 'unfriendly service': '服务态度有差评', 'wait time': '高峰要等位', 'long wait': '高峰要等位', 'waiting time': '高峰要等位',
+ 'queue': '常要排队', 'line': '常要排队', 'reservation': '建议提前订位', 'reservations': '建议提前订位', 'booking': '建议提前订位', 'table reservation': '建议提前订位',
+ 'expensive': '价格偏高', 'pricey': '价格偏高', 'prices': None, 'volume': '比较吵', 'noise level': '比较吵', 'loud music': '比较吵', 'cramped': '座位较挤', 'small portions': '份量偏小',
+}
+KIND = {
+ 'brewpub': '自酿啤酒屋', 'german restaurant': '德国菜', 'bavarian restaurant': '巴伐利亚菜', 'beer hall': '啤酒馆', 'brewery': '啤酒厂', 'austrian restaurant': '奥地利菜', 'restaurant': '餐厅',
+ 'chinese restaurant': '中餐', 'cantonese restaurant': '粤菜', 'sichuan restaurant': '川菜', 'hot pot restaurant': '火锅', 'dim sum restaurant': '点心', 'dumpling restaurant': '饺子馆',
+ 'taiwanese restaurant': '台湾菜', 'uyghur cuisine restaurant': '新疆菜', 'noodle shop': '面馆', 'asian restaurant': '亚洲菜', 'pan-asian restaurant': '泛亚洲菜', 'vegan restaurant': '纯素餐厅',
+ 'vegetarian restaurant': '素食餐厅', 'japanese restaurant': '日料', 'ramen restaurant': '拉面', 'sushi restaurant': '寿司', 'izakaya restaurant': '居酒屋', 'korean restaurant': '韩餐',
+ 'korean barbecue restaurant': '韩式烤肉', 'vietnamese restaurant': '越南菜', 'thai restaurant': '泰国菜', 'indonesian restaurant': '印尼菜', 'filipino restaurant': '菲律宾菜',
+ 'italian restaurant': '意大利菜', 'pizza restaurant': '披萨', 'neapolitan restaurant': '那不勒斯菜', 'hamburger restaurant': '汉堡', 'american restaurant': '美式', 'steak house': '牛排馆',
+ 'mexican restaurant': '墨西哥菜', 'spanish restaurant': '西班牙菜', 'tapas restaurant': 'Tapas', 'tapas bar': 'Tapas', 'greek restaurant': '希腊菜', 'turkish restaurant': '土耳其菜',
+ 'lebanese restaurant': '黎巴嫩菜', 'syrian restaurant': '叙利亚菜', 'middle eastern restaurant': '中东菜', 'mediterranean restaurant': '地中海菜', 'israeli restaurant': '以色列菜',
+ 'persian restaurant': '伊朗菜', 'afghan restaurant': '阿富汗菜', 'indian restaurant': '印度菜', 'north indian restaurant': '北印度菜', 'pakistani restaurant': '巴基斯坦菜', 'nepalese restaurant': '尼泊尔菜',
+ 'sri lankan restaurant': '斯里兰卡菜', 'ethiopian restaurant': '埃塞俄比亚菜', 'georgian restaurant': '格鲁吉亚菜', 'french restaurant': '法国菜', 'bistro': '小酒馆 Bistro', 'brasserie': '法式 Brasserie',
+ 'fine dining restaurant': 'Fine Dining', 'seafood restaurant': '海鲜', 'fish restaurant': '鱼餐厅', 'portuguese restaurant': '葡萄牙菜', 'peruvian restaurant': '秘鲁菜', 'falafel restaurant': 'Falafel',
+ 'kebab shop': '烤肉店', 'doner kebab restaurant': 'Döner', 'fusion restaurant': '融合菜', 'modern european restaurant': '现代欧陆菜', 'european restaurant': '欧陆菜', 'international restaurant': '国际菜',
+ 'cafe': '咖啡馆', 'coffee shop': '咖啡店', 'coffee roasters': '咖啡烘焙', 'coffee store': '咖啡店', 'espresso bar': '意式咖啡吧', 'bakery': '面包房', 'pastry shop': '甜点店', 'patisserie': '法式甜点',
+ 'cake shop': '蛋糕店', 'dessert shop': '甜品店', 'dessert restaurant': '甜品店', 'ice cream shop': '冰淇淋店', 'breakfast restaurant': '早餐', 'brunch restaurant': '早午餐', 'chocolate shop': '巧克力店',
+ 'tea house': '茶馆', 'bubble tea store': '奶茶店', 'confectionery': '糖果甜点', 'bagel shop': '贝果店', 'sandwich shop': '三明治店',
+ 'bar': '酒吧', 'cocktail bar': '鸡尾酒吧', 'wine bar': '葡萄酒吧', 'pub': '酒馆', 'irish pub': '爱尔兰酒馆', 'beer garden': '啤酒花园', 'craft beer bar': '精酿酒吧', 'lounge': 'Lounge', 'beer bar': '啤酒吧',
+ 'gastropub': '餐酒馆', 'bar & grill': '餐吧',
+ # Michelin cuisine labels (German)
+ 'moderne küche': '现代料理', 'modern': '现代料理', 'kreativ': '创意料理', 'französisch-modern': '现代法餐', 'französisch-klassisch': '经典法餐', 'französisch': '法国菜', 'französisch-zeitgemäß': '现代法餐',
+ 'klassische küche': '经典料理', 'international': '国际料理', 'italienisch': '意大利菜', 'japanisch': '日料', 'asiatisch': '亚洲料理', 'mediterran': '地中海菜', 'österreichisch': '奥地利菜',
+ 'regional': '地方菜', 'saisonal': '时令料理', 'marktküche': '市场料理', 'traditionelle küche': '传统料理', 'fisch und meeresfrüchte': '海鲜', 'fusion': '融合菜',
+}
+WARN_EN = {'只收现金': 'Cash only', '服务态度有差评': 'Some complaints about service', '高峰要等位': 'Expect a wait at peak times', '常要排队': 'Often a queue',
+ '建议提前订位': 'Book ahead', '价格偏高': 'On the pricey side', '比较吵': 'Can be loud', '座位较挤': 'Tight seating', '份量偏小': 'Small portions'}
+KIND_EN = {v: k.title() for k, v in KIND.items() if not any(ch in k for ch in 'äöüß')}
+KIND_EN.update({'现代料理': 'Modern cuisine', '创意料理': 'Creative', '现代法餐': 'Modern French', '经典法餐': 'Classic French', '法国菜': 'French', '经典料理': 'Classic cuisine',
+ '国际料理': 'International', '意大利菜': 'Italian', '日料': 'Japanese', '亚洲料理': 'Asian', '地中海菜': 'Mediterranean', '奥地利菜': 'Austrian', '地方菜': 'Regional',
+ '时令料理': 'Seasonal', '市场料理': 'Market cuisine', '传统料理': 'Traditional', '海鲜': 'Seafood', '融合菜': 'Fusion'})
+LEVEL_EN = {None: None, '米其林二星 2026': 'MICHELIN 2 Stars 2026', '米其林一星 2026': 'MICHELIN 1 Star 2026', '米其林必比登 2026': 'MICHELIN Bib Gourmand 2026', '米其林推荐 2026': 'MICHELIN Selected 2026'}

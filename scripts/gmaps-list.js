@@ -1,0 +1,37 @@
+// Run via scripts/list.sh <cityId> "<City name for search>". Collects Google Maps search-result lists per category.
+// Writes scripts/out/<city>-list.json  { cat: [{name, rating, count, href, lat, lng, text}] }
+const ROOT = "/Users/richard/Projects/food-map/scripts";
+const CITY = "__CITY__", CNAME = "__CNAME__";
+const fs = await import("node:fs/promises");
+const OUT = `${ROOT}/out/${CITY}-list.json`;
+let out = {}; try { out = JSON.parse(await fs.readFile(OUT, "utf8")); } catch {}
+const CATS = {
+  german: ["Brauhaus", "traditionelles deutsches Restaurant"],
+  chinese: ["chinesisches Restaurant", "Hot Pot", "Dim Sum"],
+  japanese: ["japanisches Restaurant Ramen Sushi", "koreanisches Restaurant", "vietnamesisches Restaurant", "thailändisches Restaurant"],
+  world: ["italienisches Restaurant Pizza", "Burger", "libanesisch syrisch Restaurant", "indisches Restaurant", "spanisch Tapas"],
+  cafe: ["Specialty Coffee Café", "Bäckerei Konditorei", "Brunch Frühstück", "Eiscafé"],
+  bar: ["Cocktailbar", "Weinbar", "Craft Beer Bar"],
+};
+const NAME = "food map scan";
+const entry = (await listTaskSpaces()).find((s) => s.name === NAME);
+const task = entry ? (entry.ownership === "user" ? await claimTaskSpace(NAME) : await useTaskSpace(NAME)) : await createTaskSpace(NAME);
+const page = task.page("p1");
+for (const [cat, qs] of Object.entries(CATS)) for (const q of qs) {
+  const key = `${cat}|${q}`; if (out[key]) continue;
+  await page.goto("https://www.google.com/maps/search/" + encodeURIComponent(`${q} ${CNAME}`) + "?hl=en");
+  await page.waitForFunction(() => document.querySelector('[role=feed] a.hfpxzc'), undefined, { timeout: 15000 }).catch(() => {});
+  for (let i = 0; i < 4; i++) {
+    await page.evaluate(() => { const f = document.querySelector('[role=feed]'); if (f) f.scrollTop = f.scrollHeight; });
+    await page.waitForFunction((n) => document.querySelectorAll('[role=feed] a.hfpxzc').length > n, (i + 1) * 7, { timeout: 4000 }).catch(() => {});
+  }
+  const items = await page.evaluate(() => [...document.querySelectorAll('[role=feed] a.hfpxzc')].map((a) => {
+    const t = a.parentElement.innerText.replace(/\s+/g, ' ');
+    const r = t.match(/(\d\.\d)\(([\d,]+)\)/) || t.match(/(\d\.\d) ?\(([\d,]+)\)/);
+    const m = a.href.match(/!3d(-?[\d.]+)!4d(-?[\d.]+)/);
+    return { name: a.getAttribute('aria-label'), rating: r ? +r[1] : null, count: r ? +r[2].replace(/,/g, '') : null, href: a.href.split('?')[0], lat: m ? +m[1] : null, lng: m ? +m[2] : null, sponsored: /Sponsored/.test(t), closed: /Permanently closed|Temporarily closed/.test(t), text: t.slice(0, 200) };
+  }));
+  out[key] = items;
+  await fs.writeFile(OUT, JSON.stringify(out, null, 1));
+  console.log(key, items.length);
+}

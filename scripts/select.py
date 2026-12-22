@@ -1,0 +1,53 @@
+"""Pick candidate shops for a city from scripts/out/<city>-list.json + Michelin list.
+Usage: python3 scripts/select.py <cityId>  -> writes scripts/queries/<cityId>.json and scripts/out/<cityId>-pick.json
+"""
+import json, math, sys, re
+ROOT = '/Users/richard/Projects/food-map/scripts'
+from select_lib import CENTERS
+CHAINS = re.compile(r"mcdonald|burger king|starbucks|vapiano|l'osteria|five guys|hans im gl|peter pane|dean ?& ?david|coffee fellows|tim hortons|kfc|subway|sausalitos|cafe del sol|extrablatt|block house|maredo|jim block|nordsee|backwerk|kamps|le crobag|ditsch|wienerwald|enchilada|frittenwerk|bäckerei schüren|yormas|sushi circle|asia gourmet|mongo's|miss pepper|pottsalat|ristorante da vinci restaurant & bar|bulls ?& ?bears|nooch|cotidiano|green ?gold|immergrün|ruff's|batman|alex |cafe & bar celona|celona|bonchon|tantris|mongos", re.I)
+QUOTA = {'german': 6, 'chinese': 5, 'japanese': 8, 'world': 8, 'cafe': 6, 'bar': 4}
+MINCOUNT = {'german': 300, 'chinese': 150, 'japanese': 150, 'world': 200, 'cafe': 120, 'bar': 120}
+city = sys.argv[1]
+lat0, lng0, R = CENTERS[city]
+L = json.load(open(f'{ROOT}/out/{city}-list.json'))
+mich = json.load(open(f'{ROOT}/out/michelin-levels.json')).get(city, [])
+michnames = [m['name'].lower() for m in mich]
+def km(a, b): return 6371 * math.hypot(math.radians(a[0]-b[0]), math.radians(a[1]-b[1]) * math.cos(math.radians(a[0])))
+def score(r, n): return (r * n + 4.3 * 250) / (n + 250)
+seen, pick = set(), {}
+for key, items in L.items():
+    cat, q = key.split('|', 1)
+    ok = []
+    for it in items:
+        if not it['rating'] or not it['count'] or it['sponsored'] or it['closed'] or not it['lat']: continue
+        if it['rating'] < 4.4 or it['count'] < MINCOUNT[cat]: continue
+        if km((it['lat'], it['lng']), (lat0, lng0)) > R: continue
+        if CHAINS.search(it['name']): continue
+        if any(m in it['name'].lower() or it['name'].lower() in m for m in michnames): continue
+        ok.append(it)
+    ok.sort(key=lambda x: -score(x['rating'], x['count']))
+    pick.setdefault(cat, []).append(ok)
+out = {}
+for cat, lists in pick.items():
+    chosen = []; i = 0
+    while len(chosen) < QUOTA[cat] and any(i < len(l) for l in lists):
+        for l in lists:  # round-robin across sub-queries so cuisines are mixed
+            if i < len(l) and l[i]['href'] not in seen and len(chosen) < QUOTA[cat]:
+                seen.add(l[i]['href']); chosen.append(l[i])
+        i += 1
+    out[cat] = chosen
+Q = {}
+for cat, items in out.items():
+    for it in items:
+        sid = re.sub(r'[^a-z0-9]+', '-', it['name'].lower().encode('ascii', 'ignore').decode()).strip('-')[:28] or f'{cat}-{len(Q)}'
+        while sid in Q: sid += 'x'
+        Q[sid] = it['href']; it['cat'] = cat; it['sid'] = sid
+CNAME = {'koeln': 'Köln', 'muenster': 'Münster'}.get(city, city.capitalize())
+for m in mich:
+    sid = 'm-' + re.sub(r'[^a-z0-9]+', '-', m['name'].lower().encode('ascii', 'ignore').decode()).strip('-')[:26]
+    Q[sid] = f"{m['name']} Restaurant {CNAME}"
+json.dump(Q, open(f'{ROOT}/queries/{city}.json', 'w'), ensure_ascii=False, indent=1)
+json.dump({'pick': out, 'michelin': mich}, open(f'{ROOT}/out/{city}-pick.json', 'w'), ensure_ascii=False, indent=1)
+for cat, items in out.items():
+    print(cat, len(items), ' | '.join(f"{x['name']} {x['rating']}({x['count']})" for x in items))
+print('michelin', len(mich), 'total queries', len(Q))
