@@ -42,7 +42,7 @@ TRANS = {
  'beef tartare': '鞑靼生牛肉', 'lobster': '龙虾', 'fish': '鱼', 'seafood': '海鲜', 'scallops': '扇贝', 'octopus': '章鱼', 'calamari': '炸鱿鱼', 'tuna': '金枪鱼', 'salmon': '三文鱼',
  'lamb': '羊肉', 'lamb chops': '羊排', 'entrecôte': '肋眼牛排', 'entrecote': '肋眼牛排', 'foie gras': '鹅肝', 'goose liver': '鹅肝', 'creme brulee': '焦糖布丁', 'crème brûlée': '焦糖布丁',
  'chocolate mousse': '巧克力慕斯', 'soufflé': '舒芙蕾', 'souffle': '舒芙蕾', 'cheese platter': '奶酪拼盘', 'bread': '面包', 'sourdough': '酸种面包', 'tasting menu': '品鉴套餐',
- 'surprise menu': '惊喜套餐', 'wine pairing': '配酒', 'amuse-bouche': None, 'menu': None, 'dessert': '甜点', 'desserts': '甜点', 'soup': '汤', 'salad': '沙拉', 'salads': '沙拉',
+ 'surprise menu': '惊喜套餐', 'wine pairing': None, 'amuse-bouche': None, 'menu': None, 'dessert': '甜点', 'desserts': '甜点', 'soup': '汤', 'salad': '沙拉', 'salads': '沙拉',
  'khinkali': '格鲁吉亚饺子', 'khachapuri': '格鲁吉亚奶酪饼', 'pierogi': '波兰饺子', 'pelmeni': '俄式饺子', 'borscht': '罗宋汤', 'gyros': '希腊烤肉 Gyros', 'souvlaki': '希腊烤串', 'moussaka': '茄子千层',
  'injera': '埃塞俄比亚薄饼', 'manti': '土耳其饺子', 'lahmacun': '土耳其薄饼', 'pide': '土耳其船形饼', 'adana kebab': '阿达纳烤串', 'ćevapčići': '巴尔干烤肉卷', 'cevapcici': '巴尔干烤肉卷',
  # cafe / bakery / dessert
@@ -96,3 +96,29 @@ KIND_EN.update({'现代料理': 'Modern cuisine', '创意料理': 'Creative', '�
  '国际料理': 'International', '意大利菜': 'Italian', '日料': 'Japanese', '亚洲料理': 'Asian', '地中海菜': 'Mediterranean', '奥地利菜': 'Austrian', '地方菜': 'Regional',
  '时令料理': 'Seasonal', '市场料理': 'Market cuisine', '传统料理': 'Traditional', '海鲜': 'Seafood', '融合菜': 'Fusion'})
 LEVEL_EN = {None: None, '米其林二星 2026': 'MICHELIN 2 Stars 2026', '米其林一星 2026': 'MICHELIN 1 Star 2026', '米其林必比登 2026': 'MICHELIN Bib Gourmand 2026', '米其林推荐 2026': 'MICHELIN Selected 2026'}
+
+TRANS.update({
+ 'wine pairing': None, 'kaiserschmarren': '皇帝煎饼', 'pistachio ice cream': '开心果冰淇淋', 'snails': '焗蜗牛', 'samsa': '新疆烤包子', 'plov': '手抓饭', 'waffle': '华夫饼',
+ 'fish soup': '鱼汤', 'affogato': '阿芙佳朵', 'nigiris': '握寿司', 'carrot salad': '胡萝卜沙拉', 'austrian fried chicken': '奥地利炸鸡', 'vegan ice cream': '纯素冰淇淋',
+ 'homemade ice cream': '自制冰淇淋', 'volcano roll': '火山寿司卷', 'chocolates': '巧克力', 'petit four': '小甜点', '3-course menu': '三道菜套餐', '4-course menu': '四道菜套餐',
+ '5-course menu': '五道菜套餐', '6-course menu': '六道菜套餐', '12-course menu': '12 道菜套餐', 'vegetarian menu': '素食套餐', 'vegan menu': '纯素套餐', 'delirium tremens': 'Delirium 比利时啤酒',
+ 'non-alcoholic pairing': None, 'fancy cocktails': '创意鸡尾酒', 'beers on tap': '生啤', 'craft beer selection': '精酿啤酒', 'non-alcoholic cocktails': '无酒精鸡尾酒',
+ 'specialty coffee': '精品咖啡', 'wine selection': None, 'wine list': None, 'mezze bar': '中东拼盘 Mezze', 'creamy ice cream': '冰淇淋', 'kölsch': 'Kölsch 啤酒',
+ 'halve hahn': '黑麦面包配奶酪 Halve Hahn', 'flönz': '科隆血肠 Flönz', 'flonz': '科隆血肠 Flönz', 'rievkooche': '土豆饼 Rievkooche', 'tatar': '鞑靼生牛肉', 'lamb shank': '羊腿',
+ 'duck breast': '鸭胸', 'beef cheeks': '牛脸肉', 'veal': '小牛肉', 'dumpling soup': '饺子汤', 'potato soup': '土豆汤', 'pea soup': '豌豆汤', 'lentil soup': '扁豆汤',
+ 'baozi': '包子', 'gua bao': '刈包', 'ramen bowl': '拉面', 'sushi rolls': '寿司卷', 'inside out rolls': '寿司卷', 'crispy chicken': '脆皮鸡', 'chicken wings': '鸡翅',
+ 'beef tartare': '鞑靼生牛肉', 'pizza margherita': '玛格丽特披萨', 'pinsa': '罗马披萨 Pinsa', 'focaccia': '佛卡夏', 'panna cotta': '意式奶冻', 'cannoli': '西西里奶酪卷',
+ 'pastel de nata': '葡式蛋挞', 'pasteis de nata': '葡式蛋挞', 'danish pastries': '丹麦酥', 'cardamom buns': '豆蔻卷', 'cardamom bun': '豆蔻卷', 'cheesecake': '芝士蛋糕',
+ 'pumpkin soup': '南瓜汤', 'onion soup': '洋葱汤', 'veal cheeks': '小牛脸', 'sole': '比目鱼', 'turbot': '多宝鱼', 'langoustine': '海螯虾', 'caviar': '鱼子酱', 'pigeon': '乳鸽',
+})
+DRINK = {'葡萄酒', '啤酒', '鸡尾酒', '金酒', '威士忌', '朗姆酒', '香槟', '起泡酒', '雷司令', '自然酒', 'Spritz', 'Aperol Spritz', '生啤', '精酿啤酒', '无酒精鸡尾酒', '创意鸡尾酒'}
+TRANS.update({'pork chop': '猪排', 'malatang': '麻辣烫', 'simply biang biang': 'Biangbiang 面', 'biang biang noodles': 'Biangbiang 面', 'pan-fried potatoes': '煎土豆', 'helles': '淡色啤酒 Helles',
+ 'homemade noodles': '手工面', 'table grill': '桌边烤肉', 'chicken bao': '鸡肉包', 'curly fries': '螺旋薯条', 'hunter sauce': '猎人酱肉排', 'honey duck': '蜜汁鸭', 'vegetarian pho': '素河粉',
+ 'squid': '鱿鱼', 'cucumber salad': '黄瓜沙拉', 'augustiner beer': '奥古斯丁啤酒', 'marinated meat': '腌制烤肉', 'deep-fried burgers': '炸汉堡', 'charcoal grill': '炭烤',
+ 'build your own ramen': '自选配料拉面', 'live grill': '现烤', 'buffet': None, 'all-you-can-eat': None})
+WARN.update({'cash-only': '只收现金', 'reservation recommended': '建议提前订位', 'spice level': None})
+KIND.update({'snack bar': '小吃', 'asian fusion restaurant': '亚洲融合菜', 'buffet restaurant': '自助餐', 'gastropub': '德式酒馆', 'syrian restaurant': '叙利亚菜', 'hamburger restaurant': '汉堡'})
+TRANS.update({'cheese schnitzel': '芝士炸肉排', 'kohlrabi schnitzel': '大头菜炸排', 'vegan schnitzel': '纯素炸肉排', 'poutine': '肉汁奶酪薯条', 'sushi platter': '寿司拼盘', 'lemonades': '自制柠檬水',
+ 'vegetarian options': None, 'vegan option': None, 'vegan options': None})
+
+KIND_EN.update({v: k.title() for k, v in KIND.items() if v not in KIND_EN and not any(ch in k for ch in 'äöüß')})

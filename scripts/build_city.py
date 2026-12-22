@@ -5,7 +5,7 @@ Rules: Google rating must be > 4.0, not closed, inside the city radius, Michelin
 """
 import json, math, re, sys, urllib.parse
 from select_lib import CENTERS, CITY_NAMES  # noqa
-from dishes import TRANS, WARN, KIND, WARN_EN, KIND_EN, LEVEL_EN
+from dishes import TRANS, WARN, KIND, WARN_EN, KIND_EN, LEVEL_EN, DRINK
 
 ROOT = '/Users/richard/Projects/food-map'
 city = sys.argv[1]
@@ -19,16 +19,20 @@ picked = {x['sid']: x for items in pick['pick'].values() for x in items}
 def km(a, b): return 6371 * math.hypot(math.radians(a[0] - b[0]), math.radians(a[1] - b[1]) * math.cos(math.radians(a[0])))
 def norm(s): return re.sub(r'[^a-z0-9]', '', s.lower().replace('ö', 'o').replace('ü', 'u').replace('ä', 'a').replace('é', 'e').replace('è', 'e'))
 
-def category(kind, mlevel):
+def category(kind, mlevel, name='', fallback='world'):
     if mlevel and ('一星' in mlevel or '二星' in mlevel or '三星' in mlevel): return 'fine'
+    if re.search(r'brauhaus|brauerei|gaststätte|gasthaus|gaststaette|bierhaus|weinhaus', name.lower()): return 'german'
     k = (kind or '').lower()
+    if k in ('restaurant', 'snack bar', 'buffet restaurant', 'takeout restaurant', 'fast food restaurant', '') and fallback != 'world': return fallback
+    if k == 'gastropub': return 'german'
     for cat, words in (('chinese', ['chinese', 'hot pot', 'dim sum', 'cantonese', 'sichuan', 'taiwanese', 'uyghur', 'hong kong', 'shanghai', 'dumpling', 'noodle shop']),
                        ('japanese', ['japanese', 'ramen', 'sushi', 'korean', 'vietnamese', 'thai', 'asian', 'indonesian', 'filipino', 'izakaya', 'udon', 'pho', 'malaysian', 'pan-asian']),
+                       ('bar', ['beer bar', 'craft beer', 'cocktail', 'wine bar', 'pub', 'lounge']),
                        ('german', ['brewpub', 'german', 'bavarian', 'beer hall', 'brewery', 'austrian', 'rhineland', 'westphalian', 'schnitzel']),
                        ('cafe', ['cafe', 'coffee', 'bakery', 'ice cream', 'dessert', 'patisserie', 'pastry', 'breakfast', 'brunch', 'tea house', 'cake', 'chocolate', 'gelato', 'confectionery']),
                        ('bar', ['bar', 'cocktail', 'pub', 'beer garden', 'wine', 'lounge', 'beer'])):
         if any(w in k for w in words): return cat
-    return 'world'
+    return fallback
 
 def price(s, mmeta):
     if mmeta:
@@ -53,10 +57,11 @@ for sid, r in scan.items():
         a, b = norm(m['name']), norm(r['name'] or '')
         if not (a[:6] in b or b[:6] in a): continue
     elif sid not in picked: continue
+    elif km((r['lat'], r['lng']), (picked[sid]['lat'], picked[sid]['lng'])) > 0.5: continue  # search hit a different shop
     if r['rating'] <= 4.0 or r.get('closed'): continue
     if km((r['lat'], r['lng']), (lat0, lng0)) > R + (6 if is_m else 0): continue
     level = m['level'] if m else None
-    cat = category(r.get('kind'), level)
+    cat = category(r.get('kind'), level, r['name'] or '', picked[sid]['cat'] if sid in picked else 'world')
     topics = [parse_topic(t) for t in r.get('topics', [])]
     food = [(TRANS[t.lower()], n, t) for t, n in topics if t.lower() in TRANS]
     for t, n in topics:
@@ -64,6 +69,7 @@ for sid, r in scan.items():
     seen = set(); dishes = []
     for zh, n, en in food:
         if zh in seen or zh is None: continue
+        if cat not in ('bar', 'german') and zh in DRINK: continue
         seen.add(zh); dishes.append({'name': zh, 'nameEn': en[:1].upper() + en[1:], 'must': len(dishes) < 2 and n >= 8})
     dishes = dishes[:5]
     warns, warnsEn = [], []
@@ -88,7 +94,7 @@ for sid, r in scan.items():
         'id': sid, 'name': nm, 'nameZh': '', 'category': cat, 'cuisine': kind_zh or '餐厅', 'address': addr,
         'lat': r['lat'], 'lng': r['lng'], 'price': price(r.get('price'), m and m['meta']), 'dishes': dishes,
         'note': note, 'warn': '；'.join(warns) or None, 'tip': None, 'michelin': level,
-        'en': {'cuisine': kind_en or 'Restaurant', 'note': noteEn, 'warn': '; '.join(warnsEn) or None, 'tip': None, 'michelin': LEVEL_EN.get(level)},
+        'en': {'cuisine': re.sub(r'\s+restaurant$', '', kind_en or '', flags=re.I) or 'Restaurant', 'note': noteEn, 'warn': '; '.join(warnsEn) or None, 'tip': None, 'michelin': LEVEL_EN.get(level)},
         'google': {'rating': r['rating'], 'count': r['count'], 'checked': '2026-12', 'topics': r.get('topics', []),
                    'url': 'https://www.google.com/maps/search/?api=1&query=' + urllib.parse.quote(f"{nm} {addr}")},
         'xhs': {'summary': None, 'mentions': [], 'checked': None,
@@ -98,9 +104,18 @@ for sid, r in scan.items():
 # keep Michelin stars + Bib; at most 6 "recommended"; cap 40 overall
 def sc(s): return (s['google']['rating'] * s['google']['count'] + 4.3 * 250) / (s['google']['count'] + 250)
 star = [s for s in shops if s['michelin'] and '推荐' not in s['michelin']]
-rec = sorted([s for s in shops if s['michelin'] and '推荐' in s['michelin']], key=sc, reverse=True)[:6]
+rec = sorted([s for s in shops if s['michelin'] and '推荐' in s['michelin']], key=sc, reverse=True)[:4]
 rest = sorted([s for s in shops if not s['michelin']], key=sc, reverse=True)
-final = (star + rec + rest)[:40]
+# fill remaining slots round-robin over categories so beer halls, Chinese etc. aren't crowded out
+slots = 40 - len(star) - len(rec)
+bycat = {}
+for x in rest: bycat.setdefault(x['category'], []).append(x)
+order = ['german', 'japanese', 'world', 'chinese', 'cafe', 'bar', 'fine']
+chosen = []
+while len(chosen) < slots and any(bycat.values()):
+    for c in order:
+        if bycat.get(c) and len(chosen) < slots: chosen.append(bycat[c].pop(0))
+final = star + rec + chosen
 final.sort(key=lambda s: ['fine', 'german', 'chinese', 'japanese', 'world', 'cafe', 'bar'].index(s['category']))
 data = {'id': city, 'name': CITY_NAMES[city][0], 'nameEn': CITY_NAMES[city][1], 'updated': '2026-12-22', 'minRating': 4.0,
         'sources': ['Google Maps', 'MICHELIN Guide 2026'], 'shops': final}

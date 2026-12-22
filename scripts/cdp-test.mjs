@@ -2,8 +2,8 @@ import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 const D = process.argv[2];
 const chrome = spawn('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', ['--headless=new','--remote-debugging-port=9333',`--user-data-dir=${D}/prof`,'--no-first-run','about:blank']);
-await new Promise(r=>setTimeout(r,2500));
-const tabs = await (await fetch('http://127.0.0.1:9333/json')).json();
+let tabs;
+for (let i=0;i<40&&!tabs;i++){ await new Promise(r=>setTimeout(r,500)); tabs = await fetch('http://127.0.0.1:9333/json').then(r=>r.json()).catch(()=>null); }
 const ws = new WebSocket(tabs.find(t=>t.type==='page').webSocketDebuggerUrl);
 await new Promise(r=>ws.onopen=r);
 let id=0; const pend={}; const errors=[];

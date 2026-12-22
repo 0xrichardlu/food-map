@@ -7,12 +7,12 @@ const fs = await import("node:fs/promises");
 const OUT = `${ROOT}/out/${CITY}.json`;
 let out = {}; try { out = JSON.parse(await fs.readFile(OUT, "utf8")); } catch {}
 const Q = JSON.parse(await fs.readFile(`${ROOT}/queries/${CITY}.json`, "utf8"));
-const NAME = "food map scan";
+const NAME = "food map __WORKER__";
 const entry = (await listTaskSpaces()).find((s) => s.name === NAME);
 const task = entry ? (entry.ownership === "user" ? await claimTaskSpace(NAME) : await useTaskSpace(NAME)) : await createTaskSpace(NAME);
 const page = task.page("p1");
 for (const [id, q] of Object.entries(Q)) {
-  if (out[id]) continue;
+  if (out[id]?.rating) continue;
   try {
     await page.goto(q.startsWith("http") ? q + (q.includes("?") ? "&" : "?") + "hl=en" : "https://www.google.com/maps/search/" + encodeURIComponent(q) + "?hl=en");
     await page.waitForFunction(() => document.querySelector('[role=feed] a.hfpxzc') || document.querySelector('h1.DUwDvf'), undefined, { timeout: 15000 }).catch(() => {});

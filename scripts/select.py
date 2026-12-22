@@ -4,7 +4,7 @@ Usage: python3 scripts/select.py <cityId>  -> writes scripts/queries/<cityId>.js
 import json, math, sys, re
 ROOT = '/Users/richard/Projects/food-map/scripts'
 from select_lib import CENTERS
-CHAINS = re.compile(r"mcdonald|burger king|starbucks|vapiano|l'osteria|five guys|hans im gl|peter pane|dean ?& ?david|coffee fellows|tim hortons|kfc|subway|sausalitos|cafe del sol|extrablatt|block house|maredo|jim block|nordsee|backwerk|kamps|le crobag|ditsch|wienerwald|enchilada|frittenwerk|bäckerei schüren|yormas|sushi circle|asia gourmet|mongo's|miss pepper|pottsalat|ristorante da vinci restaurant & bar|bulls ?& ?bears|nooch|cotidiano|green ?gold|immergrün|ruff's|batman|alex |cafe & bar celona|celona|bonchon|tantris|mongos", re.I)
+CHAINS = re.compile(r"mcdonald|burger king|starbucks|vapiano|l'osteria|five guys|hans im gl|peter pane|dean ?& ?david|coffee fellows|tim hortons|kfc|subway|sausalitos|cafe del sol|extrablatt|block house|maredo|jim block|nordsee|backwerk|kamps|le crobag|ditsch|wienerwald|enchilada|frittenwerk|bäckerei schüren|yormas|sushi circle|asia gourmet|mongo's|miss pepper|pottsalat|ristorante da vinci restaurant & bar|bulls ?& ?bears|nooch|cotidiano|green ?gold|immergrün|ruff's|batman|alex |cafe & bar celona|celona|bonchon|tantris|mongos|xiao |^xiao|markt|market|supermarkt|超市|asia ?shop|lieferservice|gmbh", re.I)
 QUOTA = {'german': 6, 'chinese': 5, 'japanese': 8, 'world': 8, 'cafe': 6, 'bar': 4}
 MINCOUNT = {'german': 300, 'chinese': 150, 'japanese': 150, 'world': 200, 'cafe': 120, 'bar': 120}
 city = sys.argv[1]
@@ -24,6 +24,7 @@ for key, items in L.items():
         if km((it['lat'], it['lng']), (lat0, lng0)) > R: continue
         if CHAINS.search(it['name']): continue
         if any(m in it['name'].lower() or it['name'].lower() in m for m in michnames): continue
+        if re.search(r'supermarket|grocery|market|store(?<!coffee store)|lieferservice', it['text'].lower()) and 'coffee' not in it['text'].lower(): continue
         ok.append(it)
     ok.sort(key=lambda x: -score(x['rating'], x['count']))
     pick.setdefault(cat, []).append(ok)
@@ -32,17 +33,17 @@ for cat, lists in pick.items():
     chosen = []; i = 0
     while len(chosen) < QUOTA[cat] and any(i < len(l) for l in lists):
         for l in lists:  # round-robin across sub-queries so cuisines are mixed
-            if i < len(l) and l[i]['href'] not in seen and len(chosen) < QUOTA[cat]:
-                seen.add(l[i]['href']); chosen.append(l[i])
+            if i < len(l) and l[i]['href'] not in seen and l[i]['name'] not in seen and len(chosen) < QUOTA[cat]:
+                seen.add(l[i]['href']); seen.add(l[i]['name']); chosen.append(l[i])
         i += 1
     out[cat] = chosen
+CNAME = {'koeln': 'Köln', 'muenster': 'Münster'}.get(city, city.capitalize())
 Q = {}
 for cat, items in out.items():
     for it in items:
         sid = re.sub(r'[^a-z0-9]+', '-', it['name'].lower().encode('ascii', 'ignore').decode()).strip('-')[:28] or f'{cat}-{len(Q)}'
         while sid in Q: sid += 'x'
-        Q[sid] = it['href']; it['cat'] = cat; it['sid'] = sid
-CNAME = {'koeln': 'Köln', 'muenster': 'Münster'}.get(city, city.capitalize())
+        Q[sid] = f"{it['name']} {CNAME}"; it['cat'] = cat; it['sid'] = sid
 for m in mich:
     sid = 'm-' + re.sub(r'[^a-z0-9]+', '-', m['name'].lower().encode('ascii', 'ignore').decode()).strip('-')[:26]
     Q[sid] = f"{m['name']} Restaurant {CNAME}"

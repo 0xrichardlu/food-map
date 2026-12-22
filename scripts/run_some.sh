@@ -1,0 +1,11 @@
+#!/bin/bash
+# Usage: scripts/run_some.sh <worker> <id:Name>...   (resumable list -> select -> scan for given cities)
+cd /Users/richard/Projects/food-map
+W="$1"; shift
+for pair in "$@"; do
+  id="${pair%%:*}"; name="${pair#*:}"
+  W=$W scripts/list.sh "$id" "$name" > "scripts/out/$id-list.log" 2>&1 || echo "LIST FAIL $id"
+  (cd scripts && python3 select.py "$id" > "out/$id-select.log" 2>&1) || echo "SELECT FAIL $id"
+  W=$W scripts/scan.sh "$id" > "scripts/out/$id-scan.log" 2>&1 || echo "SCAN FAIL $id"
+  echo "done $id $(date +%H:%M)"
+done

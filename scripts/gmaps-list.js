@@ -13,7 +13,7 @@ const CATS = {
   cafe: ["Specialty Coffee Café", "Bäckerei Konditorei", "Brunch Frühstück", "Eiscafé"],
   bar: ["Cocktailbar", "Weinbar", "Craft Beer Bar"],
 };
-const NAME = "food map scan";
+const NAME = "food map __WORKER__";
 const entry = (await listTaskSpaces()).find((s) => s.name === NAME);
 const task = entry ? (entry.ownership === "user" ? await claimTaskSpace(NAME) : await useTaskSpace(NAME)) : await createTaskSpace(NAME);
 const page = task.page("p1");
