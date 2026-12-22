@@ -1,0 +1,3333 @@
+{
+ "id": "berlin",
+ "name": "柏林",
+ "nameEn": "Berlin",
+ "state": "BE",
+ "updated": "2026-12-22",
+ "minRating": 4.0,
+ "sources": [
+  "Google Maps",
+  "MICHELIN Guide 2026"
+ ],
+ "shops": [
+  {
+   "id": "restaurant-hasenheide",
+   "name": "Restaurant Hasenheide",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Hasenheide 18, 10967 Berlin-Bezirk Friedrichshain-Kreuzberg",
+   "lat": 52.487839,
+   "lng": 13.4197139,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "皇帝煎饼",
+     "nameEn": "Kaiserschmarrn",
+     "must": false
+    },
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": false
+    },
+    {
+     "name": "炸小牛排",
+     "nameEn": "Veal schnitzel",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：烤猪肘、皇帝煎饼、火焰薄饼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": "Google reviewers often mention: Pork knuckle, Kaiserschmarrn, Flammkuchen",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 2036,
+    "checked": "2026-12",
+    "topics": [
+     "Berlin-style liver (6)",
+     "pork knuckle (13)",
+     "outdoor area (13)",
+     "Austrian cuisine (8)",
+     "Kaiserschmarrn (4)",
+     "rustic decor (7)",
+     "flammkuchen (4)",
+     "vaulted ceiling (2)",
+     "Groupon voucher (5)",
+     "veal schnitzel (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Hasenheide%20Hasenheide%2018%2C%2010967%20Berlin-Bezirk%20Friedrichshain-Kreuzberg"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Restaurant%20Hasenheide"
+   }
+  },
+  {
+   "id": "hackethal-s",
+   "name": "Hackethal's",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Pflugstraße 11, 10115 Berlin",
+   "lat": 52.5364086,
+   "lng": 13.3795799,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "鹿肉",
+     "nameEn": "Venison",
+     "must": true
+    },
+    {
+     "name": "匈牙利炖牛肉",
+     "nameEn": "Goulash",
+     "must": false
+    },
+    {
+     "name": "苹果卷",
+     "nameEn": "Apple Strudel",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：烤猪肘、鹿肉、匈牙利炖牛肉",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": "Google reviewers often mention: Pork knuckle, Venison, Goulash",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1594,
+    "checked": "2026-12",
+    "topics": [
+     "pork knuckle (42)",
+     "venison (13)",
+     "house beer (19)",
+     "lager (33)",
+     "goulash (13)",
+     "Apple Strudel (9)",
+     "english-speaking staff (14)",
+     "pork medallions (3)",
+     "kind staff (28)",
+     "goose leg (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Hackethal%27s%20Pflugstra%C3%9Fe%2011%2C%2010115%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Hackethal%27s"
+   }
+  },
+  {
+   "id": "hops-barley",
+   "name": "Hops & Barley",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "啤酒厂",
+   "address": "Wühlischstraße 22/23, 10245 Berlin-Bezirk Friedrichshain-Kreuzberg",
+   "lat": 52.5089972,
+   "lng": 13.4606998,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "自酿啤酒",
+     "nameEn": "House-brewed beer",
+     "must": true
+    },
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    },
+    {
+     "name": "IPA 精酿",
+     "nameEn": "IPA",
+     "must": false
+    },
+    {
+     "name": "小麦啤酒",
+     "nameEn": "Wheat beer",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：自酿啤酒、火焰薄饼、IPA 精酿",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Brewery",
+    "note": "Google reviewers often mention: House-brewed beer, Flammkuchen, IPA",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 956,
+    "checked": "2026-12",
+    "topics": [
+     "house-brewed beer (21)",
+     "flammkuchen (13)",
+     "dark (19)",
+     "smoking room (14)",
+     "IPA (18)",
+     "amber (6)",
+     "specialty beers (2)",
+     "wheat beer (7)",
+     "Pilsner (7)",
+     "beer bar (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Hops%20%26%20Barley%20W%C3%BChlischstra%C3%9Fe%2022/23%2C%2010245%20Berlin-Bezirk%20Friedrichshain-Kreuzberg"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Hops%20%26%20Barley"
+   }
+  },
+  {
+   "id": "stndige-vertretung",
+   "name": "Ständige Vertretung",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Schiffbauerdamm 8, 10117 Berlin",
+   "lat": 52.5212721,
+   "lng": 13.3855171,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "Kölsch 啤酒",
+     "nameEn": "Kölsch",
+     "must": true
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Schweinshaxe",
+     "must": true
+    },
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": false
+    },
+    {
+     "name": "咖喱香肠",
+     "nameEn": "Currywurst",
+     "must": false
+    },
+    {
+     "name": "苹果土豆泥配血肠 Himmel un Ääd",
+     "nameEn": "Himmel un Ääd",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：Kölsch 啤酒、烤猪肘、火焰薄饼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": "Google reviewers often mention: Kölsch, Schweinshaxe, Flammkuchen",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 7590,
+    "checked": "2026-12",
+    "topics": [
+     "Kölsch (576)",
+     "river view (155)",
+     "Schweinshaxe (101)",
+     "flammkuchen (73)",
+     "outdoor area (73)",
+     "currywurst (116)",
+     "Himmel un Ääd (21)",
+     "Rhineland cuisine (26)",
+     "Cologne-style tapas (8)",
+     "Cabbage roll (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=St%C3%A4ndige%20Vertretung%20Schiffbauerdamm%208%2C%2010117%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20St%C3%A4ndige%20Vertretung"
+   }
+  },
+  {
+   "id": "berliner-republik",
+   "name": "Berliner Republik",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Schiffbauerdamm 8, 10117 Berlin",
+   "lat": 52.5212925,
+   "lng": 13.3855646,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "咖喱香肠",
+     "nameEn": "Currywurst",
+     "must": true
+    },
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：烤猪肘、咖喱香肠、火焰薄饼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": "Google reviewers often mention: Pork knuckle, Currywurst, Flammkuchen",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 5379,
+    "checked": "2026-12",
+    "topics": [
+     "river view (134)",
+     "Berlin cuisine (55)",
+     "beer stock exchange (86)",
+     "watch football (4)",
+     "pork knuckle (49)",
+     "currywurst (36)",
+     "outdoor seating (32)",
+     "flammkuchen (12)",
+     "sausage platter (7)",
+     "seating by the Spree (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Berliner%20Republik%20Schiffbauerdamm%208%2C%2010117%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Berliner%20Republik"
+   }
+  },
+  {
+   "id": "zur-haxe",
+   "name": "Zur Haxe",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Erich-Weinert-Straße 128, 10409 Berlin",
+   "lat": 52.5448106,
+   "lng": 13.4369117,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "皇帝煎饼",
+     "nameEn": "Kaiserschmarrn",
+     "must": true
+    },
+    {
+     "name": "羊腿",
+     "nameEn": "Lamb shank",
+     "must": false
+    },
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": false
+    },
+    {
+     "name": "酸菜",
+     "nameEn": "Sauerkraut",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：烤猪肘、皇帝煎饼、羊腿",
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": "Google reviewers often mention: Pork knuckle, Kaiserschmarrn, Lamb shank",
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 3193,
+    "checked": "2026-12",
+    "topics": [
+     "pork knuckle (192)",
+     "pork knuckle (23)",
+     "Bavarian cuisine (10)",
+     "cash only (9)",
+     "Kaiserschmarrn (8)",
+     "lamb shank (4)",
+     "half duck (4)",
+     "dumplings (27)",
+     "sauerkraut (14)",
+     "Coachman's plate (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Zur%20Haxe%20Erich-Weinert-Stra%C3%9Fe%20128%2C%2010409%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Zur%20Haxe"
+   }
+  },
+  {
+   "id": "biermeisterei-by-lemke-braue",
+   "name": "Biermeisterei by Lemke - Brauerei, BBQ, Grill Restaurant",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "餐厅",
+   "address": "Karl-Liebknecht-Str. 13, 10178 Berlin",
+   "lat": 52.5225596,
+   "lng": 13.4079375,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": false
+    },
+    {
+     "name": "啤酒",
+     "nameEn": "Beer",
+     "must": true
+    },
+    {
+     "name": "肋排",
+     "nameEn": "Ribs",
+     "must": false
+    },
+    {
+     "name": "手撕猪肉",
+     "nameEn": "Pulled pork",
+     "must": false
+    },
+    {
+     "name": "啤酒品鉴",
+     "nameEn": "Beer tasting",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：烤猪肘、啤酒、肋排",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google reviewers often mention: Pork knuckle, Beer, Ribs",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1984,
+    "checked": "2026-12",
+    "topics": [
+     "Budi (50)",
+     "pork knuckle (5)",
+     "live music (35)",
+     "beer (288)",
+     "outdoor seating (15)",
+     "ribs (41)",
+     "pulled pork (12)",
+     "imperial stout (5)",
+     "beer tasting (10)",
+     "burger (64)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Biermeisterei%20by%20Lemke%20-%20Brauerei%2C%20BBQ%2C%20Grill%20Restaurant%20Karl-Liebknecht-Str.%2013%2C%2010178%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Biermeisterei%20by%20Lemke%20-%20Brauerei%2C%20BBQ%2C%20Grill%20Restaurant"
+   }
+  },
+  {
+   "id": "restaurant-berliner-hof",
+   "name": "Restaurant Berliner Hof",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Hildegardstraße 14, 10715 Berlin-Bezirk Charlottenburg-Wilmersdorf",
+   "lat": 52.4819388,
+   "lng": 13.3225588,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "紫甘蓝",
+     "nameEn": "Red cabbage",
+     "must": true
+    },
+    {
+     "name": "皇帝煎饼",
+     "nameEn": "Kaiserschmarrn",
+     "must": true
+    },
+    {
+     "name": "血肠",
+     "nameEn": "Blood sausage",
+     "must": false
+    },
+    {
+     "name": "羽衣甘蓝",
+     "nameEn": "Kale",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：紫甘蓝、皇帝煎饼、血肠",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": "Google reviewers often mention: Red cabbage, Kaiserschmarrn, Blood sausage",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1262,
+    "checked": "2026-12",
+    "topics": [
+     "Berlin cuisine (34)",
+     "Königsberger Klopse (9)",
+     "goose leg (18)",
+     "scampi (12)",
+     "red cabbage (12)",
+     "calf's liver (7)",
+     "Kaiserschmarrn (8)",
+     "blood sausage (6)",
+     "asparagus with schnitzel (4)",
+     "kale (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Berliner%20Hof%20Hildegardstra%C3%9Fe%2014%2C%2010715%20Berlin-Bezirk%20Charlottenburg-Wilmersdorf"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Restaurant%20Berliner%20Hof"
+   }
+  },
+  {
+   "id": "goji",
+   "name": "Goji",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "粤菜",
+   "address": "Motzstraße 58, 10777 Berlin-Bezirk Tempelhof-Schöneberg",
+   "lat": 52.4952641,
+   "lng": 13.3399584,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "小笼包",
+     "nameEn": "Soup dumplings",
+     "must": true
+    },
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "must": true
+    },
+    {
+     "name": "麻婆豆腐",
+     "nameEn": "Mapo Tofu",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：小笼包、香酥鸭、麻婆豆腐",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cantonese",
+    "note": "Google reviewers often mention: Soup dumplings, Crispy duck, Mapo Tofu",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1315,
+    "checked": "2026-12",
+    "topics": [
+     "soup dumplings (11)",
+     "chili oil (13)",
+     "homemade soy sauce (7)",
+     "crispy duck (8)",
+     "homemade sauces (8)",
+     "vegan options (14)",
+     "friendly owner (38)",
+     "Mapo Tofu (8)",
+     "authentic food (35)",
+     "custard buns (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Goji%20Motzstra%C3%9Fe%2058%2C%2010777%20Berlin-Bezirk%20Tempelhof-Sch%C3%B6neberg"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Goji"
+   }
+  },
+  {
+   "id": "ting-song-hotpot-restaurant",
+   "name": "Ting Song Hotpot Restaurant",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "火锅",
+   "address": "Eisenzahnstraße 14, 10709 Berlin",
+   "lat": 52.4952057,
+   "lng": 13.3046698,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：饺子 / 丸子",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hot pot",
+    "note": "Google reviewers often mention: Dumplings",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 614,
+    "checked": "2026-12",
+    "topics": [
+     "broths (63)",
+     "authentic chinese hot pot (19)",
+     "Crispy Fried Pork (10)",
+     "vegan options (10)",
+     "dumplings (11)",
+     "tomato broth (4)",
+     "authentic food (19)",
+     "Shrimp Paste (9)",
+     "atmosphere (122)",
+     "Beef bone soup base (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ting%20Song%20Hotpot%20Restaurant%20Eisenzahnstra%C3%9Fe%2014%2C%2010709%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Ting%20Song%20Hotpot%20Restaurant"
+   }
+  },
+  {
+   "id": "nutts-thai-kitchen",
+   "name": "Nutts Thai Kitchen",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "泰国菜",
+   "address": "Scharnweberstraße 32, 10247 Berlin",
+   "lat": 52.513255,
+   "lng": 13.4627597,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 5 分（1,214 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Thai",
+    "note": "Google 5 (1,214 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 1214,
+    "checked": "2026-12",
+    "topics": [
+     "Pad krapow (39)",
+     "khao soi (52)",
+     "mango sticky rice (36)",
+     "magic mushrooms (10)",
+     "authentic food (104)",
+     "Larb Isan (3)",
+     "northern thai food (5)",
+     "panang curry (7)",
+     "pad med ma mouang (2)",
+     "Nam ya pla (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Nutts%20Thai%20Kitchen%20Scharnweberstra%C3%9Fe%2032%2C%2010247%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Nutts%20Thai%20Kitchen"
+   }
+  },
+  {
+   "id": "restaurant-qu-choa",
+   "name": "Restaurant Quê Choa",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Alt-Moabit 96D, 10559 Berlin",
+   "lat": 52.5248688,
+   "lng": 13.3455479,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：越南春卷",
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": "Google reviewers often mention: Summer rolls",
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 2913,
+    "checked": "2026-12",
+    "topics": [
+     "vegan options (150)",
+     "cocktails (84)",
+     "outdoor area (9)",
+     "vegan duck (13)",
+     "attentive staff (38)",
+     "Volume (11)",
+     "Food presentation (26)",
+     "homemade drinks (6)",
+     "plum wine (5)",
+     "summer rolls (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Qu%C3%AA%20Choa%20Alt-Moabit%2096D%2C%2010559%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Restaurant%20Qu%C3%AA%20Choa"
+   }
+  },
+  {
+   "id": "comhome-restaurant",
+   "name": "Comhome Restaurant",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Alt-Moabit 108A, 10559 Berlin",
+   "lat": 52.5242155,
+   "lng": 13.350088,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 2210,
+    "checked": "2026-12",
+    "topics": [
+     "vegan dishes (70)",
+     "vegan duck (15)",
+     "viet tacos (6)",
+     "cocktails (49)",
+     "homemade lemonades (3)",
+     "plum wine (3)",
+     "matcha mousse (2)",
+     "comfortable chairs (4)",
+     "attentive staff (15)",
+     "cozy interior (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Comhome%20Restaurant%20Alt-Moabit%20108A%2C%2010559%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Comhome%20Restaurant"
+   }
+  },
+  {
+   "id": "viet-bowl-kaiserdamm",
+   "name": "VIET BOWL - KAISERDAMM",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Kaiserdamm 6, 14057 Berlin",
+   "lat": 52.5109697,
+   "lng": 13.2926222,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：寿司、鞑靼生牛肉",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": "Google reviewers often mention: Sushi, Tartare",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1322,
+    "checked": "2026-12",
+    "topics": [
+     "sushi (51)",
+     "Teriyaki duck (10)",
+     "outdoor area (3)",
+     "Golden Love with duck (8)",
+     "Bun Cha Con (5)",
+     "tartare (5)",
+     "crispy skin (7)",
+     "creamy coconut soup (2)",
+     "aromatic broth (3)",
+     "fragrant rice (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=VIET%20BOWL%20-%20KAISERDAMM%20Kaiserdamm%206%2C%2014057%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20VIET%20BOWL%20-%20KAISERDAMM"
+   }
+  },
+  {
+   "id": "mama-cook",
+   "name": "Mama Cook",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Hedemannstraße 10, 10969 Berlin",
+   "lat": 52.5029392,
+   "lng": 13.3886047,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "warn": "只收现金；比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "warn": "Cash only; Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 3719,
+    "checked": "2026-12",
+    "topics": [
+     "cash only (73)",
+     "cocktails (134)",
+     "outdoor seating (14)",
+     "mango curry (7)",
+     "conservatory (14)",
+     "vegan bowl (5)",
+     "covered terrace (4)",
+     "cozy place (16)",
+     "vegetarian options (20)",
+     "Volume (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mama%20Cook%20Hedemannstra%C3%9Fe%2010%2C%2010969%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Mama%20Cook"
+   }
+  },
+  {
+   "id": "bless-restaurant",
+   "name": "BLESS Restaurant",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Hausvogteipl. 10, 10117 Berlin",
+   "lat": 52.5124086,
+   "lng": 13.3967904,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：章鱼",
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": "Google reviewers often mention: Octopus",
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 2503,
+    "checked": "2026-12",
+    "topics": [
+     "cocktails (185)",
+     "octopus (31)",
+     "outdoor area (13)",
+     "Volume (74)",
+     "Pandan Duck (15)",
+     "live music (4)",
+     "vegan options (29)",
+     "viet tacos (7)",
+     "food presentation (50)",
+     "Vietnamese coffee (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=BLESS%20Restaurant%20Hausvogteipl.%2010%2C%2010117%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20BLESS%20Restaurant"
+   }
+  },
+  {
+   "id": "five-rivers-restaurant",
+   "name": "Five Rivers Restaurant",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Albrechtstraße 11, 10117 Berlin",
+   "lat": 52.5215019,
+   "lng": 13.3847577,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": false
+    },
+    {
+     "name": "芒果拉西",
+     "nameEn": "Mango lassi",
+     "must": false
+    },
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：鸭肉、寿司、三文鱼",
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": "Google reviewers often mention: Duck, Sushi, Salmon",
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 2430,
+    "checked": "2026-12",
+    "topics": [
+     "udon noodles (32)",
+     "duck (82)",
+     "outdoor seating (8)",
+     "sushi (255)",
+     "salmon (48)",
+     "cocktails (65)",
+     "mango lassi (7)",
+     "fresh ingredients (65)",
+     "Pho (12)",
+     "Volume (26)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Five%20Rivers%20Restaurant%20Albrechtstra%C3%9Fe%2011%2C%2010117%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Five%20Rivers%20Restaurant"
+   }
+  },
+  {
+   "id": "cowei-restaurant-oranienburg",
+   "name": "Cowei Restaurant – Oranienburger Straße",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Oranienburger Str. 52, 10117 Berlin",
+   "lat": 52.5259259,
+   "lng": 13.38825,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：寿司、拉面",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": "Google reviewers often mention: Sushi, Ramen",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1977,
+    "checked": "2026-12",
+    "topics": [
+     "cocktails (74)",
+     "sushi (116)",
+     "river view (13)",
+     "vegan duck (5)",
+     "view of museum island (3)",
+     "vietnamese food (14)",
+     "vegetarian options (22)",
+     "outdoor area (17)",
+     "view of the Spree (7)",
+     "ramen (15)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cowei%20Restaurant%20%E2%80%93%20Oranienburger%20Stra%C3%9Fe%20Oranienburger%20Str.%2052%2C%2010117%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Cowei%20Restaurant%20%E2%80%93%20Oranienburger%20Stra%C3%9Fe"
+   }
+  },
+  {
+   "id": "namsan-berlin",
+   "name": "Namsan Berlin",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "韩餐",
+   "address": "Chamissopl. 1, 10965 Berlin",
+   "lat": 52.4884209,
+   "lng": 13.3905845,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "石锅拌饭",
+     "nameEn": "Bibimbap",
+     "must": true
+    },
+    {
+     "name": "烤牛肉 Bulgogi",
+     "nameEn": "Bulgogi",
+     "must": true
+    },
+    {
+     "name": "杂菜",
+     "nameEn": "Japchae",
+     "must": false
+    },
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：石锅拌饭、烤牛肉 Bulgogi、杂菜",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean",
+    "note": "Google reviewers often mention: Bibimbap, Bulgogi, Japchae",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 672,
+    "checked": "2026-12",
+    "topics": [
+     "bibimbap (94)",
+     "bulgogi (28)",
+     "bar seating (3)",
+     "japchae (12)",
+     "Tofu kimchi (4)",
+     "wine (15)",
+     "Bulgogi Beef Dumpling (2)",
+     "dumplings (12)",
+     "seoul bulgogi menu (2)",
+     "cozy restaurant (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Namsan%20Berlin%20Chamissopl.%201%2C%2010965%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Namsan%20Berlin"
+   }
+  },
+  {
+   "id": "home-of-dumplings",
+   "name": "Home of Dumplings",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Kastanienallee 100, 10435 Berlin",
+   "lat": 52.5395261,
+   "lng": 13.4109843,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：饺子 / 丸子",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": "Google reviewers often mention: Dumplings",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1153,
+    "checked": "2026-12",
+    "topics": [
+     "dumplings (206)",
+     "vegan dumplings (21)",
+     "chicken dumplings (18)",
+     "vegan options (45)",
+     "enoki (17)",
+     "ponzu sauce (8)",
+     "lamb dumplings (6)",
+     "beef dumplings (6)",
+     "shrimp dumplings (5)",
+     "selection of dumplings (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Home%20of%20Dumplings%20Kastanienallee%20100%2C%2010435%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Home%20of%20Dumplings"
+   }
+  },
+  {
+   "id": "maison-saveur-korean-bbq",
+   "name": "Maison Saveur - Korean BBQ",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "韩式烤肉",
+   "address": "Sredzkistraße 67, 10405 Berlin-Bezirk Pankow",
+   "lat": 52.5374161,
+   "lng": 13.4227709,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "石锅拌饭",
+     "nameEn": "Bibimbap",
+     "must": true
+    },
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": true
+    },
+    {
+     "name": "韩式烤肉",
+     "nameEn": "Korean BBQ",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：石锅拌饭、饺子 / 丸子、韩式烤肉",
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean barbecue",
+    "note": "Google reviewers often mention: Bibimbap, Dumplings, Korean BBQ",
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1129,
+    "checked": "2026-12",
+    "topics": [
+     "udon noodles (9)",
+     "bibimbap (36)",
+     "outdoor area (7)",
+     "dumplings (12)",
+     "Seoul Spicy Chicken (2)",
+     "Seoul dumpling bites (2)",
+     "marinades (5)",
+     "Korean BBQ (2)",
+     "cash only (3)",
+     "vegan options (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Maison%20Saveur%20-%20Korean%20BBQ%20Sredzkistra%C3%9Fe%2067%2C%2010405%20Berlin-Bezirk%20Pankow"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Maison%20Saveur%20-%20Korean%20BBQ"
+   }
+  },
+  {
+   "id": "earth-tokyo-japanese-ramen-r",
+   "name": "EArth Tokyo Japanese Ramen Restaurant Berlin",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "拉面",
+   "address": "Augsburger Str. 29, 10789 Berlin",
+   "lat": 52.5015049,
+   "lng": 13.3345654,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": true
+    },
+    {
+     "name": "酱油拉面",
+     "nameEn": "Shoyu ramen",
+     "must": true
+    },
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": false
+    },
+    {
+     "name": "担担面",
+     "nameEn": "Tantanmen",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：章鱼烧、酱油拉面、唐扬炸鸡",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ramen",
+    "note": "Google reviewers often mention: Takoyaki, Shoyu ramen, Karaage",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1065,
+    "checked": "2026-12",
+    "topics": [
+     "authentic japanese ramen (25)",
+     "takoyaki (16)",
+     "japanese music (4)",
+     "vegan ramen (11)",
+     "shoyu ramen (15)",
+     "devil ramen (6)",
+     "karaage (14)",
+     "vegetarian options (27)",
+     "tantanmen (6)",
+     "Tokyo miso (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=EArth%20Tokyo%20Japanese%20Ramen%20Restaurant%20Berlin%20Augsburger%20Str.%2029%2C%2010789%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20EArth%20Tokyo%20Japanese%20Ramen%20Restaurant%20Berlin"
+   }
+  },
+  {
+   "id": "bentokado",
+   "name": "Bentokado",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "Eberswalder Str. 5, 10437 Berlin-Bezirk Pankow",
+   "lat": 52.5407432,
+   "lng": 13.4061761,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "豚骨拉面",
+     "nameEn": "Tonkotsu ramen",
+     "must": true
+    },
+    {
+     "name": "五花肉",
+     "nameEn": "Pork belly",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：豚骨拉面、五花肉",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": "Google reviewers often mention: Tonkotsu ramen, Pork belly",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1019,
+    "checked": "2026-12",
+    "topics": [
+     "tonkotsu ramen (17)",
+     "poke bowls (10)",
+     "miso udon (3)",
+     "vegan ramen (3)",
+     "vegetarian options (20)",
+     "warm bento (2)",
+     "Berlin bowl (3)",
+     "Thai milk tea (2)",
+     "matcha cocktail (2)",
+     "pork belly (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bentokado%20Eberswalder%20Str.%205%2C%2010437%20Berlin-Bezirk%20Pankow"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Bentokado"
+   }
+  },
+  {
+   "id": "gangnam-korean-chicken-resta",
+   "name": "Gangnam - Korean Chicken Restaurant",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "韩餐",
+   "address": "Nazarethkirchstraße 45, 13347 Berlin",
+   "lat": 52.5488568,
+   "lng": 13.3607771,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "石锅拌饭",
+     "nameEn": "Bibimbap",
+     "must": true
+    },
+    {
+     "name": "炸鸡",
+     "nameEn": "Fried chicken",
+     "must": true
+    },
+    {
+     "name": "韩式刨冰",
+     "nameEn": "Bingsu",
+     "must": false
+    },
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：石锅拌饭、炸鸡、韩式刨冰",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean",
+    "note": "Google reviewers often mention: Bibimbap, Fried chicken, Bingsu",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 770,
+    "checked": "2026-12",
+    "topics": [
+     "Garlic chicken (41)",
+     "Kimchi pancake (32)",
+     "bibimbap (100)",
+     "Spicy Sweet Chicken (15)",
+     "fried chicken (58)",
+     "Potato pancake (6)",
+     "bingsu (9)",
+     "Melon bingsu (8)",
+     "Soy sauce chicken (16)",
+     "fries (38)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gangnam%20-%20Korean%20Chicken%20Restaurant%20Nazarethkirchstra%C3%9Fe%2045%2C%2013347%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Gangnam%20-%20Korean%20Chicken%20Restaurant"
+   }
+  },
+  {
+   "id": "buya-ramen-factory",
+   "name": "Buya Ramen Factory",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "拉面",
+   "address": "Reichenberger Str. 36 Backyard, 10999 Berlin",
+   "lat": 52.4971335,
+   "lng": 13.4233648,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ramen",
+    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 2764,
+    "checked": "2026-12",
+    "topics": [
+     "crispy duck ramen (137)",
+     "spicy pork ramen (52)",
+     "outdoor seating (33)",
+     "vegan options (236)",
+     "vegan tantan (44)",
+     "bar seating (10)",
+     "vegan tonkotsu (24)",
+     "yuzu shio ramen (14)",
+     "open kitchen (51)",
+     "ukon spicy pork ramen (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Buya%20Ramen%20Factory%20Reichenberger%20Str.%2036%20Backyard%2C%2010999%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Buya%20Ramen%20Factory"
+   }
+  },
+  {
+   "id": "yan-huo-bbq-hotpot",
+   "name": "Yan Huo BBQ& Hotpot",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Kaiserdamm 89, 14057 Berlin",
+   "lat": 52.5096503,
+   "lng": 13.2814169,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.7 分（383 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": "Google 4.7 (383 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 383,
+    "checked": "2026-12",
+    "topics": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Yan%20Huo%20BBQ%26%20Hotpot%20Kaiserdamm%2089%2C%2014057%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Yan%20Huo%20BBQ%26%20Hotpot"
+   }
+  },
+  {
+   "id": "oliveto-ristorante-pizzeria",
+   "name": "Oliveto · Ristorante & Pizzeria",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "Pannierstraße 9a, 12047 Berlin",
+   "lat": 52.4872282,
+   "lng": 13.4316353,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "卡邦尼意面",
+     "nameEn": "Carbonara",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：卡邦尼意面",
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": "Google reviewers often mention: Carbonara",
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 4087,
+    "checked": "2026-12",
+    "topics": [
+     "limoncello (89)",
+     "cash only (42)",
+     "outdoor seating (8)",
+     "Buffalo mozzarella pizza (5)",
+     "grappa (16)",
+     "Italian pizza (14)",
+     "porcini pizza (5)",
+     "pizza oliveto (5)",
+     "carbonara (83)",
+     "free shots (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Oliveto%20%C2%B7%20Ristorante%20%26%20Pizzeria%20Pannierstra%C3%9Fe%209a%2C%2012047%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Oliveto%20%C2%B7%20Ristorante%20%26%20Pizzeria"
+   }
+  },
+  {
+   "id": "al-faisal-grills-und-restaur",
+   "name": "Al Faisal Grills und Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "叙利亚菜",
+   "address": "Sonnenallee 13, 12047 Berlin-Bezirk Neukölln",
+   "lat": 52.4874099,
+   "lng": 13.4271533,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "黎巴嫩薄饼 Manakish",
+     "nameEn": "Manakish",
+     "must": true
+    },
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：黎巴嫩薄饼 Manakish、旋转烤肉 Döner",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Syrian",
+    "note": "Google reviewers often mention: Manakish, Doner kebab",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 13698,
+    "checked": "2026-12",
+    "topics": [
+     "Grills (157)",
+     "Al Faisal Restaurant (31)",
+     "Restaurant cleanliness (15)",
+     "luxurious (30)",
+     "Respectable restaurant (63)",
+     "chicken shawarma (31)",
+     "manakish (8)",
+     "authentic (32)",
+     "doner kebab (8)",
+     "Arabic food (76)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Al%20Faisal%20Grills%20und%20Restaurant%20Sonnenallee%2013%2C%2012047%20Berlin-Bezirk%20Neuk%C3%B6lln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Al%20Faisal%20Grills%20und%20Restaurant"
+   }
+  },
+  {
+   "id": "ristorante-bocca-felice-berl",
+   "name": "Ristorante Bocca Felice Berlin-Mitte",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "Seydelstraße 16, 10117 Berlin",
+   "lat": 52.5086731,
+   "lng": 13.4046246,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "松露意面",
+     "nameEn": "Truffle pasta",
+     "must": true
+    },
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": false
+    },
+    {
+     "name": "生牛肉片",
+     "nameEn": "Carpaccio",
+     "must": false
+    },
+    {
+     "name": "意式奶冻",
+     "nameEn": "Panna cotta",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：松露意面、布拉塔奶酪、生牛肉片",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": "Google reviewers often mention: Truffle pasta, Burrata, Carpaccio",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 2499,
+    "checked": "2026-12",
+    "topics": [
+     "truffle pasta (38)",
+     "pistachio tiramisu (20)",
+     "outdoor seating (8)",
+     "grappa (12)",
+     "Gnocchi with Truffle and Goat Cheese (8)",
+     "limoncello (6)",
+     "burrata (7)",
+     "carpaccio (9)",
+     "tagliatelle (4)",
+     "panna cotta (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ristorante%20Bocca%20Felice%20Berlin-Mitte%20Seydelstra%C3%9Fe%2016%2C%2010117%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Ristorante%20Bocca%20Felice%20Berlin-Mitte"
+   }
+  },
+  {
+   "id": "gujrat-spice",
+   "name": "Gujrat Spice",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "印度清真菜",
+   "address": "Rathenower Str. 6, 10559 Berlin",
+   "lat": 52.525,
+   "lng": 13.35716,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "黄油鸡",
+     "nameEn": "Butter chicken",
+     "must": true
+    },
+    {
+     "name": "蒜香烤饼",
+     "nameEn": "Garlic naan",
+     "must": true
+    },
+    {
+     "name": "咖喱鸡 Tikka Masala",
+     "nameEn": "Chicken tikka masala",
+     "must": false
+    },
+    {
+     "name": "菠菜奶酪",
+     "nameEn": "Palak paneer",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：黄油鸡、蒜香烤饼、咖喱鸡 Tikka Masala",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Indian Muslim",
+    "note": "Google reviewers often mention: Butter chicken, Garlic naan, Chicken tikka masala",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1769,
+    "checked": "2026-12",
+    "topics": [
+     "butter chicken (28)",
+     "outdoor seating (3)",
+     "garlic naan (19)",
+     "pakistani food (28)",
+     "chicken biryani (19)",
+     "chicken tikka masala (15)",
+     "palak paneer (12)",
+     "Bhatura (14)",
+     "vegetarian dishes (42)",
+     "Gulab Jamun (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gujrat%20Spice%20Rathenower%20Str.%206%2C%2010559%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Gujrat%20Spice"
+   }
+  },
+  {
+   "id": "caputo-original-pizza-from-n",
+   "name": "Caputo || Original pizza from Naples",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "Sanderstraße 5, 12047 Berlin",
+   "lat": 52.4921942,
+   "lng": 13.4243108,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.9 分（1,319 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": "Google 4.9 (1,319 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1319,
+    "checked": "2026-12",
+    "topics": [
+     "authentic pizza (25)",
+     "friendly owner (146)",
+     "Pizza Napoli (11)",
+     "pizza bufalina (7)",
+     "stone oven pizza (2)",
+     "high-quality ingredients (9)",
+     "Italian beer (3)",
+     "chili oil (2)",
+     "free appetizer (2)",
+     "authentic food (18)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Caputo%20%7C%7C%20Original%20pizza%20from%20Naples%20Sanderstra%C3%9Fe%205%2C%2012047%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Caputo%20%7C%7C%20Original%20pizza%20from%20Naples"
+   }
+  },
+  {
+   "id": "sadhu-prenzlauer-berg",
+   "name": "Sadhu Prenzlauer Berg",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "巴基斯坦菜",
+   "address": "Stargarder Str. 60, 10437 Berlin",
+   "lat": 52.5453541,
+   "lng": 13.4214104,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "黄油鸡",
+     "nameEn": "Butter chicken",
+     "must": true
+    },
+    {
+     "name": "芒果拉西",
+     "nameEn": "Mango lassi",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：黄油鸡、芒果拉西",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pakistani",
+    "note": "Google reviewers often mention: Butter chicken, Mango lassi",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1282,
+    "checked": "2026-12",
+    "topics": [
+     "vegan options (20)",
+     "chicken korma (9)",
+     "outdoor seating (12)",
+     "cocktails (43)",
+     "samosas (8)",
+     "happy hour (6)",
+     "butter chicken (15)",
+     "Dal makhani (4)",
+     "mango lassi (8)",
+     "Aloo Gobi (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sadhu%20Prenzlauer%20Berg%20Stargarder%20Str.%2060%2C%2010437%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Sadhu%20Prenzlauer%20Berg"
+   }
+  },
+  {
+   "id": "azzam-restaurant",
+   "name": "Azzam Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "中东菜",
+   "address": "Sonnenallee 54, 12045 Berlin",
+   "lat": 52.4849569,
+   "lng": 13.4328568,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "黎巴嫩薄饼 Manakish",
+     "nameEn": "Manakish",
+     "must": true
+    },
+    {
+     "name": "沙威玛",
+     "nameEn": "Shawarma",
+     "must": true
+    },
+    {
+     "name": "哈罗米芝士",
+     "nameEn": "Halloumi",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：黎巴嫩薄饼 Manakish、沙威玛、哈罗米芝士",
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Middle Eastern",
+    "note": "Google reviewers often mention: Manakish, Shawarma, Halloumi",
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 6927,
+    "checked": "2026-12",
+    "topics": [
+     "fatteh (100)",
+     "manakish (63)",
+     "outdoor area (4)",
+     "Musabaha (33)",
+     "Shawarma (37)",
+     "foul (32)",
+     "lebanese food (70)",
+     "halloumi (8)",
+     "cash only (6)",
+     "vegetarian platter (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Azzam%20Restaurant%20Sonnenallee%2054%2C%2012045%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Azzam%20Restaurant"
+   }
+  },
+  {
+   "id": "burger-inn",
+   "name": "Burger Inn",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "汉堡",
+   "address": "Alexanderpl. 8, 10178 Berlin",
+   "lat": 52.5230511,
+   "lng": 13.4119443,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "培根汉堡",
+     "nameEn": "Bacon burger",
+     "must": true
+    },
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "咖喱香肠",
+     "nameEn": "Currywurst",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：培根汉堡、旋转烤肉 Döner、咖喱香肠",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hamburger",
+    "note": "Google reviewers often mention: Bacon burger, Doner kebab, Currywurst",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 2773,
+    "checked": "2026-12",
+    "topics": [
+     "bacon burger (26)",
+     "halloumi burger (3)",
+     "outdoor area (7)",
+     "doner kebab (28)",
+     "chili cheese burger (14)",
+     "crispy chicken burger (12)",
+     "blue cheese burger (9)",
+     "currywurst (8)",
+     "super burger (9)",
+     "Beyond Burger (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Burger%20Inn%20Alexanderpl.%208%2C%2010178%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Burger%20Inn"
+   }
+  },
+  {
+   "id": "burgermeister-leopoldplatz",
+   "name": "Burgermeister Leopoldplatz",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "汉堡",
+   "address": "Müllerstraße 28, 13353 Berlin",
+   "lat": 52.5471848,
+   "lng": 13.358224,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "曲奇",
+     "nameEn": "Cookies",
+     "must": true
+    },
+    {
+     "name": "素汉堡",
+     "nameEn": "Veggie burger",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：曲奇、素汉堡",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hamburger",
+    "note": "Google reviewers often mention: Cookies, Veggie burger",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1671,
+    "checked": "2026-12",
+    "topics": [
+     "mango sticky rice shake (7)",
+     "milkshake (41)",
+     "friendly employees (20)",
+     "cookies (17)",
+     "veggie burger (6)",
+     "free ketchup and mayo (2)",
+     "cheese fries (8)",
+     "fresh burgers (3)",
+     "Chili cheeseburger (2)",
+     "crispy fries (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Burgermeister%20Leopoldplatz%20M%C3%BCllerstra%C3%9Fe%2028%2C%2013353%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Burgermeister%20Leopoldplatz"
+   }
+  },
+  {
+   "id": "la-esperanza-restaurant-tapa",
+   "name": "La Esperanza Restaurant Tapas Bar",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "西班牙菜",
+   "address": "Chausseestraße 131 B, 10115 Berlin",
+   "lat": 52.5273012,
+   "lng": 13.386455,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "玉米片",
+     "nameEn": "Nachos",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：玉米片",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Spanish",
+    "note": "Google reviewers often mention: Nachos",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1313,
+    "checked": "2026-12",
+    "topics": [
+     "cocktails (39)",
+     "Catalan cream (8)",
+     "outdoor area (6)",
+     "vegetarian tapas (6)",
+     "fajitas (12)",
+     "aioli (6)",
+     "tapas bar (7)",
+     "nachos (10)",
+     "seafood tapas (2)",
+     "chili con carne (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Esperanza%20Restaurant%20Tapas%20Bar%20Chausseestra%C3%9Fe%20131%20B%2C%2010115%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20La%20Esperanza%20Restaurant%20Tapas%20Bar"
+   }
+  },
+  {
+   "id": "faro",
+   "name": "Faro",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "西班牙菜",
+   "address": "Schlesische Str. 14, 10997 Berlin-Bezirk Friedrichshain-Kreuzberg",
+   "lat": 52.4993649,
+   "lng": 13.4448599,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "炸鱿鱼",
+     "nameEn": "Calamari",
+     "must": true
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": false
+    },
+    {
+     "name": "鱼汤",
+     "nameEn": "Fish soup",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：炸鱿鱼、章鱼、鱼汤",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Spanish",
+    "note": "Google reviewers often mention: Calamari, Octopus, Fish soup",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 818,
+    "checked": "2026-12",
+    "topics": [
+     "Estrella beer (4)",
+     "calamari (9)",
+     "vegetarian tapas platter (2)",
+     "Catalan cream (2)",
+     "bacon-wrapped dates (2)",
+     "fresh tapas (2)",
+     "authentic tapas (2)",
+     "octopus (2)",
+     "Fish soup (2)",
+     "Spanish omelette (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Faro%20Schlesische%20Str.%2014%2C%2010997%20Berlin-Bezirk%20Friedrichshain-Kreuzberg"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Faro"
+   }
+  },
+  {
+   "id": "kaffee-momente-berlin-caf-be",
+   "name": "Kaffee Momente Berlin - Café Berlin",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡店",
+   "address": "Bötzowstraße 21, 10407 Berlin-Bezirk Pankow",
+   "lat": 52.5309887,
+   "lng": 13.432951,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "贝果",
+     "nameEn": "Bagels",
+     "must": true
+    },
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：贝果、胡萝卜蛋糕",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": "Google reviewers often mention: Bagels, Carrot cake",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1311,
+    "checked": "2026-12",
+    "topics": [
+     "bagels (158)",
+     "carrot cake (22)",
+     "outdoor seating (13)",
+     "smoothies (46)",
+     "chocolate cake (15)",
+     "homemade iced tea (7)",
+     "salmon bagel (8)",
+     "guacamole bagel (8)",
+     "blueberry cheesecake (6)",
+     "cozy cafe (21)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kaffee%20Momente%20Berlin%20-%20Caf%C3%A9%20Berlin%20B%C3%B6tzowstra%C3%9Fe%2021%2C%2010407%20Berlin-Bezirk%20Pankow"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Kaffee%20Momente%20Berlin%20-%20Caf%C3%A9%20Berlin"
+   }
+  },
+  {
+   "id": "cafe-kannva-and-pizza-house-",
+   "name": "Cafe Kannva and Pizza House - Berlin",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Wexstraße 23, 10715 Berlin",
+   "lat": 52.4788874,
+   "lng": 13.3323908,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "芒果拉西",
+     "nameEn": "Mango lassi",
+     "must": true
+    },
+    {
+     "name": "土耳其炒蛋",
+     "nameEn": "Menemen",
+     "must": false
+    },
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：芒果拉西、土耳其炒蛋、华夫饼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": "Google reviewers often mention: Mango lassi, Menemen, Waffles",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1263,
+    "checked": "2026-12",
+    "topics": [
+     "Tandoori Pizza (55)",
+     "Malai boti pizza (15)",
+     "friendly owner (87)",
+     "qeema naan (14)",
+     "mango lassi (12)",
+     "halal food (29)",
+     "fresh ingredients (36)",
+     "Menemen (7)",
+     "waffles (10)",
+     "vegetarian pizza (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cafe%20Kannva%20and%20Pizza%20House%20-%20Berlin%20Wexstra%C3%9Fe%2023%2C%2010715%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Cafe%20Kannva%20and%20Pizza%20House%20-%20Berlin"
+   }
+  },
+  {
+   "id": "cafe-latrio-berlin-monbijoup",
+   "name": "Cafe Latrio-Berlin monbijouplatz 4",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Monbijoupl. 4, 10178 Berlin",
+   "lat": 52.5233415,
+   "lng": 13.3990792,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "土耳其炒蛋",
+     "nameEn": "Menemen",
+     "must": true
+    },
+    {
+     "name": "苹果卷",
+     "nameEn": "Apple strudel",
+     "must": false
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：蛋糕、土耳其炒蛋、苹果卷",
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": "Google reviewers often mention: Cake, Menemen, Apple strudel",
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 3491,
+    "checked": "2026-12",
+    "topics": [
+     "cash only (68)",
+     "cake (259)",
+     "outdoor seating (6)",
+     "chocolate cake (37)",
+     "homemade cakes (33)",
+     "Menemen (29)",
+     "apple strudel (21)",
+     "cheesecake (38)",
+     "Turkish tea (17)",
+     "vegan options (38)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cafe%20Latrio-Berlin%20monbijouplatz%204%20Monbijoupl.%204%2C%2010178%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Cafe%20Latrio-Berlin%20monbijouplatz%204"
+   }
+  },
+  {
+   "id": "caf-brunchella",
+   "name": "Café Brunchella",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "早餐",
+   "address": "Rigaer Str. 29, 10247 Berlin",
+   "lat": 52.5166722,
+   "lng": 13.4630912,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "番茄炖蛋 Shakshuka",
+     "nameEn": "Shakshuka",
+     "must": true
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": true
+    },
+    {
+     "name": "抹茶拿铁",
+     "nameEn": "Matcha latte",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：番茄炖蛋 Shakshuka、炸鹰嘴豆丸 Falafel、抹茶拿铁",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Breakfast",
+    "note": "Google reviewers often mention: Shakshuka, Falafel, Matcha latte",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 676,
+    "checked": "2026-12",
+    "topics": [
+     "Syrian specialties (30)",
+     "shakshuka (26)",
+     "fatteh (22)",
+     "baba ganoush (11)",
+     "ful medames (12)",
+     "falafel (12)",
+     "vegan options (16)",
+     "aleppo latte (6)",
+     "matcha latte (4)",
+     "vegan pancakes (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Brunchella%20Rigaer%20Str.%2029%2C%2010247%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Caf%C3%A9%20Brunchella"
+   }
+  },
+  {
+   "id": "flying-roasters",
+   "name": "Flying Roasters",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Hochstraße 34, 13357 Berlin",
+   "lat": 52.543872,
+   "lng": 13.37705,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：可颂、卡布奇诺",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": "Google reviewers often mention: Croissants, Cappuccino",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 663,
+    "checked": "2026-12",
+    "topics": [
+     "croissants (20)",
+     "fire finch (9)",
+     "outdoor seating (4)",
+     "roastery (29)",
+     "beans (80)",
+     "roasts (19)",
+     "cappuccino (17)",
+     "darker roasts (4)",
+     "friendly staff (87)",
+     "fair trade coffee (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Flying%20Roasters%20Hochstra%C3%9Fe%2034%2C%2013357%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Flying%20Roasters"
+   }
+  },
+  {
+   "id": "classic-specialty-coffee",
+   "name": "Classic - Specialty Coffee",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡店",
+   "address": "Falckensteinstraße 4, 10997 Berlin",
+   "lat": 52.4998878,
+   "lng": 13.4435316,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "开心果可颂",
+     "nameEn": "Pistachio croissant",
+     "must": true
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "must": false
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": false
+    },
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：可颂、开心果可颂、意式浓缩",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": "Google reviewers often mention: Croissants, Pistachio croissant, Espresso",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 619,
+    "checked": "2026-12",
+    "topics": [
+     "croissants (56)",
+     "pistachio croissant (17)",
+     "outdoor seating (16)",
+     "espresso (37)",
+     "matcha (25)",
+     "flat white (9)",
+     "specialty coffee (12)",
+     "vegan options (11)",
+     "handbrew (6)",
+     "tiramisu (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Classic%20-%20Specialty%20Coffee%20Falckensteinstra%C3%9Fe%204%2C%2010997%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Classic%20-%20Specialty%20Coffee"
+   }
+  },
+  {
+   "id": "konditorei-al-iman-3",
+   "name": "Konditorei Al-Iman 3",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "蛋糕店",
+   "address": "Karl-Marx-Straße 182, 12043 Berlin",
+   "lat": 52.4741031,
+   "lng": 13.4401855,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：果仁蜜饼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cake shop",
+    "note": "Google reviewers often mention: Baklava",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 917,
+    "checked": "2026-12",
+    "topics": [
+     "baklava (11)",
+     "fresh cake (5)",
+     "custom cakes (3)",
+     "arabic sweets (2)",
+     "Store cleanliness (2)",
+     "Birthday Cake (10)",
+     "fresh ingredients (4)",
+     "cake slices (2)",
+     "Advice (7)",
+     "polite staff (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Konditorei%20Al-Iman%203%20Karl-Marx-Stra%C3%9Fe%20182%2C%2012043%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Konditorei%20Al-Iman%203"
+   }
+  },
+  {
+   "id": "jones-ice-cream",
+   "name": "Jones ice cream",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "冰淇淋店",
+   "address": "Goltzstraße 3, 10781 Berlin-Bezirk Tempelhof-Schöneberg",
+   "lat": 52.4904841,
+   "lng": 13.3534528,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": true
+    },
+    {
+     "name": "曲奇",
+     "nameEn": "Cookies",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：胡萝卜蛋糕、曲奇",
+   "warn": "高峰要等位",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ice cream shop",
+    "note": "Google reviewers often mention: Carrot cake, Cookies",
+    "warn": "Expect a wait at peak times",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 2835,
+    "checked": "2026-12",
+    "topics": [
+     "homemade waffles (171)",
+     "carrot cake (57)",
+     "homemade cones (51)",
+     "Matcha Ice Cream (21)",
+     "waffle cone (38)",
+     "black sesame ice cream (15)",
+     "unusual flavors (61)",
+     "salted caramel (12)",
+     "cookies (70)",
+     "wait time (68)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Jones%20ice%20cream%20Goltzstra%C3%9Fe%203%2C%2010781%20Berlin-Bezirk%20Tempelhof-Sch%C3%B6neberg"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Jones%20ice%20cream"
+   }
+  },
+  {
+   "id": "siebert-bakery",
+   "name": "Siebert Bakery",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "面包房",
+   "address": "Schönfließer Str. 12, 10439 Berlin-Bezirk Pankow",
+   "lat": 52.55293,
+   "lng": 13.40817,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "小面包",
+     "nameEn": "Bread rolls",
+     "must": true
+    },
+    {
+     "name": "松饼",
+     "nameEn": "Pancakes",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：小面包、松饼",
+   "warn": "常要排队",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bakery",
+    "note": "Google reviewers often mention: Bread rolls, Pancakes",
+    "warn": "Often a queue",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1928,
+    "checked": "2026-12",
+    "topics": [
+     "Berliner (52)",
+     "poppy seed braid (15)",
+     "Berlin's oldest bakery (31)",
+     "Splitterbrötchen (21)",
+     "bread rolls (137)",
+     "pancakes (99)",
+     "artisan baking (16)",
+     "friendly staff (145)",
+     "Queue (73)",
+     "streusel rolls (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Siebert%20Bakery%20Sch%C3%B6nflie%C3%9Fer%20Str.%2012%2C%2010439%20Berlin-Bezirk%20Pankow"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Siebert%20Bakery"
+   }
+  },
+  {
+   "id": "konditorei-umkalthum",
+   "name": "Konditorei Umkalthum",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "甜点店",
+   "address": "Sonnenallee 50, 12045 Berlin-Bezirk Neukölln",
+   "lat": 52.4850744,
+   "lng": 13.432255,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cakes",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：果仁蜜饼、蛋糕",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pastry shop",
+    "note": "Google reviewers often mention: Baklava, Cakes",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 604,
+    "checked": "2026-12",
+    "topics": [
+     "baklava (17)",
+     "cake appearance (12)",
+     "cakes (134)",
+     "Birthday Cake (32)",
+     "taste of the cake (12)",
+     "fondant cakes (2)",
+     "wedding cake (4)",
+     "photo cake (2)",
+     "fresh ingredients (9)",
+     "short-notice orders (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Konditorei%20Umkalthum%20Sonnenallee%2050%2C%2012045%20Berlin-Bezirk%20Neuk%C3%B6lln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Konditorei%20Umkalthum"
+   }
+  },
+  {
+   "id": "salut-classic-bar",
+   "name": "Salut! Classic bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Goltzstraße 7, 10781 Berlin-Bezirk Tempelhof-Schöneberg",
+   "lat": 52.4910993,
+   "lng": 13.3534905,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：鸡尾酒",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": "Google reviewers often mention: Cocktails",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1320,
+    "checked": "2026-12",
+    "topics": [
+     "cocktails (315)",
+     "cocktail bar (37)",
+     "creative cocktails (21)",
+     "comfortable couches (12)",
+     "cocktail class (13)",
+     "smoking (33)",
+     "friendly bartenders (8)",
+     "smoking allowed (11)",
+     "Italian Affair cocktail (3)",
+     "Coziness (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Salut%21%20Classic%20bar%20Goltzstra%C3%9Fe%207%2C%2010781%20Berlin-Bezirk%20Tempelhof-Sch%C3%B6neberg"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Salut%21%20Classic%20bar"
+   }
+  },
+  {
+   "id": "100-gramm-bar",
+   "name": "100 GRAMM Bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Weinbergsweg 25, 10119 Berlin",
+   "lat": 52.5306534,
+   "lng": 13.401757,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "浓缩咖啡马天尼",
+     "nameEn": "Espresso martini",
+     "must": true
+    },
+    {
+     "name": "俄式饺子",
+     "nameEn": "Pelmeni",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：鸡尾酒、浓缩咖啡马天尼、俄式饺子",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": "Google reviewers often mention: Cocktails, Espresso martini, Pelmeni",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 4479,
+    "checked": "2026-12",
+    "topics": [
+     "cocktails (710)",
+     "espresso martini (46)",
+     "martini happy hour (5)",
+     "pornstar martini (23)",
+     "Russian cuisine (66)",
+     "outdoor seating (14)",
+     "cocktail bar (49)",
+     "pelmeni (29)",
+     "blinis (19)",
+     "Gin Basil Smash (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=100%20GRAMM%20Bar%20Weinbergsweg%2025%2C%2010119%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20100%20GRAMM%20Bar"
+   }
+  },
+  {
+   "id": "muted-horn",
+   "name": "MUTED HORN",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒馆",
+   "address": "Flughafenstraße 49, 12053 Berlin-Bezirk Neukölln",
+   "lat": 52.4806732,
+   "lng": 13.4262815,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "IPA 精酿",
+     "nameEn": "IPA",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：IPA 精酿",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pub",
+    "note": "Google reviewers often mention: IPA",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1308,
+    "checked": "2026-12",
+    "topics": [
+     "bottle selection (71)",
+     "outdoor seating (3)",
+     "board games (47)",
+     "lambic (17)",
+     "IPA (18)",
+     "sours (26)",
+     "stouts (8)",
+     "cider selection (8)",
+     "bring your own food (8)",
+     "tap beers (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=MUTED%20HORN%20Flughafenstra%C3%9Fe%2049%2C%2012053%20Berlin-Bezirk%20Neuk%C3%B6lln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20MUTED%20HORN"
+   }
+  },
+  {
+   "id": "green-door-bar",
+   "name": "Green Door Bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "Winterfeldtstraße 50, 10781 Berlin-Bezirk Tempelhof-Schöneberg",
+   "lat": 52.4970352,
+   "lng": 13.3529749,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.8 分（950 条评价）",
+   "warn": "高峰要等位",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": "Google 4.8 (950 reviews)",
+    "warn": "Expect a wait at peak times",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 950,
+    "checked": "2026-12",
+    "topics": [
+     "speakeasy (15)",
+     "special cocktails (9)",
+     "banana bread espresso martini (2)",
+     "cocktail list (7)",
+     "cozy bar (6)",
+     "complex cocktails (2)",
+     "small bar (4)",
+     "green door (2)",
+     "english-speaking staff (2)",
+     "wait time (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Green%20Door%20Bar%20Winterfeldtstra%C3%9Fe%2050%2C%2010781%20Berlin-Bezirk%20Tempelhof-Sch%C3%B6neberg"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Green%20Door%20Bar"
+   }
+  },
+  {
+   "id": "glasweise",
+   "name": "GLASWEISE",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "葡萄酒吧",
+   "address": "Taubenstraße 20, 10117 Berlin",
+   "lat": 52.5131469,
+   "lng": 13.394399,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.9 分（428 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Wine bar",
+    "note": "Google 4.9 (428 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 428,
+    "checked": "2026-12",
+    "topics": [
+     "popcorn (19)",
+     "cheese board (8)",
+     "outdoor seating (10)",
+     "free popcorn (3)",
+     "wine advice (5)",
+     "zucchini flowers (2)",
+     "tequila shots (2)",
+     "prosciutto (3)",
+     "orange wine (2)",
+     "cozy wine bar (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=GLASWEISE%20Taubenstra%C3%9Fe%2020%2C%2010117%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20GLASWEISE"
+   }
+  },
+  {
+   "id": "bar-steinkeller-steinritze20",
+   "name": "Bar Steinkeller (Steinritze20)",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Steinstraße 20, 10119 Berlin",
+   "lat": 52.5273966,
+   "lng": 13.4040725,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：鸡尾酒",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": "Google reviewers often mention: Cocktails",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 428,
+    "checked": "2026-12",
+    "topics": [
+     "cocktails (163)",
+     "cosmopolitan (4)",
+     "watermelon man cocktail (4)",
+     "Mai Tai (4)",
+     "rum sour (3)",
+     "classy cocktails (3)",
+     "cozy bar (5)",
+     "friendly owner (10)",
+     "frozen margaritas (2)",
+     "creative cocktails (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bar%20Steinkeller%20%28Steinritze20%29%20Steinstra%C3%9Fe%2020%2C%2010119%20Berlin"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Bar%20Steinkeller%20%28Steinritze20%29"
+   }
+  },
+  {
+   "id": "facciola",
+   "name": "Facciola",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "葡萄酒吧",
+   "address": "Forster Str. 5, 10999 Berlin-Bezirk Friedrichshain-Kreuzberg",
+   "lat": 52.4958018,
+   "lng": 13.4335842,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": false
+    },
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：佛卡夏、布拉塔奶酪",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Wine bar",
+    "note": "Google reviewers often mention: Focaccia, Burrata",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 728,
+    "checked": "2026-12",
+    "topics": [
+     "Charcuterie board (14)",
+     "italian food (72)",
+     "Antipasti L (21)",
+     "Aperitivo (7)",
+     "focaccia (4)",
+     "limoncello (2)",
+     "cold cuts (11)",
+     "Select Spritz (2)",
+     "vegetarian lasagna (3)",
+     "burrata (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Facciola%20Forster%20Str.%205%2C%2010999%20Berlin-Bezirk%20Friedrichshain-Kreuzberg"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Facciola"
+   }
+  },
+  {
+   "id": "brauhaus-neulich",
+   "name": "Brauhaus Neulich",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Selchower Str. 20, 12049 Berlin-Bezirk Neukölln",
+   "lat": 52.4784257,
+   "lng": 13.4199255,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": true
+    },
+    {
+     "name": "自酿啤酒",
+     "nameEn": "House-brewed beer",
+     "must": false
+    },
+    {
+     "name": "精酿啤酒",
+     "nameEn": "Craft beer",
+     "must": false
+    },
+    {
+     "name": "刈包",
+     "nameEn": "Bao buns",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：饺子 / 丸子、自酿啤酒、精酿啤酒",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": "Google reviewers often mention: Dumplings, House-brewed beer, Craft beer",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 892,
+    "checked": "2026-12",
+    "topics": [
+     "cozy bar (19)",
+     "dumplings (38)",
+     "outdoor area (3)",
+     "house-brewed beer (7)",
+     "Mario Kart (11)",
+     "food from Han West (6)",
+     "craft beer (10)",
+     "bao buns (3)",
+     "brewhouse (33)",
+     "Pilsner (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Brauhaus%20Neulich%20Selchower%20Str.%2020%2C%2012049%20Berlin-Bezirk%20Neuk%C3%B6lln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9F%8F%E6%9E%97%20Brauhaus%20Neulich"
+   }
+  }
+ ]
+}
