@@ -8,7 +8,10 @@ const CATS = {
   japanese: { label: '日料 · 亚洲', color: '#c8553d', icon: '🍜' },
   chinese: { label: '中餐', color: '#a4243b', icon: '🥟' },
   cafe: { label: '咖啡 · 甜点', color: '#3f7d5c', icon: '☕' },
+  fine: { label: '精致料理 · 米其林', color: '#7a5c1e', icon: '🍽️' },
 };
+// Only shops rated at least this on Google appear on the map (city JSON may override).
+const DEFAULT_MIN_RATING = 4.0;
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const isMobile = () => matchMedia('(max-width: 720px)').matches;
@@ -41,7 +44,7 @@ function visible(shop) {
   if (!state.cats.has(shop.category)) return false;
   if (state.high && !(shop.google?.rating >= 4.6)) return false;
   if (state.q) {
-    const hay = [shop.name, shop.nameZh, shop.cuisine, shop.address, shop.note, ...shop.dishes.map((d) => d.name)].join(' ').toLowerCase();
+    const hay = [shop.name, shop.nameZh, shop.cuisine, shop.michelin, CATS[shop.category].label, shop.address, shop.note, ...shop.dishes.map((d) => d.name)].join(' ').toLowerCase();
     if (!hay.includes(state.q)) return false;
   }
   return true;
@@ -70,6 +73,7 @@ function render() {
       const must = musts.length ? `★ ${musts.join(' · ')}` : `推荐：${s.dishes.map((d) => d.name).join(' · ')}`;
       return `<li class="item${state.active === s.id ? ' active' : ''}" data-id="${s.id}" style="--c:${c.color}">
         <div class="item-top"><b>${esc(s.nameZh ? `${s.nameZh} ${s.name}` : s.name)}</b>${s.google ? stars(s.google.rating) : ''}</div>
+        ${s.michelin ? `<div class="michelin">✿ ${esc(s.michelin)}</div>` : ''}
         <div class="item-meta">${c.icon} ${esc(s.cuisine)} · ${esc(s.price)} · ${esc(s.address)}</div>
         <div class="item-must">${esc(must)}</div>
       </li>`;
@@ -92,6 +96,7 @@ function openCard(id, { fly = true } = {}) {
     <button class="close" aria-label="关闭">×</button>
     <div class="card-cat">${c.icon} ${c.label} · ${esc(s.cuisine)}</div>
     <h2>${esc(s.nameZh ? `${s.nameZh} · ${s.name}` : s.name)}</h2>
+    ${s.michelin ? `<div class="michelin">✿ ${esc(s.michelin)}</div>` : ''}
     <div class="card-meta">${esc(s.price)} · ${esc(s.address)}</div>
     <h3>必点 / 推荐</h3>
     <ul class="dishes">${s.dishes.map((d) => `<li class="${d.must ? 'must' : ''}">${esc(d.name)}</li>`).join('')}</ul>
@@ -138,7 +143,9 @@ function setPanel(open) {
 
 async function loadCity(id) {
   const mod = await cityFiles[`./data/cities/${id}.json`]();
-  const city = mod.default;
+  const raw = mod.default;
+  const min = raw.minRating ?? DEFAULT_MIN_RATING;
+  const city = { ...raw, shops: raw.shops.filter((s) => (s.google?.rating ?? 0) >= min) };
   state.city = city;
   state.active = null;
   for (const m of markers.values()) m.remove();
@@ -150,7 +157,7 @@ async function loadCity(id) {
   }
   const b = L.latLngBounds(city.shops.map((s) => [s.lat, s.lng]));
   map.fitBounds(b, isMobile() ? { padding: [30, 30], paddingTopLeft: [20, 110] } : { paddingTopLeft: [400, 100], paddingBottomRight: [40, 40] });
-  $('#credits').innerHTML = `${esc(city.name)} · 共 ${city.shops.length} 家 · 更新于 ${esc(city.updated)}<br>评分为查询时快照，菜品来自网络口碑汇总，出发前请在地图上确认营业时间。`;
+  $('#credits').innerHTML = `${esc(city.name)} · 共 ${city.shops.length} 家（谷歌 ${min.toFixed(1)} 分以上）· 更新于 ${esc(city.updated)}<br>评分为查询时快照，菜品来自网络口碑汇总，出发前请在地图上确认营业时间。`;
   $('#card').hidden = true;
   history.replaceState(null, '', `#${id}`);
   render();
