@@ -5,12 +5,15 @@ import cities from './data/cities/index.json';
 
 const cityFiles = import.meta.glob('./data/cities/*.json');
 const CATS = {
-  japanese: { label: '日料 · 亚洲', color: '#c8553d', icon: '🍜' },
+  japanese: { label: '日韩 · 亚洲', color: '#c8553d', icon: '🍜' },
   chinese: { label: '中餐', color: '#a4243b', icon: '🥟' },
+  german: { label: '德国菜 · 啤酒屋', color: '#9a6a1f', icon: '🍺' },
+  world: { label: '西餐 · 各国', color: '#2f6690', icon: '🍝' },
+  fine: { label: '米其林星级', color: '#7a5c1e', icon: '🍽️' },
   cafe: { label: '咖啡 · 甜点', color: '#3f7d5c', icon: '☕' },
-  fine: { label: '精致料理 · 米其林', color: '#7a5c1e', icon: '🍽️' },
+  bar: { label: '酒吧 · 饮品', color: '#6b3fa0', icon: '🍸' },
 };
-// Only shops rated at least this on Google appear on the map (city JSON may override).
+// Only shops rated strictly above this on Google appear on the map (city JSON may override).
 const DEFAULT_MIN_RATING = 4.0;
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -105,6 +108,7 @@ function openCard(id, { fly = true } = {}) {
     ${s.tip ? `<p class="tip">💡 ${esc(s.tip)}</p>` : ''}
     <div class="reviews">
       ${s.google ? `<div class="rv"><span class="src g">Google</span>${stars(s.google.rating)} <small>${s.google.count.toLocaleString()} 条评价 · ${esc(s.google.checked)} 查询</small></div>` : ''}
+      ${s.google?.topics?.length ? `<div class="mentions g">${s.google.topics.slice(0, 6).map((m) => `<span>${esc(m)}</span>`).join('')}</div>` : ''}
       <div class="rv"><span class="src x">小红书</span>${x.summary ? `<span>${esc(x.summary)}</span>` : '<small>点下方按钮看最新笔记</small>'}</div>
       ${x.mentions?.length ? `<div class="mentions">${x.mentions.map((m) => `<span>${esc(m)}</span>`).join('')}</div>` : ''}
     </div>
@@ -145,19 +149,19 @@ async function loadCity(id) {
   const mod = await cityFiles[`./data/cities/${id}.json`]();
   const raw = mod.default;
   const min = raw.minRating ?? DEFAULT_MIN_RATING;
-  const city = { ...raw, shops: raw.shops.filter((s) => (s.google?.rating ?? 0) >= min) };
+  const city = { ...raw, shops: raw.shops.filter((s) => (s.google?.rating ?? 0) > min) };
   state.city = city;
   state.active = null;
   for (const m of markers.values()) m.remove();
   markers.clear();
   for (const s of city.shops) {
     const m = L.marker([s.lat, s.lng], { icon: pinIcon(s, false), title: s.name, riseOnHover: true });
-    m.on('click', () => openCard(s.id, { fly: false }));
+    m.on('click', () => openCard(s.id, { fly: isMobile() }));
     markers.set(s.id, m);
   }
   const b = L.latLngBounds(city.shops.map((s) => [s.lat, s.lng]));
   map.fitBounds(b, isMobile() ? { padding: [30, 30], paddingTopLeft: [20, 110] } : { paddingTopLeft: [400, 100], paddingBottomRight: [40, 40] });
-  $('#credits').innerHTML = `${esc(city.name)} · 共 ${city.shops.length} 家（谷歌 ${min.toFixed(1)} 分以上）· 更新于 ${esc(city.updated)}<br>评分为查询时快照，菜品来自网络口碑汇总，出发前请在地图上确认营业时间。`;
+  $('#credits').innerHTML = `${esc(city.name)} · 共 ${city.shops.length} 家（只收谷歌评分高于 ${min.toFixed(1)} 的店）· 更新于 ${esc(city.updated)}<br>评分为查询时快照，菜品来自网络口碑汇总，出发前请在地图上确认营业时间。`;
   $('#card').hidden = true;
   history.replaceState(null, '', `#${id}`);
   render();
