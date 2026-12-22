@@ -14,7 +14,7 @@ const page = task.page("p1");
 for (const [id, q] of Object.entries(Q)) {
   if (out[id]?.rating) continue;
   try {
-    await page.goto(q.startsWith("http") ? q + (q.includes("?") ? "&" : "?") + "hl=en" : "https://www.google.com/maps/search/" + encodeURIComponent(q) + "?hl=en");
+    await page.goto(q.startsWith("http") ? q + (q.includes("?") ? "&" : "?") + "hl=en" : "https://www.google.com/maps/search/" + encodeURIComponent(q) + "?hl=en", { timeout: 30000 }).catch(() => {});
     await page.waitForFunction(() => document.querySelector('[role=feed] a.hfpxzc') || document.querySelector('h1.DUwDvf'), undefined, { timeout: 15000 }).catch(() => {});
     const isList = await page.evaluate(() => !!document.querySelector('[role=feed] a.hfpxzc') && !document.querySelector('h1.DUwDvf'));
     if (isList) {

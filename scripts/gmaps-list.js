@@ -19,7 +19,7 @@ const task = entry ? (entry.ownership === "user" ? await claimTaskSpace(NAME) : 
 const page = task.page("p1");
 for (const [cat, qs] of Object.entries(CATS)) for (const q of qs) {
   const key = `${cat}|${q}`; if (out[key]) continue;
-  await page.goto("https://www.google.com/maps/search/" + encodeURIComponent(`${q} ${CNAME}`) + "?hl=en");
+  await page.goto("https://www.google.com/maps/search/" + encodeURIComponent(`${q} ${CNAME}`) + "?hl=en", { timeout: 30000 }).catch(() => {});
   await page.waitForFunction(() => document.querySelector('[role=feed] a.hfpxzc'), undefined, { timeout: 15000 }).catch(() => {});
   for (let i = 0; i < 4; i++) {
     await page.evaluate(() => { const f = document.querySelector('[role=feed]'); if (f) f.scrollTop = f.scrollHeight; });

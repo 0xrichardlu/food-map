@@ -47,6 +47,10 @@ for cat, items in out.items():
 for m in mich:
     sid = 'm-' + re.sub(r'[^a-z0-9]+', '-', m['name'].lower().encode('ascii', 'ignore').decode()).strip('-')[:26]
     Q[sid] = f"{m['name']} Restaurant {CNAME}"
+import os
+EX = f'{ROOT}/queries/{city}-extra.json'  # user-requested shops: always scanned and kept
+if os.path.exists(EX):
+    for sid, e in json.load(open(EX)).items(): Q[sid] = e['query']
 json.dump(Q, open(f'{ROOT}/queries/{city}.json', 'w'), ensure_ascii=False, indent=1)
 json.dump({'pick': out, 'michelin': mich}, open(f'{ROOT}/out/{city}-pick.json', 'w'), ensure_ascii=False, indent=1)
 for cat, items in out.items():

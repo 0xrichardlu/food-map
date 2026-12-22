@@ -590,6 +590,79 @@
    }
   },
   {
+   "id": "gaffel-am-dom",
+   "name": "Gaffel am Dom",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "啤酒馆",
+   "address": "Bahnhofsvorpl. 1, 50667 Köln",
+   "lat": 50.9419076,
+   "lng": 6.956894,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "Kölsch 啤酒",
+     "nameEn": "Kölsch",
+     "must": true
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Schweinshaxe",
+     "must": true
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    },
+    {
+     "name": "苹果土豆泥配血肠 Himmel un Ääd",
+     "nameEn": "Himmel un Ääd",
+     "must": false
+    },
+    {
+     "name": "醋焖牛肉 Sauerbraten",
+     "nameEn": "Sauerbraten",
+     "must": false
+    }
+   ],
+   "note": "主火车站出口正对大教堂的经典 Kölsch 啤酒屋，谷歌 1 万多条评价；Kölsch、烤猪肘、炸肉排、Himmel un Ääd 都常被点名",
+   "warn": "游客多、比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Beer hall",
+    "note": "Classic Kölsch brewhouse facing the cathedral right outside the main station, 10,000+ Google reviews; Kölsch, pork knuckle, schnitzel and Himmel un Ääd are the usual orders",
+    "warn": "Touristy and loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.3,
+    "count": 10453,
+    "checked": "2026-12",
+    "topics": [
+     "Kölsch (711)",
+     "Schweinshaxe (123)",
+     "outdoor area (17)",
+     "schnitzel (165)",
+     "Himmel un Ääd (39)",
+     "live music (8)",
+     "Volume (124)",
+     "sauerbraten (28)",
+     "traditional Cologne brewery (33)",
+     "minced pork roll (29)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gaffel%20am%20Dom%20Bahnhofsvorpl.%201%2C%2050667%20K%C3%B6ln"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Gaffel%20am%20Dom"
+   }
+  },
+  {
    "id": "m-gasthaus-scherz",
    "name": "Gasthaus Scherz",
    "nameZh": "",
@@ -728,6 +801,79 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Gruber%27s"
+   }
+  },
+  {
+   "id": "zum-kornbrenner",
+   "name": "Zum Kornbrenner",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "啤酒厂",
+   "address": "Neusser Str. 171, 50733 Nippes",
+   "lat": 50.9596489,
+   "lng": 6.9542839,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "Kölsch 啤酒",
+     "nameEn": "Kölsch",
+     "must": true
+    },
+    {
+     "name": "纯素炸肉排",
+     "nameEn": "Vegan schnitzel",
+     "must": false
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": false
+    },
+    {
+     "name": "咖喱香肠",
+     "nameEn": "Currywurst",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：炸肉排、Kölsch 啤酒、纯素炸肉排",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Brewery",
+    "note": "Google reviewers often mention: Schnitzel, Kölsch, Vegan schnitzel",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1129,
+    "checked": "2026-12",
+    "topics": [
+     "schnitzel (62)",
+     "Kölsch (52)",
+     "Sünner Kölsch (9)",
+     "vegan schnitzel (5)",
+     "spit roast (6)",
+     "goose leg (7)",
+     "pork knuckle (15)",
+     "fresh ingredients (22)",
+     "cozy brewery (6)",
+     "currywurst (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Zum%20Kornbrenner%20Neusser%20Str.%20171%2C%2050733%20Nippes"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Zum%20Kornbrenner"
    }
   },
   {
@@ -990,69 +1136,6 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Bei%20Oma%20Kleinmann"
-   }
-  },
-  {
-   "id": "gaststtte-lommerzheim",
-   "name": "Gaststätte Lommerzheim",
-   "nameZh": "",
-   "category": "german",
-   "cuisine": "德式酒馆",
-   "address": "Siegesstraße 18, 50679 Köln",
-   "lat": 50.9386073,
-   "lng": 6.9736668,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "猪排",
-     "nameEn": "Pork chop",
-     "must": true
-    },
-    {
-     "name": "烤香肠",
-     "nameEn": "Bratwurst",
-     "must": true
-    },
-    {
-     "name": "土豆沙拉",
-     "nameEn": "Potato salad",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：猪排、烤香肠、土豆沙拉",
-   "warn": "只收现金",
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Gastropub",
-    "note": "Google reviewers often mention: Pork chop, Bratwurst, Potato salad",
-    "warn": "Cash only",
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 4695,
-    "checked": "2026-12",
-    "topics": [
-     "pork chop (637)",
-     "bratwurst (36)",
-     "vaulted cellar (27)",
-     "beer garden (19)",
-     "potato salad (58)",
-     "Lommi (19)",
-     "Cologne pub (21)",
-     "quaint pub (35)",
-     "cult pub (23)",
-     "cash only (18)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Gastst%C3%A4tte%20Lommerzheim%20Siegesstra%C3%9Fe%2018%2C%2050679%20K%C3%B6ln"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E9%9A%86%20Gastst%C3%A4tte%20Lommerzheim"
    }
   },
   {

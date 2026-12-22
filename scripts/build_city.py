@@ -15,6 +15,9 @@ scan = json.load(open(f'{ROOT}/scripts/out/{city}.json'))
 pick = json.load(open(f'{ROOT}/scripts/out/{city}-pick.json'))
 mich = {('m-' + re.sub(r'[^a-z0-9]+', '-', m['name'].lower().encode('ascii', 'ignore').decode()).strip('-')[:26]): m for m in pick['michelin']}
 picked = {x['sid']: x for items in pick['pick'].values() for x in items}
+import os
+EXP = f'{ROOT}/scripts/queries/{city}-extra.json'
+extra = json.load(open(EXP)) if os.path.exists(EXP) else {}
 
 def km(a, b): return 6371 * math.hypot(math.radians(a[0] - b[0]), math.radians(a[1] - b[1]) * math.cos(math.radians(a[0])))
 def norm(s): return re.sub(r'[^a-z0-9]', '', s.lower().replace('ö', 'o').replace('ü', 'u').replace('ä', 'a').replace('é', 'e').replace('è', 'e'))
@@ -56,12 +59,13 @@ for sid, r in scan.items():
     if is_m:  # Michelin lookups were by name: require the name to match
         a, b = norm(m['name']), norm(r['name'] or '')
         if not (a[:6] in b or b[:6] in a): continue
+    elif sid in extra: pass
     elif sid not in picked: continue
     elif km((r['lat'], r['lng']), (picked[sid]['lat'], picked[sid]['lng'])) > 0.5: continue  # search hit a different shop
     if r['rating'] <= 4.0 or r.get('closed'): continue
     if km((r['lat'], r['lng']), (lat0, lng0)) > R + (6 if is_m else 0): continue
     level = m['level'] if m else None
-    cat = category(r.get('kind'), level, r['name'] or '', picked[sid]['cat'] if sid in picked else 'world')
+    cat = category(r.get('kind'), level, r['name'] or '', picked[sid]['cat'] if sid in picked else extra.get(sid, {}).get('cat', 'world'))
     topics = [parse_topic(t) for t in r.get('topics', [])]
     food = [(TRANS[t.lower()], n, t) for t, n in topics if t.lower() in TRANS]
     for t, n in topics:
@@ -103,6 +107,8 @@ for sid, r in scan.items():
 
 # keep Michelin stars + Bib; at most 6 "recommended"; cap 40 overall
 def sc(s): return (s['google']['rating'] * s['google']['count'] + 4.3 * 250) / (s['google']['count'] + 250)
+must = [s for s in shops if s['id'] in extra]
+shops = [s for s in shops if s['id'] not in extra]
 star = [s for s in shops if s['michelin'] and '推荐' not in s['michelin']]
 rec = sorted([s for s in shops if s['michelin'] and '推荐' in s['michelin']], key=sc, reverse=True)[:4]
 rest = sorted([s for s in shops if not s['michelin']], key=sc, reverse=True)
@@ -115,7 +121,11 @@ chosen = []
 while len(chosen) < slots and any(bycat.values()):
     for c in order:
         if bycat.get(c) and len(chosen) < slots: chosen.append(bycat[c].pop(0))
-final = star + rec + chosen
+final = must + star + rec + chosen
+for x in must:  # hand-written notes for user-requested shops
+    e = extra[x['id']]
+    if e.get('note'): x['note'] = e['note']; x['en']['note'] = e.get('noteEn', x['en']['note'])
+    if e.get('warn'): x['warn'] = e['warn']; x['en']['warn'] = e.get('warnEn')
 final.sort(key=lambda s: ['fine', 'german', 'chinese', 'japanese', 'world', 'cafe', 'bar'].index(s['category']))
 data = {'id': city, 'name': CITY_NAMES[city][0], 'nameEn': CITY_NAMES[city][1], 'updated': '2026-12-22', 'minRating': 4.0,
         'sources': ['Google Maps', 'MICHELIN Guide 2026'], 'shops': final}

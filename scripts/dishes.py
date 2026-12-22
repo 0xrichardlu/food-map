@@ -122,3 +122,5 @@ TRANS.update({'cheese schnitzel': '芝士炸肉排', 'kohlrabi schnitzel': '大�
  'vegetarian options': None, 'vegan option': None, 'vegan options': None})
 
 KIND_EN.update({v: k.title() for k, v in KIND.items() if v not in KIND_EN and not any(ch in k for ch in 'äöüß')})
+TRANS.update({'schweinshaxe': '烤猪肘', 'himmel un ääd': '苹果土豆泥配血肠 Himmel un Ääd', 'minced pork roll': '生猪肉面包 Mett'})
+WARN.update({'volume': '比较吵'})
