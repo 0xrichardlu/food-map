@@ -146,3 +146,5 @@ KIND.update({'döner': 'Döner 烤肉', 'arab restaurant': '阿拉伯菜', 'auth
 KIND_EN.update({v: k.title() for k, v in KIND.items() if v not in KIND_EN and not any(ch in k for ch in 'äöüß')})
 KIND.update({'indian muslim restaurant': '印度清真菜', 'south indian restaurant': '南印度菜', 'yemeni restaurant': '也门菜', 'french steakhouse restaurant': '法式牛排馆',
  'uzbeki restaurant': '乌兹别克菜', 'açaí shop': '巴西莓碗 Açaí', 'chicken restaurant': '炸鸡 · 烤鸡', 'venezuelan restaurant': '委内瑞拉菜'})
+KIND.update({'fine dining': '精致料理', 'franconian restaurant': '法兰克地区菜', 'tapas': '西班牙 Tapas', 'baden restaurant': '巴登菜', 'hong kong style fast food restaurant': '港式快餐', 'distillery': '酿酒坊 · 酒吧', 'live music venue': '现场音乐酒吧', 'falafel': '中东 Falafel'})
+KIND_EN.update({v: k.title() for k, v in KIND.items() if v not in KIND_EN and not any(ch in k for ch in 'äöüß')})

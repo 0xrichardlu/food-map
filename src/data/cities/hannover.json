@@ -11,6 +11,74 @@
  ],
  "shops": [
   {
+   "id": "m-beckers",
+   "name": "BECKERS Restaurant und Weinbar",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "法国菜",
+   "address": "Bödekerstraße 43, 30161 Hannover",
+   "lat": 52.3847886,
+   "lng": 9.7522112,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": false
+    },
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": false
+    },
+    {
+     "name": "小牛脸",
+     "nameEn": "Veal cheeks",
+     "must": false
+    },
+    {
+     "name": "炸小牛排",
+     "nameEn": "Veal schnitzel",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐，谷歌评论常提到：鞑靼生牛肉、牛里脊、小牛脸",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "French",
+    "note": "MICHELIN Selected 2026. Google reviewers often mention: Tartare, Beef fillet, Veal cheeks",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 721,
+    "checked": "2026-12",
+    "topics": [
+     "tartare (6)",
+     "wine selection (54)",
+     "sommelier (8)",
+     "wine advice (13)",
+     "beef fillet (5)",
+     "attentive waiters (5)",
+     "quail breast (2)",
+     "veal cheeks (2)",
+     "veal schnitzel (3)",
+     "veal jus (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=BECKERS%20Restaurant%20und%20Weinbar%20B%C3%B6dekerstra%C3%9Fe%2043%2C%2030161%20Hannover"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20BECKERS%20Restaurant%20und%20Weinbar"
+   }
+  },
+  {
    "id": "lister-laube-by-brothers-kit",
    "name": "LISTER LAUBE",
    "nameZh": "",
@@ -1188,6 +1256,69 @@
    }
   },
   {
+   "id": "annam-ahlem",
+   "name": "Annam-Ahlem",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "Heisterbergallee 85, 30453 Hannover",
+   "lat": 52.3766982,
+   "lng": 9.662521,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    },
+    {
+     "name": "炒面",
+     "nameEn": "Fried noodles",
+     "must": false
+    },
+    {
+     "name": "柠檬水",
+     "nameEn": "Lemonade",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：鸭肉、炒面、柠檬水",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": "Google reviewers often mention: Duck, Fried noodles, Lemonade",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 343,
+    "checked": "2026-12",
+    "topics": [
+     "homemade lemonades (7)",
+     "pho bo (6)",
+     "duck (11)",
+     "avocado tempura (2)",
+     "ginger tea (2)",
+     "wide selection (10)",
+     "cozily furnished (2)",
+     "friendly reception (4)",
+     "fried noodles (6)",
+     "lemonade (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Annam-Ahlem%20Heisterbergallee%2085%2C%2030453%20Hannover"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20Annam-Ahlem"
+   }
+  },
+  {
    "id": "takumi-hannover",
    "name": "Takumi Hannover",
    "nameZh": "",
@@ -1566,6 +1697,180 @@
    }
   },
   {
+   "id": "m-rpel",
+   "name": "Rüpel",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "纯素餐厅",
+   "address": "Kötnerholzweg 30, 30451 Hannover",
+   "lat": 52.3745889,
+   "lng": 9.7049399,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐，谷歌评论常提到：六道菜套餐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Vegan",
+    "note": "MICHELIN Selected 2026. Google reviewers often mention: 6-course menu",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 354,
+    "checked": "2026-12",
+    "topics": [
+     "wine pairing (17)",
+     "6-course menu (3)",
+     "well-thought-out menu (2)",
+     "creative cuisine (14)",
+     "kombucha (2)",
+     "fine dining (9)",
+     "lovingly prepared dishes (2)",
+     "regional cuisine (3)",
+     "seasonal cuisine (2)",
+     "non-alcoholic pairing (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=R%C3%BCpel%20K%C3%B6tnerholzweg%2030%2C%2030451%20Hannover"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20R%C3%BCpel"
+   }
+  },
+  {
+   "id": "m-handwerk",
+   "name": "Restaurant Handwerk",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "现代料理",
+   "address": "Altenbekener Damm 17, 30173 Hannover-Südstadt-Bult",
+   "lat": 52.3567284,
+   "lng": 9.7638768,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": true
+    }
+   ],
+   "note": "米其林推荐，谷歌评论常提到：六道菜套餐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026. Google reviewers often mention: 6-course menu",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 399,
+    "checked": "2026-12",
+    "topics": [
+     "6-course menu (8)",
+     "non-alcoholic pairing (7)",
+     "view of the kitchen (3)",
+     "alcohol-free (16)",
+     "Michelin star (5)",
+     "wine advice (2)",
+     "fine dining (7)",
+     "amuse-bouche (3)",
+     "relaxed staff (4)",
+     "flavor notes (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Handwerk%20Altenbekener%20Damm%2017%2C%2030173%20Hannover-S%C3%BCdstadt-Bult"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20Restaurant%20Handwerk"
+   }
+  },
+  {
+   "id": "m-the-wild-duck",
+   "name": "The Wild Duck",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "现代料理",
+   "address": "Podbielskistraße 167, 30177 Hannover-Vahrenwald-List",
+   "lat": 52.3983058,
+   "lng": 9.7737716,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "纯素套餐",
+     "nameEn": "Vegan menu",
+     "must": true
+    },
+    {
+     "name": "四道菜套餐",
+     "nameEn": "4-course menu",
+     "must": false
+    },
+    {
+     "name": "鸭胸",
+     "nameEn": "Duck breast",
+     "must": false
+    },
+    {
+     "name": "南瓜汤",
+     "nameEn": "Pumpkin soup",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐，谷歌评论常提到：纯素套餐、四道菜套餐、鸭胸",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026. Google reviewers often mention: Vegan menu, 4-course menu, Duck breast",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 353,
+    "checked": "2026-12",
+    "topics": [
+     "amuse-bouche (8)",
+     "vegan menu (9)",
+     "4-course menu (6)",
+     "non-alcoholic pairing (5)",
+     "duck liver with cassis (2)",
+     "wine advice (4)",
+     "duck breast (4)",
+     "pumpkin soup (3)",
+     "food presentation (7)",
+     "explanation of the courses (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Wild%20Duck%20Podbielskistra%C3%9Fe%20167%2C%2030177%20Hannover-Vahrenwald-List"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20The%20Wild%20Duck"
+   }
+  },
+  {
    "id": "bona-me-hannover",
    "name": "bona'me Hannover",
    "nameZh": "",
@@ -1735,6 +2040,233 @@
    }
   },
   {
+   "id": "costas-greek-taverna",
+   "name": "Costas Greek Taverna",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "希腊菜",
+   "address": "Waldstraße 13, 30163 Hannover-Vahrenwald-List",
+   "lat": 52.3927902,
+   "lng": 9.7506484,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "炸鱿鱼",
+     "nameEn": "Calamari",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：炸鱿鱼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Greek",
+    "note": "Google reviewers often mention: Calamari",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1733,
+    "checked": "2026-12",
+    "topics": [
+     "Ouzo platter (5)",
+     "conservatory (11)",
+     "stifado (6)",
+     "Calamari (2)",
+     "baked gyros (2)",
+     "Greek wines (3)",
+     "farmer's salad (3)",
+     "ouzo (47)",
+     "attentive staff (27)",
+     "Grilled chili peppers (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Costas%20Greek%20Taverna%20Waldstra%C3%9Fe%2013%2C%2030163%20Hannover-Vahrenwald-List"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20Costas%20Greek%20Taverna"
+   }
+  },
+  {
+   "id": "restaurant-parga",
+   "name": "Restaurant Parga",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "希腊菜",
+   "address": "Posthornstraße 3, 30449 Hannover-Linden-Limmer",
+   "lat": 52.3661609,
+   "lng": 9.7145787,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "希腊烤串",
+     "nameEn": "Souvlaki",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：希腊烤串",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Greek",
+    "note": "Google reviewers often mention: Souvlaki",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 667,
+    "checked": "2026-12",
+    "topics": [
+     "Metaxa sauce (4)",
+     "baked gyros (3)",
+     "live music (3)",
+     "stuffed eggplant (2)",
+     "Souvlaki (2)",
+     "cozy interior (7)",
+     "tarama (2)",
+     "family-run (5)",
+     "Greek restaurant in Hanover (3)",
+     "locally renovated (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Parga%20Posthornstra%C3%9Fe%203%2C%2030449%20Hannover-Linden-Limmer"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20Restaurant%20Parga"
+   }
+  },
+  {
+   "id": "la-muro-dner-limmerstr",
+   "name": "La Muro Döner Limmerstr",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Döner",
+   "address": "Limmerstraße 39, 30451 Hannover",
+   "lat": 52.3730046,
+   "lng": 9.7084285,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "纯素 Döner",
+     "nameEn": "Vegan doner",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：纯素 Döner",
+   "warn": "常要排队",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Doner kebab",
+    "note": "Google reviewers often mention: Vegan doner",
+    "warn": "Often a queue",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1412,
+    "checked": "2026-12",
+    "topics": [
+     "vegan doner (17)",
+     "Doner sandwich (9)",
+     "Queue (76)",
+     "La Muro bag (10)",
+     "Lister Döner (7)",
+     "pomegranate (10)",
+     "vegan skewer (4)",
+     "baked with cheese (6)",
+     "Doner wrap (5)",
+     "grilled vegetables (16)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Muro%20D%C3%B6ner%20Limmerstr%20Limmerstra%C3%9Fe%2039%2C%2030451%20Hannover"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20La%20Muro%20D%C3%B6ner%20Limmerstr"
+   }
+  },
+  {
+   "id": "oster-dner",
+   "name": "Oster Döner",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Döner",
+   "address": "Osterstraße 53, 30159 Hannover",
+   "lat": 52.37018,
+   "lng": 9.73899,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "沙威玛",
+     "nameEn": "Shawarma",
+     "must": false
+    },
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    },
+    {
+     "name": "土耳其薄饼",
+     "nameEn": "Lahmacun",
+     "must": false
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：沙威玛、果仁蜜饼、土耳其薄饼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Doner kebab",
+    "note": "Google reviewers often mention: Shawarma, Baklava, Lahmacun",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1140,
+    "checked": "2026-12",
+    "topics": [
+     "Doner plate (12)",
+     "shawarma (7)",
+     "outdoor area (4)",
+     "baklava (8)",
+     "lahmacun (8)",
+     "good reviews (4)",
+     "fresh ingredients (23)",
+     "Oster Döner (3)",
+     "falafel (8)",
+     "homemade sauce (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Oster%20D%C3%B6ner%20Osterstra%C3%9Fe%2053%2C%2030159%20Hannover"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20Oster%20D%C3%B6ner"
+   }
+  },
+  {
    "id": "umami-bliss-hannover",
    "name": "Umami Bliss Hannover",
    "nameZh": "",
@@ -1853,6 +2385,79 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20Curry%20Culum%20Burger%20%26%20Gin"
+   }
+  },
+  {
+   "id": "la-forchetta",
+   "name": "La Forchetta",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "餐厅",
+   "address": "Geibelpl. 1, 30173 Hannover-Südstadt-Bult",
+   "lat": 52.3627909,
+   "lng": 9.7619001,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "前菜拼盘",
+     "nameEn": "Antipasti",
+     "must": true
+    },
+    {
+     "name": "意式奶冻",
+     "nameEn": "Panna cotta",
+     "must": false
+    },
+    {
+     "name": "四道菜套餐",
+     "nameEn": "4-course menu",
+     "must": false
+    },
+    {
+     "name": "松露意面",
+     "nameEn": "Truffle pasta",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：提拉米苏、前菜拼盘、意式奶冻",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google reviewers often mention: Tiramisu, Antipasti, Panna cotta",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 835,
+    "checked": "2026-12",
+    "topics": [
+     "Italian cuisine (94)",
+     "tiramisu (12)",
+     "live music (4)",
+     "antipasti (16)",
+     "panna cotta (5)",
+     "4-course menu (6)",
+     "bruschetta (5)",
+     "attentive staff (14)",
+     "parmesan wheel pasta (2)",
+     "truffle pasta (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Forchetta%20Geibelpl.%201%2C%2030173%20Hannover-S%C3%BCdstadt-Bult"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20La%20Forchetta"
    }
   },
   {
@@ -2035,6 +2640,137 @@
    }
   },
   {
+   "id": "bull-s-kitchen-burger-steak-",
+   "name": "Bull's Kitchen",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "餐厅",
+   "address": "Lange Laube 19, 30159 Hannover",
+   "lat": 52.3765644,
+   "lng": 9.7285225,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    },
+    {
+     "name": "红薯条",
+     "nameEn": "Sweet potato fries",
+     "must": true
+    },
+    {
+     "name": "压扁汉堡",
+     "nameEn": "Smash burger",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：汉堡、红薯条、压扁汉堡",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google reviewers often mention: Burger, Sweet potato fries, Smash burger",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1278,
+    "checked": "2026-12",
+    "topics": [
+     "burger (235)",
+     "chili cheese fries (15)",
+     "halal (28)",
+     "sweet potato fries (9)",
+     "smash burger (8)",
+     "patty melt (8)",
+     "chicken nuggets (22)",
+     "Wild West burger (4)",
+     "juicy patty (4)",
+     "crispy fries (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bull%27s%20Kitchen%20Lange%20Laube%2019%2C%2030159%20Hannover"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20Bull%27s%20Kitchen"
+   }
+  },
+  {
+   "id": "beef-and-reef-hannover",
+   "name": "Beef and Reef - Hannover",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "牛排馆",
+   "address": "Oesterleystraße 1, 30171 Hannover",
+   "lat": 52.3633331,
+   "lng": 9.7547846,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": true
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": true
+    },
+    {
+     "name": "肋眼牛排",
+     "nameEn": "Entrecôte",
+     "must": false
+    },
+    {
+     "name": "生牛肉片",
+     "nameEn": "Carpaccio",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：牛里脊、西冷牛排、肋眼牛排",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Steak house",
+    "note": "Google reviewers often mention: Beef fillet, Rump steak, Entrecôte",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1063,
+    "checked": "2026-12",
+    "topics": [
+     "beef fillet (25)",
+     "rump steak (11)",
+     "outdoor area (7)",
+     "entrecôte (12)",
+     "carpaccio (9)",
+     "Gin (19)",
+     "beef and reef (6)",
+     "gin menu (6)",
+     "dry aged steak (2)",
+     "flank steak (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Beef%20and%20Reef%20-%20Hannover%20Oesterleystra%C3%9Fe%201%2C%2030171%20Hannover"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20Beef%20and%20Reef%20-%20Hannover"
+   }
+  },
+  {
    "id": "rasoi-indische-kche",
    "name": "RASOI - Indische Küche",
    "nameZh": "",
@@ -2138,6 +2874,223 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20La%20Bonita"
+   }
+  },
+  {
+   "id": "esty-s-taste",
+   "name": "Esty's Taste",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "非洲菜",
+   "address": "Dragonerstraße 21, 30163 Hannover",
+   "lat": 52.3946704,
+   "lng": 9.7360555,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "西非富富",
+     "nameEn": "Fufu",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：西非富富",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "African",
+    "note": "Google reviewers often mention: Fufu",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 160,
+    "checked": "2026-12",
+    "topics": [
+     "fufu (18)",
+     "plantain (6)",
+     "jollof rice with fish (2)",
+     "spiciness (8)",
+     "vegetarian dishes (6)",
+     "Fufu with peanut soup (4)",
+     "portions (17)",
+     "Fanta (2)",
+     "easy ordering (2)",
+     "pleasant music (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Esty%27s%20Taste%20Dragonerstra%C3%9Fe%2021%2C%2030163%20Hannover"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20Esty%27s%20Taste"
+   }
+  },
+  {
+   "id": "jiji-s-tacos-bowls",
+   "name": "JIJI'S - Tacos & Bowls",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "融合菜",
+   "address": "Schmiedestraße 6, 30159 Hannover",
+   "lat": 52.3720031,
+   "lng": 9.7360326,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "玉米片",
+     "nameEn": "Nachos",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：玉米片",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Fusion",
+    "note": "Google reviewers often mention: Nachos",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 464,
+    "checked": "2026-12",
+    "topics": [
+     "birria tacos (16)",
+     "cozy interior (9)",
+     "quesadillas (3)",
+     "fresh ingredients (47)",
+     "Jiji's bowl (3)",
+     "nachos (20)",
+     "coriander (4)",
+     "beef tacos (5)",
+     "homemade lemonades (2)",
+     "cauliflower bowl (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=JIJI%27S%20-%20Tacos%20%26%20Bowls%20Schmiedestra%C3%9Fe%206%2C%2030159%20Hannover"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20JIJI%27S%20-%20Tacos%20%26%20Bowls"
+   }
+  },
+  {
+   "id": "shabba-dee-s-kitchen-hannove",
+   "name": "Shabba Dee's Kitchen Hannover - Afrikanische Spezialitäten",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "非洲菜",
+   "address": "Vahrenwalder Str. 167, 30165 Hannover",
+   "lat": 52.4014602,
+   "lng": 9.7352782,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "西非富富",
+     "nameEn": "Fufu",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：西非富富",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "African",
+    "note": "Google reviewers often mention: Fufu",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 193,
+    "checked": "2026-12",
+    "topics": [
+     "fufu (33)",
+     "Ghanaian food (12)",
+     "Jollof (12)",
+     "plantain (9)",
+     "fried bananas (5)",
+     "peanut soup (4)",
+     "chili sauce (3)",
+     "authentic (7)",
+     "portions (10)",
+     "friendly service (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Shabba%20Dee%27s%20Kitchen%20Hannover%20-%20Afrikanische%20Spezialit%C3%A4ten%20Vahrenwalder%20Str.%20167%2C%2030165%20Hannover"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20Shabba%20Dee%27s%20Kitchen%20Hannover%20-%20Afrikanische%20Spezialit%C3%A4ten"
+   }
+  },
+  {
+   "id": "bckerei-der-handbcker-bckere",
+   "name": "Bäckerei Der Handbäcker – Bäckerei, Konditorei",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "面包房",
+   "address": "Lutherstraße 69, 30171 Hannover-Südstadt-Bult",
+   "lat": 52.367823,
+   "lng": 9.7565754,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "小面包",
+     "nameEn": "Bread rolls",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：蛋糕、小面包",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bakery",
+    "note": "Google reviewers often mention: Cake, Bread rolls",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 573,
+    "checked": "2026-12",
+    "topics": [
+     "cake (133)",
+     "bread rolls (82)",
+     "warm atmosphere (5)",
+     "Wedding Cake (13)",
+     "artisan baker (9)",
+     "chocolate bobbes pastry (4)",
+     "Birthday Cake (7)",
+     "strawberry cake (4)",
+     "taste of the cake (8)",
+     "blueberry roll (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=B%C3%A4ckerei%20Der%20Handb%C3%A4cker%20%E2%80%93%20B%C3%A4ckerei%2C%20Konditorei%20Lutherstra%C3%9Fe%2069%2C%2030171%20Hannover-S%C3%BCdstadt-Bult"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20B%C3%A4ckerei%20Der%20Handb%C3%A4cker%20%E2%80%93%20B%C3%A4ckerei%2C%20Konditorei"
    }
   },
   {
@@ -2534,6 +3487,306 @@
    }
   },
   {
+   "id": "gaziantep-baklavalar-lezzeti",
+   "name": "Gaziantep Baklavaları (Lezzeti Antep)",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "甜品店",
+   "address": "Engelbosteler Damm 33, 30167 Nord",
+   "lat": 52.3856501,
+   "lng": 9.7240046,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    },
+    {
+     "name": "库纳法甜点",
+     "nameEn": "Kunafa",
+     "must": true
+    },
+    {
+     "name": "曲奇",
+     "nameEn": "Cookies",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：果仁蜜饼、库纳法甜点、曲奇",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Dessert shop",
+    "note": "Google reviewers often mention: Baklava, Kunafa, Cookies",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 314,
+    "checked": "2026-12",
+    "topics": [
+     "baklava (66)",
+     "kunafa (8)",
+     "pistachios (11)",
+     "turkish sweets (5)",
+     "Gaziantep delicacies (3)",
+     "katmer (4)",
+     "Çiğ köfte (2)",
+     "cookies (2)",
+     "fresh baklava (2)",
+     "Walnut baklava (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gaziantep%20Baklavalar%C4%B1%20%28Lezzeti%20Antep%29%20Engelbosteler%20Damm%2033%2C%2030167%20Nord"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20Gaziantep%20Baklavalar%C4%B1%20%28Lezzeti%20Antep%29"
+   }
+  },
+  {
+   "id": "v17",
+   "name": "V17",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Hennigesstraße 12, 30451 Hannover",
+   "lat": 52.3765598,
+   "lng": 9.7055841,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon rolls",
+     "must": true
+    },
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": false
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": false
+    },
+    {
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：肉桂卷、佛卡夏、蛋糕",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": "Google reviewers often mention: Cinnamon rolls, Focaccia, Cake",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 480,
+    "checked": "2026-12",
+    "topics": [
+     "cinnamon rolls (31)",
+     "vegan options (18)",
+     "outdoor area (4)",
+     "latte art (7)",
+     "focaccia (7)",
+     "cake (30)",
+     "quiches (5)",
+     "home-made cake (2)",
+     "oat milk (3)",
+     "banana bread (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=V17%20Hennigesstra%C3%9Fe%2012%2C%2030451%20Hannover"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20V17"
+   }
+  },
+  {
+   "id": "panea-kaffeeroester-kaffeeha",
+   "name": "Panea Kaffeeroester Kaffeehaus",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Lister Meile 56, 30161 Hannover-Vahrenwald-List",
+   "lat": 52.3859433,
+   "lng": 9.7479254,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "小面包",
+     "nameEn": "Bread rolls",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：蛋糕、小面包",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": "Google reviewers often mention: Cake, Bread rolls",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 973,
+    "checked": "2026-12",
+    "topics": [
+     "cake (86)",
+     "outdoor area (12)",
+     "vegan options (14)",
+     "breads (35)",
+     "bread rolls (10)",
+     "cream cheese brownie cake (3)",
+     "Cakes and tarts (4)",
+     "freshly squeezed orange juices (2)",
+     "view of the strip (2)",
+     "Bircher muesli (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Panea%20Kaffeeroester%20Kaffeehaus%20Lister%20Meile%2056%2C%2030161%20Hannover-Vahrenwald-List"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20Panea%20Kaffeeroester%20Kaffeehaus"
+   }
+  },
+  {
+   "id": "6-sinne-riverside",
+   "name": "6 Sinne Riverside",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "创意料理",
+   "address": "Burgstraße 14A, 30159 Hannover",
+   "lat": 52.3723621,
+   "lng": 9.7311475,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": false
+    },
+    {
+     "name": "前菜拼盘",
+     "nameEn": "Antipasti",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：火焰薄饼、前菜拼盘",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Eclectic",
+    "note": "Google reviewers often mention: Flammkuchen, Antipasti",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 523,
+    "checked": "2026-12",
+    "topics": [
+     "fresh orange juice (9)",
+     "view of the Leine (3)",
+     "flammkuchen (2)",
+     "outdoor area (3)",
+     "surf and turf (2)",
+     "attentive waitress (3)",
+     "waffle station (2)",
+     "Rump Steak on Mediterranean Vegetables (3)",
+     "fresh fruit (8)",
+     "antipasti (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=6%20Sinne%20Riverside%20Burgstra%C3%9Fe%2014A%2C%2030159%20Hannover"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%206%20Sinne%20Riverside"
+   }
+  },
+  {
+   "id": "hannoversche-kaffeemanufaktu",
+   "name": "Hannoversche Kaffeemanufaktur",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡烘焙",
+   "address": "Wunstorfer Str. 33, 30453 Hannover",
+   "lat": 52.376547,
+   "lng": 9.6919215,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.7 分（441 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee roastery",
+    "note": "Google 4.7 (441 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 441,
+    "checked": "2026-12",
+    "topics": [
+     "cozy interior (7)",
+     "Espresso Furioso (4)",
+     "barista course (3)",
+     "selection of coffees (5)",
+     "expert advice (12)",
+     "friendly team (7)",
+     "Advice (17)",
+     "coffee tasting (3)",
+     "Latte macchiato (2)",
+     "coffee subscription (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Hannoversche%20Kaffeemanufaktur%20Wunstorfer%20Str.%2033%2C%2030453%20Hannover"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20Hannoversche%20Kaffeemanufaktur"
+   }
+  },
+  {
    "id": "pfannkuchenhaus",
    "name": "Pfannkuchenhaus",
    "nameZh": "",
@@ -2594,6 +3847,59 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20Pfannkuchenhaus"
+   }
+  },
+  {
+   "id": "bar-35",
+   "name": "BAR 35",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Podbielskistraße 292, 30655 Hannover-Buchholz-Kleefeld",
+   "lat": 52.4024962,
+   "lng": 9.7906456,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "威士忌",
+     "nameEn": "Whisky",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：威士忌",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": "Google reviewers often mention: Whisky",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 500,
+    "checked": "2026-12",
+    "topics": [
+     "clean restroom (6)",
+     "cozy bar (6)",
+     "outdoor area (4)",
+     "attentive staff (9)",
+     "hospitable owner (4)",
+     "whisky (3)",
+     "stylish decor (2)",
+     "cleanliness (13)",
+     "relaxed evening (4)",
+     "warm welcome (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=BAR%2035%20Podbielskistra%C3%9Fe%20292%2C%2030655%20Hannover-Buchholz-Kleefeld"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20BAR%2035"
    }
   },
   {
@@ -2778,6 +4084,59 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20Mauerwerk%20S%C3%BCdstadt"
+   }
+  },
+  {
+   "id": "sternwarte-hannover",
+   "name": "Sternwarte - Hannover",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Theaterstraße 4, 30159 Hannover",
+   "lat": 52.3738253,
+   "lng": 9.742955,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：鸡尾酒",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": "Google reviewers often mention: Cocktails",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 428,
+    "checked": "2026-12",
+    "topics": [
+     "cocktails (99)",
+     "smoking area (7)",
+     "custom cocktails (4)",
+     "non-smoking bar (4)",
+     "small bar (6)",
+     "competent bartender (3)",
+     "humorous bartender (2)",
+     "cocktail selection (2)",
+     "cozy evening (2)",
+     "mixed crowd (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sternwarte%20-%20Hannover%20Theaterstra%C3%9Fe%204%2C%2030159%20Hannover"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20Sternwarte%20-%20Hannover"
    }
   },
   {

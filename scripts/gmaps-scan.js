@@ -11,7 +11,8 @@ const NAME = "food map __WORKER__";
 const entry = (await listTaskSpaces()).find((s) => s.name === NAME);
 const task = entry ? (entry.ownership === "user" ? await claimTaskSpace(NAME) : await useTaskSpace(NAME)) : await createTaskSpace(NAME);
 const page = task.page("p1");
-for (const [id, q] of Object.entries(Q)) {
+// Michelin entries first, so a partial scan still has them
+for (const [id, q] of Object.entries(Q).sort((a, b) => (b[0].startsWith("m-") ? 1 : 0) - (a[0].startsWith("m-") ? 1 : 0))) {
   if (out[id]?.rating) continue;
   try {
     await page.goto(q.startsWith("http") ? q + (q.includes("?") ? "&" : "?") + "hl=en" : "https://www.google.com/maps/search/" + encodeURIComponent(q) + "?hl=en", { timeout: 30000 }).catch(() => {});

@@ -47,7 +47,7 @@ for (const [cat, qs] of Object.entries(CATS)) for (const q of qs) {
     return { name: a.getAttribute('aria-label'), rating: r ? +r[1] : null, count: r ? +r[2].replace(/,/g, '') : null, href: a.href.split('?')[0], lat: m ? +m[1] : null, lng: m ? +m[2] : null, sponsored: /Sponsored/.test(t), closed: /Permanently closed|Temporarily closed/.test(t), text: t.slice(0, 200) };
   }));
   out[key] = items;
-  } catch (e) { console.log("skip", key, String(e).slice(0, 80)); if (/user/i.test(String(e))) throw e; continue; }
   await fs.writeFile(OUT, JSON.stringify(out, null, 1));
   console.log(key, items.length);
+  } catch (e) { console.log("skip", key, String(e).slice(0, 80)); if (/user/i.test(String(e))) throw e; continue; }
 }

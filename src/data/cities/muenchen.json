@@ -64,6 +64,64 @@
    }
   },
   {
+   "id": "m-tohru-in-der-schreiberei",
+   "name": "Tohru",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "Burgstraße 5, 80331 München",
+   "lat": 48.1375965,
+   "lng": 11.5774285,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "清酒",
+     "nameEn": "Sake",
+     "must": true
+    },
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "must": false
+    }
+   ],
+   "note": "米其林三星，谷歌评论常提到：清酒、和牛",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林三星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 3 Stars 2026. Google reviewers often mention: Sake, Wagyu",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 3 Stars 2026"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 298,
+    "checked": "2026-12",
+    "topics": [
+     "sake (17)",
+     "kitchen tour (13)",
+     "view of the kitchen (6)",
+     "wagyu (4)",
+     "sake pairing (4)",
+     "Michelin stars (6)",
+     "hamachi (3)",
+     "salmon trout (2)",
+     "petit fours (2)",
+     "swivel chairs (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Tohru%20Burgstra%C3%9Fe%205%2C%2080331%20M%C3%BCnchen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Tohru"
+   }
+  },
+  {
    "id": "m-tantris",
    "name": "Tantris",
    "nameZh": "",
@@ -281,76 +339,134 @@
    }
   },
   {
-   "id": "m-nice",
-   "name": "Nice",
+   "id": "m-gasthaus-waltz",
+   "name": "Gasthaus Waltz",
    "nameZh": "",
    "category": "german",
-   "cuisine": "现代料理",
-   "address": "August-Everding-Straße 24, 81671 München",
-   "lat": 48.1259598,
-   "lng": 11.6113907,
-   "price": "€€€",
+   "cuisine": "餐厅",
+   "address": "Ickstattstraße 13, 80469 München",
+   "lat": 48.128215,
+   "lng": 11.5730476,
+   "price": "€€",
    "dishes": [
     {
-     "name": "中东拼盘 Mezze",
-     "nameEn": "Mezze",
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
      "must": true
     },
     {
-     "name": "章鱼",
-     "nameEn": "Octopus",
+     "name": "四道菜套餐",
+     "nameEn": "4-course menu",
      "must": false
     },
     {
-     "name": "小牛脸",
-     "nameEn": "Veal cheeks",
+     "name": "奥地利炸鸡",
+     "nameEn": "Austrian fried chicken",
      "must": false
     },
     {
-     "name": "三文鱼",
-     "nameEn": "Salmon",
-     "must": false
-    },
-    {
-     "name": "炸鹰嘴豆丸 Falafel",
-     "nameEn": "Falafel",
+     "name": "芝士火腿肉排",
+     "nameEn": "Cordon bleu",
      "must": false
     }
    ],
-   "note": "米其林推荐，谷歌评论常提到：中东拼盘 Mezze、章鱼、小牛脸",
+   "note": "米其林必比登，谷歌评论常提到：炸肉排、四道菜套餐、奥地利炸鸡",
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": "米其林必比登 2026",
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "MICHELIN Bib Gourmand 2026. Google reviewers often mention: Schnitzel, 4-course menu, Austrian fried chicken",
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": "MICHELIN Bib Gourmand 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 536,
+    "checked": "2026-12",
+    "topics": [
+     "5 course menu (13)",
+     "Wine list (131)",
+     "Austrian cuisine (53)",
+     "schnitzel (10)",
+     "4-course menu (7)",
+     "trout (7)",
+     "curd dumplings (3)",
+     "Austrian fried chicken (7)",
+     "noise level (12)",
+     "cordon bleu (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gasthaus%20Waltz%20Ickstattstra%C3%9Fe%2013%2C%2080469%20M%C3%BCnchen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Gasthaus%20Waltz"
+   }
+  },
+  {
+   "id": "m-freisinger-hof",
+   "name": "Restaurant Freisinger Hof",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "传统料理",
+   "address": "Oberföhringer Str. 189, 81925 München",
+   "lat": 48.1741094,
+   "lng": 11.6291264,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "清炖牛肉",
+     "nameEn": "Tafelspitz",
+     "must": true
+    },
+    {
+     "name": "奥地利炸鸡",
+     "nameEn": "Austrian fried chicken",
+     "must": true
+    },
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐，谷歌评论常提到：清炖牛肉、奥地利炸鸡、鸭肉",
    "warn": null,
    "tip": null,
    "michelin": "米其林推荐 2026",
    "en": {
-    "cuisine": "Modern cuisine",
-    "note": "MICHELIN Selected 2026. Google reviewers often mention: Mezze, Octopus, Veal cheeks",
+    "cuisine": "Traditional",
+    "note": "MICHELIN Selected 2026. Google reviewers often mention: Tafelspitz, Austrian fried chicken, Duck",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN Selected 2026"
    },
    "google": {
     "rating": 4.8,
-    "count": 310,
+    "count": 1421,
     "checked": "2026-12",
     "topics": [
-     "mezze (34)",
-     "liver (8)",
-     "octopus (7)",
-     "truffle hummus (2)",
-     "veal cheeks (2)",
-     "vegetarian options (7)",
-     "beer garden (3)",
-     "terrace (10)",
-     "salmon (4)",
-     "falafel (4)"
+     "Tafelspitz (29)",
+     "Austrian fried chicken (19)",
+     "Austrian cuisine (26)",
+     "Wine list (31)",
+     "beef tongue (4)",
+     "iced apricot dumplings (3)",
+     "house-cured salmon (2)",
+     "Austrian wines (3)",
+     "duck (26)",
+     "Roast pork with crackling (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Nice%20August-Everding-Stra%C3%9Fe%2024%2C%2081671%20M%C3%BCnchen"
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Freisinger%20Hof%20Oberf%C3%B6hringer%20Str.%20189%2C%2081925%20M%C3%BCnchen"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Nice"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Restaurant%20Freisinger%20Hof"
    }
   },
   {
@@ -1338,6 +1454,69 @@
    }
   },
   {
+   "id": "haroo-restaurant",
+   "name": "Haroo Restaurant",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Truderinger Str. 263, 81825 München",
+   "lat": 48.1252314,
+   "lng": 11.6642775,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    },
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：寿司、煎饺、越南河粉 Pho",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": "Google reviewers often mention: Sushi, Gyoza, Pho",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 640,
+    "checked": "2026-12",
+    "topics": [
+     "sushi (132)",
+     "poke bowls (9)",
+     "gyoza (5)",
+     "Food presentation (26)",
+     "Pho (6)",
+     "vegetarian sushi (3)",
+     "fried sushi (4)",
+     "lychee spritzer (2)",
+     "Haroo tea (2)",
+     "homemade lemonades (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Haroo%20Restaurant%20Truderinger%20Str.%20263%2C%2081825%20M%C3%BCnchen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Haroo%20Restaurant"
+   }
+  },
+  {
    "id": "maui-hawasian-vietnamese-resx",
    "name": "MAUI - Hawasian & Vietnamese Restaurant",
    "nameZh": "",
@@ -1411,6 +1590,79 @@
    }
   },
   {
+   "id": "kono-korean-steakhouse",
+   "name": "KONO Korean Steakhouse",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "韩餐",
+   "address": "Riesstraße 86, 80993 München-Moosach",
+   "lat": 48.1834457,
+   "lng": 11.5372361,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "must": true
+    },
+    {
+     "name": "韩式烤肉",
+     "nameEn": "Korean BBQ",
+     "must": true
+    },
+    {
+     "name": "桌边烤肉",
+     "nameEn": "Table grill",
+     "must": false
+    },
+    {
+     "name": "小菜",
+     "nameEn": "Banchan",
+     "must": false
+    },
+    {
+     "name": "韩式炸鸡",
+     "nameEn": "Korean fried chicken",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：和牛、韩式烤肉、桌边烤肉",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean",
+    "note": "Google reviewers often mention: Wagyu, Korean BBQ, Table grill",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 849,
+    "checked": "2026-12",
+    "topics": [
+     "Wagyu (27)",
+     "Korean BBQ (69)",
+     "table grill (70)",
+     "glowing floor (10)",
+     "cocktails (35)",
+     "meat quality (35)",
+     "Taste of Kono (4)",
+     "banchan (7)",
+     "Korean fried chicken (6)",
+     "scallops (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=KONO%20Korean%20Steakhouse%20Riesstra%C3%9Fe%2086%2C%2080993%20M%C3%BCnchen-Moosach"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20KONO%20Korean%20Steakhouse"
+   }
+  },
+  {
    "id": "hako-ramen-mnchen",
    "name": "Hako Ramen München",
    "nameZh": "",
@@ -1469,6 +1721,243 @@
    }
   },
   {
+   "id": "ahimsa-restaurant",
+   "name": "Ahimsa Restaurant",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲融合菜",
+   "address": "Sommerstraße 41, 81543 München-Untergiesing-Harlaching",
+   "lat": 48.1189445,
+   "lng": 11.5712604,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "刈包",
+     "nameEn": "Bao buns",
+     "must": true
+    },
+    {
+     "name": "纯素寿司",
+     "nameEn": "Vegan sushi",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：刈包、纯素寿司",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian fusion",
+    "note": "Google reviewers often mention: Bao buns, Vegan sushi",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 766,
+    "checked": "2026-12",
+    "topics": [
+     "udon noodles (39)",
+     "vegan food (142)",
+     "cramped seating (7)",
+     "seitan (22)",
+     "bao buns (18)",
+     "fried avocado (11)",
+     "vegan sushi (7)",
+     "Udon Xao - Dinner (6)",
+     "fried calamari (8)",
+     "courtyard (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ahimsa%20Restaurant%20Sommerstra%C3%9Fe%2041%2C%2081543%20M%C3%BCnchen-Untergiesing-Harlaching"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Ahimsa%20Restaurant"
+   }
+  },
+  {
+   "id": "take-don",
+   "name": "Take-Don",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Erzgießereistraße 32, 80335 München-Maxvorstadt",
+   "lat": 48.1515539,
+   "lng": 11.554833,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.9 分（324 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": "Google 4.9 (324 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 324,
+    "checked": "2026-12",
+    "topics": [
+     "gyu-don (35)",
+     "donburis (2)",
+     "authentic food (11)",
+     "raw egg (2)",
+     "family-run place (3)",
+     "rice bowls (2)",
+     "warm chef (3)",
+     "changing dishes (3)",
+     "authentic japanese food (3)",
+     "cozy spot (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Take-Don%20Erzgie%C3%9Fereistra%C3%9Fe%2032%2C%2080335%20M%C3%BCnchen-Maxvorstadt"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Take-Don"
+   }
+  },
+  {
+   "id": "zento-restaurant-japanese-ki",
+   "name": "Zento Restaurant - Japanese Kitchen & Sushi Bar",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Oskar-von-Miller-Ring 36, 80333 München-Maxvorstadt",
+   "lat": 48.1453746,
+   "lng": 11.5777515,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1220,
+    "checked": "2026-12",
+    "topics": [
+     "Udon Ramen (4)",
+     "Zento Tempura (2)",
+     "outdoor area (6)",
+     "lucky duck (2)",
+     "salmon tataki (2)",
+     "attentive staff (17)",
+     "Volume (13)",
+     "vegetarian options (7)",
+     "tuna mango salsa (2)",
+     "crunchy sushi (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Zento%20Restaurant%20-%20Japanese%20Kitchen%20%26%20Sushi%20Bar%20Oskar-von-Miller-Ring%2036%2C%2080333%20M%C3%BCnchen-Maxvorstadt"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Zento%20Restaurant%20-%20Japanese%20Kitchen%20%26%20Sushi%20Bar"
+   }
+  },
+  {
+   "id": "moonlight-restaurant",
+   "name": "Moonlight Restaurant",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Kapuzinerstraße 39, 80469 München",
+   "lat": 48.1241101,
+   "lng": 11.5653155,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    },
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": false
+    },
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    },
+    {
+     "name": "青木瓜沙拉",
+     "nameEn": "Papaya salad",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：寿司、越南春卷、越南河粉 Pho",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": "Google reviewers often mention: Sushi, Summer rolls, Pho",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 478,
+    "checked": "2026-12",
+    "topics": [
+     "sushi (76)",
+     "Asian tapas (7)",
+     "cocktails (24)",
+     "summer rolls (5)",
+     "food presentation (24)",
+     "Pho (5)",
+     "surf and turf (2)",
+     "duck (5)",
+     "papaya salad (2)",
+     "stylish interior (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Moonlight%20Restaurant%20Kapuzinerstra%C3%9Fe%2039%2C%2080469%20M%C3%BCnchen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Moonlight%20Restaurant"
+   }
+  },
+  {
    "id": "gigo-bbq",
    "name": "GiGo BBQ",
    "nameZh": "",
@@ -1524,6 +2013,542 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20GiGo%20BBQ"
+   }
+  },
+  {
+   "id": "hai-seafood-izakaya-munich",
+   "name": "Hai Seafood Izakaya Munich",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "餐厅",
+   "address": "Kellerstraße 29, 81667 München",
+   "lat": 48.1304276,
+   "lng": 11.5955053,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "海鲜大餐 Seafood Boil",
+     "nameEn": "Seafood boil",
+     "must": true
+    },
+    {
+     "name": "黄瓜沙拉",
+     "nameEn": "Cucumber salad",
+     "must": false
+    },
+    {
+     "name": "生蚝",
+     "nameEn": "Oysters",
+     "must": false
+    },
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": false
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：海鲜大餐 Seafood Boil、黄瓜沙拉、生蚝",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google reviewers often mention: Seafood boil, Cucumber salad, Oysters",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 548,
+    "checked": "2026-12",
+    "topics": [
+     "seafood boil (65)",
+     "cucumber salad (6)",
+     "sardines (11)",
+     "Salmon Sashimi (17)",
+     "garlic sauce (22)",
+     "Oysters (11)",
+     "karaage (6)",
+     "tempura sardines (3)",
+     "Seafood platter (3)",
+     "ramen (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Hai%20Seafood%20Izakaya%20Munich%20Kellerstra%C3%9Fe%2029%2C%2081667%20M%C3%BCnchen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Hai%20Seafood%20Izakaya%20Munich"
+   }
+  },
+  {
+   "id": "usagi",
+   "name": "Usagi",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Thalkirchner Str. 16, 80337 München-Ludwigsvorstadt-Isarvorstadt",
+   "lat": 48.1315372,
+   "lng": 11.5664212,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "五花肉",
+     "nameEn": "Pork belly",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：五花肉、Tapas、章鱼烧",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": "Google reviewers often mention: Pork belly, Tapas, Takoyaki",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 774,
+    "checked": "2026-12",
+    "topics": [
+     "pork belly (20)",
+     "tapas (27)",
+     "wine selection (19)",
+     "dirty ramen (5)",
+     "Japanese tapas (5)",
+     "takoyaki (7)",
+     "vegetarian gyoza (2)",
+     "beef tataki (2)",
+     "spicy cucumber (2)",
+     "sesame ice cream (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Usagi%20Thalkirchner%20Str.%2016%2C%2080337%20M%C3%BCnchen-Ludwigsvorstadt-Isarvorstadt"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Usagi"
+   }
+  },
+  {
+   "id": "koji-restaurant",
+   "name": "Koji Restaurant",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Parkstraße 1, 80339 München",
+   "lat": 48.1376138,
+   "lng": 11.5440479,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "Omakase",
+     "nameEn": "Omakase",
+     "must": true
+    },
+    {
+     "name": "惊喜套餐",
+     "nameEn": "Surprise menu",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：Omakase、惊喜套餐",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": "Google reviewers often mention: Omakase, Surprise menu",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 199,
+    "checked": "2026-12",
+    "topics": [
+     "omakase (18)",
+     "Koji's Ramen (3)",
+     "vegan food (19)",
+     "surprise menu (8)",
+     "mango sticky rice (2)",
+     "kimchi gyoza (2)",
+     "red dragon roll (2)",
+     "hibiscus drink (2)",
+     "tapas style (2)",
+     "fusion cuisine (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Koji%20Restaurant%20Parkstra%C3%9Fe%201%2C%2080339%20M%C3%BCnchen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Koji%20Restaurant"
+   }
+  },
+  {
+   "id": "kinchia-sushi-weinbar",
+   "name": "Kinchia - Sushi & Weinbar",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Auenstraße 124, 80469 München",
+   "lat": 48.1214219,
+   "lng": 11.5639411,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    },
+    {
+     "name": "寿司卷",
+     "nameEn": "Sushi rolls",
+     "must": false
+    },
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：酸橘汁腌鱼、寿司卷、唐扬炸鸡",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": "Google reviewers often mention: Ceviche, Sushi rolls, Karaage",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 594,
+    "checked": "2026-12",
+    "topics": [
+     "wine selection (25)",
+     "attentive waiter (13)",
+     "ceviche (7)",
+     "tuna steak (3)",
+     "homemade bao buns (2)",
+     "sushi rolls (5)",
+     "cocktails (25)",
+     "Coziness (2)",
+     "karaage (2)",
+     "creative food (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kinchia%20-%20Sushi%20%26%20Weinbar%20Auenstra%C3%9Fe%20124%2C%2080469%20M%C3%BCnchen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Kinchia%20-%20Sushi%20%26%20Weinbar"
+   }
+  },
+  {
+   "id": "j-bar",
+   "name": "J-Bar",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Maistraße 28, 80337 München",
+   "lat": 48.127525,
+   "lng": 11.5614242,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": true
+    },
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    },
+    {
+     "name": "握寿司",
+     "nameEn": "Nigiri",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：章鱼烧、唐扬炸鸡、煎饺",
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": "Google reviewers often mention: Takoyaki, Karaage, Gyoza",
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 464,
+    "checked": "2026-12",
+    "topics": [
+     "cash only (14)",
+     "takoyaki (13)",
+     "karaage (8)",
+     "izakaya (8)",
+     "authentic Japanese cuisine (11)",
+     "gyoza (14)",
+     "miso eggplant (2)",
+     "authentic food (16)",
+     "salmon teriyaki (2)",
+     "nigiri (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=J-Bar%20Maistra%C3%9Fe%2028%2C%2080337%20M%C3%BCnchen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20J-Bar"
+   }
+  },
+  {
+   "id": "m-der-dantler",
+   "name": "Der Dantler",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "现代料理",
+   "address": "Werinherstraße 15, 81541 München-Obergiesing-Fasangarten",
+   "lat": 48.1154281,
+   "lng": 11.5828781,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "素食套餐",
+     "nameEn": "Vegetarian menu",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐，谷歌评论常提到：素食套餐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026. Google reviewers often mention: Vegetarian menu",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 444,
+    "checked": "2026-12",
+    "topics": [
+     "course menu (23)",
+     "creative menu (20)",
+     "wines (21)",
+     "wine pairing (5)",
+     "creative cuisine (10)",
+     "Wine list (8)",
+     "Pastrami Sandwich (8)",
+     "top-quality food (5)",
+     "vegetarian menu (2)",
+     "attentive staff (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Der%20Dantler%20Werinherstra%C3%9Fe%2015%2C%2081541%20M%C3%BCnchen-Obergiesing-Fasangarten"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Der%20Dantler"
+   }
+  },
+  {
+   "id": "m-le-stollberg",
+   "name": "Le Stollberg",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "经典料理",
+   "address": "Stollbergstraße 2, 80539 München-Altstadt-Lehel",
+   "lat": 48.1361514,
+   "lng": 11.5829336,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐，谷歌 4.8 分（419 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Classic cuisine",
+    "note": "MICHELIN Selected 2026. Google 4.8 (419 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 419,
+    "checked": "2026-12",
+    "topics": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Le%20Stollberg%20Stollbergstra%C3%9Fe%202%2C%2080539%20M%C3%BCnchen-Altstadt-Lehel"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Le%20Stollberg"
+   }
+  },
+  {
+   "id": "m-zauberberg",
+   "name": "Restaurant Zauberberg München",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "创意料理",
+   "address": "Hedwigstraße 14, 80636 München",
+   "lat": 48.1530873,
+   "lng": 11.5408714,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "四道菜套餐",
+     "nameEn": "4-course menu",
+     "must": true
+    },
+    {
+     "name": "惊喜套餐",
+     "nameEn": "Surprise menu",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐，谷歌评论常提到：四道菜套餐、惊喜套餐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Creative",
+    "note": "MICHELIN Selected 2026. Google reviewers often mention: 4-course menu, Surprise menu",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 412,
+    "checked": "2026-12",
+    "topics": [
+     "wine pairing (29)",
+     "4-course menu (8)",
+     "Basil Sorbet (4)",
+     "Amuse-bouche (4)",
+     "wines (21)",
+     "surprise menu (4)",
+     "creative food (9)",
+     "Magic Mountain (3)",
+     "vegetarian dishes (4)",
+     "fine dining (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Zauberberg%20M%C3%BCnchen%20Hedwigstra%C3%9Fe%2014%2C%2080636%20M%C3%BCnchen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Restaurant%20Zauberberg%20M%C3%BCnchen"
+   }
+  },
+  {
+   "id": "m-il-borgo",
+   "name": "Il Borgo",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "Georgenstraße 144, 80797 München-Schwabing-West",
+   "lat": 48.1575735,
+   "lng": 11.5609237,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "五道菜套餐",
+     "nameEn": "5-course menu",
+     "must": false
+    },
+    {
+     "name": "白芦笋",
+     "nameEn": "Asparagus",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐，谷歌评论常提到：五道菜套餐、白芦笋",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Italian",
+    "note": "MICHELIN Selected 2026. Google reviewers often mention: 5-course menu, Asparagus",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 343,
+    "checked": "2026-12",
+    "topics": [
+     "5-course menu (2)",
+     "unique flavors (5)",
+     "humorous staff (2)",
+     "asparagus (2)",
+     "fish dish (2)",
+     "gourmet cuisine (3)",
+     "fresh dishes (2)",
+     "food quality (5)",
+     "Wine list (3)",
+     "presentation (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Il%20Borgo%20Georgenstra%C3%9Fe%20144%2C%2080797%20M%C3%BCnchen-Schwabing-West"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Il%20Borgo"
    }
   },
   {
@@ -1595,214 +2620,15 @@
    }
   },
   {
-   "id": "m-la-bohme",
-   "name": "Steakhaus La Bohème Schwabing",
+   "id": "tou-bakali-mnchen-laim-griec",
+   "name": "Tou Bakali München-Laim",
    "nameZh": "",
    "category": "world",
-   "cuisine": "法式牛排馆",
-   "address": "Leopoldstraße 180, 80804 München-Schwabing-West",
-   "lat": 48.1730342,
-   "lng": 11.5867684,
-   "price": "€€€",
-   "dishes": [
-    {
-     "name": "鞑靼生牛肉",
-     "nameEn": "Tartare",
-     "must": true
-    }
-   ],
-   "note": "米其林推荐，谷歌评论常提到：鞑靼生牛肉",
-   "warn": "比较吵",
-   "tip": null,
-   "michelin": "米其林推荐 2026",
-   "en": {
-    "cuisine": "French steakhouse",
-    "note": "MICHELIN Selected 2026. Google reviewers often mention: Tartare",
-    "warn": "Can be loud",
-    "tip": null,
-    "michelin": "MICHELIN Selected 2026"
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 2621,
-    "checked": "2026-12",
-    "topics": [
-     "Chateaubriand (31)",
-     "outdoor area (6)",
-     "Crémant (12)",
-     "flying buffet (14)",
-     "tartare (12)",
-     "tableside flambé (5)",
-     "attentive staff (23)",
-     "Volume (11)",
-     "sharing menu (8)",
-     "atmosphere (290)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Steakhaus%20La%20Boh%C3%A8me%20Schwabing%20Leopoldstra%C3%9Fe%20180%2C%2080804%20M%C3%BCnchen-Schwabing-West"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Steakhaus%20La%20Boh%C3%A8me%20Schwabing"
-   }
-  },
-  {
-   "id": "m-martinelli",
-   "name": "Ristorante MARTINELLI",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "意大利菜",
-   "address": "Wilhelm-Dieß-Weg 2, 81927 München-Bogenhausen",
-   "lat": 48.1553618,
-   "lng": 11.637266,
-   "price": "€€€",
-   "dishes": [
-    {
-     "name": "海鲜大餐 Seafood Boil",
-     "nameEn": "Seafood boil",
-     "must": true
-    },
-    {
-     "name": "黄瓜沙拉",
-     "nameEn": "Cucumber salad",
-     "must": false
-    },
-    {
-     "name": "生蚝",
-     "nameEn": "Oysters",
-     "must": false
-    },
-    {
-     "name": "唐扬炸鸡",
-     "nameEn": "Karaage",
-     "must": false
-    },
-    {
-     "name": "拉面",
-     "nameEn": "Ramen",
-     "must": false
-    }
-   ],
-   "note": "米其林推荐，谷歌评论常提到：海鲜大餐 Seafood Boil、黄瓜沙拉、生蚝",
-   "warn": null,
-   "tip": null,
-   "michelin": "米其林推荐 2026",
-   "en": {
-    "cuisine": "Italian",
-    "note": "MICHELIN Selected 2026. Google reviewers often mention: Seafood boil, Cucumber salad, Oysters",
-    "warn": null,
-    "tip": null,
-    "michelin": "MICHELIN Selected 2026"
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 448,
-    "checked": "2026-12",
-    "topics": [
-     "seafood boil (65)",
-     "cucumber salad (6)",
-     "sardines (11)",
-     "Salmon Sashimi (17)",
-     "garlic sauce (22)",
-     "Oysters (11)",
-     "karaage (6)",
-     "tempura sardines (3)",
-     "Seafood platter (3)",
-     "ramen (9)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Ristorante%20MARTINELLI%20Wilhelm-Die%C3%9F-Weg%202%2C%2081927%20M%C3%BCnchen-Bogenhausen"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Ristorante%20MARTINELLI"
-   }
-  },
-  {
-   "id": "m-kfer-schnke",
-   "name": "Restaurant Käfer-Schänke",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "时令料理",
-   "address": "Prinzregentenstraße 73/1. Etage, 81675 München",
-   "lat": 48.1405915,
-   "lng": 11.6020464,
-   "price": "€€€",
-   "dishes": [
-    {
-     "name": "皇帝煎饼",
-     "nameEn": "Kaiserschmarrn",
-     "must": true
-    },
-    {
-     "name": "维也纳炸小牛排",
-     "nameEn": "Wiener Schnitzel",
-     "must": true
-    },
-    {
-     "name": "纯素套餐",
-     "nameEn": "Vegan menu",
-     "must": false
-    },
-    {
-     "name": "鸭肉",
-     "nameEn": "Duck",
-     "must": false
-    },
-    {
-     "name": "牛里脊",
-     "nameEn": "Beef fillet",
-     "must": false
-    }
-   ],
-   "note": "米其林推荐，谷歌评论常提到：皇帝煎饼、维也纳炸小牛排、纯素套餐",
-   "warn": null,
-   "tip": null,
-   "michelin": "米其林推荐 2026",
-   "en": {
-    "cuisine": "Seasonal",
-    "note": "MICHELIN Selected 2026. Google reviewers often mention: Kaiserschmarrn, Wiener Schnitzel, Vegan menu",
-    "warn": null,
-    "tip": null,
-    "michelin": "MICHELIN Selected 2026"
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 1449,
-    "checked": "2026-12",
-    "topics": [
-     "Kaiserschmarrn (11)",
-     "Wiener Schnitzel (13)",
-     "private room (12)",
-     "vegan menu (7)",
-     "duck (12)",
-     "cockatoo (3)",
-     "beef fillet (3)",
-     "cloakroom (4)",
-     "Crème brûlée (6)",
-     "Carpaccio (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20K%C3%A4fer-Sch%C3%A4nke%20Prinzregentenstra%C3%9Fe%2073/1.%20Etage%2C%2081675%20M%C3%BCnchen"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Restaurant%20K%C3%A4fer-Sch%C3%A4nke"
-   }
-  },
-  {
-   "id": "m-pageou",
-   "name": "Pageou",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "地中海菜",
-   "address": "Kardinal-Faulhaber-Straße 10, 80333 München-Altstadt-Lehel",
-   "lat": 48.1407058,
-   "lng": 11.5745721,
-   "price": "€€€",
+   "cuisine": "希腊菜",
+   "address": "Helmpertstraße 2, 80687 München-Laim",
+   "lat": 48.1410063,
+   "lng": 11.502778,
+   "price": "€€",
    "dishes": [
     {
      "name": "招牌菜（看谷歌评论高频词）",
@@ -1810,40 +2636,108 @@
      "must": false
     }
    ],
-   "note": "米其林推荐，谷歌 4.6 分（680 条评价）",
+   "note": "谷歌 4.9 分（2,450 条评价）",
    "warn": null,
    "tip": null,
-   "michelin": "米其林推荐 2026",
+   "michelin": null,
    "en": {
-    "cuisine": "Mediterranean",
-    "note": "MICHELIN Selected 2026. Google 4.6 (680 reviews)",
+    "cuisine": "Greek",
+    "note": "Google 4.9 (2,450 reviews)",
     "warn": null,
     "tip": null,
-    "michelin": "MICHELIN Selected 2026"
+    "michelin": null
    },
    "google": {
-    "rating": 4.6,
-    "count": 680,
+    "rating": 4.9,
+    "count": 2450,
     "checked": "2026-12",
     "topics": [
-     "appetizer platter (17)",
-     "vegetarian dishes (22)",
-     "outdoor area (13)",
-     "köfte (3)",
-     "chocolate soufflé (2)",
-     "Beyti kebab (2)",
-     "baby calamari (2)",
-     "outdoor seating (3)",
-     "attentive staff (14)",
-     "Turkish wine (2)"
+     "Gyros with pita and potato wedges (40)",
+     "potato wedges (12)",
+     "outdoor area (9)",
+     "schnapps (11)",
+     "ouzo on the house (10)",
+     "baby calamari (6)",
+     "Galaktoboureko (3)",
+     "beer garden (12)",
+     "dakos (3)",
+     "cozy interior (7)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Pageou%20Kardinal-Faulhaber-Stra%C3%9Fe%2010%2C%2080333%20M%C3%BCnchen-Altstadt-Lehel"
+    "url": "https://www.google.com/maps/search/?api=1&query=Tou%20Bakali%20M%C3%BCnchen-Laim%20Helmpertstra%C3%9Fe%202%2C%2080687%20M%C3%BCnchen-Laim"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Pageou"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Tou%20Bakali%20M%C3%BCnchen-Laim"
+   }
+  },
+  {
+   "id": "echte-brliner-mnchen-giesing",
+   "name": "ECHTE BÄRLINER München-Giesing",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "土耳其菜",
+   "address": "Humboldtstraße 19, 81543 München",
+   "lat": 48.1203449,
+   "lng": 11.5736645,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "小牛肉",
+     "nameEn": "Veal",
+     "must": true
+    },
+    {
+     "name": "土耳其卷饼 Dürüm",
+     "nameEn": "Dürüm",
+     "must": false
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：旋转烤肉 Döner、小牛肉、土耳其卷饼 Dürüm",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": "Google reviewers often mention: Doner kebab, Veal, Dürüm",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1240,
+    "checked": "2026-12",
+    "topics": [
+     "doner kebab (567)",
+     "Berlin style (23)",
+     "Berlin döner (16)",
+     "specialty plate (14)",
+     "veal (42)",
+     "pomegranate syrup (7)",
+     "dürüm (27)",
+     "falafel (15)",
+     "crispy bread (6)",
+     "fresh ayran (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=ECHTE%20B%C3%84RLINER%20M%C3%BCnchen-Giesing%20Humboldtstra%C3%9Fe%2019%2C%2081543%20M%C3%BCnchen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20ECHTE%20B%C3%84RLINER%20M%C3%BCnchen-Giesing"
    }
   },
   {
@@ -1968,6 +2862,122 @@
    }
   },
   {
+   "id": "sultanahmet-koftecisi-mnchen",
+   "name": "Sultanahmet Koftecisi München",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "土耳其菜",
+   "address": "Bayerstraße 91, 80335 München",
+   "lat": 48.1388759,
+   "lng": 11.5514104,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "库纳法甜点",
+     "nameEn": "Kunafa",
+     "must": true
+    },
+    {
+     "name": "扁豆汤",
+     "nameEn": "Lentil soup",
+     "must": true
+    },
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：库纳法甜点、扁豆汤、果仁蜜饼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": "Google reviewers often mention: Kunafa, Lentil soup, Baklava",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 2799,
+    "checked": "2026-12",
+    "topics": [
+     "Köfte (287)",
+     "köfte (217)",
+     "kunafa (47)",
+     "lentil soup (39)",
+     "halal food (57)",
+     "ayran (20)",
+     "köfte mix (6)",
+     "halva (4)",
+     "Piyaz (5)",
+     "baklava (15)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sultanahmet%20Koftecisi%20M%C3%BCnchen%20Bayerstra%C3%9Fe%2091%2C%2080335%20M%C3%BCnchen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Sultanahmet%20Koftecisi%20M%C3%BCnchen"
+   }
+  },
+  {
+   "id": "kalypso-restaurant",
+   "name": "Kalypso restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "希腊菜",
+   "address": "Agnesstraße 8, 80801 München-Schwabing-West",
+   "lat": 48.1573709,
+   "lng": 11.5714831,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "中东拼盘 Mezze",
+     "nameEn": "Mezze",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：中东拼盘 Mezze",
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Greek",
+    "note": "Google reviewers often mention: Mezze",
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 2521,
+    "checked": "2026-12",
+    "topics": [
+     "Greek yogurt on the house (15)",
+     "ouzo on the house (16)",
+     "outdoor area (20)",
+     "baby calamari (4)",
+     "free dessert (6)",
+     "Volume (39)",
+     "free shots (3)",
+     "dessert on the house (7)",
+     "briam (3)",
+     "mezze (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kalypso%20restaurant%20Agnesstra%C3%9Fe%208%2C%2080801%20M%C3%BCnchen-Schwabing-West"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Kalypso%20restaurant"
+   }
+  },
+  {
    "id": "koshari-ahl-kairo",
    "name": "Koshari Ahl Kairo",
    "nameZh": "",
@@ -2007,6 +3017,485 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Koshari%20Ahl%20Kairo"
+   }
+  },
+  {
+   "id": "souxe-meze",
+   "name": "Souxe Meze",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "希腊菜",
+   "address": "Feilitzschstraße 4, 80802 München",
+   "lat": 48.1615412,
+   "lng": 11.5877508,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "哈罗米芝士",
+     "nameEn": "Halloumi",
+     "must": false
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：芝士蛋糕、Tapas、哈罗米芝士",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Greek",
+    "note": "Google reviewers often mention: Cheesecake, Tapas, Halloumi",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1630,
+    "checked": "2026-12",
+    "topics": [
+     "meze (43)",
+     "cheesecake (28)",
+     "outdoor area (19)",
+     "tapas (48)",
+     "Greek tapas (8)",
+     "Halloumi (7)",
+     "taramasalata (3)",
+     "lamb skewer (3)",
+     "octopus (21)",
+     "small plates to share (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Souxe%20Meze%20Feilitzschstra%C3%9Fe%204%2C%2080802%20M%C3%BCnchen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Souxe%20Meze"
+   }
+  },
+  {
+   "id": "lezizel-manti-mnchen-maxvors",
+   "name": "Lezizel Manti München - Maxvorstadt",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "土耳其菜",
+   "address": "Schellingstraße 48, 80799 München",
+   "lat": 48.1509258,
+   "lng": 11.5741418,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "土耳其饺子",
+     "nameEn": "Manti",
+     "must": true
+    },
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：土耳其饺子、饺子 / 丸子",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": "Google reviewers often mention: Manti, Dumplings",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1585,
+    "checked": "2026-12",
+    "topics": [
+     "manti (207)",
+     "vegan manti (33)",
+     "vegan options (75)",
+     "Turkish manti (12)",
+     "toppings (69)",
+     "beef manti (5)",
+     "dumplings (13)",
+     "homemade manti (3)",
+     "friendly female employee (7)",
+     "shepherd's cheese (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Lezizel%20Manti%20M%C3%BCnchen%20-%20Maxvorstadt%20Schellingstra%C3%9Fe%2048%2C%2080799%20M%C3%BCnchen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Lezizel%20Manti%20M%C3%BCnchen%20-%20Maxvorstadt"
+   }
+  },
+  {
+   "id": "burak-gurme",
+   "name": "Burak Gurme",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "土耳其菜",
+   "address": "Riesenfeldstraße 86A, 80809 München",
+   "lat": 48.1853917,
+   "lng": 11.5628914,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "阿达纳烤串",
+     "nameEn": "Adana",
+     "must": true
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：阿达纳烤串、烤肉拼盘",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": "Google reviewers often mention: Adana, Grill platter",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1580,
+    "checked": "2026-12",
+    "topics": [
+     "kokoreç (22)",
+     "Adana (35)",
+     "asado steak (8)",
+     "tomahawk steak (4)",
+     "grill platter (6)",
+     "Kelle paça soup (4)",
+     "complimentary tea (8)",
+     "cig kofte (3)",
+     "Sautéed meat (3)",
+     "attentive staff (18)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Burak%20Gurme%20Riesenfeldstra%C3%9Fe%2086A%2C%2080809%20M%C3%BCnchen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Burak%20Gurme"
+   }
+  },
+  {
+   "id": "meraki-griechisches-restaura",
+   "name": "Meraki",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "希腊菜",
+   "address": "Braystraße 22, 81677 München",
+   "lat": 48.138078,
+   "lng": 11.6120324,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "希腊烤串",
+     "nameEn": "Souvlaki",
+     "must": false
+    },
+    {
+     "name": "炸鱿鱼",
+     "nameEn": "Calamari",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：希腊烤串、炸鱿鱼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Greek",
+    "note": "Google reviewers often mention: Souvlaki, Calamari",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1450,
+    "checked": "2026-12",
+    "topics": [
+     "live music (21)",
+     "Souvlaki (3)",
+     "Meraki (2)",
+     "Greek music (3)",
+     "taramasalata (2)",
+     "Pork gyros (3)",
+     "briam (3)",
+     "calamari (2)",
+     "leg of lamb (2)",
+     "tomato soup (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Meraki%20Braystra%C3%9Fe%2022%2C%2081677%20M%C3%BCnchen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Meraki"
+   }
+  },
+  {
+   "id": "sendlings-spezial-kebap-hous",
+   "name": "Sendling’s Spezial Kebap House Marienplatz München",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "土耳其菜",
+   "address": "Rindermarkt 6, 80331 München",
+   "lat": 48.1359351,
+   "lng": 11.574446,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": true
+    },
+    {
+     "name": "小牛肉",
+     "nameEn": "Veal",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：旋转烤肉 Döner、自制面包、小牛肉",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": "Google reviewers often mention: Doner kebab, Homemade bread, Veal",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1316,
+    "checked": "2026-12",
+    "topics": [
+     "doner kebab (490)",
+     "freshly baked bread (27)",
+     "cozy atmosphere (8)",
+     "homemade bread (24)",
+     "pomegranate seeds (13)",
+     "veal (33)",
+     "steak döner (10)",
+     "seitan sandwich (7)",
+     "beef doner (9)",
+     "crispy bread (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sendling%E2%80%99s%20Spezial%20Kebap%20House%20Marienplatz%20M%C3%BCnchen%20Rindermarkt%206%2C%2080331%20M%C3%BCnchen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Sendling%E2%80%99s%20Spezial%20Kebap%20House%20Marienplatz%20M%C3%BCnchen"
+   }
+  },
+  {
+   "id": "rumeli-restaurant-meze-grill",
+   "name": "Rumeli Restaurant * Meze & Grill",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "土耳其菜",
+   "address": "Landsberger Str. 191, 80687 München",
+   "lat": 48.1410814,
+   "lng": 11.5192438,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "阿达纳烤串",
+     "nameEn": "Adana kebab",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：阿达纳烤串",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": "Google reviewers often mention: Adana kebab",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1302,
+    "checked": "2026-12",
+    "topics": [
+     "outdoor area (3)",
+     "vegan options (20)",
+     "Serkan (6)",
+     "Adana kebab (12)",
+     "vegetarian meze (3)",
+     "stuffed meatballs (3)",
+     "attentive staff (22)",
+     "crispy zucchini (2)",
+     "kebaps (3)",
+     "garlic bread (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Rumeli%20Restaurant%20%2A%20Meze%20%26%20Grill%20Landsberger%20Str.%20191%2C%2080687%20M%C3%BCnchen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Rumeli%20Restaurant%20%2A%20Meze%20%26%20Grill"
+   }
+  },
+  {
+   "id": "lezizel-manti-mnchen-pasing",
+   "name": "Lezizel Manti München - Pasing",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "土耳其菜",
+   "address": "Bäckerstraße 1-3, 81241 München",
+   "lat": 48.1484174,
+   "lng": 11.4622437,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "土耳其饺子",
+     "nameEn": "Manti",
+     "must": true
+    },
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：土耳其饺子、饺子 / 丸子",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": "Google reviewers often mention: Manti, Dumplings",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1289,
+    "checked": "2026-12",
+    "topics": [
+     "manti (182)",
+     "vegetarian manti (21)",
+     "vegan options (67)",
+     "dumplings (21)",
+     "beef manti (7)",
+     "toppings (44)",
+     "ayran (7)",
+     "homemade manti (2)",
+     "tender dough (2)",
+     "manti bowl (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Lezizel%20Manti%20M%C3%BCnchen%20-%20Pasing%20B%C3%A4ckerstra%C3%9Fe%201-3%2C%2081241%20M%C3%BCnchen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Lezizel%20Manti%20M%C3%BCnchen%20-%20Pasing"
+   }
+  },
+  {
+   "id": "ali-bey-restaurant",
+   "name": "Ali Bey Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "土耳其菜",
+   "address": "Schraudolphstraße 44, 80799 München",
+   "lat": 48.155204,
+   "lng": 11.574525,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "库纳法甜点",
+     "nameEn": "Kunafa",
+     "must": true
+    },
+    {
+     "name": "阿达纳烤串",
+     "nameEn": "Adana kebab",
+     "must": true
+    },
+    {
+     "name": "羊排",
+     "nameEn": "Lamb chops",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：库纳法甜点、阿达纳烤串、羊排",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": "Google reviewers often mention: Kunafa, Adana kebab, Lamb chops",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1265,
+    "checked": "2026-12",
+    "topics": [
+     "Beyti (20)",
+     "kunafa (20)",
+     "outdoor area (6)",
+     "liver (17)",
+     "Lavash bread (5)",
+     "meze (12)",
+     "stone oven (7)",
+     "Adana kebab (13)",
+     "Lamb chops (7)",
+     "Raki (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ali%20Bey%20Restaurant%20Schraudolphstra%C3%9Fe%2044%2C%2080799%20M%C3%BCnchen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Ali%20Bey%20Restaurant"
    }
   },
   {
@@ -2065,6 +3554,112 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Forty%20Four%20Burger%20%26%20Bar"
+   }
+  },
+  {
+   "id": "nostos-taverna",
+   "name": "NOSTOS TAVERNA",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "希腊菜",
+   "address": "Schleißheimer Str. 303, 80809 München-Milbertshofen-Am Hart",
+   "lat": 48.1835396,
+   "lng": 11.5662851,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：章鱼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Greek",
+    "note": "Google reviewers often mention: Octopus",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1213,
+    "checked": "2026-12",
+    "topics": [
+     "Greek wines (8)",
+     "cigars (14)",
+     "live music (9)",
+     "rack of lamb (2)",
+     "sea bream (4)",
+     "Greek flair (10)",
+     "mezedes (3)",
+     "anchovies (2)",
+     "lovingly prepared dishes (2)",
+     "octopus (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=NOSTOS%20TAVERNA%20Schlei%C3%9Fheimer%20Str.%20303%2C%2080809%20M%C3%BCnchen-Milbertshofen-Am%20Hart"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20NOSTOS%20TAVERNA"
+   }
+  },
+  {
+   "id": "taverne-nefeli",
+   "name": "Taverne Nefeli",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "希腊菜",
+   "address": "Berger-Kreuz-Straße 26, 81735 München",
+   "lat": 48.1152023,
+   "lng": 11.6254398,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.8 分（1,200 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Greek",
+    "note": "Google 4.8 (1,200 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1200,
+    "checked": "2026-12",
+    "topics": [
+     "belly dancer (22)",
+     "beer garden (7)",
+     "outdoor area (9)",
+     "ouzo on the house (3)",
+     "Coziness (5)",
+     "unlimited wine (2)",
+     "dessert on the house (2)",
+     "music volume (2)",
+     "bifteki (3)",
+     "online ordering (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Taverne%20Nefeli%20Berger-Kreuz-Stra%C3%9Fe%2026%2C%2081735%20M%C3%BCnchen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Taverne%20Nefeli"
    }
   },
   {
@@ -2128,6 +3723,228 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Restaurant%20Roma%20M%C3%BCnchen"
+   }
+  },
+  {
+   "id": "apla-funky-griechisches-rest",
+   "name": "apla'funky - Griechisches Restaurant München",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "希腊菜",
+   "address": "Buttermelcherstraße 21, 80469 München",
+   "lat": 48.1321775,
+   "lng": 11.5795341,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    },
+    {
+     "name": "炸鱿鱼",
+     "nameEn": "Calamari",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：章鱼、炸鱿鱼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Greek",
+    "note": "Google reviewers often mention: Octopus, Calamari",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 501,
+    "checked": "2026-12",
+    "topics": [
+     "modern Greek cuisine (11)",
+     "angel ice cream (2)",
+     "Greek flair (6)",
+     "creative cuisine (3)",
+     "octopus (11)",
+     "grilled octopus (3)",
+     "bifteki (3)",
+     "food presentation (7)",
+     "calamari (6)",
+     "Food quality (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=apla%27funky%20-%20Griechisches%20Restaurant%20M%C3%BCnchen%20Buttermelcherstra%C3%9Fe%2021%2C%2080469%20M%C3%BCnchen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20apla%27funky%20-%20Griechisches%20Restaurant%20M%C3%BCnchen"
+   }
+  },
+  {
+   "id": "lezizel-manti-mnchen-stachus",
+   "name": "Lezizel Manti München - Stachus Passagen",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "土耳其菜",
+   "address": "Karlsplatz 25, 80335 München",
+   "lat": 48.1396148,
+   "lng": 11.5646518,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "土耳其饺子",
+     "nameEn": "Manti",
+     "must": true
+    },
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：土耳其饺子、饺子 / 丸子",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": "Google reviewers often mention: Manti, Dumplings",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 998,
+    "checked": "2026-12",
+    "topics": [
+     "manti (120)",
+     "vegan options (30)",
+     "Turkish manti (7)",
+     "dumplings (15)",
+     "manti with meat (3)",
+     "vegetarian manti (12)",
+     "lezizel (3)",
+     "toppings (27)",
+     "homemade ayran (2)",
+     "pickles (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Lezizel%20Manti%20M%C3%BCnchen%20-%20Stachus%20Passagen%20Karlsplatz%2025%2C%2080335%20M%C3%BCnchen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Lezizel%20Manti%20M%C3%BCnchen%20-%20Stachus%20Passagen"
+   }
+  },
+  {
+   "id": "restaurant-harem",
+   "name": "Restaurant Harem",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "土耳其菜",
+   "address": "Allacher Str. 177, 80997 München-Allach-Untermenzing",
+   "lat": 48.1797187,
+   "lng": 11.4855493,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "炭烤",
+     "nameEn": "Charcoal grill",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：炭烤",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": "Google reviewers often mention: Charcoal grill",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 848,
+    "checked": "2026-12",
+    "topics": [
+     "beer garden (27)",
+     "charcoal grill (8)",
+     "outdoor area (4)",
+     "House Specialty Künefe (16)",
+     "mixed grill platter (6)",
+     "saddle of lamb (4)",
+     "Adana Kebab – Minced Meat Skewer (3)",
+     "conservatory (6)",
+     "raki (2)",
+     "cozy garden (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Harem%20Allacher%20Str.%20177%2C%2080997%20M%C3%BCnchen-Allach-Untermenzing"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Restaurant%20Harem"
+   }
+  },
+  {
+   "id": "pelagos-taverna",
+   "name": "Pelagos Taverna",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "希腊菜",
+   "address": "Senftenauerstraße 187, 80689 München-Hadern",
+   "lat": 48.1281479,
+   "lng": 11.4750861,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.8 分（847 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Greek",
+    "note": "Google 4.8 (847 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 847,
+    "checked": "2026-12",
+    "topics": [
+     "Greek yogurt (5)",
+     "Gyros - Baby Calamari (2)",
+     "fish platter (3)",
+     "galaktoboureko (2)",
+     "beer garden (4)",
+     "cozy interior (3)",
+     "Coziness (2)",
+     "high-quality ingredients (2)",
+     "yogurt with honey (2)",
+     "birthday parties (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Pelagos%20Taverna%20Senftenauerstra%C3%9Fe%20187%2C%2080689%20M%C3%BCnchen-Hadern"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Pelagos%20Taverna"
    }
   },
   {
@@ -2262,6 +4079,59 @@
    }
   },
   {
+   "id": "taverna-limani",
+   "name": "Taverna Limani",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "希腊菜",
+   "address": "Rotdornstraße 2, 81547 München-Untergiesing-Harlaching",
+   "lat": 48.1002888,
+   "lng": 11.5799318,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "羊肉串",
+     "nameEn": "Lamb skewers",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：羊肉串",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Greek",
+    "note": "Google reviewers often mention: Lamb skewers",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 2280,
+    "checked": "2026-12",
+    "topics": [
+     "Greek taverna (13)",
+     "best Greek restaurant in Munich (9)",
+     "outdoor area (11)",
+     "lamb skewers (3)",
+     "beer garden (11)",
+     "tarama (3)",
+     "Limani-Burger (2)",
+     "ouzo on the house (4)",
+     "dip platter (2)",
+     "bifteki (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Taverna%20Limani%20Rotdornstra%C3%9Fe%202%2C%2081547%20M%C3%BCnchen-Untergiesing-Harlaching"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Taverna%20Limani"
+   }
+  },
+  {
    "id": "wai-s-kitchen",
    "name": "Wai's Kitchen",
    "nameZh": "",
@@ -2327,6 +4197,59 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Wai%27s%20Kitchen"
+   }
+  },
+  {
+   "id": "taverna-naxos",
+   "name": "Taverna Naxos",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "餐厅",
+   "address": "Verdistraße 33, 81247 München-Pasing-Obermenzing",
+   "lat": 48.163891,
+   "lng": 11.4791183,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "希腊烤肉 Gyros",
+     "nameEn": "Gyros",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：希腊烤肉 Gyros",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google reviewers often mention: Gyros",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1887,
+    "checked": "2026-12",
+    "topics": [
+     "gluten-free pita (19)",
+     "gluten-free food (152)",
+     "celiac-friendly (93)",
+     "Greek food (95)",
+     "gyros (40)",
+     "tzatziki (15)",
+     "Mango Tiramisu (11)",
+     "terrace (20)",
+     "portions (40)",
+     "attentive staff (17)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Taverna%20Naxos%20Verdistra%C3%9Fe%2033%2C%2081247%20M%C3%BCnchen-Pasing-Obermenzing"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%85%95%E5%B0%BC%E9%BB%91%20Taverna%20Naxos"
    }
   },
   {
