@@ -384,9 +384,11 @@
      "src": "menu"
     },
     {
-     "name": "红薯条",
-     "nameEn": "Sweet potato fries",
-     "must": false
+     "name": "窖藏皮尔森",
+     "nameEn": "Keller pils",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -2330,6 +2332,13 @@
      "orig": "Gebratener Reis Mit Schweinebauch",
      "must": false,
      "src": "menu"
+    },
+    {
+     "name": "椰丝斑斓卷",
+     "nameEn": "Dadar Gulung",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -2526,6 +2535,13 @@
      "name": "椰汁咖喱鸭饭",
      "nameEn": "Duck coconut curry with rice",
      "orig": "C16 Ente Reis Gemüse Kokos Curry",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌豪华寿司",
+     "nameEn": "House deluxe sushi",
+     "orig": "Hanoi Deli Deluxe Sushi",
      "must": false,
      "src": "menu"
     }
@@ -2957,9 +2973,11 @@
      "src": "menu"
     },
     {
-     "name": "韩式饺子",
-     "nameEn": "Mandu",
-     "must": false
+     "name": "韩式烤鸡",
+     "nameEn": "Dak Bulgogi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -4359,7 +4377,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20Tashi%20tibetisches%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "泡菜",
+     "nameEn": "Kimchi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：泡菜",
+    "Google reviewers often mention: Kimchi"
+   ]
   },
   {
    "id": "greta-s",
@@ -4417,7 +4446,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20Greta%27s"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": true
+    },
+    {
+     "name": "贝果",
+     "nameEn": "Bagel",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：华夫饼、贝果",
+    "Google reviewers often mention: Waffles, Bagel"
+   ]
   },
   {
    "id": "coockie-s",
@@ -4475,7 +4520,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20Coockie%27s"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "纸杯蛋糕",
+     "nameEn": "Cupcakes",
+     "must": true
+    },
+    {
+     "name": "马卡龙",
+     "nameEn": "Macarons",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：纸杯蛋糕、马卡龙",
+    "Google reviewers often mention: Cupcakes, Macarons"
+   ]
   },
   {
    "id": "another-coffee-shop",
@@ -4548,7 +4609,38 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20another%20coffee%20shop"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": true
+    },
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": false
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    },
+    {
+     "name": "精品咖啡",
+     "nameEn": "Specialty coffee",
+     "must": false
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Flat White、胡萝卜蛋糕、卡布奇诺",
+    "Google reviewers often mention: Flat white, Carrot cake, Cappuccino"
+   ]
   },
   {
    "id": "bab-maria-oma-maria-ein-tell",
@@ -4601,7 +4693,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20BAB%27%20MARIA%20%28OMA%20MARIA%29.%20Ein%20Teller%20voller%20Heimat.%20Die%20erste%20traditionelle%20ukrainische%20K%C3%BCche%20in%20Bremen.%20Seit%202019."
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "俄式饺子",
+     "nameEn": "Pelmeni",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：俄式饺子",
+    "Google reviewers often mention: Pelmeni"
+   ]
   },
   {
    "id": "caf-trtchen",
@@ -4659,7 +4762,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20Caf%C3%A9%20T%C3%B6rtchen"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffle",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、华夫饼",
+    "Google reviewers often mention: Cake, Waffle"
+   ]
   },
   {
    "id": "caf-niki",
@@ -4727,7 +4846,33 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20Caf%C3%A9%20Niki"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": false
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    },
+    {
+     "name": "印度奶茶",
+     "nameEn": "Chai latte",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、果仁蜜饼、芝士蛋糕",
+    "Google reviewers often mention: Cake, Baklava, Cheesecake"
+   ]
   },
   {
    "id": "fr-elise-kaffeebar",
@@ -4790,7 +4935,28 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20F%C3%BCr%20Elise%20Kaffeebar"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": true
+    },
+    {
+     "name": "土耳其炒蛋",
+     "nameEn": "Menemen",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、华夫饼、土耳其炒蛋",
+    "Google reviewers often mention: Cake, Waffles, Menemen"
+   ]
   },
   {
    "id": "kaffeeladen-bremen",
@@ -4853,7 +5019,28 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20Kaffeeladen%20Bremen"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": false
+    },
+    {
+     "name": "燕麦粥",
+     "nameEn": "Porridge",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、胡萝卜蛋糕、燕麦粥",
+    "Google reviewers often mention: Cake, Carrot cake, Porridge"
+   ]
   },
   {
    "id": "kaffee-rsterei-hemken",
@@ -4906,7 +5093,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20Kaffee-R%C3%B6sterei%20Hemken"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（179 条评价）",
+    "Google 4.9 (179 reviews)"
+   ]
   },
   {
    "id": "lavasch-bckerei",
@@ -4969,7 +5167,28 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20LAVASCH%20B%C3%84CKEREI"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "土耳其薄饼",
+     "nameEn": "Lahmacun",
+     "must": true
+    },
+    {
+     "name": "土耳其船形饼",
+     "nameEn": "Pide",
+     "must": true
+    },
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：土耳其薄饼、土耳其船形饼、果仁蜜饼",
+    "Google reviewers often mention: Lahmacun, Pide, Baklava"
+   ]
   },
   {
    "id": "bckerei-markwort",
@@ -5027,7 +5246,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20B%C3%A4ckerei%20Markwort"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "小面包",
+     "nameEn": "Bread rolls",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：小面包、可颂",
+    "Google reviewers often mention: Bread rolls, Croissants"
+   ]
   },
   {
    "id": "m-bar-rique-winehouse",
@@ -5080,7 +5315,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20BAR%20RIQUE%20Winehouse"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "酸种面包",
+     "nameEn": "Sourdough bread",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：酸种面包",
+    "MICHELIN Selected 2026. Google reviewers often mention: Sourdough bread"
+   ]
   },
   {
    "id": "danny-rockbar-bremen",
@@ -5133,7 +5379,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20Danny%20Rockbar%20-%20Bremen"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（744 条评价）",
+    "Google 4.8 (744 reviews)"
+   ]
   },
   {
    "id": "atlantic-grand-hotel-bremen",
@@ -5175,7 +5432,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20ATLANTIC%20Grand%20Hotel%20Bremen"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（2,389 条评价）",
+    "Google 4.7 (2,389 reviews)"
+   ]
   },
   {
    "id": "urban-grill-bremen",
@@ -5248,7 +5516,38 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20Urban%20Grill%20Bremen"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "中东拼盘 Mezze",
+     "nameEn": "Mezze",
+     "must": true
+    },
+    {
+     "name": "桌边烤肉",
+     "nameEn": "Table grill",
+     "must": true
+    },
+    {
+     "name": "羊肉",
+     "nameEn": "Lamb",
+     "must": false
+    },
+    {
+     "name": "土耳其薄饼",
+     "nameEn": "Lahmacun",
+     "must": false
+    },
+    {
+     "name": "库纳法甜点",
+     "nameEn": "Kunafa",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：中东拼盘 Mezze、桌边烤肉、羊肉",
+    "Google reviewers often mention: Mezze, Table grill, Lamb"
+   ]
   },
   {
    "id": "friends-bar",
@@ -5301,7 +5600,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20FRIENDS%20Bar"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒",
+    "Google reviewers often mention: Cocktails"
+   ]
   },
   {
    "id": "schwarzer-hermann",
@@ -5359,7 +5669,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20Schwarzer%20Hermann"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": false
+    },
+    {
+     "name": "土豆沙拉",
+     "nameEn": "Potato salad",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：火焰薄饼、土豆沙拉",
+    "Google reviewers often mention: Flammkuchen, Potato salad"
+   ]
   },
   {
    "id": "perlen-primaten-bar",
@@ -5412,7 +5738,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20Perlen%20%26%20Primaten%20Bar"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（238 条评价）",
+    "Google 4.8 (238 reviews)"
+   ]
   },
   {
    "id": "schnoor-destille",
@@ -5465,7 +5802,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20Schnoor-Destille"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（229 条评价）",
+    "Google 4.8 (229 reviews)"
+   ]
   },
   {
    "id": "spitzen-gebel-bremen",
@@ -5518,7 +5866,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20Spitzen%20Gebel%20-%20Bremen"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（881 条评价）",
+    "Google 4.6 (881 reviews)"
+   ]
   },
   {
    "id": "niro",
@@ -5576,7 +5935,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20%C3%93niro"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "披萨",
+     "nameEn": "Pizza",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒、披萨",
+    "Google reviewers often mention: Cocktails, Pizza"
+   ]
   },
   {
    "id": "lemon-lounge-bremen",
@@ -5634,7 +6009,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20Lemon%20Lounge%20Bremen"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "创意鸡尾酒",
+     "nameEn": "Fancy cocktails",
+     "must": true
+    },
+    {
+     "name": "无酒精鸡尾酒",
+     "nameEn": "Non-alcoholic cocktails",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：创意鸡尾酒、无酒精鸡尾酒",
+    "Google reviewers often mention: Fancy cocktails, Non-alcoholic cocktails"
+   ]
   },
   {
    "id": "olive-brot-und-wein",
@@ -5692,7 +6083,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20Olive%20Brot%20und%20Wein"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wine",
+     "must": true
+    },
+    {
+     "name": "前菜拼盘",
+     "nameEn": "Antipasti",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：葡萄酒、前菜拼盘",
+    "Google reviewers often mention: Wine, Antipasti"
+   ]
   },
   {
    "id": "engel-weincaf-weinbar-bremen",
@@ -5760,7 +6167,33 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20Engel%20WeinCaf%C3%A9%20/%20Weinbar%20Bremen"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": false
+    },
+    {
+     "name": "乡村面包",
+     "nameEn": "Country bread",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：火焰薄饼、卡布奇诺、蛋糕",
+    "Google reviewers often mention: Flammkuchen, Cappuccino, Cake"
+   ]
   }
  ]
 }

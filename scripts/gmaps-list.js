@@ -32,7 +32,7 @@ const entry = (await listTaskSpaces()).find((s) => s.name === NAME);
 const task = entry ? (entry.ownership === "user" ? await claimTaskSpace(NAME) : await useTaskSpace(NAME)) : await createTaskSpace(NAME);
 const page = task.page("p1");
 for (const [cat, qs] of Object.entries(CATS)) for (const q of qs) {
-  const key = `${cat}|${q}`; if (out[key]) continue;
+  const key = `${cat}|${q}`; if (out[key]?.length) continue;
   try {
   await page.goto("https://www.google.com/maps/search/" + encodeURIComponent(`${q} ${CNAME}`) + "?hl=en", { timeout: 30000 }).catch(() => {});
   await page.waitForFunction(() => document.querySelector('[role=feed] a.hfpxzc'), undefined, { timeout: 15000 }).catch(() => {});
