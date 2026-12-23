@@ -12,6 +12,558 @@
  ],
  "shops": [
   {
+   "id": "m-le-chantecler",
+   "name": "Le Chantecler",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "37 Prom. des Anglais, 06000 Nice",
+   "lat": 43.6944349,
+   "lng": 7.2580579,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "冰淇淋与雪葩",
+     "nameEn": "Ice creams and sorbets",
+     "orig": "Glaces Et Sorbets Du Negresco",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "农家小牛胸腺",
+     "nameEn": "Farm veal sweetbreads",
+     "orig": "Ris de Veau Fermier",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "惊喜套餐",
+     "nameEn": "Surprise menu",
+     "must": false
+    },
+    {
+     "name": "生蚝配鱼子酱",
+     "nameEn": "Oysters with Caviar",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鲈鱼与生蚝",
+     "nameEn": "Sea Bass and Oyster",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 343,
+    "checked": "2026-12",
+    "topics": [
+     "5-course tasting menu (10)",
+     "pianist (15)",
+     "fine dining (29)",
+     "Chef Virginie Basselot (7)",
+     "olive oil dessert (2)",
+     "surprise menu (6)",
+     "historic site (3)",
+     "Amuse-bouches (2)",
+     "customized menu (2)",
+     "sommelier (25)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Le%20Chantecler%2037%20Prom.%20des%20Anglais%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Le%20Chantecler"
+   },
+   "dishesTopic": [
+    {
+     "name": "惊喜套餐",
+     "nameEn": "Surprise menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：惊喜套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Surprise menu"
+   ]
+  },
+  {
+   "id": "m-flaveur",
+   "name": "Flaveur",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "创意料理",
+   "address": "25 Rue Gubernatis, 06000 Nice",
+   "lat": 43.7012793,
+   "lng": 7.2717767,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "品鉴小盘",
+     "nameEn": "Tasting Plates",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "龙虾",
+     "nameEn": "Lobster",
+     "orig": "Homard",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鱼子酱",
+     "nameEn": "Caviar",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "槟榔叶风味小甜点",
+     "nameEn": "Paan-style petits fours",
+     "orig": "Mignardises Like A Pan Massala",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林二星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林二星 2026",
+   "en": {
+    "cuisine": "Creative",
+    "note": "MICHELIN 2 Stars 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 2 Stars 2026"
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 449,
+    "checked": "2026-12",
+    "topics": [
+     "fine dining (61)",
+     "humility of the chefs (2)",
+     "press cake (6)",
+     "menu exploration (2)",
+     "talented chefs (3)",
+     "spices (18)",
+     "texture discovery (2)",
+     "artistic cuisine (2)",
+     "amuse bouche (6)",
+     "chef's attitude (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Flaveur%2025%20Rue%20Gubernatis%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Flaveur"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林二星，谷歌 4.4 分（449 条评价）",
+    "MICHELIN 2 Stars 2026. Google 4.4 (449 reviews)"
+   ]
+  },
+  {
+   "id": "m-l-aromate",
+   "name": "L'Aromate Nice",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "2 Rue Gustave Deloye, 06000 Nice",
+   "lat": 43.6992588,
+   "lng": 7.269921,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "蔬菜酥配沙拉",
+     "nameEn": "Vegetable pastry with salad",
+     "orig": "Vegetable Pastry and Salad Appetiz",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "香草芦笋",
+     "nameEn": "Asparagus with Herbs",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "坚果脆皮鱼",
+     "nameEn": "Nut-crusted fish",
+     "orig": "Nut Crusted Fish with Sauce",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "朗姆巴巴",
+     "nameEn": "Rum baba",
+     "orig": "Baba Au Rhum",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 177,
+    "checked": "2026-12",
+    "topics": [
+     "zucchini (7)",
+     "michelin star (22)",
+     "sofas (2)",
+     "eggplant starter (2)",
+     "open kitchen (2)",
+     "original dishes (2)",
+     "wine pairing (13)",
+     "open kitchen (6)",
+     "elegant setting (2)",
+     "amuse-bouche (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=L%27Aromate%20Nice%202%20Rue%20Gustave%20Deloye%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20L%27Aromate%20Nice"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：品鉴套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu"
+   ]
+  },
+  {
+   "id": "m-picentre",
+   "name": "Épicentre Nice",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "8 Rue Fodéré, 06300 Nice",
+   "lat": 43.6990414,
+   "lng": 7.2857042,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "刺身前菜",
+     "nameEn": "Sashimi Appetizer",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤鸭配蔬菜泥",
+     "nameEn": "Roasted Duck with Vegetable Puree",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "番茄沙拉",
+     "nameEn": "Tomato Salad",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "香草扇贝柠汁腌",
+     "nameEn": "Scallop ceviche",
+     "orig": "Scallop Ceviche with Herbs",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 562,
+    "checked": "2026-12",
+    "topics": [
+     "spices (92)",
+     "food and wine pairing (11)",
+     "intimate setting (6)",
+     "7 spices menu (5)",
+     "chef's table (6)",
+     "elegant setting (3)",
+     "chef selim m’nasri (3)",
+     "original dishes (14)",
+     "elaborate dishes (9)",
+     "kitchen view (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=%C3%89picentre%20Nice%208%20Rue%20Fod%C3%A9r%C3%A9%2C%2006300%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20%C3%89picentre%20Nice"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌 4.9 分（562 条评价）",
+    "MICHELIN 1 Star 2026. Google 4.9 (562 reviews)"
+   ]
+  },
+  {
+   "id": "m-les-agitateurs",
+   "name": "Les Agitateurs - restaurant gastronomique",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "创意料理",
+   "address": "24 Rue Bonaparte, 06300 Nice",
+   "lat": 43.7005154,
+   "lng": 7.2843481,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "羊肚菌料理",
+     "nameEn": "Morel dish",
+     "orig": "Morille Qui Prends Aux Tripes",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜品鉴",
+     "nameEn": "Assorted Seafood Tasting",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolate",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "面包",
+     "nameEn": "Bread",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Creative",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1573,
+    "checked": "2026-12",
+    "topics": [
+     "inventive cuisine (54)",
+     "michelin star (27)",
+     "pleasant setting (5)",
+     "amuse bouche (7)",
+     "Petit fours (8)",
+     "Originality of the dishes (25)",
+     "food presentation (24)",
+     "wine pairing (37)",
+     "refined cuisine (27)",
+     "sommelier (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Les%20Agitateurs%20-%20restaurant%20gastronomique%2024%20Rue%20Bonaparte%2C%2006300%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Les%20Agitateurs%20-%20restaurant%20gastronomique"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：品鉴套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu"
+   ]
+  },
+  {
+   "id": "m-jan",
+   "name": "Restaurant JAN",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "创意料理",
+   "address": "12 Rue Lascaris, 06300 Nice",
+   "lat": 43.6998607,
+   "lng": 7.2848981,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "奶酪",
+     "nameEn": "Cheeses",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪品鉴",
+     "nameEn": "Cheese Tasting Table",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蘑菇",
+     "nameEn": "Mushroom",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "布丁挞配热巧克力",
+     "nameEn": "Flan and Hot Chocolate",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Creative",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1258,
+    "checked": "2026-12",
+    "topics": [
+     "South African wines (10)",
+     "michelin star (98)",
+     "south african cuisine (44)",
+     "wine pairing (92)",
+     "cheese course (17)",
+     "biltong (7)",
+     "bobotie (5)",
+     "diamond menu (5)",
+     "non-alcoholic pairing (5)",
+     "cheese pairings (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20JAN%2012%20Rue%20Lascaris%2C%2006300%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Restaurant%20JAN"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：品鉴套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu"
+   ]
+  },
+  {
    "id": "m-onice",
    "name": "ONICE",
    "nameZh": "",
@@ -101,6 +653,99 @@
    "noteTopic": [
     "米其林一星，谷歌评论常提到：羊肉",
     "MICHELIN 1 Star 2026. Google reviewers often mention: Lamb"
+   ]
+  },
+  {
+   "id": "x-lantica",
+   "name": "L'antica",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "法式牛排馆",
+   "address": "13 Av. Auber, 06000 Nice",
+   "lat": 43.7007236,
+   "lng": 7.2613438,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "羊排",
+     "nameEn": "Lamb chops",
+     "must": true
+    },
+    {
+     "name": "鱿鱼洋蓟沙拉",
+     "nameEn": "Squid and Artichokes Salad",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼塔塔配牛油果泥",
+     "nameEn": "Tuna Tartare and Mashed Avocado",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "一公斤战斧牛排",
+     "nameEn": "Côte de bœuf (1 kg)",
+     "orig": "Côte de Boeuf 1kg",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛横膈膜排",
+     "nameEn": "Onglet steak",
+     "orig": "Onglet de Boeuf",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "French steakhouse",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 2622,
+    "checked": "2026-12",
+    "topics": [
+     "grilled octopus (22)",
+     "ribeye (20)",
+     "outdoor seating (5)",
+     "mixed grill (38)",
+     "hanger steak (18)",
+     "pleasant setting (5)",
+     "truffle sauce (9)",
+     "wood-fired grilled meats (11)",
+     "lamb chops (9)",
+     "ribeye steak (17)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=L%27antica%2013%20Av.%20Auber%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": "小红书推荐：能看厨师现场烤牛排和章鱼，牛排熟度可选",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20L%27antica"
+   },
+   "dishesTopic": [
+    {
+     "name": "羊排",
+     "nameEn": "Lamb chops",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：羊排",
+    "Google reviewers often mention: Lamb chops"
    ]
   },
   {
@@ -796,6 +1441,108 @@
    ]
   },
   {
+   "id": "le-panier",
+   "name": "Le Panier",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "法国菜",
+   "address": "5 Rue Barillerie, 06300 Nice",
+   "lat": 43.6958353,
+   "lng": 7.2769198,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "惊喜套餐",
+     "nameEn": "Surprise menu",
+     "must": true
+    },
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "低温蛋配蘑菇泡沫",
+     "nameEn": "Slow-cooked egg with mushroom espuma",
+     "orig": "Perfect Egg Urilak Mustroomd Espuma",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "白鱼配茴香泥",
+     "nameEn": "White Fish with Fennel Puree",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芭菲",
+     "nameEn": "Parfait",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "多宝鱼柳",
+     "nameEn": "Turbot fillet",
+     "orig": "Turbot Filet And Roasted Sprawnd C",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "French",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 3340,
+    "checked": "2026-12",
+    "topics": [
+     "surprise menu (54)",
+     "outdoor seating (18)",
+     "wine pairing (60)",
+     "pleasant setting (8)",
+     "tasting menu (131)",
+     "mezzanine (25)",
+     "amuse bouche (12)",
+     "blind tasting menu (20)",
+     "original cuisine (39)",
+     "wine selection (33)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Le%20Panier%205%20Rue%20Barillerie%2C%2006300%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Le%20Panier"
+   },
+   "dishesTopic": [
+    {
+     "name": "惊喜套餐",
+     "nameEn": "Surprise menu",
+     "must": true
+    },
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：惊喜套餐、品鉴套餐",
+    "Google reviewers often mention: Surprise menu, Tasting menu"
+   ]
+  },
+  {
    "id": "les-mimosas-du-cours",
    "name": "Les mimosas du cours",
    "nameZh": "",
@@ -885,6 +1632,118 @@
    "noteTopic": [
     "谷歌评论常提到：土豆团子 Gnocchi",
     "Google reviewers often mention: Gnocchi"
+   ]
+  },
+  {
+   "id": "chez-mireille",
+   "name": "Chez Mireille",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "餐厅",
+   "address": "19 Bd Raimbaldi, 06000 Nice",
+   "lat": 43.7064761,
+   "lng": 7.267095,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "西班牙海鲜饭",
+     "nameEn": "Paella",
+     "must": true
+    },
+    {
+     "name": "海鲜",
+     "nameEn": "Seafood",
+     "must": true
+    },
+    {
+     "name": "大虾海鲜饭",
+     "nameEn": "Scampi paella",
+     "orig": "La Paella Scampi",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "加泰罗尼亚焦糖奶油",
+     "nameEn": "Crème catalane",
+     "orig": "Creme Catalane",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "皇家海鲜饭",
+     "nameEn": "Paella royale",
+     "orig": "La Paella Royale",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冰淇淋杯",
+     "nameEn": "Ice cream sundae",
+     "orig": "Coupe de Glace",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1869,
+    "checked": "2026-12",
+    "topics": [
+     "paella (929)",
+     "seafood (66)",
+     "mussels (8)",
+     "tiramisu (27)",
+     "chorizo (18)",
+     "kind staff (63)",
+     "portion size (73)",
+     "fresh seafood (17)",
+     "Paella Mireille (7)",
+     "Seafood pasta (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Chez%20Mireille%2019%20Bd%20Raimbaldi%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Chez%20Mireille"
+   },
+   "dishesTopic": [
+    {
+     "name": "西班牙海鲜饭",
+     "nameEn": "Paella",
+     "must": true
+    },
+    {
+     "name": "海鲜",
+     "nameEn": "Seafood",
+     "must": true
+    },
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": false
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西班牙海鲜饭、海鲜、青口贝",
+    "Google reviewers often mention: Paella, Seafood, Mussels"
    ]
   },
   {
@@ -1472,47 +2331,38 @@
    ]
   },
   {
-   "id": "lavomatique",
-   "name": "Lavomatique",
+   "id": "kooc-tea",
+   "name": "KOOC TEA",
    "nameZh": "",
-   "category": "french",
-   "cuisine": "餐厅",
-   "address": "11 Rue du Pont Vieux, 06300 Nice",
-   "lat": 43.697563,
-   "lng": 7.276191,
-   "price": "€€€",
+   "category": "chinese",
+   "cuisine": "台湾菜",
+   "address": "9 Av. du Marechal Foch, 06000 Nice",
+   "lat": 43.7035634,
+   "lng": 7.2700695,
+   "price": "€€",
    "dishes": [
     {
-     "name": "小牛腰肉配茄子",
-     "nameEn": "Hanger steak with eggplant",
-     "orig": "Young Beef Hanger Steak Eggplant",
+     "name": "虾饺",
+     "nameEn": "Steamed shrimp dumplings",
+     "orig": "蒸蝦餃",
      "must": true,
      "src": "menu"
     },
     {
-     "name": "鸡肉",
-     "nameEn": "Chicken",
-     "orig": null,
+     "name": "炭烤猪肉三明治",
+     "nameEn": "Charcoal pork sandwich",
+     "orig": "炭豬三明治",
      "must": true,
      "src": "menu"
     },
     {
-     "name": "巧克力挞",
-     "nameEn": "Chocolate tart",
-     "orig": "Slice of Chocolate Tart",
-     "must": true,
-     "src": "menu"
+     "name": "麻婆豆腐",
+     "nameEn": "Mapo tofu",
+     "must": false
     },
     {
-     "name": "炸鹰嘴豆丸",
-     "nameEn": "Falafel",
-     "orig": "Falafels",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "自然酒",
-     "nameEn": "Natural wine",
+     "name": "抹茶",
+     "nameEn": "Matcha",
      "must": false
     }
    ],
@@ -1521,7 +2371,109 @@
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Restaurant",
+    "cuisine": "Taiwanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 266,
+    "checked": "2026-12",
+    "topics": [
+     "matcha (14)",
+     "tea room (17)",
+     "shrimp dumplings (4)",
+     "wheelcake (3)",
+     "Boba Panna Cotta (2)",
+     "flan (2)",
+     "tea cocktails (2)",
+     "cozy cafe (4)",
+     "mapo tofu (3)",
+     "kind staff (11)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=KOOC%20TEA%209%20Av.%20du%20Marechal%20Foch%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20KOOC%20TEA"
+   },
+   "dishesTopic": [
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "麻婆豆腐",
+     "nameEn": "Mapo tofu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：抹茶、麻婆豆腐",
+    "Google reviewers often mention: Matcha, Mapo tofu"
+   ]
+  },
+  {
+   "id": "kooc-bao",
+   "name": "Kooc Bao",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "台湾菜",
+   "address": "1 Rue Biscarra, 06000 Nice",
+   "lat": 43.7031376,
+   "lng": 7.2703224,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "刈包",
+     "nameEn": "Bao buns",
+     "must": true
+    },
+    {
+     "name": "泡菜",
+     "nameEn": "Kimchi",
+     "must": true
+    },
+    {
+     "name": "牛肉面",
+     "nameEn": "Beef Noodle Soup",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "台式炸鸡",
+     "nameEn": "Taiwanese fried chicken",
+     "orig": "TW Fried Chicken",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "纯素豆腐包",
+     "nameEn": "Vegan tofu bao",
+     "orig": "Bao Vegan Tofu",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "素卤肉饭",
+     "nameEn": "Veggie lu rou fan",
+     "orig": "Riz Lu-ro Fan Veggie",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Taiwanese",
     "note": null,
     "warn": null,
     "tip": null,
@@ -1529,173 +2481,101 @@
    },
    "google": {
     "rating": 4.7,
-    "count": 2189,
+    "count": 595,
     "checked": "2026-12",
     "topics": [
-     "falafels (43)",
-     "pork ribs (34)",
-     "bar seating (65)",
-     "natural wine (59)",
-     "lemon tart (37)",
-     "watching the chefs (14)",
-     "sharing plates (50)",
-     "open kitchen (54)",
-     "wine list (46)",
-     "pavlova (9)"
+     "bao buns (45)",
+     "vegetable fritters (11)",
+     "Taiwanese fried chicken (11)",
+     "Shiba Inu (5)",
+     "vegan options (16)",
+     "Tofu pudding (4)",
+     "welcoming staff (14)",
+     "kimchi (10)",
+     "Shallot rice (2)",
+     "Chicken cutlet rice (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Lavomatique%2011%20Rue%20du%20Pont%20Vieux%2C%2006300%20Nice"
+    "url": "https://www.google.com/maps/search/?api=1&query=Kooc%20Bao%201%20Rue%20Biscarra%2C%2006000%20Nice"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Lavomatique"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Kooc%20Bao"
    },
    "dishesTopic": [
     {
-     "name": "自然酒",
-     "nameEn": "Natural wine",
+     "name": "刈包",
+     "nameEn": "Bao buns",
+     "must": true
+    },
+    {
+     "name": "泡菜",
+     "nameEn": "Kimchi",
      "must": true
     }
    ],
    "noteTopic": [
-    "谷歌评论常提到：自然酒",
-    "Google reviewers often mention: Natural wine"
+    "谷歌评论常提到：刈包、泡菜",
+    "Google reviewers often mention: Bao buns, Kimchi"
    ]
   },
   {
-   "id": "chez-pipo",
-   "name": "Chez Pipo",
+   "id": "mi-u-mi",
+   "name": "MI U MI",
    "nameZh": "",
-   "category": "french",
-   "cuisine": "餐厅",
-   "address": "13 Rue Bavastro, 06300 Nice",
-   "lat": 43.6999184,
-   "lng": 7.2854633,
+   "category": "chinese",
+   "cuisine": "中餐",
+   "address": "3 Rle de la Boucherie, 06300 Nice",
+   "lat": 43.6977265,
+   "lng": 7.2756922,
    "price": "€",
    "dishes": [
     {
-     "name": "原味尼斯鹰嘴豆饼",
-     "nameEn": "Plain socca",
-     "orig": "Socca Simple",
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": true
+    },
+    {
+     "name": "五香酱牛肉盖饭",
+     "nameEn": "Five-spice braised beef on rice",
+     "orig": "boeuf braisé froid 五香酱牛肉盖饭",
      "must": true,
      "src": "menu"
     },
     {
-     "name": "尼斯洋葱挞",
-     "nameEn": "Pissaladière (onion tart)",
-     "orig": "Pissaladière",
+     "name": "肉臊杂酱面",
+     "nameEn": "Minced pork noodles",
+     "orig": "Nouilles Au Porc Haché 肉臊杂酱面",
      "must": true,
      "src": "menu"
     },
     {
-     "name": "凤尾鱼鹰嘴豆饼",
-     "nameEn": "Socca with anchovies",
-     "orig": "Socca Anchois",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "迷你尼斯三明治",
-     "nameEn": "Mini pan bagnat",
-     "orig": null,
+     "name": "尖椒鸡盖饭",
+     "nameEn": "Spicy pepper chicken on rice",
+     "orig": "poulet épicé 尖椒鸡盖饭",
      "must": false,
      "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 6860,
-    "checked": "2026-12",
-    "topics": [
-     "socca, mentioned in 2,219 reviews",
-     "pissaladière (330)",
-     "outdoor seating (10)",
-     "Swiss chard pie (120)",
-     "pan bagnat (122)",
-     "Nice specialties (123)",
-     "tapenade (63)",
-     "pistou soup (38)",
-     "Niçoise cuisine (62)",
-     "plain socca (40)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Chez%20Pipo%2013%20Rue%20Bavastro%2C%2006300%20Nice"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Chez%20Pipo"
-   },
-   "dishesTopic": [
+    },
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
+     "name": "梅菜烧肉盖饭",
+     "nameEn": "Braised pork with preserved greens",
+     "orig": "porc et choux parfumé 梅菜烧肉盖饭",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉面",
+     "nameEn": "Beef Noodle Soup",
      "must": false
     }
    ],
-   "noteTopic": [
-    "谷歌 4.6 分（6,860 条评价）",
-    "Google 4.6 (6,860 reviews)"
-   ]
-  },
-  {
-   "id": "d-aqu",
-   "name": "D'AQUÌ",
-   "nameZh": "",
-   "category": "french",
-   "cuisine": "快餐",
-   "address": "28 Rue Cassini, 06300 Nice",
-   "lat": 43.6989063,
-   "lng": 7.2835164,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "番茄洋葱挞",
-     "nameEn": "Pichade",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "尼斯洋葱挞",
-     "nameEn": "Pissaladière (onion tart)",
-     "orig": "Pissaladière",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "素食汉堡配薯条",
-     "nameEn": "Vegan Burger and Fries",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "尼斯菠菜煎蛋饼",
-     "nameEn": "Trouchia (chard omelette)",
-     "orig": "Trouchia",
-     "must": false,
-     "src": "menu"
-    }
-   ],
    "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Fast food",
+    "cuisine": "Chinese",
     "note": null,
     "warn": null,
     "tip": null,
@@ -1703,27 +2583,120 @@
    },
    "google": {
     "rating": 4.7,
-    "count": 525,
+    "count": 357,
     "checked": "2026-12",
     "topics": [
-     "socca (130)",
-     "barbajuans (88)",
-     "panisses (36)",
-     "pissaladière (29)",
-     "pichade (23)",
-     "pan bagnat (13)",
-     "panisse burger (7)",
-     "local specialties (23)",
-     "local cuisine (33)",
-     "chocolate barbajuans (3)"
+     "Wontons in Chili Oil (16)",
+     "child-friendly atmosphere (6)",
+     "authentic asian food (8)",
+     "Beef Noodle Soup (5)",
+     "ravioli (22)",
+     "Taro balls (3)",
+     "Honey glazed chicken rice (3)",
+     "dumplings (9)",
+     "homemade food (15)",
+     "Chao shou (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=D%27AQU%C3%8C%2028%20Rue%20Cassini%2C%2006300%20Nice"
+    "url": "https://www.google.com/maps/search/?api=1&query=MI%20U%20MI%203%20Rle%20de%20la%20Boucherie%2C%2006300%20Nice"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20D%27AQU%C3%8C"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20MI%20U%20MI"
+   },
+   "dishesTopic": [
+    {
+     "name": "牛肉面",
+     "nameEn": "Beef Noodle Soup",
+     "must": false
+    },
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：牛肉面、饺子 / 丸子",
+    "Google reviewers often mention: Beef Noodle Soup, Dumplings"
+   ]
+  },
+  {
+   "id": "x-nha-que",
+   "name": "Nha Que",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "7B Rue d'Alsace-Lorraine, 06000 Nice",
+   "lat": 43.7038528,
+   "lng": 7.2646656,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "大碗河粉",
+     "nameEn": "Large pho",
+     "orig": "Grand Pho",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜煲仔饭",
+     "nameEn": "Seafood Rice Pot",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "椰奶甜品",
+     "nameEn": "Dessert with Coconut Milk",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "椰奶香蕉",
+     "nameEn": "Banana with Coconut Milk",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": null,
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 1276,
+    "checked": "2026-12",
+    "topics": [
+     "cash only (142)",
+     "Bun cha (54)",
+     "outdoor seating (5)",
+     "Grand Pho (9)",
+     "Seafood Rice Pot (12)",
+     "Bun bo Hue (27)",
+     "banh cuon (8)",
+     "hu tieu (3)",
+     "terrace (12)",
+     "Cilantro (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Nha%20Que%207B%20Rue%20d%27Alsace-Lorraine%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": "小红书推荐：火车站附近的越南馆，牛肉河粉清汤香料足、牛肉嫩，烤肉米粉和椰汁斑斓凉粉必点",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Nha%20Que"
    },
    "dishesTopic": [
     {
@@ -1733,8 +2706,8 @@
     }
    ],
    "noteTopic": [
-    "谷歌 4.7 分（525 条评价）",
-    "Google 4.7 (525 reviews)"
+    "谷歌 4.4 分（1,276 条评价）",
+    "Google 4.4 (1,276 reviews)"
    ]
   },
   {
@@ -1943,6 +2916,712 @@
    ]
   },
   {
+   "id": "krousty-sabaidi-nice",
+   "name": "Krousty Sabaidi - Nice",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "泰国菜",
+   "address": "34 Av. de la République, 06300 Nice",
+   "lat": 43.7037317,
+   "lng": 7.2815571,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    },
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad Thai",
+     "must": false
+    },
+    {
+     "name": "牛肉炒面",
+     "nameEn": "Beef fried noodles",
+     "orig": "Gebratene Nudeln Mit Rindfleisch",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "泰式菜",
+     "nameEn": "Thai dish",
+     "orig": "Plat Thaï",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Thai",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 2717,
+    "checked": "2026-12",
+    "topics": [
+     "crispy (25)",
+     "crispy sweet and sour (6)",
+     "crispy chicken (8)",
+     "tiramisu (4)",
+     "generous portions (4)",
+     "order on Uber (2)",
+     "Bo bun (5)",
+     "tasty and crispy (3)",
+     "friendly staff (10)",
+     "Pad Thai (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Krousty%20Sabaidi%20-%20Nice%2034%20Av.%20de%20la%20R%C3%A9publique%2C%2006300%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Krousty%20Sabaidi%20-%20Nice"
+   },
+   "dishesTopic": [
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    },
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad Thai",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：脆皮鸡、提拉米苏、泰式炒河粉",
+    "Google reviewers often mention: Crispy chicken, Tiramisu, Pad Thai"
+   ]
+  },
+  {
+   "id": "sushi-arson",
+   "name": "Sushi Arson",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "餐厅",
+   "address": "2 Pl. Arson, 06300 Nice",
+   "lat": 43.7020122,
+   "lng": 7.2851969,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "龙卷",
+     "nameEn": "Dragon Roll",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "刺身拼盘",
+     "nameEn": "Sashimi platter",
+     "orig": "Assorted Fish Sashimi Platter",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炙烤三文鱼",
+     "nameEn": "Aburi salmon",
+     "orig": "Saumon Royal Aburi",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "刺身",
+     "nameEn": "Sashimi",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 538,
+    "checked": "2026-12",
+    "topics": [
+     "sushi (183)",
+     "gyoza (13)",
+     "unagi don (5)",
+     "kind staff (29)",
+     "Dragon Roll (4)",
+     "fresh products (30)",
+     "sashimi (6)",
+     "maki rolls (6)",
+     "fresh fish (7)",
+     "intimate restaurant (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sushi%20Arson%202%20Pl.%20Arson%2C%2006300%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Sushi%20Arson"
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "刺身",
+     "nameEn": "Sashimi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：寿司、煎饺、刺身",
+    "Google reviewers often mention: Sushi, Gyoza, Sashimi"
+   ]
+  },
+  {
+   "id": "lou-colonial",
+   "name": "Lou Colonial",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "5 Pl. Saint-François, 06300 Nice",
+   "lat": 43.6988927,
+   "lng": 7.2777122,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad Thai",
+     "must": true
+    },
+    {
+     "name": "春卷",
+     "nameEn": "Spring Rolls",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉泰式炒河粉",
+     "nameEn": "Beef Pad Thai",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉炒锅",
+     "nameEn": "Chicken wok",
+     "orig": "Wok Poulet",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": false
+    },
+    {
+     "name": "石锅拌饭",
+     "nameEn": "Bibimbap",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 662,
+    "checked": "2026-12",
+    "topics": [
+     "Pad Thai (35)",
+     "bo bun (21)",
+     "hearty dishes (49)",
+     "welcoming staff (19)",
+     "fried dumplings (2)",
+     "pleasant terrace (2)",
+     "Pho (4)",
+     "bibimbap (2)",
+     "duck breast (6)",
+     "fresh dishes (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Lou%20Colonial%205%20Pl.%20Saint-Fran%C3%A7ois%2C%2006300%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Lou%20Colonial"
+   },
+   "dishesTopic": [
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad Thai",
+     "must": true
+    },
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": false
+    },
+    {
+     "name": "石锅拌饭",
+     "nameEn": "Bibimbap",
+     "must": false
+    },
+    {
+     "name": "鸭胸",
+     "nameEn": "Duck breast",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：泰式炒河粉、越南河粉 Pho、石锅拌饭",
+    "Google reviewers often mention: Pad Thai, Pho, Bibimbap"
+   ]
+  },
+  {
+   "id": "restaurant-chez-tanh",
+   "name": "Restaurant Chez Tanh",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "19 Rue de Lépante, 06000 Nice",
+   "lat": 43.7048349,
+   "lng": 7.2693991,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "牛肉河粉",
+     "nameEn": "Beef Pho",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "越南河粉",
+     "nameEn": "Vietnamese pho",
+     "orig": "Bol de Soupe Phở Vietnamien",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉炸春卷",
+     "nameEn": "Chicken nems",
+     "orig": "Nems Au Poulet",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "猪肉米粉",
+     "nameEn": "Pork with Rice Noodles",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 632,
+    "checked": "2026-12",
+    "topics": [
+     "Bol de Soupe Phở Vietnamien (6)",
+     "bo bun (7)",
+     "hu tieu (3)",
+     "attentive owner (10)",
+     "banh cuon (3)",
+     "homemade coconut balls (2)",
+     "shrimp pad thai (2)",
+     "crispy pork (2)",
+     "no smell of fried food (2)",
+     "fresh products (21)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Chez%20Tanh%2019%20Rue%20de%20L%C3%A9pante%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Restaurant%20Chez%20Tanh"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（632 条评价）",
+    "Google 4.8 (632 reviews)"
+   ]
+  },
+  {
+   "id": "maison-de-tvy",
+   "name": "MAISON DE TÉVY",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "26 Rue d'Angleterre, 06000 Nice",
+   "lat": 43.7043041,
+   "lng": 7.2647293,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": true
+    },
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad thai",
+     "must": true
+    },
+    {
+     "name": "越南牛肉米粉",
+     "nameEn": "Bo bun",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼握寿司",
+     "nameEn": "Salmon nigiri",
+     "orig": "Salmon Nigiri with Wasabi Ginger",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "香草鸡肉汤面",
+     "nameEn": "Chicken Noodle Soup with Herbs",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉河粉与虾饺",
+     "nameEn": "Beef Pho and Shrimp Dumplings",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 347,
+    "checked": "2026-12",
+    "topics": [
+     "bo bun (9)",
+     "Pho (8)",
+     "family atmosphere (19)",
+     "pad thai (8)",
+     "family-run (6)",
+     "maki rolls (9)",
+     "welcoming staff (12)",
+     "shaking beef (6)",
+     "Vietnamese dishes (2)",
+     "generous (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=MAISON%20DE%20T%C3%89VY%2026%20Rue%20d%27Angleterre%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20MAISON%20DE%20T%C3%89VY"
+   },
+   "dishesTopic": [
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": true
+    },
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad thai",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：越南河粉 Pho、泰式炒河粉",
+    "Google reviewers often mention: Pho, Pad thai"
+   ]
+  },
+  {
+   "id": "le-yen",
+   "name": "Le Yen",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "54 Bd Jean Jaurès, 06300 Nice",
+   "lat": 43.6967614,
+   "lng": 7.2717228,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "豚骨拉面",
+     "nameEn": "Tonkotsu ramen",
+     "orig": "Ramen Tonkotsu Au Porc",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "日式炸鸡",
+     "nameEn": "Karaage",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "辣蛋黄酱蟹肉包",
+     "nameEn": "Spicy crab mayo bao",
+     "orig": "Bao Buns 3 Crabe Mayo Spicy",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1552,
+    "checked": "2026-12",
+    "topics": [
+     "ramen (65)",
+     "yakisoba (11)",
+     "cocktails (71)",
+     "welcoming staff (43)",
+     "gyoza (11)",
+     "pad thai (15)",
+     "smiling waitress (10)",
+     "sushi (56)",
+     "food presentation (18)",
+     "hearty dishes (16)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Le%20Yen%2054%20Bd%20Jean%20Jaur%C3%A8s%2C%2006300%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Le%20Yen"
+   },
+   "dishesTopic": [
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad thai",
+     "must": false
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：拉面、煎饺、泰式炒河粉",
+    "Google reviewers often mention: Ramen, Gyoza, Pad thai"
+   ]
+  },
+  {
+   "id": "matsuri-nice-centre-ville",
+   "name": "Matsuri Nice Centre Ville",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "回转寿司",
+   "address": "1 Pl. Grimaldi, 06000 Nice",
+   "lat": 43.6974281,
+   "lng": 7.2652973,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    },
+    {
+     "name": "三文鱼刺身",
+     "nameEn": "Salmon sashimi",
+     "orig": "Salmon Sashimi with Wasabi",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": "The Original Edamame",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼寿司卷",
+     "nameEn": "Salmon sushi rolls",
+     "orig": "Salmon Sushi Rolls with Topping",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼握寿司与卷",
+     "nameEn": "Salmon Nigiri and Maki Rolls",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Conveyor belt sushi",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1519,
+    "checked": "2026-12",
+    "topics": [
+     "original concept (18)",
+     "pleasant staff (21)",
+     "gyoza (5)",
+     "fresh products (13)",
+     "Assorted sushi (2)",
+     "conveyor belt plates (2)",
+     "vegetarian options (5)",
+     "treadmill (7)",
+     "quality sushi (3)",
+     "food presentation (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Matsuri%20Nice%20Centre%20Ville%201%20Pl.%20Grimaldi%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Matsuri%20Nice%20Centre%20Ville"
+   },
+   "dishesTopic": [
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：煎饺",
+    "Google reviewers often mention: Gyoza"
+   ]
+  },
+  {
    "id": "just-wok-crousty-chickn",
    "name": "Just Wok / Crousty Chick’N",
    "nameZh": "",
@@ -2045,6 +3724,492 @@
    ]
   },
   {
+   "id": "madame-hien-restaurant-vietn",
+   "name": "Madame Hien - Restaurant Vietnamien Nice",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "餐厅",
+   "address": "5 Rue Bonaparte, 06300 Nice",
+   "lat": 43.7007,
+   "lng": 7.2816318,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": true
+    },
+    {
+     "name": "烤肉米粉",
+     "nameEn": "Bún chả",
+     "orig": "Grilled Pork with Rice Noodles",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉米粉",
+     "nameEn": "Beef Bun",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "青木瓜沙拉",
+     "nameEn": "Green papaya salad",
+     "orig": "Vietnamese Green Papaya Salad with",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "椰奶芒果雪葩",
+     "nameEn": "Mango Sorbet with Coconut Milk",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 911,
+    "checked": "2026-12",
+    "topics": [
+     "pho (32)",
+     "bun cha (19)",
+     "fried spring rolls (16)",
+     "Vietnamese cuisine (15)",
+     "authentic cuisine (6)",
+     "friendly staff (8)",
+     "stir-fried noodles (5)",
+     "hearty food (4)",
+     "fresh products (6)",
+     "asian food (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Madame%20Hien%20-%20Restaurant%20Vietnamien%20Nice%205%20Rue%20Bonaparte%2C%2006300%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Madame%20Hien%20-%20Restaurant%20Vietnamien%20Nice"
+   },
+   "dishesTopic": [
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：越南河粉 Pho",
+    "Google reviewers often mention: Pho"
+   ]
+  },
+  {
+   "id": "le-mandarin",
+   "name": "Le Mandarin",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "6 Rue Dalpozzo, 06000 Nice",
+   "lat": 43.6965581,
+   "lng": 7.2618433,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "烤鸭",
+     "nameEn": "Roast Duck",
+     "must": true
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Vietnamese Spring Rolls",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉丸河粉",
+     "nameEn": "Beef ball pho",
+     "orig": "牛肉丸河粉",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鲜芒果",
+     "nameEn": "Fresh mango",
+     "orig": "Mangue Fraîche",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "火焰香蕉",
+     "nameEn": "Flambéed banana",
+     "orig": "Banane Flambée",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 837,
+    "checked": "2026-12",
+    "topics": [
+     "Roast Duck (24)",
+     "complimentary aperitif (16)",
+     "Shrimp crackers (23)",
+     "Bun cha (12)",
+     "Cilantro aroma (5)",
+     "crispy rice (5)",
+     "Mandarin hot pot (2)",
+     "Friendly owner (75)",
+     "authentic pho (2)",
+     "fresh products (20)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Le%20Mandarin%206%20Rue%20Dalpozzo%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Le%20Mandarin"
+   },
+   "dishesTopic": [
+    {
+     "name": "烤鸭",
+     "nameEn": "Roast Duck",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤鸭",
+    "Google reviewers often mention: Roast Duck"
+   ]
+  },
+  {
+   "id": "x-la-favola",
+   "name": "La Favola",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "13 Cr Saleya, 06300 Nice",
+   "lat": 43.6958589,
+   "lng": 7.273728,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "巧克力慕斯",
+     "nameEn": "Chocolate mousse",
+     "must": true
+    },
+    {
+     "name": "海鲜意面",
+     "nameEn": "Seafood Spaghetti",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "松露土豆团子",
+     "nameEn": "Gnocchi with Truffle",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "焗通心粉",
+     "nameEn": "Rigatoni Al Forno",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "超大果仁糖闪电泡芙",
+     "nameEn": "XXL praline éclair",
+     "orig": "Éclair XXL Praliné",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 7671,
+    "checked": "2026-12",
+    "topics": [
+     "Niçoise salad (40)",
+     "pleasant setting (15)",
+     "chocolate mousse (37)",
+     "hearty dishes (461)",
+     "outdoor seating (17)",
+     "doggy bag (36)",
+     "rigatoni (33)",
+     "Baked Rigatoni (26)",
+     "daily special (59)",
+     "pleasant staff (145)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Favola%2013%20Cr%20Saleya%2C%2006300%20Nice"
+   },
+   "xhs": {
+    "summary": "小红书推荐：超火的意式海鲜馆，开门前就排长队；招牌 Grande Fritto Misto 炸海鲜，无酒精 Limonade Rose 好看好喝",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20La%20Favola"
+   },
+   "dishesTopic": [
+    {
+     "name": "巧克力慕斯",
+     "nameEn": "Chocolate mousse",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：巧克力慕斯",
+    "Google reviewers often mention: Chocolate mousse"
+   ]
+  },
+  {
+   "id": "x-master-poulet",
+   "name": "MASTER POULET - Nice",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "炸鸡 · 烤鸡",
+   "address": "58b Av. Jean Médecin, 06000 Nice",
+   "lat": 43.7046809,
+   "lng": 7.2656952,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "香肠",
+     "nameEn": "Sausages",
+     "must": true
+    },
+    {
+     "name": "甜甜圈",
+     "nameEn": "Donuts",
+     "must": false
+    },
+    {
+     "name": "意面",
+     "nameEn": "Pasta",
+     "must": false
+    },
+    {
+     "name": "烤鸡配薯角",
+     "nameEn": "Roasted Chicken with Potato Wedges",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤鸡腿",
+     "nameEn": "Roasted Chicken Drumstick",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸鸡配菜",
+     "nameEn": "Fried Chicken and Side Dishes",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chicken",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 703,
+    "checked": "2026-12",
+    "topics": [
+     "long queue (5)",
+     "sausages (10)",
+     "chicken drumsticks (2)",
+     "thai rice (6)",
+     "donuts (6)",
+     "value for money (4)",
+     "warm welcome (2)",
+     "flavor (3)",
+     "pasta (11)",
+     "seller (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=MASTER%20POULET%20-%20Nice%2058b%20Av.%20Jean%20M%C3%A9decin%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": "小红书推荐：Jean Médecin 大街上的烤鸡店，门口总排着本地人的队，连军警都来买",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20MASTER%20POULET%20-%20Nice"
+   },
+   "dishesTopic": [
+    {
+     "name": "香肠",
+     "nameEn": "Sausages",
+     "must": true
+    },
+    {
+     "name": "甜甜圈",
+     "nameEn": "Donuts",
+     "must": false
+    },
+    {
+     "name": "意面",
+     "nameEn": "Pasta",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：香肠、甜甜圈、意面",
+    "Google reviewers often mention: Sausages, Donuts, Pasta"
+   ]
+  },
+  {
+   "id": "x-la-vague",
+   "name": "La Vague",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "海鲜",
+   "address": "8 Rue Dalpozzo, 06000 Nice",
+   "lat": 43.6966684,
+   "lng": 7.2618538,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Crème brûlée",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "海鲜饭",
+     "nameEn": "Seafood Paella",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜意面",
+     "nameEn": "Seafood Pasta",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜沙拉",
+     "nameEn": "Seafood Salad",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海鲈鱼",
+     "nameEn": "Sea Bass",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Seafood",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1342,
+    "checked": "2026-12",
+    "topics": [
+     "bouillabaisse (123)",
+     "seafood pasta (67)",
+     "outdoor seating (5)",
+     "seafood paella (43)",
+     "grilled octopus (48)",
+     "escargot (35)",
+     "crème brûlée (32)",
+     "swordfish (27)",
+     "razor clams (18)",
+     "tiramisu (15)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Vague%208%20Rue%20Dalpozzo%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": "小红书强推：本地地中海海鲜小馆，海鲜饭微辣、章鱼 Q 弹是整餐 MVP，马赛鱼汤也不错；周三休息",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20La%20Vague"
+   },
+   "dishesTopic": [
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Crème brûlée",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：焦糖布丁、提拉米苏",
+    "Google reviewers often mention: Crème brûlée, Tiramisu"
+   ]
+  },
+  {
    "id": "m-l-alchimie",
    "name": "L'Alchimie restaurant Nice",
    "nameZh": "",
@@ -2137,46 +4302,46 @@
    ]
   },
   {
-   "id": "m-marmar",
-   "name": "MARMAR Restaurant",
+   "id": "m-le-cdre",
+   "name": "Le Cèdre",
    "nameZh": "",
    "category": "world",
-   "cuisine": "地中海菜",
-   "address": "7 Rue Fodéré, 06300 Nice",
-   "lat": 43.6993823,
-   "lng": 7.2847417,
+   "cuisine": "黎巴嫩菜",
+   "address": "4 Bd Risso, 06300 Nice",
+   "lat": 43.7069217,
+   "lng": 7.2831159,
    "price": "€€",
    "dishes": [
     {
-     "name": "烩饭",
-     "nameEn": "Risotto",
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
      "must": true
     },
     {
-     "name": "松露扇贝烩饭",
-     "nameEn": "Scallops Risotto with Truffle",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "提拉米苏",
-     "nameEn": "Tiramisu",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "洋蓟",
-     "nameEn": "Artichokes",
+     "name": "烤茄子芝麻酱",
+     "nameEn": "Moutabal",
      "orig": null,
      "must": false,
      "src": "menu"
     },
     {
-     "name": "尼斯鹰嘴豆条",
-     "nameEn": "Panisses (chickpea fries)",
-     "orig": "Panisses",
+     "name": "炸鹰嘴豆丸",
+     "nameEn": "Falafel",
+     "orig": "Falefel",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冷盘",
+     "nameEn": "Cold mezze",
+     "orig": "Mezza Froids",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "咖啡配小甜点",
+     "nameEn": "Café gourmand",
+     "orig": null,
      "must": false,
      "src": "menu"
     }
@@ -2186,87 +4351,94 @@
    "tip": null,
    "michelin": "米其林推荐 2026",
    "en": {
-    "cuisine": "Mediterranean",
+    "cuisine": "Lebanese",
     "note": "MICHELIN Selected 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN Selected 2026"
    },
    "google": {
-    "rating": 5,
-    "count": 289,
+    "rating": 4.8,
+    "count": 960,
     "checked": "2026-12",
     "topics": [
-     "risotto (15)",
-     "artichoke starter (10)",
-     "refined cuisine (25)",
-     "small menu (15)",
-     "wine list (10)",
-     "fresh products (15)",
-     "daily changing menu (3)",
-     "food presentation (6)",
-     "home-cooked (4)",
-     "limited menu (6)"
+     "tasting menu (36)",
+     "eggplant caviar (6)",
+     "pleasant setting (14)",
+     "mint tea (12)",
+     "cozy atmosphere (4)",
+     "tasting menu (16)",
+     "hot and cold mezze (4)",
+     "refined cuisine (29)",
+     "food presentation (17)",
+     "friendly chef (7)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=MARMAR%20Restaurant%207%20Rue%20Fod%C3%A9r%C3%A9%2C%2006300%20Nice"
+    "url": "https://www.google.com/maps/search/?api=1&query=Le%20C%C3%A8dre%204%20Bd%20Risso%2C%2006300%20Nice"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20MARMAR%20Restaurant"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Le%20C%C3%A8dre"
    },
    "dishesTopic": [
     {
-     "name": "烩饭",
-     "nameEn": "Risotto",
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
      "must": true
     }
    ],
    "noteTopic": [
-    "米其林推荐，谷歌评论常提到：烩饭",
-    "MICHELIN Selected 2026. Google reviewers often mention: Risotto"
+    "米其林推荐，谷歌评论常提到：品鉴套餐",
+    "MICHELIN Selected 2026. Google reviewers often mention: Tasting menu"
    ]
   },
   {
-   "id": "folie-crabe-nice",
-   "name": "Folie Crabe Nice",
+   "id": "les-amoureux",
+   "name": "Les Amoureux",
    "nameZh": "",
    "category": "world",
-   "cuisine": "海鲜",
-   "address": "France, Nice, Rue Maccarani, FR邮政编码: 06000",
-   "lat": 43.6971514,
-   "lng": 7.2650587,
-   "price": "€€€€",
+   "cuisine": "披萨",
+   "address": "1 Rue Bavastro, 06300 Nice",
+   "lat": 43.7008715,
+   "lng": 7.2856223,
+   "price": "€€",
    "dishes": [
     {
-     "name": "海鲜锅",
-     "nameEn": "Seafood boil",
-     "orig": "Seafood Boil with Side Dishes",
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "招牌披萨",
+     "nameEn": "House pizza",
+     "orig": "Pizza les Amoureux",
      "must": true,
      "src": "menu"
     },
     {
-     "name": "海鲜拼盘",
-     "nameEn": "Seafood platter",
-     "orig": "Plateau de Fruits de Mer",
-     "must": true,
+     "name": "罗勒披萨",
+     "nameEn": "Pizza Vasinicola",
+     "orig": null,
+     "must": false,
      "src": "menu"
     },
     {
-     "name": "龙虾",
-     "nameEn": "Lobster",
-     "must": false
+     "name": "香肠西兰苔披萨",
+     "nameEn": "Sausage and friarielli pizza",
+     "orig": "Pizza Sasicc 'e Friariell",
+     "must": false,
+     "src": "menu"
     },
     {
-     "name": "海鲜大餐 Seafood Boil",
-     "nameEn": "Seafood boil",
-     "must": false
-    },
-    {
-     "name": "蓝色鸡尾酒",
-     "nameEn": "Blue cocktail",
-     "orig": "Cocktail Bleu",
+     "name": "奶油奶酪",
+     "nameEn": "Stracciatella",
+     "orig": "Stracciatè",
      "must": false,
      "src": "menu"
     }
@@ -2276,7 +4448,506 @@
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Seafood",
+    "cuisine": "Pizza",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 4674,
+    "checked": "2026-12",
+    "topics": [
+     "Neapolitan pizza (328)",
+     "tiramisu (30)",
+     "pistachio cheesecake (59)",
+     "limoncello (58)",
+     "heart-shaped pizza (40)",
+     "pastiera (40)",
+     "truffle pizza (5)",
+     "italian pizza (13)",
+     "original pizzas (5)",
+     "no reservation (18)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Les%20Amoureux%201%20Rue%20Bavastro%2C%2006300%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Les%20Amoureux"
+   },
+   "dishesTopic": [
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：那不勒斯披萨、提拉米苏",
+    "Google reviewers often mention: Neapolitan pizza, Tiramisu"
+   ]
+  },
+  {
+   "id": "mezza-rosa",
+   "name": "Mezza Rosa",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "黎巴嫩菜",
+   "address": "4 Rue de Suisse, 06000 Nice",
+   "lat": 43.7035554,
+   "lng": 7.2655176,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "茄子千层",
+     "nameEn": "Moussaka",
+     "must": true
+    },
+    {
+     "name": "中东拼盘 Mezze",
+     "nameEn": "Mezze",
+     "must": true
+    },
+    {
+     "name": "奥斯曼丝面甜点",
+     "nameEn": "Osmalieh",
+     "orig": "Osmaliye",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "奶冻",
+     "nameEn": "Muhallabia",
+     "orig": "Mouhalabiyé",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸肉丸",
+     "nameEn": "Kibbeh",
+     "orig": "Kebbe",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡翅",
+     "nameEn": "Chicken wings",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Lebanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1935,
+    "checked": "2026-12",
+    "topics": [
+     "moussaka (13)",
+     "pleasant setting (14)",
+     "Pita Moutabal (5)",
+     "mixed shawarma (5)",
+     "outdoor seating (4)",
+     "taouk (5)",
+     "mezze (31)",
+     "food presentation (11)",
+     "kafta (5)",
+     "chicken wings (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mezza%20Rosa%204%20Rue%20de%20Suisse%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Mezza%20Rosa"
+   },
+   "dishesTopic": [
+    {
+     "name": "茄子千层",
+     "nameEn": "Moussaka",
+     "must": true
+    },
+    {
+     "name": "中东拼盘 Mezze",
+     "nameEn": "Mezze",
+     "must": true
+    },
+    {
+     "name": "鸡翅",
+     "nameEn": "Chicken wings",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：茄子千层、中东拼盘 Mezze、鸡翅",
+    "Google reviewers often mention: Moussaka, Mezze, Chicken wings"
+   ]
+  },
+  {
+   "id": "all-stars-burger",
+   "name": "All Stars Burger",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "汉堡",
+   "address": "8 Rue Grimaldi, 06000 Nice",
+   "lat": 43.6985972,
+   "lng": 7.2652952,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "压扁汉堡",
+     "nameEn": "Smash burger",
+     "must": true
+    },
+    {
+     "name": "爆浆芝士汉堡",
+     "nameEn": "Juicy Lucy",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌汉堡",
+     "nameEn": "Utah Burger",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "自制薯条",
+     "nameEn": "Homemade fries",
+     "orig": "Frites Maison",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝士汉堡配凉拌卷心菜",
+     "nameEn": "Cheeseburger with Coleslaw Side",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "奶昔",
+     "nameEn": "Milkshake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hamburger",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1814,
+    "checked": "2026-12",
+    "topics": [
+     "smash burger (67)",
+     "jalapeño burger (24)",
+     "outdoor seating (3)",
+     "star burger (23)",
+     "homemade fries (17)",
+     "Utah burger (13)",
+     "friendly owner (68)",
+     "welcoming staff (57)",
+     "juicy burger (13)",
+     "Juicy Lucy (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=All%20Stars%20Burger%208%20Rue%20Grimaldi%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20All%20Stars%20Burger"
+   },
+   "dishesTopic": [
+    {
+     "name": "压扁汉堡",
+     "nameEn": "Smash burger",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：压扁汉堡",
+    "Google reviewers often mention: Smash burger"
+   ]
+  },
+  {
+   "id": "doma-pizza",
+   "name": "Doma pizza",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "披萨",
+   "address": "31 Rue de Lépante, 06000 Nice",
+   "lat": 43.7061084,
+   "lng": 7.2686139,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "开心果覆盆子甜点",
+     "nameEn": "Pistachio raspberry",
+     "orig": "Pistache Framboise",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意式辣肠披萨",
+     "nameEn": "Pepperoni Pizza",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "阿尔卑斯披萨",
+     "nameEn": "Alpine Pizza",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "菲达奶酪披萨",
+     "nameEn": "Pizza with Feta Cheese",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pizza",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1471,
+    "checked": "2026-12",
+    "topics": [
+     "original pizzas (14)",
+     "milo pizza (8)",
+     "limited seating (4)",
+     "alpine pizza (7)",
+     "tiramisu (14)",
+     "bearnaise pizza (6)",
+     "Garden vegetable pizza (6)",
+     "fresh products (56)",
+     "pizza quality (12)",
+     "original recipes (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Doma%20pizza%2031%20Rue%20de%20L%C3%A9pante%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Doma%20pizza"
+   },
+   "dishesTopic": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：提拉米苏",
+    "Google reviewers often mention: Tiramisu"
+   ]
+  },
+  {
+   "id": "nissa-tamoul-nice-tamil",
+   "name": "NISSA TAMOUL இனிய தமிழ் உணவகம் NICE TAMIL",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "தென்னிந்திய உணவகம்",
+   "address": "43 Rue Arson, 06300 Nice",
+   "lat": 43.7045642,
+   "lng": 7.2888284,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "黄油鸡",
+     "nameEn": "Butter chicken",
+     "must": true
+    },
+    {
+     "name": "芝士烤饼",
+     "nameEn": "Cheese naan",
+     "must": false
+    },
+    {
+     "name": "蒜香烤饼",
+     "nameEn": "Garlic naan",
+     "must": false
+    },
+    {
+     "name": "菠菜奶酪",
+     "nameEn": "Palak paneer",
+     "must": false
+    },
+    {
+     "name": "唐杜里烤鸡",
+     "nameEn": "Chicken Tandoori",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芒果拉西",
+     "nameEn": "Mango lassi",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "தென்னிந்திய உணவகம்",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 935,
+    "checked": "2026-12",
+    "topics": [
+     "Sri Lankan food (33)",
+     "kottu (14)",
+     "authentic tamil food (19)",
+     "butter chicken (15)",
+     "cheese naan (7)",
+     "garlic naan (7)",
+     "mango lassi (6)",
+     "beef curry (5)",
+     "palak paneer (3)",
+     "koshari (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=NISSA%20TAMOUL%20%E0%AE%87%E0%AE%A9%E0%AE%BF%E0%AE%AF%20%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D%20%E0%AE%89%E0%AE%A3%E0%AE%B5%E0%AE%95%E0%AE%AE%E0%AF%8D%20NICE%20TAMIL%2043%20Rue%20Arson%2C%2006300%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20NISSA%20TAMOUL%20%E0%AE%87%E0%AE%A9%E0%AE%BF%E0%AE%AF%20%E0%AE%A4%E0%AE%AE%E0%AE%BF%E0%AE%B4%E0%AF%8D%20%E0%AE%89%E0%AE%A3%E0%AE%B5%E0%AE%95%E0%AE%AE%E0%AF%8D%20NICE%20TAMIL"
+   },
+   "dishesTopic": [
+    {
+     "name": "黄油鸡",
+     "nameEn": "Butter chicken",
+     "must": true
+    },
+    {
+     "name": "芝士烤饼",
+     "nameEn": "Cheese naan",
+     "must": false
+    },
+    {
+     "name": "蒜香烤饼",
+     "nameEn": "Garlic naan",
+     "must": false
+    },
+    {
+     "name": "芒果拉西",
+     "nameEn": "Mango lassi",
+     "must": false
+    },
+    {
+     "name": "菠菜奶酪",
+     "nameEn": "Palak paneer",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：黄油鸡、芝士烤饼、蒜香烤饼",
+    "Google reviewers often mention: Butter chicken, Cheese naan, Garlic naan"
+   ]
+  },
+  {
+   "id": "o-corcovado",
+   "name": "O Corcovado",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "巴西菜",
+   "address": "10 Rue Meyerbeer, 06000 Nice",
+   "lat": 43.6961021,
+   "lng": 7.2608817,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "巴西黑豆炖肉",
+     "nameEn": "Feijoada",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤伊比利亚猪颈肉",
+     "nameEn": "Grilled pluma pork",
+     "orig": "Porco Grelhado Pluma",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "铁板牛臀盖",
+     "nameEn": "Picanha",
+     "orig": "Picanha Na Chapa",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巴西炸鸡块",
+     "nameEn": "Frango A Passarinho",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Brazilian",
     "note": null,
     "warn": null,
     "tip": null,
@@ -2284,43 +4955,973 @@
    },
    "google": {
     "rating": 4.8,
-    "count": 585,
+    "count": 2033,
     "checked": "2026-12",
     "topics": [
-     "lobster (7)",
-     "seafood boil (2)",
-     "innovative concept (5)",
-     "smiling staff (19)",
-     "warm welcome (15)",
-     "generous portions (4)",
-     "crab (2)",
-     "refined setting (2)",
-     "seafood bag (2)",
-     "combo 1 (2)"
+     "picanha (121)",
+     "Brazilian music (3)",
+     "Bobó de camarão (38)",
+     "stuffed crab (17)",
+     "Xinxim de Galinha (8)",
+     "fish moqueca (8)",
+     "cocktails (77)",
+     "pleasant staff (35)",
+     "hearty dishes (27)",
+     "passion fruit mousse (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Folie%20Crabe%20Nice%20France%2C%20Nice%2C%20Rue%20Maccarani%2C%20FR%E9%82%AE%E6%94%BF%E7%BC%96%E7%A0%81%3A%2006000"
+    "url": "https://www.google.com/maps/search/?api=1&query=O%20Corcovado%2010%20Rue%20Meyerbeer%2C%2006000%20Nice"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Folie%20Crabe%20Nice"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20O%20Corcovado"
    },
    "dishesTopic": [
     {
-     "name": "龙虾",
-     "nameEn": "Lobster",
-     "must": false
-    },
-    {
-     "name": "海鲜大餐 Seafood Boil",
-     "nameEn": "Seafood boil",
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
      "must": false
     }
    ],
    "noteTopic": [
-    "谷歌评论常提到：龙虾、海鲜大餐 Seafood Boil",
-    "Google reviewers often mention: Lobster, Seafood boil"
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "tta-marierestaurant-libanais",
+   "name": "Téta Marie︱Restaurant libanais",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "黎巴嫩菜",
+   "address": "1 Rue Dalpozzo, 06000 Nice",
+   "lat": 43.6963252,
+   "lng": 7.261671,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "茄子法特",
+     "nameEn": "Aubergine fatteh",
+     "orig": "Fatteh Aubergines",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉法特",
+     "nameEn": "Chicken fatteh",
+     "orig": "Fatteh Poulet",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉沙威玛",
+     "nameEn": "Chicken shawarma",
+     "orig": "Chawarma Poulet Chicken Shawarma",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Lebanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1576,
+    "checked": "2026-12",
+    "topics": [
+     "fatteh (27)",
+     "mutabbal (4)",
+     "mezzes (22)",
+     "Kibbeh (5)",
+     "daily special (13)",
+     "stuffed vine leaves (3)",
+     "pleasant staff (39)",
+     "hearty dishes (19)",
+     "fresh products (49)",
+     "refined cuisine (15)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=T%C3%A9ta%20Marie%EF%B8%B1Restaurant%20libanais%201%20Rue%20Dalpozzo%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20T%C3%A9ta%20Marie%EF%B8%B1Restaurant%20libanais"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（1,576 条评价）",
+    "Google 4.8 (1,576 reviews)"
+   ]
+  },
+  {
+   "id": "nga-street-food-nice-tnl",
+   "name": "NÂGA Street-food Nice TNL",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Cambodian restaurant",
+   "address": "34 Rue Beaumont, 06300 Nice",
+   "lat": 43.7035478,
+   "lng": 7.285796,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": false
+    },
+    {
+     "name": "柬埔寨米粉",
+     "nameEn": "Cambodian Noodle Bowls",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "柬式炒米苔目",
+     "nameEn": "Chicken lot cha",
+     "orig": "PN Chicken Lot-tcha",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "柬式炒牛肉",
+     "nameEn": "Lok lak",
+     "orig": "Loc Lac",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cambodian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1292,
+    "checked": "2026-12",
+    "topics": [
+     "welcoming staff (29)",
+     "generous portions (23)",
+     "beef lok-lak (2)",
+     "original wooden bowl (2)",
+     "Cambodian street food (3)",
+     "tofu (5)",
+     "crispy chicken (2)",
+     "restaurant cleanliness (2)",
+     "clean kitchen (2)",
+     "hearty dishes (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=N%C3%82GA%20Street-food%20Nice%20TNL%2034%20Rue%20Beaumont%2C%2006300%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20N%C3%82GA%20Street-food%20Nice%20TNL"
+   },
+   "dishesTopic": [
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：脆皮鸡",
+    "Google reviewers often mention: Crispy chicken"
+   ]
+  },
+  {
+   "id": "bang-bang-burger-bar-cocktai",
+   "name": "Bang Bang - Burger & Bar à cocktails Nice",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "汉堡",
+   "address": "39 Av. Alfred Borriglione, 06100 Nice",
+   "lat": 43.7139715,
+   "lng": 7.2614204,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "红薯条",
+     "nameEn": "Sweet potato fries",
+     "must": true
+    },
+    {
+     "name": "自制红薯条",
+     "nameEn": "Homemade sweet potato fries",
+     "orig": "Frites de Patate Douce Maison",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉牛油果",
+     "nameEn": "Chicken Avocado",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸鸡柳",
+     "nameEn": "Chicken Tenders",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "长岛冰茶",
+     "nameEn": "Long Island iced tea",
+     "orig": "Long Island",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hamburger",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 890,
+    "checked": "2026-12",
+    "topics": [
+     "homemade fries (31)",
+     "pleasant staff (62)",
+     "background music (4)",
+     "gourmet burgers (14)",
+     "pleasant waiter (21)",
+     "homemade sauces (12)",
+     "cocktails (61)",
+     "homemade burger (8)",
+     "sweet potato fries (10)",
+     "gluten-free bread (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bang%20Bang%20-%20Burger%20%26%20Bar%20%C3%A0%20cocktails%20Nice%2039%20Av.%20Alfred%20Borriglione%2C%2006100%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Bang%20Bang%20-%20Burger%20%26%20Bar%20%C3%A0%20cocktails%20Nice"
+   },
+   "dishesTopic": [
+    {
+     "name": "红薯条",
+     "nameEn": "Sweet potato fries",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：红薯条",
+    "Google reviewers often mention: Sweet potato fries"
+   ]
+  },
+  {
+   "id": "tigermilk-nice",
+   "name": "Tigermilk Nice",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Latin American restaurant",
+   "address": "9 Rue Gustave Deloye, 06000 Nice",
+   "lat": 43.6998096,
+   "lng": 7.269353,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "巧克力慕斯",
+     "nameEn": "Chocolate mousse",
+     "must": true
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    },
+    {
+     "name": "鸡肉芝士汉堡套餐",
+     "nameEn": "Chicken cheeseburger menu",
+     "orig": "Menu Pollo Cheeseburger",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "百香果提拉米苏",
+     "nameEn": "Passion fruit tiramisu",
+     "orig": "Tiramisu Maracuja",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "虎奶腌鱼",
+     "nameEn": "Tiger's milk ceviche",
+     "orig": "Menu Tigermilk Ceviche",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤猪肉芝士饼",
+     "nameEn": "Cochinita Quesadilla",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Latin American",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 6389,
+    "checked": "2026-12",
+    "topics": [
+     "chocolate mousse (24)",
+     "pleasant staff (144)",
+     "pleasant setting (54)",
+     "carne asada (30)",
+     "ceviche (89)",
+     "cozy atmosphere (8)",
+     "cheesecake (27)",
+     "cocktails (310)",
+     "Samira (13)",
+     "quesadillas (57)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Tigermilk%20Nice%209%20Rue%20Gustave%20Deloye%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Tigermilk%20Nice"
+   },
+   "dishesTopic": [
+    {
+     "name": "巧克力慕斯",
+     "nameEn": "Chocolate mousse",
+     "must": true
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：巧克力慕斯、酸橘汁腌鱼、芝士蛋糕",
+    "Google reviewers often mention: Chocolate mousse, Ceviche, Cheesecake"
+   ]
+  },
+  {
+   "id": "x-cafe-fino",
+   "name": "Café Fino",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡店",
+   "address": "39 Rue Gioffredo, 06000 Nice",
+   "lat": 43.6990843,
+   "lng": 7.2730679,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "法式吐司",
+     "nameEn": "French toast",
+     "must": true
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado toast",
+     "must": true
+    },
+    {
+     "name": "三文鱼牛油果吐司",
+     "nameEn": "Salmon Avocado Toast",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "英式松饼",
+     "nameEn": "English Muffin",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼三明治配沙拉",
+     "nameEn": "Salmon sandwich with salad",
+     "orig": "Sandwich Au Saumon Et Salade",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 2327,
+    "checked": "2026-12",
+    "topics": [
+     "french toast (25)",
+     "outdoor seating (9)",
+     "avocado toast (20)",
+     "tartines (43)",
+     "croissants (22)",
+     "kind staff (95)",
+     "matcha (45)",
+     "fine coffee (15)",
+     "tiramisu (9)",
+     "fresh products (47)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Fino%2039%20Rue%20Gioffredo%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": "小红书推荐：加州风格早午餐，装修很出片，招牌是松软的 Brinos 三明治",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Caf%C3%A9%20Fino"
+   },
+   "dishesTopic": [
+    {
+     "name": "法式吐司",
+     "nameEn": "French toast",
+     "must": true
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado toast",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": false
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": false
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：法式吐司、牛油果吐司、可颂",
+    "Google reviewers often mention: French toast, Avocado toast, Croissants"
+   ]
+  },
+  {
+   "id": "x-foca",
+   "name": "The Original Focà - Italian street food in Nice",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "三明治店",
+   "address": "8 Pl. Massena, 06000 Nice",
+   "lat": 43.6964009,
+   "lng": 7.271269,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：佛卡夏",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sandwich shop",
+    "note": "Google reviewers often mention: Focaccia",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1319,
+    "checked": "2026-12",
+    "topics": [
+     "focaccia (286)",
+     "porchetta (26)",
+     "upstairs seating (4)",
+     "fresh products (115)",
+     "seal (14)",
+     "outdoor seating (6)",
+     "ghiotta sandwich (6)",
+     "crispy bread (7)",
+     "pleasant staff (53)",
+     "focarrabbiata (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Original%20Foc%C3%A0%20-%20Italian%20street%20food%20in%20Nice%208%20Pl.%20Massena%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": "小红书推荐：火车站旁的三明治，分量超大，小鸟胃可以两人分一个",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20The%20Original%20Foc%C3%A0%20-%20Italian%20street%20food%20in%20Nice"
+   }
+  },
+  {
+   "id": "x-mellow-madeleine",
+   "name": "Mellow Madeleine",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "法式甜点",
+   "address": "6 Rue Sainte-Reparate, 06300 Nice",
+   "lat": 43.6964451,
+   "lng": 7.2759965,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "玛德琳",
+     "nameEn": "Madeleines",
+     "orig": "Madeleine Cakes",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "杏仁",
+     "nameEn": "Almond",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "现烤玛德琳",
+     "nameEn": "Fresh Baked Madeleines",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Patisserie",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 315,
+    "checked": "2026-12",
+    "topics": [
+     "madeleines (84)",
+     "raspberry flavor (17)",
+     "crispy edges (7)",
+     "original madeleine (3)",
+     "lemon madeleine (3)",
+     "madeleines (5)",
+     "orange blossom madeleines (2)",
+     "soft madeleines (6)",
+     "fluffiness (3)",
+     "made on-site (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mellow%20Madeleine%206%20Rue%20Sainte-Reparate%2C%2006300%20Nice"
+   },
+   "xhs": {
+    "summary": "小红书推荐：老城主教座堂附近的小店，玛德琳一颗颗买，适合边走边吃",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Mellow%20Madeleine"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（315 条评价）",
+    "Google 4.9 (315 reviews)"
+   ]
+  },
+  {
+   "id": "x-julien-dugourd",
+   "name": "Patisserie Julien Dugourd",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "法式甜点",
+   "address": "4 Rue Catherine Segurane, 06300 Nice",
+   "lat": 43.7000306,
+   "lng": 7.2808851,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌柠檬玛德琳",
+     "nameEn": "Signature lemon",
+     "orig": "Citron Signature",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "柠檬罗勒",
+     "nameEn": "Lemon basil",
+     "orig": "Citron Basilic",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "帕芙洛娃",
+     "nameEn": "Pavlova",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Flan",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "苹果派",
+     "nameEn": "Apple pie",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Patisserie",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 579,
+    "checked": "2026-12",
+    "topics": [
+     "pavlova (22)",
+     "trompe-l'œil (28)",
+     "Peach Melba (11)",
+     "lemon tart (15)",
+     "fine pastries (13)",
+     "pain au chocolat (10)",
+     "apple pie (6)",
+     "flan (10)",
+     "fig tart (4)",
+     "palmier (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Patisserie%20Julien%20Dugourd%204%20Rue%20Catherine%20Segurane%2C%2006300%20Nice"
+   },
+   "xhs": {
+    "summary": "小红书推荐：前米其林二星甜品主厨开的法甜店，在老城逛街路线上",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Patisserie%20Julien%20Dugourd"
+   },
+   "dishesTopic": [
+    {
+     "name": "苹果派",
+     "nameEn": "Apple pie",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：苹果派",
+    "Google reviewers often mention: Apple pie"
+   ]
+  },
+  {
+   "id": "x-clay-coffee",
+   "name": "Clay Coffee",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡店",
+   "address": "47 Rue Gioffredo, 06000 Nice",
+   "lat": 43.6985696,
+   "lng": 7.2715659,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "拿铁",
+     "nameEn": "Latte",
+     "must": true
+    },
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon rolls",
+     "must": true
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado toast",
+     "must": false
+    },
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": false
+    },
+    {
+     "name": "巴西莓碗",
+     "nameEn": "Acai bowl",
+     "must": false
+    },
+    {
+     "name": "肉桂冰拿铁",
+     "nameEn": "Iced Latte with Cinnamon Powder",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.3,
+    "count": 254,
+    "checked": "2026-12",
+    "topics": [
+     "latte (21)",
+     "cinnamon rolls (10)",
+     "avocado toast (7)",
+     "pistachio cookies (3)",
+     "flat white (5)",
+     "acai bowl (2)",
+     "pastries (21)",
+     "salmon bagel (2)",
+     "brioche (2)",
+     "welcoming staff (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Clay%20Coffee%2047%20Rue%20Gioffredo%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": "小红书推荐：尼斯早午餐五星，咸口法式吐司最好吃，咖啡也不错",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Clay%20Coffee"
+   },
+   "dishesTopic": [
+    {
+     "name": "拿铁",
+     "nameEn": "Latte",
+     "must": true
+    },
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon rolls",
+     "must": true
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado toast",
+     "must": false
+    },
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": false
+    },
+    {
+     "name": "巴西莓碗",
+     "nameEn": "Acai bowl",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：拿铁、肉桂卷、牛油果吐司",
+    "Google reviewers often mention: Latte, Cinnamon rolls, Avocado toast"
+   ]
+  },
+  {
+   "id": "x-flavs",
+   "name": "Flav's Café - Brunch, Lunch & Coffee in Nice",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "早午餐",
+   "address": "26 Bd Victor Hugo, 06000 Nice",
+   "lat": 43.6993234,
+   "lng": 7.263564,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "鸡蛋松饼",
+     "nameEn": "Egg Muffin",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "松露帕玛森薯条",
+     "nameEn": "Truffle parmesan fries",
+     "orig": "Frites Truffe Parmesan",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "班尼迪克蛋",
+     "nameEn": "Eggs benedict",
+     "must": false
+    },
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Crème brûlée",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Brunch",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 231,
+    "checked": "2026-12",
+    "topics": [
+     "croissants (8)",
+     "croissant egg benedict (2)",
+     "pleasant setting (13)",
+     "eggs benedict (4)",
+     "crème brûlée (2)",
+     "warm staff (8)",
+     "superb decor (2)",
+     "very clean place (2)",
+     "fresh products (7)",
+     "generous portions (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Flav%27s%20Caf%C3%A9%20-%20Brunch%2C%20Lunch%20%26%20Coffee%20in%20Nice%2026%20Bd%20Victor%20Hugo%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": "小红书红榜：早午餐菜单和咖啡选择多，法式吐司配马斯卡彭松软不甜，人均 20 欧",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Flav%27s%20Caf%C3%A9%20-%20Brunch%2C%20Lunch%20%26%20Coffee%20in%20Nice"
+   },
+   "dishesTopic": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "班尼迪克蛋",
+     "nameEn": "Eggs benedict",
+     "must": false
+    },
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Crème brûlée",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可颂、班尼迪克蛋、焦糖布丁",
+    "Google reviewers often mention: Croissants, Eggs benedict, Crème brûlée"
    ]
   },
   {
@@ -2733,6 +6334,534 @@
    ]
   },
   {
+   "id": "brume-coffee-nice",
+   "name": "Brume Coffee Nice",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡店",
+   "address": "34 Rue Pairolière, 06300 Nice",
+   "lat": 43.6988882,
+   "lng": 7.2785081,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "曲奇",
+     "nameEn": "Cookies",
+     "must": true
+    },
+    {
+     "name": "印度奶茶",
+     "nameEn": "Chai latte",
+     "must": true
+    },
+    {
+     "name": "馥芮白",
+     "nameEn": "Flat White",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "咖啡配司康",
+     "nameEn": "Coffee with Scones",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蘑菇开放三明治",
+     "nameEn": "Mushroom tartine",
+     "orig": "Tartine Champignons",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "精品咖啡",
+     "nameEn": "Specialty coffee",
+     "orig": "Café de Spécialité",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 769,
+    "checked": "2026-12",
+    "topics": [
+     "cookies (63)",
+     "outdoor seating (4)",
+     "tartines (23)",
+     "scones (15)",
+     "people watching (3)",
+     "pistachio cake (10)",
+     "homemade cakes (12)",
+     "chai latte (13)",
+     "flat white (14)",
+     "brioche (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Brume%20Coffee%20Nice%2034%20Rue%20Pairoli%C3%A8re%2C%2006300%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Brume%20Coffee%20Nice"
+   },
+   "dishesTopic": [
+    {
+     "name": "曲奇",
+     "nameEn": "Cookies",
+     "must": true
+    },
+    {
+     "name": "印度奶茶",
+     "nameEn": "Chai latte",
+     "must": true
+    },
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：曲奇、印度奶茶、Flat White",
+    "Google reviewers often mention: Cookies, Chai latte, Flat white"
+   ]
+  },
+  {
+   "id": "le-kawa-brunch-coffee-shop-n",
+   "name": "Le Kawa - Brunch & Coffee Shop Nice",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "早午餐",
+   "address": "23 Rue de Belgique, 06000 Nice",
+   "lat": 43.7037879,
+   "lng": 7.2619107,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "班尼迪克蛋",
+     "nameEn": "Eggs benedict",
+     "must": true
+    },
+    {
+     "name": "班尼迪克蛋配沙拉",
+     "nameEn": "Eggs Benedict with Side Salad",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado Toast",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "法式火腿芝士蛋三明治",
+     "nameEn": "Croque Madame",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鲜果法式吐司",
+     "nameEn": "French toast with fresh fruit",
+     "orig": "Pain Perdu Aux Fruits Frais",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Brunch",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 2771,
+    "checked": "2026-12",
+    "topics": [
+     "eggs benedict (60)",
+     "welcoming staff (168)",
+     "upstairs seating (7)",
+     "shakshouka (29)",
+     "view of the train station (4)",
+     "msemen (22)",
+     "croque madame (18)",
+     "generous portions (44)",
+     "fresh orange juice (11)",
+     "turkish eggs (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Le%20Kawa%20-%20Brunch%20%26%20Coffee%20Shop%20Nice%2023%20Rue%20de%20Belgique%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Le%20Kawa%20-%20Brunch%20%26%20Coffee%20Shop%20Nice"
+   },
+   "dishesTopic": [
+    {
+     "name": "班尼迪克蛋",
+     "nameEn": "Eggs benedict",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：班尼迪克蛋",
+    "Google reviewers often mention: Eggs benedict"
+   ]
+  },
+  {
+   "id": "big-boy-coffee",
+   "name": "Big Boy Coffee",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡店",
+   "address": "4 Rue Rossetti, 06300 Nice",
+   "lat": 43.697302,
+   "lng": 7.277064,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon roll",
+     "must": true
+    },
+    {
+     "name": "枫糖海盐拿铁",
+     "nameEn": "Maple Sea Salt Latte",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "冰拿铁",
+     "nameEn": "Iced latte",
+     "orig": "Iced Latte to Go",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "拉花拿铁",
+     "nameEn": "Latte",
+     "orig": "Two Lattes with Latte Art",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "甜点",
+     "nameEn": "Pastries",
+     "orig": "Pâtisseries",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 617,
+    "checked": "2026-12",
+    "topics": [
+     "matcha (73)",
+     "cinnamon roll (19)",
+     "pistachio pastry (8)",
+     "specialty coffee (16)",
+     "homemade pastries (8)",
+     "V60 (5)",
+     "flat white (7)",
+     "yellow pea milk (2)",
+     "matcha quality (2)",
+     "batch brew (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Big%20Boy%20Coffee%204%20Rue%20Rossetti%2C%2006300%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Big%20Boy%20Coffee"
+   },
+   "dishesTopic": [
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon roll",
+     "must": true
+    },
+    {
+     "name": "精品咖啡",
+     "nameEn": "Specialty coffee",
+     "must": false
+    },
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：抹茶、肉桂卷、精品咖啡",
+    "Google reviewers often mention: Matcha, Cinnamon roll, Specialty coffee"
+   ]
+  },
+  {
+   "id": "la-36eme-chambre",
+   "name": "La 36eme chambre",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "早午餐",
+   "address": "19 Rue Delille, 06000 Nice",
+   "lat": 43.7020467,
+   "lng": 7.2745796,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "石锅拌饭",
+     "nameEn": "Bibimbap",
+     "must": true
+    },
+    {
+     "name": "抹茶拿铁",
+     "nameEn": "Matcha latte",
+     "must": true
+    },
+    {
+     "name": "燕麦碗",
+     "nameEn": "Granola Bowl",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "韩式三明治",
+     "nameEn": "Korean sando",
+     "orig": "Sando Coréen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "饭团",
+     "nameEn": "Onigiri",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡蛋三明治",
+     "nameEn": "Egg Sandwich",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Brunch",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 553,
+    "checked": "2026-12",
+    "topics": [
+     "lovely staff (59)",
+     "bibimbap (19)",
+     "pleasant setting (9)",
+     "matcha latte (14)",
+     "generous portions (18)",
+     "pancakes (21)",
+     "food presentation (15)",
+     "Korean sando (3)",
+     "fresh products (23)",
+     "halal food (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%2036eme%20chambre%2019%20Rue%20Delille%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20La%2036eme%20chambre"
+   },
+   "dishesTopic": [
+    {
+     "name": "石锅拌饭",
+     "nameEn": "Bibimbap",
+     "must": true
+    },
+    {
+     "name": "抹茶拿铁",
+     "nameEn": "Matcha latte",
+     "must": true
+    },
+    {
+     "name": "松饼",
+     "nameEn": "Pancakes",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：石锅拌饭、抹茶拿铁、松饼",
+    "Google reviewers often mention: Bibimbap, Matcha latte, Pancakes"
+   ]
+  },
+  {
+   "id": "la-table-de-mamane",
+   "name": "La Table de Mamane",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "小吃",
+   "address": "6 Av. Villermont, 06000 Nice",
+   "lat": 43.7089288,
+   "lng": 7.2643413,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": true
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "埃塞俄比亚素食拼盘",
+     "nameEn": "Beyaynetu",
+     "orig": "Beyayennatou",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "萨赫勒古斯古斯（仅周五）",
+     "nameEn": "Sahel couscous (Fridays)",
+     "orig": "Couscous Du Sahel Vendredi Uniquem",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "尼斯精酿啤酒",
+     "nameEn": "Nice craft beer",
+     "orig": "Bière Artisanale de Nice",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "埃塞俄比亚薄饼",
+     "nameEn": "Injera",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Snack bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 520,
+    "checked": "2026-12",
+    "topics": [
+     "Ethiopian cuisine (70)",
+     "samosas (38)",
+     "falafel (10)",
+     "hibiscus tea (8)",
+     "cheesecake (8)",
+     "injera (4)",
+     "lamb (10)",
+     "Beyaynetu (4)",
+     "trip to Ethiopia (4)",
+     "ginger juice (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Table%20de%20Mamane%206%20Av.%20Villermont%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20La%20Table%20de%20Mamane"
+   },
+   "dishesTopic": [
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": true
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "埃塞俄比亚薄饼",
+     "nameEn": "Injera",
+     "must": false
+    },
+    {
+     "name": "羊肉",
+     "nameEn": "Lamb",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸鹰嘴豆丸 Falafel、芝士蛋糕、埃塞俄比亚薄饼",
+    "Google reviewers often mention: Falafel, Cheesecake, Injera"
+   ]
+  },
+  {
    "id": "jonathan-le-ptissier",
    "name": "Jonathan Le Pâtissier",
    "nameZh": "",
@@ -2820,200 +6949,111 @@
    ]
   },
   {
-   "id": "mama-baker",
-   "name": "Mama Baker",
+   "id": "x-rouge",
+   "name": "Rouge",
    "nameZh": "",
-   "category": "cafe",
-   "cuisine": "面包房",
-   "address": "13 Rue de Lépante, 06000 Nice",
-   "lat": 43.7041123,
-   "lng": 7.2697749,
-   "price": "€",
+   "category": "bar",
+   "cuisine": "葡萄酒吧",
+   "address": "2 Rue de Foresta, 06300 Nice",
+   "lat": 43.6972411,
+   "lng": 7.2827576,
+   "price": "€€€",
    "dishes": [
     {
-     "name": "酸种面包",
-     "nameEn": "Sourdough bread",
+     "name": "五花肉",
+     "nameEn": "Pork belly",
      "must": true
     },
     {
-     "name": "曲奇",
-     "nameEn": "Cookie",
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
      "orig": null,
      "must": true,
      "src": "menu"
     },
     {
-     "name": "手工酸面包",
-     "nameEn": "Artisan sourdough",
-     "orig": "Freshly Baked Artisan Sourdough Lo",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "巧克力面包",
-     "nameEn": "Pain au chocolat",
-     "orig": "Chocolate Bread",
+     "name": "竹蛏",
+     "nameEn": "Razor Clams",
+     "orig": null,
      "must": false,
      "src": "menu"
     },
     {
-     "name": "烤番茄佛卡夏",
-     "nameEn": "Roasted tomato focaccia",
-     "orig": "Roasted Tomato Focaccia Slice",
+     "name": "鱿鱼",
+     "nameEn": "Squid",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "香肠",
+     "nameEn": "Sausages",
+     "orig": null,
      "must": false,
      "src": "menu"
     }
    ],
    "note": null,
-   "warn": null,
+   "warn": "份量偏小",
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Bakery",
+    "cuisine": "Wine bar",
     "note": null,
-    "warn": null,
+    "warn": "Small portions",
     "tip": null,
-    "michelin": null
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
    },
    "google": {
     "rating": 4.7,
-    "count": 706,
+    "count": 1400,
     "checked": "2026-12",
     "topics": [
-     "baguette (54)",
-     "madeleines (18)",
-     "sourdough bread (19)",
-     "organic bakery (21)",
-     "pissaladière (10)",
-     "gluten-free bread (12)",
-     "chestnut cake (7)",
-     "brioche (7)",
-     "Chocolate Bread (5)",
-     "Scone (7)"
+     "zucchini flowers (18)",
+     "pork belly (52)",
+     "outdoor seating (9)",
+     "razor clams (29)",
+     "pork knuckle burger (15)",
+     "beef tataki (12)",
+     "croquettes (17)",
+     "dishes to share (20)",
+     "octopus (31)",
+     "small portions (23)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Mama%20Baker%2013%20Rue%20de%20L%C3%A9pante%2C%2006000%20Nice"
+    "url": "https://www.google.com/maps/search/?api=1&query=Rouge%202%20Rue%20de%20Foresta%2C%2006300%20Nice"
    },
    "xhs": {
-    "summary": null,
+    "summary": "小红书推荐：西班牙风 bistro，来晚要等位；牛肉 tataki 好吃，奶酪是自制的",
     "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Mama%20Baker"
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Rouge"
    },
    "dishesTopic": [
     {
-     "name": "酸种面包",
-     "nameEn": "Sourdough bread",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：酸种面包",
-    "Google reviewers often mention: Sourdough bread"
-   ]
-  },
-  {
-   "id": "la-base-bakery",
-   "name": "LA BASE BAKERY",
-   "nameZh": "",
-   "category": "cafe",
-   "cuisine": "面包房",
-   "address": "25 Rue Meyerbeer, 06000 Nice",
-   "lat": 43.697237,
-   "lng": 7.260254,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "可颂",
-     "nameEn": "Croissant",
+     "name": "五花肉",
+     "nameEn": "Pork belly",
      "must": true
     },
     {
-     "name": "佛卡夏",
-     "nameEn": "Focaccia",
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
      "must": true
     },
     {
-     "name": "法式酥点",
-     "nameEn": "French pastries",
-     "orig": "Assorted Artisanal French Pastries",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "肉桂可颂",
-     "nameEn": "Cinnamon Croissant",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "酥皮点心",
-     "nameEn": "Pastries",
-     "must": false
-    },
-    {
-     "name": "卡布奇诺",
-     "nameEn": "Cappuccino",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Bakery",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 343,
-    "checked": "2026-12",
-    "topics": [
-     "pain au chocolat (20)",
-     "croissant (15)",
-     "almond croissant (7)",
-     "pain suisse (7)",
-     "focaccia (9)",
-     "flan (8)",
-     "pastries (44)",
-     "friendly owners (13)",
-     "pistachio roll (3)",
-     "pear turnovers (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=LA%20BASE%20BAKERY%2025%20Rue%20Meyerbeer%2C%2006000%20Nice"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20LA%20BASE%20BAKERY"
-   },
-   "dishesTopic": [
-    {
-     "name": "可颂",
-     "nameEn": "Croissant",
-     "must": true
-    },
-    {
-     "name": "佛卡夏",
-     "nameEn": "Focaccia",
-     "must": true
-    },
-    {
-     "name": "酥皮点心",
-     "nameEn": "Pastries",
+     "name": "章鱼",
+     "nameEn": "Octopus",
      "must": false
     }
    ],
    "noteTopic": [
-    "谷歌评论常提到：可颂、佛卡夏、酥皮点心",
-    "Google reviewers often mention: Croissant, Focaccia, Pastries"
+    "谷歌评论常提到：五花肉、可乐饼、章鱼",
+    "Google reviewers often mention: Pork belly, Croquettes, Octopus"
    ]
   },
   {
@@ -3191,6 +7231,201 @@
    ]
   },
   {
+   "id": "brasserie-de-castillon-tapro",
+   "name": "Brasserie de Castillon - Taproom",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "自酿啤酒屋",
+   "address": "17 Rue Cassini, 06300 Nice",
+   "lat": 43.6991308,
+   "lng": 7.283667,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "蜂蜜酒",
+     "nameEn": "Mead",
+     "must": true
+    },
+    {
+     "name": "自酿啤酒",
+     "nameEn": "House-brewed beer",
+     "must": true
+    },
+    {
+     "name": "芒通风味拼盘",
+     "nameEn": "Menton-style plate",
+     "orig": "Assiette Mentonnaise D'aqui",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸西葫芦花",
+     "nameEn": "Courgette flower fritters",
+     "orig": "Beignets de Fleurs de Courgettes 6",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "佛兰德啤酒炖牛肉配薯条",
+     "nameEn": "Flemish carbonade with fries",
+     "orig": "Carbonades Flamandes & Frites Mais",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "双人拼盘",
+     "nameEn": "Sharing platter for two",
+     "orig": "Tramonto Plateau 2 Personnes",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Brewpub",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 413,
+    "checked": "2026-12",
+    "topics": [
+     "mead (25)",
+     "charcuterie board (10)",
+     "house-brewed beer (10)",
+     "knowledgeable owner (11)",
+     "Flemish beef stew with homemade fries (5)",
+     "belgian blonde ale (3)",
+     "beer tasting (10)",
+     "homemade fries (3)",
+     "Brasserie de Castillon (2)",
+     "watermelon ravioli (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Brasserie%20de%20Castillon%20-%20Taproom%2017%20Rue%20Cassini%2C%2006300%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Brasserie%20de%20Castillon%20-%20Taproom"
+   },
+   "dishesTopic": [
+    {
+     "name": "蜂蜜酒",
+     "nameEn": "Mead",
+     "must": true
+    },
+    {
+     "name": "自酿啤酒",
+     "nameEn": "House-brewed beer",
+     "must": true
+    },
+    {
+     "name": "啤酒品鉴",
+     "nameEn": "Beer tasting",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蜂蜜酒、自酿啤酒、啤酒品鉴",
+    "Google reviewers often mention: Mead, House-brewed beer, Beer tasting"
+   ]
+  },
+  {
+   "id": "beercompany",
+   "name": "Beercompany",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "4 ter Rue Rossetti, 06300 Nice",
+   "lat": 43.6972769,
+   "lng": 7.2773841,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "IPA 精酿",
+     "nameEn": "IPA",
+     "must": true
+    },
+    {
+     "name": "Spritz",
+     "nameEn": "Spritz",
+     "must": false
+    },
+    {
+     "name": "精酿啤酒",
+     "nameEn": "Craft beer",
+     "orig": "Pint of Craft Beer",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "覆盆子酸啤",
+     "nameEn": "Raspberry Sour",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 406,
+    "checked": "2026-12",
+    "topics": [
+     "craft beers (42)",
+     "IPA (22)",
+     "happy hour (31)",
+     "raspberry sour (6)",
+     "local beers (9)",
+     "blonde (4)",
+     "welcoming waitress (4)",
+     "beer flight (3)",
+     "darts (7)",
+     "spritz (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Beercompany%204%20ter%20Rue%20Rossetti%2C%2006300%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Beercompany"
+   },
+   "dishesTopic": [
+    {
+     "name": "IPA 精酿",
+     "nameEn": "IPA",
+     "must": true
+    },
+    {
+     "name": "Spritz",
+     "nameEn": "Spritz",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：IPA 精酿、Spritz",
+    "Google reviewers often mention: IPA, Spritz"
+   ]
+  },
+  {
    "id": "les-beaux-joueurs-boutique-b",
    "name": "LES BEAUX JOUEURS - Boutique & Bar - Vins Naturels, Fromages, Jeux de société",
    "nameZh": "",
@@ -3329,6 +7564,108 @@
    ]
   },
   {
+   "id": "barbacane-bar",
+   "name": "Barbacane Bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "3 Cr Saleya, 06300 Nice",
+   "lat": 43.6957076,
+   "lng": 7.2758789,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "百香果马天尼",
+     "nameEn": "Pornstar Martini",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "罗勒金酒",
+     "nameEn": "Gin Basil Smash",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "阿佩罗橙光",
+     "nameEn": "Aperol Spritz",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛油果酱",
+     "nameEn": "Guacamole",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1507,
+    "checked": "2026-12",
+    "topics": [
+     "people watching (9)",
+     "custom cocktails (14)",
+     "terrace (30)",
+     "outdoor seating (6)",
+     "pleasant staff (43)",
+     "mojito (17)",
+     "experimental cocktail (8)",
+     "cigar humidor (3)",
+     "charcuterie board (8)",
+     "tapas (63)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Barbacane%20Bar%203%20Cr%20Saleya%2C%2006300%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Barbacane%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：莫吉托、Tapas",
+    "Google reviewers often mention: Mojito, Tapas"
+   ]
+  },
+  {
    "id": "la-part-des-anges",
    "name": "La Part des Anges",
    "nameZh": "",
@@ -3390,6 +7727,210 @@
    "noteTopic": [
     "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
     "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "hacienda-bar-y-cocina",
+   "name": "HACIENDA BAR Y COCINA",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "餐厅",
+   "address": "11 bis Rue Delille, 06000 Nice",
+   "lat": 43.7016765,
+   "lng": 7.2756915,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛油果酱",
+     "nameEn": "Guacamole",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "煎帕德龙小辣椒",
+     "nameEn": "Padrón peppers",
+     "orig": "Pimentos Del Padròn",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "松露秘鲁生鱼片",
+     "nameEn": "Truffle tiradito",
+     "orig": "Tiradito Alla Trufla",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 580,
+    "checked": "2026-12",
+    "topics": [
+     "tapas (143)",
+     "cocktails (136)",
+     "live music (4)",
+     "empanadas (11)",
+     "original cocktails (10)",
+     "magnificent setting (3)",
+     "ceviche (8)",
+     "octopus (10)",
+     "elote (4)",
+     "explanation of dishes (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=HACIENDA%20BAR%20Y%20COCINA%2011%20bis%20Rue%20Delille%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20HACIENDA%20BAR%20Y%20COCINA"
+   },
+   "dishesTopic": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "must": false
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Tapas、鸡尾酒、阿根廷馅饼",
+    "Google reviewers often mention: Tapas, Cocktails, Empanadas"
+   ]
+  },
+  {
+   "id": "delano-cocktail-bar",
+   "name": "Delano cocktail bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "16 Rue du Maréchal Joffre, 06000 Nice",
+   "lat": 43.6990838,
+   "lng": 7.2658337,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "玛格丽特",
+     "nameEn": "Margarita",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "金酒",
+     "nameEn": "Gin",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "马天尼",
+     "nameEn": "Martinis",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌鸡尾酒",
+     "nameEn": "Signature cocktail",
+     "orig": "Cocktail Signature",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 253,
+    "checked": "2026-12",
+    "topics": [
+     "original cocktails (13)",
+     "cocktail advice (12)",
+     "cozy atmosphere (6)",
+     "pleasant atmosphere (3)",
+     "Delano bar (4)",
+     "custom cocktails (6)",
+     "balanced cocktails (3)",
+     "warm welcome (14)",
+     "apple martini (2)",
+     "Pornstar martini (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Delano%20cocktail%20bar%2016%20Rue%20du%20Mar%C3%A9chal%20Joffre%2C%2006000%20Nice"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%BC%E6%96%AF%20Delano%20cocktail%20bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（253 条评价）",
+    "Google 4.7 (253 reviews)"
    ]
   }
  ]

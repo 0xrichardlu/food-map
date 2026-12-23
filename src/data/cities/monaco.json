@@ -564,7 +564,7 @@
    ]
   },
   {
-   "id": "chez-pierre-french-restauran",
+   "id": "x-chez-pierre",
    "name": "Chez Pierre - French Restaurant in Monaco with Bar",
    "nameZh": "",
    "category": "french",
@@ -574,6 +574,34 @@
    "lng": 7.4274959,
    "price": "€€€€",
    "dishes": [
+    {
+     "name": "魔鬼蛋",
+     "nameEn": "Deviled Eggs",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "扇贝前菜",
+     "nameEn": "Scallops Appetizer",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "法式焗蜗牛",
+     "nameEn": "Escargot",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "普罗旺斯炖菜",
+     "nameEn": "Ratatouille",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
     {
      "name": "布拉塔奶酪",
      "nameEn": "Burrata",
@@ -585,16 +613,17 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：布拉塔奶酪、鞑靼生牛肉",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "French",
-    "note": "Google reviewers often mention: Burrata, Steak tartare",
+    "note": null,
     "warn": null,
     "tip": null,
-    "michelin": null
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
    },
    "google": {
     "rating": 4.9,
@@ -615,9 +644,9 @@
     "url": "https://www.google.com/maps/search/?api=1&query=Chez%20Pierre%20-%20French%20Restaurant%20in%20Monaco%20with%20Bar%20Metropole%20Shopping%2C%20Down%20Escalator%20to%20the%20Shopping%20Centre%20then%20Sharp%20Right%20before%20entering%20the%20Centre%2C%204%20Av.%20de%20la%20Madone%20Level%202%2C%2098000%20Monaco"
    },
    "xhs": {
-    "summary": null,
+    "summary": "小红书推荐：博主心中最好吃的法餐在摩纳哥，蜗牛、牛肉塔塔、当日鲜鱼都好，服务无可挑剔",
     "mentions": [],
-    "checked": null,
+    "checked": "2026-12",
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Chez%20Pierre%20-%20French%20Restaurant%20in%20Monaco%20with%20Bar"
    },
    "dishesTopic": [
@@ -782,6 +811,91 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20La%20M%C3%B4me%20Monte-Carlo"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒",
+    "Google reviewers often mention: Cocktails"
+   ]
+  },
+  {
+   "id": "stars-of-monaco",
+   "name": "Stars of Monaco",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "餐厅",
+   "address": "6 Quai Antoine 1er, 98000 Monaco",
+   "lat": 43.7327973,
+   "lng": 7.4250332,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "番茄水管面",
+     "nameEn": "Rigatoni with Tomato Sauce",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "奶油鸡肉沙拉",
+     "nameEn": "Chicken Salad with Creamy Dressing",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤海螯虾",
+     "nameEn": "Grilled Langostines",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 633,
+    "checked": "2026-12",
+    "topics": [
+     "harbor view (10)",
+     "Provençal cuisine (7)",
+     "cocktails (33)",
+     "magnificent setting (6)",
+     "Veal sweetbread (3)",
+     "pleasant staff (17)",
+     "terrace (11)",
+     "view of the port of Monaco (2)",
+     "aperitif (6)",
+     "polenta (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Stars%20of%20Monaco%206%20Quai%20Antoine%201er%2C%2098000%20Monaco"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Stars%20of%20Monaco"
    },
    "dishesTopic": [
     {
@@ -1018,134 +1132,6 @@
    ]
   },
   {
-   "id": "le-petit-bar",
-   "name": "Le Petit Bar",
-   "nameZh": "",
-   "category": "french",
-   "cuisine": "法国菜",
-   "address": "35 Rue Basse, 98000 Monaco",
-   "lat": 43.7311545,
-   "lng": 7.4232552,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "小牛肉",
-     "nameEn": "Veal",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：小牛肉",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "French",
-    "note": "Google reviewers often mention: Veal",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.4,
-    "count": 333,
-    "checked": "2026-12",
-    "topics": [
-     "fried zucchini (2)",
-     "proximity to the palace (2)",
-     "frog legs (2)",
-     "raclette (3)",
-     "cod (2)",
-     "bourride (2)",
-     "veal (2)",
-     "local dishes (2)",
-     "friendly staff (2)",
-     "delicacy (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Le%20Petit%20Bar%2035%20Rue%20Basse%2C%2098000%20Monaco"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Le%20Petit%20Bar"
-   },
-   "dishesTopic": [
-    {
-     "name": "小牛肉",
-     "nameEn": "Veal",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：小牛肉",
-    "Google reviewers often mention: Veal"
-   ]
-  },
-  {
-   "id": "le-relais-de-venise-son-entr",
-   "name": "Le Relais de Venise - son entrecôte",
-   "nameZh": "",
-   "category": "french",
-   "cuisine": "餐厅",
-   "address": "4 Rue Suffren Reymond, 98000 Monaco",
-   "lat": 43.7340877,
-   "lng": 7.4188074,
-   "price": "€€€",
-   "dishes": [
-    {
-     "name": "甜点",
-     "nameEn": "Desserts",
-     "must": true
-    }
-   ],
-   "note": "谷歌评论常提到：甜点",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Desserts",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.4,
-    "count": 280,
-    "checked": "2026-12",
-    "topics": [
-     "steak frites (11)",
-     "profiteroles (5)",
-     "secret sauce (5)",
-     "crispy fries (3)",
-     "walnut salad (3)",
-     "meat quality (8)",
-     "desserts (35)",
-     "beef tenderloin (2)",
-     "original concept (3)",
-     "welcoming staff (7)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Le%20Relais%20de%20Venise%20-%20son%20entrec%C3%B4te%204%20Rue%20Suffren%20Reymond%2C%2098000%20Monaco"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Le%20Relais%20de%20Venise%20-%20son%20entrec%C3%B4te"
-   },
-   "dishesTopic": [
-    {
-     "name": "甜点",
-     "nameEn": "Desserts",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：甜点",
-    "Google reviewers often mention: Desserts"
-   ]
-  },
-  {
    "id": "m-yoshi",
    "name": "Yoshi",
    "nameZh": "",
@@ -1210,6 +1196,113 @@
    ]
   },
   {
+   "id": "mayabay",
+   "name": "MayaBay",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "泰国菜",
+   "address": "Le Rocabella, 24 Av. Princesse Grace, 98000 Monaco",
+   "lat": 43.7487486,
+   "lng": 7.4366874,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "银鳕鱼",
+     "nameEn": "Black Cod",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "天妇罗虾",
+     "nameEn": "Shrimp tempura",
+     "orig": "Shrimp Tempura with Dipping Sauce",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "豪华寿司",
+     "nameEn": "Sushi Deluxe",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Thai",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 1278,
+    "checked": "2026-12",
+    "topics": [
+     "sushi (68)",
+     "cocktails (41)",
+     "magnificent setting (17)",
+     "Crying Tiger (2)",
+     "prawn curry (2)",
+     "meat gyozas (2)",
+     "sommelier (3)",
+     "wagyu (5)",
+     "asian fusion food (4)",
+     "sake (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=MayaBay%20Le%20Rocabella%2C%2024%20Av.%20Princesse%20Grace%2C%2098000%20Monaco"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20MayaBay"
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "must": false
+    },
+    {
+     "name": "清酒",
+     "nameEn": "Sake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：寿司、和牛、清酒",
+    "Google reviewers often mention: Sushi, Wagyu, Sake"
+   ]
+  },
+  {
    "id": "mc-by-kodera",
    "name": "MC by Kodera",
    "nameZh": "",
@@ -1271,6 +1364,298 @@
    "noteTopic": [
     "谷歌评论常提到：盖饭",
     "Google reviewers often mention: Donburi"
+   ]
+  },
+  {
+   "id": "the-niwaki",
+   "name": "The Niwaki",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Le Palais de la Plage, 37 Av. Princesse Grace, 98000 Monaco",
+   "lat": 43.747263,
+   "lng": 7.4336357,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "烤狮子唐辛子",
+     "nameEn": "Shishito",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "握寿司",
+     "nameEn": "Nigiri",
+     "must": false
+    },
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "must": false
+    },
+    {
+     "name": "鱿鱼",
+     "nameEn": "Squid",
+     "must": false
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 175,
+    "checked": "2026-12",
+    "topics": [
+     "shrimp tempura (6)",
+     "nigiri (4)",
+     "wagyu (4)",
+     "refined cuisine (8)",
+     "terrace (5)",
+     "sushi chef (2)",
+     "bento box (2)",
+     "authentic japanese cuisine (2)",
+     "squid (2)",
+     "presentation of dishes (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Niwaki%20Le%20Palais%20de%20la%20Plage%2C%2037%20Av.%20Princesse%20Grace%2C%2098000%20Monaco"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20The%20Niwaki"
+   },
+   "dishesTopic": [
+    {
+     "name": "握寿司",
+     "nameEn": "Nigiri",
+     "must": false
+    },
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "must": false
+    },
+    {
+     "name": "鱿鱼",
+     "nameEn": "Squid",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：握寿司、和牛、鱿鱼",
+    "Google reviewers often mention: Nigiri, Wagyu, Squid"
+   ]
+  },
+  {
+   "id": "moshi-moshi",
+   "name": "Moshi Moshi",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Marché de, 1 Pl. d'Armes, 1er etage, 98000",
+   "lat": 43.7327661,
+   "lng": 7.4198629,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "鸡肉",
+     "nameEn": "Chicken",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "麻薯冰淇淋",
+     "nameEn": "Mochi Ice Cream",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "午市寿司",
+     "nameEn": "Sushi Lunch",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "咖啡",
+     "nameEn": "Coffee",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 391,
+    "checked": "2026-12",
+    "topics": [
+     "crispy rice with tuna (3)",
+     "wagyu rolls (2)",
+     "beef katsu (2)",
+     "Mochis (2)",
+     "creative dishes (3)",
+     "refined dishes (3)",
+     "Mediterranean cuisine (3)",
+     "local crowd (2)",
+     "waterfront location (2)",
+     "choice of dishes (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Moshi%20Moshi%20March%C3%A9%20de%2C%201%20Pl.%20d%27Armes%2C%201er%20etage%2C%2098000"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Moshi%20Moshi"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.4 分（391 条评价）",
+    "Google 4.4 (391 reviews)"
+   ]
+  },
+  {
+   "id": "x-gaia",
+   "name": "Gaia Monaco",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "餐厅",
+   "address": "15 Galerie Charles III, 98000 Monaco",
+   "lat": 43.7406152,
+   "lng": 7.4277706,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "鲷鱼薄片",
+     "nameEn": "Sea Bream Carpaccio",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "羊排",
+     "nameEn": "Lamb Chops",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "茄子千层",
+     "nameEn": "Moussaka",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": false
+    },
+    {
+     "name": "希腊酸奶",
+     "nameEn": "Greek Yoghurt",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.1,
+    "count": 529,
+    "checked": "2026-12",
+    "topics": [
+     "sea bream carpaccio (5)",
+     "Greek food (26)",
+     "frozen yogurt (15)",
+     "yogurt dessert (6)",
+     "lamb cutlets (3)",
+     "greek salad (4)",
+     "octopus (6)",
+     "prawn saganaki (2)",
+     "tzatziki (2)",
+     "grilled octopus (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gaia%20Monaco%2015%20Galerie%20Charles%20III%2C%2098000%20Monaco"
+   },
+   "xhs": {
+    "summary": "小红书推荐：赌场旁的希腊菜，鱼生、海鲜米粒面、羊排都超好吃；市价海鲜先问价，45 欧一只虾",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Gaia%20Monaco"
+   },
+   "dishesTopic": [
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：章鱼",
+    "Google reviewers often mention: Octopus"
    ]
   },
   {
@@ -1540,470 +1925,352 @@
    ]
   },
   {
-   "id": "maison-des-ptes-condamine",
-   "name": "Maison des Pâtes Condamine",
+   "id": "la-salire-restaurant-monaco",
+   "name": "La Salière Restaurant Monaco",
    "nameZh": "",
    "category": "world",
    "cuisine": "意大利菜",
-   "address": "1 Pl. d'Armes, 98000 Monaco",
-   "lat": 43.7325461,
-   "lng": 7.4199028,
-   "price": "€",
+   "address": "28 Quai Jean-Charles Rey, 98000 Monaco",
+   "lat": 43.7284599,
+   "lng": 7.4204214,
+   "price": "€€",
    "dishes": [
+    {
+     "name": "肉丸番茄大水管面",
+     "nameEn": "Paccheri with meatballs",
+     "orig": "Paccheri Polpette Pomodorini E Pec",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "意式肉肠马苏里拉披萨",
+     "nameEn": "Mortadella mozzarella pizza",
+     "orig": "Mortadella Mozzarella Mortadella B",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "萨拉米番茄披萨",
+     "nameEn": "Salami pizza",
+     "orig": "Salamino Pomodori Mozzarella Salam",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "拉丝芝士宽面",
+     "nameEn": "Pappardelle al telefono",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 2923,
+    "checked": "2026-12",
+    "topics": [
+     "harbor view (12)",
+     "nello (32)",
+     "happy hour (25)",
+     "Michele (9)",
+     "food quality (19)",
+     "Manager Nello (5)",
+     "salt cellar (31)",
+     "food presentation (5)",
+     "friendly staff (83)",
+     "hearty dishes (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Sali%C3%A8re%20Restaurant%20Monaco%2028%20Quai%20Jean-Charles%20Rey%2C%2098000%20Monaco"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20La%20Sali%C3%A8re%20Restaurant%20Monaco"
+   },
+   "dishesTopic": [
     {
      "name": "招牌菜（看谷歌评论高频词）",
      "nameEn": "House specialties (see Google review topics)",
      "must": false
     }
    ],
-   "note": "谷歌 4.6 分（567 条评价）",
+   "noteTopic": [
+    "谷歌 4.7 分（2,923 条评价）",
+    "Google 4.7 (2,923 reviews)"
+   ]
+  },
+  {
+   "id": "reginlla",
+   "name": "Reginèlla",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "22 bis Rue Grimaldi, 98000 Monaco",
+   "lat": 43.7343192,
+   "lng": 7.4186813,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": true
+    },
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": true
+    },
+    {
+     "name": "千层面与玛格丽特披萨",
+     "nameEn": "Lasagna E Pizza Margherita",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼凤尾鱼披萨",
+     "nameEn": "Tuna and anchovy pizza",
+     "orig": "Pizza Con Tonno E Alici",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "卡邦尼意面",
+     "nameEn": "Carbonara",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Italian",
-    "note": "Google 4.6 (567 reviews)",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1056,
+    "checked": "2026-12",
+    "topics": [
+     "Neapolitan pizza (14)",
+     "baba (16)",
+     "margarita pizza (13)",
+     "limoncello (6)",
+     "focaccia (11)",
+     "Lasagna alla Sorrentina (2)",
+     "Roman pizza (2)",
+     "Lasagne (46)",
+     "Sorrento style (6)",
+     "parmigiana (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Regin%C3%A8lla%2022%20bis%20Rue%20Grimaldi%2C%2098000%20Monaco"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Regin%C3%A8lla"
+   },
+   "dishesTopic": [
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": true
+    },
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：那不勒斯披萨、佛卡夏",
+    "Google reviewers often mention: Neapolitan pizza, Focaccia"
+   ]
+  },
+  {
+   "id": "seaside-juicery",
+   "name": "seaside juicery",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "纯素餐厅",
+   "address": "12 Rue des Açores, 98000 Monaco",
+   "lat": 43.7325399,
+   "lng": 7.4210627,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
+     "must": true
+    },
+    {
+     "name": "隔夜燕麦",
+     "nameEn": "Overnight Oats",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巴西莓碗",
+     "nameEn": "Acai bowl",
+     "must": false
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vegan",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 197,
+    "checked": "2026-12",
+    "topics": [
+     "acai bowl (6)",
+     "banana bread (11)",
+     "outdoor seating (5)",
+     "matcha (6)",
+     "gluten free (14)",
+     "mexican burrito (2)",
+     "cold press (3)",
+     "overnight oats (2)",
+     "fresh juices (4)",
+     "deep green juice (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=seaside%20juicery%2012%20Rue%20des%20A%C3%A7ores%2C%2098000%20Monaco"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20seaside%20juicery"
+   },
+   "dishesTopic": [
+    {
+     "name": "巴西莓碗",
+     "nameEn": "Acai bowl",
+     "must": false
+    },
+    {
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
+     "must": true
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：巴西莓碗、香蕉面包、抹茶",
+    "Google reviewers often mention: Acai bowl, Banana bread, Matcha"
+   ]
+  },
+  {
+   "id": "restaurant-monaco-avenue-31",
+   "name": "Restaurant Monaco Avenue 31",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "31 Av. Princesse Grace, 98000 Monaco",
+   "lat": 43.7461364,
+   "lng": 7.4322208,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "松露雷科佛卡夏",
+     "nameEn": "Focaccia di Recco with truffle",
+     "orig": "Focaccia Di Recco Et Truffe",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "白肉酱宽面",
+     "nameEn": "White veal bolognese pappardelle",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼酱小牛肉",
+     "nameEn": "Vitello tonnato",
+     "orig": "Vitello Tonnato À La Piemontese",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "帕尔马火腿卷披萨",
+     "nameEn": "Rolled pizza with Parma ham",
+     "orig": "Rolled Pizza With Parma Ham Stracc",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
    },
    "google": {
     "rating": 4.6,
-    "count": 567,
+    "count": 1618,
     "checked": "2026-12",
     "topics": [
-     "fresh pasta (35)",
-     "choice of sauces (22)",
-     "outdoor seating (3)",
-     "Pesto sauce (5)",
-     "authentic Italian pasta (3)",
-     "Cheese gnocchi (2)",
-     "Meat ravioli (2)",
-     "made-to-order pasta (2)",
-     "pasta options (6)",
-     "parmesan (11)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Maison%20des%20P%C3%A2tes%20Condamine%201%20Pl.%20d%27Armes%2C%2098000%20Monaco"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Maison%20des%20P%C3%A2tes%20Condamine"
-   },
-   "dishesTopic": [
-    {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌 4.6 分（567 条评价）",
-    "Google 4.6 (567 reviews)"
-   ]
-  },
-  {
-   "id": "anahi-monaco",
-   "name": "Anahi Monaco",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "阿根廷菜",
-   "address": "11 Rue du Portier, 98000 Monaco",
-   "lat": 43.7422386,
-   "lng": 7.4294744,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "和牛",
-     "nameEn": "Wagyu",
-     "must": false
-    },
-    {
-     "name": "芝士蛋糕",
-     "nameEn": "Cheesecake",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：和牛、芝士蛋糕",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Argentinian",
-    "note": "Google reviewers often mention: Wagyu, Cheesecake",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 263,
-    "checked": "2026-12",
-    "topics": [
-     "filet mignon (3)",
-     "authentic argentine cuisine (2)",
-     "extremely friendly staff (6)",
-     "wagyu (3)",
-     "skirt steak (2)",
-     "fine dining (4)",
-     "sides (2)",
-     "meat cuts (2)",
-     "new flavors (2)",
-     "cheesecake (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Anahi%20Monaco%2011%20Rue%20du%20Portier%2C%2098000%20Monaco"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Anahi%20Monaco"
-   },
-   "dishesTopic": [
-    {
-     "name": "和牛",
-     "nameEn": "Wagyu",
-     "must": false
-    },
-    {
-     "name": "芝士蛋糕",
-     "nameEn": "Cheesecake",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：和牛、芝士蛋糕",
-    "Google reviewers often mention: Wagyu, Cheesecake"
-   ]
-  },
-  {
-   "id": "zphyr-monaco",
-   "name": "Zēphyr Monaco",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "地中海菜",
-   "address": "24 Quai du Petit Portier, 98000 Monaco",
-   "lat": 43.7409081,
-   "lng": 7.4306519,
-   "price": "€€€€",
-   "dishes": [
-    {
-     "name": "芝士蛋糕",
-     "nameEn": "Cheesecake",
-     "must": true
-    },
-    {
-     "name": "羊排",
-     "nameEn": "Lamb chops",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：芝士蛋糕、羊排",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Mediterranean",
-    "note": "Google reviewers often mention: Cheesecake, Lamb chops",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 203,
-    "checked": "2026-12",
-    "topics": [
-     "authentic greek cuisine (17)",
-     "cheesecake (15)",
-     "Monaco Mareterra (2)",
-     "olive oil cheesecake (2)",
-     "yellowtail (2)",
-     "elegant decor (4)",
-     "baby chicken (2)",
-     "dishes to share (3)",
-     "lamb chops (2)",
-     "welcoming team (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Z%C4%93phyr%20Monaco%2024%20Quai%20du%20Petit%20Portier%2C%2098000%20Monaco"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Z%C4%93phyr%20Monaco"
-   },
-   "dishesTopic": [
-    {
-     "name": "芝士蛋糕",
-     "nameEn": "Cheesecake",
-     "must": true
-    },
-    {
-     "name": "羊排",
-     "nameEn": "Lamb chops",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：芝士蛋糕、羊排",
-    "Google reviewers often mention: Cheesecake, Lamb chops"
-   ]
-  },
-  {
-   "id": "il-terrazzino",
-   "name": "Il Terrazzino",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "意大利菜",
-   "address": "Rue des Iris, 98000 Monaco",
-   "lat": 43.7409097,
-   "lng": 7.4252444,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "前菜拼盘",
-     "nameEn": "Antipasti",
-     "must": true
-    }
-   ],
-   "note": "谷歌评论常提到：前菜拼盘",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Italian",
-    "note": "Google reviewers often mention: Antipasti",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.5,
-    "count": 1267,
-    "checked": "2026-12",
-    "topics": [
-     "Neapolitan cuisine (15)",
-     "parmigiana (9)",
-     "antipasti (24)",
-     "meatballs (10)",
-     "Sicilian cannoli (3)",
-     "seafood pasta (5)",
-     "linguine with clams (2)",
-     "spicy penne (2)",
-     "Tiramisu Served in a Glass (4)",
-     "seafood first course (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Il%20Terrazzino%20Rue%20des%20Iris%2C%2098000%20Monaco"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Il%20Terrazzino"
-   },
-   "dishesTopic": [
-    {
-     "name": "前菜拼盘",
-     "nameEn": "Antipasti",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：前菜拼盘",
-    "Google reviewers often mention: Antipasti"
-   ]
-  },
-  {
-   "id": "norma",
-   "name": "Norma",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "意大利菜",
-   "address": "Marché de la Condamine 1er étage, 1 Pl. d'Armes, 98000 Monaco",
-   "lat": 43.7324335,
-   "lng": 7.4200154,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "金枪鱼酱小牛肉",
-     "nameEn": "Vitello tonnato",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：金枪鱼酱小牛肉",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Italian",
-    "note": "Google reviewers often mention: Vitello tonnato",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.5,
-    "count": 490,
-    "checked": "2026-12",
-    "topics": [
-     "market view (7)",
-     "terrace (24)",
-     "pleasant setting (12)",
-     "Milanese cutlet (3)",
-     "Truffle Focaccia (2)",
-     "aperitif (6)",
-     "vitello tonnato (2)",
-     "elegant decor (3)",
-     "mezzanine (3)",
-     "unpleasant waiter (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Norma%20March%C3%A9%20de%20la%20Condamine%201er%20%C3%A9tage%2C%201%20Pl.%20d%27Armes%2C%2098000%20Monaco"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Norma"
-   },
-   "dishesTopic": [
-    {
-     "name": "金枪鱼酱小牛肉",
-     "nameEn": "Vitello tonnato",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：金枪鱼酱小牛肉",
-    "Google reviewers often mention: Vitello tonnato"
-   ]
-  },
-  {
-   "id": "gran-caff",
-   "name": "Gran Caffè",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "意大利菜",
-   "address": "57 Rue Grimaldi, 98000 Monaco",
-   "lat": 43.7370559,
-   "lng": 7.4209512,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "松露意面",
-     "nameEn": "Truffle pasta",
-     "must": false
-    },
-    {
-     "name": "芝士蛋糕",
-     "nameEn": "Cheesecake",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：松露意面、芝士蛋糕",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Italian",
-    "note": "Google reviewers often mention: Truffle pasta, Cheesecake",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.5,
-    "count": 425,
-    "checked": "2026-12",
-    "topics": [
-     "truffle pasta (4)",
-     "tuna tataki (2)",
-     "aperitifs (6)",
-     "fillet beef (2)",
-     "warm staff (17)",
-     "Proximity to the station (2)",
-     "delicate cuisine (3)",
-     "cozy spot (2)",
-     "homemade food (2)",
-     "cheesecake (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Gran%20Caff%C3%A8%2057%20Rue%20Grimaldi%2C%2098000%20Monaco"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Gran%20Caff%C3%A8"
-   },
-   "dishesTopic": [
-    {
-     "name": "松露意面",
-     "nameEn": "Truffle pasta",
-     "must": false
-    },
-    {
-     "name": "芝士蛋糕",
-     "nameEn": "Cheesecake",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：松露意面、芝士蛋糕",
-    "Google reviewers often mention: Truffle pasta, Cheesecake"
-   ]
-  },
-  {
-   "id": "maya-mia",
-   "name": "Maya Mia",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "意大利菜",
-   "address": "1 Pl. de la Crémaillère, 98000 Monaco",
-   "lat": 43.7412311,
-   "lng": 7.4250874,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
-    }
-   ],
-   "note": "谷歌 4.4 分（1,490 条评价）",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Italian",
-    "note": "Google 4.4 (1,490 reviews)",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.4,
-    "count": 1490,
-    "checked": "2026-12",
-    "topics": [
-     "gluten free pizza (7)",
-     "octopus salad (4)",
+     "Benedetta Rossi (19)",
+     "pappardelle (7)",
+     "sea view (3)",
+     "tuna tartare (3)",
+     "kale salad (3)",
      "pleasant setting (7)",
-     "Trofiette al pesto (2)",
-     "shaded terrace (2)",
-     "outdoor seating (6)",
-     "Italian trattoria (2)",
-     "proximity to the casino (5)",
-     "Milanese cutlet (7)",
-     "caprese (2)"
+     "Lobster Linguini (2)",
+     "chocolate soufflé (2)",
+     "Michele (6)",
+     "rack of lamb (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Maya%20Mia%201%20Pl.%20de%20la%20Cr%C3%A9maill%C3%A8re%2C%2098000%20Monaco"
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Monaco%20Avenue%2031%2031%20Av.%20Princesse%20Grace%2C%2098000%20Monaco"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Maya%20Mia"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Restaurant%20Monaco%20Avenue%2031"
    },
    "dishesTopic": [
     {
@@ -2013,368 +2280,412 @@
     }
    ],
    "noteTopic": [
-    "谷歌 4.4 分（1,490 条评价）",
-    "Google 4.4 (1,490 reviews)"
+    "谷歌 4.6 分（1,618 条评价）",
+    "Google 4.6 (1,618 reviews)"
    ]
   },
   {
-   "id": "cipriani-monte-carlo",
-   "name": "Cipriani Monte Carlo",
+   "id": "amici-miei",
+   "name": "Amici Miei",
    "nameZh": "",
    "category": "world",
    "cuisine": "意大利菜",
-   "address": "1 Av. Princesse Grace, 98000 Monaco",
-   "lat": 43.7414575,
-   "lng": 7.4296432,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "黄瓜沙拉",
-     "nameEn": "Cucumber salad",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：黄瓜沙拉",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Italian",
-    "note": "Google reviewers often mention: Cucumber salad",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.4,
-    "count": 974,
-    "checked": "2026-12",
-    "topics": [
-     "tagliolini (6)",
-     "Meringue Cake (9)",
-     "Cipriani (5)",
-     "dover sole (2)",
-     "Monegasque table (2)",
-     "Chocolate Cake (4)",
-     "Briatore (5)",
-     "pesto pasta (2)",
-     "cucumber salad (2)",
-     "bellini (6)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Cipriani%20Monte%20Carlo%201%20Av.%20Princesse%20Grace%2C%2098000%20Monaco"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Cipriani%20Monte%20Carlo"
-   },
-   "dishesTopic": [
-    {
-     "name": "黄瓜沙拉",
-     "nameEn": "Cucumber salad",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：黄瓜沙拉",
-    "Google reviewers often mention: Cucumber salad"
-   ]
-  },
-  {
-   "id": "polpetta",
-   "name": "Polpetta",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "意大利菜",
-   "address": "2 Rue Paradis, 98000 Monaco",
-   "lat": 43.740149,
-   "lng": 7.4215802,
-   "price": "€€€",
-   "dishes": [
-    {
-     "name": "松露意面",
-     "nameEn": "Truffle pasta",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：松露意面",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Italian",
-    "note": "Google reviewers often mention: Truffle pasta",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.4,
-    "count": 730,
-    "checked": "2026-12",
-    "topics": [
-     "limoncello (7)",
-     "Spaghetti with clams (7)",
-     "Italian atmosphere (15)",
-     "suckling pig (2)",
-     "seafood pasta (4)",
-     "generous portions (12)",
-     "truffle pasta (2)",
-     "homemade (10)",
-     "tagliatelle (8)",
-     "cooking like grandma's (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Polpetta%202%20Rue%20Paradis%2C%2098000%20Monaco"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Polpetta"
-   },
-   "dishesTopic": [
-    {
-     "name": "松露意面",
-     "nameEn": "Truffle pasta",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：松露意面",
-    "Google reviewers often mention: Truffle pasta"
-   ]
-  },
-  {
-   "id": "la-bionda",
-   "name": "La Bionda",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "意大利菜",
-   "address": "7 Rue Suffren Reymond, 98000 Monaco",
-   "lat": 43.7344191,
-   "lng": 7.4200778,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
-    }
-   ],
-   "note": "谷歌 4.4 分（564 条评价）",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Italian",
-    "note": "Google 4.4 (564 reviews)",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.4,
-    "count": 564,
-    "checked": "2026-12",
-    "topics": [
-     "picanha (32)",
-     "arrosticini (9)",
-     "tomahawk (2)",
-     "coal grills (2)",
-     "meat quality (6)",
-     "arrosticini (5)",
-     "grilled meat (4)",
-     "aperitif (2)",
-     "charming place (3)",
-     "filet (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=La%20Bionda%207%20Rue%20Suffren%20Reymond%2C%2098000%20Monaco"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20La%20Bionda"
-   },
-   "dishesTopic": [
-    {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌 4.4 分（564 条评价）",
-    "Google 4.4 (564 reviews)"
-   ]
-  },
-  {
-   "id": "la-piazza",
-   "name": "La Piazza",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "意大利菜",
-   "address": "9 Rue du Portier, 98000 Monaco",
-   "lat": 43.742153,
-   "lng": 7.4295725,
+   "address": "42 Quai Jean-Charles Rey, 98000 Monaco",
+   "lat": 43.7275397,
+   "lng": 7.4217729,
    "price": "€€€€",
    "dishes": [
     {
-     "name": "松露意面",
-     "nameEn": "Truffle pasta",
-     "must": false
+     "name": "意面",
+     "nameEn": "Pasta",
+     "orig": null,
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "鹅肝",
-     "nameEn": "Foie gras",
-     "must": false
+     "name": "土豆团子 Gnocchi",
+     "nameEn": "Gnocchi",
+     "orig": null,
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "龙虾",
-     "nameEn": "Lobster",
+     "name": "松露牛肝菌半月饺",
+     "nameEn": "Truffle porcini mezzelune",
+     "orig": "Mezzelune À la Truffe Et Cèpes",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "熔岩巧克力蛋糕",
+     "nameEn": "Tortino Al Cioccolato",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：松露意面、鹅肝、龙虾",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Italian",
-    "note": "Google reviewers often mention: Truffle pasta, Foie gras, Lobster",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
    },
    "google": {
-    "rating": 4.4,
-    "count": 507,
+    "rating": 4.6,
+    "count": 853,
     "checked": "2026-12",
     "topics": [
-     "cassata (2)",
-     "Aperol Spritz (3)",
-     "complimentary digestif (2)",
-     "truffle pasta (2)",
-     "foie gras (3)",
-     "new room (3)",
-     "lobster (3)",
-     "food quality (7)",
-     "short menu (3)",
-     "trained staff (2)"
+     "gluten-free options (2)",
+     "sea view (4)",
+     "homemade pasta (8)",
+     "view of the Prince's Palace (2)",
+     "view of the rock (2)",
+     "pleasant setting (6)",
+     "harbor view (2)",
+     "charcuterie platter (2)",
+     "sea bass (3)",
+     "tartare (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=La%20Piazza%209%20Rue%20du%20Portier%2C%2098000%20Monaco"
+    "url": "https://www.google.com/maps/search/?api=1&query=Amici%20Miei%2042%20Quai%20Jean-Charles%20Rey%2C%2098000%20Monaco"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20La%20Piazza"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Amici%20Miei"
    },
    "dishesTopic": [
     {
-     "name": "松露意面",
-     "nameEn": "Truffle pasta",
-     "must": false
-    },
-    {
-     "name": "鹅肝",
-     "nameEn": "Foie gras",
-     "must": false
-    },
-    {
-     "name": "龙虾",
-     "nameEn": "Lobster",
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
      "must": false
     }
    ],
    "noteTopic": [
-    "谷歌评论常提到：松露意面、鹅肝、龙虾",
-    "Google reviewers often mention: Truffle pasta, Foie gras, Lobster"
+    "谷歌评论常提到：鞑靼生牛肉",
+    "Google reviewers often mention: Tartare"
    ]
   },
   {
-   "id": "maison-soeurs",
-   "name": "Maison Soeurs",
+   "id": "rossi-la-bottega-del-gelato",
+   "name": "Rossi La Bottega del Gelato",
    "nameZh": "",
-   "category": "world",
-   "cuisine": "餐厅",
-   "address": "6/8 Rue Emile de Loth, 98000 Monaco",
-   "lat": 43.7306714,
-   "lng": 7.4229347,
+   "category": "cafe",
+   "cuisine": "冰淇淋店",
+   "address": "57 Rue Grimaldi, 98000 Monaco",
+   "lat": 43.7369029,
+   "lng": 7.4209953,
    "price": "€€",
    "dishes": [
     {
-     "name": "提拉米苏",
-     "nameEn": "Tiramisu",
+     "name": "开心果冰淇淋",
+     "nameEn": "Pistachio ice cream",
      "must": true
     },
     {
-     "name": "巧克力慕斯",
-     "nameEn": "Chocolate mousse",
+     "name": "意式冰淇淋",
+     "nameEn": "Gelato",
+     "must": true
+    },
+    {
+     "name": "冰淇淋",
+     "nameEn": "Ice cream",
+     "orig": "Eis",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
      "must": false
     },
     {
-     "name": "炸鱿鱼",
-     "nameEn": "Calamari",
-     "must": false
+     "name": "冰淇淋三明治",
+     "nameEn": "Ice Cream Sandwich",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "莓果冰淇淋甜筒",
+     "nameEn": "Mixed Berry Gelato Cone",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：提拉米苏、巧克力慕斯、炸鱿鱼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Tiramisu, Chocolate mousse, Calamari",
+    "cuisine": "Ice cream shop",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
    },
    "google": {
-    "rating": 4.4,
-    "count": 281,
+    "rating": 4.8,
+    "count": 666,
     "checked": "2026-12",
     "topics": [
-     "tiramisu (17)",
-     "chocolate mousse (6)",
-     "pleasant setting (8)",
-     "calamari (7)",
-     "terrace (13)",
-     "salt cod brandade (2)",
-     "Italian food (14)",
-     "smiling servers (5)",
-     "restaurant on the rock (2)",
-     "noisy room (2)"
+     "choice of flavors (55)",
+     "pistachio ice cream (30)",
+     "sorbets (16)",
+     "gelato (56)",
+     "cremino (5)",
+     "vegan options (13)",
+     "matcha (8)",
+     "sugar-free peanut (3)",
+     "sugar free options (6)",
+     "generous portions (13)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Maison%20Soeurs%206/8%20Rue%20Emile%20de%20Loth%2C%2098000%20Monaco"
+    "url": "https://www.google.com/maps/search/?api=1&query=Rossi%20La%20Bottega%20del%20Gelato%2057%20Rue%20Grimaldi%2C%2098000%20Monaco"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Maison%20Soeurs"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Rossi%20La%20Bottega%20del%20Gelato"
    },
    "dishesTopic": [
     {
-     "name": "提拉米苏",
-     "nameEn": "Tiramisu",
+     "name": "开心果冰淇淋",
+     "nameEn": "Pistachio ice cream",
      "must": true
     },
     {
-     "name": "巧克力慕斯",
-     "nameEn": "Chocolate mousse",
-     "must": false
+     "name": "意式冰淇淋",
+     "nameEn": "Gelato",
+     "must": true
     },
     {
-     "name": "炸鱿鱼",
-     "nameEn": "Calamari",
+     "name": "抹茶",
+     "nameEn": "Matcha",
      "must": false
     }
    ],
    "noteTopic": [
-    "谷歌评论常提到：提拉米苏、巧克力慕斯、炸鱿鱼",
-    "Google reviewers often mention: Tiramisu, Chocolate mousse, Calamari"
+    "谷歌评论常提到：开心果冰淇淋、意式冰淇淋、抹茶",
+    "Google reviewers often mention: Pistachio ice cream, Gelato, Matcha"
+   ]
+  },
+  {
+   "id": "woo-monaco",
+   "name": "Woo Monaco",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "Organic restaurant",
+   "address": "4 Rue Princesse Caroline, 98000 Monaco",
+   "lat": 43.7330862,
+   "lng": 7.4192457,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "贝果",
+     "nameEn": "Bagel",
+     "must": true
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": true
+    },
+    {
+     "name": "火鸡贝果",
+     "nameEn": "Turkey Bagel",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "纯素佛陀碗",
+     "nameEn": "Vegan Buddha Bowl",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冰拿铁",
+     "nameEn": "Iced Latte",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉佛陀碗",
+     "nameEn": "Chicken Buddha Bowl",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Organic",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 357,
+    "checked": "2026-12",
+    "topics": [
+     "buddha bowl (9)",
+     "juices (24)",
+     "outdoor seating (3)",
+     "gluten free options (7)",
+     "bagel (14)",
+     "sandwiches (15)",
+     "vegan carrot cake (2)",
+     "vegan club sandwich (2)",
+     "pleasant staff (11)",
+     "brookie (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Woo%20Monaco%204%20Rue%20Princesse%20Caroline%2C%2098000%20Monaco"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Woo%20Monaco"
+   },
+   "dishesTopic": [
+    {
+     "name": "贝果",
+     "nameEn": "Bagel",
+     "must": true
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：贝果、三明治",
+    "Google reviewers often mention: Bagel, Sandwiches"
+   ]
+  },
+  {
+   "id": "gc-gelato-cioccolato",
+   "name": "GC GELATO & CIOCCOLATO",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "冰淇淋店",
+   "address": "14 Rue Princesse Caroline, 98000 Monaco",
+   "lat": 43.7332715,
+   "lng": 7.420285,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "意式冰淇淋",
+     "nameEn": "Gelato",
+     "must": true
+    },
+    {
+     "name": "冰淇淋",
+     "nameEn": "Ice cream",
+     "orig": "Glace",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "马卡龙",
+     "nameEn": "Macarons",
+     "must": false
+    },
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "must": false
+    },
+    {
+     "name": "开心果冰淇淋",
+     "nameEn": "Pistachio Ice Cream",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "单球冰淇淋",
+     "nameEn": "Single scoop gelato",
+     "orig": "Single Scoop Gelato Cup",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ice cream shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 350,
+    "checked": "2026-12",
+    "topics": [
+     "pistachio (31)",
+     "gelato (42)",
+     "macarons (7)",
+     "hazelnut cream (9)",
+     "chocolate gelato (6)",
+     "sorbets (8)",
+     "hot chocolate (11)",
+     "coffee gelato (3)",
+     "lemon ice cream (3)",
+     "artisanal ice cream (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=GC%20GELATO%20%26%20CIOCCOLATO%2014%20Rue%20Princesse%20Caroline%2C%2098000%20Monaco"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20GC%20GELATO%20%26%20CIOCCOLATO"
+   },
+   "dishesTopic": [
+    {
+     "name": "意式冰淇淋",
+     "nameEn": "Gelato",
+     "must": true
+    },
+    {
+     "name": "马卡龙",
+     "nameEn": "Macarons",
+     "must": false
+    },
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：意式冰淇淋、马卡龙、热巧克力",
+    "Google reviewers often mention: Gelato, Macarons, Hot chocolate"
    ]
   },
   {
@@ -2462,58 +2773,479 @@
    ]
   },
   {
-   "id": "graziella",
-   "name": "Graziella",
+   "id": "le-caf-lacoste",
+   "name": "Le Café Lacoste",
    "nameZh": "",
    "category": "cafe",
-   "cuisine": "餐厅",
-   "address": "42 Quai Jean-Charles Rey, 98000 Monaco",
-   "lat": 43.7275397,
-   "lng": 7.4217729,
-   "price": "€€€",
+   "cuisine": "咖啡馆",
+   "address": "Le Méridien Beach Plaza, 22 Av. Princesse Grace, 98000 Monaco",
+   "lat": 43.7482884,
+   "lng": 7.4359003,
+   "price": "€€",
    "dishes": [
     {
-     "name": "提拉米苏",
-     "nameEn": "Tiramisu",
-     "must": false
+     "name": "甜点",
+     "nameEn": "Desserts",
+     "must": true
+    },
+    {
+     "name": "早餐套餐",
+     "nameEn": "Breakfast set",
+     "orig": "Pretty Good Breakfast - Darjeeling",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蒙特卡洛有机啤酒",
+     "nameEn": "Monte Carlo organic beer",
+     "orig": "Monte Carlo Beer Organic",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芒通柠檬挞",
+     "nameEn": "Menton lemon tart",
+     "orig": "Tarte Au Citron de Menton",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：提拉米苏",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Tiramisu",
+    "cuisine": "Cafe",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
    },
    "google": {
-    "rating": 4.4,
-    "count": 456,
+    "rating": 4.8,
+    "count": 128,
     "checked": "2026-12",
     "topics": [
-     "bruschetta (9)",
-     "Italian cuisine (31)",
-     "tiramisu (5)",
-     "buffet (18)",
-     "calamarata (2)",
-     "complimentary limoncello (2)",
-     "artisanal ice cream (2)",
-     "harbor view (2)",
-     "all-you-can-eat buffet (2)",
-     "enclosed terrace (2)"
+     "desserts (29)",
+     "crocodile dessert (3)",
+     "magnificent setting (10)",
+     "Café Lacoste experience (2)",
+     "sublime decor (2)",
+     "terrace (5)",
+     "welcoming decor (2)",
+     "kind staff (6)",
+     "Caesar salad (2)",
+     "pistachio crocodile (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Graziella%2042%20Quai%20Jean-Charles%20Rey%2C%2098000%20Monaco"
+    "url": "https://www.google.com/maps/search/?api=1&query=Le%20Caf%C3%A9%20Lacoste%20Le%20M%C3%A9ridien%20Beach%20Plaza%2C%2022%20Av.%20Princesse%20Grace%2C%2098000%20Monaco"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Graziella"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Le%20Caf%C3%A9%20Lacoste"
    },
    "dishesTopic": [
+    {
+     "name": "甜点",
+     "nameEn": "Desserts",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：甜点",
+    "Google reviewers often mention: Desserts"
+   ]
+  },
+  {
+   "id": "marlow",
+   "name": "Marlow",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "餐厅",
+   "address": "Place Princesse Gabriella, 98000 Monaco",
+   "lat": 43.7414055,
+   "lng": 7.4316549,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": false
+    },
+    {
+     "name": "早餐酥点",
+     "nameEn": "Breakfast pastries",
+     "orig": "Assorted Breakfast Pastries",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "布拉塔配番茄",
+     "nameEn": "Burrata with Tomatoes",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "时令蔬菜",
+     "nameEn": "Seasonal Vegetables",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "奶潘趣",
+     "nameEn": "Milk Punch",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 280,
+    "checked": "2026-12",
+    "topics": [
+     "beef wellington (16)",
+     "afternoon tea (8)",
+     "magnificent setting (5)",
+     "croissant (6)",
+     "fish and chips (6)",
+     "cocktails (20)",
+     "cozy charm (4)",
+     "land and sea setting (2)",
+     "kind staff (11)",
+     "unique decor (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Marlow%20Place%20Princesse%20Gabriella%2C%2098000%20Monaco"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Marlow"
+   },
+   "dishesTopic": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可颂",
+    "Google reviewers often mention: Croissant"
+   ]
+  },
+  {
+   "id": "equivoque-exclusive-rooftop-",
+   "name": "Equivoque - Exclusive Rooftop Terrace - Principaute de Monaco",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "Av. d'Ostende, 98000 Monaco",
+   "lat": 43.7370068,
+   "lng": 7.4226611,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "阿佩罗橙光",
+     "nameEn": "Aperol Spritz",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "生蚝",
+     "nameEn": "Oyster",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "尼格罗尼",
+     "nameEn": "Negroni",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1018,
+    "checked": "2026-12",
+    "topics": [
+     "harbor view (23)",
+     "rooftop (18)",
+     "Monaco port view (5)",
+     "terrace (21)",
+     "breathtaking view (10)",
+     "perfume cocktails (5)",
+     "friendly staff (42)",
+     "trained staff (20)",
+     "shisha (4)",
+     "view of the palace (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Equivoque%20-%20Exclusive%20Rooftop%20Terrace%20-%20Principaute%20de%20Monaco%20Av.%20d%27Ostende%2C%2098000%20Monaco"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Equivoque%20-%20Exclusive%20Rooftop%20Terrace%20-%20Principaute%20de%20Monaco"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（1,018 条评价）",
+    "Google 4.7 (1,018 reviews)"
+   ]
+  },
+  {
+   "id": "buddha-bar-monte-carlo",
+   "name": "Buddha-Bar Monte-Carlo",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "餐厅",
+   "address": "Place du Casino, 98000",
+   "lat": 43.7399131,
+   "lng": 7.4291073,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "天妇罗小虾",
+     "nameEn": "Rock Shrimp Tempura",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "银鳕鱼",
+     "nameEn": "Black Cod",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "龙卷",
+     "nameEn": "Dragon Roll",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 2891,
+    "checked": "2026-12",
+    "topics": [
+     "shisha (37)",
+     "cocktails (178)",
+     "dim lighting (3)",
+     "DJ set (61)",
+     "sushi (129)",
+     "outdoor seating (3)",
+     "buddha bar (9)",
+     "welcoming staff (28)",
+     "rock shrimp tempura (3)",
+     "terrace (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Buddha-Bar%20Monte-Carlo%20Place%20du%20Casino%2C%2098000"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Buddha-Bar%20Monte-Carlo"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒、寿司",
+    "Google reviewers often mention: Cocktails, Sushi"
+   ]
+  },
+  {
+   "id": "la-note-bleue",
+   "name": "La Note Bleue",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "餐厅",
+   "address": "Larvotto Beach - Monte-Carlo, Av. Princesse Grace, 98000 Monaco",
+   "lat": 43.7466746,
+   "lng": 7.4338348,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "Spritz",
+     "nameEn": "Spritz Drink",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "分享装提拉米苏",
+     "nameEn": "Tiramisu to share",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉塔塔",
+     "nameEn": "Beef tartare",
+     "orig": "Tartare de Bœuf",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜烩饭",
+     "nameEn": "Seafood risotto",
+     "orig": "Risotto Frutti Di Mare",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 1976,
+    "checked": "2026-12",
+    "topics": [
+     "beachfront location (16)",
+     "cocktails (76)",
+     "live music (37)",
+     "risotto (25)",
+     "pad thai (12)",
+     "magnificent setting (17)",
+     "tiramisu (5)",
+     "sea view (13)",
+     "tzatziki (3)",
+     "pleasant staff (17)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Note%20Bleue%20Larvotto%20Beach%20-%20Monte-Carlo%2C%20Av.%20Princesse%20Grace%2C%2098000%20Monaco"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20La%20Note%20Bleue"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad thai",
+     "must": false
+    },
     {
      "name": "提拉米苏",
      "nameEn": "Tiramisu",
@@ -2521,8 +3253,116 @@
     }
    ],
    "noteTopic": [
-    "谷歌评论常提到：提拉米苏",
-    "Google reviewers often mention: Tiramisu"
+    "谷歌评论常提到：鸡尾酒、烩饭、泰式炒河粉",
+    "Google reviewers often mention: Cocktails, Risotto, Pad thai"
+   ]
+  },
+  {
+   "id": "smash-club-monaco",
+   "name": "Smash Club Monaco",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "餐厅",
+   "address": "3 Rue de l'Eglise, 98000 Monaco",
+   "lat": 43.730685,
+   "lng": 7.4224825,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "压扁汉堡",
+     "nameEn": "Smash burger",
+     "must": true
+    },
+    {
+     "name": "汉堡",
+     "nameEn": "Burgers",
+     "must": true
+    },
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "must": false
+    },
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    },
+    {
+     "name": "松露汉堡",
+     "nameEn": "Truffle Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "双层墨西哥辣椒汉堡",
+     "nameEn": "Double jalapeño burger",
+     "orig": "Jalapeno Burger Double",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 241,
+    "checked": "2026-12",
+    "topics": [
+     "smash burger (15)",
+     "burgers (58)",
+     "fries (32)",
+     "avocado burger (3)",
+     "homemade fries (3)",
+     "truffle burger (2)",
+     "homemade bread (2)",
+     "made-to-order burger (2)",
+     "generous portions (4)",
+     "multilingual staff (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Smash%20Club%20Monaco%203%20Rue%20de%20l%27Eglise%2C%2098000%20Monaco"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%91%A9%E7%BA%B3%E5%93%A5%20Smash%20Club%20Monaco"
+   },
+   "dishesTopic": [
+    {
+     "name": "压扁汉堡",
+     "nameEn": "Smash burger",
+     "must": true
+    },
+    {
+     "name": "汉堡",
+     "nameEn": "Burgers",
+     "must": true
+    },
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "must": false
+    },
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：压扁汉堡、汉堡、薯条",
+    "Google reviewers often mention: Smash burger, Burgers, Fries"
    ]
   },
   {
