@@ -11,6 +11,512 @@
  ],
  "shops": [
   {
+   "id": "m-colombi-restaurant-zirbels",
+   "name": "Zirbelstube",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "经典法餐",
+   "address": "Rotteckring 16, 79098 Freiburg im Breisgau",
+   "lat": 47.99715,
+   "lng": 7.84807,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": false
+    },
+    {
+     "name": "纯素套餐",
+     "nameEn": "Vegan menu",
+     "must": false
+    },
+    {
+     "name": "海鲈鱼",
+     "nameEn": "Sea Bass",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "面包",
+     "nameEn": "Bread",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "小牛肉",
+     "nameEn": "Veal",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": "高峰要等位",
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Classic French",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": "Expect a wait at peak times",
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 97,
+    "checked": "2026-12",
+    "topics": [
+     "6-course menu (4)",
+     "cheese cart (2)",
+     "fine French dining (3)",
+     "vegan menu (2)",
+     "gourmet food (4)",
+     "michelin restaurant (2)",
+     "refined flavors (2)",
+     "wait time (3)",
+     "wines (7)",
+     "portions (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Zirbelstube%20Rotteckring%2016%2C%2079098%20Freiburg%20im%20Breisgau",
+    "quotes": [
+     "One of the best in town if you like gourmet food and enjoy a great wine cellar.",
+     "We went for dinner and ordered the four course menu with the wine pairing."
+    ],
+    "quotesZh": [
+     "喜欢精致料理和好酒窖的话，城里最好的之一。",
+     "我们去吃晚餐，点了四道菜套餐配酒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%BC%97%E8%B5%96%E5%A0%A1%20Zirbelstube"
+   },
+   "dishesTopic": [
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": false
+    },
+    {
+     "name": "纯素套餐",
+     "nameEn": "Vegan menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：六道菜套餐、纯素套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: 6-course menu, Vegan menu"
+   ]
+  },
+  {
+   "id": "m-eichhalde",
+   "name": "Restaurant Eichhalde",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "意大利菜",
+   "address": "Stadtstraße 91, 79104 Freiburg im Breisgau-Nord",
+   "lat": 48.006675,
+   "lng": 7.864903,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "鱼子酱意面",
+     "nameEn": "Pasta with caviar",
+     "orig": "Pasta Mit Kaviar",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "生牛肉片",
+     "nameEn": "Carpaccio",
+     "must": false
+    },
+    {
+     "name": "素食套餐",
+     "nameEn": "Vegetarian menu",
+     "must": false
+    },
+    {
+     "name": "鱼子酱",
+     "nameEn": "Caviar",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意式小馄饨",
+     "nameEn": "Tortellini",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鲅鱼配蒸粗麦粉",
+     "nameEn": "King mackerel with couscous",
+     "orig": "Königsmakrele Cous Cous Tomate",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Italian",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 208,
+    "checked": "2026-12",
+    "topics": [
+     "Italian cuisine (26)",
+     "Pecorino soup (2)",
+     "carpaccio (2)",
+     "amuse-bouche (2)",
+     "pizzaiola (2)",
+     "italian wines (2)",
+     "Italian flavors (2)",
+     "special cuisine (6)",
+     "vegetarian menu (2)",
+     "unique dishes (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Eichhalde%20Stadtstra%C3%9Fe%2091%2C%2079104%20Freiburg%20im%20Breisgau-Nord",
+    "quotes": [
+     "The wine list is a great selection of Italian wines from across the country.",
+     "Passion is perceived in every detail, from the food to the service!"
+    ],
+    "quotesZh": [
+     "酒单精选了意大利各地的好酒。",
+     "从菜到服务，每个细节都能感受到用心！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%BC%97%E8%B5%96%E5%A0%A1%20Restaurant%20Eichhalde"
+   },
+   "dishesTopic": [
+    {
+     "name": "生牛肉片",
+     "nameEn": "Carpaccio",
+     "must": false
+    },
+    {
+     "name": "素食套餐",
+     "nameEn": "Vegetarian menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：生牛肉片、素食套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Carpaccio, Vegetarian menu"
+   ]
+  },
+  {
+   "id": "m-hawara",
+   "name": "Hawara Restaurant",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "Dreikönigstraße 8, 79102 Freiburg im Breisgau",
+   "lat": 47.989573,
+   "lng": 7.8569568,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "惊喜套餐",
+     "nameEn": "Surprise menu",
+     "must": true
+    },
+    {
+     "name": "鳟鱼",
+     "nameEn": "Trout",
+     "orig": "Forelle",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼排",
+     "nameEn": "Tuna steak",
+     "orig": "Thunfisch Steak",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "素食套餐",
+     "nameEn": "Vegetarian menu",
+     "must": false
+    },
+    {
+     "name": "布里欧面包",
+     "nameEn": "Brioche",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 572,
+    "checked": "2026-12",
+    "topics": [
+     "trout (8)",
+     "regional products (22)",
+     "surprise menu (11)",
+     "wine advice (5)",
+     "wine pairing (40)",
+     "sorrel sorbet (2)",
+     "friendly team (17)",
+     "carte blanche menu (2)",
+     "quail (2)",
+     "vegetarian menu (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Hawara%20Restaurant%20Dreik%C3%B6nigstra%C3%9Fe%208%2C%2079102%20Freiburg%20im%20Breisgau",
+    "quotes": [
+     "Each dish was a work of art, balancing bold flavors and delicate presentation.",
+     "The handmade ceramic dishes added whimsy to the experience."
+    ],
+    "quotesZh": [
+     "每道菜都是艺术品，浓烈风味与精致摆盘兼顾。",
+     "手工陶瓷餐具给体验增添了趣味。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%BC%97%E8%B5%96%E5%A0%A1%20Hawara%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "惊喜套餐",
+     "nameEn": "Surprise menu",
+     "must": true
+    },
+    {
+     "name": "素食套餐",
+     "nameEn": "Vegetarian menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：惊喜套餐、素食套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Surprise menu, Vegetarian menu"
+   ]
+  },
+  {
+   "id": "m-jacobi",
+   "name": "Restaurant Jacobi",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "Fine Dining",
+   "address": "Herrenstraße 43, 79098 Freiburg im Breisgau",
+   "lat": 47.9944277,
+   "lng": 7.8540118,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "雪葩",
+     "nameEn": "Sorbet",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可露丽",
+     "nameEn": "Canelé",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Fine Dining",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 122,
+    "checked": "2026-12",
+    "topics": [
+     "carte blanche menu (3)",
+     "canelés (2)",
+     "7-course menu (2)",
+     "german wines (2)",
+     "sommelier (9)",
+     "vegetable courses (2)",
+     "wine pairing (19)",
+     "regional wines (2)",
+     "local products (8)",
+     "haute cuisine (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Jacobi%20Herrenstra%C3%9Fe%2043%2C%2079098%20Freiburg%20im%20Breisgau",
+    "quotes": [
+     "The wine matched perfectly and the service was great.",
+     "Delicious food and wonderful non-alcoholic pairing drinks."
+    ],
+    "quotesZh": [
+     "配酒完美，服务很棒。",
+     "菜好吃，无酒精配饮很棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%BC%97%E8%B5%96%E5%A0%A1%20Restaurant%20Jacobi"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：品鉴套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu"
+   ]
+  },
+  {
+   "id": "m-gasthaus-zum-raben",
+   "name": "Gasthaus zum Raben",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "经典法餐",
+   "address": "Dorfstraße 8, 79289 Horben",
+   "lat": 47.9340495,
+   "lng": 7.858786,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "雪葩",
+     "nameEn": "Sorbet",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸭胸",
+     "nameEn": "Duck Breast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鹿肉",
+     "nameEn": "Venison",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛菲力",
+     "nameEn": "Beef fillet",
+     "orig": "Rinderfilet",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Classic French",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 384,
+    "checked": "2026-12",
+    "topics": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gasthaus%20zum%20Raben%20Dorfstra%C3%9Fe%208%2C%2079289%20Horben"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%BC%97%E8%B5%96%E5%A0%A1%20Gasthaus%20zum%20Raben"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌 4.7 分（384 条评价）",
+    "MICHELIN Selected 2026. Google 4.7 (384 reviews)"
+   ]
+  },
+  {
    "id": "waldrestaurant-st-valentin",
    "name": "Waldrestaurant St. Valentin",
    "nameZh": "",
@@ -186,6 +692,125 @@
    "noteTopic": [
     "谷歌评论常提到：炸肉排、德式面疙瘩、烤猪肘",
     "Google reviewers often mention: Schnitzel, Spätzle, Pork knuckle"
+   ]
+  },
+  {
+   "id": "lollo",
+   "name": "Lollo",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "餐厅",
+   "address": "Schwimmbadstraße 46, 79100 Freiburg im Breisgau",
+   "lat": 47.9849158,
+   "lng": 7.8416138,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    },
+    {
+     "name": "班尼迪克蛋",
+     "nameEn": "Eggs benedict",
+     "must": true
+    },
+    {
+     "name": "牛油果水波蛋",
+     "nameEn": "Avocado & poached eggs",
+     "orig": "Avocado & Pochierte Eier",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "贝果",
+     "nameEn": "Bagels",
+     "must": false
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": false
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 848,
+    "checked": "2026-12",
+    "topics": [
+     "burger (65)",
+     "eggs benedict (8)",
+     "outdoor area (7)",
+     "bagels (12)",
+     "cake (15)",
+     "schnitzel (3)",
+     "truffle fries (2)",
+     "avocado toast (2)",
+     "pancakes (11)",
+     "sweet potato fries (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Lollo%20Schwimmbadstra%C3%9Fe%2046%2C%2079100%20Freiburg%20im%20Breisgau",
+    "quotes": [
+     "I had the burger, it was juicy and medium grilled, great taste, great texture.",
+     "Great experience, nice staff, good food and reasonable prices"
+    ],
+    "quotesZh": [
+     "我点了汉堡，五分熟多汁，味道和口感都很棒。",
+     "体验很棒，店员好，菜好，价格合理"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%BC%97%E8%B5%96%E5%A0%A1%20Lollo"
+   },
+   "dishesTopic": [
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    },
+    {
+     "name": "班尼迪克蛋",
+     "nameEn": "Eggs benedict",
+     "must": true
+    },
+    {
+     "name": "贝果",
+     "nameEn": "Bagels",
+     "must": false
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": false
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：汉堡、班尼迪克蛋、贝果",
+    "Google reviewers often mention: Burger, Eggs benedict, Bagels"
    ]
   },
   {
@@ -542,6 +1167,129 @@
    "noteTopic": [
     "谷歌 4.6 分（727 条评价）",
     "Google 4.6 (727 reviews)"
+   ]
+  },
+  {
+   "id": "m-basho-an",
+   "name": "Basho-An",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Merianstraße 10, 79098 Freiburg im Breisgau",
+   "lat": 47.997677,
+   "lng": 7.849715,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "刺身",
+     "nameEn": "Sashimi",
+     "must": true
+    },
+    {
+     "name": "寿司拼盘",
+     "nameEn": "Sushi Moriawase",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "怀石料理",
+     "nameEn": "Kaiseki",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "散寿司",
+     "nameEn": "Chirashi Sushi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "清酒",
+     "nameEn": "Sake",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Japanese",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 615,
+    "checked": "2026-12",
+    "topics": [
+     "sushi (121)",
+     "sashimi (23)",
+     "sake (10)",
+     "authentic japanese food (11)",
+     "miso soup (7)",
+     "nigiri (3)",
+     "Wagyu (2)",
+     "fish quality (7)",
+     "friendly reception (9)",
+     "karaage (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Basho-An%20Merianstra%C3%9Fe%2010%2C%2079098%20Freiburg%20im%20Breisgau",
+    "quotes": [
+     "Miso soup was delicious, sushi and sashimi great quality and taste.",
+     "Finally, a Japanese restaurant with Japanese staff and real Japanese food!"
+    ],
+    "quotesZh": [
+     "味噌汤好喝，寿司刺身品质和味道都很棒。",
+     "终于有家日本人经营、做真正日本菜的日料店！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%BC%97%E8%B5%96%E5%A0%A1%20Basho-An"
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "刺身",
+     "nameEn": "Sashimi",
+     "must": true
+    },
+    {
+     "name": "清酒",
+     "nameEn": "Sake",
+     "must": false
+    },
+    {
+     "name": "握寿司",
+     "nameEn": "Nigiri",
+     "must": false
+    },
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：寿司、刺身、清酒",
+    "MICHELIN Selected 2026. Google reviewers often mention: Sushi, Sashimi, Sake"
    ]
   },
   {
@@ -1415,6 +2163,106 @@
    "noteTopic": [
     "米其林推荐，谷歌 4.7 分（522 条评价）",
     "MICHELIN Selected 2026. Google 4.7 (522 reviews)"
+   ]
+  },
+  {
+   "id": "m-lwengrube",
+   "name": "Restaurant Löwengrube",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "现代料理",
+   "address": "Konviktstraße 12, 79098 Freiburg im Breisgau",
+   "lat": 47.9940556,
+   "lng": 7.85447,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "五道菜套餐",
+     "nameEn": "5-course menu",
+     "must": true
+    },
+    {
+     "name": "鹿肉",
+     "nameEn": "Venison",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "白芦笋",
+     "nameEn": "Asparagus",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸭胸",
+     "nameEn": "Duck Breast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 293,
+    "checked": "2026-12",
+    "topics": [
+     "wine pairing (20)",
+     "5-course menu (9)",
+     "outdoor area (3)",
+     "wine recommendations (9)",
+     "Wine list (15)",
+     "fine dining (13)",
+     "creative food (12)",
+     "modern cuisine (3)",
+     "sommelier (2)",
+     "food presentation (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20L%C3%B6wengrube%20Konviktstra%C3%9Fe%2012%2C%2079098%20Freiburg%20im%20Breisgau",
+    "quotes": [
+     "Super service, great wines and excellent food!",
+     "Delicious food, friendly staff in a relaxed atmosphere."
+    ],
+    "quotesZh": [
+     "服务超好，酒很棒，菜出色！",
+     "菜好吃，店员友好，氛围轻松。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%BC%97%E8%B5%96%E5%A0%A1%20Restaurant%20L%C3%B6wengrube"
+   },
+   "dishesTopic": [
+    {
+     "name": "五道菜套餐",
+     "nameEn": "5-course menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：五道菜套餐",
+    "MICHELIN Selected 2026. Google reviewers often mention: 5-course menu"
    ]
   },
   {
@@ -2946,6 +3794,117 @@
    ]
   },
   {
+   "id": "caf-august",
+   "name": "Café August",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Gerberau 11, 79098 Freiburg im Breisgau",
+   "lat": 47.9935044,
+   "lng": 7.8512953,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "自制蛋糕",
+     "nameEn": "Cake",
+     "orig": "Kuchen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "印度香料奶茶",
+     "nameEn": "Chai Latte",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": false
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 384,
+    "checked": "2026-12",
+    "topics": [
+     "vegan cakes (13)",
+     "oat milk (16)",
+     "Cozy seating (6)",
+     "vegan options (25)",
+     "cake (58)",
+     "outdoor area (15)",
+     "cappuccino (22)",
+     "carrot cake (5)",
+     "cute cafe (20)",
+     "cappuccino on the rocks (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20August%20Gerberau%2011%2C%2079098%20Freiburg%20im%20Breisgau",
+    "quotes": [
+     "The vegan mango no bake cake was yummy."
+    ],
+    "quotesZh": [
+     "纯素芒果免烤蛋糕很好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%BC%97%E8%B5%96%E5%A0%A1%20Caf%C3%A9%20August"
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、卡布奇诺、胡萝卜蛋糕",
+    "Google reviewers often mention: Cake, Cappuccino, Carrot cake"
+   ]
+  },
+  {
    "id": "caf-auszeit",
    "name": "Café Auszeit",
    "nameZh": "",
@@ -3065,6 +4024,122 @@
    ]
   },
   {
+   "id": "confiserie-rafael-mutter",
+   "name": "Confiserie Rafael Mutter",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "巧克力店",
+   "address": "Gerberau 5a, 79098 Freiburg im Breisgau",
+   "lat": 47.9935134,
+   "lng": 7.8497451,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolates",
+     "must": true
+    },
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "小挞",
+     "nameEn": "Tartlets",
+     "must": false
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酸奶小蛋糕",
+     "nameEn": "Yoghurt tartlet",
+     "orig": "Joghurttörtchen An",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chocolate shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 199,
+    "checked": "2026-12",
+    "topics": [
+     "chocolates (28)",
+     "hot chocolate (14)",
+     "tartlets (6)",
+     "cozy confectionery (2)",
+     "small cakes (2)",
+     "stylish decor (2)",
+     "cappuccino (7)",
+     "wait time (2)",
+     "cafe (14)",
+     "Craftsmanship (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Confiserie%20Rafael%20Mutter%20Gerberau%205a%2C%2079098%20Freiburg%20im%20Breisgau",
+    "quotes": [
+     "Very clean cozy small Confiserie with amazing drinks and delicious chocolates."
+    ],
+    "quotesZh": [
+     "非常干净温馨的小甜品店，饮品超棒，巧克力好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%BC%97%E8%B5%96%E5%A0%A1%20Confiserie%20Rafael%20Mutter"
+   },
+   "dishesTopic": [
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolates",
+     "must": true
+    },
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "must": true
+    },
+    {
+     "name": "小挞",
+     "nameEn": "Tartlets",
+     "must": false
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：巧克力、热巧克力、小挞",
+    "Google reviewers often mention: Chocolates, Hot chocolate, Tartlets"
+   ]
+  },
+  {
    "id": "juri-s-cocktail-wine-bar",
    "name": "Juri's Cocktail & Wine Bar",
    "nameZh": "",
@@ -3150,6 +4225,476 @@
    "noteTopic": [
     "谷歌 4.9 分（437 条评价）",
     "Google 4.9 (437 reviews)"
+   ]
+  },
+  {
+   "id": "frederics-cocktail-club",
+   "name": "FREDERICS Cocktail Club",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "Leopoldring 1, 79098 Freiburg im Breisgau",
+   "lat": 47.9983021,
+   "lng": 7.8531496,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "无酒精鸡尾酒",
+     "nameEn": "Non-alcoholic cocktails",
+     "must": false
+    },
+    {
+     "name": "烤芝士三明治",
+     "nameEn": "Grilled Cheese",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "生蚝",
+     "nameEn": "Oyster",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 308,
+    "checked": "2026-12",
+    "topics": [
+     "creative cocktails (22)",
+     "karaoke (16)",
+     "live music (7)",
+     "atmosphere (89)",
+     "cocktail presentation (5)",
+     "courtyard (5)",
+     "non-alcoholic cocktails (4)",
+     "jungle vibe (2)",
+     "cozy decor (2)",
+     "cocktail menu (14)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=FREDERICS%20Cocktail%20Club%20Leopoldring%201%2C%2079098%20Freiburg%20im%20Breisgau"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%BC%97%E8%B5%96%E5%A0%A1%20FREDERICS%20Cocktail%20Club"
+   },
+   "dishesTopic": [
+    {
+     "name": "无酒精鸡尾酒",
+     "nameEn": "Non-alcoholic cocktails",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：无酒精鸡尾酒",
+    "Google reviewers often mention: Non-alcoholic cocktails"
+   ]
+  },
+  {
+   "id": "one-trick-pony",
+   "name": "One Trick Pony",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "Oberlinden 8, 79098 Freiburg im Breisgau",
+   "lat": 47.99354,
+   "lng": 7.85365,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "创意鸡尾酒",
+     "nameEn": "Fancy cocktails",
+     "must": false
+    },
+    {
+     "name": "无酒精鸡尾酒",
+     "nameEn": "Non-alcoholic cocktails",
+     "must": false
+    },
+    {
+     "name": "金酒",
+     "nameEn": "Gin",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "尼格罗尼",
+     "nameEn": "Negroni",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Pisco Sour",
+     "nameEn": "Pisco Sour",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 735,
+    "checked": "2026-12",
+    "topics": [
+     "smoking area (20)",
+     "free water (13)",
+     "fancy cocktails (7)",
+     "cocktail creations (15)",
+     "free water and snacks (2)",
+     "original cocktails (2)",
+     "smoking bar (4)",
+     "COVID check (2)",
+     "salted pretzels (2)",
+     "non-alcoholic cocktails (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=One%20Trick%20Pony%20Oberlinden%208%2C%2079098%20Freiburg%20im%20Breisgau",
+    "quotes": [
+     "Best drinks in town- creative genuine tasty cosy"
+    ],
+    "quotesZh": [
+     "城里最好的饮品——有创意、真诚、好喝、温馨"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%BC%97%E8%B5%96%E5%A0%A1%20One%20Trick%20Pony"
+   },
+   "dishesTopic": [
+    {
+     "name": "创意鸡尾酒",
+     "nameEn": "Fancy cocktails",
+     "must": false
+    },
+    {
+     "name": "无酒精鸡尾酒",
+     "nameEn": "Non-alcoholic cocktails",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：创意鸡尾酒、无酒精鸡尾酒",
+    "Google reviewers often mention: Fancy cocktails, Non-alcoholic cocktails"
+   ]
+  },
+  {
+   "id": "trotte-weinbar",
+   "name": "Trotte Weinbar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "葡萄酒吧",
+   "address": "Fischerau 28, 79098 Freiburg im Breisgau",
+   "lat": 47.9931278,
+   "lng": 7.8502592,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "肋眼牛排",
+     "nameEn": "Entrecôte",
+     "must": false
+    },
+    {
+     "name": "白葡萄酒",
+     "nameEn": "White Wine",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "布拉塔奶酪配番茄",
+     "nameEn": "Burrata with tomatoes",
+     "orig": "Burrata Mit Tomaten",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Wine bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 180,
+    "checked": "2026-12",
+    "topics": [
+     "entrecôte (5)",
+     "cozy wine bar (4)",
+     "expert wine advice (3)",
+     "wines by the glass (4)",
+     "Pastrami Sandwich (2)",
+     "modern decor (2)",
+     "cozy evening (4)",
+     "Exquisitely prepared dishes (4)",
+     "atmosphere (36)",
+     "food quality (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Trotte%20Weinbar%20Fischerau%2028%2C%2079098%20Freiburg%20im%20Breisgau",
+    "quotes": [
+     "The vibe is nice & relaxed while also being high quality food & service.",
+     "Really nice German wine at very affordable prices in a cosy environment."
+    ],
+    "quotesZh": [
+     "氛围好又轻松，菜和服务品质都高。",
+     "温馨的环境里有很实惠的德国好酒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%BC%97%E8%B5%96%E5%A0%A1%20Trotte%20Weinbar"
+   },
+   "dishesTopic": [
+    {
+     "name": "肋眼牛排",
+     "nameEn": "Entrecôte",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：肋眼牛排",
+    "Google reviewers often mention: Entrecôte"
+   ]
+  },
+  {
+   "id": "oscar-wildes-irish-pub-whisk",
+   "name": "Oscar Wilde‘s Irish Pub & Whiskey Bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "爱尔兰酒馆",
+   "address": "Humboldtstraße 2-4, 79098 Freiburg im Breisgau",
+   "lat": 47.9933316,
+   "lng": 7.8479344,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "猪肋排",
+     "nameEn": "Spare ribs",
+     "must": true
+    },
+    {
+     "name": "金酒",
+     "nameEn": "Gin",
+     "must": true
+    },
+    {
+     "name": "全套爱尔兰早餐",
+     "nameEn": "Full Irish Breakfast",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌汉堡",
+     "nameEn": "House burger",
+     "orig": "Dorian Gray Burger",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "洋葱圈",
+     "nameEn": "Onion Rings",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸鱼薯条",
+     "nameEn": "Fish 'n Chips",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Irish pub",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 1596,
+    "checked": "2026-12",
+    "topics": [
+     "whiskey selection (42)",
+     "outdoor area (21)",
+     "pub quiz (18)",
+     "spare ribs (8)",
+     "live music (8)",
+     "Gin (16)",
+     "vegan options (14)",
+     "whiskey bar (3)",
+     "english-speaking staff (9)",
+     "red ale (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Oscar%20Wilde%E2%80%98s%20Irish%20Pub%20%26%20Whiskey%20Bar%20Humboldtstra%C3%9Fe%202-4%2C%2079098%20Freiburg%20im%20Breisgau",
+    "quotes": [
+     "Great location, amazing pub food, super friendly service.",
+     "Great staff, great food, great beer, good prices"
+    ],
+    "quotesZh": [
+     "位置很棒，酒馆菜超棒，服务超友好。",
+     "店员很棒，菜很棒，啤酒很棒，价格好"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%BC%97%E8%B5%96%E5%A0%A1%20Oscar%20Wilde%E2%80%98s%20Irish%20Pub%20%26%20Whiskey%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "猪肋排",
+     "nameEn": "Spare ribs",
+     "must": true
+    },
+    {
+     "name": "金酒",
+     "nameEn": "Gin",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：猪肋排、金酒",
+    "Google reviewers often mention: Spare ribs, Gin"
+   ]
+  },
+  {
+   "id": "rooftop-bar-powered-by-breun",
+   "name": "Rooftop Bar powered by Breuninger x Geldermann",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Kaiser-Joseph-Straße 169, 79098 Freiburg im Breisgau",
+   "lat": 47.9961877,
+   "lng": 7.85202,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "起泡酒",
+     "nameEn": "Sparkling wine",
+     "must": false
+    },
+    {
+     "name": "Aperol Spritz",
+     "nameEn": "Aperol Spritz",
+     "must": false
+    },
+    {
+     "name": "阿佩罗橙光",
+     "nameEn": "Aperol Spritz",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛奶咖啡",
+     "nameEn": "Café au lait",
+     "orig": "Milchkaffee",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "金汤力",
+     "nameEn": "Gin Tonic",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 130,
+    "checked": "2026-12",
+    "topics": [
+     "rooftop bar (11)",
+     "view of the cathedral (7)",
+     "sparkling wine (5)",
+     "umbrellas when it rains (4)",
+     "cathedral view (3)",
+     "Aperol Spritz (3)",
+     "view of the Schlossberg (2)",
+     "view of the cathedral (2)",
+     "square view (2)",
+     "competent staff (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Rooftop%20Bar%20powered%20by%20Breuninger%20x%20Geldermann%20Kaiser-Joseph-Stra%C3%9Fe%20169%2C%2079098%20Freiburg%20im%20Breisgau"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%BC%97%E8%B5%96%E5%A0%A1%20Rooftop%20Bar%20powered%20by%20Breuninger%20x%20Geldermann"
+   },
+   "dishesTopic": [
+    {
+     "name": "起泡酒",
+     "nameEn": "Sparkling wine",
+     "must": false
+    },
+    {
+     "name": "Aperol Spritz",
+     "nameEn": "Aperol Spritz",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：起泡酒、Aperol Spritz",
+    "Google reviewers often mention: Sparkling wine, Aperol Spritz"
    ]
   }
  ]

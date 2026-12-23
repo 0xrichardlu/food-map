@@ -11,6 +11,127 @@
  ],
  "shops": [
   {
+   "id": "x-broyhan",
+   "name": "Broyhan Haus",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Kramerstraße 24, 30159 Hannover",
+   "lat": 52.3717899,
+   "lng": 9.7341937,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "牛肉卷",
+     "nameEn": "Beef roulade",
+     "must": true
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "烤羊肘",
+     "nameEn": "Grilled lamb shank",
+     "orig": "Gegrillte Lammhaxe",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌牛排",
+     "nameEn": "House steak",
+     "orig": "Broyhans Herrensteak",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸卡门贝尔",
+     "nameEn": "Fried camembert",
+     "orig": "Gebackener Camembert",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "啤酒汤",
+     "nameEn": "Beer soup",
+     "orig": "Biersuppe",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 2255,
+    "checked": "2026-12",
+    "topics": [
+     "beef roulade (21)",
+     "vaulted cellar (13)",
+     "pork knuckle (24)",
+     "kale (19)",
+     "rolled suckling pig roast (3)",
+     "strudel (4)",
+     "turkey schnitzel with fries (2)",
+     "Bregenwurst (2)",
+     "freshly tapped beer (3)",
+     "braunkohl (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Broyhan%20Haus%20Kramerstra%C3%9Fe%2024%2C%2030159%20Hannover",
+    "quotes": [
+     "Great place, tasty food with good portions, good service!",
+     "The lamb was tender, juicy, and full of flavor, with a nice grilled aroma."
+    ],
+    "quotesZh": [
+     "很棒的地方，菜好吃分量足，服务好！",
+     "羊肉嫩、多汁、味道足，带着很香的炭烤味。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：老城教堂旁的中世纪老楼餐馆，香草烤羊肘不咸不膻，土豆泥和配菜出色",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20Broyhan%20Haus"
+   },
+   "dishesTopic": [
+    {
+     "name": "牛肉卷",
+     "nameEn": "Beef roulade",
+     "must": true
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "羽衣甘蓝",
+     "nameEn": "Kale",
+     "must": false
+    },
+    {
+     "name": "苹果卷",
+     "nameEn": "Strudel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：牛肉卷、烤猪肘、羽衣甘蓝",
+    "Google reviewers often mention: Beef roulade, Pork knuckle, Kale"
+   ]
+  },
+  {
    "id": "m-beckers",
    "name": "BECKERS Restaurant und Weinbar",
    "nameZh": "",
@@ -1249,6 +1370,120 @@
    "noteTopic": [
     "谷歌评论常提到：德式面疙瘩、咖喱香肠、羽衣甘蓝",
     "Google reviewers often mention: Spätzle, Currywurst, Kale"
+   ]
+  },
+  {
+   "id": "x-lezzet",
+   "name": "Lezzet Uigurisches Restaurant",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "新疆菜",
+   "address": "Gustav-Adolf-Straße 6, 30167 Nord",
+   "lat": 52.3819791,
+   "lng": 9.7266574,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "手拉面",
+     "nameEn": "Hand-pulled noodles",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "根边面",
+     "nameEn": "Genbian noodles",
+     "orig": "Genbian Nudeln",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黄瓜沙拉",
+     "nameEn": "Cucumber salad",
+     "orig": "Gurkensalat",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自制麻辣豆腐",
+     "nameEn": "Homemade mala tofu",
+     "orig": "Hausgemachter Ma-la-tofu",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤包子",
+     "nameEn": "Baked baozi",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Uyghur cuisine",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 412,
+    "checked": "2026-12",
+    "topics": [
+     "Gan bian noodles (4)",
+     "Lagman noodles (4)",
+     "Gong Bao (2)",
+     "Baked baozi (3)",
+     "friendly staff (7)",
+     "cozy feel (3)",
+     "hand-pulled noodles (9)",
+     "tofu (2)",
+     "manti (2)",
+     "nice owner (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Lezzet%20Uigurisches%20Restaurant%20Gustav-Adolf-Stra%C3%9Fe%206%2C%2030167%20Nord",
+    "quotes": [
+     "Great food awesome staff with good service!"
+    ],
+    "quotesZh": [
+     "菜很棒，店员超好，服务好！"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书多篇高赞：维吾尔/新疆菜，过油肉拌面、羊肉串最推荐，干煸面、肉馕，配一壶奶茶",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20Lezzet%20Uigurisches%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "烤包子",
+     "nameEn": "Baked baozi",
+     "must": false
+    },
+    {
+     "name": "手拉面",
+     "nameEn": "Hand-pulled noodles",
+     "must": true
+    },
+    {
+     "name": "土耳其饺子",
+     "nameEn": "Manti",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤包子、手拉面、土耳其饺子",
+    "Google reviewers often mention: Baked baozi, Hand-pulled noodles, Manti"
    ]
   },
   {
@@ -5142,6 +5377,70 @@
    "noteTopic": [
     "谷歌 4.8 分（294 条评价）",
     "Google 4.8 (294 reviews)"
+   ]
+  },
+  {
+   "id": "restaurant-coimbra",
+   "name": "Restaurant Coimbra",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "葡萄牙菜",
+   "address": "Charlottenstraße 88, 30449 Hannover",
+   "lat": 52.357418,
+   "lng": 9.718285,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "西班牙海鲜饭",
+     "nameEn": "Paella",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：西班牙海鲜饭",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Portuguese",
+    "note": "Google reviewers often mention: Paella",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 906,
+    "checked": "2026-12",
+    "topics": [
+     "fish platter (7)",
+     "aioli (7)",
+     "rabbit (9)",
+     "homemade potato chips (2)",
+     "paella (7)",
+     "stuffed tuna (2)",
+     "garlic mushrooms (2)",
+     "prawns (2)",
+     "Portuguese beer (2)",
+     "stockfish (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Coimbra%20Charlottenstra%C3%9Fe%2088%2C%2030449%20Hannover"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E8%AF%BA%E5%A8%81%20Restaurant%20Coimbra"
+   },
+   "dishesTopic": [
+    {
+     "name": "西班牙海鲜饭",
+     "nameEn": "Paella",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西班牙海鲜饭",
+    "Google reviewers often mention: Paella"
    ]
   },
   {

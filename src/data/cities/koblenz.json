@@ -1,0 +1,5201 @@
+{
+ "id": "koblenz",
+ "name": "科布伦茨",
+ "nameEn": "Koblenz",
+ "state": "RP",
+ "updated": "2026-12-22",
+ "minRating": 4.0,
+ "sources": [
+  "Google Maps",
+  "MICHELIN Guide 2026"
+ ],
+ "shops": [
+  {
+   "id": "m-zur-linde",
+   "name": "Restaurant Zur Linde",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "市场料理",
+   "address": "Bachstraße 12, 56218 Mülheim-Kärlich-Mülheim",
+   "lat": 50.3854892,
+   "lng": 7.4983136,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wines",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐，谷歌评论常提到：葡萄酒",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Market cuisine",
+    "note": "MICHELIN Selected 2026. Google reviewers often mention: Wines",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 305,
+    "checked": "2026-12",
+    "topics": [
+     "courtyard (3)",
+     "New Year's Eve menu (2)",
+     "fine dining (5)",
+     "Wine list (2)",
+     "wines (2)",
+     "good ingredients (2)",
+     "small restaurant (2)",
+     "family celebration (2)",
+     "presentation (3)",
+     "warm welcome (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Zur%20Linde%20Bachstra%C3%9Fe%2012%2C%2056218%20M%C3%BClheim-K%C3%A4rlich-M%C3%BClheim"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Restaurant%20Zur%20Linde"
+   },
+   "dishesTopic": [
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wines",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：葡萄酒",
+    "MICHELIN Selected 2026. Google reviewers often mention: Wines"
+   ]
+  },
+  {
+   "id": "m-die-traube",
+   "name": "Restaurant Die Traube",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "时令料理",
+   "address": "Rathauspl. 12, 56179 Vallendar",
+   "lat": 50.4012065,
+   "lng": 7.6161305,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤鹅",
+     "nameEn": "Goose",
+     "must": false
+    },
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐，谷歌评论常提到：烤鹅、牛里脊",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Seasonal",
+    "note": "MICHELIN Selected 2026. Google reviewers often mention: Goose, Beef fillet",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 283,
+    "checked": "2026-12",
+    "topics": [
+     "half-timbered house (5)",
+     "goose (3)",
+     "beef fillet (2)",
+     "Wine list (6)",
+     "Michelin (2)",
+     "creative cuisine (2)",
+     "regional dishes (2)",
+     "fine dining (2)",
+     "terrace (5)",
+     "presentation (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Die%20Traube%20Rathauspl.%2012%2C%2056179%20Vallendar"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Restaurant%20Die%20Traube"
+   },
+   "dishesTopic": [
+    {
+     "name": "烤鹅",
+     "nameEn": "Goose",
+     "must": false
+    },
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：烤鹅、牛里脊",
+    "MICHELIN Selected 2026. Google reviewers often mention: Goose, Beef fillet"
+   ]
+  },
+  {
+   "id": "altes-brauhaus",
+   "name": "Altes Brauhaus",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Braugasse 4, 56068 Koblenz",
+   "lat": 50.360698,
+   "lng": 7.596837,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "醋焖牛肉 Sauerbraten",
+     "nameEn": "Sauerbraten",
+     "must": true
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": false
+    },
+    {
+     "name": "猎人炸肉排",
+     "nameEn": "Jägerschnitzel",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：醋焖牛肉 Sauerbraten、烤猪肘、烤肉拼盘",
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": "Google reviewers often mention: Sauerbraten, Pork knuckle, Grill platter",
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 7104,
+    "checked": "2026-12",
+    "topics": [
+     "House specialty spare ribs (57)",
+     "sauerbraten (51)",
+     "pork knuckle (30)",
+     "grill platter (13)",
+     "cozy brewery (13)",
+     "Jägerschnitzel (15)",
+     "old brewery (7)",
+     "rustic (114)",
+     "hearty food (48)",
+     "Volume (64)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Altes%20Brauhaus%20Braugasse%204%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Altes%20Brauhaus"
+   },
+   "dishesTopic": [
+    {
+     "name": "醋焖牛肉 Sauerbraten",
+     "nameEn": "Sauerbraten",
+     "must": true
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": false
+    },
+    {
+     "name": "猎人炸肉排",
+     "nameEn": "Jägerschnitzel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：醋焖牛肉 Sauerbraten、烤猪肘、烤肉拼盘",
+    "Google reviewers often mention: Sauerbraten, Pork knuckle, Grill platter"
+   ]
+  },
+  {
+   "id": "saubar",
+   "name": "SauBar",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Gebrüder-Dommermuth-Weg 2, 56068 Koblenz",
+   "lat": 50.3615372,
+   "lng": 7.5954041,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "五花肉",
+     "nameEn": "Pork belly",
+     "must": true
+    },
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    },
+    {
+     "name": "奶酪面疙瘩",
+     "nameEn": "Käsespätzle",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：五花肉、火焰薄饼、奶酪面疙瘩",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": "Google reviewers often mention: Pork belly, Flammkuchen, Käsespätzle",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1320,
+    "checked": "2026-12",
+    "topics": [
+     "vaulted cellar (28)",
+     "pork belly (19)",
+     "outdoor area (13)",
+     "flammkuchen (14)",
+     "Käsespätzle (15)",
+     "pork tenderloin (8)",
+     "crispy pork belly (5)",
+     "Saumagen (8)",
+     "courtyard (8)",
+     "Schnitzel with fries and side salad (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=SauBar%20Gebr%C3%BCder-Dommermuth-Weg%202%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20SauBar"
+   },
+   "dishesTopic": [
+    {
+     "name": "五花肉",
+     "nameEn": "Pork belly",
+     "must": true
+    },
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    },
+    {
+     "name": "奶酪面疙瘩",
+     "nameEn": "Käsespätzle",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：五花肉、火焰薄饼、奶酪面疙瘩",
+    "Google reviewers often mention: Pork belly, Flammkuchen, Käsespätzle"
+   ]
+  },
+  {
+   "id": "knigsbacher-treff-koblenz",
+   "name": "Königsbacher Treff - Koblenz",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Löhrstraße 143, 56068 Koblenz",
+   "lat": 50.3516608,
+   "lng": 7.5895932,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": true
+    },
+    {
+     "name": "千层面",
+     "nameEn": "Lasagna",
+     "must": false
+    },
+    {
+     "name": "Kölsch 啤酒",
+     "nameEn": "Kölsch",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：火焰薄饼、西冷牛排、千层面",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": "Google reviewers often mention: Flammkuchen, Rump steak, Lasagna",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 2230,
+    "checked": "2026-12",
+    "topics": [
+     "flammkuchen (14)",
+     "rump steak (23)",
+     "outdoor area (14)",
+     "Treff skillet (6)",
+     "fillet skillet (4)",
+     "Schnitzel on toast (3)",
+     "home-style cooking (19)",
+     "lasagna (5)",
+     "Kölsch (2)",
+     "soup of the day (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=K%C3%B6nigsbacher%20Treff%20-%20Koblenz%20L%C3%B6hrstra%C3%9Fe%20143%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20K%C3%B6nigsbacher%20Treff%20-%20Koblenz"
+   },
+   "dishesTopic": [
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": true
+    },
+    {
+     "name": "千层面",
+     "nameEn": "Lasagna",
+     "must": false
+    },
+    {
+     "name": "Kölsch 啤酒",
+     "nameEn": "Kölsch",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：火焰薄饼、西冷牛排、千层面",
+    "Google reviewers often mention: Flammkuchen, Rump steak, Lasagna"
+   ]
+  },
+  {
+   "id": "maximilians-altes-kaufhaus",
+   "name": "Maximilians Altes Kaufhaus",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Unterm Stern 2, 56068 Koblenz",
+   "lat": 50.3625,
+   "lng": 7.5980556,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "Kölsch 啤酒",
+     "nameEn": "Kölsch",
+     "must": true
+    },
+    {
+     "name": "匈牙利牛肉汤",
+     "nameEn": "Goulash soup",
+     "must": true
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：Kölsch 啤酒、匈牙利牛肉汤、烤猪肘",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": "Google reviewers often mention: Kölsch, Goulash soup, Pork knuckle",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 1360,
+    "checked": "2026-12",
+    "topics": [
+     "Kölsch (26)",
+     "view of the Moselle (37)",
+     "proximity to Deutsches Eck (3)",
+     "goulash soup (10)",
+     "outdoor seating (4)",
+     "pork knuckle (21)",
+     "location on the Moselle (11)",
+     "house beer (17)",
+     "rye roll (5)",
+     "spit roast (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Maximilians%20Altes%20Kaufhaus%20Unterm%20Stern%202%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Maximilians%20Altes%20Kaufhaus"
+   },
+   "dishesTopic": [
+    {
+     "name": "Kölsch 啤酒",
+     "nameEn": "Kölsch",
+     "must": true
+    },
+    {
+     "name": "匈牙利牛肉汤",
+     "nameEn": "Goulash soup",
+     "must": true
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Kölsch 啤酒、匈牙利牛肉汤、烤猪肘",
+    "Google reviewers often mention: Kölsch, Goulash soup, Pork knuckle"
+   ]
+  },
+  {
+   "id": "wacht-am-rhein",
+   "name": "Wacht am Rhein",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Rheinzollstraße 8, 56068 Koblenz",
+   "lat": 50.3610898,
+   "lng": 7.6044299,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    },
+    {
+     "name": "牛脸肉",
+     "nameEn": "Beef cheeks",
+     "must": true
+    },
+    {
+     "name": "莱茵醋焖牛肉",
+     "nameEn": "Rhenish sauerbraten",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：火焰薄饼、牛脸肉、莱茵醋焖牛肉",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": "Google reviewers often mention: Flammkuchen, Beef cheeks, Rhenish sauerbraten",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 4408,
+    "checked": "2026-12",
+    "topics": [
+     "location on the Rhine (64)",
+     "Cable car platter (33)",
+     "outdoor area (23)",
+     "Italian cuisine (103)",
+     "flammkuchen (27)",
+     "beef cheeks (11)",
+     "minced steak (13)",
+     "proximity to Deutsches Eck (9)",
+     "Rhenish sauerbraten (6)",
+     "spit roast (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Wacht%20am%20Rhein%20Rheinzollstra%C3%9Fe%208%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Wacht%20am%20Rhein"
+   },
+   "dishesTopic": [
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    },
+    {
+     "name": "牛脸肉",
+     "nameEn": "Beef cheeks",
+     "must": true
+    },
+    {
+     "name": "莱茵醋焖牛肉",
+     "nameEn": "Rhenish sauerbraten",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：火焰薄饼、牛脸肉、莱茵醋焖牛肉",
+    "Google reviewers often mention: Flammkuchen, Beef cheeks, Rhenish sauerbraten"
+   ]
+  },
+  {
+   "id": "vi-vu-restaurant",
+   "name": "Vi Vu Restaurant",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Münzpl. 1, 56068 Koblenz",
+   "lat": 50.3612054,
+   "lng": 7.5944553,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "乌冬面",
+     "nameEn": "Udon",
+     "must": false
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Lemonades",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：自制柠檬水、寿司、乌冬面",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": "Google reviewers often mention: Lemonades, Sushi, Udon",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1577,
+    "checked": "2026-12",
+    "topics": [
+     "lemonades (29)",
+     "sushi (82)",
+     "outdoor area (4)",
+     "udon (13)",
+     "short wait time (12)",
+     "great addition to Koblenz (2)",
+     "rice bowl (3)",
+     "homemade lemonades (6)",
+     "food presentation (4)",
+     "chicken curry (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Vi%20Vu%20Restaurant%20M%C3%BCnzpl.%201%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Vi%20Vu%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Lemonades",
+     "must": true
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "乌冬面",
+     "nameEn": "Udon",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：自制柠檬水、寿司、乌冬面",
+    "Google reviewers often mention: Lemonades, Sushi, Udon"
+   ]
+  },
+  {
+   "id": "takumi-japanisches-ramen-res",
+   "name": "Takumi - Japanisches Ramen Restaurant",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "拉面",
+   "address": "Schloßstraße 27-29, 56068 Koblenz",
+   "lat": 50.3565428,
+   "lng": 7.5957477,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": true
+    },
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：章鱼烧、唐扬炸鸡",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ramen",
+    "note": "Google reviewers often mention: Takoyaki, Karaage",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1545,
+    "checked": "2026-12",
+    "topics": [
+     "vegan options (26)",
+     "takoyaki (11)",
+     "authentic Japanese cuisine (15)",
+     "karaage (11)",
+     "attentive staff (20)",
+     "fresh ingredients (24)",
+     "vegan ramen (5)",
+     "portions (30)",
+     "karaage miso ramen (2)",
+     "atmosphere (308)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Takumi%20-%20Japanisches%20Ramen%20Restaurant%20Schlo%C3%9Fstra%C3%9Fe%2027-29%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Takumi%20-%20Japanisches%20Ramen%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": true
+    },
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：章鱼烧、唐扬炸鸡",
+    "Google reviewers often mention: Takoyaki, Karaage"
+   ]
+  },
+  {
+   "id": "foody-foody-restaurant",
+   "name": "Foody Foody Restaurant",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Firmungstraße 8, 56068 Koblenz",
+   "lat": 50.3604454,
+   "lng": 7.6004371,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": true
+    },
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": false
+    },
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：寿司、越南河粉 Pho、三文鱼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": "Google reviewers often mention: Sushi, Pho, Salmon",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 2108,
+    "checked": "2026-12",
+    "topics": [
+     "flying noodles (21)",
+     "outdoor area (3)",
+     "sushi (203)",
+     "homemade lemonades (10)",
+     "Pho (18)",
+     "Grandma's curry (5)",
+     "salmon (14)",
+     "fresh ingredients (43)",
+     "crispy chicken (6)",
+     "crunchy roll (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Foody%20Foody%20Restaurant%20Firmungstra%C3%9Fe%208%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Foody%20Foody%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": true
+    },
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": false
+    },
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：寿司、越南河粉 Pho、三文鱼",
+    "Google reviewers often mention: Sushi, Pho, Salmon"
+   ]
+  },
+  {
+   "id": "mikado-sushi-grill",
+   "name": "Mikado Sushi & Grill",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Löhrstraße 87B, 56068 Koblenz",
+   "lat": 50.3568902,
+   "lng": 7.5919604,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：鸭肉",
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": "Google reviewers often mention: Duck",
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 2738,
+    "checked": "2026-12",
+    "topics": [
+     "all-you-can-eat (108)",
+     "ordering via tablet (69)",
+     "all you can eat sushi (11)",
+     "sushi varieties (6)",
+     "window seat (9)",
+     "Volume (13)",
+     "fresh ingredients (60)",
+     "quick table clearing (3)",
+     "duck (5)",
+     "ordering system (45)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mikado%20Sushi%20%26%20Grill%20L%C3%B6hrstra%C3%9Fe%2087B%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Mikado%20Sushi%20%26%20Grill"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸭肉",
+    "Google reviewers often mention: Duck"
+   ]
+  },
+  {
+   "id": "kaito-ramen",
+   "name": "Kaito Ramen",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "拉面",
+   "address": "Josef-Görres-Platz 20, 56068 Koblenz",
+   "lat": 50.3592533,
+   "lng": 7.6002915,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": true
+    },
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：唐扬炸鸡、章鱼烧",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ramen",
+    "note": "Google reviewers often mention: Karaage, Takoyaki",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 580,
+    "checked": "2026-12",
+    "topics": [
+     "karaage (13)",
+     "chicken gyoza (4)",
+     "Kaito special (2)",
+     "great addition to Koblenz (2)",
+     "brewing (19)",
+     "Japanese theme (2)",
+     "takoyaki (3)",
+     "vegetarian ramen (2)",
+     "friendly waitress (2)",
+     "fresh ingredients (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kaito%20Ramen%20Josef-G%C3%B6rres-Platz%2020%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Kaito%20Ramen"
+   },
+   "dishesTopic": [
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": true
+    },
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：唐扬炸鸡、章鱼烧",
+    "Google reviewers often mention: Karaage, Takoyaki"
+   ]
+  },
+  {
+   "id": "imori-sushi-grill-restaurant",
+   "name": "Imori Sushi & Grill Restaurant",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲融合菜",
+   "address": "Schlachthofstraße 76-78, 56073 Rauental",
+   "lat": 50.362764,
+   "lng": 7.5724737,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "must": false
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：自制柠檬水、扇贝",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian fusion",
+    "note": "Google reviewers often mention: Homemade lemonade, Scallops",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 458,
+    "checked": "2026-12",
+    "topics": [
+     "dry ice (4)",
+     "homemade lemonade (4)",
+     "fresh sushi (7)",
+     "finely crafted sushi (2)",
+     "crispy roll (2)",
+     "udon noodle bowl (2)",
+     "scallops (2)",
+     "cozy interior (3)",
+     "dessert on the house (2)",
+     "friendly reception (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Imori%20Sushi%20%26%20Grill%20Restaurant%20Schlachthofstra%C3%9Fe%2076-78%2C%2056073%20Rauental"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Imori%20Sushi%20%26%20Grill%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：自制柠檬水、扇贝",
+    "Google reviewers often mention: Homemade lemonade, Scallops"
+   ]
+  },
+  {
+   "id": "sushi-bar-ichiban",
+   "name": "Sushi Bar Ichiban",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "Clemensstraße 26-30, 56068 Koblenz",
+   "lat": 50.3595576,
+   "lng": 7.5966399,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 807,
+    "checked": "2026-12",
+    "topics": [
+     "vegetarian options (6)",
+     "fresh sushi (8)",
+     "fantastic sushi (2)",
+     "gyozas (2)",
+     "fried ice cream (2)",
+     "sushi bar (6)",
+     "central location (5)",
+     "family business (4)",
+     "Wait times (4)",
+     "clean restrooms (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sushi%20Bar%20Ichiban%20Clemensstra%C3%9Fe%2026-30%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Sushi%20Bar%20Ichiban"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "brews-n-bowls-taste-of-asia",
+   "name": "Brews N Bowls - Taste of Asia",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "小酒馆 Bistro",
+   "address": "Bahnhofstraße 4, 56068 Koblenz",
+   "lat": 50.3552258,
+   "lng": 7.5915217,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "咖喱",
+     "nameEn": "Curry",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": false
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：咖喱、煎饺、拉面",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bistro",
+    "note": "Google reviewers often mention: Curry, Gyoza, Ramen",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 356,
+    "checked": "2026-12",
+    "topics": [
+     "crispy tofu (9)",
+     "curry (23)",
+     "homemade lemonades (6)",
+     "gyoza (7)",
+     "vegan options (13)",
+     "ramen (12)",
+     "sushi (14)",
+     "portions (29)",
+     "curry bowl (3)",
+     "cozy interior (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Brews%20N%20Bowls%20-%20Taste%20of%20Asia%20Bahnhofstra%C3%9Fe%204%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Brews%20N%20Bowls%20-%20Taste%20of%20Asia"
+   },
+   "dishesTopic": [
+    {
+     "name": "咖喱",
+     "nameEn": "Curry",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": false
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：咖喱、煎饺、拉面",
+    "Google reviewers often mention: Curry, Gyoza, Ramen"
+   ]
+  },
+  {
+   "id": "thailndisches-restaurant-cha",
+   "name": "Thailändisches Restaurant Chaopraya Koblenz",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "泰国菜",
+   "address": "Kastorpfaffenstraße 2, 56068 Koblenz",
+   "lat": 50.3601931,
+   "lng": 7.6029833,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：香酥鸭",
+   "warn": "高峰要等位",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Thai",
+    "note": "Google reviewers often mention: Crispy duck",
+    "warn": "Expect a wait at peak times",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 880,
+    "checked": "2026-12",
+    "topics": [
+     "prawn crackers (10)",
+     "outdoor seating (4)",
+     "authentic food (18)",
+     "crispy duck (2)",
+     "friendly reception (5)",
+     "dog-friendly (4)",
+     "fresh preparation (11)",
+     "fried banana (2)",
+     "crisp vegetables (2)",
+     "wait time (20)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Thail%C3%A4ndisches%20Restaurant%20Chaopraya%20Koblenz%20Kastorpfaffenstra%C3%9Fe%202%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Thail%C3%A4ndisches%20Restaurant%20Chaopraya%20Koblenz"
+   },
+   "dishesTopic": [
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：香酥鸭",
+    "Google reviewers often mention: Crispy duck"
+   ]
+  },
+  {
+   "id": "sushi-ramen-pirates",
+   "name": "Sushi & Ramen Pirates",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "拉面",
+   "address": "Hohenzollernstraße 129, 56068 Oberwerth",
+   "lat": 50.3441223,
+   "lng": 7.5884201,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：寿司、唐扬炸鸡",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ramen",
+    "note": "Google reviewers often mention: Sushi, Karaage",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 704,
+    "checked": "2026-12",
+    "topics": [
+     "sushi (82)",
+     "Katsudon (6)",
+     "fresh ingredients (28)",
+     "karaage (4)",
+     "authentic food (23)",
+     "ramen soups (7)",
+     "friendly owner (30)",
+     "teriyaki tofu don (2)",
+     "Kirin beer (2)",
+     "portions (19)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sushi%20%26%20Ramen%20Pirates%20Hohenzollernstra%C3%9Fe%20129%2C%2056068%20Oberwerth"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Sushi%20%26%20Ramen%20Pirates"
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：寿司、唐扬炸鸡",
+    "Google reviewers often mention: Sushi, Karaage"
+   ]
+  },
+  {
+   "id": "ryu-koblenz",
+   "name": "RYU Koblenz",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Rheinstraße 15, 56068 Koblenz",
+   "lat": 50.3599918,
+   "lng": 7.6021585,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": false
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Lemonades",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：越南河粉 Pho、寿司、自制柠檬水",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": "Google reviewers often mention: Pho, Sushi, Lemonades",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 196,
+    "checked": "2026-12",
+    "topics": [
+     "courtyard (6)",
+     "Pho (7)",
+     "sushi (33)",
+     "lemonades (5)",
+     "modern decor (3)",
+     "beautifully presented food (3)",
+     "grand opening (2)",
+     "friendly reception (2)",
+     "Food quality (4)",
+     "outdoor area (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=RYU%20Koblenz%20Rheinstra%C3%9Fe%2015%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20RYU%20Koblenz"
+   },
+   "dishesTopic": [
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": false
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Lemonades",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：越南河粉 Pho、寿司、自制柠檬水",
+    "Google reviewers often mention: Pho, Sushi, Lemonades"
+   ]
+  },
+  {
+   "id": "restaurant-hanoi",
+   "name": "Restaurant Hanoi",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Florinsmarkt 2-4, 56068 Koblenz",
+   "lat": 50.3618518,
+   "lng": 7.5958849,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    },
+    {
+     "name": "三道菜套餐",
+     "nameEn": "3-course menu",
+     "must": false
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：鸭肉、三道菜套餐、自制柠檬水",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": "Google reviewers often mention: Duck, 3-course menu, Homemade lemonade",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 545,
+    "checked": "2026-12",
+    "topics": [
+     "duck (41)",
+     "3-course menu (6)",
+     "outdoor area (4)",
+     "Crispy Duck with White Rice (3)",
+     "homemade lemonade (2)",
+     "tamarind sauce (2)",
+     "Coziness (3)",
+     "family business (9)",
+     "friendly hosts (5)",
+     "summer rolls (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Hanoi%20Florinsmarkt%202-4%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Restaurant%20Hanoi"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    },
+    {
+     "name": "三道菜套餐",
+     "nameEn": "3-course menu",
+     "must": false
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸭肉、三道菜套餐、自制柠檬水",
+    "Google reviewers often mention: Duck, 3-course menu, Homemade lemonade"
+   ]
+  },
+  {
+   "id": "papa-umi",
+   "name": "Papa Umi",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Löhrstraße 109, 56068 Koblenz",
+   "lat": 50.3548093,
+   "lng": 7.5903954,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "咖喱",
+     "nameEn": "Curry",
+     "must": true
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：寿司、咖喱、越南春卷",
+   "warn": "高峰要等位；比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": "Google reviewers often mention: Sushi, Curry, Summer rolls",
+    "warn": "Expect a wait at peak times; Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 2211,
+    "checked": "2026-12",
+    "topics": [
+     "sushi (206)",
+     "fresh sushi (8)",
+     "wait time (71)",
+     "open kitchen (11)",
+     "Volume (18)",
+     "curry (17)",
+     "summer rolls (4)",
+     "modern decor (7)",
+     "children's play area (2)",
+     "fresh ingredients (22)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Papa%20Umi%20L%C3%B6hrstra%C3%9Fe%20109%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Papa%20Umi"
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "咖喱",
+     "nameEn": "Curry",
+     "must": true
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：寿司、咖喱、越南春卷",
+    "Google reviewers often mention: Sushi, Curry, Summer rolls"
+   ]
+  },
+  {
+   "id": "an-nam-asia-fusion-sushi",
+   "name": "An Nam Asia Fusion & Sushi",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Rheinzollstraße 6, 56068 Koblenz",
+   "lat": 50.3612001,
+   "lng": 7.6044321,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": false
+    },
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "must": false
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Lemonades",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：自制柠檬水、寿司、三文鱼",
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": "Google reviewers often mention: Lemonades, Sushi, Salmon",
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 1292,
+    "checked": "2026-12",
+    "topics": [
+     "view of the Rhine (37)",
+     "lemonades (21)",
+     "sushi (83)",
+     "outdoor area (22)",
+     "Volume (14)",
+     "salmon (10)",
+     "Gyoza Dumpling (3)",
+     "ginger cooler (2)",
+     "crispy duck (2)",
+     "summer roll (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=An%20Nam%20Asia%20Fusion%20%26%20Sushi%20Rheinzollstra%C3%9Fe%206%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20An%20Nam%20Asia%20Fusion%20%26%20Sushi"
+   },
+   "dishesTopic": [
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Lemonades",
+     "must": true
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": false
+    },
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：自制柠檬水、寿司、三文鱼",
+    "Google reviewers often mention: Lemonades, Sushi, Salmon"
+   ]
+  },
+  {
+   "id": "m-verbene",
+   "name": "Restaurant Verbene",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "现代料理",
+   "address": "Florinspfaffengasse 7, 56068 Koblenz",
+   "lat": 50.3613806,
+   "lng": 7.5967694,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": false
+    },
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolates",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐，谷歌评论常提到：六道菜套餐、巧克力",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026. Google reviewers often mention: 6-course menu, Chocolates",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 259,
+    "checked": "2026-12",
+    "topics": [
+     "6-course menu (7)",
+     "non-alcoholic pairing (7)",
+     "courtyard (3)",
+     "chocolates (7)",
+     "wine advice (2)",
+     "Amuse-bouche (4)",
+     "local wines (2)",
+     "non-alcoholic alternatives (15)",
+     "Michelin star (3)",
+     "fine dining (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Verbene%20Florinspfaffengasse%207%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Restaurant%20Verbene"
+   },
+   "dishesTopic": [
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": false
+    },
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolates",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：六道菜套餐、巧克力",
+    "MICHELIN Selected 2026. Google reviewers often mention: 6-course menu, Chocolates"
+   ]
+  },
+  {
+   "id": "m-gotthardt-s-by-yannick-noa",
+   "name": "GOTTHARDT'S by Yannick Noack",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "现代料理",
+   "address": "An d. Fähre 3, 56072 Metternich",
+   "lat": 50.3582441,
+   "lng": 7.5600363,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐，谷歌评论常提到：六道菜套餐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026. Google reviewers often mention: 6-course menu",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 70,
+    "checked": "2026-12",
+    "topics": [
+     "chef’s table (13)",
+     "large terrace (6)",
+     "terrace with Moselle view (3)",
+     "6-course menu (4)",
+     "sommelier (13)",
+     "view of the Moselle (3)",
+     "friendly team (13)",
+     "thoughtful dishes (2)",
+     "open kitchen (7)",
+     "amuse-bouche (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=GOTTHARDT%27S%20by%20Yannick%20Noack%20An%20d.%20F%C3%A4hre%203%2C%2056072%20Metternich"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20GOTTHARDT%27S%20by%20Yannick%20Noack"
+   },
+   "dishesTopic": [
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：六道菜套餐",
+    "MICHELIN Selected 2026. Google reviewers often mention: 6-course menu"
+   ]
+  },
+  {
+   "id": "restaurant-croatia",
+   "name": "Restaurant Croatia",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Croatian restaurant",
+   "address": "Hohenzollernstraße 116, 56068 Oberwerth",
+   "lat": 50.3449786,
+   "lng": 7.5883955,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Croatian",
+    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 734,
+    "checked": "2026-12",
+    "topics": [
+     "salad bar (16)",
+     "shot on the house (4)",
+     "farmer's plate (3)",
+     "free ice cream for children (2)",
+     "ajvar (6)",
+     "Amuse-bouche (7)",
+     "Lumumba (2)",
+     "grill meat (4)",
+     "friendly reception (10)",
+     "attentive staff (12)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Croatia%20Hohenzollernstra%C3%9Fe%20116%2C%2056068%20Oberwerth"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Restaurant%20Croatia"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "enfes-pizza-und-grillhaus",
+   "name": "Enfes Pizza und Grillhaus",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Döner",
+   "address": "Pfarrer-Kraus-Straße 94, 56077 Koblenz",
+   "lat": 50.3672649,
+   "lng": 7.6502536,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "土耳其船形饼",
+     "nameEn": "Pide",
+     "must": false
+    },
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：土耳其船形饼、自制面包",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Doner kebab",
+    "note": "Google reviewers often mention: Pide, Homemade bread",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 831,
+    "checked": "2026-12",
+    "topics": [
+     "Cheese döner (49)",
+     "Iskender Kebab Plate (8)",
+     "cheese roll (32)",
+     "steak doner (12)",
+     "enfes döner (5)",
+     "freshly baked bread (7)",
+     "friendly owner (40)",
+     "pide (6)",
+     "homemade bread (7)",
+     "steak meat (27)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Enfes%20Pizza%20und%20Grillhaus%20Pfarrer-Kraus-Stra%C3%9Fe%2094%2C%2056077%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Enfes%20Pizza%20und%20Grillhaus"
+   },
+   "dishesTopic": [
+    {
+     "name": "土耳其船形饼",
+     "nameEn": "Pide",
+     "must": false
+    },
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：土耳其船形饼、自制面包",
+    "Google reviewers often mention: Pide, Homemade bread"
+   ]
+  },
+  {
+   "id": "restaurant-stradun",
+   "name": "Restaurant Stradun",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Croatian restaurant",
+   "address": "Löhrstraße 96, 56068 Koblenz",
+   "lat": 50.3547847,
+   "lng": 7.5898893,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "维也纳炸小牛排",
+     "nameEn": "Wiener Schnitzel",
+     "must": false
+    },
+    {
+     "name": "土豆团子 Gnocchi",
+     "nameEn": "Gnocchi",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：维也纳炸小牛排、土豆团子 Gnocchi",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Croatian",
+    "note": "Google reviewers often mention: Wiener Schnitzel, Gnocchi",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 678,
+    "checked": "2026-12",
+    "topics": [
+     "robber's skewer (2)",
+     "Wiener Schnitzel (2)",
+     "cozy interior (4)",
+     "minced steak (2)",
+     "gnocchi (4)",
+     "salad bar (2)",
+     "soup of the day (2)",
+     "wine advice (2)",
+     "Mixed grill platter (6)",
+     "juicy meat (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Stradun%20L%C3%B6hrstra%C3%9Fe%2096%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Restaurant%20Stradun"
+   },
+   "dishesTopic": [
+    {
+     "name": "维也纳炸小牛排",
+     "nameEn": "Wiener Schnitzel",
+     "must": false
+    },
+    {
+     "name": "土豆团子 Gnocchi",
+     "nameEn": "Gnocchi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：维也纳炸小牛排、土豆团子 Gnocchi",
+    "Google reviewers often mention: Wiener Schnitzel, Gnocchi"
+   ]
+  },
+  {
+   "id": "city-pizza",
+   "name": "CITY PIZZA",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "披萨",
+   "address": "Löhrstraße 67, 56068 Koblenz",
+   "lat": 50.3583471,
+   "lng": 7.5935571,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.9 分（341 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pizza",
+    "note": "Google 4.9 (341 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 341,
+    "checked": "2026-12",
+    "topics": [
+     "sucuk pizza (3)",
+     "tuna pizza (2)",
+     "topping (7)",
+     "quick preparation (6)",
+     "polite owner (2)",
+     "warm welcome (2)",
+     "good treatment (2)",
+     "fresh ingredients (6)",
+     "atmosphere (5)",
+     "selection (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=CITY%20PIZZA%20L%C3%B6hrstra%C3%9Fe%2067%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20CITY%20PIZZA"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（341 条评价）",
+    "Google 4.9 (341 reviews)"
+   ]
+  },
+  {
+   "id": "project-vegan",
+   "name": "PROJECT VEGAN",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "纯素餐厅",
+   "address": "Kastorstraße 3, 56068 Koblenz",
+   "lat": 50.3625177,
+   "lng": 7.5984602,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    },
+    {
+     "name": "纯素炸肉排",
+     "nameEn": "Vegan schnitzel",
+     "must": false
+    },
+    {
+     "name": "纯素寿司",
+     "nameEn": "Vegan sushi",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：鸭肉、纯素炸肉排、纯素寿司",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vegan",
+    "note": "Google reviewers often mention: Duck, Vegan schnitzel, Vegan sushi",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1141,
+    "checked": "2026-12",
+    "topics": [
+     "duck (68)",
+     "vegan duck (25)",
+     "view of the Moselle (12)",
+     "outdoor area (7)",
+     "vegan schnitzel (3)",
+     "vegan sushi (17)",
+     "Vietnamese cuisine (21)",
+     "Wait times (28)",
+     "terrace (24)",
+     "coconut soup (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=PROJECT%20VEGAN%20Kastorstra%C3%9Fe%203%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20PROJECT%20VEGAN"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    },
+    {
+     "name": "纯素炸肉排",
+     "nameEn": "Vegan schnitzel",
+     "must": false
+    },
+    {
+     "name": "纯素寿司",
+     "nameEn": "Vegan sushi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸭肉、纯素炸肉排、纯素寿司",
+    "Google reviewers often mention: Duck, Vegan schnitzel, Vegan sushi"
+   ]
+  },
+  {
+   "id": "lezizel-manti-koblenz",
+   "name": "Lezizel Manti - Koblenz",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "土耳其菜",
+   "address": "Am Plan 12, 56068 Koblenz",
+   "lat": 50.3601717,
+   "lng": 7.5947241,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "土耳其饺子",
+     "nameEn": "Manti",
+     "must": true
+    },
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": true
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：土耳其饺子、饺子 / 丸子、自制柠檬水",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": "Google reviewers often mention: Manti, Dumplings, Homemade lemonade",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 884,
+    "checked": "2026-12",
+    "topics": [
+     "manti (112)",
+     "toppings (73)",
+     "outdoor area (4)",
+     "vegan options (58)",
+     "dumplings (30)",
+     "turkish dumplings (7)",
+     "homemade lemonade (7)",
+     "truffle cream (5)",
+     "vegan baklava (2)",
+     "manti with meat (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Lezizel%20Manti%20-%20Koblenz%20Am%20Plan%2012%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Lezizel%20Manti%20-%20Koblenz"
+   },
+   "dishesTopic": [
+    {
+     "name": "土耳其饺子",
+     "nameEn": "Manti",
+     "must": true
+    },
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": true
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：土耳其饺子、饺子 / 丸子、自制柠檬水",
+    "Google reviewers often mention: Manti, Dumplings, Homemade lemonade"
+   ]
+  },
+  {
+   "id": "gerhards-genussgesellschaft-",
+   "name": "Gerhards Genussgesellschaft - Koblenz",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Fine Dining",
+   "address": "Esther-Bejarano-Straße 3 vormals, Danziger Freiheit 3, 56068 Koblenz",
+   "lat": 50.3628914,
+   "lng": 7.6046059,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "维也纳炸小牛排",
+     "nameEn": "Wiener Schnitzel",
+     "must": false
+    },
+    {
+     "name": "四道菜套餐",
+     "nameEn": "4-course menu",
+     "must": false
+    },
+    {
+     "name": "土豆沙拉",
+     "nameEn": "Potato salad",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：维也纳炸小牛排、四道菜套餐、土豆沙拉",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Fine dining",
+    "note": "Google reviewers often mention: Wiener Schnitzel, 4-course menu, Potato salad",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 748,
+    "checked": "2026-12",
+    "topics": [
+     "wedding reception (20)",
+     "Wiener Schnitzel (4)",
+     "outdoor area (3)",
+     "terrace (24)",
+     "fine dining (17)",
+     "4-course menu (4)",
+     "wedding venue (4)",
+     "courtyard (2)",
+     "Amuse-bouche (5)",
+     "potato salad (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gerhards%20Genussgesellschaft%20-%20Koblenz%20Esther-Bejarano-Stra%C3%9Fe%203%20vormals%2C%20Danziger%20Freiheit%203%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Gerhards%20Genussgesellschaft%20-%20Koblenz"
+   },
+   "dishesTopic": [
+    {
+     "name": "维也纳炸小牛排",
+     "nameEn": "Wiener Schnitzel",
+     "must": false
+    },
+    {
+     "name": "四道菜套餐",
+     "nameEn": "4-course menu",
+     "must": false
+    },
+    {
+     "name": "土豆沙拉",
+     "nameEn": "Potato salad",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：维也纳炸小牛排、四道菜套餐、土豆沙拉",
+    "Google reviewers often mention: Wiener Schnitzel, 4-course menu, Potato salad"
+   ]
+  },
+  {
+   "id": "60-seconds-to-napoli-koblenz",
+   "name": "60 seconds to napoli Koblenz",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "餐厅",
+   "address": "Entenpfuhl 10, 56068 Koblenz",
+   "lat": 50.3600971,
+   "lng": 7.5966049,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": true
+    },
+    {
+     "name": "纯素披萨",
+     "nameEn": "Vegan pizza",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：那不勒斯披萨、纯素披萨",
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google reviewers often mention: Neapolitan pizza, Vegan pizza",
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 8832,
+    "checked": "2026-12",
+    "topics": [
+     "Neapolitan pizza (94)",
+     "pizza dough (82)",
+     "outdoor area (19)",
+     "burrata bomb (44)",
+     "dips (115)",
+     "Volume (117)",
+     "fluffy crust (33)",
+     "vegan pizza (26)",
+     "pizza bowl (20)",
+     "vegan options (48)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=60%20seconds%20to%20napoli%20Koblenz%20Entenpfuhl%2010%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%2060%20seconds%20to%20napoli%20Koblenz"
+   },
+   "dishesTopic": [
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": true
+    },
+    {
+     "name": "纯素披萨",
+     "nameEn": "Vegan pizza",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：那不勒斯披萨、纯素披萨",
+    "Google reviewers often mention: Neapolitan pizza, Vegan pizza"
+   ]
+  },
+  {
+   "id": "genusswerkstatt",
+   "name": "Genusswerkstatt",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "地中海菜",
+   "address": "Clemensstraße 16, 56068 Koblenz",
+   "lat": 50.3587167,
+   "lng": 7.5986222,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "前菜拼盘",
+     "nameEn": "Antipasti",
+     "must": true
+    },
+    {
+     "name": "四道菜套餐",
+     "nameEn": "4-course menu",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：前菜拼盘、四道菜套餐",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mediterranean",
+    "note": "Google reviewers often mention: Antipasti, 4-course menu",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 663,
+    "checked": "2026-12",
+    "topics": [
+     "courtyard (7)",
+     "bruschetta (7)",
+     "outdoor seating (5)",
+     "game goulash (3)",
+     "antipasti (10)",
+     "roast goose (2)",
+     "4-course menu (3)",
+     "Moroccan evening (3)",
+     "Moroccan cuisine (2)",
+     "vegan food (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Genusswerkstatt%20Clemensstra%C3%9Fe%2016%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Genusswerkstatt"
+   },
+   "dishesTopic": [
+    {
+     "name": "前菜拼盘",
+     "nameEn": "Antipasti",
+     "must": true
+    },
+    {
+     "name": "四道菜套餐",
+     "nameEn": "4-course menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：前菜拼盘、四道菜套餐",
+    "Google reviewers often mention: Antipasti, 4-course menu"
+   ]
+  },
+  {
+   "id": "restaurant-taj-mahal",
+   "name": "Restaurant Taj Mahal",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "印度菜",
+   "address": "Münzpl. 2, 56068 Koblenz-Altstadt",
+   "lat": 50.36122,
+   "lng": 7.59417,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "咖喱角",
+     "nameEn": "Samosa",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：咖喱角",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Indian",
+    "note": "Google reviewers often mention: Samosa",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 661,
+    "checked": "2026-12",
+    "topics": [
+     "spice level (29)",
+     "Tandoori Chicken, Chicken Korma, Chicken Masala (3)",
+     "pakoras (2)",
+     "gluten-free options (4)",
+     "samosa (3)",
+     "halal restaurant (4)",
+     "vegetarian dishes (4)",
+     "central location (2)",
+     "spontaneous visit (2)",
+     "authentic food (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Taj%20Mahal%20M%C3%BCnzpl.%202%2C%2056068%20Koblenz-Altstadt"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Restaurant%20Taj%20Mahal"
+   },
+   "dishesTopic": [
+    {
+     "name": "咖喱角",
+     "nameEn": "Samosa",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：咖喱角",
+    "Google reviewers often mention: Samosa"
+   ]
+  },
+  {
+   "id": "restaurant-syrtaki",
+   "name": "Restaurant Syrtaki",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "希腊菜",
+   "address": "Hohenzollernstraße 104, 56068 Oberwerth",
+   "lat": 50.3455293,
+   "lng": 7.5885885,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "希腊肉饼烤肉拼盘",
+     "nameEn": "Bifteki & gyros plate",
+     "orig": "Bifteki Gyros-platte",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "茄子千层",
+     "nameEn": "Moussaka",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "意式烤面包",
+     "nameEn": "Bruschetta",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "纯素套餐",
+     "nameEn": "Vegan menu",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Greek",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 3476,
+    "checked": "2026-12",
+    "topics": [
+     "baked gyros (7)",
+     "Greek restaurant in Koblenz (6)",
+     "outdoor area (14)",
+     "ouzo on the house (8)",
+     "taramasalata (4)",
+     "tomato rice (8)",
+     "Wait times (25)",
+     "vegan menu (7)",
+     "farmer's salad (4)",
+     "grill platter (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Syrtaki%20Hohenzollernstra%C3%9Fe%20104%2C%2056068%20Oberwerth",
+    "quotes": [
+     "The food is great, fish platter is very good and the service as well !",
+     "A very cosy place with smiling staff and incredibly delicious food"
+    ],
+    "quotesZh": [
+     "菜很棒，鱼拼盘非常好，服务也是！",
+     "非常温馨的地方，店员笑容满面，菜好吃得不可思议"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Restaurant%20Syrtaki"
+   },
+   "dishesTopic": [
+    {
+     "name": "纯素套餐",
+     "nameEn": "Vegan menu",
+     "must": false
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：纯素套餐、烤肉拼盘",
+    "Google reviewers often mention: Vegan menu, Grill platter"
+   ]
+  },
+  {
+   "id": "semanos",
+   "name": "Semano’s",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "Firmungstraße 26, 56068 Koblenz-Altstadt",
+   "lat": 50.3605694,
+   "lng": 7.5994694,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "手工面",
+     "nameEn": "Homemade noodles",
+     "must": true
+    },
+    {
+     "name": "面条",
+     "nameEn": "Noodles",
+     "must": true
+    },
+    {
+     "name": "番茄汤",
+     "nameEn": "Tomato Soup",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "肉酱意面",
+     "nameEn": "Spaghetti Bolognese",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "香辣番茄意面",
+     "nameEn": "Pasta arrabbiata",
+     "orig": "Pasta Arrabiata",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "青酱意面",
+     "nameEn": "Pesto Pasta",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 558,
+    "checked": "2026-12",
+    "topics": [
+     "homemade noodles (38)",
+     "Gorgonzola pasta (10)",
+     "outdoor area (3)",
+     "noodles (82)",
+     "gorgonzola truffle (4)",
+     "Gamba Italia (2)",
+     "homemade sauce (3)",
+     "quick preparation (16)",
+     "fresh pasta (13)",
+     "fresh sauces (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Semano%E2%80%99s%20Firmungstra%C3%9Fe%2026%2C%2056068%20Koblenz-Altstadt",
+    "quotes": [
+     "Fresh made pasta , top rate cooking , high quality fast food...",
+     "Great flavor, same as you will cook it at home."
+    ],
+    "quotesZh": [
+     "现做意面，一流厨艺，高品质快餐……",
+     "味道很棒，就像在家自己做的一样。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Semano%E2%80%99s"
+   },
+   "dishesTopic": [
+    {
+     "name": "手工面",
+     "nameEn": "Homemade noodles",
+     "must": true
+    },
+    {
+     "name": "面条",
+     "nameEn": "Noodles",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：手工面、面条",
+    "Google reviewers often mention: Homemade noodles, Noodles"
+   ]
+  },
+  {
+   "id": "cowboys-burger-saloon",
+   "name": "Cowboys Burger Saloon",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "美式",
+   "address": "Casinostraße 45, 56068 Koblenz",
+   "lat": 50.3568868,
+   "lng": 7.5969138,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "招牌汉堡",
+     "nameEn": "House burger",
+     "orig": "Bud Spencer Burger",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "红薯条",
+     "nameEn": "Sweet Potato Fries",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "辣味芝士汉堡",
+     "nameEn": "Chili Cheese Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "压扁汉堡配芝士薯条",
+     "nameEn": "Smash burger & cheese fries",
+     "orig": "Smashed Burger & Cheese Fries",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "American",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 2849,
+    "checked": "2026-12",
+    "topics": [
+     "Chuck Norris burger (15)",
+     "vegan burger (9)",
+     "outdoor area (3)",
+     "smashed burger (8)",
+     "halloumi burger (7)",
+     "Bud Spencer Burger (8)",
+     "cowboy sauce (6)",
+     "matzo (17)",
+     "super burger (6)",
+     "Duke Burger (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cowboys%20Burger%20Saloon%20Casinostra%C3%9Fe%2045%2C%2056068%20Koblenz",
+    "quotes": [
+     "Tasty burger with plenty of fries and nice chilli sauce",
+     "Friendly staff and food is served quickly."
+    ],
+    "quotesZh": [
+     "汉堡好吃，薯条很多，辣酱不错",
+     "店员友好，上菜快。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Cowboys%20Burger%20Saloon"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "liesers-bistro",
+   "name": "Liesers Bistro",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "小酒馆 Bistro",
+   "address": "Görresstraße 12, 56068 Koblenz",
+   "lat": 50.3609293,
+   "lng": 7.5989356,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "猪肋排",
+     "nameEn": "Spare ribs",
+     "must": true
+    },
+    {
+     "name": "肋排",
+     "nameEn": "Spare Ribs",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "手撕猪肉沙拉",
+     "nameEn": "Pulled pork salad",
+     "orig": "Pulledporksalat 3",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "羊肉酱意面",
+     "nameEn": "Lamb bolognese",
+     "orig": "Lammbolognese",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "火鸡排配烩饭",
+     "nameEn": "Turkey schnitzel with risotto",
+     "orig": "Putenschnitzel Mit Risotto",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bistro",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 290,
+    "checked": "2026-12",
+    "topics": [
+     "spare ribs (20)",
+     "wines (19)",
+     "drink selection (21)",
+     "gin menu (4)",
+     "bbq salad (3)",
+     "lamb bolognese (2)",
+     "mulled wine (2)",
+     "cozy bistro (6)",
+     "charming staff (3)",
+     "fresh preparation (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Liesers%20Bistro%20G%C3%B6rresstra%C3%9Fe%2012%2C%2056068%20Koblenz",
+    "quotes": [
+     "Great location, food and service.",
+     "Menu isn't too complicated which I found was good, prices and quality are great."
+    ],
+    "quotesZh": [
+     "位置、菜和服务都很棒。",
+     "菜单不复杂，我觉得挺好，价格和品质都很棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Liesers%20Bistro"
+   },
+   "dishesTopic": [
+    {
+     "name": "猪肋排",
+     "nameEn": "Spare ribs",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：猪肋排",
+    "Google reviewers often mention: Spare ribs"
+   ]
+  },
+  {
+   "id": "happy-corndog",
+   "name": "Happy Corndog",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "小吃",
+   "address": "Kornpfortstraße 2, 56068 Koblenz",
+   "lat": 50.3609733,
+   "lng": 7.5976794,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "韩式热狗",
+     "nameEn": "Corn dogs",
+     "must": true
+    },
+    {
+     "name": "经典热狗棒",
+     "nameEn": "Classic corn dog",
+     "orig": "Corn Dog Classic",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "火鸡辣芝士热狗棒",
+     "nameEn": "Buldak cheese corn dog",
+     "orig": "Buldak Cheese Bomb",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Snack bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 288,
+    "checked": "2026-12",
+    "topics": [
+     "corn dogs (76)",
+     "korean corndog (10)",
+     "cheese corn dog (4)",
+     "corn dog size (4)",
+     "vegan options (6)",
+     "crispy coating (3)",
+     "Korean style (3)",
+     "nice owner (47)",
+     "portions (14)",
+     "friendly employee (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Happy%20Corndog%20Kornpfortstra%C3%9Fe%202%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Happy%20Corndog"
+   },
+   "dishesTopic": [
+    {
+     "name": "韩式热狗",
+     "nameEn": "Corn dogs",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：韩式热狗",
+    "Google reviewers often mention: Corn dogs"
+   ]
+  },
+  {
+   "id": "dner-point",
+   "name": "Döner Point",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "烤肉店",
+   "address": "Clemensstraße 13, 56068 Koblenz",
+   "lat": 50.3586071,
+   "lng": 7.5982086,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    },
+    {
+     "name": "土耳其船形饼",
+     "nameEn": "Pide",
+     "must": false
+    },
+    {
+     "name": "土耳其薄饼",
+     "nameEn": "Lahmacun",
+     "must": false
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": false
+    },
+    {
+     "name": "果仁蜜饼 Baklava",
+     "nameEn": "Baklava",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Kebab shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 494,
+    "checked": "2026-12",
+    "topics": [
+     "doner kebab (67)",
+     "baklava (8)",
+     "pide (4)",
+     "lahmacun (5)",
+     "crispy bread (4)",
+     "chicken döner (3)",
+     "doner kebab plate (3)",
+     "falafel (4)",
+     "free baklava (4)",
+     "Turkish cuisine (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=D%C3%B6ner%20Point%20Clemensstra%C3%9Fe%2013%2C%2056068%20Koblenz",
+    "quotes": [
+     "I’m a food snob from San Francisco and this place blew me away.",
+     "Good portion size....excellent service"
+    ],
+    "quotesZh": [
+     "我是来自旧金山的挑剔吃货，这家让我惊艳。",
+     "分量好……服务出色"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20D%C3%B6ner%20Point"
+   },
+   "dishesTopic": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    },
+    {
+     "name": "土耳其船形饼",
+     "nameEn": "Pide",
+     "must": false
+    },
+    {
+     "name": "土耳其薄饼",
+     "nameEn": "Lahmacun",
+     "must": false
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：旋转烤肉 Döner、果仁蜜饼、土耳其船形饼",
+    "Google reviewers often mention: Doner kebab, Baklava, Pide"
+   ]
+  },
+  {
+   "id": "defne-restaurant-koblenz",
+   "name": "Defne Restaurant Koblenz",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "土耳其菜",
+   "address": "Wallersheimer Weg 9, 56070 Koblenz",
+   "lat": 50.3701149,
+   "lng": 7.5948716,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "招牌拼盘",
+     "nameEn": "House platter",
+     "orig": "Defne Spezialplatte",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "小牛肉烤肉拼盘",
+     "nameEn": "Veal döner plate",
+     "orig": "Dönerteller Kalbfleisch",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉拼盘配沙拉",
+     "nameEn": "Döner plate with salad",
+     "orig": "73 Döner Teller Mit Salat",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌土耳其船饼",
+     "nameEn": "House pide",
+     "orig": "Pide Defne",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "库纳法甜点",
+     "nameEn": "Kunafa",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1338,
+    "checked": "2026-12",
+    "topics": [
+     "grill platter (26)",
+     "dips (23)",
+     "chicken skewers (5)",
+     "bread with dips (4)",
+     "doner kebab plate (7)",
+     "attentive staff (20)",
+     "kunafa (6)",
+     "lamb skewers (2)",
+     "grill platter for 2 people (2)",
+     "ayran (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Defne%20Restaurant%20Koblenz%20Wallersheimer%20Weg%209%2C%2056070%20Koblenz",
+    "quotes": [
+     "Great food, good service and reasonble prices...",
+     "Great food great staff a really quality establishment"
+    ],
+    "quotesZh": [
+     "菜很棒，服务好，价格合理……",
+     "菜很棒，店员很棒，真正有品质的店"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Defne%20Restaurant%20Koblenz"
+   },
+   "dishesTopic": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "库纳法甜点",
+     "nameEn": "Kunafa",
+     "must": false
+    },
+    {
+     "name": "羊肉串",
+     "nameEn": "Lamb skewers",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤肉拼盘、库纳法甜点、羊肉串",
+    "Google reviewers often mention: Grill platter, Kunafa, Lamb skewers"
+   ]
+  },
+  {
+   "id": "akropolis-grill",
+   "name": "Akropolis-Grill",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "希腊菜",
+   "address": "Hohenzollernstraße 130, 56068 Oberwerth",
+   "lat": 50.344221,
+   "lng": 7.5880153,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "orig": "Grillteller",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": false
+    },
+    {
+     "name": "土豆沙拉",
+     "nameEn": "Potato salad",
+     "must": false
+    },
+    {
+     "name": "卷心菜沙拉",
+     "nameEn": "Coleslaw",
+     "must": false
+    },
+    {
+     "name": "鸡肉炒饭",
+     "nameEn": "Chicken fried rice",
+     "orig": "Fried Rice Chicken",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "希腊烤肉皮塔饼",
+     "nameEn": "Pita gyros",
+     "orig": "Pita Gyros Handy",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Greek",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 349,
+    "checked": "2026-12",
+    "topics": [
+     "snack bar (35)",
+     "Greek snack bar (6)",
+     "doner kebab (3)",
+     "iconic snack bar (2)",
+     "potato salad (2)",
+     "coleslaw (5)",
+     "food on the go (2)",
+     "portion (5)",
+     "special requests (2)",
+     "flatbread (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Akropolis-Grill%20Hohenzollernstra%C3%9Fe%20130%2C%2056068%20Oberwerth",
+    "quotes": [
+     "⭐⭐⭐⭐⭐ Delicious Greek food & great service!",
+     "Our waiter helped us pick the best dishes."
+    ],
+    "quotesZh": [
+     "⭐⭐⭐⭐⭐ 希腊菜好吃，服务很棒！",
+     "服务员帮我们挑了最好的菜。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Akropolis-Grill"
+   },
+   "dishesTopic": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": false
+    },
+    {
+     "name": "土豆沙拉",
+     "nameEn": "Potato salad",
+     "must": false
+    },
+    {
+     "name": "卷心菜沙拉",
+     "nameEn": "Coleslaw",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：旋转烤肉 Döner、土豆沙拉、卷心菜沙拉",
+    "Google reviewers often mention: Doner kebab, Potato salad, Coleslaw"
+   ]
+  },
+  {
+   "id": "restaurant-tanoor",
+   "name": "Restaurant Tanoor",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "伊朗菜",
+   "address": "Löhrstraße 14, 56068 Koblenz",
+   "lat": 50.3600523,
+   "lng": 7.5937885,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "经典土耳其船饼",
+     "nameEn": "Classic pide",
+     "orig": "Pide Classic",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "波斯酸奶葱酱",
+     "nameEn": "Mast-o-musir",
+     "orig": "Mast O Mussir",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "辣味芝士烤肉卷",
+     "nameEn": "Chili cheese döner",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌超大拼盘",
+     "nameEn": "XXL house platter",
+     "orig": "XXL Tanoor Spezial",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其酸奶烤肉 İskender",
+     "nameEn": "Iskender kebab",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Persian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 378,
+    "checked": "2026-12",
+    "topics": [
+     "doner kebab (40)",
+     "Kubideh (15)",
+     "Iskender kebab (2)",
+     "Kalleh pacheh (2)",
+     "falafel (6)",
+     "ayran (2)",
+     "snack bar (6)",
+     "garlic sauce (2)",
+     "cosy place (2)",
+     "fries (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Tanoor%20L%C3%B6hrstra%C3%9Fe%2014%2C%2056068%20Koblenz",
+    "quotes": [
+     "Very tasty food, nice people, great for late night snack",
+     "An amazing place with kind stuff and totally delicious food ❤️🤟❤️"
+    ],
+    "quotesZh": [
+     "菜非常好吃，人好，适合深夜觅食",
+     "超棒的地方，人亲切，菜特别好吃 ❤️🤟❤️"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Restaurant%20Tanoor"
+   },
+   "dishesTopic": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "土耳其酸奶烤肉 İskender",
+     "nameEn": "Iskender kebab",
+     "must": false
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": false
+    },
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：旋转烤肉 Döner、土耳其酸奶烤肉 İskender、炸鹰嘴豆丸 Falafel",
+    "Google reviewers often mention: Doner kebab, Iskender kebab, Falafel"
+   ]
+  },
+  {
+   "id": "cofone-weinbar",
+   "name": "COFONE WEINBAR",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "Löhrstraße 107, 56068 Koblenz",
+   "lat": 50.3549144,
+   "lng": 7.590411,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "意面",
+     "nameEn": "Pasta",
+     "must": false
+    },
+    {
+     "name": "芝麻金枪鱼",
+     "nameEn": "Sesame tuna",
+     "orig": "Thunfisch Mit Sesam",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "覆盆子雪葩",
+     "nameEn": "Raspberry sorbet",
+     "orig": "Sorbetto Di Lamponi",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鲜牛肝菌意面",
+     "nameEn": "Spaghetti with fresh porcini",
+     "orig": "Spaghetti Mit Frischen Steinpilzen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Creme Brulee",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 120,
+    "checked": "2026-12",
+    "topics": [
+     "wines (19)",
+     "attentive hosts (2)",
+     "wine bar (2)",
+     "fine restaurant (3)",
+     "Wine list (3)",
+     "hospitable (2)",
+     "fresh food (4)",
+     "atmosphere (17)",
+     "appetizer (2)",
+     "pasta (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=COFONE%20WEINBAR%20L%C3%B6hrstra%C3%9Fe%20107%2C%2056068%20Koblenz",
+    "quotes": [
+     "Very good food and service",
+     "Great fresh food and a reasonable price"
+    ],
+    "quotesZh": [
+     "菜和服务都非常好",
+     "菜新鲜很棒，价格合理"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20COFONE%20WEINBAR"
+   },
+   "dishesTopic": [
+    {
+     "name": "意面",
+     "nameEn": "Pasta",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：意面",
+    "Google reviewers often mention: Pasta"
+   ]
+  },
+  {
+   "id": "dubrovnik-restaurant-koblenz",
+   "name": "Dubrovnik Restaurant / Koblenz",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Croatian restaurant",
+   "address": "Löhrstraße 91, 56068 Koblenz",
+   "lat": 50.3558851,
+   "lng": 7.5911549,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "农夫拼盘",
+     "nameEn": "Farmer's plate",
+     "orig": "Bauernteller",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "双人烤肉拼盘",
+     "nameEn": "Grill platter for two",
+     "orig": "Grillplatte Für 2 Personen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    },
+    {
+     "name": "大虾番茄烩饭",
+     "nameEn": "Scampi with Tomato Risotto",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Croatian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 1065,
+    "checked": "2026-12",
+    "topics": [
+     "grill platter (8)",
+     "view of Sacred Heart Church (5)",
+     "rump steak (6)",
+     "minced steak (5)",
+     "Berlin-style liver (2)",
+     "grill platter for two (2)",
+     "farmer's plate (2)",
+     "city view (2)",
+     "Pljeskavica (2)",
+     "window seat (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Dubrovnik%20Restaurant%20/%20Koblenz%20L%C3%B6hrstra%C3%9Fe%2091%2C%2056068%20Koblenz",
+    "quotes": [
+     "Excellent food, clean toilets and good service."
+    ],
+    "quotesZh": [
+     "菜出色，厕所干净，服务好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Dubrovnik%20Restaurant%20/%20Koblenz"
+   },
+   "dishesTopic": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤肉拼盘、西冷牛排",
+    "Google reviewers often mention: Grill platter, Rump steak"
+   ]
+  },
+  {
+   "id": "turnerheim",
+   "name": "Turnerheim",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "希腊菜",
+   "address": "Emser Str. 357, 56076 Horchheim",
+   "lat": 50.3279563,
+   "lng": 7.5969919,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "希腊烤肉披萨",
+     "nameEn": "Gyros Pizza",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝士焗希腊烤肉",
+     "nameEn": "Gyros au gratin",
+     "orig": "Gyros Mit Käse Überbacken",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "煎辣椒",
+     "nameEn": "Fried peppers",
+     "orig": "Gebratene Pepperoni",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "建议提前订位",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Greek",
+    "note": null,
+    "warn": "Book ahead",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 287,
+    "checked": "2026-12",
+    "topics": [
+     "rustic Greek charm (3)",
+     "simple tavern (3)",
+     "Vasi (2)",
+     "dog-friendly (2)",
+     "village inn (3)",
+     "table reservation (7)",
+     "child-friendly (3)",
+     "wait time (2)",
+     "tasty food (2)",
+     "portions (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Turnerheim%20Emser%20Str.%20357%2C%2056076%20Horchheim",
+    "quotes": [
+     "Fab atmosphere, great inexpensive food..the owner is fun and friendly",
+     "As always: delicious food, fair prices and a fantastic host!"
+    ],
+    "quotesZh": [
+     "氛围超棒，菜好又便宜……老板有趣又友好",
+     "一如既往：菜好吃，价格公道，店主超棒！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Turnerheim"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（287 条评价）",
+    "Google 4.6 (287 reviews)"
+   ]
+  },
+  {
+   "id": "contigo",
+   "name": "Contigo",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "墨西哥菜",
+   "address": "An d. Liebfrauenkirche 5, 56068 Koblenz",
+   "lat": 50.361079,
+   "lng": 7.5951933,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    },
+    {
+     "name": "凯撒塔可",
+     "nameEn": "Caesar tacos",
+     "orig": "3erlei Caesar Tacos Mit Dip Deiner",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "意式烤面包",
+     "nameEn": "Bruschetta",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "红薯碗",
+     "nameEn": "Sweet potato bowl",
+     "orig": "Süßkartoffel-hinochi Bowl",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "阿根廷青酱牛排碗",
+     "nameEn": "Chimichurri Steak Bowl",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "红薯条",
+     "nameEn": "Sweet potato fries",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": "建议提前订位",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mexican",
+    "note": null,
+    "warn": "Book ahead",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 271,
+    "checked": "2026-12",
+    "topics": [
+     "cocktails (36)",
+     "bruschetta (4)",
+     "double triple burger (2)",
+     "dips (8)",
+     "sweet potato fries (2)",
+     "burger (12)",
+     "mango bowl (2)",
+     "comfortable chairs (2)",
+     "prepared with love (2)",
+     "reservation recommended (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Contigo%20An%20d.%20Liebfrauenkirche%205%2C%2056068%20Koblenz",
+    "quotes": [
+     "Lovely food, friendly staff and great service."
+    ],
+    "quotesZh": [
+     "菜可爱，店员友好，服务很棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Contigo"
+   },
+   "dishesTopic": [
+    {
+     "name": "红薯条",
+     "nameEn": "Sweet potato fries",
+     "must": false
+    },
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：红薯条、汉堡",
+    "Google reviewers often mention: Sweet potato fries, Burger"
+   ]
+  },
+  {
+   "id": "la-cha-cha-cha",
+   "name": "La Cha Cha Cha",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "墨西哥菜",
+   "address": "Florinsmarkt 10, 56068 Koblenz",
+   "lat": 50.3618094,
+   "lng": 7.5963093,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "塔可",
+     "nameEn": "Taco",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "墨西哥奶酪饼",
+     "nameEn": "Quesadilla",
+     "orig": "Calimero Quesadilla",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "墨西哥风味烤面包",
+     "nameEn": "Mexican bruschetta",
+     "orig": "Bruschetta De Mexico",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "马苏里拉芝士条",
+     "nameEn": "Mozzarella Sticks",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Lemonades",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mexican",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 547,
+    "checked": "2026-12",
+    "topics": [
+     "lemonades (7)",
+     "cocktails (47)",
+     "cozy terrace (2)",
+     "Coziness (3)",
+     "Mexican mule (2)",
+     "vegan options (9)",
+     "chili con carne (2)",
+     "aioli (2)",
+     "ceviche (4)",
+     "coriander (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Cha%20Cha%20Cha%20Florinsmarkt%2010%2C%2056068%20Koblenz",
+    "quotes": [
+     "The Birria tacos were 10/10 and the Mango chilli Margarita was so yum!",
+     "Such nice staff and huge portion of delicious burger and fries."
+    ],
+    "quotesZh": [
+     "羊肉汤塔可满分，芒果辣椒玛格丽特超好喝！",
+     "店员真好，汉堡薯条分量巨大又好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20La%20Cha%20Cha%20Cha"
+   },
+   "dishesTopic": [
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Lemonades",
+     "must": false
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：自制柠檬水、酸橘汁腌鱼",
+    "Google reviewers often mention: Lemonades, Ceviche"
+   ]
+  },
+  {
+   "id": "taquitos-cantina-y-bar",
+   "name": "TAQUITOS Cantina Y Bar",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "墨西哥菜",
+   "address": "Münzpl. 6, 56068 Koblenz",
+   "lat": 50.3613889,
+   "lng": 7.5936111,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "招牌玉米片",
+     "nameEn": "House nachos",
+     "orig": "Nachos de la Casa",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "墨西哥卷拼盘",
+     "nameEn": "Taquitos platter",
+     "orig": "Platta Taquitos",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "tapas 拼盘",
+     "nameEn": "Tapas platter",
+     "orig": "Tapas Platte",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    },
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mexican",
+    "note": null,
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 2057,
+    "checked": "2026-12",
+    "topics": [
+     "Volume (40)",
+     "cocktails (226)",
+     "happy hour (53)",
+     "Burrito El Torro (10)",
+     "taquitos (17)",
+     "outdoor area (10)",
+     "tapas (16)",
+     "rump steak (2)",
+     "potato wedges (2)",
+     "Salsa night (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=TAQUITOS%20Cantina%20Y%20Bar%20M%C3%BCnzpl.%206%2C%2056068%20Koblenz",
+    "quotes": [
+     "Food was tasty, juicy and high quality steak & big portions and friendly staff.",
+     "The food is good and also cocktails are half of price at happy hour from 18-20"
+    ],
+    "quotesZh": [
+     "菜好吃，牛排多汁品质高，分量大，店员友好。",
+     "菜好，18–20 点欢乐时段鸡尾酒半价"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20TAQUITOS%20Cantina%20Y%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Tapas、西冷牛排",
+    "Google reviewers often mention: Tapas, Rump steak"
+   ]
+  },
+  {
+   "id": "entenhaus-restaurant",
+   "name": "Entenhaus Koblenz",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "餐厅",
+   "address": "Emser Str. 353, 56076 Horchheim",
+   "lat": 50.3281401,
+   "lng": 7.5971258,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "鸡胸杂碎",
+     "nameEn": "Chicken chop suey",
+     "orig": "Hühnerbrustfilet Chop Suey",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "春卷",
+     "nameEn": "Spring Roll",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "北京酸辣汤",
+     "nameEn": "Peking soup",
+     "orig": "Peking-gulaschsuppe",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 7,
+    "checked": "2026-12",
+    "topics": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Entenhaus%20Koblenz%20Emser%20Str.%20353%2C%2056076%20Horchheim"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Entenhaus%20Koblenz"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（7 条评价）",
+    "Google 4.7 (7 reviews)"
+   ]
+  },
+  {
+   "id": "bakery-sascha-kamp",
+   "name": "Bakery Sascha Kamp",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "面包房",
+   "address": "Hohenzollernstraße 80, 56068 Süd",
+   "lat": 50.3472353,
+   "lng": 7.5899378,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "小面包",
+     "nameEn": "Bread rolls",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "覆盆子丹麦酥",
+     "nameEn": "Raspberry Danish",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "山核桃巧克力曲奇",
+     "nameEn": "Chocolate Chip Pecan Cookie",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "奥利奥可颂",
+     "nameEn": "Oreo Croissants",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bakery",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 551,
+    "checked": "2026-12",
+    "topics": [
+     "bread rolls (61)",
+     "croissants (19)",
+     "Berliner (11)",
+     "artisan bakery (4)",
+     "nut triangles (3)",
+     "friendly staff (62)",
+     "muesli roll (2)",
+     "chocolate roll (2)",
+     "champagne roll (2)",
+     "bakeries in Koblenz (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bakery%20Sascha%20Kamp%20Hohenzollernstra%C3%9Fe%2080%2C%2056068%20S%C3%BCd",
+    "quotes": [
+     "Very tasty and light bread and buns."
+    ],
+    "quotesZh": [
+     "面包和小面包非常好吃又松软。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Bakery%20Sascha%20Kamp"
+   },
+   "dishesTopic": [
+    {
+     "name": "小面包",
+     "nameEn": "Bread rolls",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：小面包、可颂",
+    "Google reviewers often mention: Bread rolls, Croissants"
+   ]
+  },
+  {
+   "id": "guglhupf-cafe-koblenz",
+   "name": "Guglhupf Cafe - Koblenz",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Emil-Schüller-Straße 31, 56068 Koblenz",
+   "lat": 50.3522645,
+   "lng": 7.5915385,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "自制蛋糕",
+     "nameEn": "Homemade cake",
+     "orig": "Leckerer Selbstgemachter Kuchen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力蛋糕",
+     "nameEn": "Chocolate Cake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "果仁蜜饼 Baklava",
+     "nameEn": "Baklava",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 775,
+    "checked": "2026-12",
+    "topics": [
+     "homemade cakes (51)",
+     "cake (230)",
+     "homemade rolls (20)",
+     "cozy cafe (66)",
+     "homemade jams (10)",
+     "vegan cakes (9)",
+     "lovely decor (20)",
+     "vegan options (20)",
+     "cheesecake (13)",
+     "homemade spreads (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Guglhupf%20Cafe%20-%20Koblenz%20Emil-Sch%C3%BCller-Stra%C3%9Fe%2031%2C%2056068%20Koblenz",
+    "quotes": [
+     "Nice staff, delicious pumpkin cheesecake and cosy place....",
+     "Tasty homemade bread and cakes."
+    ],
+    "quotesZh": [
+     "店员好，南瓜芝士蛋糕好吃，地方温馨……",
+     "自制面包和蛋糕好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Guglhupf%20Cafe%20-%20Koblenz"
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、芝士蛋糕",
+    "Google reviewers often mention: Cake, Cheesecake"
+   ]
+  },
+  {
+   "id": "herby-s-coffee-bar",
+   "name": "Herby's Coffee Bar",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Planstraße 21, 56072 Koblenz",
+   "lat": 50.3449693,
+   "lng": 7.5477458,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "冰淇淋",
+     "nameEn": "Ice cream",
+     "must": true
+    },
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": false
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    },
+    {
+     "name": "大份早餐",
+     "nameEn": "Big breakfast",
+     "orig": "Großes Frühstück",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "苹果蛋糕",
+     "nameEn": "Apple cake",
+     "orig": "Apfelkuchen Und Kaffee",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "焦糖坚果冰淇淋杯",
+     "nameEn": "Brittle sundae",
+     "orig": "Krokant Eisbecher",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 382,
+    "checked": "2026-12",
+    "topics": [
+     "onion tart (17)",
+     "Latte macchiato (6)",
+     "outdoor area (4)",
+     "Aperol Spritz (3)",
+     "waffles (6)",
+     "ice cream (26)",
+     "cozy cafe (10)",
+     "coffee varieties (6)",
+     "cheesecake (2)",
+     "meeting point for locals (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Herby%27s%20Coffee%20Bar%20Planstra%C3%9Fe%2021%2C%2056072%20Koblenz",
+    "quotes": [
+     "Fantastic coffee cafe with homemade pastries and desserts.",
+     "The caramel latte and onion \"cake\" I highly recommend!"
+    ],
+    "quotesZh": [
+     "超棒的咖啡馆，自制糕点和甜点。",
+     "强烈推荐焦糖拿铁和洋葱\"蛋糕\"！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Herby%27s%20Coffee%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": false
+    },
+    {
+     "name": "冰淇淋",
+     "nameEn": "Ice cream",
+     "must": true
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：华夫饼、冰淇淋、芝士蛋糕",
+    "Google reviewers often mention: Waffles, Ice cream, Cheesecake"
+   ]
+  },
+  {
+   "id": "eiscaf-casagrande-horchheim",
+   "name": "Eiscafé Casagrande Horchheim",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "冰淇淋店",
+   "address": "Emser Str. 344, 56076 Horchheim",
+   "lat": 50.328819,
+   "lng": 7.5969916,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "意面冰淇淋",
+     "nameEn": "Spaghetti ice cream",
+     "must": false
+    },
+    {
+     "name": "自制冰淇淋",
+     "nameEn": "Homemade ice cream",
+     "must": false
+    },
+    {
+     "name": "香草冰淇淋",
+     "nameEn": "Vanilla gelato",
+     "orig": "Vanilla Gelato with Waffle Biscuit",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酸樱桃冰淇淋杯",
+     "nameEn": "Amarena sundae",
+     "orig": "Amarena Becher",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ice cream shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 250,
+    "checked": "2026-12",
+    "topics": [
+     "spaghetti ice cream (6)",
+     "Italian ice cream (5)",
+     "outdoor terrace (4)",
+     "ice cream sundae (5)",
+     "family atmosphere (12)",
+     "creative ice cream flavors (4)",
+     "homemade ice cream (4)",
+     "varied ice cream counter (2)",
+     "mango ice cream (2)",
+     "nut sundae (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Eiscaf%C3%A9%20Casagrande%20Horchheim%20Emser%20Str.%20344%2C%2056076%20Horchheim"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Eiscaf%C3%A9%20Casagrande%20Horchheim"
+   },
+   "dishesTopic": [
+    {
+     "name": "意面冰淇淋",
+     "nameEn": "Spaghetti ice cream",
+     "must": false
+    },
+    {
+     "name": "自制冰淇淋",
+     "nameEn": "Homemade ice cream",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：意面冰淇淋、自制冰淇淋",
+    "Google reviewers often mention: Spaghetti ice cream, Homemade ice cream"
+   ]
+  },
+  {
+   "id": "omas-kuchen",
+   "name": "Omas Kuchen",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "蛋糕店",
+   "address": "Jesuitengasse 6, 56068 Koblenz",
+   "lat": 50.3605549,
+   "lng": 7.5976387,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "纸杯蛋糕",
+     "nameEn": "Cupcakes",
+     "must": true
+    },
+    {
+     "name": "巧克力蛋糕",
+     "nameEn": "Chocolate Cake",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "咖啡",
+     "nameEn": "Coffee",
+     "orig": "Kaffee",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cake shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 329,
+    "checked": "2026-12",
+    "topics": [
+     "cupcakes (140)",
+     "Frankfurter Kranz cake (3)",
+     "freshly squeezed orange juice (3)",
+     "Grandma's cake (3)",
+     "strawberry cake (3)",
+     "strawberry tartlet (2)",
+     "tiramisu (2)",
+     "Latte macchiato (2)",
+     "wedding cake (3)",
+     "selection (29)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Omas%20Kuchen%20Jesuitengasse%206%2C%2056068%20Koblenz",
+    "quotes": [
+     "🍰 A lovely place with a warm atmosphere, friendly service, and delicious sweets."
+    ],
+    "quotesZh": [
+     "🍰 可爱的地方，氛围温暖，服务友好，甜点好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Omas%20Kuchen"
+   },
+   "dishesTopic": [
+    {
+     "name": "纸杯蛋糕",
+     "nameEn": "Cupcakes",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：纸杯蛋糕、提拉米苏",
+    "Google reviewers often mention: Cupcakes, Tiramisu"
+   ]
+  },
+  {
+   "id": "stadtflair-koblenz",
+   "name": "Stadtflair - Koblenz",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Gemüseg. 8, 56068 Koblenz",
+   "lat": 50.3613269,
+   "lng": 7.5958952,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "松饼",
+     "nameEn": "Pancakes",
+     "must": true
+    },
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    },
+    {
+     "name": "蓝莓松饼",
+     "nameEn": "Blueberry Pancakes",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力松饼",
+     "nameEn": "Chocolate pancakes",
+     "orig": "Chocolate Dream Pancakes",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉意面",
+     "nameEn": "Chicken pasta",
+     "orig": "Pasta Chicken",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "大份早餐",
+     "nameEn": "Big breakfast",
+     "orig": "Großes Frühstück",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1214,
+    "checked": "2026-12",
+    "topics": [
+     "pancakes (145)",
+     "vegan options (79)",
+     "outdoor area (15)",
+     "flammkuchen (26)",
+     "bagels (59)",
+     "lemonades (21)",
+     "cozy cafe (36)",
+     "cozy interior (9)",
+     "attentive staff (15)",
+     "savory pancakes (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Stadtflair%20-%20Koblenz%20Gem%C3%BCseg.%208%2C%2056068%20Koblenz",
+    "quotes": [
+     "I got the Potato/Carrot/Ginger soup with the potato cakes and salad.",
+     "Rich menu, friendly staff, nice location and pet friendly."
+    ],
+    "quotesZh": [
+     "我点了土豆胡萝卜姜汤配土豆饼和沙拉。",
+     "菜单丰富，店员友好，位置好，宠物友好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Stadtflair%20-%20Koblenz"
+   },
+   "dishesTopic": [
+    {
+     "name": "松饼",
+     "nameEn": "Pancakes",
+     "must": true
+    },
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    },
+    {
+     "name": "贝果",
+     "nameEn": "Bagels",
+     "must": false
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Lemonades",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：松饼、火焰薄饼、贝果",
+    "Google reviewers often mention: Pancakes, Flammkuchen, Bagels"
+   ]
+  },
+  {
+   "id": "nana-breakfast-meze-bar",
+   "name": "nana",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "早餐",
+   "address": "Am Plan 14-16, 56068 Koblenz",
+   "lat": 50.3601744,
+   "lng": 7.5949605,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "鹰嘴豆泥",
+     "nameEn": "Hummus",
+     "must": true
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": true
+    },
+    {
+     "name": "以色列茄子蛋三明治",
+     "nameEn": "Sabich",
+     "orig": "Breakfast Sabich",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "果昔碗",
+     "nameEn": "Smoothie Bowl",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛油果红椒核桃酱",
+     "nameEn": "Avocado muhammara",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌酸奶鸡",
+     "nameEn": "House yoghurt chicken",
+     "orig": "Sinans Joghurt Chicken",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Breakfast",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 765,
+    "checked": "2026-12",
+    "topics": [
+     "hummus (17)",
+     "falafel (23)",
+     "outdoor area (9)",
+     "cocktails (49)",
+     "cappuccino (6)",
+     "vegan options (17)",
+     "meze (5)",
+     "Avocado Muhammara (3)",
+     "waffle sticks (4)",
+     "meze bar (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=nana%20Am%20Plan%2014-16%2C%2056068%20Koblenz",
+    "quotes": [
+     "Really nice place😍 Tasty food, good service and aesthetic interior.",
+     "The coffee had very velvety foam, a cute design and tasted good."
+    ],
+    "quotesZh": [
+     "真的很好的地方😍 菜好吃，服务好，装修好看。",
+     "咖啡奶泡非常绵密，拉花可爱，味道好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20nana"
+   },
+   "dishesTopic": [
+    {
+     "name": "鹰嘴豆泥",
+     "nameEn": "Hummus",
+     "must": true
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鹰嘴豆泥、炸鹰嘴豆丸 Falafel、卡布奇诺",
+    "Google reviewers often mention: Hummus, Falafel, Cappuccino"
+   ]
+  },
+  {
+   "id": "daddy-o-s-koblenz",
+   "name": "Daddy-O's - Koblenz",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "Eltzerhofstraße 1, 56068 Koblenz",
+   "lat": 50.3608869,
+   "lng": 7.5990153,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "莫斯科骡子",
+     "nameEn": "Moscow Mule",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 456,
+    "checked": "2026-12",
+    "topics": [
+     "central location (2)",
+     "relaxed bartender (3)",
+     "cocktail class (2)",
+     "exceptional cocktails (2)",
+     "friendly reception (3)",
+     "Coziness (2)",
+     "unique bar (2)",
+     "classy drinks (3)",
+     "competent staff (6)",
+     "high-quality ingredients (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Daddy-O%27s%20-%20Koblenz%20Eltzerhofstra%C3%9Fe%201%2C%2056068%20Koblenz",
+    "quotes": [
+     "Super tasty cocktails with amazing service in a warm and cosy setting.",
+     "You mention a flavour, they will offer the best options!"
+    ],
+    "quotesZh": [
+     "温暖温馨的环境里，鸡尾酒超好喝，服务超棒。",
+     "你说一个口味，他们就会给你最好的选择！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Daddy-O%27s%20-%20Koblenz"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（456 条评价）",
+    "Google 4.9 (456 reviews)"
+   ]
+  },
+  {
+   "id": "m-s-gastwerkoblenz",
+   "name": "M's GASTWERKoblenz",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "Lounge bar",
+   "address": "Unterm Stern 11, 56068 Koblenz",
+   "lat": 50.3623909,
+   "lng": 7.5973007,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "桑格利亚酒",
+     "nameEn": "Sangria",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "白葡萄酒",
+     "nameEn": "White wine",
+     "orig": "Weißwein",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "阿佩罗橙光",
+     "nameEn": "Aperol Spritz",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Lounge bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 120,
+    "checked": "2026-12",
+    "topics": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=M%27s%20GASTWERKoblenz%20Unterm%20Stern%2011%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20M%27s%20GASTWERKoblenz"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（120 条评价）",
+    "Google 4.8 (120 reviews)"
+   ]
+  },
+  {
+   "id": "entre-koblenz-weinbar",
+   "name": "Entrée Koblenz Weinbar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "An d. Liebfrauenkirche 9, 56068 Koblenz",
+   "lat": 50.3611058,
+   "lng": 7.5953695,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "前菜拼盘",
+     "nameEn": "Antipasti",
+     "must": false
+    },
+    {
+     "name": "白葡萄酒",
+     "nameEn": "White wine",
+     "orig": "Weißwein",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 120,
+    "checked": "2026-12",
+    "topics": [
+     "wine selection (41)",
+     "wine bar (14)",
+     "courtyard (4)",
+     "cheese board (4)",
+     "wine advice (6)",
+     "antipasti (6)",
+     "cozy evening (4)",
+     "feeling like home (2)",
+     "local wines (2)",
+     "Wine list (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Entr%C3%A9e%20Koblenz%20Weinbar%20An%20d.%20Liebfrauenkirche%209%2C%2056068%20Koblenz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E5%B8%83%E4%BC%A6%E8%8C%A8%20Entr%C3%A9e%20Koblenz%20Weinbar"
+   },
+   "dishesTopic": [
+    {
+     "name": "前菜拼盘",
+     "nameEn": "Antipasti",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：前菜拼盘",
+    "Google reviewers often mention: Antipasti"
+   ]
+  }
+ ]
+}
