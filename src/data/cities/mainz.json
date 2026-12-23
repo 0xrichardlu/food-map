@@ -222,6 +222,112 @@
    ]
   },
   {
+   "id": "x-baron",
+   "name": "Baron",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "餐厅",
+   "address": "Johann-Joachim-Becher-Weg 3, 55128 Mainz",
+   "lat": 49.9943974,
+   "lng": 8.2459051,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    },
+    {
+     "name": "披萨",
+     "nameEn": "Pizza",
+     "must": true
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    },
+    {
+     "name": "纯素披萨",
+     "nameEn": "Vegan Pizza",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "通心粉",
+     "nameEn": "Penne",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "纯素玛格丽特披萨",
+     "nameEn": "Vegan Margherita",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.3,
+    "count": 770,
+    "checked": "2026-12",
+    "topics": [
+     "beer garden (34)",
+     "flammkuchen (8)",
+     "outdoor seating (5)",
+     "beer selection (17)",
+     "campus location (27)",
+     "cozy atmosphere (41)",
+     "student-friendly (17)",
+     "pizza (34)",
+     "Zötler wheat beer (2)",
+     "rump steak (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Baron%20Johann-Joachim-Becher-Weg%203%2C%2055128%20Mainz"
+   },
+   "xhs": {
+    "summary": "小红书推荐：美因茨大学里的餐厅，蒜香意面、帕尼尼、布朗尼和沙拉酱人人说好，每周换菜单",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BE%8E%E5%9B%A0%E8%8C%A8%20Baron"
+   },
+   "dishesTopic": [
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    },
+    {
+     "name": "披萨",
+     "nameEn": "Pizza",
+     "must": true
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：火焰薄饼、披萨、西冷牛排",
+    "Google reviewers often mention: Flammkuchen, Pizza, Rump steak"
+   ]
+  },
+  {
    "id": "metzgerei-beim-peter",
    "name": "Metzgerei Beim Peter",
    "nameZh": "",
@@ -451,6 +557,125 @@
    "noteTopic": [
     "谷歌评论常提到：炸肉排、提拉米苏、土豆团子 Gnocchi",
     "Google reviewers often mention: Schnitzel, Tiramisu, Gnocchi"
+   ]
+  },
+  {
+   "id": "eulchen-wirtshaus",
+   "name": "Eulchen Wirtshaus",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "餐厅",
+   "address": "Kupferbergterrasse 15, 55116 Mainz",
+   "lat": 49.9974087,
+   "lng": 8.2629945,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "维也纳炸小牛排",
+     "nameEn": "Wiener Schnitzel",
+     "must": true
+    },
+    {
+     "name": "芦笋火焰薄饼",
+     "nameEn": "Asparagus tarte flambée",
+     "orig": "Flammkuchen Spargel",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "匈牙利炖牛肉",
+     "nameEn": "Goulash",
+     "must": false
+    },
+    {
+     "name": "烤香肠",
+     "nameEn": "Bratwurst",
+     "must": false
+    },
+    {
+     "name": "土豆沙拉",
+     "nameEn": "Potato salad",
+     "must": false
+    },
+    {
+     "name": "自酿啤酒",
+     "nameEn": "House-brewed beer",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 623,
+    "checked": "2026-12",
+    "topics": [
+     "goulash (7)",
+     "Wiener Schnitzel (14)",
+     "outdoor area (3)",
+     "Eulchen beer (7)",
+     "bratwurst (5)",
+     "Maultaschen (5)",
+     "napkin dumpling (5)",
+     "potato salad (7)",
+     "eggplant schnitzel (4)",
+     "house-brewed beer (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Eulchen%20Wirtshaus%20Kupferbergterrasse%2015%2C%2055116%20Mainz",
+    "quotes": [
+     "The food was great, right in the center of town, and the staff was very good.",
+     "The pizza was absolutely delicious."
+    ],
+    "quotesZh": [
+     "菜很棒，就在市中心，店员很好。",
+     "披萨绝对好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BE%8E%E5%9B%A0%E8%8C%A8%20Eulchen%20Wirtshaus"
+   },
+   "dishesTopic": [
+    {
+     "name": "匈牙利炖牛肉",
+     "nameEn": "Goulash",
+     "must": false
+    },
+    {
+     "name": "维也纳炸小牛排",
+     "nameEn": "Wiener Schnitzel",
+     "must": true
+    },
+    {
+     "name": "烤香肠",
+     "nameEn": "Bratwurst",
+     "must": false
+    },
+    {
+     "name": "土豆沙拉",
+     "nameEn": "Potato salad",
+     "must": false
+    },
+    {
+     "name": "自酿啤酒",
+     "nameEn": "House-brewed beer",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：匈牙利炖牛肉、维也纳炸小牛排、烤香肠",
+    "Google reviewers often mention: Goulash, Wiener Schnitzel, Bratwurst"
    ]
   },
   {
@@ -2783,6 +3008,214 @@
    ]
   },
   {
+   "id": "x-pester",
+   "name": "Balkan Grill Pešter",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "餐厅",
+   "address": "Kaiser-Wilhelm-Ring 82, 55118 Mainz",
+   "lat": 50.0081369,
+   "lng": 8.2533014,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "巴尔干烤肉卷",
+     "nameEn": "Cevapcici",
+     "must": true
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "巴尔干烤肉肠配面包和红椒酱",
+     "nameEn": "Ćevapčići with flatbread & ajvar",
+     "orig": "Cevapcici Mit Fladenbrot Und Ajvar",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    },
+    {
+     "name": "果仁蜜饼 Baklava",
+     "nameEn": "Baklava",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "南瓜汤",
+     "nameEn": "Pumpkin Soup",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 444,
+    "checked": "2026-12",
+    "topics": [
+     "Cevapcici (50)",
+     "grill platter (15)",
+     "cozy atmosphere (38)",
+     "homemade bread (12)",
+     "Balkan cuisine (16)",
+     "freshly baked bread (8)",
+     "friendly reception (15)",
+     "homemade dessert (3)",
+     "halal (6)",
+     "fresh ingredients (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Balkan%20Grill%20Pe%C5%A1ter%20Kaiser-Wilhelm-Ring%2082%2C%2055118%20Mainz",
+    "quotes": [
+     "Totally authentic experience, awesome food, great atmosphere, kind service.",
+     "Tender meat, all of it really great (chicken, steak etc.)."
+    ],
+    "quotesZh": [
+     "完全地道的体验，菜超棒，氛围很棒，服务亲切。",
+     "肉嫩，全都很棒（鸡肉、牛排等）。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：Neustadt 老字号巴尔干烤肉，量大管饱，现烤 Lepinja 面包麦香浓郁；只收现金",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BE%8E%E5%9B%A0%E8%8C%A8%20Balkan%20Grill%20Pe%C5%A1ter"
+   },
+   "dishesTopic": [
+    {
+     "name": "巴尔干烤肉卷",
+     "nameEn": "Cevapcici",
+     "must": true
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：巴尔干烤肉卷、烤肉拼盘、自制面包",
+    "Google reviewers often mention: Cevapcici, Grill platter, Homemade bread"
+   ]
+  },
+  {
+   "id": "x-punjab",
+   "name": "Punjab Tandoori Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "印度菜",
+   "address": "Wallaustraße 52, 55118 Mainz",
+   "lat": 50.011096,
+   "lng": 8.2604272,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "咖喱角",
+     "nameEn": "Samosa",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "坦都里玛莎拉鸡",
+     "nameEn": "Tandoori Chicken Masala",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "坦都里烤肉拼盘",
+     "nameEn": "Tandoori mix",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "菠菜奶酪",
+     "nameEn": "Palak Paneer",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Indian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 792,
+    "checked": "2026-12",
+    "topics": [
+     "Schlemmerblock (14)",
+     "vegetable mango curry (2)",
+     "outdoor area (3)",
+     "palak paneer (4)",
+     "mutton curry (2)",
+     "chili chicken (2)",
+     "friendly reception (7)",
+     "humorous waiters (2)",
+     "polite waiter (3)",
+     "portions (29)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Punjab%20Tandoori%20Restaurant%20Wallaustra%C3%9Fe%2052%2C%2055118%20Mainz",
+    "quotes": [
+     "Nice service, delicious food, food came very quickly."
+    ],
+    "quotesZh": [
+     "服务好，菜好吃，上菜很快。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：Neustadt 印度菜，送 Papadam、米饭可续，可要求加辣，有午市套餐",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BE%8E%E5%9B%A0%E8%8C%A8%20Punjab%20Tandoori%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "菠菜奶酪",
+     "nameEn": "Palak paneer",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：菠菜奶酪",
+    "Google reviewers often mention: Palak paneer"
+   ]
+  },
+  {
    "id": "m-gudn",
    "name": "Gudn. Restaurant & Weingarten",
    "nameZh": "",
@@ -4061,18 +4494,46 @@
      "must": true
     },
     {
+     "name": "英杰拉酸饼",
+     "nameEn": "Injera",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "前菜拼盘",
+     "nameEn": "Mixed starter plate",
+     "orig": "Gemischter Vorspeisenteller",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "西非富富",
      "nameEn": "Fufu",
      "must": false
+    },
+    {
+     "name": "香甜辣炸大蕉",
+     "nameEn": "Hot & sweet plantains",
+     "orig": "Madiba Hot Sweet Plantains",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "羊肉",
+     "nameEn": "Lamb",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：埃塞俄比亚薄饼、西非富富",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "African",
-    "note": "Google reviewers often mention: Injera, Fufu",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -4093,14 +4554,38 @@
      "Eritrean food (2)",
      "friendly reception (7)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Madiba%20Afrika%20Mainz%20Heugasse%206%2C%2055116%20Mainz"
+    "url": "https://www.google.com/maps/search/?api=1&query=Madiba%20Afrika%20Mainz%20Heugasse%206%2C%2055116%20Mainz",
+    "quotes": [
+     "Fantastic food, great service, well-done ambience. .",
+     "Food menu has lots of variety as did the drink menu."
+    ],
+    "quotesZh": [
+     "菜超棒，服务很棒，环境用心。",
+     "菜单和酒水单都很丰富。"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BE%8E%E5%9B%A0%E8%8C%A8%20Madiba%20Afrika%20Mainz"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "埃塞俄比亚薄饼",
+     "nameEn": "Injera",
+     "must": true
+    },
+    {
+     "name": "西非富富",
+     "nameEn": "Fufu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：埃塞俄比亚薄饼、西非富富",
+    "Google reviewers often mention: Injera, Fufu"
+   ]
   },
   {
    "id": "palm-bowls-mainz",
@@ -4423,64 +4908,6 @@
     "谷歌评论常提到：西班牙海鲜饭、西冷牛排",
     "Google reviewers often mention: Paella, Rump steak"
    ]
-  },
-  {
-   "id": "goldlffel-grill-restaurant",
-   "name": "Goldlöffel Grill-Restaurant",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "Grill",
-   "address": "Häfnerstraße 2, 55120 Mainz",
-   "lat": 50.0225687,
-   "lng": 8.2251652,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "羊排",
-     "nameEn": "Lamb chops",
-     "must": false
-    },
-    {
-     "name": "牛排",
-     "nameEn": "Steak",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：羊排、牛排",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Grill",
-    "note": "Google reviewers often mention: Lamb chops, Steak",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.9,
-    "count": 164,
-    "checked": "2026-12",
-    "topics": [
-     "lamb chops (5)",
-     "friendly hosts (9)",
-     "cozy interior (5)",
-     "Grill-Mix (4)",
-     "Balkan food (2)",
-     "Food presentation (4)",
-     "family-run restaurant (4)",
-     "Meat dishes (2)",
-     "steak (6)",
-     "authentic food (3)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Goldl%C3%B6ffel%20Grill-Restaurant%20H%C3%A4fnerstra%C3%9Fe%202%2C%2055120%20Mainz"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BE%8E%E5%9B%A0%E8%8C%A8%20Goldl%C3%B6ffel%20Grill-Restaurant"
-   }
   },
   {
    "id": "monomo-mainz",
