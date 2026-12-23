@@ -4,7 +4,8 @@ Inputs: scripts/out/<city>.json (gmaps-scan), scripts/out/<city>-pick.json (sele
 Rules: Google rating must be > 4.0, not closed, inside the city radius, Michelin names must match.
 """
 import json, math, re, sys, urllib.parse
-from select_lib import CENTERS, CITY_NAMES, PLZ, CAP, STATE  # noqa
+from select_lib import CENTERS, CITY_NAMES, PLZ, CAP, STATE, COUNTRY  # noqa
+FR = COUNTRY.get(sys.argv[1]) == 'FR'
 from dishes import TRANS, WARN, KIND, WARN_EN, KIND_EN, LEVEL_EN, DRINK
 
 ROOT = '/Users/richard/Projects/food-map'
@@ -25,12 +26,14 @@ def norm(s): return re.sub(r'[^a-z0-9]', '', s.lower().replace('ö', 'o').replac
 KIND_RULES = (
     ('chinese', ['chinese', 'hot pot', 'dim sum', 'cantonese', 'sichuan', 'taiwanese', 'uyghur', 'hong kong', 'shanghai', 'dumpling', 'noodle shop', 'malatang']),
     ('japanese', ['japanese', 'ramen', 'sushi', 'korean', 'vietnamese', 'thai', 'asian', 'indonesian', 'filipino', 'izakaya', 'udon', 'pho', 'malaysian', 'pan-asian']),
-    ('world', ['sicilian', 'neapolitan', 'western', 'european', 'modern', 'fusion', 'international', 'fine dining', 'vegan', 'vegetarian', 'mediterran', 'tapas', 'pizza', 'italian', 'turkish', 'greek', 'lebanese', 'syrian', 'indian', 'pakistani', 'nepal', 'mexican', 'spanish', 'falafel', 'kebab', 'doner', 'hamburger', 'burger', 'steak', 'middle eastern', 'mediterranean', 'persian', 'afghan', 'portuguese', 'french', 'american', 'taco', 'seafood', 'fish', 'african', 'ethiopian', 'georgian', 'argentin', 'peruvian', 'balkan', 'croatian', 'israeli', 'arab']),
+    ('french', ['french', 'bistro', 'brasserie', 'provençal', 'provencal', 'crêperie', 'creperie', 'niçoise', 'nicoise', 'lyonnaise', 'alsatian', 'savoyard', 'corsican']),
+    ('world', ['sicilian', 'neapolitan', 'western', 'european', 'modern', 'fusion', 'international', 'fine dining', 'vegan', 'vegetarian', 'mediterran', 'tapas', 'pizza', 'italian', 'turkish', 'greek', 'lebanese', 'syrian', 'indian', 'pakistani', 'nepal', 'mexican', 'spanish', 'falafel', 'kebab', 'doner', 'hamburger', 'burger', 'steak', 'middle eastern', 'mediterranean', 'persian', 'afghan', 'portuguese', 'american', 'taco', 'seafood', 'fish', 'african', 'ethiopian', 'georgian', 'argentin', 'peruvian', 'balkan', 'croatian', 'israeli', 'arab']),
     ('german', ['brewpub', 'german', 'bavarian', 'beer hall', 'brewery', 'austrian', 'rhineland', 'westphalian', 'schnitzel', 'gastropub']),
     ('cafe', ['cafe', 'café', 'coffee', 'espresso', 'bakery', 'ice cream', 'dessert', 'patisserie', 'pastry', 'breakfast', 'brunch', 'tea house', 'cake', 'chocolate', 'gelato', 'confectionery', 'bagel', 'waffle']),
     ('bar', ['bar', 'cocktail', 'pub', 'beer garden', 'wine', 'lounge', 'beer', 'hookah', 'shisha']),
 )
 NAME_RULES = (
+    ('french', r'bistrot|brasserie|bouillon|cr[êe]perie|\bchez\b'),
     ('german', r'brauhaus|brauerei|gaststätte|gasthaus|gaststaette|bierhaus|wirtshaus|stammhaus|kiepenkerl|hofbräu|paulaner'),
     ('chinese', r'china|chinese|uigur|uyghur|lagman|nudelhaus|noodle|panda|dim ?sum|中'),
     ('japanese', r'sushi|ramen|takumi|korea|seoul|kimbap|bibim|pho|viet|saigon|hanoi|thai|wok|asia|bento|sumo|izakaya|bunsik'),
@@ -40,7 +43,13 @@ NAME_RULES = (
 )
 GENERIC = ('restaurant', 'snack bar', 'buffet restaurant', 'takeout restaurant', 'fast food restaurant', 'family restaurant', 'meal delivery', 'caterer', '')
 
-def category(kind, mlevel, name='', fallback='world', topics=()):
+def category(*a, **k):
+    c = _category(*a, **k)
+    if FR and c == 'german': return 'bar' if re.search(r'brew|beer|pub', (a[0] or '').lower()) else 'world'
+    if not FR and c == 'french': return 'world'
+    return c
+
+def _category(kind, mlevel, name='', fallback='world', topics=()):
     if mlevel and ('一星' in mlevel or '二星' in mlevel or '三星' in mlevel): return 'fine'
     k = (kind or '').lower(); n = name.lower()
     if k not in GENERIC:
@@ -49,11 +58,12 @@ def category(kind, mlevel, name='', fallback='world', topics=()):
     for cat, rx in NAME_RULES:
         if re.search(rx, n): return cat
     t = ' '.join(topics).lower()
-    if re.search(r'schnitzel|haxe|pork knuckle|sauerbraten|currywurst|roulade|spätzle|spaetzle|kaiserschmarr|potato pancake|reibekuchen|fried potatoes|pan-fried potatoes|bratwurst|kölsch|altbier|pils|goulash|venison|cordon bleu', t): return 'german'
+    if FR and re.search(r'confit|duck|escargot|steak frites|tartare|boeuf bourguignon|bourguignon|coq au vin|onion soup|crêpe|crepe|galette|bouillabaisse|socca|ratatouille|cassoulet|foie gras|souffl', t): return 'french'
+    if not FR and re.search(r'schnitzel|haxe|pork knuckle|sauerbraten|currywurst|roulade|spätzle|spaetzle|kaiserschmarr|potato pancake|reibekuchen|fried potatoes|pan-fried potatoes|bratwurst|kölsch|altbier|pils|goulash|venison|cordon bleu', t): return 'german'
     if re.search(r'cake|coffee|cappuccino|croissant|waffle|ice cream|breakfast|brunch', t): return 'cafe'
     if re.search(r'momo|dumpling|noodle|kimchi|sushi|curry', t): return 'japanese' if not re.search(r'curry|tikka|naan', t) else 'world'
     if fallback == 'bar' and re.search(r'cocktail|wine|whisk|gin|beer', t): return 'bar'
-    return fallback if fallback in ('german', 'cafe', 'bar') else 'world'
+    return fallback if fallback in ('german', 'french', 'cafe', 'bar') else 'world'
 
 def price(s, mmeta):
     if mmeta:
@@ -101,7 +111,7 @@ for sid, r in scan.items():
     seen = set(); dishes = []
     for zh, n, en in food:
         if zh in seen or zh is None: continue
-        if cat not in ('bar', 'german') and zh in DRINK: continue
+        if cat not in ('bar', 'german', 'french') and zh in DRINK: continue
         seen.add(zh); dishes.append({'name': zh, 'nameEn': en[:1].upper() + en[1:], 'must': len(dishes) < 2 and n >= 8})
     dishes = dishes[:5]
     warns, warnsEn = [], []
@@ -120,7 +130,7 @@ for sid, r in scan.items():
     top = '、'.join(d['name'] for d in dishes[:3]); topEn = ', '.join(d['nameEn'] for d in dishes[:3])
     note = (f"{level.replace(' 2026', '')}，" if level else '') + (f"谷歌评论常提到：{top}" if food else f"谷歌 {r['rating']} 分（{r['count']:,} 条评价）")
     noteEn = (f"{LEVEL_EN[level]}. " if level else '') + (f"Google reviewers often mention: {topEn}" if food else f"Google {r['rating']} ({r['count']:,} reviews)")
-    addr = (r.get('address') or '').replace(', Germany', '').replace(', Deutschland', '')
+    addr = (r.get('address') or '').replace(', Germany', '').replace(', Deutschland', '').replace(', France', '').replace(', Monaco', '')
     nm = re.split(r' \| | • ', r['name'])[0].strip()
     zh = ''
     mz = re.search(r'[（(]?([\u4e00-\u9fff][\u4e00-\u9fff\w]*)[）)]?', nm)
@@ -149,13 +159,17 @@ def sc(s): return (s['google']['rating'] * s['google']['count'] + 4.3 * 250) / (
 must = [s for s in shops if s['id'] in extra]
 shops = [s for s in shops if s['id'] not in extra]
 star = [s for s in shops if s['michelin'] and '推荐' not in s['michelin']]
+if len(star) > 40:  # Paris: keep every 2-3 star, the best 1-star and Bib so it isn't mostly fine dining
+    one = sorted([s for s in star if '一星' in s['michelin']], key=sc, reverse=True)[:25]
+    bib = sorted([s for s in star if '必比登' in s['michelin']], key=sc, reverse=True)[:10]
+    star = [s for s in star if '二星' in s['michelin'] or '三星' in s['michelin']] + one + bib
 rec = sorted([s for s in shops if s['michelin'] and '推荐' in s['michelin']], key=sc, reverse=True)[:6 if CAP[city] >= 100 else 4]
 rest = sorted([s for s in shops if not s['michelin']], key=sc, reverse=True)
 # fill remaining slots round-robin over categories so beer halls, Chinese etc. aren't crowded out
 slots = CAP[city] - len(star) - len(rec)
 bycat = {}
 for x in rest: bycat.setdefault(x['category'], []).append(x)
-order = ['german', 'japanese', 'world', 'chinese', 'cafe', 'bar', 'fine']
+order = (['french', 'cafe', 'world', 'japanese', 'chinese', 'bar', 'fine'] if FR else ['german', 'japanese', 'world', 'chinese', 'cafe', 'bar', 'fine'])
 chosen = []
 while len(chosen) < slots and any(bycat.values()):
     for c in order:
@@ -166,8 +180,8 @@ for x in must:  # hand-written notes for user-requested shops
     if e.get('note'): x['note'] = e['note']; x['en']['note'] = e.get('noteEn', x['en']['note'])
     if e.get('warn'): x['warn'] = e['warn']; x['en']['warn'] = e.get('warnEn')
     if e.get('xhs'): x['xhs']['summary'] = e['xhs']; x['xhs']['checked'] = '2026-12'; x['en']['xhsSummary'] = 'Recommended in popular Xiaohongshu notes'
-final.sort(key=lambda s: ['fine', 'german', 'chinese', 'japanese', 'world', 'cafe', 'bar'].index(s['category']))
-data = {'id': city, 'name': CITY_NAMES[city][0], 'nameEn': CITY_NAMES[city][1], 'state': STATE[city], 'updated': '2026-12-22', 'minRating': 4.0,
+final.sort(key=lambda s: ['fine', 'french', 'german', 'chinese', 'japanese', 'world', 'cafe', 'bar'].index(s['category']))
+data = {'id': city, 'name': CITY_NAMES[city][0], 'nameEn': CITY_NAMES[city][1], 'state': STATE[city], 'country': COUNTRY.get(city, 'DE'), 'updated': '2026-12-22', 'minRating': 4.0,
         'sources': ['Google Maps', 'MICHELIN Guide 2026'], 'shops': final}
 if city == 'duesseldorf':
     cur = json.load(open(f'{ROOT}/src/data/cities/duesseldorf.json'))

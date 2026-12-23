@@ -88,10 +88,10 @@ def merge_dishes(s, menu):
         s['google']['quotesZh'] = [QZ.get(qid(x)) for x in q[:2]]
 ROOT = '/Users/richard/Projects/food-map/src/data/cities'
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from select_lib import STATE, STATES, CAP
+from select_lib import STATE, STATES, CAP, COUNTRY
 NRW = ['duesseldorf', 'koeln', 'bonn', 'essen', 'dortmund', 'muenster', 'aachen', 'duisburg', 'bochum', 'wuppertal', 'bielefeld',
        'moenchengladbach', 'gelsenkirchen', 'krefeld', 'oberhausen']
-STATE_ORDER = ['NW', 'BE', 'HH', 'BY', 'BW', 'HE', 'SN', 'NI', 'HB', 'RP', 'ST', 'TH', 'SH', 'MV', 'BB']
+STATE_ORDER = ['NW', 'BE', 'HH', 'BY', 'BW', 'HE', 'SN', 'NI', 'HB', 'RP', 'ST', 'TH', 'SH', 'MV', 'BB', 'IDF', 'PACA', 'MC']
 ORDER = NRW + sorted((c for c in STATE if c not in NRW), key=lambda c: (STATE_ORDER.index(STATE[c]), -CAP[c], c))
 markers = {}
 def lite(s):  # only what the map, list and search need
@@ -115,7 +115,8 @@ for cid in ORDER:
         if s['id'] in MENU: merge_dishes(s, MENU[s['id']])
         r = s.get('google', {}).get('rating') or 0
         if r <= 4.0: bad.append((cid, s['id'], 'rating', r))
-        if not (47.2 <= s['lat'] <= 55.1 and 5.8 <= s['lng'] <= 15.1): bad.append((cid, s['id'], 'coords'))
+        box = (43.0, 49.5, 1.5, 8.0) if COUNTRY.get(cid) == 'FR' else (47.2, 55.1, 5.8, 15.1)
+        if not (box[0] <= s['lat'] <= box[1] and box[2] <= s['lng'] <= box[3]): bad.append((cid, s['id'], 'coords'))
         if s['id'] in ids: bad.append((cid, s['id'], 'dup id'))
         ids.add(s['id'])
         if 'en' not in s: bad.append((cid, s['id'], 'no en'))
@@ -125,7 +126,7 @@ for cid in ORDER:
     if cid != 'duesseldorf' and len(d['shops']) > CAP[cid] + extras + nstar: bad.append((cid, 'cap', len(d['shops']), CAP[cid]))
     st = STATE[cid]
     markers[cid] = [lite(s) for s in d['shops']]
-    idx.append({'id': cid, 'name': d['name'], 'nameEn': d['nameEn'], 'state': st, 'stateZh': STATES[st][0], 'stateEn': STATES[st][1], 'count': len(d['shops'])})
+    idx.append({'id': cid, 'name': d['name'], 'nameEn': d['nameEn'], 'country': COUNTRY.get(cid, 'DE'), 'state': st, 'stateZh': STATES[st][0], 'stateEn': STATES[st][1], 'count': len(d['shops'])})
 json.dump(idx, open(f'{ROOT}/index.json', 'w'), ensure_ascii=False, indent=1)
 json.dump(markers, open(f'{ROOT}/../markers.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 print(' · '.join(f"{c['name']} {c['count']}" for c in idx), '| total', sum(c['count'] for c in idx))

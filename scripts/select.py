@@ -4,9 +4,9 @@ Usage: python3 scripts/select.py <cityId>  -> writes scripts/queries/<cityId>.js
 import json, math, sys, re
 ROOT = '/Users/richard/Projects/food-map/scripts'
 from select_lib import CENTERS, CITY_NAMES, CAP
-CHAINS = re.compile(r"mcdonald|burger king|starbucks|vapiano|l'osteria|five guys|hans im gl|peter pane|dean ?& ?david|coffee fellows|tim hortons|kfc|subway|sausalitos|cafe del sol|extrablatt|block house|maredo|jim block|nordsee|backwerk|kamps|le crobag|ditsch|wienerwald|enchilada|frittenwerk|bäckerei schüren|yormas|sushi circle|asia gourmet|mongo's|miss pepper|pottsalat|ristorante da vinci restaurant & bar|bulls ?& ?bears|nooch|cotidiano|green ?gold|immergrün|ruff's|batman|alex |cafe & bar celona|celona|bonchon|tantris|mongos|xiao |^xiao|markt|market|supermarkt|超市|asia ?shop|lieferservice|gmbh", re.I)
-QUOTA = {'german': 6, 'chinese': 5, 'japanese': 8, 'world': 8, 'cafe': 6, 'bar': 4, 'german2': 4, 'chinese2': 4, 'japanese2': 5, 'world2': 14, 'cafe2': 4, 'bar2': 4}
-MINCOUNT = {'german': 300, 'chinese': 150, 'japanese': 150, 'world': 200, 'cafe': 120, 'bar': 120, 'german2': 250, 'chinese2': 100, 'japanese2': 120, 'world2': 150, 'cafe2': 100, 'bar2': 100}
+CHAINS = re.compile(r"mcdonald|burger king|starbucks|vapiano|l'osteria|five guys|hans im gl|peter pane|dean ?& ?david|coffee fellows|tim hortons|kfc|subway|sausalitos|cafe del sol|extrablatt|block house|maredo|jim block|nordsee|backwerk|kamps|le crobag|ditsch|wienerwald|enchilada|frittenwerk|bäckerei schüren|yormas|sushi circle|asia gourmet|mongo's|miss pepper|pottsalat|ristorante da vinci restaurant & bar|bulls ?& ?bears|nooch|cotidiano|green ?gold|immergrün|ruff's|batman|alex |cafe & bar celona|celona|bonchon|tantris|mongos|xiao |^xiao|markt|market|supermarkt|超市|asia ?shop|lieferservice|gmbh|^paul$|^paul |brioche dor|^pret|pokawa|bagelstein|flunch|hippopotamus|^léon|leon de bruxelles|del arte|big fernand|columbus caf|class.croute|bistro régent|bistro regent|courtepaille|buffalo grill|pitaya|o.tacos|memphis coffee|la mie câline|marie blachère|marie blachere|starbucks|ladurée café", re.I)
+QUOTA = {'french': 8, 'french2': 6, 'german': 6, 'chinese': 5, 'japanese': 8, 'world': 8, 'cafe': 6, 'bar': 4, 'german2': 4, 'chinese2': 4, 'japanese2': 5, 'world2': 14, 'cafe2': 4, 'bar2': 4}
+MINCOUNT = {'french': 300, 'french2': 200, 'german': 300, 'chinese': 150, 'japanese': 150, 'world': 200, 'cafe': 120, 'bar': 120, 'german2': 250, 'chinese2': 100, 'japanese2': 120, 'world2': 150, 'cafe2': 100, 'bar2': 100}
 city = sys.argv[1]
 QUOTA = {k: round(v * max(CAP[city], 60) / 60) for k, v in QUOTA.items()}  # bigger cities get more candidates; small caps still get a full pool
 lat0, lng0, R = CENTERS[city]
@@ -14,6 +14,9 @@ L = json.load(open(f'{ROOT}/out/{city}-list.json'))
 import os
 _mp = f'{ROOT}/out/{city}-michelin.json'  # written by scripts/michelin.js (new cities)
 mich = json.load(open(_mp)) if os.path.exists(_mp) else json.load(open(f'{ROOT}/out/michelin-levels.json')).get(city, [])
+if len(mich) > 80:
+    _rec = [m for m in mich if '推荐' in m['level']]
+    mich = [m for m in mich if '推荐' not in m['level']] + _rec[:15]
 michnames = [m['name'].lower() for m in mich]
 def km(a, b): return 6371 * math.hypot(math.radians(a[0]-b[0]), math.radians(a[1]-b[1]) * math.cos(math.radians(a[0])))
 def score(r, n): return (r * n + 4.3 * 250) / (n + 250)

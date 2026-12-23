@@ -1,0 +1,1206 @@
+{
+ "id": "marseille",
+ "name": "马赛",
+ "nameEn": "Marseille",
+ "state": "PACA",
+ "country": "FR",
+ "updated": "2026-12-22",
+ "minRating": 4.0,
+ "sources": [
+  "Google Maps",
+  "MICHELIN Guide 2026"
+ ],
+ "shops": [
+  {
+   "id": "m-belle-de-mars",
+   "name": "Belle de Mars",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "180 Rue du Rouet, 13008 Marseille",
+   "lat": 43.2765027,
+   "lng": 5.3942619,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": false
+    }
+   ],
+   "note": "米其林一星，谷歌评论常提到：六道菜套餐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 1 Star 2026. Google reviewers often mention: 6-course menu",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 365,
+    "checked": "2026-12",
+    "topics": [
+     "Petit fours (7)",
+     "open kitchen (13)",
+     "refined cuisine (25)",
+     "fuss-free decor (2)",
+     "strawberry dessert (2)",
+     "6-course menu (2)",
+     "delicate cuisine (8)",
+     "Michelin star (5)",
+     "cooking of the fish (4)",
+     "original cuisine (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Belle%20de%20Mars%20180%20Rue%20du%20Rouet%2C%2013008%20Marseille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E8%B5%9B%20Belle%20de%20Mars"
+   }
+  },
+  {
+   "id": "m-ekume",
+   "name": "Ekume",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "地中海菜",
+   "address": "139 Rue Sainte, 13007 Marseille",
+   "lat": 43.2908016,
+   "lng": 5.3674697,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": true
+    }
+   ],
+   "note": "米其林推荐，谷歌评论常提到：六道菜套餐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Mediterranean",
+    "note": "MICHELIN Selected 2026. Google reviewers often mention: 6-course menu",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 740,
+    "checked": "2026-12",
+    "topics": [
+     "appetizers (11)",
+     "sommelier (25)",
+     "bouillabaisse (13)",
+     "6-course menu (10)",
+     "chocolate dessert (9)",
+     "creative cuisine (18)",
+     "Petit fours (3)",
+     "food presentation (13)",
+     "Originality of the dishes (9)",
+     "chef's table (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ekume%20139%20Rue%20Sainte%2C%2013007%20Marseille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E8%B5%9B%20Ekume"
+   }
+  },
+  {
+   "id": "chez-nous",
+   "name": "Chez Nous",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "法国菜",
+   "address": "22 Pl. Notre Dame du Mont, 13006 Marseille",
+   "lat": 43.291782,
+   "lng": 5.3841738,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "羊腿",
+     "nameEn": "Lamb shank",
+     "must": true
+    },
+    {
+     "name": "生蚝",
+     "nameEn": "Oysters",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：羊腿、生蚝",
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "French",
+    "note": "Google reviewers often mention: Lamb shank, Oysters",
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 941,
+    "checked": "2026-12",
+    "topics": [
+     "panisses (27)",
+     "cash only (33)",
+     "warm atmosphere (80)",
+     "Provençal cuisine (19)",
+     "lamb shank (15)",
+     "razor clams (11)",
+     "attentive waitress (18)",
+     "oysters (19)",
+     "Tarte Tatin (8)",
+     "pieds et paquets (16)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Chez%20Nous%2022%20Pl.%20Notre%20Dame%20du%20Mont%2C%2013006%20Marseille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E8%B5%9B%20Chez%20Nous"
+   }
+  },
+  {
+   "id": "brasserie-barbotin",
+   "name": "Brasserie Barbotin",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "法国菜",
+   "address": "21 Cr Honoré d'Estienne d'Orves, 13001 Marseille",
+   "lat": 43.2926142,
+   "lng": 5.37373,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：鞑靼生牛肉",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "French",
+    "note": "Google reviewers often mention: Tartare",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 4148,
+    "checked": "2026-12",
+    "topics": [
+     "Paris-Brest (77)",
+     "bavette steak (50)",
+     "pleasant setting (23)",
+     "pissaladière (10)",
+     "French onion soup (45)",
+     "pâté en croûte (11)",
+     "tartare (21)",
+     "leeks in vinaigrette (10)",
+     "sausage and mashed potatoes (10)",
+     "brasserie (81)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Brasserie%20Barbotin%2021%20Cr%20Honor%C3%A9%20d%27Estienne%20d%27Orves%2C%2013001%20Marseille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E8%B5%9B%20Brasserie%20Barbotin"
+   }
+  },
+  {
+   "id": "o-bidul",
+   "name": "O'Bidul",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "法国菜",
+   "address": "79 Rue de la Palud, 13006 Marseille",
+   "lat": 43.2919566,
+   "lng": 5.3807047,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.9 分（918 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "French",
+    "note": "Google 4.9 (918 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 918,
+    "checked": "2026-12",
+    "topics": [
+     "passionate chef (24)",
+     "friendly chef (25)",
+     "intimate spot (4)",
+     "original dishes (17)",
+     "Chef Fabrice (2)",
+     "chocolate lava cake (2)",
+     "table d'hôte (5)",
+     "hearty cuisine (49)",
+     "dish explanations (5)",
+     "one man show (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=O%27Bidul%2079%20Rue%20de%20la%20Palud%2C%2013006%20Marseille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E8%B5%9B%20O%27Bidul"
+   }
+  },
+  {
+   "id": "krousty-sabaidi-marseille-be",
+   "name": "Krousty Sabaidi - Marseille Belsunce",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "火锅",
+   "address": "50 Cr Belsunce, 13001 Marseille",
+   "lat": 43.2987193,
+   "lng": 5.3769238,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.8 分（314 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hot pot",
+    "note": "Google 4.8 (314 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 314,
+    "checked": "2026-12",
+    "topics": [
+     "pleasant staff (2)",
+     "Cleanliness (4)",
+     "air conditioning (2)",
+     "competition (2)",
+     "Welcome (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Krousty%20Sabaidi%20-%20Marseille%20Belsunce%2050%20Cr%20Belsunce%2C%2013001%20Marseille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E8%B5%9B%20Krousty%20Sabaidi%20-%20Marseille%20Belsunce"
+   }
+  },
+  {
+   "id": "kung-pho",
+   "name": "KUNG PHO",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "火锅",
+   "address": "101 Rue Consolat, 13001 Marseille",
+   "lat": 43.3020273,
+   "lng": 5.3910717,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": true
+    },
+    {
+     "name": "越南法棍 Bánh mì",
+     "nameEn": "Banh mi",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：越南河粉 Pho、越南法棍 Bánh mì",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hot pot",
+    "note": "Google reviewers often mention: Pho, Banh mi",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 379,
+    "checked": "2026-12",
+    "topics": [
+     "pho (18)",
+     "banh mi (14)",
+     "bo bun (14)",
+     "Vietnamese cuisine (18)",
+     "lok lak (5)",
+     "lovely staff (11)",
+     "fried spring rolls (9)",
+     "gyozas (2)",
+     "Vietnamese style (2)",
+     "fresh products (14)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=KUNG%20PHO%20101%20Rue%20Consolat%2C%2013001%20Marseille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E8%B5%9B%20KUNG%20PHO"
+   }
+  },
+  {
+   "id": "restaurant-recettes-dasie",
+   "name": "Restaurant Recettes d’Asie",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "火锅",
+   "address": "51 Av. Robert Schuman, 13002 Marseille",
+   "lat": 43.3037793,
+   "lng": 5.3665063,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：越南河粉 Pho",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hot pot",
+    "note": "Google reviewers often mention: Pho",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 217,
+    "checked": "2026-12",
+    "topics": [
+     "bo bun (16)",
+     "Pho (10)",
+     "family atmosphere (14)",
+     "Lok lak (6)",
+     "Cantonese fried rice (4)",
+     "fried spring rolls (6)",
+     "samosas (2)",
+     "fresh products (7)",
+     "hearty dishes (9)",
+     "daily special (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Recettes%20d%E2%80%99Asie%2051%20Av.%20Robert%20Schuman%2C%2013002%20Marseille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E8%B5%9B%20Restaurant%20Recettes%20d%E2%80%99Asie"
+   }
+  },
+  {
+   "id": "rice-street-vieux-port",
+   "name": "Rice Street Vieux Port",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "拉面",
+   "address": "20 Rue de la Paix Marcel Paul, 13001 Marseille",
+   "lat": 43.2928639,
+   "lng": 5.3724957,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "麻薯",
+     "nameEn": "Mochi",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：麻薯",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ramen",
+    "note": "Google reviewers often mention: Mochi",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 789,
+    "checked": "2026-12",
+    "topics": [
+     "homemade (63)",
+     "pleasant staff (26)",
+     "vegetarian ramen (7)",
+     "fresh products (20)",
+     "homemade hot sauce (2)",
+     "homemade digestifs (2)",
+     "hearty dishes (14)",
+     "pleasant waiter (4)",
+     "mochi (2)",
+     "food presentation (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Rice%20Street%20Vieux%20Port%2020%20Rue%20de%20la%20Paix%20Marcel%20Paul%2C%2013001%20Marseille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E8%B5%9B%20Rice%20Street%20Vieux%20Port"
+   }
+  },
+  {
+   "id": "gros-bao-marseille",
+   "name": "Gros Bao - Marseille",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "中餐",
+   "address": "3 Cr Saint-Louis, 13001 Marseille",
+   "lat": 43.2961704,
+   "lng": 5.3782415,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "包子",
+     "nameEn": "Bao",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：包子",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mandarin",
+    "note": "Google reviewers often mention: Bao",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 4608,
+    "checked": "2026-12",
+    "topics": [
+     "bao (131)",
+     "Shanghai noodles (7)",
+     "eggplants (66)",
+     "sweet and sour chicken (29)",
+     "pleasant staff (80)",
+     "terrace (39)",
+     "baozi (9)",
+     "pork bao (9)",
+     "big bao (9)",
+     "glazed chicken (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gros%20Bao%20-%20Marseille%203%20Cr%20Saint-Louis%2C%2013001%20Marseille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E8%B5%9B%20Gros%20Bao%20-%20Marseille"
+   }
+  },
+  {
+   "id": "ginger-phoenix",
+   "name": "Ginger Phoenix",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "餐厅",
+   "address": "18 Rue Beauvau, 13001 Marseille",
+   "lat": 43.2941715,
+   "lng": 5.3754356,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：酸橘汁腌鱼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google reviewers often mention: Ceviche",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 467,
+    "checked": "2026-12",
+    "topics": [
+     "cocktails (56)",
+     "ceviche (15)",
+     "pleasant setting (8)",
+     "Vietnamese cuisine (21)",
+     "chocolate tart (5)",
+     "Lemongrass clams (4)",
+     "Bánh hỏi (3)",
+     "fusion cuisine (11)",
+     "creative cuisine (14)",
+     "passion fruit cheesecake (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ginger%20Phoenix%2018%20Rue%20Beauvau%2C%2013001%20Marseille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E8%B5%9B%20Ginger%20Phoenix"
+   }
+  },
+  {
+   "id": "m-prosper",
+   "name": "PROSPER",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "地中海菜",
+   "address": "2 Rue des Trois Rois, 13006 Marseille",
+   "lat": 43.2947077,
+   "lng": 5.3842419,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": false
+    }
+   ],
+   "note": "米其林必比登，谷歌评论常提到：章鱼",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林必比登 2026",
+   "en": {
+    "cuisine": "Mediterranean",
+    "note": "MICHELIN Bib Gourmand 2026. Google reviewers often mention: Octopus",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Bib Gourmand 2026"
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 297,
+    "checked": "2026-12",
+    "topics": [
+     "wine (47)",
+     "octopus (6)",
+     "terrace (10)",
+     "refined cuisine (13)",
+     "cuttlefish crudo (2)",
+     "original cuisine (10)",
+     "chocolate dessert (3)",
+     "gourmet side (2)",
+     "wine list (3)",
+     "wine advice (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=PROSPER%202%20Rue%20des%20Trois%20Rois%2C%2013006%20Marseille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E8%B5%9B%20PROSPER"
+   }
+  },
+  {
+   "id": "m-ourea",
+   "name": "Ourea",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "现代料理",
+   "address": "72 Rue de la Paix Marcel Paul, 13006 Marseille",
+   "lat": 43.2905868,
+   "lng": 5.3733714,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐，谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026. Google reviewers often mention: House specialties (see Google review topics)",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 885,
+    "checked": "2026-12",
+    "topics": [
+     "refined cuisine (50)",
+     "pleasant setting (15)",
+     "wine pairing (16)",
+     "wine list (29)",
+     "seasonal products (30)",
+     "fresh products (35)",
+     "food presentation (17)",
+     "inventive cuisine (16)",
+     "value for money (23)",
+     "vegetarian options (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ourea%2072%20Rue%20de%20la%20Paix%20Marcel%20Paul%2C%2013006%20Marseille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E8%B5%9B%20Ourea"
+   }
+  },
+  {
+   "id": "m-sage",
+   "name": "SAGE",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "现代料理",
+   "address": "96 Rue Grignan, 13001 Marseille",
+   "lat": 43.2913252,
+   "lng": 5.3729575,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐，谷歌评论常提到：六道菜套餐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026. Google reviewers often mention: 6-course menu",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 546,
+    "checked": "2026-12",
+    "topics": [
+     "refined cuisine (58)",
+     "amuse-bouche (9)",
+     "pleasant setting (9)",
+     "creative cuisine (23)",
+     "6-course menu (4)",
+     "wine list (15)",
+     "original dishes (11)",
+     "local products (15)",
+     "seasonal products (19)",
+     "meagre carpaccio (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=SAGE%2096%20Rue%20Grignan%2C%2013001%20Marseille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E8%B5%9B%20SAGE"
+   }
+  },
+  {
+   "id": "master-poulet-marseille-cane",
+   "name": "MASTER POULET - Marseille Canebière",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "炸鸡 · 烤鸡",
+   "address": "72 La Canebière, 13001 Marseille",
+   "lat": 43.2975078,
+   "lng": 5.3813625,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "甜甜圈",
+     "nameEn": "Donuts",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：甜甜圈",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chicken",
+    "note": "Google reviewers often mention: Donuts",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1130,
+    "checked": "2026-12",
+    "topics": [
+     "Master Poulet (9)",
+     "chicken pasta (6)",
+     "generous portions (8)",
+     "pleasant staff (14)",
+     "half chicken (2)",
+     "great value (10)",
+     "Atiq (2)",
+     "tasty chicken (2)",
+     "donuts (7)",
+     "sauces (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=MASTER%20POULET%20-%20Marseille%20Canebi%C3%A8re%2072%20La%20Canebi%C3%A8re%2C%2013001%20Marseille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E8%B5%9B%20MASTER%20POULET%20-%20Marseille%20Canebi%C3%A8re"
+   }
+  },
+  {
+   "id": "za-za",
+   "name": "Zaÿ Zaÿ",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "地中海菜",
+   "address": "134 Rue Paradis, 13006 Marseille",
+   "lat": 43.2876108,
+   "lng": 5.3790486,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.8 分（1,103 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mediterranean",
+    "note": "Google 4.8 (1,103 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1103,
+    "checked": "2026-12",
+    "topics": [
+     "merguez (33)",
+     "zabaglione (23)",
+     "outdoor terrace (4)",
+     "deviled eggs (20)",
+     "original cuisine (44)",
+     "pleasant setting (23)",
+     "pkeila (9)",
+     "cauliflower crème brûlée (5)",
+     "shaded terrace (5)",
+     "sunny terrace (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Za%C3%BF%20Za%C3%BF%20134%20Rue%20Paradis%2C%2013006%20Marseille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E8%B5%9B%20Za%C3%BF%20Za%C3%BF"
+   }
+  },
+  {
+   "id": "le-bistro-du-panier",
+   "name": "Le Bistro Du Panier",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "汉堡",
+   "address": "58 Rue Caisserie, 13002 Marseille",
+   "lat": 43.2969832,
+   "lng": 5.3665808,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：提拉米苏",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hamburger",
+    "note": "Google reviewers often mention: Tiramisu",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 799,
+    "checked": "2026-12",
+    "topics": [
+     "homemade fries (33)",
+     "tiramisu (21)",
+     "gluten free bun (19)",
+     "vegetarian burgers (7)",
+     "terrace (15)",
+     "Provençal burger (3)",
+     "Le Rock Burger (3)",
+     "pleasant staff (21)",
+     "fresh products (22)",
+     "artisanal ice cream (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Le%20Bistro%20Du%20Panier%2058%20Rue%20Caisserie%2C%2013002%20Marseille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E8%B5%9B%20Le%20Bistro%20Du%20Panier"
+   }
+  },
+  {
+   "id": "brasserie-daym-l-opra",
+   "name": "Brasserie Daymé L'Opéra",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "叙利亚菜",
+   "address": "4 Rue Corneille, 13001 Marseille",
+   "lat": 43.2936395,
+   "lng": 5.3754119,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：芝士蛋糕",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Syrian",
+    "note": "Google reviewers often mention: Cheesecake",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 647,
+    "checked": "2026-12",
+    "topics": [
+     "opera view (41)",
+     "mezzes (30)",
+     "falafels (18)",
+     "pleasant setting (8)",
+     "Pistachio Drizzle (18)",
+     "cheesecake (18)",
+     "outdoor seating (3)",
+     "hearty dishes (33)",
+     "Syrian cheesecake (4)",
+     "Syrian brasserie (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Brasserie%20Daym%C3%A9%20L%27Op%C3%A9ra%204%20Rue%20Corneille%2C%2013001%20Marseille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E8%B5%9B%20Brasserie%20Daym%C3%A9%20L%27Op%C3%A9ra"
+   }
+  },
+  {
+   "id": "m-kin",
+   "name": "Kin",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "创意料理",
+   "address": "10 Rue Francis Davso, 13001 Marseille",
+   "lat": 43.2938118,
+   "lng": 5.3784761,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐，谷歌评论常提到：六道菜套餐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Creative",
+    "note": "MICHELIN Selected 2026. Google reviewers often mention: 6-course menu",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 379,
+    "checked": "2026-12",
+    "topics": [
+     "Congolese cuisine (10)",
+     "African flavors (9)",
+     "wine pairing (9)",
+     "6-course menu (6)",
+     "inventive cuisine (14)",
+     "original dishes (10)",
+     "sommelier (5)",
+     "cassava waffle (2)",
+     "pleasant staff (13)",
+     "food presentation (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kin%2010%20Rue%20Francis%20Davso%2C%2013001%20Marseille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E8%B5%9B%20Kin"
+   }
+  },
+  {
+   "id": "maison-charlie",
+   "name": "Maison Charlie",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "餐厅",
+   "address": "38 Rue Caisserie, 13002 Marseille",
+   "lat": 43.296977,
+   "lng": 5.367349,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": true
+    },
+    {
+     "name": "酥皮点心",
+     "nameEn": "Pastries",
+     "must": true
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cakes",
+     "must": false
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwich",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：佛卡夏、酥皮点心、蛋糕",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google reviewers often mention: Focaccia, Pastries, Cakes",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1201,
+    "checked": "2026-12",
+    "topics": [
+     "focaccia (65)",
+     "brioches (12)",
+     "outdoor seating (11)",
+     "pastries (22)",
+     "wraps (23)",
+     "nice atmosphere (10)",
+     "cakes (21)",
+     "babka (11)",
+     "molten chocolate cake (5)",
+     "sandwich (38)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Maison%20Charlie%2038%20Rue%20Caisserie%2C%2013002%20Marseille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E8%B5%9B%20Maison%20Charlie"
+   }
+  },
+  {
+   "id": "caf-bovo",
+   "name": "Café Bovo",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "餐厅",
+   "address": "9 Rue Beauvau, 13001 Marseille",
+   "lat": 43.29428,
+   "lng": 5.3756673,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：布拉塔奶酪",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google reviewers often mention: Burrata",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 635,
+    "checked": "2026-12",
+    "topics": [
+     "panisses (16)",
+     "proximity to the Old Port (13)",
+     "homemade (33)",
+     "original dishes (17)",
+     "dishes to share (7)",
+     "burrata (3)",
+     "fresh products (25)",
+     "daily special (8)",
+     "café gourmand (5)",
+     "rum baba (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Bovo%209%20Rue%20Beauvau%2C%2013001%20Marseille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E8%B5%9B%20Caf%C3%A9%20Bovo"
+   }
+  },
+  {
+   "id": "les-lumires",
+   "name": "Les Lumières",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "餐厅",
+   "address": "34 Grand Rue, 13002 Marseille",
+   "lat": 43.2978576,
+   "lng": 5.3715865,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    },
+    {
+     "name": "精品咖啡",
+     "nameEn": "Specialty coffee",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：酸橘汁腌鱼、精品咖啡",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google reviewers often mention: Ceviche, Specialty coffee",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 588,
+    "checked": "2026-12",
+    "topics": [
+     "wine selection (69)",
+     "natural wines (18)",
+     "outdoor seating (4)",
+     "terrace (17)",
+     "ceviche (5)",
+     "bar (5)",
+     "chef at work (17)",
+     "specialty coffee (6)",
+     "baked camembert (2)",
+     "charcuterie board (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Les%20Lumi%C3%A8res%2034%20Grand%20Rue%2C%2013002%20Marseille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E8%B5%9B%20Les%20Lumi%C3%A8res"
+   }
+  }
+ ]
+}

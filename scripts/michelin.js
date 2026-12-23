@@ -11,7 +11,7 @@ const page = task.page("p1");
 const km = (a, b, c, d) => 6371 * Math.hypot((a - c) * Math.PI / 180, (b - d) * Math.PI / 180 * Math.cos(a * Math.PI / 180));
 let all = [];
 for (const slug of SLUGS) {
-  for (let p = 1; p <= 6; p++) {
+  for (let p = 1; p <= 12; p++) {
     await page.goto(`https://guide.michelin.com/de/de/${slug}/restaurants${p > 1 ? "/page/" + p : ""}`, { timeout: 30000 }).catch(() => {});
     await page.waitForFunction(() => document.querySelector(".js-restaurant__list_item, .search-results__count"), undefined, { timeout: 15000 }).catch(() => {});
     const r = await page.evaluate(() => {

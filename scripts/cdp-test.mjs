@@ -18,7 +18,7 @@ for (const [name,w,h,mobile] of [['desk',1440,900,false],['mob',390,844,true]]) 
   await cmd('Emulation.setDeviceMetricsOverride',{width:w,height:h,deviceScaleFactor:1,mobile});
   await cmd('Emulation.setTouchEmulationEnabled',{enabled:mobile});
   await cmd('Page.navigate',{url:'http://localhost:4719/?m='+name}); await sleep(1500);
-  await ev(`localStorage.setItem('lang','zh')`);
+  await ev(`localStorage.setItem('lang','zh'); localStorage.setItem('country','DE')`);
   await cmd('Page.navigate',{url:'http://localhost:4719/?m='+name+'x'}); await sleep(3000);
   console.log(name,'NRW:',JSON.stringify(await ev(counts)));
   await shot(`${name}-nrw.png`);
@@ -44,6 +44,22 @@ for (const [name,w,h,mobile] of [['desk',1440,900,false],['mob',390,844,true]]) 
   // chip filter
   await ev(`document.querySelector('[data-cat=bar]').click()`); await sleep(400);
   console.log(name,'bar only:',JSON.stringify(await ev(counts)));
+  // France: #paris switches the country, search croissant, open a card, EN, then back to Germany
+  await cmd('Page.navigate',{url:'http://localhost:4719/?m='+name+'fr#paris'}); await sleep(3000);
+  const fr=`({title:document.getElementById('brandTitle').textContent,doc:document.title,on:document.querySelector('#ctry .on')?.textContent,city:document.getElementById('city').value,opts:document.getElementById('city').options.length,chips:[...document.querySelectorAll('.chip')].map(c=>c.dataset.cat).join(','),credits:document.getElementById('credits').textContent.slice(0,40),...${counts}})`;
+  console.log(name,'FR #paris:',JSON.stringify(await ev(fr)));
+  await shot(`${name}-paris.png`);
+  if (mobile) await ev(`document.getElementById('listToggle').click()`);
+  await ev(`{const q=document.getElementById('q'); q.value='croissant'; q.dispatchEvent(new Event('input'))}`); await sleep(400);
+  console.log(name,'search croissant:',await ev(`document.getElementById('scope').textContent+' :: '+[...document.querySelectorAll('#list .item-meta')].slice(0,5).map(b=>b.textContent).join(' | ')`));
+  await ev(`document.querySelector('#list .item').click()`); await sleep(1500);
+  console.log(name,'FR card:',await ev(`!document.getElementById('card').hidden && document.querySelector('#card h2').textContent+' | '+document.querySelector('#card .card-cat').textContent`));
+  await ev(`{const q=document.getElementById('q'); q.value=''; q.dispatchEvent(new Event('input'))}`);
+  await ev(`document.getElementById('lang').click()`); await sleep(500);
+  console.log(name,'FR EN:',JSON.stringify(await ev(fr)));
+  await ev(`document.getElementById('lang').click()`); await sleep(300);
+  await ev(`document.querySelector('#ctry [data-c=DE]').click()`); await sleep(1500);
+  console.log(name,'back to DE:',JSON.stringify(await ev(fr)), await ev('location.hash'));
 }
 console.log('errors:',errors);
 ws.close(); chrome.kill();

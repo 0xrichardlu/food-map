@@ -8,6 +8,7 @@ import MARKERS from './data/markers.json'; // slim per-shop records (written by 
 const CATS = {
   japanese: { zh: '日韩 · 亚洲', en: 'Japanese · Asian', color: '#c8553d', icon: '🍜' },
   chinese: { zh: '中餐', en: 'Chinese', color: '#a4243b', icon: '🥟' },
+  french: { zh: '法餐 · 小酒馆', en: 'French · Bistro', color: '#1f4e9a', icon: '🥖' },
   german: { zh: '德国菜 · 啤酒屋', en: 'German · Brewhouse', color: '#9a6a1f', icon: '🍺' },
   world: { zh: '西餐 · 各国', en: 'Western · World', color: '#2f6690', icon: '🍝' },
   fine: { zh: '米其林星级', en: 'Michelin-starred', color: '#7a5c1e', icon: '🍽️' },
@@ -16,20 +17,26 @@ const CATS = {
 };
 const UI = {
   zh: {
-    title: '德国美食地图', list: '列表', search: '搜店名、菜名、城市…', high: '评分 4.6+', all: '德国全部', mustTitle: '招牌菜 · 必点', quotesTitle: '食客怎么说', rec: '推荐：',
-    inView: (n, m) => `视野内 ${n} 家 · 全德 ${m} 家`, results: (n) => `全德搜索结果 ${n} 家`, none: '没有符合条件的店', noneHere: '这片区域还没有收录，缩小地图看看',
+    title: () => `${C().zh}美食地图`, list: '列表', search: '搜店名、菜名、城市…', high: '评分 4.6+', all: () => `${C().zh}全部`, mustTitle: '招牌菜 · 必点', quotesTitle: '食客怎么说', rec: '推荐：',
+    inView: (n, m) => `视野内 ${n} 家 · 全${C().abbr} ${m} 家`, results: (n) => `全${C().abbr}搜索结果 ${n} 家`, none: '没有符合条件的店', noneHere: '这片区域还没有收录，缩小地图看看',
     reviews: (n) => `${n} 条评价`, checked: (d) => `${d} 查询`, xhsEmpty: '点下方按钮看最新笔记', gmaps: '谷歌地图', xhs: '小红书', nav: '导航', close: '关闭',
-    credits: (c, n, min, st) => `德国 ${st} 个州 ${c} 座城市 · 共 ${n} 家（只收谷歌评分高于 ${min} 的店）<br>评分为查询时快照，菜品来自谷歌评论高频词、米其林指南与网络口碑，出发前请在地图上确认营业时间。`,
+    credits: (c, n, min, st) => `${C().zh} ${st} 个${C().unitZh} ${c} 座城市 · 共 ${n} 家（只收谷歌评分高于 ${min} 的店）<br>评分为查询时快照，菜品来自谷歌评论高频词、米其林指南与网络口碑，出发前请在地图上确认营业时间。`,
     lang: 'EN', htmlLang: 'zh',
   },
   en: {
-    title: 'Germany Food Map', list: 'List', search: 'Search shop, dish, city…', high: 'Rated 4.6+', all: 'All of Germany', mustTitle: 'Signature dishes', quotesTitle: 'What diners say', rec: 'Try: ',
-    inView: (n, m) => `${n} in view · ${m} in Germany`, results: (n) => `${n} results across Germany`, none: 'No matching places', noneHere: 'Nothing listed here yet — zoom out',
+    title: () => `${C().en} Food Map`, list: 'List', search: 'Search shop, dish, city…', high: 'Rated 4.6+', all: () => `All of ${C().en}`, mustTitle: 'Signature dishes', quotesTitle: 'What diners say', rec: 'Try: ',
+    inView: (n, m) => `${n} in view · ${m} in ${C().en}`, results: (n) => `${n} results across ${C().en}`, none: 'No matching places', noneHere: 'Nothing listed here yet — zoom out',
     reviews: (n) => `${n} reviews`, checked: (d) => `checked ${d}`, xhsEmpty: 'Tap below for the latest notes', gmaps: 'Google Maps', xhs: 'Xiaohongshu', nav: 'Directions', close: 'Close',
-    credits: (c, n, min, st) => `${c} ${c === 1 ? "city" : "cities"} in ${st} German states · ${n} places (only Google rating above ${min})<br>Ratings are snapshots; dishes come from Google review topics, the MICHELIN Guide and online reviews. Check opening hours before you go.`,
+    credits: (c, n, min, st) => `${c} ${c === 1 ? "city" : "cities"} in ${st} ${C().unitEn} · ${n} places (only Google rating above ${min})<br>Ratings are snapshots; dishes come from Google review topics, the MICHELIN Guide and online reviews. Check opening hours before you go.`,
     lang: '中文', htmlLang: 'en',
   },
 };
+const COUNTRIES = {
+  DE: { zh: '德国', en: 'Germany', abbr: '德', unitZh: '州', unitEn: 'German states', short: 'DE' },
+  FR: { zh: '法国', en: 'France', abbr: '法', unitZh: '地区', unitEn: 'regions', short: 'FR' },
+};
+let country = 'DE';
+const C = () => COUNTRIES[country];
 let lang = localStorage.getItem('lang') || (new URLSearchParams(location.search).get('lang')) || (navigator.language?.startsWith('zh') ? 'zh' : 'en');
 if (!UI[lang]) lang = 'zh';
 const T = () => UI[lang];
@@ -57,8 +64,12 @@ const cities = cityIndex.map((c) => {
   const shops = (MARKERS[c.id] || []).filter((s) => (s.google?.rating ?? 0) > DEFAULT_MIN_RATING).map((s) => ({ ...s, cityId: c.id, cityName: c.name, cityNameEn: c.nameEn, uid: `${c.id}:${s.id}` }));
   return { ...c, shops };
 });
-const STATE_COUNT = new Set(cityIndex.map((c) => c.state)).size;
 const ALL = cities.flatMap((c) => c.shops);
+// everything below works on the current country only
+const cityCountry = (c) => c.country || 'DE';
+const CC = () => cities.filter((c) => cityCountry(c) === country);
+let SHOPS = [];
+const catsHere = () => new Set(SHOPS.map((s) => s.category));
 const byUid = new Map(ALL.map((s) => [s.uid, s]));
 
 const state = { cats: new Set(Object.keys(CATS)), q: '', high: false, active: null };
@@ -114,18 +125,19 @@ function matches(s) {
 }
 
 function renderChips() {
-  $('#chips').innerHTML = Object.entries(CATS)
+  const here = catsHere();
+  $('#chips').innerHTML = Object.entries(CATS).filter(([k]) => here.has(k))
     .map(([k, c]) => `<button class="chip${state.cats.has(k) ? ' on' : ''}" data-cat="${k}" style="--c:${c.color}">${c.icon} ${catLabel(k)}</button>`)
     .join('');
 }
 
 function renderMarkers() {
   cluster.clearLayers();
-  cluster.addLayers(ALL.filter(matches).map((s) => markers.get(s.uid)));
+  cluster.addLayers(SHOPS.filter(matches).map((s) => markers.get(s.uid)));
 }
 
 function renderList() {
-  const hit = ALL.filter(matches);
+  const hit = SHOPS.filter(matches);
   const bounds = map.getBounds();
   const searching = !!state.q;
   const shown = (searching ? hit : hit.filter((s) => bounds.contains([s.lat, s.lng]))).sort((a, b) => (b.google?.rating ?? 0) - (a.google?.rating ?? 0));
@@ -224,11 +236,11 @@ function setPanel(open) {
 
 const fitPad = () => (isMobile() ? { padding: [30, 30], paddingTopLeft: [20, 110] } : { paddingTopLeft: [400, 100], paddingBottomRight: [40, 40] });
 function showCity(id, { animate = true } = {}) {
-  const shops = id === 'all' ? ALL : cities.find((c) => c.id === id)?.shops || ALL;
+  const shops = id === 'all' ? SHOPS : cities.find((c) => c.id === id)?.shops || SHOPS;
   const b = L.latLngBounds(shops.map((s) => [s.lat, s.lng]));
   if (animate) map.flyToBounds(b, { ...fitPad(), duration: 0.8 });
   else map.fitBounds(b, fitPad());
-  history.replaceState(null, '', id === 'all' ? location.pathname : `#${id}`);
+  history.replaceState(null, '', id === 'all' ? (country === 'DE' ? location.pathname : `#${country.toLowerCase()}`) : `#${id}`);
   $('#card').hidden = true;
 }
 
@@ -237,8 +249,9 @@ $('#chips').addEventListener('click', (e) => {
   const b = e.target.closest('[data-cat]');
   if (!b) return;
   const k = b.dataset.cat;
-  if (state.cats.size === Object.keys(CATS).length) state.cats = new Set([k]);
-  else if (state.cats.has(k)) { state.cats.delete(k); if (!state.cats.size) state.cats = new Set(Object.keys(CATS)); }
+  const here = catsHere();
+  if ([...here].every((c) => state.cats.has(c))) state.cats = new Set([k]);
+  else if (state.cats.has(k)) { state.cats.delete(k); if (![...here].some((c) => state.cats.has(c))) state.cats = new Set(Object.keys(CATS)); }
   else state.cats.add(k);
   render();
 });
@@ -258,21 +271,22 @@ $('#city').addEventListener('change', (e) => showCity(e.target.value));
 function applyLang() {
   const t = T();
   document.documentElement.lang = t.htmlLang;
-  document.title = lang === 'en' ? 'Germany Food Map' : '德国美食地图 · Germany Food Map';
-  $('#brandTitle').textContent = t.title;
+  document.title = lang === 'en' ? `${C().en} Food Map` : `${C().zh}美食地图 · ${C().en} Food Map`;
+  $('#brandTitle').textContent = t.title();
+  $('#ctry').innerHTML = Object.entries(COUNTRIES).map(([k, v]) => `<button data-c="${k}" class="${k === country ? 'on' : ''}" aria-pressed="${k === country}">${EN() ? v.short : v.zh}</button>`).join('');
   $('#listLabel').textContent = t.list;
   $('#q').placeholder = t.search;
   $('#highLabel').textContent = t.high;
   $('#lang').textContent = t.lang;
   const cur = $('#city').value || startId;
   $('#city').innerHTML =
-    `<option value="all">${t.all}（${ALL.length}）</option>` +
-    [...new Set(cities.map((c) => c.state))].map((st) => {
-      const cs = cities.filter((c) => c.state === st);
+    `<option value="all">${t.all()}（${SHOPS.length}）</option>` +
+    [...new Set(CC().map((c) => c.state))].map((st) => {
+      const cs = CC().filter((c) => c.state === st);
       return `<optgroup label="${esc(EN() ? cs[0].stateEn : cs[0].stateZh)}">${cs.map((c) => `<option value="${c.id}">${esc(cityLabel(c))}（${c.shops.length}）</option>`).join('')}</optgroup>`;
     }).join('');
-  $('#city').value = cur;
-  $('#credits').innerHTML = t.credits(cities.length, ALL.length, DEFAULT_MIN_RATING.toFixed(1), STATE_COUNT);
+  $('#city').value = CC().some((c) => c.id === cur) ? cur : 'all';
+  $('#credits').innerHTML = t.credits(CC().length, SHOPS.length, DEFAULT_MIN_RATING.toFixed(1), new Set(CC().map((c) => c.state)).size);
   for (const s of ALL) markers.get(s.uid).setIcon(pinIcon(s, s.uid === state.active));
 }
 $('#lang').addEventListener('click', () => {
@@ -283,7 +297,28 @@ $('#lang').addEventListener('click', () => {
   if (state.active && !$('#card').hidden) openCard(state.active, { fly: false });
 });
 
-const startId = cities.find((c) => c.id === location.hash.slice(1))?.id || 'all';
+function setCountry(k) {
+  country = COUNTRIES[k] ? k : 'DE';
+  SHOPS = CC().flatMap((c) => c.shops);
+  state.cats = new Set(Object.keys(CATS));
+  localStorage.setItem('country', country);
+}
+$('#ctry').addEventListener('click', (e) => {
+  const b = e.target.closest('[data-c]');
+  if (!b || b.dataset.c === country) return;
+  setCountry(b.dataset.c);
+  closeCard();
+  $('#city').value = 'all';
+  applyLang();
+  showCity('all');
+  render();
+});
+
+// #paris → that city's country; #fr / #de → whole country; otherwise the last country used
+const hash = location.hash.slice(1).toLowerCase();
+const startCity = cities.find((c) => c.id === hash);
+setCountry(startCity ? cityCountry(startCity) : hash.toUpperCase() in COUNTRIES ? hash.toUpperCase() : localStorage.getItem('country') || 'DE');
+const startId = startCity?.id || 'all';
 applyLang();
 if (!isMobile()) setPanel(true);
 showCity(startId, { animate: false });
