@@ -9,5 +9,6190 @@
   "Google Maps",
   "MICHELIN Guide 2026"
  ],
- "shops": []
+ "shops": [
+  {
+   "id": "m-ente",
+   "name": "ENTE",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "创意料理",
+   "address": "Webergasse 8, 65183 Wiesbaden",
+   "lat": 50.0843647,
+   "lng": 8.2422645,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "note": "米其林一星，谷歌 5 分（3 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Creative",
+    "note": "MICHELIN 1 Star 2026. Google 5 (3 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 5,
+    "count": 3,
+    "checked": "2026-12",
+    "topics": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=ENTE%20Webergasse%208%2C%2065183%20Wiesbaden"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20ENTE"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌 5 分（3 条评价）",
+    "MICHELIN 1 Star 2026. Google 5 (3 reviews)"
+   ]
+  },
+  {
+   "id": "m-zur-schlupp",
+   "name": "Gasthaus Zur Schlupp",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "时令料理",
+   "address": "Hauptstraße 25, 65396 Walluf",
+   "lat": 50.0340029,
+   "lng": 8.1592148,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": false
+    },
+    {
+     "name": "素食套餐",
+     "nameEn": "Vegetarian menu",
+     "must": false
+    },
+    {
+     "name": "醋焖牛肉 Sauerbraten",
+     "nameEn": "Sauerbraten",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "熊葱油芦笋汤",
+     "nameEn": "Asparagus soup with wild garlic oil",
+     "orig": "Spargelsuppe Mit Bärlauchöl",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Seasonal",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 171,
+    "checked": "2026-12",
+    "topics": [
+     "wine pairing (16)",
+     "Amuse-bouche (2)",
+     "wine selection (12)",
+     "tasting menu (6)",
+     "location on the Rhine (2)",
+     "attentive hosts (3)",
+     "Wine list (7)",
+     "wine advice (3)",
+     "warm hosts (5)",
+     "vegetarian menu (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gasthaus%20Zur%20Schlupp%20Hauptstra%C3%9Fe%2025%2C%2065396%20Walluf",
+    "quotes": [
+     "The owner was available throughout the dinner with serving wine and food.",
+     "Wonderful five main course, nice resiling wind (including one red wine)."
+    ],
+    "quotesZh": [
+     "晚餐全程老板都在，亲自上酒上菜。",
+     "五道主菜很棒，雷司令很好（还有一款红酒）。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Gasthaus%20Zur%20Schlupp"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": false
+    },
+    {
+     "name": "素食套餐",
+     "nameEn": "Vegetarian menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：品鉴套餐、素食套餐",
+    "MICHELIN Selected 2026. Google reviewers often mention: Tasting menu, Vegetarian menu"
+   ]
+  },
+  {
+   "id": "dein-imbiss",
+   "name": "Dein Imbiss",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "小吃",
+   "address": "Friedrich-Bergius-Straße 21, 65203 Biebrich",
+   "lat": 50.0507033,
+   "lng": 8.220859,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "咖喱香肠",
+     "nameEn": "Currywurst",
+     "must": true
+    },
+    {
+     "name": "咖喱香肠配薯条",
+     "nameEn": "Currywurst with fries",
+     "orig": "Currywurst Mit Pommes Frites",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤香肠",
+     "nameEn": "Bratwurst",
+     "must": false
+    },
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "must": false
+    },
+    {
+     "name": "小面包",
+     "nameEn": "Bread rolls",
+     "must": false
+    },
+    {
+     "name": "咖喱香肠薯条",
+     "nameEn": "Currywurst & fries",
+     "orig": "Pommes Currywurst",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Snack bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 536,
+    "checked": "2026-12",
+    "topics": [
+     "currywurst (97)",
+     "bratwurst (7)",
+     "friendly staff (178)",
+     "fries (54)",
+     "beef sausage (8)",
+     "bread rolls (10)",
+     "family business (16)",
+     "fresh ingredients (22)",
+     "Italian currywurst (2)",
+     "schnitzel roll (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Dein%20Imbiss%20Friedrich-Bergius-Stra%C3%9Fe%2021%2C%2065203%20Biebrich",
+    "quotes": [
+     "Good Vibes, good people, good food"
+    ],
+    "quotesZh": [
+     "氛围好，人好，菜好"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Dein%20Imbiss"
+   },
+   "dishesTopic": [
+    {
+     "name": "咖喱香肠",
+     "nameEn": "Currywurst",
+     "must": true
+    },
+    {
+     "name": "烤香肠",
+     "nameEn": "Bratwurst",
+     "must": false
+    },
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "must": false
+    },
+    {
+     "name": "小面包",
+     "nameEn": "Bread rolls",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：咖喱香肠、烤香肠、薯条",
+    "Google reviewers often mention: Currywurst, Bratwurst, Fries"
+   ]
+  },
+  {
+   "id": "restaurant-uhrturm-wiesbaden",
+   "name": "Restaurant Uhrturm - Wiesbaden",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Marktstraße 15, 65183 Wiesbaden",
+   "lat": 50.0824693,
+   "lng": 8.2402954,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "法兰克福青酱炸肉排",
+     "nameEn": "Frankfurt schnitzel",
+     "orig": "Frankfurter Schnitzel",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "熔岩巧克力蛋糕",
+     "nameEn": "Molten chocolate cake",
+     "orig": "Schokokuchen Mit Flüssigem Kern",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸小牛排",
+     "nameEn": "Veal schnitzel",
+     "must": false
+    },
+    {
+     "name": "芝士火腿肉排",
+     "nameEn": "Cordon bleu",
+     "must": false
+    },
+    {
+     "name": "芦笋汤",
+     "nameEn": "Asparagus Soup",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 743,
+    "checked": "2026-12",
+    "topics": [
+     "Frankfurter Schnitzel (10)",
+     "liver (11)",
+     "outdoor area (7)",
+     "green sauce (25)",
+     "veal schnitzel (5)",
+     "schnitzel with green sauce (2)",
+     "beef liver (2)",
+     "clock tower (2)",
+     "cordon bleu (7)",
+     "downtown location (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Uhrturm%20-%20Wiesbaden%20Marktstra%C3%9Fe%2015%2C%2065183%20Wiesbaden",
+    "quotes": [
+     "Service, food, and atmosphere is fabulous 👌 love this place.",
+     "Very high quality home cooked fresh food with amazing flavour!"
+    ],
+    "quotesZh": [
+     "服务、菜和氛围都超棒 👌 爱这个地方。",
+     "非常高品质的新鲜家常菜，味道惊艳！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Restaurant%20Uhrturm%20-%20Wiesbaden"
+   },
+   "dishesTopic": [
+    {
+     "name": "炸小牛排",
+     "nameEn": "Veal schnitzel",
+     "must": false
+    },
+    {
+     "name": "芝士火腿肉排",
+     "nameEn": "Cordon bleu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸小牛排、芝士火腿肉排",
+    "Google reviewers often mention: Veal schnitzel, Cordon bleu"
+   ]
+  },
+  {
+   "id": "die-htte",
+   "name": "Die Hütte",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "巴伐利亚菜",
+   "address": "Frankfurter Str. 23, 65189 Wiesbaden",
+   "lat": 50.0749795,
+   "lng": 8.2529284,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "蔬菜披萨",
+     "nameEn": "Vegetarian pizza",
+     "orig": "Pizza Vegetaria",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "意式奶冻",
+     "nameEn": "Panna Cotta",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜披萨",
+     "nameEn": "Pizza Frutti Di Mare",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌披萨",
+     "nameEn": "House pizza",
+     "orig": "Pizza Spezial",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸小牛排",
+     "nameEn": "Veal schnitzel",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bavarian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 712,
+    "checked": "2026-12",
+    "topics": [
+     "roller blinds (10)",
+     "tiramisu (8)",
+     "outdoor seating (5)",
+     "bacon-wrapped dates (3)",
+     "veal schnitzel (4)",
+     "Argentine steak (2)",
+     "house-style penne (2)",
+     "rosemary potatoes (2)",
+     "shrimp salad (2)",
+     "tzatziki (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Die%20H%C3%BCtte%20Frankfurter%20Str.%2023%2C%2065189%20Wiesbaden",
+    "quotes": [
+     "Very good, nice wine and beer, good food and cosy atmosphere",
+     "Fast, friendly service, fresh, tasty pastry and good coffee."
+    ],
+    "quotesZh": [
+     "非常好，葡萄酒和啤酒好，菜好，氛围温馨",
+     "上菜快服务友好，糕点新鲜好吃，咖啡好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Die%20H%C3%BCtte"
+   },
+   "dishesTopic": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "炸小牛排",
+     "nameEn": "Veal schnitzel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：提拉米苏、炸小牛排",
+    "Google reviewers often mention: Tiramisu, Veal schnitzel"
+   ]
+  },
+  {
+   "id": "ratskeller-biebrich",
+   "name": "Ratskeller Biebrich",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "餐厅",
+   "address": "Rathausstraße 61, 65203 Biebrich",
+   "lat": 50.0414001,
+   "lng": 8.2397833,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": true
+    },
+    {
+     "name": "蓝带肉排",
+     "nameEn": "Cordon Bleu",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "维也纳式炸肉排套餐",
+     "nameEn": "Schnitzel Viennese style",
+     "orig": "Schnitzel Wiener Art Menü",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌沙拉拼盘",
+     "nameEn": "House salad plate",
+     "orig": "Andechser Salatteller",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝士火腿肉排",
+     "nameEn": "Cordon bleu",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 886,
+    "checked": "2026-12",
+    "topics": [
+     "schnitzel (50)",
+     "portions (36)",
+     "rump steak (16)",
+     "cordon bleu (18)",
+     "Schlemmerblock (19)",
+     "lasagna (13)",
+     "Hessian lasagna (6)",
+     "German cuisine (22)",
+     "beer garden (8)",
+     "pork cheeks (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ratskeller%20Biebrich%20Rathausstra%C3%9Fe%2061%2C%2065203%20Biebrich",
+    "quotes": [
+     "Large quantity, excellent service and great food!",
+     "Awsome experience.nice staff and delicious food"
+    ],
+    "quotesZh": [
+     "分量大，服务出色，菜很棒！",
+     "超棒的体验，店员好，菜好吃"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Ratskeller%20Biebrich"
+   },
+   "dishesTopic": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": true
+    },
+    {
+     "name": "芝士火腿肉排",
+     "nameEn": "Cordon bleu",
+     "must": false
+    },
+    {
+     "name": "千层面",
+     "nameEn": "Lasagna",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸肉排、西冷牛排、芝士火腿肉排",
+    "Google reviewers often mention: Schnitzel, Rump steak, Cordon bleu"
+   ]
+  },
+  {
+   "id": "hubertushtte-bert-ruppert",
+   "name": "Hubertushütte - Bert Ruppert",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Goldsteintal 60, 65207 Wiesbaden",
+   "lat": 50.1215137,
+   "lng": 8.2537498,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wines",
+     "must": true
+    },
+    {
+     "name": "猎人炸肉排配鸡蛋面疙瘩",
+     "nameEn": "Hubertus schnitzel with spätzle",
+     "orig": "Hubertusschnitzel Mit Spätzle",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤鹅",
+     "nameEn": "Goose",
+     "must": false
+    },
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Creme Brulee",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "柯尼斯堡肉丸",
+     "nameEn": "Königsberger Klopse",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "西班牙肉丸配土豆",
+     "nameEn": "Albóndigas with potatoes",
+     "orig": "Albondigas de Carne Y Patatas Coci",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 653,
+    "checked": "2026-12",
+    "topics": [
+     "Hubertus Hut (2)",
+     "spinach dumplings (2)",
+     "secular wedding ceremony (2)",
+     "grill buffet (3)",
+     "idyllic location (8)",
+     "cozy premises (3)",
+     "goose (3)",
+     "wines (8)",
+     "cod (3)",
+     "private event (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Hubertush%C3%BCtte%20-%20Bert%20Ruppert%20Goldsteintal%2060%2C%2065207%20Wiesbaden",
+    "quotes": [
+     "It's a cozy, casual place with great home-cooking style food.",
+     "Big portion, good food and friendly service."
+    ],
+    "quotesZh": [
+     "温馨随意的地方，家常风味的菜很棒。",
+     "分量大，菜好，服务友好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Hubertush%C3%BCtte%20-%20Bert%20Ruppert"
+   },
+   "dishesTopic": [
+    {
+     "name": "烤鹅",
+     "nameEn": "Goose",
+     "must": false
+    },
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wines",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤鹅、葡萄酒",
+    "Google reviewers often mention: Goose, Wines"
+   ]
+  },
+  {
+   "id": "hockenberger-mhle",
+   "name": "Hockenberger Mühle",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Hockenberger Höhe 4, 65207 Wiesbaden-Kloppenheim",
+   "lat": 50.1051365,
+   "lng": 8.3165416,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤鹅",
+     "nameEn": "Goose",
+     "must": true
+    },
+    {
+     "name": "烤猪肉配紫甘蓝",
+     "nameEn": "Roast pork with red cabbage",
+     "orig": "Schweinebraten Mit Rotkraut Und Se",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "苹果酒",
+     "nameEn": "Apple wine",
+     "orig": "Apfelwein",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "凯撒沙拉",
+     "nameEn": "Caesar salad",
+     "orig": "Caesars Salad",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1400,
+    "checked": "2026-12",
+    "topics": [
+     "rump steaks (12)",
+     "Handkäs (16)",
+     "outdoor area (20)",
+     "excursion restaurant (18)",
+     "goose (10)",
+     "Handkäse soup (3)",
+     "Mediterranean hand cheese (2)",
+     "onion schnitzel (2)",
+     "game goulash (2)",
+     "Hessian cuisine (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Hockenberger%20M%C3%BChle%20Hockenberger%20H%C3%B6he%204%2C%2065207%20Wiesbaden-Kloppenheim",
+    "quotes": [
+     "Amazing food, service, and location.",
+     "Great Food, great atmosphere, awesome ambiance."
+    ],
+    "quotesZh": [
+     "菜、服务和位置都超棒。",
+     "菜很棒，氛围很棒，环境超赞。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Hockenberger%20M%C3%BChle"
+   },
+   "dishesTopic": [
+    {
+     "name": "烤鹅",
+     "nameEn": "Goose",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤鹅",
+    "Google reviewers often mention: Goose"
+   ]
+  },
+  {
+   "id": "weihenstephaner-wiesbaden",
+   "name": "Weihenstephaner Wiesbaden",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "巴伐利亚菜",
+   "address": "Taunusstraße 46, 65183 Wiesbaden",
+   "lat": 50.0888345,
+   "lng": 8.2396364,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "脆皮烤猪肉",
+     "nameEn": "Crackling roast pork",
+     "orig": "Schweinekrustenbraten",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黑小麦啤酒",
+     "nameEn": "Dark wheat beer",
+     "orig": "Hefeweizen Dunkel",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "小牛里脊维也纳炸肉排",
+     "nameEn": "Veal Wiener schnitzel",
+     "orig": "Wiener Schnitzel Vom Kalbsrücken",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "扁豆汤",
+     "nameEn": "Lentil soup",
+     "must": false
+    },
+    {
+     "name": "匈牙利炖牛肉",
+     "nameEn": "Goulash",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bavarian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 508,
+    "checked": "2026-12",
+    "topics": [
+     "Wiener Schnitzel from Veal Loin (6)",
+     "pork knuckle (18)",
+     "outdoor seating (3)",
+     "lentil soup (3)",
+     "goulash (8)",
+     "outdoor seating (4)",
+     "cozy interior (5)",
+     "crispy pork roast (2)",
+     "battered fish (5)",
+     "carpaccio (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Weihenstephaner%20Wiesbaden%20Taunusstra%C3%9Fe%2046%2C%2065183%20Wiesbaden",
+    "quotes": [
+     "Excellent food, service, and atmosphere to experience German cuisine."
+    ],
+    "quotesZh": [
+     "体验德国菜的好地方，菜、服务和氛围都出色。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Weihenstephaner%20Wiesbaden"
+   },
+   "dishesTopic": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "扁豆汤",
+     "nameEn": "Lentil soup",
+     "must": false
+    },
+    {
+     "name": "匈牙利炖牛肉",
+     "nameEn": "Goulash",
+     "must": false
+    },
+    {
+     "name": "生牛肉片",
+     "nameEn": "Carpaccio",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤猪肘、扁豆汤、匈牙利炖牛肉",
+    "Google reviewers often mention: Pork knuckle, Lentil soup, Goulash"
+   ]
+  },
+  {
+   "id": "restaurant-kaiser-palast",
+   "name": "Restaurant Kaiser Palast",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "中餐",
+   "address": "Schiersteiner Str. 86, 65187 Biebrich",
+   "lat": 50.067387,
+   "lng": 8.2233946,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "北京烤鸭",
+     "nameEn": "Peking duck",
+     "must": true
+    },
+    {
+     "name": "自制春卷",
+     "nameEn": "Homemade spring roll",
+     "orig": "Hausgemachte Frühlingsrolle",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "整只北京烤鸭",
+     "nameEn": "Whole Peking duck",
+     "orig": "Ganze Ente Pekinger Art Mit Beilage",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤鸭腿",
+     "nameEn": "Duck leg",
+     "orig": "Entenkeule",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chinese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 418,
+    "checked": "2026-12",
+    "topics": [
+     "Peking duck (9)",
+     "no buffet (5)",
+     "portions (7)",
+     "punctual pickup (2)",
+     "fresh ingredients (5)",
+     "authentic food (4)",
+     "upscale Chinese restaurant (2)",
+     "peanut sauce (2)",
+     "polite staff (4)",
+     "atmosphere (37)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Kaiser%20Palast%20Schiersteiner%20Str.%2086%2C%2065187%20Biebrich",
+    "quotes": [
+     "Great food great prices and the best service"
+    ],
+    "quotesZh": [
+     "菜很棒，价格很好，服务最好"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Restaurant%20Kaiser%20Palast"
+   },
+   "dishesTopic": [
+    {
+     "name": "北京烤鸭",
+     "nameEn": "Peking duck",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：北京烤鸭",
+    "Google reviewers often mention: Peking duck"
+   ]
+  },
+  {
+   "id": "kylin-malatang-wiesbaden",
+   "name": "Kylin Malatang Wiesbaden",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "中餐",
+   "address": "Rheinstraße 27, 65185 Wiesbaden",
+   "lat": 50.0781589,
+   "lng": 8.2429939,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "麻辣烫",
+     "nameEn": "Malatang",
+     "must": true
+    },
+    {
+     "name": "麻辣烫汤面",
+     "nameEn": "Malatang noodle soup",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蔬菜麻辣烫",
+     "nameEn": "Malatang with vegetables",
+     "orig": "Malatang with Vegetables and Noodl",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冬阴功虾汤",
+     "nameEn": "Tom Yum Goong",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "珍珠奶茶",
+     "nameEn": "Bubble tea",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chinese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 149,
+    "checked": "2026-12",
+    "topics": [
+     "malatang (11)",
+     "bowl selection (9)",
+     "bubble tea (6)",
+     "Malaban (2)",
+     "vegetarian options (7)",
+     "broth (16)",
+     "fresh ingredients (5)",
+     "huge portion (2)",
+     "authentic food (2)",
+     "authenticity (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kylin%20Malatang%20Wiesbaden%20Rheinstra%C3%9Fe%2027%2C%2065185%20Wiesbaden",
+    "quotes": [
+     "Great service, tasty food, amazing price."
+    ],
+    "quotesZh": [
+     "服务很好，菜好吃，价格超值。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Kylin%20Malatang%20Wiesbaden"
+   },
+   "dishesTopic": [
+    {
+     "name": "麻辣烫",
+     "nameEn": "Malatang",
+     "must": true
+    },
+    {
+     "name": "珍珠奶茶",
+     "nameEn": "Bubble tea",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：麻辣烫、珍珠奶茶",
+    "Google reviewers often mention: Malatang, Bubble tea"
+   ]
+  },
+  {
+   "id": "yozora-17-fusion-sushi-wiesb",
+   "name": "Yozora-17 Fusion Sushi - Wiesbaden",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "Rheinstraße 17, 65185 Wiesbaden",
+   "lat": 50.0782219,
+   "lng": 8.2442796,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "忍者卷",
+     "nameEn": "Ninja Roll",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "纯素寿司",
+     "nameEn": "Vegan sushi",
+     "must": false
+    },
+    {
+     "name": "牛油果春卷",
+     "nameEn": "Avocado spring roll",
+     "orig": "Ibodai Avocado Spring Roll",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "天妇罗虾",
+     "nameEn": "Prawn tempura",
+     "orig": "Ebi Tempura",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 690,
+    "checked": "2026-12",
+    "topics": [
+     "homemade lemonades (5)",
+     "vegan options (19)",
+     "outdoor area (4)",
+     "vegan sushi (6)",
+     "creative sushi (6)",
+     "extravagant sushi (2)",
+     "attentive staff (13)",
+     "friendly reception (6)",
+     "dry ice (6)",
+     "fish-to-rice ratio (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Yozora-17%20Fusion%20Sushi%20-%20Wiesbaden%20Rheinstra%C3%9Fe%2017%2C%2065185%20Wiesbaden",
+    "quotes": [
+     "This place is a dream, delicious food, lovely staff and an awesome atmosphere 😀",
+     "Wonderful choice of dishes and tasty meals."
+    ],
+    "quotesZh": [
+     "这里简直是梦想，菜好吃，店员可爱，氛围超棒 😀",
+     "菜品选择很棒，餐点好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Yozora-17%20Fusion%20Sushi%20-%20Wiesbaden"
+   },
+   "dishesTopic": [
+    {
+     "name": "纯素寿司",
+     "nameEn": "Vegan sushi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：纯素寿司",
+    "Google reviewers often mention: Vegan sushi"
+   ]
+  },
+  {
+   "id": "viethouse",
+   "name": "Viethouse",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Kaiser-Friedrich-Ring 40, 65185 Wiesbaden",
+   "lat": 50.0739058,
+   "lng": 8.2327879,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "越南牛肉粉",
+     "nameEn": "Pho Bo",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤鸭",
+     "nameEn": "Duck",
+     "orig": "Ente",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "寿司套餐",
+     "nameEn": "Sushi set",
+     "orig": "Sushi Menü 2",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉越南春卷",
+     "nameEn": "Chicken summer rolls",
+     "orig": "Sommerrollen Mit Hühnerfleisch",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 842,
+    "checked": "2026-12",
+    "topics": [
+     "Vietnamese food (45)",
+     "udon noodles (11)",
+     "entrecôte variation (5)",
+     "sushi (56)",
+     "summer rolls (5)",
+     "Vietnamese soups (2)",
+     "fresh ingredients (24)",
+     "crispy duck (2)",
+     "vegan options (6)",
+     "appetizer platter (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Viethouse%20Kaiser-Friedrich-Ring%2040%2C%2065185%20Wiesbaden",
+    "quotes": [
+     "We had chicken pho and the Japanese crispy chicken peanut curry.",
+     "Great food, great service, great price and we continue to eat here!!!!!"
+    ],
+    "quotesZh": [
+     "我们点了鸡肉河粉和日式香脆鸡花生咖喱。",
+     "菜好，服务好，价格好，我们会一直来吃！！！！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Viethouse"
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    },
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：寿司、越南春卷、香酥鸭",
+    "Google reviewers often mention: Sushi, Summer rolls, Crispy duck"
+   ]
+  },
+  {
+   "id": "sajo-restaurant-asian-cuisin",
+   "name": "Sajo Restaurant - Asian Cuisine & Finest Sushi",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Bahnhofstraße 50, 65185 Wiesbaden",
+   "lat": 50.0748977,
+   "lng": 8.2431312,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": true
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "特辣跳舞牛肉",
+     "nameEn": "Extra-spicy dancing beef",
+     "orig": "Dancing Beef Sehr Scharf",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌素卷",
+     "nameEn": "House veggie roll",
+     "orig": "Buddha Nioi Roll",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜鞑靼",
+     "nameEn": "Seafood tartare",
+     "orig": "Umi Tatar",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 670,
+    "checked": "2026-12",
+    "topics": [
+     "homemade lemonade (6)",
+     "summer rolls (10)",
+     "outdoor area (7)",
+     "sushi (69)",
+     "Dancing Beef Very Spicy (3)",
+     "fresh ingredients (29)",
+     "sashimi (6)",
+     "cocktails (19)",
+     "Wiesbaden (2)",
+     "attentive staff (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sajo%20Restaurant%20-%20Asian%20Cuisine%20%26%20Finest%20Sushi%20Bahnhofstra%C3%9Fe%2050%2C%2065185%20Wiesbaden",
+    "quotes": [
+     "Nice atmosphere, tasty dishes, was with a group of 16 people.",
+     "The meal portions are a good size and the food and drinks taste great."
+    ],
+    "quotesZh": [
+     "氛围好，菜好吃，我们一行 16 人。",
+     "餐点分量合适，吃的喝的都很好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Sajo%20Restaurant%20-%20Asian%20Cuisine%20%26%20Finest%20Sushi"
+   },
+   "dishesTopic": [
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": true
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": false
+    },
+    {
+     "name": "刺身",
+     "nameEn": "Sashimi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：自制柠檬水、越南春卷、寿司",
+    "Google reviewers often mention: Homemade lemonade, Summer rolls, Sushi"
+   ]
+  },
+  {
+   "id": "kazoku-food-and-more",
+   "name": "Kazoku - Food and More",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Dotzheimer Str. 30, 65185 Wiesbaden",
+   "lat": 50.0783278,
+   "lng": 8.2326827,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad Thai",
+     "must": true
+    },
+    {
+     "name": "寿司拼盘",
+     "nameEn": "Sushi platter",
+     "must": false
+    },
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": false
+    },
+    {
+     "name": "波奇饭",
+     "nameEn": "Poke",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 289,
+    "checked": "2026-12",
+    "topics": [
+     "sushi (89)",
+     "Pad Thai (8)",
+     "outdoor area (3)",
+     "sushi platter (3)",
+     "salmon (8)",
+     "homemade lemonade (2)",
+     "surprise platter (2)",
+     "vegetarian sushi (2)",
+     "fresh ingredients (19)",
+     "sushi quality (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kazoku%20-%20Food%20and%20More%20Dotzheimer%20Str.%2030%2C%2065185%20Wiesbaden",
+    "quotes": [
+     "The sushi is high quality and very tasty.",
+     "Decent selection which allowed the restaurant to offer good food with variety."
+    ],
+    "quotesZh": [
+     "寿司品质高，非常好吃。",
+     "选择不错，餐厅能提供多样的好菜。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Kazoku%20-%20Food%20and%20More"
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad Thai",
+     "must": true
+    },
+    {
+     "name": "寿司拼盘",
+     "nameEn": "Sushi platter",
+     "must": false
+    },
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": false
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：寿司、泰式炒河粉、寿司拼盘",
+    "Google reviewers often mention: Sushi, Pad Thai, Sushi platter"
+   ]
+  },
+  {
+   "id": "take-sushi",
+   "name": "TAKE SUSHI",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Grabenstraße 9, 65183 Wiesbaden",
+   "lat": 50.0835257,
+   "lng": 8.2409303,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "豚骨拉面",
+     "nameEn": "Tonkotsu Ramen",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "辣金枪鱼卷",
+     "nameEn": "Spicy Tuna Roll",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 275,
+    "checked": "2026-12",
+    "topics": [
+     "friendly owner (23)",
+     "ramen (38)",
+     "fresh sushi (4)",
+     "authentic food (6)",
+     "attentive staff (5)",
+     "dog-friendly (2)",
+     "lovingly prepared food (2)",
+     "friendly boss (2)",
+     "fish quality (2)",
+     "fresh ingredients (15)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=TAKE%20SUSHI%20Grabenstra%C3%9Fe%209%2C%2065183%20Wiesbaden"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20TAKE%20SUSHI"
+   },
+   "dishesTopic": [
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：拉面",
+    "Google reviewers often mention: Ramen"
+   ]
+  },
+  {
+   "id": "tokygon",
+   "name": "Tokygon",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Dotzheimer Str. 98, 65197 Wiesbaden",
+   "lat": 50.0774945,
+   "lng": 8.2232736,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "三文鱼金枪鱼卷",
+     "nameEn": "Salmon & tuna roll",
+     "orig": "Sake & Tuna Me On",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌河粉",
+     "nameEn": "House pho",
+     "orig": "Pho Love",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "秋卷",
+     "nameEn": "Autumn Rolls",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Lemonades",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1243,
+    "checked": "2026-12",
+    "topics": [
+     "vegan dishes (62)",
+     "sushi (103)",
+     "outdoor area (6)",
+     "lemonades (12)",
+     "Shaolin bowl (7)",
+     "Vietnamese dishes (12)",
+     "summer rolls (9)",
+     "authentic food (35)",
+     "fresh ingredients (38)",
+     "red bird (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Tokygon%20Dotzheimer%20Str.%2098%2C%2065197%20Wiesbaden",
+    "quotes": [
+     "Good service, very good sushi & burger, very well designed interior area.",
+     "The food was absolutely delicious, great drinks and cocktails too."
+    ],
+    "quotesZh": [
+     "服务好，寿司和汉堡都很好，内饰设计得很好。",
+     "菜绝对好吃，饮品和鸡尾酒也很棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Tokygon"
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Lemonades",
+     "must": true
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：寿司、自制柠檬水、越南春卷",
+    "Google reviewers often mention: Sushi, Lemonades, Summer rolls"
+   ]
+  },
+  {
+   "id": "bun-cha-vietnamese-street-fo",
+   "name": "Bun Cha Vietnamese Street Food",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Taunusstraße 41, 65183 Wiesbaden",
+   "lat": 50.0884938,
+   "lng": 8.240637,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": true
+    },
+    {
+     "name": "烤肉米线拼盘",
+     "nameEn": "Bún chả platter",
+     "orig": "Bún Chả Platte",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炒牛肉饭",
+     "nameEn": "Stir Fried Beef with Rice",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "辣芒果咖喱",
+     "nameEn": "Spicy mango curry",
+     "orig": "42- Sot Xoai - Spicy Mango Curry",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "越南牛肉粉",
+     "nameEn": "Beef pho",
+     "orig": "Vietnamese Beef Noodle Soup Bowl",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 390,
+    "checked": "2026-12",
+    "topics": [
+     "bun cha (8)",
+     "summer rolls (8)",
+     "outdoor area (8)",
+     "vegan dishes (6)",
+     "pho bo (4)",
+     "attentive staff (5)",
+     "dog-friendly (2)",
+     "loving preparation (2)",
+     "food quality (4)",
+     "cozy restaurant (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bun%20Cha%20Vietnamese%20Street%20Food%20Taunusstra%C3%9Fe%2041%2C%2065183%20Wiesbaden",
+    "quotes": [
+     "The food was amazing, the ambience excellent, service very kind and hospitable.",
+     "Very tasty food, friendly staff and nice atmosphere."
+    ],
+    "quotesZh": [
+     "菜超棒，环境出色，服务非常亲切好客。",
+     "菜非常好吃，店员友好，氛围好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Bun%20Cha%20Vietnamese%20Street%20Food"
+   },
+   "dishesTopic": [
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：越南春卷",
+    "Google reviewers often mention: Summer rolls"
+   ]
+  },
+  {
+   "id": "restaurant-cuu-long",
+   "name": "Restaurant Cuu Long",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Karl-Lehr-Straße 8, 65201 Schierstein",
+   "lat": 50.0457093,
+   "lng": 8.1959198,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    },
+    {
+     "name": "泰式咖喱虾",
+     "nameEn": "Prawn Thai curry",
+     "orig": "Garnelen Thai Curry",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "香酥鸭配时蔬",
+     "nameEn": "Crispy duck with fresh vegetables",
+     "orig": "Knusprige Ente Mit Frischem Gemüse",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "香酥鸭配炒时蔬",
+     "nameEn": "Crispy duck with stir-fried vegetables",
+     "orig": "Knusprige Ente Mit Gebratenem Gemü",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "铁板鸭饭",
+     "nameEn": "Sizzling duck with rice",
+     "orig": "Hit Pan Ente Und Reis",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "越南咖啡",
+     "nameEn": "Vietnamese Coffee",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 287,
+    "checked": "2026-12",
+    "topics": [
+     "appetizer platter (6)",
+     "attentive staff (11)",
+     "authentic cuisine (2)",
+     "fresh cuisine (2)",
+     "insider tip (2)",
+     "quality of the dishes (4)",
+     "english-speaking staff (2)",
+     "cozy restaurant (3)",
+     "duck (2)",
+     "family restaurant (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Cuu%20Long%20Karl-Lehr-Stra%C3%9Fe%208%2C%2065201%20Schierstein",
+    "quotes": [
+     "Amazing food, great atmosphere, and awesome staff."
+    ],
+    "quotesZh": [
+     "菜惊艳，氛围很棒，店员超棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Restaurant%20Cuu%20Long"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸭肉",
+    "Google reviewers often mention: Duck"
+   ]
+  },
+  {
+   "id": "saigon-delis",
+   "name": "Saigon Delis",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Langgasse 1, 65183 Wiesbaden",
+   "lat": 50.0828646,
+   "lng": 8.2391206,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "越南法棍 Bánh mì",
+     "nameEn": "Banh mi",
+     "must": true
+    },
+    {
+     "name": "炸云吞",
+     "nameEn": "Fried wontons",
+     "orig": "Frittierte Wan Tan 4 Stück",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芒果斑斓糯米饭",
+     "nameEn": "Mango pandan sticky rice",
+     "orig": "Mango Pandan Klebreis",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "越南芝麻球",
+     "nameEn": "Vietnamese sesame balls",
+     "orig": "Vietnamesische Sesambällchen 3 Stü",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌越南法包",
+     "nameEn": "House bánh mì",
+     "orig": "Saigon Deli's Spezial Sandwich",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "刈包",
+     "nameEn": "Bao buns",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 274,
+    "checked": "2026-12",
+    "topics": [
+     "banh mi (66)",
+     "sticky rice (10)",
+     "vegan sandwich (4)",
+     "Beef bánh mì (3)",
+     "Vietnamese sandwich (5)",
+     "Bánh mì with egg (2)",
+     "char siu pork (2)",
+     "bao buns (2)",
+     "summer rolls (8)",
+     "crispy bread (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Saigon%20Delis%20Langgasse%201%2C%2065183%20Wiesbaden",
+    "quotes": [
+     "Simple, delicious Vietnamese food for a good price."
+    ],
+    "quotesZh": [
+     "简单好吃的越南菜，价格好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Saigon%20Delis"
+   },
+   "dishesTopic": [
+    {
+     "name": "越南法棍 Bánh mì",
+     "nameEn": "Banh mi",
+     "must": true
+    },
+    {
+     "name": "刈包",
+     "nameEn": "Bao buns",
+     "must": false
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：越南法棍 Bánh mì、刈包、越南春卷",
+    "Google reviewers often mention: Banh mi, Bao buns, Summer rolls"
+   ]
+  },
+  {
+   "id": "goc-da-authentic-vietnamese-",
+   "name": "Goc Da - Authentic Vietnamese Cuisine",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Sonnenberger Str. 64, 65193 Wiesbaden",
+   "lat": 50.0870497,
+   "lng": 8.2565935,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "纯素河粉",
+     "nameEn": "Vegan pho",
+     "orig": "Vegan Soul Pho",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "越南素咖喱",
+     "nameEn": "Vegan curry",
+     "orig": "Curry Chay",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "素越南春卷",
+     "nameEn": "Vegan summer rolls",
+     "orig": "Gỏi Cuốn Chay",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "青米炸蘑菇",
+     "nameEn": "Fried mushrooms with green rice",
+     "orig": "Nấm Chiên Cốm",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "五花肉",
+     "nameEn": "Pork belly",
+     "must": false
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 567,
+    "checked": "2026-12",
+    "topics": [
+     "vegan options (28)",
+     "outdoor area (16)",
+     "glass noodles (2)",
+     "terrace (9)",
+     "pork belly (2)",
+     "banh xeo (2)",
+     "summer rolls (4)",
+     "stylish decor (2)",
+     "homemade drinks (2)",
+     "salmon (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Goc%20Da%20-%20Authentic%20Vietnamese%20Cuisine%20Sonnenberger%20Str.%2064%2C%2065193%20Wiesbaden",
+    "quotes": [
+     "A terrific restaurant with tasty food, friendly service and a lovely ambience.",
+     "I had the imperial rolls with yummy peanut sauce I could drink."
+    ],
+    "quotesZh": [
+     "很棒的餐厅，菜好吃，服务友好，环境可爱。",
+     "我点了越南炸春卷，花生酱好吃到能直接喝。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Goc%20Da%20-%20Authentic%20Vietnamese%20Cuisine"
+   },
+   "dishesTopic": [
+    {
+     "name": "五花肉",
+     "nameEn": "Pork belly",
+     "must": false
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    },
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：五花肉、越南春卷、三文鱼",
+    "Google reviewers often mention: Pork belly, Summer rolls, Salmon"
+   ]
+  },
+  {
+   "id": "korean-chicken-kokio-wiesbad",
+   "name": "Korean Chicken Kokio Wiesbaden",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "炸鸡 · 烤鸡",
+   "address": "Rheinstraße 115, 65185 Wiesbaden",
+   "lat": 50.0776332,
+   "lng": 8.2310731,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "韩式炸鸡",
+     "nameEn": "Korean fried chicken",
+     "must": true
+    },
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": false
+    },
+    {
+     "name": "韩式炸鸡饭",
+     "nameEn": "Korean Fried Chicken with Rice",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "黑酱鸡翅",
+     "nameEn": "Black Sauce Chicken Wings",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸鸡配土豆",
+     "nameEn": "Fried chicken with potatoes",
+     "orig": "Frittiertes Hähnchen Mit Kartoffel",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chicken",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 549,
+    "checked": "2026-12",
+    "topics": [
+     "Korean fried chicken (64)",
+     "chicken ball red (3)",
+     "potato wedges (3)",
+     "black chicken (2)",
+     "fresh ingredients (9)",
+     "Kokio (2)",
+     "cozy interior (2)",
+     "portions (9)",
+     "Korean style (2)",
+     "crispy chicken (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Korean%20Chicken%20Kokio%20Wiesbaden%20Rheinstra%C3%9Fe%20115%2C%2065185%20Wiesbaden",
+    "quotes": [
+     "Delicious chicken served in generous portions at a great price.",
+     "Really great place if you feel like eating fatty fried food!"
+    ],
+    "quotesZh": [
+     "鸡肉好吃，分量足，价格超值。",
+     "想吃油炸肥美的东西，这里真的很棒！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Korean%20Chicken%20Kokio%20Wiesbaden"
+   },
+   "dishesTopic": [
+    {
+     "name": "韩式炸鸡",
+     "nameEn": "Korean fried chicken",
+     "must": true
+    },
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：韩式炸鸡、脆皮鸡",
+    "Google reviewers often mention: Korean fried chicken, Crispy chicken"
+   ]
+  },
+  {
+   "id": "akari",
+   "name": "Akari",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Schwalbacher Str. 29, 65185 Wiesbaden",
+   "lat": 50.0798981,
+   "lng": 8.2367181,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "炸鸡",
+     "nameEn": "Fried chicken",
+     "must": true
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "韩式热狗",
+     "nameEn": "Corn dogs",
+     "must": false
+    },
+    {
+     "name": "韩式炸鸡",
+     "nameEn": "Korean fried chicken",
+     "must": false
+    },
+    {
+     "name": "饭碗",
+     "nameEn": "Bowls",
+     "must": false
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 160,
+    "checked": "2026-12",
+    "topics": [
+     "fried chicken (20)",
+     "corn dogs (4)",
+     "Korean fried chicken (2)",
+     "salmon bowl (2)",
+     "fresh ingredients (12)",
+     "lovely staff (2)",
+     "bowls (10)",
+     "sushi (13)",
+     "comfort food (2)",
+     "cute restaurant (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Akari%20Schwalbacher%20Str.%2029%2C%2065185%20Wiesbaden",
+    "quotes": [
+     "Very juicy fried chicken 🍗 so tasty, the owner is super nice.",
+     "The food is delicious, and the portions are generous for the price."
+    ],
+    "quotesZh": [
+     "炸鸡非常多汁 🍗 太好吃了，老板超好。",
+     "菜好吃，以这价格分量很足。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Akari"
+   },
+   "dishesTopic": [
+    {
+     "name": "炸鸡",
+     "nameEn": "Fried chicken",
+     "must": true
+    },
+    {
+     "name": "韩式热狗",
+     "nameEn": "Corn dogs",
+     "must": false
+    },
+    {
+     "name": "韩式炸鸡",
+     "nameEn": "Korean fried chicken",
+     "must": false
+    },
+    {
+     "name": "饭碗",
+     "nameEn": "Bowls",
+     "must": false
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸鸡、韩式热狗、韩式炸鸡",
+    "Google reviewers often mention: Fried chicken, Corn dogs, Korean fried chicken"
+   ]
+  },
+  {
+   "id": "the-aya-asia",
+   "name": "The Aya Asia",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Dotzheimer Str. 149, 65197 Wiesbaden",
+   "lat": 50.0767383,
+   "lng": 8.2121818,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "照烧三文鱼",
+     "nameEn": "Salmon teriyaki",
+     "orig": "Salmon Teriyaki King",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "香酥鸭沙拉",
+     "nameEn": "Aromatic duck salad",
+     "orig": "Aromatic Duck Salat",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "日式炸鸡",
+     "nameEn": "Karaage",
+     "orig": "Chicken Karaage",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 434,
+    "checked": "2026-12",
+    "topics": [
+     "sushi (78)",
+     "homemade lemonade (6)",
+     "cozy sofas (3)",
+     "free cocktail (2)",
+     "sushi platter for 2 (2)",
+     "Pho (3)",
+     "fresh ingredients (12)",
+     "birthday party (12)",
+     "modern design (2)",
+     "food presentation (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Aya%20Asia%20Dotzheimer%20Str.%20149%2C%2065197%20Wiesbaden",
+    "quotes": [
+     "Excellent restaurant with great food and amazing staff!"
+    ],
+    "quotesZh": [
+     "出色的餐厅，菜很棒，店员超棒！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20The%20Aya%20Asia"
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    },
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：寿司、自制柠檬水、越南河粉 Pho",
+    "Google reviewers often mention: Sushi, Homemade lemonade, Pho"
+   ]
+  },
+  {
+   "id": "m-gudn",
+   "name": "Gudn. Restaurant & Weingarten",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "融合菜",
+   "address": "Breite Str. 65, 55124 Gonsenheim",
+   "lat": 50.0038931,
+   "lng": 8.2137252,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "惊喜套餐",
+     "nameEn": "Surprise menu",
+     "must": true
+    },
+    {
+     "name": "五道菜套餐",
+     "nameEn": "5-course menu",
+     "must": false
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": false
+    },
+    {
+     "name": "生蚝",
+     "nameEn": "Oysters",
+     "must": false
+    },
+    {
+     "name": "日式炸鸡泡面",
+     "nameEn": "Karaage instant noodles",
+     "orig": "Karaage Yumyumnudeln",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉鞑靼",
+     "nameEn": "Beef tartare",
+     "orig": "Beef Tatar",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Fusion",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 243,
+    "checked": "2026-12",
+    "topics": [
+     "5-course menu (6)",
+     "surprise menu (10)",
+     "wine pairing (8)",
+     "Brot & Buddha (3)",
+     "sharing concept (4)",
+     "gazpacho (2)",
+     "cozy interior (4)",
+     "tartare (2)",
+     "wine advice (4)",
+     "oysters (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gudn.%20Restaurant%20%26%20Weingarten%20Breite%20Str.%2065%2C%2055124%20Gonsenheim",
+    "quotes": [
+     "Amazing place with a spectacular menu and great wine.",
+     "Excellent service and exquisite food."
+    ],
+    "quotesZh": [
+     "超棒的地方，菜单惊艳，葡萄酒很棒。",
+     "服务出色，菜精致。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Gudn.%20Restaurant%20%26%20Weingarten"
+   },
+   "dishesTopic": [
+    {
+     "name": "五道菜套餐",
+     "nameEn": "5-course menu",
+     "must": false
+    },
+    {
+     "name": "惊喜套餐",
+     "nameEn": "Surprise menu",
+     "must": true
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": false
+    },
+    {
+     "name": "生蚝",
+     "nameEn": "Oysters",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：五道菜套餐、惊喜套餐、鞑靼生牛肉",
+    "MICHELIN Selected 2026. Google reviewers often mention: 5-course menu, Surprise menu, Tartare"
+   ]
+  },
+  {
+   "id": "m-martino-kitchen",
+   "name": "martino.kitchen",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "地中海菜",
+   "address": "Marktpl. 13, 65183 Wiesbaden",
+   "lat": 50.0828006,
+   "lng": 8.2436421,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "松露面",
+     "nameEn": "Truffle noodles",
+     "orig": "Trüffel Nudeln",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "生蚝",
+     "nameEn": "Oysters",
+     "must": false
+    },
+    {
+     "name": "牛油果三文鱼鞑靼",
+     "nameEn": "Avocado Salmon Tartare",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "番茄大虾意面",
+     "nameEn": "Tomato and Shrimp Pasta",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Mediterranean",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 280,
+    "checked": "2026-12",
+    "topics": [
+     "carte blanche (5)",
+     "small menu (18)",
+     "creamy chestnut and pumpkin soup (2)",
+     "open kitchen (5)",
+     "fine dining (7)",
+     "wine pairing (2)",
+     "oysters (2)",
+     "changing menu (2)",
+     "expert staff (2)",
+     "creative dishes (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=martino.kitchen%20Marktpl.%2013%2C%2065183%20Wiesbaden",
+    "quotes": [
+     "Good food, great atmosphere and great service."
+    ],
+    "quotesZh": [
+     "菜好，氛围很棒，服务很棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20martino.kitchen"
+   },
+   "dishesTopic": [
+    {
+     "name": "生蚝",
+     "nameEn": "Oysters",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：生蚝",
+    "MICHELIN Selected 2026. Google reviewers often mention: Oysters"
+   ]
+  },
+  {
+   "id": "m-das-goldstein-by-gollner-s",
+   "name": "Das Goldstein by Gollners - Wiesbaden",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "时令料理",
+   "address": "Goldsteintal 50, 65207 Wiesbaden",
+   "lat": 50.1175551,
+   "lng": 8.255707,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "皇帝煎饼",
+     "nameEn": "Kaiserschmarrn",
+     "must": true
+    },
+    {
+     "name": "维也纳炸小牛排",
+     "nameEn": "Wiener Schnitzel",
+     "must": true
+    },
+    {
+     "name": "维也纳炸肉排",
+     "nameEn": "Wiener Schnitzel",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤鹅",
+     "nameEn": "Goose",
+     "must": false
+    },
+    {
+     "name": "煎土豆",
+     "nameEn": "Pan-fried potatoes",
+     "must": false
+    },
+    {
+     "name": "鹅肝",
+     "nameEn": "Foie Gras",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Seasonal",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 280,
+    "checked": "2026-12",
+    "topics": [
+     "Austrian specialties (7)",
+     "Kaiserschmarrn (18)",
+     "Wiener Schnitzel (8)",
+     "goose (4)",
+     "terrace (12)",
+     "upscale amenities (3)",
+     "stylish location (2)",
+     "exquisite dishes (3)",
+     "location in the forest (4)",
+     "pan-fried potatoes (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Das%20Goldstein%20by%20Gollners%20-%20Wiesbaden%20Goldsteintal%2050%2C%2065207%20Wiesbaden",
+    "quotes": [
+     "The menu boasts a variety of delicious dishes that cater to diverse tastes."
+    ],
+    "quotesZh": [
+     "菜单上有各种好吃的菜，适合不同口味。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Das%20Goldstein%20by%20Gollners%20-%20Wiesbaden"
+   },
+   "dishesTopic": [
+    {
+     "name": "皇帝煎饼",
+     "nameEn": "Kaiserschmarrn",
+     "must": true
+    },
+    {
+     "name": "维也纳炸小牛排",
+     "nameEn": "Wiener Schnitzel",
+     "must": true
+    },
+    {
+     "name": "烤鹅",
+     "nameEn": "Goose",
+     "must": false
+    },
+    {
+     "name": "煎土豆",
+     "nameEn": "Pan-fried potatoes",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：皇帝煎饼、维也纳炸小牛排、烤鹅",
+    "MICHELIN Selected 2026. Google reviewers often mention: Kaiserschmarrn, Wiener Schnitzel, Goose"
+   ]
+  },
+  {
+   "id": "pizzeria-de-paola",
+   "name": "Pizzeria De Paola",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "披萨",
+   "address": "Nerostraße 39, 65183 Wiesbaden",
+   "lat": 50.0884312,
+   "lng": 8.2392848,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "肉酱千层面",
+     "nameEn": "Lasagne Bolognese",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "四季披萨",
+     "nameEn": "Pizza Quattro Stagioni",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "水牛奶酪披萨",
+     "nameEn": "Pizza Bufala",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "菠菜戈贡佐拉披萨",
+     "nameEn": "Pizza Spinaci E Gorgonzola",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pizza",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 998,
+    "checked": "2026-12",
+    "topics": [
+     "stone oven (27)",
+     "Italian cuisine (59)",
+     "original Italian pizza (3)",
+     "tiramisu (7)",
+     "charming staff (11)",
+     "authentic pizza (4)",
+     "cozy interior (2)",
+     "Italian flair (7)",
+     "quick preparation (8)",
+     "topping (15)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Pizzeria%20De%20Paola%20Nerostra%C3%9Fe%2039%2C%2065183%20Wiesbaden",
+    "quotes": [
+     "Great prices, excellent food, and the friendliest ownership and staff.",
+     "Great atmosphere, fantastic service and absolutely delicious meals."
+    ],
+    "quotesZh": [
+     "价格很好，菜出色，老板和店员最友好。",
+     "氛围很棒，服务超好，餐点绝对好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Pizzeria%20De%20Paola"
+   },
+   "dishesTopic": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：提拉米苏",
+    "Google reviewers often mention: Tiramisu"
+   ]
+  },
+  {
+   "id": "sombrero-latino",
+   "name": "Sombrero Latino",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "牛排馆",
+   "address": "Adolfstraße 3, 65185 Wiesbaden",
+   "lat": 50.0767516,
+   "lng": 8.2397204,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    },
+    {
+     "name": "街头塔可拼盘",
+     "nameEn": "Mixed Street Tacos",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "玛格丽特",
+     "nameEn": "Margarita",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "智利面包配辣酱",
+     "nameEn": "Hallullas With Butter & Pebre",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Pisco Sour",
+     "nameEn": "Pisco sour",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Steak house",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 2189,
+    "checked": "2026-12",
+    "topics": [
+     "tres leches (18)",
+     "ceviche (19)",
+     "live music (5)",
+     "latin food (46)",
+     "authentic food (37)",
+     "corn fritters (7)",
+     "pisco sour (6)",
+     "empanadas (8)",
+     "patacones (4)",
+     "nachos (35)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sombrero%20Latino%20Adolfstra%C3%9Fe%203%2C%2065185%20Wiesbaden",
+    "quotes": [
+     "We had combination of different tacos, Chilean bread, fried corn and empanadas.",
+     "Great place with great people serving great drinks and food"
+    ],
+    "quotesZh": [
+     "我们点了各种塔可、智利面包、炸玉米和阿根廷馅饼。",
+     "很棒的地方，很棒的人端上很棒的饮品和菜"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Sombrero%20Latino"
+   },
+   "dishesTopic": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    },
+    {
+     "name": "Pisco Sour",
+     "nameEn": "Pisco sour",
+     "must": false
+    },
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "must": false
+    },
+    {
+     "name": "玉米片",
+     "nameEn": "Nachos",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：酸橘汁腌鱼、Pisco Sour、阿根廷馅饼",
+    "Google reviewers often mention: Ceviche, Pisco sour, Empanadas"
+   ]
+  },
+  {
+   "id": "pescaletta-mediterrane-spezi",
+   "name": "PESCALETTA Mediterrane Spezialitäten",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "地中海菜",
+   "address": "Rheinstraße 26, 65185 Wiesbaden",
+   "lat": 50.0776495,
+   "lng": 8.2417986,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "意面",
+     "nameEn": "Pasta",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海鲈鱼",
+     "nameEn": "Sea Bass",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鱿鱼",
+     "nameEn": "Squid",
+     "orig": "Tintenfisch",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鱼汤",
+     "nameEn": "Fish soup",
+     "must": false
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mediterranean",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 674,
+    "checked": "2026-12",
+    "topics": [
+     "sea bream (10)",
+     "fish soup (7)",
+     "monkfish (4)",
+     "pistachio parfait (3)",
+     "fish dishes (16)",
+     "risotto (13)",
+     "garlic prawns (2)",
+     "tuna steak (2)",
+     "grilled octopus (3)",
+     "Fish platter (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=PESCALETTA%20Mediterrane%20Spezialit%C3%A4ten%20Rheinstra%C3%9Fe%2026%2C%2065185%20Wiesbaden",
+    "quotes": [
+     "The food, service and atmosphere was mediterranean perfection.",
+     "The pizza was also tasty, featuring a crispy crust and generous toppings."
+    ],
+    "quotesZh": [
+     "菜、服务和氛围是地中海式的完美。",
+     "披萨也好吃，饼底酥脆，配料足。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20PESCALETTA%20Mediterrane%20Spezialit%C3%A4ten"
+   },
+   "dishesTopic": [
+    {
+     "name": "鱼汤",
+     "nameEn": "Fish soup",
+     "must": false
+    },
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鱼汤、烩饭",
+    "Google reviewers often mention: Fish soup, Risotto"
+   ]
+  },
+  {
+   "id": "moritz-kebap-haus",
+   "name": "Moritz Kebap Haus",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "土耳其菜",
+   "address": "Moritzstraße 11, 65185 Wiesbaden",
+   "lat": 50.0764,
+   "lng": 8.2383,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "库纳法甜点",
+     "nameEn": "Kunafa",
+     "must": true
+    },
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "土耳其酸奶烤肉 İskender",
+     "nameEn": "Iskender Kebab",
+     "must": false
+    },
+    {
+     "name": "匈牙利炖牛肉",
+     "nameEn": "Goulash",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：库纳法甜点、旋转烤肉 Döner、土耳其酸奶烤肉 İskender",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": "Google reviewers often mention: Kunafa, Doner kebab, Iskender Kebab",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1388,
+    "checked": "2026-12",
+    "topics": [
+     "free tea (11)",
+     "Doner plate (5)",
+     "outdoor seating (4)",
+     "kunafa (8)",
+     "doner kebab (81)",
+     "Iskender Kebab (4)",
+     "stuffed grape leaves (3)",
+     "tea on the house (6)",
+     "ezme (4)",
+     "goulash (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Moritz%20Kebap%20Haus%20Moritzstra%C3%9Fe%2011%2C%2065185%20Wiesbaden"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Moritz%20Kebap%20Haus"
+   }
+  },
+  {
+   "id": "grill-kebab-2000",
+   "name": "Grill-Kebab 2000",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "快餐",
+   "address": "Moritzstraße 32, 65185 Wiesbaden",
+   "lat": 50.0748451,
+   "lng": 8.2388285,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "烤肉拼盘配薯条",
+     "nameEn": "Döner plate with fries",
+     "orig": "Döner Teller Mit Pommes",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉饭配沙拉",
+     "nameEn": "Chicken plate with rice",
+     "orig": "Hähnchenteller Mit Reis Und Salat",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其薄饼 Lahmacun",
+     "nameEn": "Lahmacun",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "扁豆汤",
+     "nameEn": "Lentil soup",
+     "must": false
+    },
+    {
+     "name": "土耳其薄饼",
+     "nameEn": "Lahmacun",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Fast food",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 936,
+    "checked": "2026-12",
+    "topics": [
+     "doner kebab (155)",
+     "doner kebab plate (11)",
+     "lentil soup (5)",
+     "Turkish cuisine (13)",
+     "lahmacun (3)",
+     "dürüm (7)",
+     "yogurt sauce (4)",
+     "tripe soup (2)",
+     "hot sauce (7)",
+     "falafel (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Grill-Kebab%202000%20Moritzstra%C3%9Fe%2032%2C%2065185%20Wiesbaden",
+    "quotes": [
+     "Great Service , Friendly Staff , Reasonable Prices and amazing food !",
+     "Good prices, delicious food, excellent service."
+    ],
+    "quotesZh": [
+     "服务很棒，店员友好，价格合理，菜超棒！",
+     "价格好，菜好吃，服务出色。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Grill-Kebab%202000"
+   },
+   "dishesTopic": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "扁豆汤",
+     "nameEn": "Lentil soup",
+     "must": false
+    },
+    {
+     "name": "土耳其薄饼",
+     "nameEn": "Lahmacun",
+     "must": false
+    },
+    {
+     "name": "土耳其卷饼 Dürüm",
+     "nameEn": "Dürüm",
+     "must": false
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：旋转烤肉 Döner、扁豆汤、土耳其薄饼",
+    "Google reviewers often mention: Doner kebab, Lentil soup, Lahmacun"
+   ]
+  },
+  {
+   "id": "dhawn-indische-kche",
+   "name": "Dhawn Indische Küche",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "印度菜",
+   "address": "Zaberner Str. 21, 65203 Biebrich",
+   "lat": 50.0435019,
+   "lng": 8.2213687,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "黄油馕",
+     "nameEn": "Butter naan",
+     "orig": "74 Butter Naan",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黄油黑扁豆",
+     "nameEn": "Dal Makhani",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "咖喱角",
+     "nameEn": "Samosa",
+     "must": false
+    },
+    {
+     "name": "土豆馕",
+     "nameEn": "Aloo Naan",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蒜香烤饼",
+     "nameEn": "Garlic Naan",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芒果拉西",
+     "nameEn": "Mango lassi",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Indian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 442,
+    "checked": "2026-12",
+    "topics": [
+     "friendly owner (77)",
+     "aloo naan (2)",
+     "outdoor area (3)",
+     "chicken tikka tandoori (2)",
+     "friendly boss (7)",
+     "Dal makhani (3)",
+     "chana masala (2)",
+     "mango lassi (9)",
+     "snack bar (5)",
+     "samosa (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Dhawn%20Indische%20K%C3%BCche%20Zaberner%20Str.%2021%2C%2065203%20Biebrich",
+    "quotes": [
+     "We had chicken tikka masala, garlic naan, vegetable pakoras, and mango lassi’s.",
+     "Far better food is served here than any other Indian restaurants in Mainz."
+    ],
+    "quotesZh": [
+     "我们点了印度咖喱鸡、蒜香馕、炸蔬菜和芒果拉西。",
+     "这里的菜比美因茨其他任何印度餐厅都好得多。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Dhawn%20Indische%20K%C3%BCche"
+   },
+   "dishesTopic": [
+    {
+     "name": "芒果拉西",
+     "nameEn": "Mango lassi",
+     "must": true
+    },
+    {
+     "name": "咖喱角",
+     "nameEn": "Samosa",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：芒果拉西、咖喱角",
+    "Google reviewers often mention: Mango lassi, Samosa"
+   ]
+  },
+  {
+   "id": "harput-et-grill-steakhouse-w",
+   "name": "Harput-Et Grill & Steakhouse - Wiesbaden",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "土耳其菜",
+   "address": "Wellritzstraße 8, 65183 Wiesbaden",
+   "lat": 50.0826896,
+   "lng": 8.234991,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "牛排",
+     "nameEn": "Steak",
+     "must": true
+    },
+    {
+     "name": "阿达纳烤肉串",
+     "nameEn": "Adana Kebab",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    },
+    {
+     "name": "羊肉串",
+     "nameEn": "Lamb skewer",
+     "orig": "Lammspieß",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉饭",
+     "nameEn": "Chicken rice",
+     "orig": "鸡肉饭",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 795,
+    "checked": "2026-12",
+    "topics": [
+     "flatbread with dips (2)",
+     "lamb skewer (2)",
+     "homemade bread (2)",
+     "ayran (3)",
+     "steak (13)",
+     "fresh bread (3)",
+     "attentive staff (5)",
+     "halal (2)",
+     "fish dishes (3)",
+     "atmosphere (37)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Harput-Et%20Grill%20%26%20Steakhouse%20-%20Wiesbaden%20Wellritzstra%C3%9Fe%208%2C%2065183%20Wiesbaden",
+    "quotes": [
+     "I highly recommend it to anyone looking for a memorable steak or seafood meal.",
+     "Nice service with excellent quality food"
+    ],
+    "quotesZh": [
+     "强烈推荐给想吃一顿难忘的牛排或海鲜的人。",
+     "服务好，菜品质出色"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Harput-Et%20Grill%20%26%20Steakhouse%20-%20Wiesbaden"
+   },
+   "dishesTopic": [
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    },
+    {
+     "name": "牛排",
+     "nameEn": "Steak",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：自制面包、牛排",
+    "Google reviewers often mention: Homemade bread, Steak"
+   ]
+  },
+  {
+   "id": "merzouga-fisch-restaurant",
+   "name": "Merzouga Fisch Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "鱼餐厅",
+   "address": "Wellritzstraße 8, 65183 Wiesbaden",
+   "lat": 50.0827274,
+   "lng": 8.2349054,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鱿鱼沙拉",
+     "nameEn": "Calamari salad",
+     "orig": "Calamarissalat",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤鱿鱼配烤蔬菜",
+     "nameEn": "Grilled Squid with Roasted Vegetab",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "摩洛哥番茄扁豆汤",
+     "nameEn": "Harira soup",
+     "orig": "Harira Soup with Crusty Bread",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸鱿鱼三明治",
+     "nameEn": "Fried Calamari Sandwich",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Fish",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 711,
+    "checked": "2026-12",
+    "topics": [
+     "Moroccan cuisine (33)",
+     "fish platter (32)",
+     "Moroccan tea (12)",
+     "sea bream (9)",
+     "fresh ingredients (32)",
+     "platter for 2 people (3)",
+     "baby calamari (2)",
+     "salmon steak (2)",
+     "mussels (3)",
+     "no fish smell (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Merzouga%20Fisch%20Restaurant%20Wellritzstra%C3%9Fe%208%2C%2065183%20Wiesbaden",
+    "quotes": [
+     "Nice people, nice atmosphere; excellent food and service! 😎"
+    ],
+    "quotesZh": [
+     "人好，氛围好，菜和服务都出色！😎"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Merzouga%20Fisch%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：青口贝",
+    "Google reviewers often mention: Mussels"
+   ]
+  },
+  {
+   "id": "wine-in-the-hood-steak-burge",
+   "name": "WINE IN THE HOOD - STEAK & BURGER. WERMUT & WINE",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "餐厅",
+   "address": "Ob. Webergasse 49, 65183 Wiesbaden",
+   "lat": 50.0857174,
+   "lng": 8.2396488,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    },
+    {
+     "name": "奶酪火锅",
+     "nameEn": "Fondue",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛排配煎土豆和沙拉",
+     "nameEn": "Steak with fried potatoes & salad",
+     "orig": "Steak Mit Bratkartoffeln Und Salat",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 373,
+    "checked": "2026-12",
+    "topics": [
+     "cheese fondue (24)",
+     "wine bar (31)",
+     "wines (79)",
+     "flank steak (8)",
+     "burger (11)",
+     "charcuterie (6)",
+     "aperitifs (10)",
+     "wine advice (6)",
+     "vermouth (2)",
+     "attentive staff (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=WINE%20IN%20THE%20HOOD%20-%20STEAK%20%26%20BURGER.%20WERMUT%20%26%20WINE%20Ob.%20Webergasse%2049%2C%2065183%20Wiesbaden",
+    "quotes": [
+     "The wine is very good and the small selection of cheese as well."
+    ],
+    "quotesZh": [
+     "葡萄酒很好，几款奶酪也很好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20WINE%20IN%20THE%20HOOD%20-%20STEAK%20%26%20BURGER.%20WERMUT%20%26%20WINE"
+   },
+   "dishesTopic": [
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：汉堡",
+    "Google reviewers often mention: Burger"
+   ]
+  },
+  {
+   "id": "pepenero-pizzabar",
+   "name": "Pepenero Pizzabar",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "披萨",
+   "address": "Kranzpl. 2, 65183 Wiesbaden",
+   "lat": 50.085613,
+   "lng": 8.2413996,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": true
+    },
+    {
+     "name": "蔬菜披萨",
+     "nameEn": "Vegetarian pizza",
+     "orig": "Pizza Vegetariana",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "布拉塔披萨",
+     "nameEn": "Pizza Burrata",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "萨拉米披萨",
+     "nameEn": "Pizza Salami",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌披萨",
+     "nameEn": "House pizza",
+     "orig": "Pizza Leona",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pizza",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 365,
+    "checked": "2026-12",
+    "topics": [
+     "Neapolitan pizza (20)",
+     "special pizza (2)",
+     "outdoor area (3)",
+     "crispy crust (6)",
+     "quick preparation (14)",
+     "friendly owner (18)",
+     "fluffy dough (3)",
+     "pizza bar (5)",
+     "long dough fermentation (2)",
+     "high-quality ingredients (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Pepenero%20Pizzabar%20Kranzpl.%202%2C%2065183%20Wiesbaden",
+    "quotes": [
+     "Great pizza Naples style with quality ingredients and a delicious tomato sauce."
+    ],
+    "quotesZh": [
+     "很棒的那不勒斯披萨，食材优质，番茄酱好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Pepenero%20Pizzabar"
+   },
+   "dishesTopic": [
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：那不勒斯披萨",
+    "Google reviewers often mention: Neapolitan pizza"
+   ]
+  },
+  {
+   "id": "hacienda-mexican-restaurant",
+   "name": "Hacienda Mexican Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "墨西哥菜",
+   "address": "Rheingaustraße 152, 65203 Biebrich",
+   "lat": 50.0365296,
+   "lng": 8.2367502,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸡翅",
+     "nameEn": "Chicken wings",
+     "must": true
+    },
+    {
+     "name": "招牌卷饼",
+     "nameEn": "House burrito",
+     "orig": "Burrito Hacienda",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "混合墨西哥卷",
+     "nameEn": "Mixed taquitos",
+     "orig": "Taquitos Mixto",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌法希塔",
+     "nameEn": "House fajitas",
+     "orig": "Fajitas Hacienda",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "塔可沙拉",
+     "nameEn": "Taco salad",
+     "orig": "Ensalada de Tacos Hacienda",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mexican",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1740,
+    "checked": "2026-12",
+    "topics": [
+     "tequila selection (40)",
+     "view of the Rhine (7)",
+     "chicken wings (11)",
+     "chimichangas (7)",
+     "outdoor area (13)",
+     "cocktails (49)",
+     "happy hour (6)",
+     "Hacienda Taco Salad (2)",
+     "vegetarian burrito (2)",
+     "margaritas (27)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Hacienda%20Mexican%20Restaurant%20Rheingaustra%C3%9Fe%20152%2C%2065203%20Biebrich",
+    "quotes": [
+     "Great location / atmosphere, service, and food.",
+     "Super friendly and helpful staff, beautiful place and delicious food and drinks."
+    ],
+    "quotesZh": [
+     "位置/氛围、服务和菜都很棒。",
+     "店员超友好热心，地方漂亮，吃的喝的都好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Hacienda%20Mexican%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡翅",
+     "nameEn": "Chicken wings",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡翅",
+    "Google reviewers often mention: Chicken wings"
+   ]
+  },
+  {
+   "id": "singh-s-tandoori-indian-rest",
+   "name": "Singh's Tandoori Indian Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "印度菜",
+   "address": "Albrechtstraße 21, 65185 Wiesbaden",
+   "lat": 50.0744933,
+   "lng": 8.2394448,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "黄油鸡和玛莎拉鸡",
+     "nameEn": "Butter chicken & tikka masala",
+     "orig": "Butter Chicken And Tikka Masala",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "菠菜奶酪",
+     "nameEn": "Palak paneer",
+     "must": false
+    },
+    {
+     "name": "印度香饭",
+     "nameEn": "Biryani",
+     "orig": "Indian Biryani",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸洋葱饼",
+     "nameEn": "Onion Bhaji",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芒果拉西",
+     "nameEn": "Mango Lassi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Indian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 578,
+    "checked": "2026-12",
+    "topics": [
+     "Murgh Tikka Masala (12)",
+     "spice levels (15)",
+     "chicken korma (6)",
+     "indian tea (2)",
+     "buffet (20)",
+     "Mini Punjab (2)",
+     "palak paneer (3)",
+     "vegetarian dishes (9)",
+     "cozy interior (2)",
+     "lassi (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Singh%27s%20Tandoori%20Indian%20Restaurant%20Albrechtstra%C3%9Fe%2021%2C%2065185%20Wiesbaden",
+    "quotes": [
+     "Lots of veggie options, fantastic food and service",
+     "The flavors were bursting, and the quality and portion were worth the price!"
+    ],
+    "quotesZh": [
+     "素食选择多，菜和服务都很棒",
+     "风味浓郁，品质和分量都值这个价！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Singh%27s%20Tandoori%20Indian%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "菠菜奶酪",
+     "nameEn": "Palak paneer",
+     "must": false
+    },
+    {
+     "name": "拉西",
+     "nameEn": "Lassi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：菠菜奶酪、拉西",
+    "Google reviewers often mention: Palak paneer, Lassi"
+   ]
+  },
+  {
+   "id": "traumkuh",
+   "name": "Traumkuh",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "餐厅",
+   "address": "Goldgasse 23, 65183 Wiesbaden",
+   "lat": 50.084471,
+   "lng": 8.2404783,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    },
+    {
+     "name": "红薯条",
+     "nameEn": "Sweet potato fries",
+     "must": true
+    },
+    {
+     "name": "纳什维尔辣鸡汉堡",
+     "nameEn": "Nashville chicken burger",
+     "orig": "GTA Nashville Chicken Burger",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "加拿大肉汁薯条",
+     "nameEn": "Poutine",
+     "orig": "Poutine Kanada",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "辣味芝士汉堡",
+     "nameEn": "Chili Cheeseburger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌肉汁薯条",
+     "nameEn": "House poutine",
+     "orig": "Poutine Juarez 261",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1056,
+    "checked": "2026-12",
+    "topics": [
+     "burger (325)",
+     "sweet potato fries (37)",
+     "poutine (22)",
+     "homemade fries (14)",
+     "garlic fries (13)",
+     "patties (14)",
+     "cheeseburger (22)",
+     "juicy burger (5)",
+     "fresh ingredients (27)",
+     "187 burger (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Traumkuh%20Goldgasse%2023%2C%2065183%20Wiesbaden",
+    "quotes": [
+     "Good Food, good Service and chill Atmosphere",
+     "The coffee is decent and they serve sweets, which is what we ordered."
+    ],
+    "quotesZh": [
+     "菜好，服务好，氛围放松",
+     "咖啡不错，还有甜点，我们点的就是甜点。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Traumkuh"
+   },
+   "dishesTopic": [
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    },
+    {
+     "name": "红薯条",
+     "nameEn": "Sweet potato fries",
+     "must": true
+    },
+    {
+     "name": "肉汁奶酪薯条",
+     "nameEn": "Poutine",
+     "must": false
+    },
+    {
+     "name": "蒜香薯条",
+     "nameEn": "Garlic fries",
+     "must": false
+    },
+    {
+     "name": "芝士汉堡",
+     "nameEn": "Cheeseburger",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：汉堡、红薯条、肉汁奶酪薯条",
+    "Google reviewers often mention: Burger, Sweet potato fries, Poutine"
+   ]
+  },
+  {
+   "id": "seydioglu-baklava-wiesbaden",
+   "name": "Seydioglu Baklava Wiesbaden",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Kirchgasse 2, 65185 Wiesbaden",
+   "lat": 50.0779657,
+   "lng": 8.2379785,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    },
+    {
+     "name": "库纳法甜点",
+     "nameEn": "Kunafa",
+     "must": true
+    },
+    {
+     "name": "开心果卷",
+     "nameEn": "Fistik Sarma",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "干果仁蜜饼",
+     "nameEn": "Kuru Baklava",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "开心果芝士蛋糕",
+     "nameEn": "Pistachio cheesecake",
+     "orig": "Pistazien-cheesecake",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1084,
+    "checked": "2026-12",
+    "topics": [
+     "baklava (53)",
+     "kunafa (24)",
+     "cig kofte (10)",
+     "Turkish desserts (8)",
+     "children's play area (6)",
+     "Katmer (5)",
+     "Cold Baklava (3)",
+     "family-friendly (17)",
+     "Turkish coffee (2)",
+     "sweets (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Seydioglu%20Baklava%20Wiesbaden%20Kirchgasse%202%2C%2065185%20Wiesbaden",
+    "quotes": [
+     "We ordered matcha mango and strawberry, both are tasty.",
+     "Wonderful food, great waitstaff and beautiful decor"
+    ],
+    "quotesZh": [
+     "我们点了芒果抹茶和草莓抹茶，都好喝。",
+     "菜很棒，服务员很好，装修很美"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Seydioglu%20Baklava%20Wiesbaden"
+   },
+   "dishesTopic": [
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    },
+    {
+     "name": "库纳法甜点",
+     "nameEn": "Kunafa",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：果仁蜜饼、库纳法甜点",
+    "Google reviewers often mention: Baklava, Kunafa"
+   ]
+  },
+  {
+   "id": "toastclub-wiesbaden-x-un-pet",
+   "name": "Toastclub Wiesbaden X Un Petit Café",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Bismarckring 36, 65183 Wiesbaden",
+   "lat": 50.0816599,
+   "lng": 8.2290691,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "小挞",
+     "nameEn": "Tartlets",
+     "must": true
+    },
+    {
+     "name": "贝果",
+     "nameEn": "Bagel",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado Toast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "火腿芝士吐司配炒蛋",
+     "nameEn": "Ham & cheese toast with scrambled eggs",
+     "orig": "Schinken-käse Toast Mit Rührei",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 504,
+    "checked": "2026-12",
+    "topics": [
+     "cake (37)",
+     "tartlets (15)",
+     "outdoor area (7)",
+     "toast (48)",
+     "vegan options (12)",
+     "avocado toast (5)",
+     "small café (19)",
+     "macarons (4)",
+     "fresh ingredients (14)",
+     "patisserie (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Toastclub%20Wiesbaden%20X%20Un%20Petit%20Caf%C3%A9%20Bismarckring%2036%2C%2065183%20Wiesbaden"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Toastclub%20Wiesbaden%20X%20Un%20Petit%20Caf%C3%A9"
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "小挞",
+     "nameEn": "Tartlets",
+     "must": true
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado toast",
+     "must": false
+    },
+    {
+     "name": "马卡龙",
+     "nameEn": "Macarons",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、小挞、牛油果吐司",
+    "Google reviewers often mention: Cake, Tartlets, Avocado toast"
+   ]
+  },
+  {
+   "id": "koala-cafe",
+   "name": "Koala Cafe",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Gerichtsstraße 1, 65185 Wiesbaden",
+   "lat": 50.0754359,
+   "lng": 8.2383202,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffle",
+     "must": true
+    },
+    {
+     "name": "果泥抹茶拿铁",
+     "nameEn": "Matcha latte with fruit purée",
+     "orig": "Matcha Latte Mit Fruchtpüree 350 ml",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其香肠煎蛋卷",
+     "nameEn": "Sucuk omelette",
+     "orig": "Omelette Mit Sucuk",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "贝果",
+     "nameEn": "Bagels",
+     "must": false
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 243,
+    "checked": "2026-12",
+    "topics": [
+     "cappuccino (10)",
+     "waffle (16)",
+     "bagels (16)",
+     "croissants (7)",
+     "cozy cafe (12)",
+     "Latte macchiato (3)",
+     "sucuk toast (2)",
+     "Menemen (2)",
+     "matcha (4)",
+     "high ceiling (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Koala%20Cafe%20Gerichtsstra%C3%9Fe%201%2C%2065185%20Wiesbaden",
+    "quotes": [
+     "Great coffee, amazing baklava, and really tasty bagels",
+     "Pleasant staff- good variety of coffee and morning breakfast options"
+    ],
+    "quotesZh": [
+     "咖啡很棒，果仁蜜饼超棒，贝果真的好吃",
+     "店员亲切——咖啡和早餐选择多"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Koala%20Cafe"
+   },
+   "dishesTopic": [
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffle",
+     "must": true
+    },
+    {
+     "name": "贝果",
+     "nameEn": "Bagels",
+     "must": false
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": false
+    },
+    {
+     "name": "土耳其炒蛋",
+     "nameEn": "Menemen",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：卡布奇诺、华夫饼、贝果",
+    "Google reviewers often mention: Cappuccino, Waffle, Bagels"
+   ]
+  },
+  {
+   "id": "les-deux-messieurs-wiesbaden",
+   "name": "Les Deux Messieurs Wiesbaden",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "餐厅",
+   "address": "Marktstraße 2-6, 65183 Wiesbaden",
+   "lat": 50.0807215,
+   "lng": 8.2418417,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "马卡龙",
+     "nameEn": "Macarons",
+     "must": true
+    },
+    {
+     "name": "班尼迪克蛋",
+     "nameEn": "Eggs Benedict",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "法式吐司",
+     "nameEn": "French Toast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "燕麦粥",
+     "nameEn": "Porridge",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "早餐冷切拼盘",
+     "nameEn": "Breakfast cold-cut platter",
+     "orig": "Aufschnittplatte Zum Frühstück",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1732,
+    "checked": "2026-12",
+    "topics": [
+     "croissants (105)",
+     "macarons (18)",
+     "outdoor area (14)",
+     "flammkuchen (18)",
+     "eclairs (14)",
+     "French pastry (20)",
+     "quiches (18)",
+     "Baked goods (45)",
+     "pain au chocolat (7)",
+     "French flair (24)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Les%20Deux%20Messieurs%20Wiesbaden%20Marktstra%C3%9Fe%202-6%2C%2065183%20Wiesbaden",
+    "quotes": [
+     "Great place for breakfast with good coffee, croissants and desserts.",
+     "Can’t say enough about this restaurant’s service and food."
+    ],
+    "quotesZh": [
+     "吃早餐的好地方，咖啡、可颂和甜点都好。",
+     "这家餐厅的服务和菜怎么夸都不为过。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Les%20Deux%20Messieurs%20Wiesbaden"
+   },
+   "dishesTopic": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "马卡龙",
+     "nameEn": "Macarons",
+     "must": true
+    },
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": false
+    },
+    {
+     "name": "烘焙点心",
+     "nameEn": "Baked goods",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可颂、马卡龙、火焰薄饼",
+    "Google reviewers often mention: Croissants, Macarons, Flammkuchen"
+   ]
+  },
+  {
+   "id": "bless-days",
+   "name": "Bless'days",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Rheinstraße 41, 65185 Wiesbaden",
+   "lat": 50.077957,
+   "lng": 8.2404201,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": true
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "烟熏三文鱼碗",
+     "nameEn": "Smoked Salmon Bowl",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "分享早餐拼盘",
+     "nameEn": "Breakfast to Share",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "法式吐司",
+     "nameEn": "French Toast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 427,
+    "checked": "2026-12",
+    "topics": [
+     "waffles (9)",
+     "fresh ingredients (16)",
+     "cute cafe (14)",
+     "cake (17)",
+     "cute interior (3)",
+     "matcha latte (2)",
+     "apple cake (2)",
+     "food presentation (7)",
+     "scrambled eggs (7)",
+     "Volume (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bless%27days%20Rheinstra%C3%9Fe%2041%2C%2065185%20Wiesbaden",
+    "quotes": [
+     "Amazing food, the nicest staff, calm atmosphere.",
+     "Service was perfect, coffee and fresh orange juice delicious."
+    ],
+    "quotesZh": [
+     "菜惊艳，店员最好，氛围安静。",
+     "服务完美，咖啡和鲜榨橙汁好喝。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Bless%27days"
+   },
+   "dishesTopic": [
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": true
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "抹茶拿铁",
+     "nameEn": "Matcha latte",
+     "must": false
+    },
+    {
+     "name": "炒蛋",
+     "nameEn": "Scrambled eggs",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：华夫饼、蛋糕、抹茶拿铁",
+    "Google reviewers often mention: Waffles, Cake, Matcha latte"
+   ]
+  },
+  {
+   "id": "conditorei-caf-gehlhaar",
+   "name": "Conditorei-Café Gehlhaar",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "甜点店",
+   "address": "Klarenthaler Str. 3, 65197 Rheingauviertel",
+   "lat": 50.0775792,
+   "lng": 8.2277547,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "手工巧克力",
+     "nameEn": "Pralines",
+     "orig": "Pralinen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "咖啡",
+     "nameEn": "Coffee",
+     "orig": "Kaffee",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "坚果小蛋糕",
+     "nameEn": "Nut tartlet",
+     "orig": "Nusstörtchen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "核桃奶油蛋糕和芝士蛋糕",
+     "nameEn": "Walnut cream cake & cheesecake",
+     "orig": "Walnusssahne Und Käsekuchen",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pastry shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 247,
+    "checked": "2026-12",
+    "topics": [
+     "marzipan (59)",
+     "Königsberg marzipan (14)",
+     "cozy atmosphere (11)",
+     "Cakes and tarts (4)",
+     "handcraft (12)",
+     "apricot-almond cake (2)",
+     "homemade marzipan (2)",
+     "poppy seed cake (2)",
+     "retro charm (3)",
+     "selection of chocolates (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Conditorei-Caf%C3%A9%20Gehlhaar%20Klarenthaler%20Str.%203%2C%2065197%20Rheingauviertel",
+    "quotes": [
+     "Moist, full of flavour, top ingredients, made with care."
+    ],
+    "quotesZh": [
+     "湿润、味道十足、食材顶级、用心制作。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Conditorei-Caf%C3%A9%20Gehlhaar"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（247 条评价）",
+    "Google 4.8 (247 reviews)"
+   ]
+  },
+  {
+   "id": "cafe-patisserie-chocolaterie",
+   "name": "Cafe Patisserie Chocolaterie",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Marktstraße 9, 65183 Wiesbaden",
+   "lat": 50.082408,
+   "lng": 8.240936,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "马卡龙",
+     "nameEn": "Macarons",
+     "must": true
+    },
+    {
+     "name": "小挞",
+     "nameEn": "Tartlets",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力小蛋糕",
+     "nameEn": "Chocolate tartlet",
+     "orig": "Schoko-törtchen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "小甜点",
+     "nameEn": "Petit Four",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolates",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 668,
+    "checked": "2026-12",
+    "topics": [
+     "macarons (123)",
+     "patisserie (28)",
+     "outdoor area (4)",
+     "petit fours (17)",
+     "tartlets (40)",
+     "chocolates (20)",
+     "desserts (56)",
+     "French patisserie (7)",
+     "cappuccino (19)",
+     "hot chocolate (14)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cafe%20Patisserie%20Chocolaterie%20Marktstra%C3%9Fe%209%2C%2065183%20Wiesbaden",
+    "quotes": [
+     "Nice food, reasonable price, super service and a great interior",
+     "The coffee tastes perfect all sweets and pastries are so yummy ."
+    ],
+    "quotesZh": [
+     "菜好，价格合理，服务超好，内饰很棒",
+     "咖啡味道完美，所有甜点和糕点都超好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Cafe%20Patisserie%20Chocolaterie"
+   },
+   "dishesTopic": [
+    {
+     "name": "马卡龙",
+     "nameEn": "Macarons",
+     "must": true
+    },
+    {
+     "name": "小挞",
+     "nameEn": "Tartlets",
+     "must": true
+    },
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolates",
+     "must": false
+    },
+    {
+     "name": "甜点",
+     "nameEn": "Desserts",
+     "must": false
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：马卡龙、小挞、巧克力",
+    "Google reviewers often mention: Macarons, Tartlets, Chocolates"
+   ]
+  },
+  {
+   "id": "der-wiener-kaffee",
+   "name": "Der Wiener Kaffee",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡店",
+   "address": "Ellenbogengasse 15, 65183 Wiesbaden",
+   "lat": 50.0814917,
+   "lng": 8.2400294,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    },
+    {
+     "name": "抹茶拿铁",
+     "nameEn": "Matcha latte",
+     "orig": "Macha Latte",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 166,
+    "checked": "2026-12",
+    "topics": [
+     "tea selection (5)",
+     "outdoor area (3)",
+     "Viennese coffee (2)",
+     "cake (12)",
+     "cappuccino (5)",
+     "friendly staff (16)",
+     "Viennese flair (2)",
+     "sweets (3)",
+     "atmosphere (24)",
+     "beans (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Der%20Wiener%20Kaffee%20Ellenbogengasse%2015%2C%2065183%20Wiesbaden",
+    "quotes": [
+     "Excellent coffee, great ambience, courteous service 👌",
+     "I ordered a vanilla latte and it was the best cup of coffee I've had."
+    ],
+    "quotesZh": [
+     "咖啡出色，环境很棒，服务有礼 👌",
+     "我点了香草拿铁，是我喝过最好的一杯咖啡。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Der%20Wiener%20Kaffee"
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、卡布奇诺",
+    "Google reviewers often mention: Cake, Cappuccino"
+   ]
+  },
+  {
+   "id": "the-friday-cupping-room",
+   "name": "THE FRIDAY Cupping Room",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Nerostraße 34, 65183 Wiesbaden",
+   "lat": 50.0879054,
+   "lng": 8.2397884,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巴西莓碗",
+     "nameEn": "Acai bowl",
+     "must": false
+    },
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": false
+    },
+    {
+     "name": "精品咖啡",
+     "nameEn": "Specialty coffee",
+     "must": false
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 237,
+    "checked": "2026-12",
+    "topics": [
+     "vegan options (12)",
+     "outdoor seating (3)",
+     "cake (32)",
+     "homemade cake (4)",
+     "acai bowl (3)",
+     "wraps (10)",
+     "carrot cake (3)",
+     "cozy cafe (10)",
+     "specialty coffee (4)",
+     "falafel (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=THE%20FRIDAY%20Cupping%20Room%20Nerostra%C3%9Fe%2034%2C%2065183%20Wiesbaden",
+    "quotes": [
+     "Cosy location, coffee made with passion and perfection and very friendly staff.",
+     "Tasty food, variety of single origin coffees and excellent atmosphere."
+    ],
+    "quotesZh": [
+     "位置温馨，咖啡做得用心完美，店员非常友好。",
+     "吃的好吃，单品咖啡种类多，氛围出色。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20THE%20FRIDAY%20Cupping%20Room"
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "巴西莓碗",
+     "nameEn": "Acai bowl",
+     "must": false
+    },
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": false
+    },
+    {
+     "name": "精品咖啡",
+     "nameEn": "Specialty coffee",
+     "must": false
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、巴西莓碗、胡萝卜蛋糕",
+    "Google reviewers often mention: Cake, Acai bowl, Carrot cake"
+   ]
+  },
+  {
+   "id": "dylan-harper-kaffeersterei",
+   "name": "DYLAN & HARPER Kaffeerösterei",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡烘焙",
+   "address": "Rüdesheimer Str. 14, 65197 Wiesbaden",
+   "lat": 50.0752995,
+   "lng": 8.2289303,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：Flat White",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee roastery",
+    "note": "Google reviewers often mention: Flat white",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 145,
+    "checked": "2026-12",
+    "topics": [
+     "barista course (15)",
+     "coffee bean selection (8)",
+     "latte art course (3)",
+     "in-house roast (3)",
+     "light roasts (2)",
+     "coffee variety (6)",
+     "suitable for advanced (2)",
+     "coffee bean info (2)",
+     "flat white (3)",
+     "Advent calendar (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=DYLAN%20%26%20HARPER%20Kaffeer%C3%B6sterei%20R%C3%BCdesheimer%20Str.%2014%2C%2065197%20Wiesbaden",
+    "quotes": [
+     "Excellent coffee with excellent service."
+    ],
+    "quotesZh": [
+     "咖啡出色，服务出色。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20DYLAN%20%26%20HARPER%20Kaffeer%C3%B6sterei"
+   },
+   "dishesTopic": [
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Flat White",
+    "Google reviewers often mention: Flat white"
+   ]
+  },
+  {
+   "id": "restaurant-weinhaus-sinz",
+   "name": "Restaurant Weinhaus Sinz",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "餐厅",
+   "address": "Herrnbergstraße 17, 65201 Frauenstein",
+   "lat": 50.062117,
+   "lng": 8.155928,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "烤鹿肉",
+     "nameEn": "Roast venison",
+     "orig": "Rehbraten",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸡油菌炸肉排",
+     "nameEn": "Schnitzel with chanterelles",
+     "orig": "Schnitzel Mit Pfifferlingen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "清炖牛肉",
+     "nameEn": "Tafelspitz",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海鲈鱼",
+     "nameEn": "Sea Bass",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 956,
+    "checked": "2026-12",
+    "topics": [
+     "goose leg (13)",
+     "modern rooms (7)",
+     "live music (7)",
+     "roast venison (3)",
+     "outdoor area (5)",
+     "school enrollment party (3)",
+     "Tafelspitz (5)",
+     "chanterelles (5)",
+     "wine house (9)",
+     "Christmas decorations (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Weinhaus%20Sinz%20Herrnbergstra%C3%9Fe%2017%2C%2065201%20Frauenstein"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Restaurant%20Weinhaus%20Sinz"
+   },
+   "dishesTopic": [
+    {
+     "name": "清炖牛肉",
+     "nameEn": "Tafelspitz",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：清炖牛肉",
+    "Google reviewers often mention: Tafelspitz"
+   ]
+  },
+  {
+   "id": "chateau-nero-weinstand",
+   "name": "Chateau Nero Weinstand",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "葡萄酒吧",
+   "address": "Löwenterrasse, der Mauer neben dem rechten Löwen folgen, Neroberg, 65193 Wiesbaden",
+   "lat": 50.0970739,
+   "lng": 8.2286095,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "奶酪面疙瘩",
+     "nameEn": "Käsespätzle",
+     "must": true
+    },
+    {
+     "name": "Neroberg 葡萄酒",
+     "nameEn": "Neroberg Wein",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "碱水结",
+     "nameEn": "Pretzel",
+     "must": false
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    },
+    {
+     "name": "雷司令",
+     "nameEn": "Riesling",
+     "must": false
+    },
+    {
+     "name": "白葡萄酒",
+     "nameEn": "White Wine",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Wine bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 675,
+    "checked": "2026-12",
+    "topics": [
+     "view over Wiesbaden (66)",
+     "mulled wine (17)",
+     "Käsespätzle (14)",
+     "city view (13)",
+     "pretzel (6)",
+     "cheese board (6)",
+     "homemade lemonade (2)",
+     "great addition to Wiesbaden (2)",
+     "Riesling (3)",
+     "sundowner (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Chateau%20Nero%20Weinstand%20L%C3%B6wenterrasse%2C%20der%20Mauer%20neben%20dem%20rechten%20L%C3%B6wen%20folgen%2C%20Neroberg%2C%2065193%20Wiesbaden",
+    "quotes": [
+     "Great place to sit and drink beautiful wine while enjoying the scenery"
+    ],
+    "quotesZh": [
+     "坐下来边看风景边喝好葡萄酒的好地方"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Chateau%20Nero%20Weinstand"
+   },
+   "dishesTopic": [
+    {
+     "name": "奶酪面疙瘩",
+     "nameEn": "Käsespätzle",
+     "must": true
+    },
+    {
+     "name": "碱水结",
+     "nameEn": "Pretzel",
+     "must": false
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    },
+    {
+     "name": "雷司令",
+     "nameEn": "Riesling",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：奶酪面疙瘩、碱水结、自制柠檬水",
+    "Google reviewers often mention: Käsespätzle, Pretzel, Homemade lemonade"
+   ]
+  },
+  {
+   "id": "melody-party-box-wiesbaden-a",
+   "name": "Melody Party Box - Wiesbaden (alle Räume Klimatisiert)",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "Karaoke bar",
+   "address": "Taunusstraße 27, 65183 Wiesbaden",
+   "lat": 50.087995,
+   "lng": 8.2414813,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "浓缩咖啡马天尼",
+     "nameEn": "Espresso Martini",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Karaoke bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 223,
+    "checked": "2026-12",
+    "topics": [
+     "private rooms (5)",
+     "karaoke party room (2)",
+     "music selection (3)",
+     "karaoke singing (5)",
+     "song selection (13)",
+     "birthday party (14)",
+     "flexible room layout (2)",
+     "modern decor (4)",
+     "karaoke machine (3)",
+     "ordering via tablet (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Melody%20Party%20Box%20-%20Wiesbaden%20%28alle%20R%C3%A4ume%20Klimatisiert%29%20Taunusstra%C3%9Fe%2027%2C%2065183%20Wiesbaden",
+    "quotes": [
+     "The food is wonderful, the atmosphere is so good."
+    ],
+    "quotesZh": [
+     "菜美好，氛围很好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Melody%20Party%20Box%20-%20Wiesbaden%20%28alle%20R%C3%A4ume%20Klimatisiert%29"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（223 条评价）",
+    "Google 4.9 (223 reviews)"
+   ]
+  },
+  {
+   "id": "sbagliato",
+   "name": "sbagliato",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Mauergasse 9, 65183 Wiesbaden",
+   "lat": 50.0811908,
+   "lng": 8.2412774,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "Aperol Spritz",
+     "nameEn": "Aperol Spritz",
+     "must": true
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "must": true
+    },
+    {
+     "name": "尼格罗尼",
+     "nameEn": "Negroni",
+     "orig": "Aperitif Negroni",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其咖啡",
+     "nameEn": "Turkish Coffee",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "香槟",
+     "nameEn": "Champagne",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 152,
+    "checked": "2026-12",
+    "topics": [
+     "Aperol Spritz (10)",
+     "aperitif (16)",
+     "espresso (10)",
+     "after-work bar (2)",
+     "Italian flair (6)",
+     "aperitivo bar (6)",
+     "friendly owner (6)",
+     "atmosphere (36)",
+     "cozy bar (2)",
+     "coffee specialties (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=sbagliato%20Mauergasse%209%2C%2065183%20Wiesbaden"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20sbagliato"
+   },
+   "dishesTopic": [
+    {
+     "name": "Aperol Spritz",
+     "nameEn": "Aperol Spritz",
+     "must": true
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Aperol Spritz、意式浓缩",
+    "Google reviewers often mention: Aperol Spritz, Espresso"
+   ]
+  },
+  {
+   "id": "jit-s-thai-bar-wiesbaden",
+   "name": "Jit`s Thai Bar - Wiesbaden",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Mauritiusstraße 12, 65183 Wiesbaden",
+   "lat": 50.081727,
+   "lng": 8.2370214,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "激情海岸",
+     "nameEn": "Sex on the Beach",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "迈泰",
+     "nameEn": "Mai Tai",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 272,
+    "checked": "2026-12",
+    "topics": [
+     "karaoke (42)",
+     "song selection (15)",
+     "music quality (3)",
+     "cocktails (28)",
+     "basement bar (2)",
+     "clean restrooms (4)",
+     "polite staff (4)",
+     "mixed crowd (2)",
+     "birthday party (3)",
+     "warm welcome (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Jit%60s%20Thai%20Bar%20-%20Wiesbaden%20Mauritiusstra%C3%9Fe%2012%2C%2065183%20Wiesbaden"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Jit%60s%20Thai%20Bar%20-%20Wiesbaden"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒",
+    "Google reviewers often mention: Cocktails"
+   ]
+  },
+  {
+   "id": "b34-bar-shisha-lounge-wiesba",
+   "name": "B34 BAR",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "水烟吧",
+   "address": "Bleichstraße 34, 65183 Wiesbaden",
+   "lat": 50.0805601,
+   "lng": 8.2317748,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.7 分（402 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hookah bar",
+    "note": "Google 4.7 (402 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 402,
+    "checked": "2026-12",
+    "topics": [
+     "hookah bar (29)",
+     "shisha flavor (4)",
+     "modern design (3)",
+     "game tables (2)",
+     "clean restrooms (2)",
+     "atmosphere (43)",
+     "friendly staff (7)",
+     "modern location (2)",
+     "cozy (5)",
+     "women-friendly (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=B34%20BAR%20Bleichstra%C3%9Fe%2034%2C%2065183%20Wiesbaden"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20B34%20BAR"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（402 条评价）",
+    "Google 4.7 (402 reviews)"
+   ]
+  },
+  {
+   "id": "flavours",
+   "name": "Flavours",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "水烟吧",
+   "address": "Dotzheimer Str. 13, 65185 Wiesbaden",
+   "lat": 50.078961,
+   "lng": 8.2344204,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.9 分（110 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hookah bar",
+    "note": "Google 4.9 (110 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 110,
+    "checked": "2026-12",
+    "topics": [
+     "pipe smoking (3)",
+     "hookah bar (5)",
+     "tobacco selection (2)",
+     "opening hours (2)",
+     "whistle (5)",
+     "atmosphere (9)",
+     "polite (2)",
+     "staff (2)",
+     "overall experience (2)",
+     "Evening (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Flavours%20Dotzheimer%20Str.%2013%2C%2065185%20Wiesbaden"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Flavours"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（110 条评价）",
+    "Google 4.9 (110 reviews)"
+   ]
+  },
+  {
+   "id": "fusion-124",
+   "name": "Fusion 124",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Goebenstraße 18, 65195 Wiesbaden",
+   "lat": 50.0792441,
+   "lng": 8.2264617,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "荔枝马天尼",
+     "nameEn": "Lychee Martini",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "金汤力",
+     "nameEn": "Gin Tonic",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡胸肉",
+     "nameEn": "Chicken breast",
+     "orig": "Guhnchenbrust",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 102,
+    "checked": "2026-12",
+    "topics": [
+     "unusual cocktails (8)",
+     "custom cocktails (5)",
+     "house-made gins (2)",
+     "welcoming staff (5)",
+     "drink presentation (4)",
+     "homemade infused spirits (2)",
+     "homemade food (2)",
+     "insider tip (5)",
+     "attention to detail (3)",
+     "special glasses (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Fusion%20124%20Goebenstra%C3%9Fe%2018%2C%2065195%20Wiesbaden",
+    "quotes": [
+     "Great service, food, and vibe all in one place!",
+     "I suggest the garlic chicken wings, calamari, fish nuggets, grilled peppers..."
+    ],
+    "quotesZh": [
+     "服务、菜和氛围一站俱全！",
+     "推荐蒜香鸡翅、炸鱿鱼、鱼块、烤辣椒……"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Fusion%20124"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（102 条评价）",
+    "Google 4.9 (102 reviews)"
+   ]
+  },
+  {
+   "id": "scotch-n-soda-wiesbaden",
+   "name": "Scotch 'n’ Soda - Wiesbaden",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒馆",
+   "address": "Goldgasse 9, 65183 Wiesbaden",
+   "lat": 50.08394,
+   "lng": 8.240887,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    },
+    {
+     "name": "健力士黑啤",
+     "nameEn": "Guinness",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸鱼薯条",
+     "nameEn": "Fish and Chips",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "猫王汉堡",
+     "nameEn": "Elvis Presley Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "爱尔兰炖肉",
+     "nameEn": "Irish Stew",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pub",
+    "note": null,
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 1631,
+    "checked": "2026-12",
+    "topics": [
+     "whisky selection (132)",
+     "schnitzel (27)",
+     "outdoor seating (16)",
+     "haggis (15)",
+     "burger (69)",
+     "people watching (3)",
+     "Irish pub (8)",
+     "Paris burger (2)",
+     "Irish Stew (2)",
+     "Volume (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Scotch%20%27n%E2%80%99%20Soda%20-%20Wiesbaden%20Goldgasse%209%2C%2065183%20Wiesbaden",
+    "quotes": [
+     "Great service, food and a funky quirky atmosphere with fun owners.",
+     "Nice location, tasty beer, funny russian waitress!"
+    ],
+    "quotesZh": [
+     "服务、菜都很好，氛围古怪有趣，老板很好玩。",
+     "位置好，啤酒好喝，俄罗斯女服务员很风趣！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Scotch%20%27n%E2%80%99%20Soda%20-%20Wiesbaden"
+   },
+   "dishesTopic": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸肉排、汉堡",
+    "Google reviewers often mention: Schnitzel, Burger"
+   ]
+  },
+  {
+   "id": "bckerbrunnen-die-altstadtkne",
+   "name": "Bäckerbrunnen „Die Altstadtkneipe“",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒馆",
+   "address": "Grabenstraße 28, 65183 Wiesbaden",
+   "lat": 50.0834451,
+   "lng": 8.2406509,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "火鸡蘑菇配薯饼",
+     "nameEn": "Turkey with mushrooms & hash browns",
+     "orig": "Turkey with Mushrooms and Hash Bro",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "淡色拉格",
+     "nameEn": "Helles",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "科隆啤酒",
+     "nameEn": "Kölsch on tap",
+     "orig": "Kölsch Vom Fass",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pub",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 1250,
+    "checked": "2026-12",
+    "topics": [
+     "schnitzel (56)",
+     "German cuisine (40)",
+     "outdoor area (24)",
+     "pork knuckle (14)",
+     "old town pub (9)",
+     "home-style cooking (20)",
+     "mushroom schnitzel with cream sauce (5)",
+     "BBQ schnitzel (5)",
+     "Bäckerbrunnen (6)",
+     "Frankfurter schnitzel (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=B%C3%A4ckerbrunnen%20%E2%80%9EDie%20Altstadtkneipe%E2%80%9C%20Grabenstra%C3%9Fe%2028%2C%2065183%20Wiesbaden",
+    "quotes": [
+     "We ordered hearty soup, schnitzel, and finished with desert.",
+     "Comfy atmosphere, kind and smiling staff, and very tasty food."
+    ],
+    "quotesZh": [
+     "我们点了浓汤、炸肉排，最后来了甜点。",
+     "氛围舒服，店员亲切爱笑，菜非常好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20B%C3%A4ckerbrunnen%20%E2%80%9EDie%20Altstadtkneipe%E2%80%9C"
+   },
+   "dishesTopic": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸肉排、烤猪肘",
+    "Google reviewers often mention: Schnitzel, Pork knuckle"
+   ]
+  }
+ ]
 }

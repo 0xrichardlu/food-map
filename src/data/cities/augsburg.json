@@ -2331,7 +2331,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1%20Taverna%20Ikaros"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Tapas",
+    "Google reviewers often mention: Tapas"
+   ]
   },
   {
    "id": "azsteakas",
@@ -2384,7 +2395,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1%20Azsteakas"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西冷牛排",
+    "Google reviewers often mention: Rump steak"
+   ]
   },
   {
    "id": "exotiko-eat-creative",
@@ -2442,7 +2464,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1%20Exotiko%20Eat%20Creative"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    },
+    {
+     "name": "扁豆汤",
+     "nameEn": "Lentil soup",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：果仁蜜饼、扁豆汤",
+    "Google reviewers often mention: Baklava, Lentil soup"
+   ]
   },
   {
    "id": "restaurant-pamir",
@@ -2495,7 +2533,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1%20Restaurant%20Pamir"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤肉拼盘",
+    "Google reviewers often mention: Grill platter"
+   ]
   },
   {
    "id": "el-rincon",
@@ -2563,7 +2612,33 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1%20El%20Rincon"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "must": false
+    },
+    {
+     "name": "肋眼牛排",
+     "nameEn": "Entrecôte",
+     "must": false
+    },
+    {
+     "name": "炭烤",
+     "nameEn": "Charcoal grill",
+     "must": false
+    },
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：阿根廷馅饼、肋眼牛排、炭烤",
+    "Google reviewers often mention: Empanadas, Entrecôte, Charcoal grill"
+   ]
   },
   {
    "id": "don-pablo",
@@ -2577,18 +2652,46 @@
    "price": "€",
    "dishes": [
     {
+     "name": "巴西黑豆炖肉",
+     "nameEn": "Feijoada",
+     "orig": "Feijoada Bowl",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "西班牙海鲜饭",
      "nameEn": "Paella",
      "must": false
+    },
+    {
+     "name": "西班牙土豆蛋饼",
+     "nameEn": "Tortilla Española",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "西班牙炖牛肉",
+     "nameEn": "Estofado de Carne",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜饭",
+     "nameEn": "Seafood paella",
+     "orig": "Paella Marinera",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：西班牙海鲜饭",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Brazilian",
-    "note": "Google reviewers often mention: Paella",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2609,14 +2712,31 @@
      "Portuguese dishes (2)",
      "casual chat (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Don%20Pablo%20Stadtmarkt%2C%20Fleischhalle%2C%20Fuggerstra%C3%9Fe%2012a%2C%2086150%20Augsburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Don%20Pablo%20Stadtmarkt%2C%20Fleischhalle%2C%20Fuggerstra%C3%9Fe%2012a%2C%2086150%20Augsburg",
+    "quotes": [
+     "The food is so tasty and the service is great!"
+    ],
+    "quotesZh": [
+     "菜太好吃了，服务很棒！"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1%20Don%20Pablo"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "西班牙海鲜饭",
+     "nameEn": "Paella",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西班牙海鲜饭",
+    "Google reviewers often mention: Paella"
+   ]
   },
   {
    "id": "bodega-la-bomba",
@@ -2630,18 +2750,41 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "西班牙海鲜饭",
+     "nameEn": "Paella",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "肉丸",
+     "nameEn": "Meatballs",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "桑格利亚酒",
+     "nameEn": "Sangria",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Tapas bar",
-    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -2662,14 +2805,31 @@
      "Spanish cuisine (9)",
      "cocktails (16)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Bodega%20La%20Bomba%20Afrawald%202%2C%2086150%20Augsburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Bodega%20La%20Bomba%20Afrawald%202%2C%2086150%20Augsburg",
+    "quotes": [
+     "Nice tapas, friendly people!"
+    ],
+    "quotesZh": [
+     "tapas 不错，人友好！"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1%20Bodega%20La%20Bomba"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
   },
   {
    "id": "kokochi-sushi-pan-asian-kitc",
@@ -2691,15 +2851,43 @@
      "name": "寿司",
      "nameEn": "Sushi",
      "must": true
+    },
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "orig": "Knusprige Ente",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "咖喱鸡",
+     "nameEn": "Chicken curry",
+     "orig": "Curry Huhn",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "刺身",
+     "nameEn": "Sashimi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：鸭肉、寿司",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Fusion",
-    "note": "Google reviewers often mention: Duck, Sushi",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2720,14 +2908,38 @@
      "individual requests (4)",
      "spectacular presentation (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=KOKOCHI%20Sushi%20%26%20Pan%20Asian%20Kitchen%20Franz-Kobinger-Stra%C3%9Fe%205%2C%2086157%20Pfersee"
+    "url": "https://www.google.com/maps/search/?api=1&query=KOKOCHI%20Sushi%20%26%20Pan%20Asian%20Kitchen%20Franz-Kobinger-Stra%C3%9Fe%205%2C%2086157%20Pfersee",
+    "quotes": [
+     "Great place for Asian food and fresh sushi.",
+     "Nice food and yummy with good atmosphere in the restaurant."
+    ],
+    "quotesZh": [
+     "吃亚洲菜和新鲜寿司的好地方。",
+     "菜好吃，餐厅氛围好。"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1%20KOKOCHI%20Sushi%20%26%20Pan%20Asian%20Kitchen"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸭肉、寿司",
+    "Google reviewers often mention: Duck, Sushi"
+   ]
   },
   {
    "id": "pars-restaurant",
@@ -2744,15 +2956,43 @@
      "name": "旋转烤肉 Döner",
      "nameEn": "Doner kebab",
      "must": true
+    },
+    {
+     "name": "波斯烤鸡肉串配烤肉",
+     "nameEn": "Joojeh soltani",
+     "orig": "Djuje Soltani",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "阿富汗抓饭配羊腿",
+     "nameEn": "Kabuli palaw with lamb shank",
+     "orig": "Ghabuli Palau Ba Mahitsche",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "阿富汗馅饼",
+     "nameEn": "Bolani",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "波斯烤肉饭盒",
+     "nameEn": "Koobideh box",
+     "orig": "Kubideh-Box",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：旋转烤肉 Döner",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Persian",
-    "note": "Google reviewers often mention: Doner kebab",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2773,14 +3013,31 @@
      "flatbread (2)",
      "carrots (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Pars%20Restaurant%20%D8%B1%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%86%20%D9%BE%D8%A7%D8%B1%D8%B3%20Wolfgangstra%C3%9Fe%201%2C%2086153%20Augsburg-Oberhausen"
+    "url": "https://www.google.com/maps/search/?api=1&query=Pars%20Restaurant%20%D8%B1%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%86%20%D9%BE%D8%A7%D8%B1%D8%B3%20Wolfgangstra%C3%9Fe%201%2C%2086153%20Augsburg-Oberhausen",
+    "quotes": [
+     "A small restaurant with delicious and reasonably priced food."
+    ],
+    "quotesZh": [
+     "小餐厅，菜好吃，价格合理。"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1%20Pars%20Restaurant%20%D8%B1%D8%B3%D8%AA%D9%88%D8%B1%D8%A7%D9%86%20%D9%BE%D8%A7%D8%B1%D8%B3"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：旋转烤肉 Döner",
+    "Google reviewers often mention: Doner kebab"
+   ]
   },
   {
    "id": "eiscaf-crema-gelato",
@@ -2799,6 +3056,13 @@
      "must": true
     },
     {
+     "name": "意式冰淇淋",
+     "nameEn": "Gelato",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "开心果冰淇淋",
      "nameEn": "Pistachio ice cream",
      "must": false
@@ -2807,15 +3071,29 @@
      "name": "纯素冰淇淋",
      "nameEn": "Vegan ice cream",
      "must": false
+    },
+    {
+     "name": "草莓圣代",
+     "nameEn": "Strawberry Sundae",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "雪葩",
+     "nameEn": "Sorbet",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：自制冰淇淋、开心果冰淇淋、纯素冰淇淋",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Ice cream shop",
-    "note": "Google reviewers often mention: Homemade ice cream, Pistachio ice cream, Vegan ice cream",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2843,7 +3121,28 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1%20Eiscaf%C3%A9%20Crema%20Gelato"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "自制冰淇淋",
+     "nameEn": "Homemade ice cream",
+     "must": true
+    },
+    {
+     "name": "开心果冰淇淋",
+     "nameEn": "Pistachio ice cream",
+     "must": false
+    },
+    {
+     "name": "纯素冰淇淋",
+     "nameEn": "Vegan ice cream",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：自制冰淇淋、开心果冰淇淋、纯素冰淇淋",
+    "Google reviewers often mention: Homemade ice cream, Pistachio ice cream, Vegan ice cream"
+   ]
   },
   {
    "id": "zhem",
@@ -2865,15 +3164,43 @@
      "name": "三明治",
      "nameEn": "Sandwiches",
      "must": true
+    },
+    {
+     "name": "牛肉烤吐司",
+     "nameEn": "Grand Beef Toast",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其风干牛肉吐司",
+     "nameEn": "Pastirma Toast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "素食芝麻圈三明治",
+     "nameEn": "Vegetarian simit",
+     "orig": "Simit Turko Vegetarisch",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌鱼肉碗",
+     "nameEn": "House fish bowl",
+     "orig": "Fischgefälligst Bowl",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：华夫饼、三明治",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Waffles, Sandwiches",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2894,14 +3221,38 @@
      "ottoman toast (4)",
      "sesame sauce (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=zhem%20Hermanstra%C3%9Fe%203%2C%2086150%20Augsburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=zhem%20Hermanstra%C3%9Fe%203%2C%2086150%20Augsburg",
+    "quotes": [
+     "The place offer a range of sandwiches and healthy vibrant bowls combinations.",
+     "Very friendly staff, tasty food and coffee"
+    ],
+    "quotesZh": [
+     "有各种三明治和健康缤纷的饭碗组合。",
+     "店员非常友好，吃的和咖啡都好"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1%20zhem"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": true
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：华夫饼、三明治",
+    "Google reviewers often mention: Waffles, Sandwiches"
+   ]
   },
   {
    "id": "viva-bckerei-und-konditorei",
@@ -2928,15 +3279,36 @@
      "name": "可颂",
      "nameEn": "Croissants",
      "must": false
+    },
+    {
+     "name": "肉馅酥饼",
+     "nameEn": "Meat Burek",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "苹果卷",
+     "nameEn": "Strudel",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：巴尔干肉馅酥饼 Burek、巴尔干烤肉卷、可颂",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bakery",
-    "note": "Google reviewers often mention: Burek, Cevapcici, Croissants",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2957,14 +3329,43 @@
      "fresh rolls (2)",
      "selection of baked goods (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Viva%20B%C3%A4ckerei%20und%20Konditorei%20Friedberger%20Str.%20125%2C%2086163%20Hochzoll"
+    "url": "https://www.google.com/maps/search/?api=1&query=Viva%20B%C3%A4ckerei%20und%20Konditorei%20Friedberger%20Str.%20125%2C%2086163%20Hochzoll",
+    "quotes": [
+     "The food is good, prices are very competitive and the service is ok.",
+     "Great place, friendly and helpful employees and most importantly delicious food!"
+    ],
+    "quotesZh": [
+     "菜好，价格很有竞争力，服务还行。",
+     "很棒的地方，员工友好热心，最重要的是菜好吃！"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1%20Viva%20B%C3%A4ckerei%20und%20Konditorei"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "巴尔干肉馅酥饼 Burek",
+     "nameEn": "Burek",
+     "must": true
+    },
+    {
+     "name": "巴尔干烤肉卷",
+     "nameEn": "Cevapcici",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：巴尔干肉馅酥饼 Burek、巴尔干烤肉卷、可颂",
+    "Google reviewers often mention: Burek, Cevapcici, Croissants"
+   ]
   },
   {
    "id": "chocolaterie-bitter-sweet",
@@ -2977,6 +3378,85 @@
    "lng": 10.9012089,
    "price": "€€",
    "dishes": [
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolates",
+     "must": true
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "must": true
+    },
+    {
+     "name": "冰淇淋",
+     "nameEn": "Ice cream",
+     "orig": "Eis",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "手工巧克力",
+     "nameEn": "Pralines",
+     "orig": "Pralinen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "orig": "Heiße Schokolade",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "开心果冰淇淋",
+     "nameEn": "Pistachio ice cream",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chocolate shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 377,
+    "checked": "2026-12",
+    "topics": [
+     "chocolates (43)",
+     "espresso (18)",
+     "espresso with praline (2)",
+     "pistachio ice cream (2)",
+     "homemade ice cream (2)",
+     "hot chocolate (10)",
+     "helpful saleswoman (2)",
+     "lemonade (3)",
+     "cafe (28)",
+     "cute shop (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Chocolaterie%20Bitter%20Sweet%20Vorderer%20Lech%2018%2C%2086150%20Augsburg",
+    "quotes": [
+     "Huge choice of delicious chocolates and coffee."
+    ],
+    "quotesZh": [
+     "好吃的巧克力和咖啡选择超多。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1%20Chocolaterie%20Bitter%20Sweet"
+   },
+   "dishesTopic": [
     {
      "name": "巧克力",
      "nameEn": "Chocolates",
@@ -3003,41 +3483,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：巧克力、意式浓缩、开心果冰淇淋",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Chocolate shop",
-    "note": "Google reviewers often mention: Chocolates, Espresso, Pistachio ice cream",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.9,
-    "count": 377,
-    "checked": "2026-12",
-    "topics": [
-     "chocolates (43)",
-     "espresso (18)",
-     "espresso with praline (2)",
-     "pistachio ice cream (2)",
-     "homemade ice cream (2)",
-     "hot chocolate (10)",
-     "helpful saleswoman (2)",
-     "lemonade (3)",
-     "cafe (28)",
-     "cute shop (8)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Chocolaterie%20Bitter%20Sweet%20Vorderer%20Lech%2018%2C%2086150%20Augsburg"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1%20Chocolaterie%20Bitter%20Sweet"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：巧克力、意式浓缩、开心果冰淇淋",
+    "Google reviewers often mention: Chocolates, Espresso, Pistachio ice cream"
+   ]
   },
   {
    "id": "caf-cabresso",
@@ -3056,23 +3505,46 @@
      "must": true
     },
     {
+     "name": "意式早餐",
+     "nameEn": "Italian breakfast",
+     "orig": "Italienisches Frühstück",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "美式早餐",
+     "nameEn": "American breakfast",
+     "orig": "Amerikanisches Frühstück",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "火焰薄饼",
-     "nameEn": "Flammkuchen",
-     "must": false
+     "nameEn": "Tarte flambée",
+     "orig": "Flammkuchen",
+     "must": false,
+     "src": "menu"
     },
     {
      "name": "卡布奇诺",
      "nameEn": "Cappuccino",
      "must": false
+    },
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "orig": "Heiße Schokolade",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：蛋糕、火焰薄饼、卡布奇诺",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Cake, Flammkuchen, Cappuccino",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3093,14 +3565,41 @@
      "cappuccino (6)",
      "modern cafe (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Cabresso%20G%C3%B6gginger%20Str.%2090%2C%2086199%20G%C3%B6ggingen"
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Cabresso%20G%C3%B6gginger%20Str.%2090%2C%2086199%20G%C3%B6ggingen",
+    "quotes": [
+     "Great choice of food and tastes great too- My son loved the ice cream!"
+    ],
+    "quotesZh": [
+     "吃的选择多，味道也好——我儿子很爱这里的冰淇淋！"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1%20Caf%C3%A9%20Cabresso"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": false
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、火焰薄饼、卡布奇诺",
+    "Google reviewers often mention: Cake, Flammkuchen, Cappuccino"
+   ]
   },
   {
    "id": "yard-coffee",
@@ -3124,23 +3623,41 @@
      "must": true
     },
     {
-     "name": "卡布奇诺",
-     "nameEn": "Cappuccino",
-     "must": false
+     "name": "馥芮白",
+     "nameEn": "Flat White",
+     "orig": null,
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "布朗尼",
-     "nameEn": "Brownie",
-     "must": false
+     "name": "覆盆子冰抹茶",
+     "nameEn": "Iced Matcha Raspberry",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可塔朵",
+     "nameEn": "Cortado",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "抹茶拿铁",
+     "nameEn": "Matcha Latte",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：肉桂面包 Franzbrötchen、蛋糕、卡布奇诺",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Franzbrötchen, Cake, Cappuccino",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3161,14 +3678,48 @@
      "vegan cake (2)",
      "wine spritzer (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Yard%20Coffee%20Obstmarkt%206%2C%2086152%20Augsburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Yard%20Coffee%20Obstmarkt%206%2C%2086152%20Augsburg",
+    "quotes": [
+     "Quality coffee, friendly service and great atmosphere.",
+     "“The place was amazing 🌟 Delicious food, great service, and such a cozy vibe."
+    ],
+    "quotesZh": [
+     "咖啡有品质，服务友好，氛围很棒。",
+     "\"地方超棒 🌟 吃的好吃，服务很棒，氛围很温馨。"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1%20Yard%20Coffee"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "肉桂面包 Franzbrötchen",
+     "nameEn": "Franzbrötchen",
+     "must": true
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    },
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownie",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：肉桂面包 Franzbrötchen、蛋糕、卡布奇诺",
+    "Google reviewers often mention: Franzbrötchen, Cake, Cappuccino"
+   ]
   },
   {
    "id": "la-boulangerie",
@@ -3190,15 +3741,43 @@
      "name": "法式咸派",
      "nameEn": "Quiche",
      "must": true
+    },
+    {
+     "name": "柠檬挞",
+     "nameEn": "Lemon Tartlet",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "普罗旺斯叶子面包",
+     "nameEn": "Fougasse",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "闪电泡芙",
+     "nameEn": "Éclairs",
+     "orig": "Eclaires",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "开心果冰淇淋",
+     "nameEn": "Pistachio ice cream",
+     "orig": "Eis Pistatie",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：可颂、法式咸派",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bakery",
-    "note": "Google reviewers often mention: Croissants, Quiche",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3219,14 +3798,36 @@
      "fougasse (2)",
      "French flair (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=La%20Boulangerie%20Augsburger%20Str.%2040%2C%2086157%20Pfersee"
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Boulangerie%20Augsburger%20Str.%2040%2C%2086157%20Pfersee",
+    "quotes": [
+     "Tasty food and the staff was super nice."
+    ],
+    "quotesZh": [
+     "吃的好吃，店员超好。"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1%20La%20Boulangerie"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "法式咸派",
+     "nameEn": "Quiche",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可颂、法式咸派",
+    "Google reviewers often mention: Croissants, Quiche"
+   ]
   },
   {
    "id": "4-bites-augsburg",
@@ -3248,15 +3849,43 @@
      "name": "珍珠奶茶",
      "nameEn": "Bubble tea",
      "must": true
+    },
+    {
+     "name": "茉莉绿奶茶",
+     "nameEn": "Green Jasmin Milk Tea",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "黑椒牛肉",
+     "nameEn": "Pepper Beef",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "豆腐越南法包",
+     "nameEn": "Bánh Mì Tofu",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "抹茶包",
+     "nameEn": "Matcha Bao",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：越南法棍 Bánh mì、珍珠奶茶",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Food court",
-    "note": "Google reviewers often mention: Banh mi, Bubble tea",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3277,14 +3906,36 @@
      "Bánh mì with tofu (2)",
      "matcha mochi (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=4%20Bites%20Augsburg%20Karlstra%C3%9Fe%2C%20Steingasse%2015%2C%2086150%20Augsburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=4%20Bites%20Augsburg%20Karlstra%C3%9Fe%2C%20Steingasse%2015%2C%2086150%20Augsburg",
+    "quotes": [
+     "Friendly staff, cute design and solid bubble tea!"
+    ],
+    "quotesZh": [
+     "店员友好，设计可爱，珍珠奶茶扎实好喝！"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1%204%20Bites%20Augsburg"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "越南法棍 Bánh mì",
+     "nameEn": "Banh mi",
+     "must": true
+    },
+    {
+     "name": "珍珠奶茶",
+     "nameEn": "Bubble tea",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：越南法棍 Bánh mì、珍珠奶茶",
+    "Google reviewers often mention: Banh mi, Bubble tea"
+   ]
   },
   {
    "id": "n8-nachtstallung-restaurant",
@@ -3301,15 +3952,43 @@
      "name": "披萨",
      "nameEn": "Pizza",
      "must": true
+    },
+    {
+     "name": "意式烤面包",
+     "nameEn": "Bruschetta",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "意式前菜拼盘",
+     "nameEn": "Antipasto",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "尼格罗尼",
+     "nameEn": "Negroni",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼酱小牛肉",
+     "nameEn": "Vitello Tonnato",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：披萨",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Pizza",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3330,14 +4009,33 @@
      "pizza (45)",
      "attentive staff (13)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=N8%20NachtStallung%20Restaurant%20Johannes-Haag-Stra%C3%9Fe%2036%2C%2086153%20Augsburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=N8%20NachtStallung%20Restaurant%20Johannes-Haag-Stra%C3%9Fe%2036%2C%2086153%20Augsburg",
+    "quotes": [
+     "We ordered a pasta dish and a pizza.",
+     "Great portions, food very tasty, unique space."
+    ],
+    "quotesZh": [
+     "我们点了一份意面和一份披萨。",
+     "分量足，菜非常好吃，空间独特。"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1%20N8%20NachtStallung%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "披萨",
+     "nameEn": "Pizza",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：披萨",
+    "Google reviewers often mention: Pizza"
+   ]
   },
   {
    "id": "lennox-cafe-lounge-food",
@@ -3390,7 +4088,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1%20Lennox%20Cafe-Lounge-Food"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "啤酒",
+     "nameEn": "Beer",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：啤酒",
+    "Google reviewers often mention: Beer"
+   ]
   },
   {
    "id": "gaststtte-kulperhtte",
@@ -3404,18 +4113,41 @@
    "price": "€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "淡色拉格",
+     "nameEn": "Helles",
+     "orig": "Helles Bier",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "洋葱香肠沙拉",
+     "nameEn": "Sausage salad",
+     "orig": "Wurstsalat Mit Zwiebeln Und",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巴伐利亚炭烤鱼串",
+     "nameEn": "Steckerlfisch",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "咖喱香肠配薯条",
+     "nameEn": "Currywurst with fries",
+     "orig": "Currywurst Mit Pommes Frites",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.6 分（2,580 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Beer garden",
-    "note": "Google 4.6 (2,580 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3436,14 +4168,33 @@
      "sausage salad (14)",
      "vegan currywurst (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Gastst%C3%A4tte%20Kulperh%C3%BCtte%20Pfarrer-Bogner-Stra%C3%9Fe%200%2C%2086199%20G%C3%B6ggingen"
+    "url": "https://www.google.com/maps/search/?api=1&query=Gastst%C3%A4tte%20Kulperh%C3%BCtte%20Pfarrer-Bogner-Stra%C3%9Fe%200%2C%2086199%20G%C3%B6ggingen",
+    "quotes": [
+     "Great food, great drinks and great location!",
+     "Very romantic place with delicious coffee and caramel ice cream!"
+    ],
+    "quotesZh": [
+     "菜很棒，饮品很棒，位置很棒！",
+     "非常浪漫的地方，咖啡和焦糖冰淇淋好吃！"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1%20Gastst%C3%A4tte%20Kulperh%C3%BCtte"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（2,580 条评价）",
+    "Google 4.6 (2,580 reviews)"
+   ]
   },
   {
    "id": "the-drunken-monkey-augsburg",
@@ -3457,6 +4208,13 @@
    "price": "€",
    "dishes": [
     {
+     "name": "精酿啤酒",
+     "nameEn": "Craft beer",
+     "orig": "Craft Bier",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "啤酒品鉴",
      "nameEn": "Beer tasting",
      "must": false
@@ -3465,15 +4223,29 @@
      "name": "金酒",
      "nameEn": "Gin",
      "must": false
+    },
+    {
+     "name": "鲜酿精酿啤酒",
+     "nameEn": "Craft Beer on Tap",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "世涛黑啤",
+     "nameEn": "Stout",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：啤酒品鉴、金酒",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bar",
-    "note": "Google reviewers often mention: Beer tasting, Gin",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3494,14 +4266,38 @@
      "beer bar (3)",
      "Gin (6)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=THE%20DRUNKEN%20MONKEY%20-%20Augsburg%20Auf%20dem%20Rain%205%2C%2086150%20Augsburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=THE%20DRUNKEN%20MONKEY%20-%20Augsburg%20Auf%20dem%20Rain%205%2C%2086150%20Augsburg",
+    "quotes": [
+     "Lovely craft beer pub with a good choice and very friendly service!",
+     "Great craft beer variety, very good music and very friendly staff."
+    ],
+    "quotesZh": [
+     "可爱的精酿啤酒吧，选择多，服务非常友好！",
+     "精酿啤酒种类多，音乐很好，店员非常友好。"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1%20THE%20DRUNKEN%20MONKEY%20-%20Augsburg"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "啤酒品鉴",
+     "nameEn": "Beer tasting",
+     "must": false
+    },
+    {
+     "name": "金酒",
+     "nameEn": "Gin",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：啤酒品鉴、金酒",
+    "Google reviewers often mention: Beer tasting, Gin"
+   ]
   }
  ]
 }

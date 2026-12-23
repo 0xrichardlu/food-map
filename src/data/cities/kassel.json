@@ -1,0 +1,6104 @@
+{
+ "id": "kassel",
+ "name": "卡塞尔",
+ "nameEn": "Kassel",
+ "state": "HE",
+ "updated": "2026-12-22",
+ "minRating": 4.0,
+ "sources": [
+  "Google Maps",
+  "MICHELIN Guide 2026"
+ ],
+ "shops": [
+  {
+   "id": "nonno-glutino",
+   "name": "NONNO Glutino",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "Gluten-free restaurant",
+   "address": "Die Freiheit 1, 34117 Kassel",
+   "lat": 51.3164961,
+   "lng": 9.502076,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "意式奶冻",
+     "nameEn": "Panna cotta",
+     "must": true
+    },
+    {
+     "name": "铁锅希腊烤肉",
+     "nameEn": "Pan gyros",
+     "orig": "Pfannengyros",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "柠檬大虾意面",
+     "nameEn": "Spaghetti Limone E Gamberi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "四芝士披萨",
+     "nameEn": "Quattro Formaggi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "戈贡佐拉土豆团子",
+     "nameEn": "Gnocchi Con Gorgonzola",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Gluten-free",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 950,
+    "checked": "2026-12",
+    "topics": [
+     "tiramisu (25)",
+     "pizza bread (51)",
+     "panna cotta (11)",
+     "gluten-free burger (11)",
+     "gluten-free beer (13)",
+     "schnitzel (8)",
+     "homemade dough (5)",
+     "truffle burger (5)",
+     "lactose-intolerance friendly (9)",
+     "vegan pizza (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=NONNO%20Glutino%20Die%20Freiheit%201%2C%2034117%20Kassel",
+    "quotes": [
+     "Top quality and tasty food in a nice atmosphere and very kind service.",
+     "There are a lot of pizza and pasta options."
+    ],
+    "quotesZh": [
+     "菜品质顶级又好吃，氛围好，服务非常亲切。",
+     "披萨和意面的选择很多。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20NONNO%20Glutino"
+   },
+   "dishesTopic": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "意式奶冻",
+     "nameEn": "Panna cotta",
+     "must": true
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    },
+    {
+     "name": "纯素披萨",
+     "nameEn": "Vegan pizza",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：提拉米苏、意式奶冻、炸肉排",
+    "Google reviewers often mention: Tiramisu, Panna cotta, Schnitzel"
+   ]
+  },
+  {
+   "id": "restaurant-marrakech",
+   "name": "Restaurant MarrakecH",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "Moroccan restaurant",
+   "address": "Steinweg 3, 34117 Kassel",
+   "lat": 51.3138079,
+   "lng": 9.4994077,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "双人前菜拼盘",
+     "nameEn": "Starter platter for two",
+     "orig": "Ali Baba Vorspeisenplatte Für 2 Pe",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": false
+    },
+    {
+     "name": "羊里脊",
+     "nameEn": "Lamb fillet",
+     "orig": "Lammfilet",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "红椒核桃酱",
+     "nameEn": "Muhammara",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Moroccan",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1589,
+    "checked": "2026-12",
+    "topics": [
+     "Tea ceremony (22)",
+     "Moroccan flair (7)",
+     "mocha (15)",
+     "friendly reception (20)",
+     "dips (15)",
+     "vegetarian dishes (21)",
+     "saffron sauce (4)",
+     "chicken skewers (7)",
+     "lamb fillet (4)",
+     "grill platter (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20MarrakecH%20Steinweg%203%2C%2034117%20Kassel",
+    "quotes": [
+     "Very nice place , Good food 👍 Nice service, family friendly.",
+     "Fantastic, food, atmosphere, vibe and prices, all SUPER!"
+    ],
+    "quotesZh": [
+     "很好的地方，菜好 👍 服务好，适合全家。",
+     "超棒：菜、氛围、感觉和价格都超好！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Restaurant%20MarrakecH"
+   },
+   "dishesTopic": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤肉拼盘",
+    "Google reviewers often mention: Grill platter"
+   ]
+  },
+  {
+   "id": "casa-del-nonno",
+   "name": "Casa del Nonno",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "Gluten-free restaurant",
+   "address": "Wilhelmshöher Allee 91, 34121 Kassel-Wehlheiden",
+   "lat": 51.3120307,
+   "lng": 9.4721626,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "辣味萨拉米披萨",
+     "nameEn": "Diavola",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "地中海汉堡与梭鲈",
+     "nameEn": "Mediterranean burger & zander",
+     "orig": "Mediterraner Burger & Zanderfilet",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芝麻菜披萨",
+     "nameEn": "Pizza Rucola",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意式奶冻",
+     "nameEn": "Panna Cotta",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "纯素披萨",
+     "nameEn": "Vegan pizza",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Gluten-free",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 712,
+    "checked": "2026-12",
+    "topics": [
+     "gluten-free pizza (70)",
+     "tiramisu (19)",
+     "topping (14)",
+     "vegan pizza (6)",
+     "schnitzel (7)",
+     "Coziness (6)",
+     "burger (47)",
+     "attentive staff (21)",
+     "Panna Cotta (7)",
+     "pizza dough (25)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Casa%20del%20Nonno%20Wilhelmsh%C3%B6her%20Allee%2091%2C%2034121%20Kassel-Wehlheiden",
+    "quotes": [
+     "The tasty food is accompanied with a friendly and attentive Staff."
+    ],
+    "quotesZh": [
+     "菜好吃，店员友好周到。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Casa%20del%20Nonno"
+   },
+   "dishesTopic": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "纯素披萨",
+     "nameEn": "Vegan pizza",
+     "must": false
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    },
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": false
+    },
+    {
+     "name": "意式奶冻",
+     "nameEn": "Panna Cotta",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：提拉米苏、纯素披萨、炸肉排",
+    "Google reviewers often mention: Tiramisu, Vegan pizza, Schnitzel"
+   ]
+  },
+  {
+   "id": "zum-goldenen-lauch",
+   "name": "Zum Goldenen Lauch",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Anfahrt-über-Fuldatalstraße, Wolfsangerstraße 140, 34125 Kassel",
+   "lat": 51.3265834,
+   "lng": 9.5363293,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "玉米鸡胸",
+     "nameEn": "Corn-fed chicken breast",
+     "orig": "Maispoulardenbrust",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌炸肉排",
+     "nameEn": "House schnitzel",
+     "orig": "Friedchens Schnitzel",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "猪里脊",
+     "nameEn": "Pork fillet",
+     "orig": "Schweinefilet",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "西冷牛排配大虾",
+     "nameEn": "Rump steak with prawns",
+     "orig": "Rumpsteak Mit Extra Garnelen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "羽衣甘蓝",
+     "nameEn": "Kale",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 627,
+    "checked": "2026-12",
+    "topics": [
+     "Roggenhenner (27)",
+     "homemade iced tea (5)",
+     "outdoor area (5)",
+     "Amuse-bouche (16)",
+     "golden garlic (3)",
+     "Parmesan cream soup (3)",
+     "pork tenderloin (3)",
+     "Mediterranean Rye Bun (2)",
+     "kale (7)",
+     "conservatory (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Zum%20Goldenen%20Lauch%20Anfahrt-%C3%BCber-Fuldatalstra%C3%9Fe%2C%20Wolfsangerstra%C3%9Fe%20140%2C%2034125%20Kassel",
+    "quotes": [
+     "Great place to eat, excellent food and friendly service!",
+     "Magnificent dessert as well, and the sweetest, most generous staff."
+    ],
+    "quotesZh": [
+     "吃饭的好地方，菜出色，服务友好！",
+     "甜点也很棒，店员最可爱最大方。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Zum%20Goldenen%20Lauch"
+   },
+   "dishesTopic": [
+    {
+     "name": "羽衣甘蓝",
+     "nameEn": "Kale",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：羽衣甘蓝",
+    "Google reviewers often mention: Kale"
+   ]
+  },
+  {
+   "id": "nordpol",
+   "name": "Nordpol",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "创意料理",
+   "address": "Gottschalkstraße 12, 34127 Kassel-Nord - Holland",
+   "lat": 51.3239007,
+   "lng": 9.5038795,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "火腿蘑菇奶油意面",
+     "nameEn": "Pasta with ham, mushroom & cream",
+     "orig": "Pasta Mit Schinken-champignon-sahn",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "菠菜披萨",
+     "nameEn": "Pizza Spinat",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "大虾沙拉",
+     "nameEn": "Prawn salad",
+     "orig": "Garnelensalat",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼沙拉",
+     "nameEn": "Tuna salad",
+     "orig": "Thunfischsalat",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Eclectic",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1707,
+    "checked": "2026-12",
+    "topics": [
+     "borek (3)",
+     "Coziness (4)",
+     "outdoor seating (4)",
+     "background music (3)",
+     "Café Nordpol (2)",
+     "schnitzel (2)",
+     "cozy cafe (3)",
+     "baby changing table (2)",
+     "attentive staff (14)",
+     "lovingly presented (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Nordpol%20Gottschalkstra%C3%9Fe%2012%2C%2034127%20Kassel-Nord%20-%20Holland",
+    "quotes": [
+     "Nice relaxing place, good food, good service, bit pricey though.",
+     "Good quality food, nice atmosphere, reasonable prices, & helpful employees."
+    ],
+    "quotesZh": [
+     "放松的好地方，菜好，服务好，不过有点贵。",
+     "菜品质好，氛围好，价格合理，员工热心。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Nordpol"
+   },
+   "dishesTopic": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸肉排",
+    "Google reviewers often mention: Schnitzel"
+   ]
+  },
+  {
+   "id": "schnitzelhaus-fulda-terrasse",
+   "name": "Schnitzelhaus Fulda Terrassen",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Auedamm 19A, 34121 Kassel-Süd",
+   "lat": 51.3023154,
+   "lng": 9.4998069,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "黑尔戈兰炸肉排",
+     "nameEn": "Helgoland Schnitzel",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌炸肉排",
+     "nameEn": "House schnitzel",
+     "orig": "Documenta Schnitzel",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸火鸡排",
+     "nameEn": "Turkey schnitzel",
+     "orig": "Putenschnitzel",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "夏威夷炸肉排",
+     "nameEn": "Hawaii Schnitzel",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1068,
+    "checked": "2026-12",
+    "topics": [
+     "rösti (10)",
+     "juicy schnitzel (5)",
+     "outdoor terrace (4)",
+     "potato wedges (7)",
+     "tender schnitzel (3)",
+     "outdoor area (11)",
+     "Schnitzel platter (3)",
+     "turkey schnitzel (3)",
+     "sour cream schnitzel (3)",
+     "homemade sauces (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Schnitzelhaus%20Fulda%20Terrassen%20Auedamm%2019A%2C%2034121%20Kassel-S%C3%BCd",
+    "quotes": [
+     "The food is tasty and the portions big."
+    ],
+    "quotesZh": [
+     "菜好吃，分量大。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Schnitzelhaus%20Fulda%20Terrassen"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（1,068 条评价）",
+    "Google 4.7 (1,068 reviews)"
+   ]
+  },
+  {
+   "id": "schindelhaus-kassel",
+   "name": "Schindelhaus Kassel",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Mönchebergstraße 46, 34125 Kassel-Wesertor",
+   "lat": 51.3251126,
+   "lng": 9.5093676,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    },
+    {
+     "name": "红椒酱炸肉排",
+     "nameEn": "Paprika schnitzel",
+     "orig": "Paprikaschnitzel",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "猎人炸肉排",
+     "nameEn": "Jägerschnitzel",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "酿蘑菇",
+     "nameEn": "Stuffed Mushrooms",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酸奶油炸肉排配煎土豆",
+     "nameEn": "Sour-cream schnitzel with fried potatoes",
+     "orig": "Schmandschnitzel Mit Bratkartoffeln",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 581,
+    "checked": "2026-12",
+    "topics": [
+     "house schnapps (10)",
+     "flammkuchen (10)",
+     "sour cream schnitzel (5)",
+     "aioli (5)",
+     "Baltic Sea bruschetta (2)",
+     "raspberry schnapps (2)",
+     "Lumberjack Schnitzel (2)",
+     "bacon-wrapped dates (2)",
+     "pork tenderloin (2)",
+     "Vegetarian/vegan Schindelhaus skillet (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Schindelhaus%20Kassel%20M%C3%B6nchebergstra%C3%9Fe%2046%2C%2034125%20Kassel-Wesertor",
+    "quotes": [
+     "Very nice place, nice food and a cosy place"
+    ],
+    "quotesZh": [
+     "很好的地方，菜好，店里温馨"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Schindelhaus%20Kassel"
+   },
+   "dishesTopic": [
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：火焰薄饼",
+    "Google reviewers often mention: Flammkuchen"
+   ]
+  },
+  {
+   "id": "eckstein",
+   "name": "Eckstein",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "餐厅",
+   "address": "Ob. Königsstraße 4, 34117 Kassel",
+   "lat": 51.3117563,
+   "lng": 9.4915737,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "猎人炸肉排",
+     "nameEn": "Jägerschnitzel",
+     "must": true
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "orig": "Grillteller",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "煎肉面包 Krüstchen",
+     "nameEn": "Krüstchen",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "洋葱汤",
+     "nameEn": "Onion soup",
+     "orig": "Zwiebelsuppe",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌拼盘",
+     "nameEn": "House platter",
+     "orig": "Ecksteinteller",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 3148,
+    "checked": "2026-12",
+    "topics": [
+     "schnitzel (177)",
+     "Jägerschnitzel (11)",
+     "rustic decor (17)",
+     "portions (79)",
+     "Eckstein platter (10)",
+     "Cevapcici (6)",
+     "cordon bleu (9)",
+     "cozy interior (11)",
+     "traditional home cooking (11)",
+     "pan-fried potatoes (16)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Eckstein%20Ob.%20K%C3%B6nigsstra%C3%9Fe%204%2C%2034117%20Kassel",
+    "quotes": [
+     "Nice food, big portion, good prices, friendly staff!",
+     "Friendly service, relaxed, delicious food and good price."
+    ],
+    "quotesZh": [
+     "菜好，分量大，价格好，店员友好！",
+     "服务友好，环境放松，菜好吃，价格好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Eckstein"
+   },
+   "dishesTopic": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "猎人炸肉排",
+     "nameEn": "Jägerschnitzel",
+     "must": true
+    },
+    {
+     "name": "巴尔干烤肉卷",
+     "nameEn": "Cevapcici",
+     "must": false
+    },
+    {
+     "name": "芝士火腿肉排",
+     "nameEn": "Cordon bleu",
+     "must": false
+    },
+    {
+     "name": "煎土豆",
+     "nameEn": "Pan-fried potatoes",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸肉排、猎人炸肉排、巴尔干烤肉卷",
+    "Google reviewers often mention: Schnitzel, Jägerschnitzel, Cevapcici"
+   ]
+  },
+  {
+   "id": "brauhaus-zum-rammelsberg",
+   "name": "Brauhaus Zum Rammelsberg",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Rammelsbergstraße 4, 34131 Kassel",
+   "lat": 51.3156662,
+   "lng": 9.4368629,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "自酿啤酒",
+     "nameEn": "House-brewed beer",
+     "must": true
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "炸肉排配煎蛋和煎土豆",
+     "nameEn": "Schnitzel with fried eggs & potatoes",
+     "orig": "Schnitzel Mit Spiegeleiern Und Bra",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "orig": "Grillteller",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "现烤猪肉",
+     "nameEn": "Roast pork",
+     "orig": "Ofenfrischer Schweinsbraten",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冷餐拼盘",
+     "nameEn": "Cold platter",
+     "orig": "Vesperplatte",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1859,
+    "checked": "2026-12",
+    "topics": [
+     "house-brewed beer (16)",
+     "pork knuckle (22)",
+     "grill platter (9)",
+     "beef cheeks (5)",
+     "goose breast (5)",
+     "spare ribs (5)",
+     "apple strudel (5)",
+     "Käsespätzle (4)",
+     "salmon salad (2)",
+     "rustic brewery (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Brauhaus%20Zum%20Rammelsberg%20Rammelsbergstra%C3%9Fe%204%2C%2034131%20Kassel",
+    "quotes": [
+     "Nice restaurant with good food, good beer all served by friendly staff.",
+     "Amazing first experience, delicious and big portion for a small price!"
+    ],
+    "quotesZh": [
+     "不错的餐厅，菜好，啤酒好，店员友好。",
+     "第一次来体验超棒，好吃分量大价格还低！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Brauhaus%20Zum%20Rammelsberg"
+   },
+   "dishesTopic": [
+    {
+     "name": "自酿啤酒",
+     "nameEn": "House-brewed beer",
+     "must": true
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": false
+    },
+    {
+     "name": "牛脸肉",
+     "nameEn": "Beef cheeks",
+     "must": false
+    },
+    {
+     "name": "猪肋排",
+     "nameEn": "Spare ribs",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：自酿啤酒、烤猪肘、烤肉拼盘",
+    "Google reviewers often mention: House-brewed beer, Pork knuckle, Grill platter"
+   ]
+  },
+  {
+   "id": "kokotao",
+   "name": "Kokotao",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "餐厅",
+   "address": "Wilhelmsstraße 2A, 34117 Kassel",
+   "lat": 51.3139779,
+   "lng": 9.4911455,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    },
+    {
+     "name": "招牌汉堡",
+     "nameEn": "House burger",
+     "orig": "Palm Burger",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "美式汉堡",
+     "nameEn": "Yankee Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巨兽汉堡",
+     "nameEn": "The Beast Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "玛格丽特鸡尾酒",
+     "nameEn": "Margarita",
+     "orig": "Classic Margarita",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 540,
+    "checked": "2026-12",
+    "topics": [
+     "cocktails (104)",
+     "happy hour (15)",
+     "attentive staff (12)",
+     "potato pancake as bun (2)",
+     "chicken parmesan (2)",
+     "Volume (4)",
+     "burger (12)",
+     "central location (3)",
+     "relaxed spot (2)",
+     "atmosphere (60)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kokotao%20Wilhelmsstra%C3%9Fe%202A%2C%2034117%20Kassel",
+    "quotes": [
+     "Really good food at abordable price."
+    ],
+    "quotesZh": [
+     "菜真的很好，价格实惠。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Kokotao"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒、汉堡",
+    "Google reviewers often mention: Cocktails, Burger"
+   ]
+  },
+  {
+   "id": "salzburger-stuben",
+   "name": "Salzburger Stuben",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "奥地利菜",
+   "address": "Mittelgasse 18, 34117 Kassel",
+   "lat": 51.3166801,
+   "lng": 9.5018389,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "皇帝煎饼",
+     "nameEn": "Kaiserschmarrn",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "维也纳小牛肉排",
+     "nameEn": "Wiener schnitzel",
+     "orig": "Wiener Kalbsschnitzel",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "经典鸡肉拼盘",
+     "nameEn": "Chicken plate",
+     "orig": "Chicken Teller Classico",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "克恩顿炸肉排",
+     "nameEn": "Kärntner Schnitzel",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "猎人炸肉排",
+     "nameEn": "Jägerschnitzel",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Austrian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 1698,
+    "checked": "2026-12",
+    "topics": [
+     "pork knuckle (50)",
+     "half chicken (15)",
+     "outdoor area (4)",
+     "home-style food (16)",
+     "roast beef with onions (4)",
+     "half (3)",
+     "Jägerschnitzel (3)",
+     "Schnitzel with cream sauce (2)",
+     "veal schnitzel (4)",
+     "crispy skin (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Salzburger%20Stuben%20Mittelgasse%2018%2C%2034117%20Kassel",
+    "quotes": [
+     "Very nice people who serve the food, In summer great to sit outside."
+    ],
+    "quotesZh": [
+     "上菜的人非常好，夏天坐在外面很棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Salzburger%20Stuben"
+   },
+   "dishesTopic": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "猎人炸肉排",
+     "nameEn": "Jägerschnitzel",
+     "must": false
+    },
+    {
+     "name": "炸小牛排",
+     "nameEn": "Veal schnitzel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤猪肘、猎人炸肉排、炸小牛排",
+    "Google reviewers often mention: Pork knuckle, Jägerschnitzel, Veal schnitzel"
+   ]
+  },
+  {
+   "id": "denkmahl",
+   "name": "denkMAHL",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Friedrich-Ebert-Straße 98, 34119 Kassel-Vorderer Westen",
+   "lat": 51.3160478,
+   "lng": 9.4733747,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    },
+    {
+     "name": "维也纳炸肉排配土豆泥",
+     "nameEn": "Wiener schnitzel with mash",
+     "orig": "Wiener Schnitzel Mit Püree",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Crème brûlée",
+     "orig": "Crème Brulée",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "咖喱香肠",
+     "nameEn": "Currywurst",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "猪肋排",
+     "nameEn": "Spare ribs",
+     "must": false
+    },
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 1572,
+    "checked": "2026-12",
+    "topics": [
+     "flammkuchen (17)",
+     "homemade fries (5)",
+     "outdoor area (15)",
+     "roast beef with onions (5)",
+     "pointed cabbage salad (4)",
+     "spare ribs (6)",
+     "salmon (11)",
+     "waffles (8)",
+     "Crème Brûlée (8)",
+     "veal schnitzel (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=denkMAHL%20Friedrich-Ebert-Stra%C3%9Fe%2098%2C%2034119%20Kassel-Vorderer%20Westen",
+    "quotes": [
+     "Tasty no-nonsense food in a lovely setting with friendly service.",
+     "The steak was cooked as requested & the mash potato is unbelievably good!"
+    ],
+    "quotesZh": [
+     "实在好吃的菜，环境可爱，服务友好。",
+     "牛排按要求的熟度做，土豆泥好吃得难以置信！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20denkMAHL"
+   },
+   "dishesTopic": [
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    },
+    {
+     "name": "猪肋排",
+     "nameEn": "Spare ribs",
+     "must": false
+    },
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": false
+    },
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": false
+    },
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Crème Brûlée",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：火焰薄饼、猪肋排、三文鱼",
+    "Google reviewers often mention: Flammkuchen, Spare ribs, Salmon"
+   ]
+  },
+  {
+   "id": "bootshaus-kassel",
+   "name": "Bootshaus Kassel",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Auedamm 27, 34121 Kassel-Süd",
+   "lat": 51.2978019,
+   "lng": 9.499298,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": false
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：Tapas、三文鱼、蛋糕",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": "Google reviewers often mention: Tapas, Salmon, Cake",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 746,
+    "checked": "2026-12",
+    "topics": [
+     "view of the Fulda River (45)",
+     "sour cream schnitzel (2)",
+     "tapas (8)",
+     "schnitzel with fries (2)",
+     "salmon (6)",
+     "terrace (36)",
+     "calzone (2)",
+     "cake (12)",
+     "coffee and cake (4)",
+     "outdoor dining (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bootshaus%20Kassel%20Auedamm%2027%2C%2034121%20Kassel-S%C3%BCd"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Bootshaus%20Kassel"
+   }
+  },
+  {
+   "id": "groe-mauer",
+   "name": "Große Mauer",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "中餐",
+   "address": "Frankfurter Str. 77C, 34121 Kassel-Süd",
+   "lat": 51.3043147,
+   "lng": 9.4847967,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "must": false
+    },
+    {
+     "name": "杂碎炒菜",
+     "nameEn": "Chop suey",
+     "orig": "Chop Soey",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "清炒时蔬配白饭",
+     "nameEn": "Stir-fried vegetables with rice",
+     "orig": "Stir-Fried Vegetables with White R",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酸辣汤",
+     "nameEn": "Hot and Sour Soup",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "泰式咖喱鸡",
+     "nameEn": "Thai Curry Chicken",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chinese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 479,
+    "checked": "2026-12",
+    "topics": [
+     "fried noodles with duck (6)",
+     "friendly staff (74)",
+     "snack bar (39)",
+     "portions (54)",
+     "Asian snack bar (14)",
+     "crispy duck (3)",
+     "fresh preparation (32)",
+     "Chinese snack bar (6)",
+     "peanut sauce (5)",
+     "crisp vegetables (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gro%C3%9Fe%20Mauer%20Frankfurter%20Str.%2077C%2C%2034121%20Kassel-S%C3%BCd",
+    "quotes": [
+     "I love the food, the service and the price aswell.",
+     "Very tasty Asian food and very fair prices!"
+    ],
+    "quotesZh": [
+     "我爱这里的菜、服务和价格。",
+     "亚洲菜非常好吃，价格非常公道！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Gro%C3%9Fe%20Mauer"
+   },
+   "dishesTopic": [
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：香酥鸭",
+    "Google reviewers often mention: Crispy duck"
+   ]
+  },
+  {
+   "id": "shan-dong-china-restaurant-h",
+   "name": "Shan Dong China Restaurant Harleshausen",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "中餐",
+   "address": "Wolfhager Str. 395, 34128 Kassel",
+   "lat": 51.3370117,
+   "lng": 9.4370426,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    },
+    {
+     "name": "菠萝鸭",
+     "nameEn": "Duck with pineapple",
+     "orig": "Ente Auf Ananas",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "咖喱豆腐",
+     "nameEn": "Curry Tofu",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酸辣汤",
+     "nameEn": "Hot and Sour Soup",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸭肉炒脆面",
+     "nameEn": "Crispy noodles with duck",
+     "orig": "Crispy Noodles Duck",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chinese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 400,
+    "checked": "2026-12",
+    "topics": [
+     "play area (8)",
+     "duck (10)",
+     "without flavor enhancers (5)",
+     "fresh ingredients (18)",
+     "no flavor enhancers (8)",
+     "no pre-made sauces (2)",
+     "portions (15)",
+     "crisp vegetables (4)",
+     "short wait time (3)",
+     "beef stew (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Shan%20Dong%20China%20Restaurant%20Harleshausen%20Wolfhager%20Str.%20395%2C%2034128%20Kassel",
+    "quotes": [
+     "Very tasty food for an affordable price",
+     "Chicken was good and spice was upto my liking with crispy outer layer."
+    ],
+    "quotesZh": [
+     "菜非常好吃，价格实惠",
+     "鸡肉很好，辣度合我口味，外皮酥脆。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Shan%20Dong%20China%20Restaurant%20Harleshausen"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸭肉",
+    "Google reviewers often mention: Duck"
+   ]
+  },
+  {
+   "id": "nudel-nudel",
+   "name": "Nudel-Nudel",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "面馆",
+   "address": "Friedrich-Ebert-Straße 55, 34117 Kassel",
+   "lat": 51.3149833,
+   "lng": 9.4812023,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "手工面",
+     "nameEn": "Homemade noodles",
+     "must": true
+    },
+    {
+     "name": "沙拉",
+     "nameEn": "Salads",
+     "must": true
+    },
+    {
+     "name": "戈贡佐拉奶酪面",
+     "nameEn": "Pasta with gorgonzola",
+     "orig": "Nudeln Mit Gorgonzolasoße",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛角面肉酱",
+     "nameEn": "Macaroni bolognese",
+     "orig": "Hörnchen Bolognese",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "番茄蘑菇面",
+     "nameEn": "Pasta with tomato & mushroom",
+     "orig": "Nudeln Mit Tomaten Champigion Soße",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Noodle shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 444,
+    "checked": "2026-12",
+    "topics": [
+     "homemade noodles (24)",
+     "Gorgonzola sauce (5)",
+     "friendly staff (46)",
+     "sauces (25)",
+     "freshly squeezed juices (3)",
+     "noodle dishes (11)",
+     "bolognese (4)",
+     "salads (9)",
+     "tortellini (2)",
+     "fresh ingredients (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Nudel-Nudel%20Friedrich-Ebert-Stra%C3%9Fe%2055%2C%2034117%20Kassel"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Nudel-Nudel"
+   },
+   "dishesTopic": [
+    {
+     "name": "手工面",
+     "nameEn": "Homemade noodles",
+     "must": true
+    },
+    {
+     "name": "沙拉",
+     "nameEn": "Salads",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：手工面、沙拉",
+    "Google reviewers often mention: Homemade noodles, Salads"
+   ]
+  },
+  {
+   "id": "thai-imbiss-isarn",
+   "name": "Thai Imbiss Isarn",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "小吃",
+   "address": "Osterholzstraße 8, 34123 Kassel-Bettenhausen",
+   "lat": 51.3049486,
+   "lng": 9.5306276,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "玛莎曼咖喱鸡",
+     "nameEn": "Massaman chicken curry",
+     "orig": "Gaeng Massaman Gai",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "泰式炒蛋面",
+     "nameEn": "Pad ba mee",
+     "orig": "Phad Ba Mie",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "椰汁鸡汤",
+     "nameEn": "Tom Kha Gai",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "泰式牛肉沙拉",
+     "nameEn": "Yam nuea",
+     "orig": "Yam NUA",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Snack bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1125,
+    "checked": "2026-12",
+    "topics": [
+     "Thai food (44)",
+     "Thai snack bar (20)",
+     "watching cooking (3)",
+     "friendly staff (79)",
+     "fresh ingredients (54)",
+     "portions (57)",
+     "open kitchen (14)",
+     "crispy duck (5)",
+     "open kitchen (4)",
+     "special requests (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Thai%20Imbiss%20Isarn%20Osterholzstra%C3%9Fe%208%2C%2034123%20Kassel-Bettenhausen",
+    "quotes": [
+     "I tried the beef noodle soup, shrimp fried rice, Szechuan soup and many more.",
+     "Tasty Asian food at good prices."
+    ],
+    "quotesZh": [
+     "我尝了牛肉汤面、虾仁炒饭、川味汤等很多菜。",
+     "亚洲菜好吃，价格好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Thai%20Imbiss%20Isarn"
+   },
+   "dishesTopic": [
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：香酥鸭",
+    "Google reviewers often mention: Crispy duck"
+   ]
+  },
+  {
+   "id": "jamakii-sushi-grill",
+   "name": "Jamakii Sushi&Grill",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "Frankfurter Str. 71, 34121 Kassel",
+   "lat": 51.3054519,
+   "lng": 9.4857792,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌自助餐",
+     "nameEn": "House buffet",
+     "orig": "Jamakii Buffet",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "寿司拼盘",
+     "nameEn": "Mixed sushi plate",
+     "orig": "Gemischter Sushi Teller",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "味噌汤",
+     "nameEn": "Miso Soup",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 835,
+    "checked": "2026-12",
+    "topics": [
+     "tablet ordering (37)",
+     "all-you-can-eat (31)",
+     "friendly boss (30)",
+     "all you can eat sushi (10)",
+     "buffet (37)",
+     "vegetarian options (8)",
+     "subtle lighting (2)",
+     "sesame balls (2)",
+     "friendly team (5)",
+     "food quality (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Jamakii%20Sushi%26Grill%20Frankfurter%20Str.%2071%2C%2034121%20Kassel",
+    "quotes": [
+     "Great food, great service, a place with personality.",
+     "Well served and nicely looking small dishes, almost like Tapas;)"
+    ],
+    "quotesZh": [
+     "菜很棒，服务很棒，是个有个性的地方。",
+     "小盘菜上得好、看着漂亮，几乎像 tapas ;)"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Jamakii%20Sushi%26Grill"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "linh-s-vietnamesisches-resta",
+   "name": "Linh's vietnamesisches Restaurant Kassel",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Werner-Hilpert-Straße 16, 34117 Kassel",
+   "lat": 51.3186585,
+   "lng": 9.4937149,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "河粉卷",
+     "nameEn": "Pho Cuon",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉米线",
+     "nameEn": "Bún chả",
+     "orig": "Bun Cha",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸春卷",
+     "nameEn": "Crispy rice paper rolls",
+     "orig": "Knusprige Reispapierrollen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金边沙拉",
+     "nameEn": "Goi Phnom Penh",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 673,
+    "checked": "2026-12",
+    "topics": [
+     "vegan dishes (50)",
+     "Lap Laos (2)",
+     "attentive staff (17)",
+     "summer rolls (7)",
+     "Cambodian cuisine (2)",
+     "friendly hosts (5)",
+     "comfortable chairs (2)",
+     "Bun cha (3)",
+     "authentic food (23)",
+     "allergy-friendliness (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Linh%27s%20vietnamesisches%20Restaurant%20Kassel%20Werner-Hilpert-Stra%C3%9Fe%2016%2C%2034117%20Kassel",
+    "quotes": [
+     "Very good service, tasty food, fair prices and many drinks to pick from.",
+     "Absolutely delicious food, very friendly and fast service, good prices."
+    ],
+    "quotesZh": [
+     "服务很好，菜好吃，价格公道，饮品选择多。",
+     "菜绝对好吃，服务非常友好快速，价格好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Linh%27s%20vietnamesisches%20Restaurant%20Kassel"
+   },
+   "dishesTopic": [
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：越南春卷",
+    "Google reviewers often mention: Summer rolls"
+   ]
+  },
+  {
+   "id": "taki-sushi-house",
+   "name": "Taki Sushi House",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "Wilhelmshöher Allee 326, 34131 Kassel-Bad Wilhelmshöhe",
+   "lat": 51.3142502,
+   "lng": 9.4350614,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "日式烤鸡串",
+     "nameEn": "Yakitori",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼刺身",
+     "nameEn": "Salmon sashimi",
+     "orig": "Sake Sashimi",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芝麻球",
+     "nameEn": "Sesame balls",
+     "orig": "Sesam Bällchen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸香蕉",
+     "nameEn": "Fried banana",
+     "orig": "Gebackene Banane",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 617,
+    "checked": "2026-12",
+    "topics": [
+     "sushi platters (3)",
+     "Vietnamese soup (2)",
+     "delicious sushi (2)",
+     "lovingly presented (3)",
+     "attentive staff (8)",
+     "family-staffed (2)",
+     "quality of ingredients (6)",
+     "complimentary gift (2)",
+     "fresh sushi (15)",
+     "authentic food (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Taki%20Sushi%20House%20Wilhelmsh%C3%B6her%20Allee%20326%2C%2034131%20Kassel-Bad%20Wilhelmsh%C3%B6he",
+    "quotes": [
+     "In regard to the selection it offers a good variety of food options and drinks.",
+     "Tasty food and very nice service"
+    ],
+    "quotesZh": [
+     "在选择方面，吃的喝的种类都很丰富。",
+     "菜好吃，服务非常好"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Taki%20Sushi%20House"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（617 条评价）",
+    "Google 4.7 (617 reviews)"
+   ]
+  },
+  {
+   "id": "kitchen-coffee-house-katzena",
+   "name": "Kitchen & Coffee House – Katzenauge",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Oberste G. 21, 34117 Kassel",
+   "lat": 51.3158776,
+   "lng": 9.4998083,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "草莓芝士蛋糕",
+     "nameEn": "Strawberry Cheesecake",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Crème Brûlée",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    },
+    {
+     "name": "榛子巧克力鲷鱼烧",
+     "nameEn": "Nutella taiyaki",
+     "orig": "Taiyaki Mit Nussnougatfüllung",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "荞麦面",
+     "nameEn": "Soba",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 208,
+    "checked": "2026-12",
+    "topics": [
+     "taiyaki (14)",
+     "onigiri (16)",
+     "vegan options (19)",
+     "siphon coffee (6)",
+     "tuna mayo onigiri (2)",
+     "melon soda (2)",
+     "sandos (3)",
+     "distinctive style (5)",
+     "cheesecake (2)",
+     "freshly prepared (11)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kitchen%20%26%20Coffee%20House%20%E2%80%93%20Katzenauge%20Oberste%20G.%2021%2C%2034117%20Kassel",
+    "quotes": [
+     "For those that like authentic Japanese food, this is the only place in town 👍",
+     "Really nice owners, delicious food, and amazing ambiance. 🤩"
+    ],
+    "quotesZh": [
+     "喜欢正宗日料的话，这是城里唯一的选择 👍",
+     "老板真的很好，菜好吃，环境超棒 🤩"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Kitchen%20%26%20Coffee%20House%20%E2%80%93%20Katzenauge"
+   },
+   "dishesTopic": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：芝士蛋糕",
+    "Google reviewers often mention: Cheesecake"
+   ]
+  },
+  {
+   "id": "wakame-sushi",
+   "name": "Wakame SUSHI",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "Schönfelder Str. 43, 34121 Kassel",
+   "lat": 51.3087332,
+   "lng": 9.4689972,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼三文鱼刺身",
+     "nameEn": "Tuna & salmon sashimi",
+     "orig": "Maguro Shake Sashimi",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸蔬菜沙拉",
+     "nameEn": "Fried vegetable salad",
+     "orig": "Age Yasai Salat",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "加州卷",
+     "nameEn": "California Roll",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 245,
+    "checked": "2026-12",
+    "topics": [
+     "crunchy sushi (2)",
+     "vegetarian sushi (2)",
+     "attentive staff (6)",
+     "quality of ingredients (4)",
+     "fresh sushi (10)",
+     "varied selection (2)",
+     "sanitary facilities (2)",
+     "outdoor seating (2)",
+     "atmosphere (35)",
+     "small restaurant (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Wakame%20SUSHI%20Sch%C3%B6nfelder%20Str.%2043%2C%2034121%20Kassel",
+    "quotes": [
+     "Excellent food and service"
+    ],
+    "quotesZh": [
+     "菜和服务都出色"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Wakame%20SUSHI"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（245 条评价）",
+    "Google 4.8 (245 reviews)"
+   ]
+  },
+  {
+   "id": "asia-loop-kassel",
+   "name": "Asia Loop Kassel",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "餐厅",
+   "address": "Königstor 1, 34117 Kassel",
+   "lat": 51.312717,
+   "lng": 9.4887846,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "脆皮蟹棒卷",
+     "nameEn": "Crunchy Kani",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼三文鱼",
+     "nameEn": "Tuna & salmon",
+     "orig": "Maguro To Sake",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": false
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade Lemonade",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 381,
+    "checked": "2026-12",
+    "topics": [
+     "sushi (51)",
+     "udon noodles (8)",
+     "sustainable packaging (12)",
+     "fresh ingredients (26)",
+     "no packaging waste (5)",
+     "reusable container (9)",
+     "Green Loop Box (2)",
+     "high-quality ingredients (7)",
+     "ramen (6)",
+     "sustainability (19)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Asia%20Loop%20Kassel%20K%C3%B6nigstor%201%2C%2034117%20Kassel",
+    "quotes": [
+     "Everything was very tasty and nice, the staff was friendly.",
+     "So so delicious, very high quality food and very fresh."
+    ],
+    "quotesZh": [
+     "样样都很好吃，店员友好。",
+     "太太好吃了，菜品质非常高，非常新鲜。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Asia%20Loop%20Kassel"
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：寿司、拉面",
+    "Google reviewers often mention: Sushi, Ramen"
+   ]
+  },
+  {
+   "id": "ha-noi-pho",
+   "name": "Ha Noi Pho",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Kirchweg 9, 34121 Kassel-Wehlheiden",
+   "lat": 51.3103066,
+   "lng": 9.4671971,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "炒面",
+     "nameEn": "Fried noodles",
+     "must": false
+    },
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    },
+    {
+     "name": "坚果青芒沙拉",
+     "nameEn": "Fresh Mango Salad with Nuts",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸春卷",
+     "nameEn": "Fried Spring Rolls",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "咖喱鸭",
+     "nameEn": "Duck curry",
+     "orig": "Ente Curry",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "乌冬面",
+     "nameEn": "Udon",
+     "orig": "Udon Nudeln",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 338,
+    "checked": "2026-12",
+    "topics": [
+     "fried noodles (6)",
+     "duck (6)",
+     "quiet location (2)",
+     "vegan options (4)",
+     "attentive staff (5)",
+     "friendly team (2)",
+     "flavor variety (2)",
+     "spicy food (3)",
+     "outdoor area (2)",
+     "fresh vegetables (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ha%20Noi%20Pho%20Kirchweg%209%2C%2034121%20Kassel-Wehlheiden",
+    "quotes": [
+     "Find the real deal of authenticity from the broth of the soup as for them Pho.",
+     "Excellent authentic Vietnamese food for relatively low prices."
+    ],
+    "quotesZh": [
+     "从河粉汤底就能吃出真正的正宗。",
+     "出色的正宗越南菜，价格相对便宜。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Ha%20Noi%20Pho"
+   },
+   "dishesTopic": [
+    {
+     "name": "炒面",
+     "nameEn": "Fried noodles",
+     "must": false
+    },
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炒面、鸭肉",
+    "Google reviewers often mention: Fried noodles, Duck"
+   ]
+  },
+  {
+   "id": "vietnam-more-kassel",
+   "name": "Vietnam&More Kassel",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Ob. Königsstraße 39, 34117 Kassel",
+   "lat": 51.3145136,
+   "lng": 9.4950276,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "越南牛肉粉",
+     "nameEn": "Pho Bo",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    },
+    {
+     "name": "乌冬面",
+     "nameEn": "Udon",
+     "must": false
+    },
+    {
+     "name": "豆腐咖喱面",
+     "nameEn": "Tofu Curry Noodles",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 204,
+    "checked": "2026-12",
+    "topics": [
+     "homemade lemonade (2)",
+     "Bun nem (2)",
+     "sushi (29)",
+     "summer rolls (9)",
+     "chicken summer rolls (2)",
+     "shrimp soup (2)",
+     "duck meat (2)",
+     "udon (2)",
+     "attentive staff (4)",
+     "miso soup (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Vietnam%26More%20Kassel%20Ob.%20K%C3%B6nigsstra%C3%9Fe%2039%2C%2034117%20Kassel",
+    "quotes": [
+     "Really nice place with good vegan options too with delicious tofu",
+     "The dishes themselves are great, service is excellent."
+    ],
+    "quotesZh": [
+     "很好的地方，也有不错的纯素选择，豆腐好吃",
+     "菜本身很棒，服务出色。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Vietnam%26More%20Kassel"
+   },
+   "dishesTopic": [
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    },
+    {
+     "name": "乌冬面",
+     "nameEn": "Udon",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：自制柠檬水、寿司、越南春卷",
+    "Google reviewers often mention: Homemade lemonade, Sushi, Summer rolls"
+   ]
+  },
+  {
+   "id": "kumoi-restaurant",
+   "name": "Kumoi Restaurant",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Untere Königsstraße 44, 34117 Kassel",
+   "lat": 51.3162024,
+   "lng": 9.4989156,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "韩式炸鸡块",
+     "nameEn": "Korean chicken nuggets",
+     "orig": "Koreanisch Chicken Nuggets",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "天妇罗虾",
+     "nameEn": "Prawn tempura",
+     "orig": "Ebi Tempura",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炙烤鳗鱼",
+     "nameEn": "Flambéed eel",
+     "orig": "Unagi Flambee",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "加州卷",
+     "nameEn": "California Roll",
+     "orig": "California Roll 6 Stück",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 322,
+    "checked": "2026-12",
+    "topics": [
+     "ramen (38)",
+     "sushi (61)",
+     "gyozas (5)",
+     "Korean chicken (4)",
+     "lemonades (6)",
+     "Lanzhou soup (2)",
+     "homemade noodles (2)",
+     "noodle soup (9)",
+     "fresh ingredients (17)",
+     "portions (22)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kumoi%20Restaurant%20Untere%20K%C3%B6nigsstra%C3%9Fe%2044%2C%2034117%20Kassel",
+    "quotes": [
+     "The food is cheap and tastes great for the price.",
+     "Food was great and the atmosphere and interior were also cozy !!"
+    ],
+    "quotesZh": [
+     "菜便宜，以这价格味道很棒。",
+     "菜很棒，氛围和内饰也很温馨！！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Kumoi%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Lemonades",
+     "must": false
+    },
+    {
+     "name": "手工面",
+     "nameEn": "Homemade noodles",
+     "must": false
+    },
+    {
+     "name": "汤面",
+     "nameEn": "Noodle soup",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：拉面、寿司、自制柠檬水",
+    "Google reviewers often mention: Ramen, Sushi, Lemonades"
+   ]
+  },
+  {
+   "id": "shinyu-sushi-house",
+   "name": "Shinyu Sushi House",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "Friedrich-Ebert-Straße 79, 34119 Kassel-Vorderer Westen",
+   "lat": 51.3154687,
+   "lng": 9.4765169,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "海洋卷套餐",
+     "nameEn": "Ocean roll set",
+     "orig": "Ocean Roll Und Set 4",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "味噌汤",
+     "nameEn": "Miso Soup",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "泡菜",
+     "nameEn": "Kimchi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼反卷",
+     "nameEn": "Salmon inside-out roll",
+     "orig": "Sake Inside Out",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "高峰要等位；建议提前订位",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": null,
+    "warn": "Expect a wait at peak times; Book ahead",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 1199,
+    "checked": "2026-12",
+    "topics": [
+     "fresh preparation (41)",
+     "sushi with cooked tuna (2)",
+     "free tea (2)",
+     "wait time (45)",
+     "quality of ingredients (3)",
+     "outdoor area (2)",
+     "cozy place (3)",
+     "reservation (37)",
+     "drink selection (2)",
+     "Pickup (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Shinyu%20Sushi%20House%20Friedrich-Ebert-Stra%C3%9Fe%2079%2C%2034119%20Kassel-Vorderer%20Westen",
+    "quotes": [
+     "The sushi was made nicely and the texture of the Miso soup was right.",
+     "Cozy place with very high quality food and great service."
+    ],
+    "quotesZh": [
+     "寿司做得好，味噌汤口感正好。",
+     "温馨的地方，菜品质很高，服务很棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Shinyu%20Sushi%20House"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.5 分（1,199 条评价）",
+    "Google 4.5 (1,199 reviews)"
+   ]
+  },
+  {
+   "id": "ginko-restaurant",
+   "name": "Ginko Restaurant",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Goethestraße 31, 34119 Kassel",
+   "lat": 51.3142986,
+   "lng": 9.4730389,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "抹茶冰淇淋",
+     "nameEn": "Green tea ice cream",
+     "orig": "Green Tea Ice",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "双人寿司",
+     "nameEn": "Sushi for Two",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸虾卷",
+     "nameEn": "Fried Prawn Roll",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛油果毛毛虫卷",
+     "nameEn": "Green Caterpillar Roll",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 974,
+    "checked": "2026-12",
+    "topics": [
+     "gluten-free (91)",
+     "vegan options (29)",
+     "outdoor area (4)",
+     "gluten-free beer (3)",
+     "vegetarian sushi (3)",
+     "king prawns (2)",
+     "tofu (5)",
+     "terrace (7)",
+     "Volume (7)",
+     "fresh ingredients (39)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ginko%20Restaurant%20Goethestra%C3%9Fe%2031%2C%2034119%20Kassel",
+    "quotes": [
+     "Japanese style restaurant with a wide menu and many gluten free dishes",
+     "Great food, nice place , recommended , super friendly staff :) :)"
+    ],
+    "quotesZh": [
+     "日式餐厅，菜单丰富，很多无麸质菜品",
+     "菜很棒，地方好，推荐，店员超友好 :) :)"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Ginko%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "m-mondi",
+   "name": "Mondi",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "现代料理",
+   "address": "Wilhelmshöher Allee 34, 34117 Kassel",
+   "lat": 51.3120263,
+   "lng": 9.4806519,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "榛子油鱼子酱冰淇淋",
+     "nameEn": "Hazelnut Oil Caviar and Ice Cream",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "南瓜牛奶橄榄",
+     "nameEn": "Pumpkin Milk and Olive",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鳟鱼配茴香",
+     "nameEn": "Trout and Fennel",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "菊芋苹果牛肝菌",
+     "nameEn": "Jerusalem artichoke, apple & porcini",
+     "orig": "Topinambur Apfel Und Steinpilz",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    },
+    {
+     "name": "鱼子酱",
+     "nameEn": "Caviar",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 378,
+    "checked": "2026-12",
+    "topics": [
+     "regional ingredients (13)",
+     "10-course menu (6)",
+     "great addition to Kassel (3)",
+     "homemade bread (3)",
+     "explanation of the courses (5)",
+     "wine pairing (32)",
+     "open kitchen (9)",
+     "vegetarian options (9)",
+     "creative food (16)",
+     "caviar (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mondi%20Wilhelmsh%C3%B6her%20Allee%2034%2C%2034117%20Kassel",
+    "quotes": [
+     "If you like good food and great service, this is the place for you."
+    ],
+    "quotesZh": [
+     "喜欢好菜和好服务的话，这里就是你的地方。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Mondi"
+   },
+   "dishesTopic": [
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    },
+    {
+     "name": "鱼子酱",
+     "nameEn": "Caviar",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：自制面包、鱼子酱",
+    "MICHELIN Selected 2026. Google reviewers often mention: Homemade bread, Caviar"
+   ]
+  },
+  {
+   "id": "m-elfbuchen",
+   "name": "Waldhotel Elfbuchen",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "时令料理",
+   "address": "Aussichtsturm Elfbuchen, Bad Wilhelmshöhe, 34131 Kassel",
+   "lat": 51.3300845,
+   "lng": 9.3929995,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐，谷歌 4.4 分（586 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Seasonal",
+    "note": "MICHELIN Selected 2026. Google 4.4 (586 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 586,
+    "checked": "2026-12",
+    "topics": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Waldhotel%20Elfbuchen%20Aussichtsturm%20Elfbuchen%2C%20Bad%20Wilhelmsh%C3%B6he%2C%2034131%20Kassel"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Waldhotel%20Elfbuchen"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌 4.4 分（586 条评价）",
+    "MICHELIN Selected 2026. Google 4.4 (586 reviews)"
+   ]
+  },
+  {
+   "id": "moon-food-bar-kassel",
+   "name": "MooN food & bar - Kassel",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "汉堡",
+   "address": "Friedrich-Ebert-Straße 1, 34117 Kassel",
+   "lat": 51.3141002,
+   "lng": 9.4882045,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": true
+    },
+    {
+     "name": "压扁汉堡",
+     "nameEn": "Smash burger",
+     "must": false
+    },
+    {
+     "name": "三文鱼卷饼",
+     "nameEn": "Salmon Wrap",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "卡普里沙拉",
+     "nameEn": "Caprese Salad",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hamburger",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1139,
+    "checked": "2026-12",
+    "topics": [
+     "waffles (185)",
+     "rooftop terrace (8)",
+     "homemade lemonade (4)",
+     "savory waffles (18)",
+     "bubble tea (6)",
+     "unicorn crew (6)",
+     "smash burger (3)",
+     "bubble waffle (2)",
+     "custom waffles (2)",
+     "burger waffle (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=MooN%20food%20%26%20bar%20-%20Kassel%20Friedrich-Ebert-Stra%C3%9Fe%201%2C%2034117%20Kassel",
+    "quotes": [
+     "A lovely small place with a great selection of waffles at reasonable prices.",
+     "Very pleasant atmosphere, great service and amazing food."
+    ],
+    "quotesZh": [
+     "可爱的小店，华夫饼选择很多，价格合理。",
+     "氛围非常舒服，服务很棒，菜惊艳。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20MooN%20food%20%26%20bar%20-%20Kassel"
+   },
+   "dishesTopic": [
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": true
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    },
+    {
+     "name": "珍珠奶茶",
+     "nameEn": "Bubble tea",
+     "must": false
+    },
+    {
+     "name": "压扁汉堡",
+     "nameEn": "Smash burger",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：华夫饼、自制柠檬水、珍珠奶茶",
+    "Google reviewers often mention: Waffles, Homemade lemonade, Bubble tea"
+   ]
+  },
+  {
+   "id": "foster-s-garden-das-steak-ha",
+   "name": "Foster's Garden - Das Steak Haus",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "牛排馆",
+   "address": "Eichwaldstraße 50, 34123 Kassel-Bettenhausen",
+   "lat": 51.308017,
+   "lng": 9.53115,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "烧烤汉堡",
+     "nameEn": "Supreme BBQ Burger",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "猎人蘑菇炸肉排",
+     "nameEn": "Forester Schnitzel",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "猪肋排",
+     "nameEn": "Spare ribs",
+     "must": false
+    },
+    {
+     "name": "哈瓦那辣椒汉堡",
+     "nameEn": "Fiery Habanero Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "1 公斤烤肋排",
+     "nameEn": "XXL spare ribs",
+     "orig": "XXL-Spare Ribs 1000g",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Steak house",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1881,
+    "checked": "2026-12",
+    "topics": [
+     "billiards (65)",
+     "schnitzel (23)",
+     "watch football (3)",
+     "darts (39)",
+     "conservatory (19)",
+     "bouquet (17)",
+     "beer garden (9)",
+     "Australian grill platter (4)",
+     "spare ribs (5)",
+     "kangaroo (28)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Foster%27s%20Garden%20-%20Das%20Steak%20Haus%20Eichwaldstra%C3%9Fe%2050%2C%2034123%20Kassel-Bettenhausen",
+    "quotes": [
+     "The food is fantastic: tomato soup, steaks, and the chicken is incredibly juicy.",
+     "Lovely staff, cozy atmosphere and delicious food."
+    ],
+    "quotesZh": [
+     "菜超棒：番茄汤、牛排，鸡肉多汁得难以置信。",
+     "店员可爱，氛围温馨，菜好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Foster%27s%20Garden%20-%20Das%20Steak%20Haus"
+   },
+   "dishesTopic": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "猪肋排",
+     "nameEn": "Spare ribs",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸肉排、猪肋排",
+    "Google reviewers often mention: Schnitzel, Spare ribs"
+   ]
+  },
+  {
+   "id": "el-erni",
+   "name": "El Erni",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "西班牙菜",
+   "address": "Parkstraße 42, 34119 Kassel-Vorderer Westen",
+   "lat": 51.3169745,
+   "lng": 9.4747766,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "巧克力慕斯",
+     "nameEn": "Mousse Au Chocolat",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "加泰罗尼亚焦糖布丁",
+     "nameEn": "Crema Catalana",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "前菜拼盘",
+     "nameEn": "Starter platter",
+     "orig": "Vorspeiseplatte",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉薄片",
+     "nameEn": "Beef carpaccio",
+     "orig": "Carpaccio de Buey",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼酱小牛肉",
+     "nameEn": "Vitello tonnato",
+     "must": false
+    },
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Spanish",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1770,
+    "checked": "2026-12",
+    "topics": [
+     "restaurant in Kassel (17)",
+     "bacon-wrapped dates (6)",
+     "outdoor area (13)",
+     "beer garden (7)",
+     "vitello tonnato (3)",
+     "lamb fillet (3)",
+     "attentive staff (19)",
+     "beef fillet (5)",
+     "sea bream (3)",
+     "best Spanish restaurant in Kassel (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=El%20Erni%20Parkstra%C3%9Fe%2042%2C%2034119%20Kassel-Vorderer%20Westen",
+    "quotes": [
+     "You have options of meat, fish, seafood and delicious starters.",
+     "The food,service and atmosphere is 5⭐️."
+    ],
+    "quotesZh": [
+     "有肉、鱼、海鲜和好吃的前菜可选。",
+     "菜、服务和氛围都是 5⭐️。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20El%20Erni"
+   },
+   "dishesTopic": [
+    {
+     "name": "金枪鱼酱小牛肉",
+     "nameEn": "Vitello tonnato",
+     "must": false
+    },
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：金枪鱼酱小牛肉、牛里脊",
+    "Google reviewers often mention: Vitello tonnato, Beef fillet"
+   ]
+  },
+  {
+   "id": "husaren-grill",
+   "name": "Husaren-Grill",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "小吃",
+   "address": "Wolfhager Str. 278, 34128 Kassel-Harleshausen",
+   "lat": 51.3312914,
+   "lng": 9.4553852,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "咖喱香肠",
+     "nameEn": "Currywurst",
+     "must": true
+    },
+    {
+     "name": "希腊烤肉 Gyros",
+     "nameEn": "Gyros",
+     "must": true
+    },
+    {
+     "name": "咖喱香肠配薯条",
+     "nameEn": "Currywurst with fries",
+     "orig": "Currywurst Mit Pommes Und Mayonnai",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芝士汉堡",
+     "nameEn": "Cheeseburger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "must": false
+    },
+    {
+     "name": "烤香肠",
+     "nameEn": "Bratwurst",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Snack bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 920,
+    "checked": "2026-12",
+    "topics": [
+     "currywurst (79)",
+     "friendly staff (137)",
+     "gyros (19)",
+     "fries (65)",
+     "bratwurst (8)",
+     "schnitzel (6)",
+     "friendly owner (19)",
+     "portions (20)",
+     "friendly smile (15)",
+     "snack bar in Kassel (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Husaren-Grill%20Wolfhager%20Str.%20278%2C%2034128%20Kassel-Harleshausen",
+    "quotes": [
+     "Amazing food, super friendly staff, I'll definitely be back",
+     "One of the best burger I ever ate."
+    ],
+    "quotesZh": [
+     "菜惊艳，店员超友好，一定会再来",
+     "我吃过最好的汉堡之一。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Husaren-Grill"
+   },
+   "dishesTopic": [
+    {
+     "name": "咖喱香肠",
+     "nameEn": "Currywurst",
+     "must": true
+    },
+    {
+     "name": "希腊烤肉 Gyros",
+     "nameEn": "Gyros",
+     "must": true
+    },
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "must": false
+    },
+    {
+     "name": "烤香肠",
+     "nameEn": "Bratwurst",
+     "must": false
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：咖喱香肠、希腊烤肉 Gyros、薯条",
+    "Google reviewers often mention: Currywurst, Gyros, Fries"
+   ]
+  },
+  {
+   "id": "restaurant-safran",
+   "name": "Restaurant Safran",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "伊朗菜",
+   "address": "Die Freiheit 11, 34117 Kassel",
+   "lat": 51.316163,
+   "lng": 9.5036239,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "波斯烤鸡肉串",
+     "nameEn": "Joojeh kabab",
+     "orig": "Djudje Kabab Soltani",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "前菜拼盘",
+     "nameEn": "Starter plate",
+     "orig": "Vorspeisenteller",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "藏红花提拉米苏",
+     "nameEn": "Saffron tiramisu",
+     "orig": "Safranmisu",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "伏牛花藏红花饭配鸡",
+     "nameEn": "Zereshk polo with chicken",
+     "orig": "Zereshk Polo Ba Morgh",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其咖啡",
+     "nameEn": "Turkish Coffee",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Persian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 839,
+    "checked": "2026-12",
+    "topics": [
+     "saffronmisu (4)",
+     "meat skewers (5)",
+     "outdoor area (3)",
+     "Amuse-bouche (10)",
+     "Persian mocha (2)",
+     "attentive staff (17)",
+     "friendly greeting (6)",
+     "saffron ice cream (2)",
+     "short wait time (2)",
+     "Mirza Ghasemi (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Safran%20Die%20Freiheit%2011%2C%2034117%20Kassel",
+    "quotes": [
+     "The food is really good and tasty the service also was very nice."
+    ],
+    "quotesZh": [
+     "菜真的很好很好吃，服务也很好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Restaurant%20Safran"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "smashouse-kassel",
+   "name": "SmasHouse Kassel",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "汉堡",
+   "address": "Frankfurter Str. 224, 34134 Kassel",
+   "lat": 51.2889182,
+   "lng": 9.4712687,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "压扁汉堡",
+     "nameEn": "Smash burger",
+     "must": true
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    },
+    {
+     "name": "双层芝士压扁汉堡",
+     "nameEn": "Double cheese smash burger",
+     "orig": "Double Cheezy Smash",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝士压扁汉堡",
+     "nameEn": "Cheese smash burger",
+     "orig": "Cheezy Smashburger",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌压扁汉堡套餐",
+     "nameEn": "House smash burger meal",
+     "orig": "Smashouse Burger Menü",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hamburger",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 830,
+    "checked": "2026-12",
+    "topics": [
+     "smash burger (58)",
+     "juicy burgers (16)",
+     "potato roll (7)",
+     "organic meat (12)",
+     "crispy fries (6)",
+     "friendly team (17)",
+     "halal (11)",
+     "fluffy bun (4)",
+     "patties (5)",
+     "cheesecake (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=SmasHouse%20Kassel%20Frankfurter%20Str.%20224%2C%2034134%20Kassel",
+    "quotes": [
+     "Nice staff and good food!",
+     "Awesome burger and crispy 🍟"
+    ],
+    "quotesZh": [
+     "店员好，菜好！",
+     "汉堡超棒，薯条酥脆 🍟"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20SmasHouse%20Kassel"
+   },
+   "dishesTopic": [
+    {
+     "name": "压扁汉堡",
+     "nameEn": "Smash burger",
+     "must": true
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：压扁汉堡、芝士蛋糕",
+    "Google reviewers often mention: Smash burger, Cheesecake"
+   ]
+  },
+  {
+   "id": "humboldt1a",
+   "name": "Humboldt1a",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Fine Dining",
+   "address": "Humboldtstraße 1A, 34117 Kassel",
+   "lat": 51.3102855,
+   "lng": 9.4894103,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "生牛肉薄片",
+     "nameEn": "Beef Carpaccio",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "orig": "Tartar",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "小牛肉蓝带",
+     "nameEn": "Veal cordon bleu",
+     "orig": "Kalbs Cordon Bleu",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Fine dining",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 722,
+    "checked": "2026-12",
+    "topics": [
+     "restaurant in Kassel (6)",
+     "fine dining (10)",
+     "outdoor area (3)",
+     "wine recommendation (10)",
+     "veal cordon bleu (2)",
+     "upscale (5)",
+     "terrace (11)",
+     "beer garden (2)",
+     "stylish decor (2)",
+     "cod (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Humboldt1a%20Humboldtstra%C3%9Fe%201A%2C%2034117%20Kassel",
+    "quotes": [
+     "Topp service and soooo good food",
+     "Great ambiance, lovely dishes - a bit on the small side."
+    ],
+    "quotesZh": [
+     "服务顶级，菜超——好",
+     "环境很棒，菜可爱——分量偏小。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Humboldt1a"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（722 条评价）",
+    "Google 4.8 (722 reviews)"
+   ]
+  },
+  {
+   "id": "al-wali",
+   "name": "Al Wali",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "叙利亚菜",
+   "address": "Leipziger Str. 79, 34123 Kassel-Bettenhausen",
+   "lat": 51.3096865,
+   "lng": 9.5168238,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    },
+    {
+     "name": "果仁蜜饼 Baklava",
+     "nameEn": "Baklava",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸鹰嘴豆丸拼盘",
+     "nameEn": "Falafel plate",
+     "orig": "Falafel-teller",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "沙威玛",
+     "nameEn": "Shawarma",
+     "orig": "Schawarma",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉炸丸子沙威玛卷",
+     "nameEn": "Chicken & falafel shawarma roll",
+     "orig": "Schawarma-rolle Mit Hähnchen & Fal",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Syrian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 620,
+    "checked": "2026-12",
+    "topics": [
+     "friendly owner (63)",
+     "chef's platter (10)",
+     "sea bream (6)",
+     "baklava (13)",
+     "Baba ganoush (6)",
+     "homemade food (26)",
+     "friendly boss (11)",
+     "saffron rice (2)",
+     "snack bar (13)",
+     "fresh ingredients (43)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Al%20Wali%20Leipziger%20Str.%2079%2C%2034123%20Kassel-Bettenhausen",
+    "quotes": [
+     "Super delicious food, super friendly service."
+    ],
+    "quotesZh": [
+     "菜超好吃，服务超友好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Al%20Wali"
+   },
+   "dishesTopic": [
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：果仁蜜饼",
+    "Google reviewers often mention: Baklava"
+   ]
+  },
+  {
+   "id": "restaurant-lehmofen",
+   "name": "Restaurant Lehmofen",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "土耳其菜",
+   "address": "Magazinstraße 19, 34125 Kassel-Wesertor",
+   "lat": 51.3212683,
+   "lng": 9.5108848,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "中东拼盘 Mezze",
+     "nameEn": "Mezze",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "双人土窑烤肉拼盘",
+     "nameEn": "Clay-oven platter for two",
+     "orig": "Lehmofenplatte Für 2 Personen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "羊肉串",
+     "nameEn": "Lamb skewers",
+     "must": false
+    },
+    {
+     "name": "阿达纳烤串",
+     "nameEn": "Adana kebab",
+     "must": false
+    },
+    {
+     "name": "羊肉串配薯条",
+     "nameEn": "Lamb skewers with fries",
+     "orig": "Lammspiesse Mit Pommes",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": null,
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1051,
+    "checked": "2026-12",
+    "topics": [
+     "tapas (46)",
+     "clay oven (12)",
+     "outdoor area (3)",
+     "sea bream (6)",
+     "Volume (14)",
+     "beer garden (4)",
+     "lamb skewers (2)",
+     "shot on the house (2)",
+     "clay oven dishes (3)",
+     "Adana kebab (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Lehmofen%20Magazinstra%C3%9Fe%2019%2C%2034125%20Kassel-Wesertor"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Restaurant%20Lehmofen"
+   },
+   "dishesTopic": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "羊肉串",
+     "nameEn": "Lamb skewers",
+     "must": false
+    },
+    {
+     "name": "阿达纳烤串",
+     "nameEn": "Adana kebab",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Tapas、羊肉串、阿达纳烤串",
+    "Google reviewers often mention: Tapas, Lamb skewers, Adana kebab"
+   ]
+  },
+  {
+   "id": "sora-bowls-co-aai-matcha-smo",
+   "name": "SORA BOWLS & CO.",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "融合菜",
+   "address": "Friedrichspl. 8, 34117 Kassel",
+   "lat": 51.312688,
+   "lng": 9.4957625,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "巴西莓碗",
+     "nameEn": "Acai bowl",
+     "must": true
+    },
+    {
+     "name": "饭碗",
+     "nameEn": "Bowls",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：巴西莓碗、饭碗",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Fusion",
+    "note": "Google reviewers often mention: Acai bowl, Bowls",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 444,
+    "checked": "2026-12",
+    "topics": [
+     "acai bowl (22)",
+     "bowls (74)",
+     "vegan options (15)",
+     "fresh bowls (5)",
+     "wraps (10)",
+     "peanut curry bowl (2)",
+     "fresh ingredients (36)",
+     "toppings (10)",
+     "quality of the bowls (2)",
+     "homemade sauces (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=SORA%20BOWLS%20%26%20CO.%20Friedrichspl.%208%2C%2034117%20Kassel"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20SORA%20BOWLS%20%26%20CO."
+   },
+   "dishesTopic": [
+    {
+     "name": "巴西莓碗",
+     "nameEn": "Acai bowl",
+     "must": true
+    },
+    {
+     "name": "饭碗",
+     "nameEn": "Bowls",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：巴西莓碗、饭碗",
+    "Google reviewers often mention: Acai bowl, Bowls"
+   ]
+  },
+  {
+   "id": "dumplinghouse",
+   "name": "Dumplinghouse",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "融合菜",
+   "address": "Kastenalsgasse 8, 34117 Kassel",
+   "lat": 51.3184444,
+   "lng": 9.5045159,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "饺子",
+     "nameEn": "Dumplings",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸鸡",
+     "nameEn": "Fried Chicken",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芒果酥粒",
+     "nameEn": "Mango Crumble",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "韩式烤牛肉",
+     "nameEn": "Bulgogi",
+     "orig": "Beef Bulgogi",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Fusion",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 423,
+    "checked": "2026-12",
+    "topics": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Dumplinghouse%20Kastenalsgasse%208%2C%2034117%20Kassel",
+    "quotes": [
+     "Wonderful dumplings, comfy atmosphere, quick service"
+    ],
+    "quotesZh": [
+     "饺子很棒，氛围舒服，上菜快"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Dumplinghouse"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（423 条评价）",
+    "Google 4.8 (423 reviews)"
+   ]
+  },
+  {
+   "id": "duck-dich-kassel",
+   "name": "Duck Dich Kassel",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "牛排馆",
+   "address": "Wilhelmshöher Allee 296, 34131 Kassel",
+   "lat": 51.313935,
+   "lng": 9.4393801,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "牛排配大虾",
+     "nameEn": "Steak with prawns",
+     "orig": "Steak Mit Garnelen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    },
+    {
+     "name": "番茄汤",
+     "nameEn": "Tomato Soup",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "南瓜汤",
+     "nameEn": "Pumpkin Soup",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海陆双拼",
+     "nameEn": "Surf & turf",
+     "orig": "Surf And Turf",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Steak house",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 370,
+    "checked": "2026-12",
+    "topics": [
+     "hot stone dining (16)",
+     "rump steak (6)",
+     "steak platter (4)",
+     "hot stone shrimp (2)",
+     "vegan salmon (2)",
+     "fish platter (3)",
+     "dips (5)",
+     "herb butter (4)",
+     "Coziness (3)",
+     "fresh ingredients (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Duck%20Dich%20Kassel%20Wilhelmsh%C3%B6her%20Allee%20296%2C%2034131%20Kassel",
+    "quotes": [
+     "A unique experience and FABULOUS food.",
+     "Highly recommended for anyone who loves a good-quality steak."
+    ],
+    "quotesZh": [
+     "独特的体验，菜超棒。",
+     "强烈推荐给爱吃好牛排的人。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Duck%20Dich%20Kassel"
+   },
+   "dishesTopic": [
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西冷牛排",
+    "Google reviewers often mention: Rump steak"
+   ]
+  },
+  {
+   "id": "mistral",
+   "name": "Mistral",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "法式牛排馆",
+   "address": "Schönfelder Str. 54, 34121 Kassel",
+   "lat": 51.3066667,
+   "lng": 9.4686111,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    },
+    {
+     "name": "鲜虾沙拉",
+     "nameEn": "Shrimp Salad",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "手撕猪肉",
+     "nameEn": "Pulled Pork",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼宽面",
+     "nameEn": "Salmon tagliatelle",
+     "orig": "Tagliatelle Mit Lachs",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Creme Brulee",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "French steakhouse",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 536,
+    "checked": "2026-12",
+    "topics": [
+     "tagliatelle with salmon (2)",
+     "rump steak (2)",
+     "cozy bistro (3)",
+     "drink selection (9)",
+     "fresh cuisine (2)",
+     "cozy evening (4)",
+     "cramped (2)",
+     "dog-friendly (2)",
+     "atmosphere (73)",
+     "insider tip (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mistral%20Sch%C3%B6nfelder%20Str.%2054%2C%2034121%20Kassel",
+    "quotes": [
+     "Was: Best french food in town, served in a relaxed atmosphere with candles."
+    ],
+    "quotesZh": [
+     "城里最好的法国菜，在烛光下的放松氛围里享用。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Mistral"
+   },
+   "dishesTopic": [
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西冷牛排",
+    "Google reviewers often mention: Rump steak"
+   ]
+  },
+  {
+   "id": "taquera-341",
+   "name": "Taquería 341",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "墨西哥菜",
+   "address": "Markthalle Kassel, Die Freiheit 10/Stand 01, Erdgeschoss, 34117 Kassel",
+   "lat": 51.3158241,
+   "lng": 9.50305,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "炸鸡塔可",
+     "nameEn": "Fried chicken taco",
+     "orig": "Taco Fried Chicken",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "手撕蘑菇塔可",
+     "nameEn": "Pulled mushroom taco",
+     "orig": "Taco Pulled-pilz",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "豆腐卷饼",
+     "nameEn": "Tofu burrito",
+     "orig": "Burrito Tofu",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    },
+    {
+     "name": "墨西哥烤饼",
+     "nameEn": "Quesadilla",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mexican",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 282,
+    "checked": "2026-12",
+    "topics": [
+     "Corona on tap (10)",
+     "vegan options (13)",
+     "ceviche (6)",
+     "homemade lemonades (2)",
+     "fried chicken tacos (2)",
+     "vegetarian tacos (2)",
+     "coriander (2)",
+     "cocktails (18)",
+     "market hall (15)",
+     "authentic cuisine (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Taquer%C3%ADa%20341%20Markthalle%20Kassel%2C%20Die%20Freiheit%2010/Stand%2001%2C%20Erdgeschoss%2C%2034117%20Kassel",
+    "quotes": [
+     "Such a delicious food, with vegan and vegetarian options!"
+    ],
+    "quotesZh": [
+     "菜太好吃了，还有纯素和素食选择！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Taquer%C3%ADa%20341"
+   },
+   "dishesTopic": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：酸橘汁腌鱼",
+    "Google reviewers often mention: Ceviche"
+   ]
+  },
+  {
+   "id": "orient-express",
+   "name": "Orient-Express",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "外卖小店",
+   "address": "Wolfhager Str. 153, 34127 Kassel",
+   "lat": 51.3253098,
+   "lng": 9.4786038,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "土耳其船形饼",
+     "nameEn": "Pide",
+     "must": false
+    },
+    {
+     "name": "鸡肉烤肉卷配沙拉",
+     "nameEn": "Chicken döner",
+     "orig": "Hähnchen Döner Mit Frischem Salat",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Takeout",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 246,
+    "checked": "2026-12",
+    "topics": [
+     "doner kebab (34)",
+     "pide (7)",
+     "borek (2)",
+     "meat skewers (2)",
+     "tzatziki (2)",
+     "veal doner (3)",
+     "friendly boss (2)",
+     "fresh preparation (4)",
+     "snack bar (2)",
+     "cleanliness (11)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Orient-Express%20Wolfhager%20Str.%20153%2C%2034127%20Kassel",
+    "quotes": [
+     "Good food, although the place itself isn’t anything special."
+    ],
+    "quotesZh": [
+     "菜好，不过店面本身没什么特别。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Orient-Express"
+   },
+   "dishesTopic": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "土耳其船形饼",
+     "nameEn": "Pide",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：旋转烤肉 Döner、土耳其船形饼",
+    "Google reviewers often mention: Doner kebab, Pide"
+   ]
+  },
+  {
+   "id": "mama-afrika-restaurant-kasse",
+   "name": "Mama Afrika - Restaurant Kassel",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "厄立特里亚菜",
+   "address": "Entenanger 4, 34117 Kassel",
+   "lat": 51.3152442,
+   "lng": 9.5000293,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "非洲风味沙拉",
+     "nameEn": "African salad",
+     "orig": "Mama Afrika Salat",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "埃塞俄比亚炒牛肉条",
+     "nameEn": "Zilzil tibs",
+     "orig": "Zilzil Tibsi",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜",
+     "nameEn": "Seafood",
+     "orig": "Meeresfrüchte",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "埃塞俄比亚生牛肉碎",
+     "nameEn": "Kitfo",
+     "orig": "Kifto",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "香蕉啤酒",
+     "nameEn": "Banana beer",
+     "orig": "Dju Dju Bananenbier 0 33 L",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "高峰要等位",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Eritrean",
+    "note": null,
+    "warn": "Expect a wait at peak times",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 981,
+    "checked": "2026-12",
+    "topics": [
+     "vegan dishes (70)",
+     "vegan platter (17)",
+     "platter for 2 people (6)",
+     "Maadi platter (3)",
+     "prawns (6)",
+     "zigni berai (2)",
+     "mixed platter (9)",
+     "eating with fingers (9)",
+     "Mama Africa (2)",
+     "wait time (21)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mama%20Afrika%20-%20Restaurant%20Kassel%20Entenanger%204%2C%2034117%20Kassel",
+    "quotes": [
+     "Excellent restaurant, tasty dishes, nice decor, good price/quality ratio",
+     "Great location, great and friendly service, super great food."
+    ],
+    "quotesZh": [
+     "出色的餐厅，菜好吃，装饰好看，性价比好",
+     "位置很棒，服务友好，菜超棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Mama%20Afrika%20-%20Restaurant%20Kassel"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（981 条评价）",
+    "Google 4.6 (981 reviews)"
+   ]
+  },
+  {
+   "id": "fourseven-caf-lounge",
+   "name": "FourSeven Café & Lounge",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "餐厅",
+   "address": "Weserstraße 43, 34125 Kassel",
+   "lat": 51.3234786,
+   "lng": 9.5126784,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    },
+    {
+     "name": "土耳其早餐配番茄炒蛋",
+     "nameEn": "Turkish breakfast with menemen",
+     "orig": "Türkisches Frühstück Mit Menemen S",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其船形饼",
+     "nameEn": "Pide",
+     "must": false
+    },
+    {
+     "name": "土耳其炒蛋",
+     "nameEn": "Menemen",
+     "must": false
+    },
+    {
+     "name": "芝麻圈配蛋和奶酪",
+     "nameEn": "Simit with Egg and Cheese",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "玛格丽特",
+     "nameEn": "Margarita",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 650,
+    "checked": "2026-12",
+    "topics": [
+     "sour cream cake (20)",
+     "billiards (23)",
+     "outdoor area (3)",
+     "baklava (8)",
+     "prayer room (8)",
+     "pide (5)",
+     "ball pit (9)",
+     "Menemen (4)",
+     "PlayStation (6)",
+     "kids' area (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=FourSeven%20Caf%C3%A9%20%26%20Lounge%20Weserstra%C3%9Fe%2043%2C%2034125%20Kassel"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20FourSeven%20Caf%C3%A9%20%26%20Lounge"
+   },
+   "dishesTopic": [
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    },
+    {
+     "name": "土耳其船形饼",
+     "nameEn": "Pide",
+     "must": false
+    },
+    {
+     "name": "土耳其炒蛋",
+     "nameEn": "Menemen",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：果仁蜜饼、土耳其船形饼、土耳其炒蛋",
+    "Google reviewers often mention: Baklava, Pide, Menemen"
+   ]
+  },
+  {
+   "id": "istanbul-bckerei",
+   "name": "Istanbul Bäckerei",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "面包房",
+   "address": "Ochshäuser Str. 1, 34123 Kassel-Bettenhausen",
+   "lat": 51.302743,
+   "lng": 9.5312882,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "土耳其船形饼",
+     "nameEn": "Pide",
+     "must": true
+    },
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    },
+    {
+     "name": "开心果三角果仁蜜饼",
+     "nameEn": "Pistachio baklava",
+     "orig": "Baklava Drei Ecke Pistazien",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其芝麻圈",
+     "nameEn": "Simit",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "小面包",
+     "nameEn": "Bread rolls",
+     "must": false
+    },
+    {
+     "name": "土耳其炒蛋",
+     "nameEn": "Menemen",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bakery",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1050,
+    "checked": "2026-12",
+    "topics": [
+     "pide (41)",
+     "borek (35)",
+     "baklava (15)",
+     "bread rolls (41)",
+     "Turkish bakery (16)",
+     "flatbread (13)",
+     "friendly staff (128)",
+     "simit (4)",
+     "fresh ingredients (16)",
+     "Menemen (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Istanbul%20B%C3%A4ckerei%20Ochsh%C3%A4user%20Str.%201%2C%2034123%20Kassel-Bettenhausen",
+    "quotes": [
+     "Good food & friendly service"
+    ],
+    "quotesZh": [
+     "菜好，服务友好"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Istanbul%20B%C3%A4ckerei"
+   },
+   "dishesTopic": [
+    {
+     "name": "土耳其船形饼",
+     "nameEn": "Pide",
+     "must": true
+    },
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    },
+    {
+     "name": "小面包",
+     "nameEn": "Bread rolls",
+     "must": false
+    },
+    {
+     "name": "土耳其炒蛋",
+     "nameEn": "Menemen",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：土耳其船形饼、果仁蜜饼、小面包",
+    "Google reviewers often mention: Pide, Baklava, Bread rolls"
+   ]
+  },
+  {
+   "id": "eisdiele-frohnatur",
+   "name": "Eisdiele frohnatur",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "Sundae restaurant",
+   "address": "Wilhelmshöher Allee 18, 34117 Kassel",
+   "lat": 51.3116956,
+   "lng": 9.4862285,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "纯素冰淇淋",
+     "nameEn": "Vegan ice cream",
+     "must": true
+    },
+    {
+     "name": "意面冰淇淋",
+     "nameEn": "Spaghetti ice cream",
+     "must": true
+    },
+    {
+     "name": "面条冰淇淋",
+     "nameEn": "Spaghetti ice cream",
+     "orig": "Spaghettieis",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "咖啡",
+     "nameEn": "Coffee",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "刨冰",
+     "nameEn": "Shaved Ice",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "坚果冰淇淋杯",
+     "nameEn": "Nut sundae",
+     "orig": "Nussbecher",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sundae",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 400,
+    "checked": "2026-12",
+    "topics": [
+     "vegan ice cream (52)",
+     "vegan options (78)",
+     "spaghetti ice cream (12)",
+     "pumpkin seed (6)",
+     "homemade waffles (6)",
+     "changing ice cream flavors (7)",
+     "crunchy ice cream sundae (6)",
+     "ice cream sundae (5)",
+     "chocolate ice cream (6)",
+     "Leipziger Lärche (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Eisdiele%20frohnatur%20Wilhelmsh%C3%B6her%20Allee%2018%2C%2034117%20Kassel"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Eisdiele%20frohnatur"
+   },
+   "dishesTopic": [
+    {
+     "name": "纯素冰淇淋",
+     "nameEn": "Vegan ice cream",
+     "must": true
+    },
+    {
+     "name": "意面冰淇淋",
+     "nameEn": "Spaghetti ice cream",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：纯素冰淇淋、意面冰淇淋",
+    "Google reviewers often mention: Vegan ice cream, Spaghetti ice cream"
+   ]
+  },
+  {
+   "id": "caf-olive-kaffee-leicht-und-",
+   "name": "Café Olive, Kaffee & Leicht und Lecker, orientalische Spezialitäten",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Ständepl. 15, 34117 Kassel",
+   "lat": 51.3145954,
+   "lng": 9.4906863,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": true
+    },
+    {
+     "name": "番茄炖蛋 Shakshuka",
+     "nameEn": "Shakshuka",
+     "must": false
+    },
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon rolls",
+     "must": false
+    },
+    {
+     "name": "鹰嘴豆泥配饼",
+     "nameEn": "Hummus & flatbread",
+     "orig": "Hummus Und Fladenbrot",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡翅",
+     "nameEn": "Chicken Wings",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 196,
+    "checked": "2026-12",
+    "topics": [
+     "falafel (28)",
+     "fresh ingredients (20)",
+     "shakshuka (4)",
+     "crispy falafel (2)",
+     "friendly female employee (6)",
+     "cinnamon rolls (2)",
+     "Middle Eastern food (9)",
+     "comfortable chairs (2)",
+     "Arabic food (3)",
+     "lovingly prepared dishes (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Olive%2C%20Kaffee%20%26%20Leicht%20und%20Lecker%2C%20orientalische%20Spezialit%C3%A4ten%20St%C3%A4ndepl.%2015%2C%2034117%20Kassel",
+    "quotes": [
+     "Very flavorfull and fresh food on a nice and quiet location.",
+     "Great place great food"
+    ],
+    "quotesZh": [
+     "菜非常香、新鲜，位置安静舒服。",
+     "地方很棒，菜很棒"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Caf%C3%A9%20Olive%2C%20Kaffee%20%26%20Leicht%20und%20Lecker%2C%20orientalische%20Spezialit%C3%A4ten"
+   },
+   "dishesTopic": [
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": true
+    },
+    {
+     "name": "番茄炖蛋 Shakshuka",
+     "nameEn": "Shakshuka",
+     "must": false
+    },
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon rolls",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸鹰嘴豆丸 Falafel、番茄炖蛋 Shakshuka、肉桂卷",
+    "Google reviewers often mention: Falafel, Shakshuka, Cinnamon rolls"
+   ]
+  },
+  {
+   "id": "konditorei-bonptis-kaestner-",
+   "name": "Konditorei Bonpâtis - Kaestner und Menneking GbR",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "甜点店",
+   "address": "Landgraf-Karl-Straße 3, 34131 Kassel",
+   "lat": 51.3132293,
+   "lng": 9.44463,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "小挞",
+     "nameEn": "Tartlets",
+     "must": true
+    },
+    {
+     "name": "小甜点",
+     "nameEn": "Petit Four",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolates",
+     "must": false
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cakes",
+     "must": false
+    },
+    {
+     "name": "婚礼蛋糕",
+     "nameEn": "Wedding cake",
+     "orig": "Hochzeitstorte",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "圣诞树干蛋糕",
+     "nameEn": "Bûche De Noël",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pastry shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 217,
+    "checked": "2026-12",
+    "topics": [
+     "petits fours (19)",
+     "tartlets (16)",
+     "Latte macchiato (3)",
+     "Pastry art (4)",
+     "small works of art (4)",
+     "chocolates (2)",
+     "feast for the eyes (2)",
+     "wedding cake (2)",
+     "in-house bakery (2)",
+     "cakes (20)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Konditorei%20Bonp%C3%A2tis%20-%20Kaestner%20und%20Menneking%20GbR%20Landgraf-Karl-Stra%C3%9Fe%203%2C%2034131%20Kassel",
+    "quotes": [
+     "We went to have a coffee, ended up having all these yummy pastries.",
+     "All the products were tasty and fresh."
+    ],
+    "quotesZh": [
+     "本来只是去喝咖啡，结果吃了一堆好吃的糕点。",
+     "所有产品都好吃又新鲜。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Konditorei%20Bonp%C3%A2tis%20-%20Kaestner%20und%20Menneking%20GbR"
+   },
+   "dishesTopic": [
+    {
+     "name": "小挞",
+     "nameEn": "Tartlets",
+     "must": true
+    },
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolates",
+     "must": false
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cakes",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：小挞、巧克力、蛋糕",
+    "Google reviewers often mention: Tartlets, Chocolates, Cakes"
+   ]
+  },
+  {
+   "id": "chocolaterie-patisserie-chri",
+   "name": "Chocolaterie & Patisserie Christian Bach",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Theaterstraße 1, 34117 Kassel",
+   "lat": 51.3146976,
+   "lng": 9.493605,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolates",
+     "must": true
+    },
+    {
+     "name": "巧克力慕斯",
+     "nameEn": "Chocolate mousse",
+     "orig": "Mousse Au Chocolate Und Kaffeehaus",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "马卡龙",
+     "nameEn": "Macarons",
+     "must": false
+    },
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "must": false
+    },
+    {
+     "name": "黑森林蛋糕",
+     "nameEn": "Black Forest cake",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 723,
+    "checked": "2026-12",
+    "topics": [
+     "cake (178)",
+     "chocolates (42)",
+     "macarons (8)",
+     "wedding cake (9)",
+     "patisserie (7)",
+     "hot chocolate (15)",
+     "Black Forest cake (4)",
+     "friendly staff (103)",
+     "coffeehouse cake (4)",
+     "custom cake (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Chocolaterie%20%26%20Patisserie%20Christian%20Bach%20Theaterstra%C3%9Fe%201%2C%2034117%20Kassel",
+    "quotes": [
+     "Delicious coffee and cakes with a lovely setting area inside and out",
+     "Fantastic selection of cakes and different types of bread."
+    ],
+    "quotesZh": [
+     "咖啡和蛋糕好吃，室内外座位都很可爱",
+     "蛋糕和各种面包的选择超棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Chocolaterie%20%26%20Patisserie%20Christian%20Bach"
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolates",
+     "must": true
+    },
+    {
+     "name": "马卡龙",
+     "nameEn": "Macarons",
+     "must": false
+    },
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "must": false
+    },
+    {
+     "name": "黑森林蛋糕",
+     "nameEn": "Black Forest cake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、巧克力、马卡龙",
+    "Google reviewers often mention: Cake, Chocolates, Macarons"
+   ]
+  },
+  {
+   "id": "seegert-kaffeersterei",
+   "name": "Seegert Kaffeerösterei",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡烘焙",
+   "address": "Friedrich-Ebert-Straße 64, 34119 Kassel",
+   "lat": 51.3155681,
+   "lng": 9.478703,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "手冲",
+     "nameEn": "Filter coffee",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：手冲",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee roastery",
+    "note": "Google reviewers often mention: Filter coffee",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 287,
+    "checked": "2026-12",
+    "topics": [
+     "filter coffee (7)",
+     "documenta coffee (2)",
+     "lactose-free milk (2)",
+     "cafe in Kassel (2)",
+     "nut corner (2)",
+     "freshly roasted beans (2)",
+     "columbien supremo (2)",
+     "cozy (10)",
+     "stylish decor (2)",
+     "friendly staff (39)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Seegert%20Kaffeer%C3%B6sterei%20Friedrich-Ebert-Stra%C3%9Fe%2064%2C%2034119%20Kassel"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Seegert%20Kaffeer%C3%B6sterei"
+   },
+   "dishesTopic": [
+    {
+     "name": "手冲",
+     "nameEn": "Filter coffee",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：手冲",
+    "Google reviewers often mention: Filter coffee"
+   ]
+  },
+  {
+   "id": "stamm-kaffee",
+   "name": "Stamm Kaffee",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡店",
+   "address": "Kölnische Str. 5, 34117 Kassel",
+   "lat": 51.3160515,
+   "lng": 9.4959803,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "印度奶茶",
+     "nameEn": "Chai latte",
+     "must": false
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwich",
+     "must": false
+    },
+    {
+     "name": "烘焙点心",
+     "nameEn": "Baked goods",
+     "must": false
+    },
+    {
+     "name": "咖啡蛋糕",
+     "nameEn": "Coffee Cake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 844,
+    "checked": "2026-12",
+    "topics": [
+     "chai latte (7)",
+     "outdoor seating (5)",
+     "sandwich (2)",
+     "seating (3)",
+     "cozy cafe (8)",
+     "regular café (2)",
+     "apple cake (2)",
+     "friendly cashier (3)",
+     "central location (6)",
+     "baked goods (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Stamm%20Kaffee%20K%C3%B6lnische%20Str.%205%2C%2034117%20Kassel",
+    "quotes": [
+     "Great service, amazing atmosphere and good food/drinks (coffee was incredible!)."
+    ],
+    "quotesZh": [
+     "服务很棒，氛围超棒，吃的喝的都好（咖啡好得惊人！）。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Stamm%20Kaffee"
+   },
+   "dishesTopic": [
+    {
+     "name": "印度奶茶",
+     "nameEn": "Chai latte",
+     "must": false
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwich",
+     "must": false
+    },
+    {
+     "name": "烘焙点心",
+     "nameEn": "Baked goods",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：印度奶茶、三明治、烘焙点心",
+    "Google reviewers often mention: Chai latte, Sandwich, Baked goods"
+   ]
+  },
+  {
+   "id": "backhaus-streiter-hartwigstr",
+   "name": "Backhaus Streiter - Hartwigstraße",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "甜点店",
+   "address": "Hartwigstraße 14, 34125 Kassel-Wesertor",
+   "lat": 51.32284,
+   "lng": 9.51454,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "小面包",
+     "nameEn": "Bread rolls",
+     "must": true
+    },
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolates",
+     "must": true
+    },
+    {
+     "name": "手工巧克力",
+     "nameEn": "Pralines",
+     "orig": "Pralinen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "婚礼蛋糕",
+     "nameEn": "Wedding Cake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "纯素蛋糕",
+     "nameEn": "Vegan Cakes",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "生日蛋糕",
+     "nameEn": "Birthday Cake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pastry shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 535,
+    "checked": "2026-12",
+    "topics": [
+     "vegan options (11)",
+     "vegan cake (4)",
+     "homemade chocolates (3)",
+     "bread rolls (43)",
+     "nut triangles (2)",
+     "wedding cake (3)",
+     "Cakes and tarts (2)",
+     "chocolates (9)",
+     "cake selection (2)",
+     "friendly staff (34)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Backhaus%20Streiter%20-%20Hartwigstra%C3%9Fe%20Hartwigstra%C3%9Fe%2014%2C%2034125%20Kassel-Wesertor"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Backhaus%20Streiter%20-%20Hartwigstra%C3%9Fe"
+   },
+   "dishesTopic": [
+    {
+     "name": "小面包",
+     "nameEn": "Bread rolls",
+     "must": true
+    },
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolates",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：小面包、巧克力",
+    "Google reviewers often mention: Bread rolls, Chocolates"
+   ]
+  },
+  {
+   "id": "monos-kassel",
+   "name": "MONOS Kassel",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "创意料理",
+   "address": "Opernstraße 9, 34117 Kassel",
+   "lat": 51.3140292,
+   "lng": 9.4925633,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "吉事果",
+     "nameEn": "Churros",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Lemonades",
+     "must": false
+    },
+    {
+     "name": "手撕火鸡",
+     "nameEn": "Pulled Turkey",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Eclectic",
+    "note": null,
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 2425,
+    "checked": "2026-12",
+    "topics": [
+     "cocktails (422)",
+     "vegan dishes (14)",
+     "homemade schnapps (2)",
+     "Volume (11)",
+     "Churros (2)",
+     "baked potatoes (2)",
+     "lemonades (2)",
+     "attentive staff (19)",
+     "stylish decor (3)",
+     "pretty waitress (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=MONOS%20Kassel%20Opernstra%C3%9Fe%209%2C%2034117%20Kassel",
+    "quotes": [
+     "Good food, service and atmosphere 😁🙈",
+     "Very tasty red curry and very big portion."
+    ],
+    "quotesZh": [
+     "吃的、服务和氛围都好 😁🙈",
+     "红咖喱非常好吃，分量非常大。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20MONOS%20Kassel"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "吉事果",
+     "nameEn": "Churros",
+     "must": false
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Lemonades",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒、吉事果、自制柠檬水",
+    "Google reviewers often mention: Cocktails, Churros, Lemonades"
+   ]
+  },
+  {
+   "id": "the-hemingway-club",
+   "name": "The Hemingway Club",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Ob. Königsstraße 8, 34117 Kassel",
+   "lat": 51.3120893,
+   "lng": 9.4925327,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "金酒",
+     "nameEn": "Gin",
+     "must": true
+    },
+    {
+     "name": "威士忌",
+     "nameEn": "Whiskey",
+     "must": false
+    },
+    {
+     "name": "玉米片",
+     "nameEn": "Nachos",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "尼格罗尼",
+     "nameEn": "Negroni",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 590,
+    "checked": "2026-12",
+    "topics": [
+     "cocktails (119)",
+     "foosball (10)",
+     "Gin (36)",
+     "gin selection (8)",
+     "whiskey (28)",
+     "vaulted cellar (5)",
+     "darts (11)",
+     "cocktail selection (8)",
+     "cigars (13)",
+     "basement bar (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Hemingway%20Club%20Ob.%20K%C3%B6nigsstra%C3%9Fe%208%2C%2034117%20Kassel",
+    "quotes": [
+     "Perfect!🤩 Stylish cocktails,friendly staff,great place.",
+     "Nice atmosphere, yummy cocktails, super barkeepers :-)"
+    ],
+    "quotesZh": [
+     "完美！🤩 鸡尾酒有格调，店员友好，地方很棒。",
+     "氛围好，鸡尾酒好喝，调酒师超棒 :-)"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20The%20Hemingway%20Club"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "金酒",
+     "nameEn": "Gin",
+     "must": true
+    },
+    {
+     "name": "威士忌",
+     "nameEn": "Whiskey",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒、金酒、威士忌",
+    "Google reviewers often mention: Cocktails, Gin, Whiskey"
+   ]
+  },
+  {
+   "id": "fes-musikbar-kassel",
+   "name": "Fes Musikbar - Kassel",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Karthäuserstraße 17, 34117 Kassel",
+   "lat": 51.3149835,
+   "lng": 9.4852755,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "啤酒",
+     "nameEn": "Beer",
+     "must": false
+    },
+    {
+     "name": "大都会",
+     "nameEn": "Cosmopolitan",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "金汤力",
+     "nameEn": "Gin Tonic",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 594,
+    "checked": "2026-12",
+    "topics": [
+     "billiards (10)",
+     "cocktails (41)",
+     "pool table (4)",
+     "bar in Kassel (2)",
+     "young crowd (5)",
+     "cozy bar (2)",
+     "bouncer (2)",
+     "Decent place (2)",
+     "chill (5)",
+     "beer (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Fes%20Musikbar%20-%20Kassel%20Karth%C3%A4userstra%C3%9Fe%2017%2C%2034117%20Kassel"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Fes%20Musikbar%20-%20Kassel"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "啤酒",
+     "nameEn": "Beer",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒、啤酒",
+    "Google reviewers often mention: Cocktails, Beer"
+   ]
+  },
+  {
+   "id": "lolita-bar-kassel",
+   "name": "Lolita Bar - Kassel",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Werner-Hilpert-Straße 22, 34117 Kassel",
+   "lat": 51.3184991,
+   "lng": 9.492672,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "自由古巴",
+     "nameEn": "Cuba Libre",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 399,
+    "checked": "2026-12",
+    "topics": [
+     "beer garden (22)",
+     "Lolita Bar (4)",
+     "foosball (2)",
+     "dance floor (2)",
+     "free admission (3)",
+     "dancing (7)",
+     "vinyl record auction (2)",
+     "outdoor seating (2)",
+     "small bar (2)",
+     "party place (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Lolita%20Bar%20-%20Kassel%20Werner-Hilpert-Stra%C3%9Fe%2022%2C%2034117%20Kassel"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20Lolita%20Bar%20-%20Kassel"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（399 条评价）",
+    "Google 4.6 (399 reviews)"
+   ]
+  },
+  {
+   "id": "leichtsinn-wein-genuss",
+   "name": "LEICHTSINN - WEIN & GENUSS",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Neue Fahrt 15, 34117 Kassel",
+   "lat": 51.3145916,
+   "lng": 9.493361,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    },
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wine",
+     "must": false
+    },
+    {
+     "name": "罗马披萨 Pinsa",
+     "nameEn": "Pinsa",
+     "must": false
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    },
+    {
+     "name": "灰皮诺白葡萄酒",
+     "nameEn": "Pinot gris",
+     "orig": "Grauburgunder",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 260,
+    "checked": "2026-12",
+    "topics": [
+     "cake (17)",
+     "homemade lemonade (2)",
+     "outdoor seating (4)",
+     "wine (30)",
+     "wine bar (4)",
+     "pinsa (2)",
+     "cappuccino (4)",
+     "Christmas party (2)",
+     "Wine list (3)",
+     "downtown location (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=LEICHTSINN%20-%20WEIN%20%26%20GENUSS%20Neue%20Fahrt%2015%2C%2034117%20Kassel"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A1%E5%A1%9E%E5%B0%94%20LEICHTSINN%20-%20WEIN%20%26%20GENUSS"
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    },
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wine",
+     "must": false
+    },
+    {
+     "name": "罗马披萨 Pinsa",
+     "nameEn": "Pinsa",
+     "must": false
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、自制柠檬水、葡萄酒",
+    "Google reviewers often mention: Cake, Homemade lemonade, Wine"
+   ]
+  }
+ ]
+}

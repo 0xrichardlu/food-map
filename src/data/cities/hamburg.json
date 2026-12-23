@@ -532,6 +532,111 @@
    ]
   },
   {
+   "id": "m-atlantic-restaurant",
+   "name": "Atlantic Restaurant",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代法餐",
+   "address": "An d. Alster 73, 20099 Hamburg",
+   "lat": 53.5572363,
+   "lng": 10.0045931,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "纯素鹅肝",
+     "nameEn": "Vegan Foie Gras",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "生蚝",
+     "nameEn": "Oyster",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "北海虾沙拉",
+     "nameEn": "Shrimp salad",
+     "orig": "Krabbensalat",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "焦糖布丁配雪葩",
+     "nameEn": "Crème brûlée with sorbet",
+     "orig": "Crème Brûlée Mit Sorbet",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "香槟",
+     "nameEn": "Champagne",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern French",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 77,
+    "checked": "2026-12",
+    "topics": [
+     "wine recommendations (2)",
+     "crepe suzette (3)",
+     "food presentation (5)",
+     "Michelin star (2)",
+     "wine selection (10)",
+     "wine pairing (7)",
+     "culinary art (2)",
+     "birthday party (2)",
+     "composed (2)",
+     "attentive (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Atlantic%20Restaurant%20An%20d.%20Alster%2073%2C%2020099%20Hamburg",
+    "quotes": [
+     "The menu is wide and with a premium touch, nicely prepared, and tasty."
+    ],
+    "quotesZh": [
+     "菜单丰富又有高级感，做得好、好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E5%A0%A1%20Atlantic%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：品鉴套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu"
+   ]
+  },
+  {
    "id": "m-the-table-kevin-fehling",
    "name": "The Table",
    "nameZh": "",
@@ -1582,6 +1687,101 @@
    "noteTopic": [
     "谷歌评论常提到：咖喱香肠、烤猪肘",
     "Google reviewers often mention: Currywurst, Pork knuckle"
+   ]
+  },
+  {
+   "id": "krameramtsstuben",
+   "name": "Krameramtsstuben",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "餐厅",
+   "address": "Krayenkamp 10, 20459 Hamburg",
+   "lat": 53.548111,
+   "lng": 9.9800161,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "大份炸肉排",
+     "nameEn": "Big schnitzel",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "新鲜煎鲽鱼",
+     "nameEn": "Fresh plaice",
+     "orig": "Fangfrische Kutterscholle Finkenwe",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "北海虾浓汤",
+     "nameEn": "Büsum shrimp soup",
+     "orig": "Büsumer Krabbensuppe",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "西冷牛排配菠菜和烤土豆",
+     "nameEn": "Rump steak with spinach & potatoes",
+     "orig": "Rumpsteak Mit Spinat Und Ofenkarto",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 2447,
+    "checked": "2026-12",
+    "topics": [
+     "labskaus (106)",
+     "Pannfisch (53)",
+     "outdoor seating (10)",
+     "Big Schnitzel (20)",
+     "Eel soup (17)",
+     "crab soup (17)",
+     "rustic restaurant (49)",
+     "German cuisine (49)",
+     "Fish platter (12)",
+     "historic building (16)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Krameramtsstuben%20Krayenkamp%2010%2C%2020459%20Hamburg",
+    "quotes": [
+     "Cosy old-fashioned place with tasty traditional food, large portions.",
+     "Great local dishes and beautiful environment and service."
+    ],
+    "quotesZh": [
+     "温馨的老派餐馆，传统菜好吃，分量大。",
+     "本地菜很棒，环境和服务都很美。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E5%A0%A1%20Krameramtsstuben"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（2,447 条评价）",
+    "Google 4.7 (2,447 reviews)"
    ]
   },
   {
@@ -2883,6 +3083,400 @@
    ]
   },
   {
+   "id": "x-yakido",
+   "name": "Yakido Rail und Grill Restaurant 2",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "韩餐",
+   "address": "Im Mundsburg Center, Hamburger Str. 1/15 1 OG, 22083 Hamburg-Nord",
+   "lat": 53.5707017,
+   "lng": 10.0271636,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "寿司卷拼盘",
+     "nameEn": "Assorted sushi rolls",
+     "orig": "Assorted Sushi Rolls with Toppings",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill meat platter",
+     "orig": "Assorted Raw Meat for Grilling",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜拼盘",
+     "nameEn": "Seafood Platter",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "大虾",
+     "nameEn": "Prawns",
+     "orig": "Garnelen",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 156,
+    "checked": "2026-12",
+    "topics": [
+     "all-you-can-eat (13)",
+     "sushi (27)",
+     "unique train (20)",
+     "wide selection (26)",
+     "seafood selection (2)",
+     "meat quality (5)",
+     "attentive team (4)",
+     "food quality (6)",
+     "vegetarian options (2)",
+     "fresh ingredients (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Yakido%20Rail%20und%20Grill%20Restaurant%202%20Im%20Mundsburg%20Center%2C%20Hamburger%20Str.%201/15%201%20OG%2C%2022083%20Hamburg-Nord",
+    "quotes": [
+     "Food is great, price is low, service is outstanding.",
+     "Lovely staff and tasty food <3"
+    ],
+    "quotesZh": [
+     "菜很棒，价格低，服务出众。",
+     "店员可爱，菜好吃 <3"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书高赞：新开的烤肉自助，机器人送餐，牛肉牛舌新鲜爆汁，选择特别多",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E5%A0%A1%20Yakido%20Rail%20und%20Grill%20Restaurant%202"
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：寿司",
+    "Google reviewers often mention: Sushi"
+   ]
+  },
+  {
+   "id": "x-xeom",
+   "name": "XeÔm Eatery",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Karolinenstraße 25, 20357 Hamburg",
+   "lat": 53.5592983,
+   "lng": 9.9752081,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：自制柠檬水",
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": "Google reviewers often mention: Homemade lemonade",
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 2162,
+    "checked": "2026-12",
+    "topics": [
+     "cash only (52)",
+     "Rare Beef Pho (11)",
+     "outdoor seating (14)",
+     "homemade lemonade (9)",
+     "Pho ap chao (5)",
+     "Bun Bo Nam Bo (3)",
+     "glass noodle salad (3)",
+     "Bun Bo Hue noodle soup (2)",
+     "bun with tofu (2)",
+     "crispy fried noodles (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Xe%C3%94m%20Eatery%20Karolinenstra%C3%9Fe%2025%2C%2020357%20Hamburg"
+   },
+   "xhs": {
+    "summary": "小红书推荐：越南米粉",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E5%A0%A1%20Xe%C3%94m%20Eatery"
+   }
+  },
+  {
+   "id": "x-takumi",
+   "name": "Takumi Ramen Station Schanze",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Schulterblatt 114, 20357 Eimsbüttel",
+   "lat": 53.5643801,
+   "lng": 9.9599739,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "炸猪排",
+     "nameEn": "Tonkatsu",
+     "must": true
+    },
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": true
+    },
+    {
+     "name": "泡菜",
+     "nameEn": "Kimchi",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "辣味噌拉面",
+     "nameEn": "Spicy Miso Ramen",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼小丸子",
+     "nameEn": "Takoyaki",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "日式炸鸡",
+     "nameEn": "Karaage",
+     "orig": "Tori No Karaage",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 667,
+    "checked": "2026-12",
+    "topics": [
+     "tonkatsu (17)",
+     "karaage (9)",
+     "outdoor seating (9)",
+     "ramen soup (6)",
+     "shoyu ramen (5)",
+     "Spicy Miso Ramen (5)",
+     "takoyaki (8)",
+     "vegan options (14)",
+     "Nouko ramen (3)",
+     "Kirin beer (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Takumi%20Ramen%20Station%20Schanze%20Schulterblatt%20114%2C%2020357%20Eimsb%C3%BCttel",
+    "quotes": [
+     "Tasty ramen, nice service and the price is acceptable!",
+     "Great place to eat authentic Japanese food in Hamburg."
+    ],
+    "quotesZh": [
+     "拉面好吃，服务好，价格可以接受！",
+     "在汉堡吃正宗日料的好地方。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：博主在汉堡吃过最好吃的炸猪排，外酥里嫩",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E5%A0%A1%20Takumi%20Ramen%20Station%20Schanze"
+   },
+   "dishesTopic": [
+    {
+     "name": "炸猪排",
+     "nameEn": "Tonkatsu",
+     "must": true
+    },
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": true
+    },
+    {
+     "name": "酱油拉面",
+     "nameEn": "Shoyu ramen",
+     "must": false
+    },
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸猪排、唐扬炸鸡、酱油拉面",
+    "Google reviewers often mention: Tonkatsu, Karaage, Shoyu ramen"
+   ]
+  },
+  {
+   "id": "m-cyn-cyn",
+   "name": "CYN CYN Eimsbüttel",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Eppendorfer Weg 62, 20259 Eimsbüttel",
+   "lat": 53.5726357,
+   "lng": 9.960074,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": true
+    },
+    {
+     "name": "手工拉面",
+     "nameEn": "Hand-pulled noodles",
+     "orig": "Handpulled Noodles",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黄瓜沙拉",
+     "nameEn": "Cucumber salad",
+     "orig": "Gurkensalat",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "泡菜",
+     "nameEn": "Kimchi",
+     "must": false
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    }
+   ],
+   "note": "米其林必比登",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林必比登 2026",
+   "en": {
+    "cuisine": "Asian",
+    "note": "MICHELIN Bib Gourmand 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Bib Gourmand 2026"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 788,
+    "checked": "2026-12",
+    "topics": [
+     "Handpulled Noodles (72)",
+     "dumplings (34)",
+     "Biangbiang noodles (14)",
+     "chili oil (25)",
+     "spiciness (47)",
+     "vegan options (22)",
+     "homemade lemonade (6)",
+     "bok choy (4)",
+     "cucumber salad (10)",
+     "kimchi (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=CYN%20CYN%20Eimsb%C3%BCttel%20Eppendorfer%20Weg%2062%2C%2020259%20Eimsb%C3%BCttel",
+    "quotes": [
+     "We ordered kimchi, dumplings, beef and chicken noodles.",
+     "Very nice place with tasty food and kind service :)"
+    ],
+    "quotesZh": [
+     "我们点了泡菜、饺子、牛肉面和鸡肉面。",
+     "很好的地方，菜好吃，服务亲切 :)"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E5%A0%A1%20CYN%20CYN%20Eimsb%C3%BCttel"
+   },
+   "dishesTopic": [
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": true
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    },
+    {
+     "name": "黄瓜沙拉",
+     "nameEn": "Cucumber salad",
+     "must": false
+    },
+    {
+     "name": "泡菜",
+     "nameEn": "Kimchi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林必比登，谷歌评论常提到：饺子 / 丸子、自制柠檬水、黄瓜沙拉",
+    "MICHELIN Bib Gourmand 2026. Google reviewers often mention: Dumplings, Homemade lemonade, Cucumber salad"
+   ]
+  },
+  {
    "id": "asia-unique",
    "name": "Asia Unique",
    "nameZh": "",
@@ -3862,6 +4456,114 @@
    "noteTopic": [
     "谷歌评论常提到：越南春卷",
     "Google reviewers often mention: Summer rolls"
+   ]
+  },
+  {
+   "id": "korea-chicken",
+   "name": "Korea Chicken",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "韩餐",
+   "address": "Große Freiheit 4, 22767 Hamburg",
+   "lat": 53.5501565,
+   "lng": 9.9574894,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": true
+    },
+    {
+     "name": "韩式炸鸡",
+     "nameEn": "Korean fried chicken",
+     "orig": "Korea Chicken",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "辣炒年糕",
+     "nameEn": "Tteokbokki",
+     "must": false
+    },
+    {
+     "name": "酱汁韩式炸鸡",
+     "nameEn": "Glazed Korean Fried Chicken",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "韩式辣炸鸡配腌萝卜",
+     "nameEn": "Spicy Korean Chicken with Radish",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炒鸡肉饭",
+     "nameEn": "Fried chicken with rice",
+     "orig": "Gebratenes Hähnchen Mit Reis",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 380,
+    "checked": "2026-12",
+    "topics": [
+     "Korean chicken (64)",
+     "snack bar (10)",
+     "Dakgangjeong (4)",
+     "crispy chicken (8)",
+     "rice cake (5)",
+     "juicy chicken (2)",
+     "fresh chicken (3)",
+     "fresh ingredients (10)",
+     "tteokbokki (2)",
+     "Juiciness (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Korea%20Chicken%20Gro%C3%9Fe%20Freiheit%204%2C%2022767%20Hamburg",
+    "quotes": [
+     "Extremely tasty and good quality food , well done ✨"
+    ],
+    "quotesZh": [
+     "菜极其好吃、品质好，做得好 ✨"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E5%A0%A1%20Korea%20Chicken"
+   },
+   "dishesTopic": [
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": true
+    },
+    {
+     "name": "辣炒年糕",
+     "nameEn": "Tteokbokki",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：脆皮鸡、辣炒年糕",
+    "Google reviewers often mention: Crispy chicken, Tteokbokki"
    ]
   },
   {
@@ -4880,52 +5582,164 @@
    ]
   },
   {
-   "id": "chingu-asian-food-bubble-tea",
-   "name": "Chingu – Asian Food & Bubble Tea Westfield Hamburg",
+   "id": "x-5taste",
+   "name": "5Taste Restaurant",
    "nameZh": "",
-   "category": "japanese",
-   "cuisine": "韩餐",
-   "address": "Westfield Überseequartier - The Kitchen, Überseeboulevard 7/Level 1, 20457 Hamburg",
-   "lat": 53.5395174,
-   "lng": 9.9992844,
+   "category": "world",
+   "cuisine": "日式串烧店",
+   "address": "Baakenallee 92/Eingang Erdgeschoss, 20457 Hamburg",
+   "lat": 53.5364092,
+   "lng": 10.0168513,
    "price": "€",
    "dishes": [
     {
-     "name": "韩式炸鸡",
-     "nameEn": "Korean fried chicken",
+     "name": "日式烤鸡串",
+     "nameEn": "Yakitori",
+     "orig": "Yakitori - Sauce",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    },
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad Thai",
+     "must": false
+    },
+    {
+     "name": "黄瓜沙拉",
+     "nameEn": "Cucumber salad",
+     "must": false
+    },
+    {
+     "name": "香酥鸭配蔬菜和饭",
+     "nameEn": "Crispy duck with vegetables & rice",
+     "orig": "Knusprige Ente Mit Gemüse U Reis",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "日式鸡胸",
+     "nameEn": "Chicken breast",
+     "orig": "Torimuneniku",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "日式串烧店",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 117,
+    "checked": "2026-12",
+    "topics": [
+     "outdoor terrace (7)",
+     "view of the Elbe (5)",
+     "Pad kra pao (3)",
+     "duck (7)",
+     "great view (4)",
+     "Pad Thai (2)",
+     "cucumber salad (2)",
+     "fresh ingredients (5)",
+     "portions (3)",
+     "warm welcome (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=5Taste%20Restaurant%20Baakenallee%2092/Eingang%20Erdgeschoss%2C%2020457%20Hamburg",
+    "quotes": [
+     "Best duck i’ve ever eaten."
+    ],
+    "quotesZh": [
+     "我吃过最好的鸭子。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：HafenCity 新开的中餐，辣子鸡、风味茄子、牛蛙，还有鲜活小龙虾；建议预订",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E5%A0%A1%205Taste%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    },
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad Thai",
+     "must": false
+    },
+    {
+     "name": "黄瓜沙拉",
+     "nameEn": "Cucumber salad",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸭肉、泰式炒河粉、黄瓜沙拉",
+    "Google reviewers often mention: Duck, Pad Thai, Cucumber salad"
+   ]
+  },
+  {
+   "id": "x-casa-benfica",
+   "name": "A Casa do Benfica",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "葡萄牙菜",
+   "address": "Rambachstraße 10, 20459 Hamburg",
+   "lat": 53.5452654,
+   "lng": 9.9763138,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鱼汤",
+     "nameEn": "Fish soup",
      "must": true
     },
     {
-     "name": "韩式炸鸡翅",
-     "nameEn": "Korean fried chicken wings",
-     "orig": "Korean Fried Chicken Wings Classic",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "毛豆",
-     "nameEn": "Edamame",
+     "name": "西班牙海鲜饭",
+     "nameEn": "Paella",
      "orig": null,
      "must": true,
      "src": "menu"
     },
     {
-     "name": "石锅拌饭",
-     "nameEn": "Bibimbap",
-     "orig": null,
+     "name": "海鲜拼盘",
+     "nameEn": "Mixed fish platter",
+     "orig": "Gemischte Fischplatte",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "双人鱼拼盘",
+     "nameEn": "Fish platter for two",
+     "orig": "Fischplatte Für Zwei Personen",
      "must": false,
      "src": "menu"
     },
     {
-     "name": "韩式杂菜",
-     "nameEn": "Japchae",
-     "orig": null,
+     "name": "双人 tapas 拼盘",
+     "nameEn": "Tapas platter for two",
+     "orig": "Tapas-platte Für 2 Personen",
      "must": false,
      "src": "menu"
     },
     {
-     "name": "脆皮鸡",
-     "nameEn": "Crispy chicken",
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
      "must": false
     }
    ],
@@ -4934,72 +5748,252 @@
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Korean",
+    "cuisine": "Portuguese",
     "note": null,
     "warn": null,
     "tip": null,
-    "michelin": null
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
    },
    "google": {
-    "rating": 4.5,
-    "count": 404,
+    "rating": 4.4,
+    "count": 1093,
     "checked": "2026-12",
     "topics": [
-     "Korean fried chicken (13)",
-     "QR code ordering (12)",
-     "kimchi fries (4)",
-     "crispy chicken (6)",
-     "chicken bites (4)",
-     "food court at Westfield (6)",
-     "bubble tea (4)",
-     "burger (17)",
-     "tteokbokki (2)",
-     "fresh ingredients (8)"
+     "Mixed fish platter (28)",
+     "aioli (16)",
+     "outdoor area (4)",
+     "Portuguese Quarter (8)",
+     "rump steak (6)",
+     "Portuguese beer (5)",
+     "tapas platter (3)",
+     "fish soup (8)",
+     "family business (12)",
+     "piri piri chicken (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Chingu%20%E2%80%93%20Asian%20Food%20%26%20Bubble%20Tea%20Westfield%20Hamburg%20Westfield%20%C3%9Cberseequartier%20-%20The%20Kitchen%2C%20%C3%9Cberseeboulevard%207/Level%201%2C%2020457%20Hamburg",
+    "url": "https://www.google.com/maps/search/?api=1&query=A%20Casa%20do%20Benfica%20Rambachstra%C3%9Fe%2010%2C%2020459%20Hamburg",
     "quotes": [
-     "I especially enjoyed the beef and the crispy spring rolls."
+     "Traditional Portuguese food and wine very tasty and good prices.",
+     "The pork has a good price and the portion and flavor was really really good."
     ],
     "quotesZh": [
-     "我特别喜欢牛肉和香脆春卷。"
+     "传统葡萄牙菜和葡萄酒，非常好吃，价格好。",
+     "猪肉价格好，分量和味道都真的非常好。"
     ]
    },
    "xhs": {
-    "summary": null,
+    "summary": "小红书推荐：葡萄牙区的葡萄牙餐馆，海鲜新鲜",
     "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E5%A0%A1%20Chingu%20%E2%80%93%20Asian%20Food%20%26%20Bubble%20Tea%20Westfield%20Hamburg"
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E5%A0%A1%20A%20Casa%20do%20Benfica"
    },
    "dishesTopic": [
     {
-     "name": "韩式炸鸡",
-     "nameEn": "Korean fried chicken",
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    },
+    {
+     "name": "鱼汤",
+     "nameEn": "Fish soup",
      "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西冷牛排、鱼汤",
+    "Google reviewers often mention: Rump steak, Fish soup"
+   ]
+  },
+  {
+   "id": "x-authentikka",
+   "name": "Authentikka Mitte",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "印度菜",
+   "address": "Lilienstraße 5, 20095 Hamburg",
+   "lat": 53.5528121,
+   "lng": 10.0024738,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "爆米花花椰菜",
+     "nameEn": "Cauliflower Popcorn",
+     "orig": null,
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "脆皮鸡",
-     "nameEn": "Crispy chicken",
-     "must": false
+     "name": "印度咖喱烤鸡",
+     "nameEn": "Chicken Tikka Masala",
+     "orig": null,
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "珍珠奶茶",
-     "nameEn": "Bubble tea",
-     "must": false
+     "name": "玛莎拉奶酪",
+     "nameEn": "Paneer Tikka Masala",
+     "orig": null,
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "汉堡",
-     "nameEn": "Burger",
-     "must": false
-    },
+     "name": "萨莫萨酸辣小吃",
+     "nameEn": "Samosa Chaat",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Indian",
+    "note": null,
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1172,
+    "checked": "2026-12",
+    "topics": [
+     "Cauliflower Popcorn (18)",
+     "ghee roast chicken (9)",
+     "homemade ginger ale (6)",
+     "roomali roti (6)",
+     "Volume (18)",
+     "lamb rogan (3)",
+     "dahi kebab (3)",
+     "chicken korma (7)",
+     "modern decor (9)",
+     "chai whiskey sour (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Authentikka%20Mitte%20Lilienstra%C3%9Fe%205%2C%2020095%20Hamburg",
+    "quotes": [
+     "Best Indian restaurant in terms of Ambience, Service and Food.",
+     "We really enjoyed the octopus dishes and spicy lamb curry."
+    ],
+    "quotesZh": [
+     "环境、服务和菜都是最好的印度餐厅。",
+     "我们非常喜欢章鱼和辣羊肉咖喱。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：环境安静的印度菜，黄油咖喱浓郁，现烤馕必点，工作日有午市菜单",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E5%A0%A1%20Authentikka%20Mitte"
+   },
+   "dishesTopic": [
     {
-     "name": "辣炒年糕",
-     "nameEn": "Tteokbokki",
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
      "must": false
     }
    ],
    "noteTopic": [
-    "谷歌评论常提到：韩式炸鸡、脆皮鸡、珍珠奶茶",
-    "Google reviewers often mention: Korean fried chicken, Crispy chicken, Bubble tea"
+    "谷歌 4.6 分（1,172 条评价）",
+    "Google 4.6 (1,172 reviews)"
+   ]
+  },
+  {
+   "id": "x-bruecke-10",
+   "name": "Brücke 10",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "鱼餐厅",
+   "address": "St. Pauli-Landungsbrücken 10, 20359 Hamburg",
+   "lat": 53.5454667,
+   "lng": 9.9638471,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "北海虾面包",
+     "nameEn": "Shrimp roll",
+     "orig": "Krabbenbrötchen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸鱼面包和腌鲱鱼面包",
+     "nameEn": "Fried fish & herring rolls",
+     "orig": "Backfisch Brötchen Und Bismarck Br",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鱼肉三明治",
+     "nameEn": "Fish Sandwich",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烟熏三文鱼面包",
+     "nameEn": "Smoked salmon roll",
+     "orig": "Stremellachsbrötchen",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Fish",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 10906,
+    "checked": "2026-12",
+    "topics": [
+     "fish sandwich, mentioned in 2,684 reviews",
+     "shrimp roll (256)",
+     "view of the harbor (137)",
+     "soused herring (197)",
+     "fried fish sandwich (118)",
+     "view of the Elbe (85)",
+     "long line (169)",
+     "North Sea shrimp roll (63)",
+     "watching ships (8)",
+     "remoulade (57)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Br%C3%BCcke%2010%20St.%20Pauli-Landungsbr%C3%BCcken%2010%2C%2020359%20Hamburg",
+    "quotes": [
+     "Shrimp, Tuna and salted onion fish is very good, can skip the fried fish",
+     "Service excellent, food delish, beer 10/10"
+    ],
+    "quotesZh": [
+     "虾、金枪鱼和腌洋葱鱼都很好，炸鱼可以不点",
+     "服务出色，菜好吃，啤酒 10/10"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：易北河畔人气鱼肉三明治小店，北海虾三明治、腌鲱鱼面包",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E5%A0%A1%20Br%C3%BCcke%2010"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.5 分（10,906 条评价）",
+    "Google 4.5 (10,906 reviews)"
    ]
   },
   {
@@ -7156,6 +8150,121 @@
    ]
   },
   {
+   "id": "shawarma-marina",
+   "name": "Shawarma Marina",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "叙利亚菜",
+   "address": "Wandsbeker Chaussee 29, 22089 Wandsbek",
+   "lat": 53.5656919,
+   "lng": 10.0372462,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "压力炸鸡",
+     "nameEn": "Broasted chicken",
+     "must": true
+    },
+    {
+     "name": "阿拉伯沙威玛拼盘",
+     "nameEn": "Shawarma plate",
+     "orig": "Shawarma Arabi Teller",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy Chicken",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "沙威玛拼盘",
+     "nameEn": "Shawarma plate",
+     "orig": "Shawarma-teller",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸鹰嘴豆丸拼盘",
+     "nameEn": "Falafel plate",
+     "orig": "Falafel-teller",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Syrian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1510,
+    "checked": "2026-12",
+    "topics": [
+     "doner kebab (7)",
+     "Broasted chicken (9)",
+     "Syrian shawarma (4)",
+     "Crispy (4)",
+     "Arabic restaurant (9)",
+     "hummus (2)",
+     "shawarma plate (2)",
+     "large portions (7)",
+     "friendly staff (17)",
+     "Tabbouleh (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Shawarma%20Marina%20Wandsbeker%20Chaussee%2029%2C%2022089%20Wandsbek",
+    "quotes": [
+     "Love the fried crispy chicken & their staff is very friendly.",
+     "This places food, menu and pricing are amazing."
+    ],
+    "quotesZh": [
+     "爱这里的香脆炸鸡，店员非常友好。",
+     "这里的菜、菜单和价格都超棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E5%A0%A1%20Shawarma%20Marina"
+   },
+   "dishesTopic": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": false
+    },
+    {
+     "name": "压力炸鸡",
+     "nameEn": "Broasted chicken",
+     "must": true
+    },
+    {
+     "name": "鹰嘴豆泥",
+     "nameEn": "Hummus",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：旋转烤肉 Döner、压力炸鸡、鹰嘴豆泥",
+    "Google reviewers often mention: Doner kebab, Broasted chicken, Hummus"
+   ]
+  },
+  {
    "id": "farina-di-nonna-selbstgemach",
    "name": "Farina di Nonna - selbstgemachte Sauerteigpizza & Pasta im Portugiesenviertel",
    "nameZh": "",
@@ -7379,368 +8488,48 @@
    ]
   },
   {
-   "id": "goa-hafencity-indisches-rest",
-   "name": "Goa HafenCity Indisches Restaurant",
+   "id": "x-maora",
+   "name": "MAORA matcha & coffee",
    "nameZh": "",
-   "category": "world",
-   "cuisine": "印度菜",
-   "address": "Großer Grasbrook 9, 20457 Hamburg",
-   "lat": 53.5416656,
-   "lng": 9.9938626,
-   "price": "€€",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Jungfernstieg 48, 20354 Hamburg",
+   "lat": 53.555075,
+   "lng": 9.9897895,
+   "price": "€",
    "dishes": [
     {
-     "name": "坦都里烤鸡块",
-     "nameEn": "Tandoori chicken tikka",
-     "orig": "Tandoori Chicken Tikka Und Pistazi",
-     "must": true,
-     "src": "menu"
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
+     "must": true
     },
     {
-     "name": "辣子鸡",
-     "nameEn": "Chili Chicken",
+     "name": "冰肉桂香蕉面包抹茶",
+     "nameEn": "Iced Cinnamon Banana Bread Matcha",
      "orig": null,
      "must": true,
      "src": "menu"
     },
     {
-     "name": "自制柠檬水",
-     "nameEn": "Lemonades",
-     "must": false
-    }
-   ],
-   "note": null,
-   "warn": "比较吵",
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Indian",
-    "note": null,
-    "warn": "Can be loud",
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 1350,
-    "checked": "2026-12",
-    "topics": [
-     "tandoori (13)",
-     "spice level (27)",
-     "outdoor area (9)",
-     "lemonades (8)",
-     "truffle malai (4)",
-     "Tandoori chicken tikka and pistachio curry (3)",
-     "vegetarian dishes (25)",
-     "Indian Fried Chicken (3)",
-     "Volume (15)",
-     "lamb thali (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Goa%20HafenCity%20Indisches%20Restaurant%20Gro%C3%9Fer%20Grasbrook%209%2C%2020457%20Hamburg",
-    "quotes": [
-     "Amazing food & service 🫶🏼 prices according to the area",
-     "Tasty indian restaurant with nice atmosphere and decoration"
-    ],
-    "quotesZh": [
-     "菜和服务超棒 🫶🏼 价格符合这一带的水平",
-     "好吃的印度餐厅，氛围和装饰都好"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E5%A0%A1%20Goa%20HafenCity%20Indisches%20Restaurant"
-   },
-   "dishesTopic": [
-    {
-     "name": "自制柠檬水",
-     "nameEn": "Lemonades",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：自制柠檬水",
-    "Google reviewers often mention: Lemonades"
-   ]
-  },
-  {
-   "id": "farina-meets-mehl",
-   "name": "Farina meets Mehl",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "披萨",
-   "address": "Gaußstraße 190, 22765 Altona",
-   "lat": 53.5591619,
-   "lng": 9.9249322,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "那不勒斯披萨",
-     "nameEn": "Neapolitan pizza",
-     "must": true
-    },
-    {
-     "name": "提拉米苏",
-     "nameEn": "Tiramisu",
-     "must": true
-    },
-    {
-     "name": "生牛肉薄片",
-     "nameEn": "Beef Carpaccio",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "梨子戈贡佐拉披萨",
-     "nameEn": "Pear & gorgonzola pizza",
-     "orig": "Pizza Birne Gorgonzola Pizza Margh",
+     "name": "抹茶拿铁",
+     "nameEn": "Matcha latte",
+     "orig": "Matcha Latte with Heart Art",
      "must": false,
      "src": "menu"
     },
     {
-     "name": "意式烤面包",
-     "nameEn": "Bruschetta",
+     "name": "抹茶软冰淇淋",
+     "nameEn": "Matcha Soft Serve",
      "orig": null,
      "must": false,
      "src": "menu"
     },
     {
-     "name": "浓缩咖啡马天尼",
-     "nameEn": "Espresso Martini",
-     "orig": null,
+     "name": "冰抹茶拿铁",
+     "nameEn": "Iced matcha latte",
+     "orig": "Pouring Iced Matcha Latte",
      "must": false,
      "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": "比较吵",
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Pizza",
-    "note": null,
-    "warn": "Can be loud",
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 1241,
-    "checked": "2026-12",
-    "topics": [
-     "Neapolitan pizza (17)",
-     "live music (6)",
-     "truffle pizza (9)",
-     "outdoor area (5)",
-     "tiramisu (11)",
-     "cozy interior (7)",
-     "panzanella (3)",
-     "bruschetta (7)",
-     "Volume (11)",
-     "antipasti (8)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Farina%20meets%20Mehl%20Gau%C3%9Fstra%C3%9Fe%20190%2C%2022765%20Altona",
-    "quotes": [
-     "Soft dough, fresh veggies and rucola and vegan cheese.",
-     "Amazing food, killer drinks, great people and a seriously good atmosphere."
-    ],
-    "quotesZh": [
-     "面团柔软，蔬菜和芝麻菜新鲜，配纯素奶酪。",
-     "菜惊艳，饮品绝了，人很棒，氛围是真的好。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E5%A0%A1%20Farina%20meets%20Mehl"
-   },
-   "dishesTopic": [
-    {
-     "name": "那不勒斯披萨",
-     "nameEn": "Neapolitan pizza",
-     "must": true
-    },
-    {
-     "name": "提拉米苏",
-     "nameEn": "Tiramisu",
-     "must": true
-    },
-    {
-     "name": "前菜拼盘",
-     "nameEn": "Antipasti",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：那不勒斯披萨、提拉米苏、前菜拼盘",
-    "Google reviewers often mention: Neapolitan pizza, Tiramisu, Antipasti"
-   ]
-  },
-  {
-   "id": "memn-restaurant",
-   "name": "memán restaurant",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "中东菜",
-   "address": "Schulterblatt 72, 20357 Altona",
-   "lat": 53.5619618,
-   "lng": 9.9623121,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "烤肉拼盘",
-     "nameEn": "Grill platter",
-     "must": true
-    },
-    {
-     "name": "双人前菜拼盘",
-     "nameEn": "Starter plate for two",
-     "orig": "Memáns Vorspeisenteller Für 2",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "炸羊奶酪沙拉",
-     "nameEn": "Salad with breaded feta",
-     "orig": "Memán Salat Mit Paniertem Schafskä",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "羊腿",
-     "nameEn": "Lamb shank",
-     "must": false
-    },
-    {
-     "name": "羊肉串",
-     "nameEn": "Lamb skewers",
-     "must": false
-    },
-    {
-     "name": "饺子 / 丸子",
-     "nameEn": "Dumplings",
-     "must": false
-    }
-   ],
-   "note": null,
-   "warn": "比较吵",
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Middle Eastern",
-    "note": null,
-    "warn": "Can be loud",
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 1100,
-    "checked": "2026-12",
-    "topics": [
-     "Afghan cuisine (74)",
-     "mantu (17)",
-     "outdoor area (6)",
-     "grill platter (14)",
-     "lamb shank (7)",
-     "lamb skewers (5)",
-     "waitress Melissia (5)",
-     "dumplings (11)",
-     "Volume (19)",
-     "vegetarian dishes (14)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=mem%C3%A1n%20restaurant%20Schulterblatt%2072%2C%2020357%20Altona",
-    "quotes": [
-     "Service was great, and the food tasty, nuanced, full of flavour.",
-     "Delicious food, variety of choices, kebab morgh (chicken grill) is recommended"
-    ],
-    "quotesZh": [
-     "服务很棒，菜好吃、有层次、味道十足。",
-     "菜好吃，选择多，推荐伊朗烤鸡（kebab morgh）"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E5%A0%A1%20mem%C3%A1n%20restaurant"
-   },
-   "dishesTopic": [
-    {
-     "name": "烤肉拼盘",
-     "nameEn": "Grill platter",
-     "must": true
-    },
-    {
-     "name": "羊腿",
-     "nameEn": "Lamb shank",
-     "must": false
-    },
-    {
-     "name": "羊肉串",
-     "nameEn": "Lamb skewers",
-     "must": false
-    },
-    {
-     "name": "饺子 / 丸子",
-     "nameEn": "Dumplings",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：烤肉拼盘、羊腿、羊肉串",
-    "Google reviewers often mention: Grill platter, Lamb shank, Lamb skewers"
-   ]
-  },
-  {
-   "id": "beira-rio",
-   "name": "Beira Rio",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "葡萄牙菜",
-   "address": "Hafentor 3, 20459 Hamburg",
-   "lat": 53.5458559,
-   "lng": 9.9728739,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "西班牙海鲜饭",
-     "nameEn": "Paella",
-     "must": true
-    },
-    {
-     "name": "鱼汤",
-     "nameEn": "Fish soup",
-     "must": true
-    },
-    {
-     "name": "双人鱼肉海鲜饭",
-     "nameEn": "Fish paella for two",
-     "orig": "Paella Mit Fisch Für 2 Personen",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "双人海鲜拼盘",
-     "nameEn": "Fish platter for two",
-     "orig": "Fischplatte Für 2 Personen",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "烤鲷鱼",
-     "nameEn": "Sea bream",
-     "orig": "Dorade",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "Tapas",
-     "nameEn": "Tapas",
-     "must": false
     }
    ],
    "note": null,
@@ -7748,64 +8537,152 @@
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Portuguese",
+    "cuisine": "Cafe",
     "note": null,
     "warn": null,
     "tip": null,
-    "michelin": null
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
    },
    "google": {
-    "rating": 4.8,
-    "count": 1061,
+    "rating": 4.7,
+    "count": 316,
     "checked": "2026-12",
     "topics": [
-     "paella (28)",
-     "fish platter (14)",
-     "aioli (12)",
-     "fish soup (8)",
-     "attentive staff (16)",
-     "homemade white bread (2)",
-     "meat platter (5)",
-     "Waiter Rui (3)",
-     "tapas (13)",
-     "garlic soup (2)"
+     "matcha franzbrötchen (21)",
+     "banana bread (12)",
+     "authentic matcha preparation (4)",
+     "matcha mango (2)",
+     "maple sea salt matcha (2)",
+     "flavoured matcha (2)",
+     "intense matcha (2)",
+     "matcha strawberry latte (2)",
+     "matcha creations (2)",
+     "stylish decor (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Beira%20Rio%20Hafentor%203%2C%2020459%20Hamburg",
+    "url": "https://www.google.com/maps/search/?api=1&query=MAORA%20matcha%20%26%20coffee%20Jungfernstieg%2048%2C%2020354%20Hamburg",
     "quotes": [
-     "Great Cod Fish, great service, nice staff and perfect location.",
-     "Very tasty food and excellent price!"
+     "Loved both matchas - iced coconut & mango matcha latte Carrot cake is 5/5"
     ],
     "quotesZh": [
-     "鳕鱼很棒，服务很好，店员好，位置完美。",
-     "菜非常好吃，价格超值！"
+     "两款抹茶都爱——冰椰子抹茶和芒果抹茶拿铁，胡萝卜蛋糕 5/5"
     ]
    },
    "xhs": {
-    "summary": null,
+    "summary": "小红书推荐：抹茶饮品好喝，ins 风装修",
     "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E5%A0%A1%20Beira%20Rio"
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E5%A0%A1%20MAORA%20matcha%20%26%20coffee"
    },
    "dishesTopic": [
     {
-     "name": "西班牙海鲜饭",
-     "nameEn": "Paella",
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
      "must": true
-    },
-    {
-     "name": "鱼汤",
-     "nameEn": "Fish soup",
-     "must": true
-    },
-    {
-     "name": "Tapas",
-     "nameEn": "Tapas",
-     "must": false
     }
    ],
    "noteTopic": [
-    "谷歌评论常提到：西班牙海鲜饭、鱼汤、Tapas",
-    "Google reviewers often mention: Paella, Fish soup, Tapas"
+    "谷歌评论常提到：香蕉面包",
+    "Google reviewers often mention: Banana bread"
+   ]
+  },
+  {
+   "id": "x-homatcha",
+   "name": "HOMATCHA",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "ABC-Straße 52, 20354 Hamburg",
+   "lat": 53.554757,
+   "lng": 9.9879602,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "草莓冰抹茶奶盖",
+     "nameEn": "Strawberry Iced Matcha Cream",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芒果糯米饭抹茶",
+     "nameEn": "Mango Sticky Rice Matcha",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "椰奶冰抹茶拿铁",
+     "nameEn": "Iced Matcha Latte w Coconut Milk",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.3,
+    "count": 160,
+    "checked": "2026-12",
+    "topics": [
+     "matcha (41)",
+     "matcha quality (10)",
+     "matcha flavor (7)",
+     "mango cloud matcha (3)",
+     "mango sticky rice (4)",
+     "cozy seating (2)",
+     "creamy foam (3)",
+     "freshly made (3)",
+     "friendly team (2)",
+     "drink selection (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=HOMATCHA%20ABC-Stra%C3%9Fe%2052%2C%2020354%20Hamburg",
+    "quotes": [
+     "The best matcha spot in hamburg!! amazingly good & yummy drinks."
+    ],
+    "quotesZh": [
+     "汉堡最好的抹茶店！！饮品好喝到惊艳。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：抹茶味浓，开心果巴斯克蛋糕超好吃",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B1%89%E5%A0%A1%20HOMATCHA"
+   },
+   "dishesTopic": [
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：抹茶",
+    "Google reviewers often mention: Matcha"
    ]
   },
   {
