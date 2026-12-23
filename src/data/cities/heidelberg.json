@@ -1,0 +1,6911 @@
+{
+ "id": "heidelberg",
+ "name": "海德堡",
+ "nameEn": "Heidelberg",
+ "state": "BW",
+ "updated": "2026-12-22",
+ "minRating": 4.0,
+ "sources": [
+  "Google Maps",
+  "MICHELIN Guide 2026"
+ ],
+ "shops": [
+  {
+   "id": "x-palmbraeu",
+   "name": "Restaurant Palmbräu Gasse",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "餐厅",
+   "address": "Hauptstraße 185, 69117 Heidelberg",
+   "lat": 49.4119141,
+   "lng": 8.708811,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "爱尔兰咖啡",
+     "nameEn": "Irish Coffee",
+     "orig": "Irish Coffee 2cl",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "阿根廷菲力牛排 280g",
+     "nameEn": "Argentine fillet 280 g",
+     "orig": "Arg Filetsteak 280g",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "双人皇帝煎饼",
+     "nameEn": "Kaiserschmarrn for two",
+     "orig": "Kaiserschmarrn 2pax",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 3357,
+    "checked": "2026-12",
+    "topics": [
+     "pork knuckle (208)",
+     "schnitzel (87)",
+     "Käsespätzle (41)",
+     "flammkuchen (40)",
+     "Maultaschen (19)",
+     "german food (48)",
+     "portions (108)",
+     "cordon bleu (16)",
+     "beer (146)",
+     "rustic (45)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Palmbr%C3%A4u%20Gasse%20Hauptstra%C3%9Fe%20185%2C%2069117%20Heidelberg",
+    "quotes": [
+     "Excellent beer and hearty food, good service and a great atmosphere."
+    ],
+    "quotesZh": [
+     "啤酒出色，菜实在，服务好，氛围很棒。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书猪肘测评：分量极大、外皮烤得香脆，酸菜要另外跟服务员要",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Restaurant%20Palmbr%C3%A4u%20Gasse"
+   },
+   "dishesTopic": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "奶酪面疙瘩",
+     "nameEn": "Käsespätzle",
+     "must": false
+    },
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": false
+    },
+    {
+     "name": "芝士火腿肉排",
+     "nameEn": "Cordon bleu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤猪肘、炸肉排、奶酪面疙瘩",
+    "Google reviewers often mention: Pork knuckle, Schnitzel, Käsespätzle"
+   ]
+  },
+  {
+   "id": "x-loewenbraeu",
+   "name": "Löwenbräu Heidelberg",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Hauptstraße 127, 69117 Heidelberg",
+   "lat": 49.4116546,
+   "lng": 8.7051165,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "酸菜",
+     "nameEn": "Sauerkraut",
+     "must": true
+    },
+    {
+     "name": "卷心菜肉卷",
+     "nameEn": "Cabbage roll",
+     "orig": "Kohlroulade",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤猪肉配丸子和酸菜",
+     "nameEn": "Roast pork with dumplings & kraut",
+     "orig": "Schweinebraten Mit Klößen Und Krau",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "施瓦本大饺子",
+     "nameEn": "Maultaschen",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "土豆泥",
+     "nameEn": "Mashed potatoes",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1991,
+    "checked": "2026-12",
+    "topics": [
+     "pork knuckle (41)",
+     "Cabbage roll (13)",
+     "outdoor seating (14)",
+     "Saumagen (6)",
+     "welcoming staff (24)",
+     "sauerkraut (16)",
+     "hunter's roast (3)",
+     "farmer's bratwurst (3)",
+     "beef goulash (3)",
+     "mashed potatoes (20)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=L%C3%B6wenbr%C3%A4u%20Heidelberg%20Hauptstra%C3%9Fe%20127%2C%2069117%20Heidelberg",
+    "quotes": [
+     "Superb staff and service, tasty food and beer, clean and beautiful atmosphere!",
+     "Nice place to eat menu have English translation on them"
+    ],
+    "quotesZh": [
+     "店员和服务一流，菜和啤酒好吃，干净漂亮！",
+     "吃饭的好地方，菜单有英文翻译"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书猪肘测评：老城热门猪肘店，比 Palmbräu 小一些、肉更嫩",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20L%C3%B6wenbr%C3%A4u%20Heidelberg"
+   },
+   "dishesTopic": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "酸菜",
+     "nameEn": "Sauerkraut",
+     "must": true
+    },
+    {
+     "name": "土豆泥",
+     "nameEn": "Mashed potatoes",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤猪肘、酸菜、土豆泥",
+    "Google reviewers often mention: Pork knuckle, Sauerkraut, Mashed potatoes"
+   ]
+  },
+  {
+   "id": "x-vetters",
+   "name": "Vetter's Alt Heidelberger Brauhaus",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "餐厅",
+   "address": "Steingasse 9, 69117 Heidelberg-Altstadt",
+   "lat": 49.4126062,
+   "lng": 8.709685,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "苹果卷配香草酱",
+     "nameEn": "Apple strudel with vanilla sauce",
+     "orig": "Apfelstrudel Mit Vanillesosse",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪面疙瘩",
+     "nameEn": "Käsespätzle",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Vetter 33 世界最烈啤酒",
+     "nameEn": "Vetter 33, the world's strongest beer",
+     "orig": "Vetter33 - Das Stärkste Bier Der W",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "皇帝煎饼",
+     "nameEn": "Kaiserschmarrn",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 6868,
+    "checked": "2026-12",
+    "topics": [
+     "pork knuckle (169)",
+     "schnitzel (134)",
+     "outdoor seating (31)",
+     "german food (266)",
+     "beer (957)",
+     "house-brewed beer (63)",
+     "Helles (16)",
+     "Käsespätzle (33)",
+     "Volume (59)",
+     "apple strudel (17)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Vetter%27s%20Alt%20Heidelberger%20Brauhaus%20Steingasse%209%2C%2069117%20Heidelberg-Altstadt",
+    "quotes": [
+     "We ate the bread dumplings with mushroom sauce which were tasty and filling.",
+     "Good food, friendly staff, english menu, fun place"
+    ],
+    "quotesZh": [
+     "我们吃了面包丸子配蘑菇酱，好吃又顶饱。",
+     "菜好，店员友好，有英文菜单，有趣的地方"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：自酿啤酒屋，有一升大杯和号称最烈的啤酒，配经典施瓦本菜",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Vetter%27s%20Alt%20Heidelberger%20Brauhaus"
+   },
+   "dishesTopic": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "啤酒",
+     "nameEn": "Beer",
+     "must": false
+    },
+    {
+     "name": "自酿啤酒",
+     "nameEn": "House-brewed beer",
+     "must": false
+    },
+    {
+     "name": "淡色啤酒 Helles",
+     "nameEn": "Helles",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤猪肘、炸肉排、啤酒",
+    "Google reviewers often mention: Pork knuckle, Schnitzel, Beer"
+   ]
+  },
+  {
+   "id": "stettiner-klause",
+   "name": "Stettiner Klause",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "餐厅",
+   "address": "Stettiner Str. 21, 69124 Kirchheim",
+   "lat": 49.3864603,
+   "lng": 8.6695761,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": true
+    },
+    {
+     "name": "维也纳炸肉排",
+     "nameEn": "Wiener Schnitzel",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "大份西冷牛排",
+     "nameEn": "Large rump steak",
+     "orig": "Rumpsteak Groß",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝士火腿肉排",
+     "nameEn": "Cordon bleu",
+     "must": false
+    },
+    {
+     "name": "烤肉串配薯条",
+     "nameEn": "Grill skewer with fries",
+     "orig": "Grillspieß Mit Pommes",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 480,
+    "checked": "2026-12",
+    "topics": [
+     "schnitzel (24)",
+     "rump steak (16)",
+     "outdoor area (4)",
+     "portions (113)",
+     "beer garden (15)",
+     "cordon bleu (6)",
+     "allotment gardens (5)",
+     "minced meat steaks (3)",
+     "traditional home cooking (6)",
+     "kids' schnitzel (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Stettiner%20Klause%20Stettiner%20Str.%2021%2C%2069124%20Kirchheim",
+    "quotes": [
+     "Amazing food, huge portions"
+    ],
+    "quotesZh": [
+     "菜超棒，分量巨大"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Stettiner%20Klause"
+   },
+   "dishesTopic": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": true
+    },
+    {
+     "name": "芝士火腿肉排",
+     "nameEn": "Cordon bleu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸肉排、西冷牛排、芝士火腿肉排",
+    "Google reviewers often mention: Schnitzel, Rump steak, Cordon bleu"
+   ]
+  },
+  {
+   "id": "wirtshaus-zum-nepomuk",
+   "name": "Wirtshaus zum Nepomuk",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "餐厅",
+   "address": "Ob. Neckarstraße 2, 69117 Heidelberg",
+   "lat": 49.4131296,
+   "lng": 8.7099337,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "牛肉卷",
+     "nameEn": "Beef roulade",
+     "must": true
+    },
+    {
+     "name": "清炖牛肉",
+     "nameEn": "Tafelspitz",
+     "must": true
+    },
+    {
+     "name": "烤猪肉配土豆丸子",
+     "nameEn": "Roast pork with potato dumpling",
+     "orig": "Schweinebraten Mit Kartoffelknödel",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烟熏三文鱼鞑靼",
+     "nameEn": "Smoked salmon tartare",
+     "orig": "Tartar Vom Schottischen Räucherlac",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自制番茄汤",
+     "nameEn": "Homemade tomato soup",
+     "orig": "Hausgemachte Tomatensuppe V",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "焗山羊奶酪",
+     "nameEn": "Gratinated goat cheese",
+     "orig": "Gratinierter Ziegenkäse V",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 558,
+    "checked": "2026-12",
+    "topics": [
+     "beef roulade (14)",
+     "German cuisine (28)",
+     "roast beef with onions (10)",
+     "Tafelspitz (10)",
+     "Käsespätzle (9)",
+     "courtyard (9)",
+     "beer garden (5)",
+     "terrace (12)",
+     "whole trout (3)",
+     "schnitzel (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Wirtshaus%20zum%20Nepomuk%20Ob.%20Neckarstra%C3%9Fe%202%2C%2069117%20Heidelberg",
+    "quotes": [
+     "Steaks were top, salads delicious.. dessert tasty an excellent wine selection.",
+     "The waiter served it on separate dishes just perfect for us."
+    ],
+    "quotesZh": [
+     "牛排一流，沙拉好吃……甜点好吃，酒的选择出色。",
+     "服务员分盘上菜，正适合我们。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Wirtshaus%20zum%20Nepomuk"
+   },
+   "dishesTopic": [
+    {
+     "name": "牛肉卷",
+     "nameEn": "Beef roulade",
+     "must": true
+    },
+    {
+     "name": "清炖牛肉",
+     "nameEn": "Tafelspitz",
+     "must": true
+    },
+    {
+     "name": "奶酪面疙瘩",
+     "nameEn": "Käsespätzle",
+     "must": false
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：牛肉卷、清炖牛肉、奶酪面疙瘩",
+    "Google reviewers often mention: Beef roulade, Tafelspitz, Käsespätzle"
+   ]
+  },
+  {
+   "id": "tavern-spreisel",
+   "name": "Tavern Spreisel",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Neckarstaden 66, 69117 Heidelberg",
+   "lat": 49.41306,
+   "lng": 8.70922,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "牛肉卷",
+     "nameEn": "Beef roulade",
+     "must": true
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "orig": "Schnitzel Paniertes Schnitzel",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鹿肉炖菜",
+     "nameEn": "Venison goulash",
+     "orig": "Hirschgulasch",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "皇帝煎饼",
+     "nameEn": "Kaiserschmarrn",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "卷心菜肉卷",
+     "nameEn": "Cabbage rolls",
+     "orig": "Krautwickel",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 685,
+    "checked": "2026-12",
+    "topics": [
+     "view of the old bridge (30)",
+     "guinea fowl (6)",
+     "handwritten menu (15)",
+     "outdoor area (4)",
+     "beef roulade (9)",
+     "Kaiserschmarrn (7)",
+     "pork knuckle (12)",
+     "cabbage rolls (4)",
+     "venison goulash (3)",
+     "Le Mans steak (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Tavern%20Spreisel%20Neckarstaden%2066%2C%2069117%20Heidelberg",
+    "quotes": [
+     "Very kind staff, delicious food, and personal atmosphere."
+    ],
+    "quotesZh": [
+     "店员非常亲切，菜好吃，氛围有人情味。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Tavern%20Spreisel"
+   },
+   "dishesTopic": [
+    {
+     "name": "牛肉卷",
+     "nameEn": "Beef roulade",
+     "must": true
+    },
+    {
+     "name": "皇帝煎饼",
+     "nameEn": "Kaiserschmarrn",
+     "must": false
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：牛肉卷、皇帝煎饼、烤猪肘",
+    "Google reviewers often mention: Beef roulade, Kaiserschmarrn, Pork knuckle"
+   ]
+  },
+  {
+   "id": "brasserie-heidelberg",
+   "name": "Brasserie Heidelberg",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "餐厅",
+   "address": "Hauptstraße 162, 69117 Heidelberg",
+   "lat": 49.4116668,
+   "lng": 8.7083902,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "披萨",
+     "nameEn": "Pizza",
+     "must": true
+    },
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": false
+    },
+    {
+     "name": "凯撒沙拉",
+     "nameEn": "Caesar Salad",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "奶油酱炸肉排",
+     "nameEn": "Cream schnitzel",
+     "orig": "Rahmschnitzel",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "番茄奶油汤",
+     "nameEn": "Cream of tomato soup",
+     "orig": "Tomatencremesuppe",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 643,
+    "checked": "2026-12",
+    "topics": [
+     "schnitzel (25)",
+     "pizza (20)",
+     "cocktails (26)",
+     "spaghetti with shrimp (3)",
+     "Brasserie Burger (3)",
+     "Casserole (11)",
+     "Diplomat schnitzel (2)",
+     "spaghetti carbonara (2)",
+     "attentive staff (11)",
+     "curry casserole (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Brasserie%20Heidelberg%20Hauptstra%C3%9Fe%20162%2C%2069117%20Heidelberg",
+    "quotes": [
+     "Very tasty food and very good service and friendly staff 😍😍.",
+     "I ordered pasta with red fish spinach and cream sauce, everything was delicious."
+    ],
+    "quotesZh": [
+     "菜非常好吃，服务非常好，店员友好 😍😍。",
+     "我点了红鱼菠菜奶油意面，样样好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Brasserie%20Heidelberg"
+   },
+   "dishesTopic": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "披萨",
+     "nameEn": "Pizza",
+     "must": true
+    },
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸肉排、披萨、鸡尾酒",
+    "Google reviewers often mention: Schnitzel, Pizza, Cocktails"
+   ]
+  },
+  {
+   "id": "x-asia-sichuan",
+   "name": "Asia Heidelberg - Freunde der Sichuan Küche",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "中餐",
+   "address": "Haspelgasse 2, 69117 Heidelberg-Altstadt",
+   "lat": 49.4131984,
+   "lng": 8.7087688,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    },
+    {
+     "name": "麻婆豆腐",
+     "nameEn": "Mapo Tofu",
+     "must": true
+    },
+    {
+     "name": "宫保鸭",
+     "nameEn": "Kung pao duck",
+     "orig": "Gong Bao Ya",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "水煮肉片",
+     "nameEn": "Sichuan boiled pork",
+     "orig": "Shui Zhu Rou Pien 51",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酸辣汤",
+     "nameEn": "Hot & sour soup",
+     "orig": "Suan La Tang 2",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "泰式醉炒牛肉",
+     "nameEn": "Drunken noodles beef",
+     "orig": "Nua Pad Kimau 823",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chinese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 581,
+    "checked": "2026-12",
+    "topics": [
+     "view of the old bridge (14)",
+     "duck (25)",
+     "Mapo Tofu (8)",
+     "view of the Neckar (4)",
+     "spice level (17)",
+     "Maultaschen (6)",
+     "outdoor area (4)",
+     "crispy duck (5)",
+     "authentic food (17)",
+     "friendly owners (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Asia%20Heidelberg%20-%20Freunde%20der%20Sichuan%20K%C3%BCche%20Haspelgasse%202%2C%2069117%20Heidelberg-Altstadt",
+    "quotes": [
+     "I ordered crispy duck with hoisin sauce and sichuan style chicken.",
+     "Great atmosphere, wonderful service, and seriously mouth watering food 👌🏽."
+    ],
+    "quotesZh": [
+     "我点了海鲜酱香酥鸭和川味鸡。",
+     "氛围很棒，服务很好，菜真的让人流口水 👌🏽。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：老城川菜馆亚洲酒家，窗外是内卡河和老桥；水煮鱼地道，午市套餐 12.5 欧很划算",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Asia%20Heidelberg%20-%20Freunde%20der%20Sichuan%20K%C3%BCche"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    },
+    {
+     "name": "麻婆豆腐",
+     "nameEn": "Mapo Tofu",
+     "must": true
+    },
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸭肉、麻婆豆腐、香酥鸭",
+    "Google reviewers often mention: Duck, Mapo Tofu, Crispy duck"
+   ]
+  },
+  {
+   "id": "yangda-chinese-restaurant",
+   "name": "Yangda Chinese Restaurant",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "中餐",
+   "address": "Neckarhäuser Str. 3, 69123 Heidelberg",
+   "lat": 49.4237698,
+   "lng": 8.6460672,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "火锅",
+     "nameEn": "Hot pot",
+     "must": true
+    },
+    {
+     "name": "藤椒猪里脊",
+     "nameEn": "Pork fillet in Sichuan pepper oil",
+     "orig": "Schweinefilet In Sichuanpfeffer-öl",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "orig": "Knusprige Ente",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炒肉丝",
+     "nameEn": "Stir-fried pork strips",
+     "orig": "Wok Gebratene Schweinefleischstrei",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炒河粉",
+     "nameEn": "Fried rice noodles",
+     "orig": "Gebratene Reisnudeln",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chinese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1135,
+    "checked": "2026-12",
+    "topics": [
+     "authentic food (50)",
+     "authentic chinese food (30)",
+     "eggplants (9)",
+     "pig ears (5)",
+     "hot pot (17)",
+     "portions (22)",
+     "Sichuan Boiled Beef (2)",
+     "Sweet and sour pork (3)",
+     "chicken feet (2)",
+     "Water spinach (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Yangda%20Chinese%20Restaurant%20Neckarh%C3%A4user%20Str.%203%2C%2069123%20Heidelberg",
+    "quotes": [
+     "Great food, great price, student friendly and easy to access location."
+    ],
+    "quotesZh": [
+     "菜很棒，价格好，适合学生，位置方便。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Yangda%20Chinese%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "火锅",
+     "nameEn": "Hot pot",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：火锅",
+    "Google reviewers often mention: Hot pot"
+   ]
+  },
+  {
+   "id": "x-annoir",
+   "name": "ANNOIR – Modern Asia Kitchen",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Mary Somerville Platz 5, 69124 Heidelberg",
+   "lat": 49.3953222,
+   "lng": 8.6726193,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "照烧三文鱼",
+     "nameEn": "Salmon Teriyaki",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "大份寿司拼盘",
+     "nameEn": "Large sushi platter",
+     "orig": "Große Sushi Platte Mit Nigiri",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "豚骨叉烧拉面",
+     "nameEn": "Tonkotsu chashu ramen",
+     "orig": "豚骨叉燒拉麵",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 317,
+    "checked": "2026-12",
+    "topics": [
+     "sushi (51)",
+     "ramen (20)",
+     "attentive waiter (7)",
+     "duck (11)",
+     "house-made lemonade (2)",
+     "gyoza (2)",
+     "fresh ingredients (17)",
+     "salmon (2)",
+     "open kitchen (2)",
+     "stylish decor (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=ANNOIR%20%E2%80%93%20Modern%20Asia%20Kitchen%20Mary%20Somerville%20Platz%205%2C%2069124%20Heidelberg",
+    "quotes": [
+     "I went for the spicy ramen with char-siu pork and it tasted great and spicy.",
+     "Main menu item (Bun Cha) was good, the herbs were fresh and the beef done well."
+    ],
+    "quotesZh": [
+     "我点了叉烧辣拉面，很好吃，够辣。",
+     "主菜烤肉米线不错，香草新鲜，牛肉做得好。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：博主最爱的亚洲餐厅，几乎不踩雷，茶饮无限续杯，中午送汤；分量偏小",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20ANNOIR%20%E2%80%93%20Modern%20Asia%20Kitchen"
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    },
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：寿司、拉面、鸭肉",
+    "Google reviewers often mention: Sushi, Ramen, Duck"
+   ]
+  },
+  {
+   "id": "x-soban",
+   "name": "Soban Restaurant - Heidelberg",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "韩餐",
+   "address": "Hauptstraße 171, 69117 Heidelberg",
+   "lat": 49.4118556,
+   "lng": 8.7081912,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "韩式海鲜辣汤面",
+     "nameEn": "Jjamppong",
+     "must": true
+    },
+    {
+     "name": "石锅拌饭",
+     "nameEn": "Bibimbap",
+     "must": true
+    },
+    {
+     "name": "饺子",
+     "nameEn": "Dumplings",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "泡菜豆腐排骨汤",
+     "nameEn": "Kimchi stew with tofu & ribs",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "泡菜炒饭",
+     "nameEn": "Kimchi Fried Rice",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "拌饭",
+     "nameEn": "Bibimbap",
+     "orig": "Bin Bibimbap",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean",
+    "note": null,
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.2,
+    "count": 1533,
+    "checked": "2026-12",
+    "topics": [
+     "Jjamppong (8)",
+     "cash only (10)",
+     "portions (59)",
+     "Kimchi stew (9)",
+     "bibimbap (25)",
+     "authentic food (40)",
+     "Fried dumplings (6)",
+     "pajeon (2)",
+     "Kimchi fried rice (6)",
+     "bulgogi (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Soban%20Restaurant%20-%20Heidelberg%20Hauptstra%C3%9Fe%20171%2C%2069117%20Heidelberg",
+    "quotes": [
+     "Awesome pork ribs, great pork belly tofu soup, tasty rice cakes and dumplings.",
+     "Big portion, very korean taste, quick staff and cozy place to eat."
+    ],
+    "quotesZh": [
+     "猪排超棒，五花肉豆腐汤很棒，年糕和饺子好吃。",
+     "分量大，很韩国的味道，店员利落，吃饭的地方温馨。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书多篇推荐：大名鼎鼎的韩餐，辣排骨汤（206）必点，牛骨汤好喝；略贵",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Soban%20Restaurant%20-%20Heidelberg"
+   },
+   "dishesTopic": [
+    {
+     "name": "韩式海鲜辣汤面",
+     "nameEn": "Jjamppong",
+     "must": true
+    },
+    {
+     "name": "石锅拌饭",
+     "nameEn": "Bibimbap",
+     "must": true
+    },
+    {
+     "name": "烤牛肉 Bulgogi",
+     "nameEn": "Bulgogi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：韩式海鲜辣汤面、石锅拌饭、烤牛肉 Bulgogi",
+    "Google reviewers often mention: Jjamppong, Bibimbap, Bulgogi"
+   ]
+  },
+  {
+   "id": "x-minrahmen",
+   "name": "Min Ramen Bar",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Neugasse 17, 69117 Heidelberg-Altstadt",
+   "lat": 49.4091728,
+   "lng": 8.6956295,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "泡菜",
+     "nameEn": "Kimchi",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "照烧鸡肉饭",
+     "nameEn": "Teriyaki chicken bowl",
+     "orig": "Teriyaki Chicken Bowls",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "orig": "Takoyaki with Bonito Flakes",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "纯素辣味噌拉面",
+     "nameEn": "Vegan Kara Miso Ramen",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 2408,
+    "checked": "2026-12",
+    "topics": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Min%20Ramen%20Bar%20Neugasse%2017%2C%2069117%20Heidelberg-Altstadt",
+    "quotes": [
+     "I had fried shrimp, ramen with soya broth and chicken and mochi ice cream!",
+     "Very friendly staff serving awesome and tasty food to a fair price."
+    ],
+    "quotesZh": [
+     "我吃了炸虾、鸡肉酱油拉面和麻糬冰淇淋！",
+     "店员非常友好，菜超棒又好吃，价格公道。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：拉面好吃，poke bowl 可以 n 刷；周五六晚上要订位",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Min%20Ramen%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（2,408 条评价）",
+    "Google 4.7 (2,408 reviews)"
+   ]
+  },
+  {
+   "id": "x-kadokko",
+   "name": "KADOKKO, Japanese Homestyle Cooking & more",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Märzgasse 20, 69117 Heidelberg",
+   "lat": 49.4094514,
+   "lng": 8.70004,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "大阪烧",
+     "nameEn": "Okonomiyaki",
+     "must": true
+    },
+    {
+     "name": "味噌汤",
+     "nameEn": "Miso Soup",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "日式松饼",
+     "nameEn": "Japanese pancake",
+     "orig": "Japanischer Pfannkuchen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "素煎饺",
+     "nameEn": "Vegetable gyoza",
+     "orig": "Gyoza Vegetarisch",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": false
+    },
+    {
+     "name": "抹茶拿铁",
+     "nameEn": "Matcha Latte",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 340,
+    "checked": "2026-12",
+    "topics": [
+     "okonomiyaki (9)",
+     "authentic japanese food (24)",
+     "vegan options (11)",
+     "lotus root tempura (2)",
+     "karaage (2)",
+     "home-style cooking (5)",
+     "desserts (12)",
+     "changing menu (2)",
+     "seasonal dishes (2)",
+     "simple decor (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=KADOKKO%2C%20Japanese%20Homestyle%20Cooking%20%26%20more%20M%C3%A4rzgasse%2020%2C%2069117%20Heidelberg",
+    "quotes": [
+     "Lovely place, good food and drinks, and friendly staff <3"
+    ],
+    "quotesZh": [
+     "可爱的地方，吃的喝的好，店员友好 <3"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：日式家常菜，日式咖喱很正宗，芝士蛋糕好吃",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20KADOKKO%2C%20Japanese%20Homestyle%20Cooking%20%26%20more"
+   },
+   "dishesTopic": [
+    {
+     "name": "大阪烧",
+     "nameEn": "Okonomiyaki",
+     "must": true
+    },
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": false
+    },
+    {
+     "name": "甜点",
+     "nameEn": "Desserts",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：大阪烧、唐扬炸鸡、甜点",
+    "Google reviewers often mention: Okonomiyaki, Karaage, Desserts"
+   ]
+  },
+  {
+   "id": "x-myskitchen",
+   "name": "Myskitchen",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Steingasse 3, 69117 Heidelberg",
+   "lat": 49.4129064,
+   "lng": 8.7097124,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "西贡饭碗",
+     "nameEn": "Saigon Bowl",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "豆腐米纸卷",
+     "nameEn": "Tofu summer roll",
+     "orig": "Sommerrolle Mit Tofu",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "咖喱越南法包",
+     "nameEn": "Curry bánh mì",
+     "orig": "Banh MI Curry",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 192,
+    "checked": "2026-12",
+    "topics": [
+     "curry rice (11)",
+     "homemade lemonade (5)",
+     "Bánh mì with tofu (3)",
+     "curry bowl (4)",
+     "vegan options (15)",
+     "lychee strawberry lemonade (2)",
+     "spiciness (3)",
+     "hot plate (2)",
+     "cooked with love (2)",
+     "authentic food (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Myskitchen%20Steingasse%203%2C%2069117%20Heidelberg"
+   },
+   "xhs": {
+    "summary": "小红书推荐：老桥边的越南菜，口味清淡，露天位能看老桥；建议提前订座",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Myskitchen"
+   },
+   "dishesTopic": [
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：自制柠檬水",
+    "Google reviewers often mention: Homemade lemonade"
+   ]
+  },
+  {
+   "id": "x-chatuchak",
+   "name": "Chatuchak - Khao Man Kai",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "泰国菜",
+   "address": "Alte Glockengießerei 2, 69115 Bergheim",
+   "lat": 49.4070893,
+   "lng": 8.6862692,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "甜点",
+     "nameEn": "Dessert",
+     "must": false
+    },
+    {
+     "name": "青木瓜沙拉",
+     "nameEn": "Papaya Salad",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "打抛饭配煎蛋",
+     "nameEn": "Pad kra pao with fried egg",
+     "orig": "Pad Krapow with Fried Egg",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鲜虾泰式炒河粉",
+     "nameEn": "Prawn pad thai",
+     "orig": "Pad Thai Mit Garnelen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "泰北咖喱面",
+     "nameEn": "Khao soi",
+     "orig": "Northern Thai Khao Soi",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Thai",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 75,
+    "checked": "2026-12",
+    "topics": [
+     "khao man gai (3)",
+     "Khao soi (3)",
+     "food portions (3)",
+     "Decor (3)",
+     "authentic cuisine (2)",
+     "reservation recommended (2)",
+     "air conditioning (2)",
+     "dessert (3)",
+     "Recommendation (2)",
+     "branch (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Chatuchak%20-%20Khao%20Man%20Kai%20Alte%20Glockengie%C3%9Ferei%202%2C%2069115%20Bergheim",
+    "quotes": [
+     "Food and service were both incredible!"
+    ],
+    "quotesZh": [
+     "菜和服务都好得不可思议！"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：泰式海南鸡饭，配甜、辣两种酱油，服务好",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Chatuchak%20-%20Khao%20Man%20Kai"
+   },
+   "dishesTopic": [
+    {
+     "name": "甜点",
+     "nameEn": "Dessert",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：甜点",
+    "Google reviewers often mention: Dessert"
+   ]
+  },
+  {
+   "id": "taumi-heidelberg-sushi-grill",
+   "name": "Taumi Heidelberg - Sushi & Grill",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Grüne Meile 20, 69115 Heidelberg",
+   "lat": 49.4037352,
+   "lng": 8.6675464,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": true
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "越南牛肉粉",
+     "nameEn": "Pho Bo",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "寿司拼盘",
+     "nameEn": "Sushi platter",
+     "orig": "Sushi Platte",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芒果鸭",
+     "nameEn": "Mango duck",
+     "orig": "Mango Ente",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 970,
+    "checked": "2026-12",
+    "topics": [
+     "Pho (19)",
+     "Sushi platter (7)",
+     "outdoor area (6)",
+     "udon noodles (3)",
+     "chocolate soufflé (2)",
+     "freestyle platter (2)",
+     "crunchy sushi (2)",
+     "summer rolls (3)",
+     "Mango duck (2)",
+     "fresh sushi (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Taumi%20Heidelberg%20-%20Sushi%20%26%20Grill%20Gr%C3%BCne%20Meile%2020%2C%2069115%20Heidelberg",
+    "quotes": [
+     "Amazing atmosphere, great service, friendly staff & good quality sushi.",
+     "The food was outstanding, especially the deep-fried soft-shelled crab."
+    ],
+    "quotesZh": [
+     "氛围超棒，服务很棒，店员友好，寿司品质好。",
+     "菜出众，尤其是炸软壳蟹。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Taumi%20Heidelberg%20-%20Sushi%20%26%20Grill"
+   },
+   "dishesTopic": [
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": true
+    },
+    {
+     "name": "寿司拼盘",
+     "nameEn": "Sushi platter",
+     "must": false
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：越南河粉 Pho、寿司拼盘、越南春卷",
+    "Google reviewers often mention: Pho, Sushi platter, Summer rolls"
+   ]
+  },
+  {
+   "id": "bay-jok-thai-cuisine",
+   "name": "BAY JOK",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "泰国菜",
+   "address": "Bergheimer Str. 137, 69115 Bergheim-Ost",
+   "lat": 49.407768,
+   "lng": 8.6770555,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": true
+    },
+    {
+     "name": "青木瓜沙拉",
+     "nameEn": "Papaya Salad",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "红咖喱",
+     "nameEn": "Red Curry",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "双人前菜拼盘",
+     "nameEn": "Starter platter for two",
+     "orig": "Gemischter Vorspeisen Teller Für Z",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉泰式炒河粉",
+     "nameEn": "Chicken Pad Thai",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "椰汁鸡汤",
+     "nameEn": "Tom Kha Gai",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": "建议提前订位",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Thai",
+    "note": null,
+    "warn": "Book ahead",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1548,
+    "checked": "2026-12",
+    "topics": [
+     "appetizer platter (25)",
+     "summer rolls (19)",
+     "homemade iced tea (9)",
+     "Khao soi (9)",
+     "Tom Kha Gai (6)",
+     "vegetarian dishes (15)",
+     "vegan ice cream (2)",
+     "authentic food (53)",
+     "reservation (162)",
+     "attentive staff (12)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=BAY%20JOK%20Bergheimer%20Str.%20137%2C%2069115%20Bergheim-Ost",
+    "quotes": [
+     "Food is very tasty and well cooked and the service was nice and competent."
+    ],
+    "quotesZh": [
+     "菜非常好吃，做得好，服务好又专业。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20BAY%20JOK"
+   },
+   "dishesTopic": [
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": true
+    },
+    {
+     "name": "椰汁鸡汤",
+     "nameEn": "Tom Kha Gai",
+     "must": false
+    },
+    {
+     "name": "纯素冰淇淋",
+     "nameEn": "Vegan ice cream",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：越南春卷、椰汁鸡汤、纯素冰淇淋",
+    "Google reviewers often mention: Summer rolls, Tom Kha Gai, Vegan ice cream"
+   ]
+  },
+  {
+   "id": "sexy-fish-the-tiger",
+   "name": "Sexy Fish & the Tiger",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Tiergartenstraße 13/2, 69121 Heidelberg",
+   "lat": 49.4215745,
+   "lng": 8.6586355,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "刈包",
+     "nameEn": "Bao buns",
+     "must": true
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "Biangbiang 面",
+     "nameEn": "Biang biang noodles",
+     "must": false
+    },
+    {
+     "name": "手工面",
+     "nameEn": "Homemade noodles",
+     "must": false
+    },
+    {
+     "name": "抹茶提拉米苏",
+     "nameEn": "Matcha tiramisu",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：刈包、寿司、Biangbiang 面",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": "Google reviewers often mention: Bao buns, Sushi, Biang biang noodles",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 317,
+    "checked": "2026-12",
+    "topics": [
+     "bao buns (23)",
+     "sushi (94)",
+     "Biang biang noodles (9)",
+     "homemade noodles (3)",
+     "creative sushi (3)",
+     "matcha tiramisu (2)",
+     "attentive staff (13)",
+     "kimchi (3)",
+     "gyoza (2)",
+     "fresh ingredients (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sexy%20Fish%20%26%20the%20Tiger%20Tiergartenstra%C3%9Fe%2013/2%2C%2069121%20Heidelberg"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Sexy%20Fish%20%26%20the%20Tiger"
+   }
+  },
+  {
+   "id": "minoh",
+   "name": "Minoh",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Ob. Neckarstraße 1, 69117 Heidelberg",
+   "lat": 49.4132904,
+   "lng": 8.7097314,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸡肉乌冬",
+     "nameEn": "Chicken udon",
+     "orig": "Udon Mit Huhn",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "铁板牛肉",
+     "nameEn": "Sizzling beef",
+     "orig": "Hotplate Sizzling Beef 150gr 1 6",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "莓果松饼",
+     "nameEn": "Pancakes with berries",
+     "orig": "Pancakes with Fresh Fruit Berries",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "日式汉堡肉饭",
+     "nameEn": "Hambāgu with rice",
+     "orig": "Hamburg Steak with Rice Platter",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "柠檬水",
+     "nameEn": "Lemonade",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 222,
+    "checked": "2026-12",
+    "topics": [
+     "Hotplate Sizzling Salmon (5)",
+     "steak donburi (3)",
+     "lemonade (3)",
+     "condition (2)",
+     "selection (21)",
+     "atmosphere (13)",
+     "staff (4)",
+     "bridge (7)",
+     "power (5)",
+     "vegan (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Minoh%20Ob.%20Neckarstra%C3%9Fe%201%2C%2069117%20Heidelberg",
+    "quotes": [
+     "Absolutely fantastic, authentic Japanese food and superbly friendly staff.",
+     "Super nice people, crazy delicious food, loads of vegan options as well."
+    ],
+    "quotesZh": [
+     "绝对超棒，地道日本菜，店员超级友好。",
+     "人超好，菜好吃到疯，纯素选择也很多。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Minoh"
+   },
+   "dishesTopic": [
+    {
+     "name": "柠檬水",
+     "nameEn": "Lemonade",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：柠檬水",
+    "Google reviewers often mention: Lemonade"
+   ]
+  },
+  {
+   "id": "restaurant-on",
+   "name": "Restaurant ON",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "韩餐",
+   "address": "Haspelgasse 4, 69117 Heidelberg-Altstadt",
+   "lat": 49.41308,
+   "lng": 8.70888,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "海鲜煎饼",
+     "nameEn": "Seafood Pancake",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "泡菜汤",
+     "nameEn": "Kimchi jjigae",
+     "orig": "Kimchi Ziggae",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "石锅拌饭",
+     "nameEn": "Bibimbap",
+     "orig": "Bibimbab",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉韩式饺子",
+     "nameEn": "Chicken mandu",
+     "orig": "Mandu Mit Hähnchenfleisch",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "韩式饺子",
+     "nameEn": "Mandu",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 703,
+    "checked": "2026-12",
+    "topics": [
+     "osam bulgogi (6)",
+     "outdoor area (7)",
+     "udon noodles (13)",
+     "Kimchi stew (14)",
+     "mandu (4)",
+     "ttoekbokki (6)",
+     "Seafood Pancake (6)",
+     "vegan dishes (10)",
+     "portions (26)",
+     "seaweed rolls (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20ON%20Haspelgasse%204%2C%2069117%20Heidelberg-Altstadt",
+    "quotes": [
+     "The food was served in an appealing tray with tasty starters and appetizers.",
+     "Menu offers a selected assortment of traditional Korean dishes."
+    ],
+    "quotesZh": [
+     "菜装在好看的托盘里，前菜小菜都好吃。",
+     "菜单精选传统韩国菜。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Restaurant%20ON"
+   },
+   "dishesTopic": [
+    {
+     "name": "韩式饺子",
+     "nameEn": "Mandu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：韩式饺子",
+    "Google reviewers often mention: Mandu"
+   ]
+  },
+  {
+   "id": "keisari-heidelberg-sushi",
+   "name": "Keisari Heidelberg - Sushi",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "Zollhofgarten 6, 69115 Heidelberg",
+   "lat": 49.4015832,
+   "lng": 8.6703249,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "椰丝球",
+     "nameEn": "Coconut balls",
+     "orig": "Kokosbällchen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "天妇罗虎虾",
+     "nameEn": "Tiger prawn tempura",
+     "orig": "Tiger EBI Tempura",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌寿司卷",
+     "nameEn": "House roll",
+     "orig": "Tiger on Fire",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "彩虹卷",
+     "nameEn": "Rainbow Roll",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 502,
+    "checked": "2026-12",
+    "topics": [
+     "dry ice (12)",
+     "Fried salmon avocado (2)",
+     "outdoor area (3)",
+     "vegetarian sushi (4)",
+     "Coconut balls (2)",
+     "beautifully presented sushi (2)",
+     "cocktails (28)",
+     "tasteful decor (3)",
+     "sushi specialties (4)",
+     "clean restrooms (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Keisari%20Heidelberg%20-%20Sushi%20Zollhofgarten%206%2C%2069115%20Heidelberg",
+    "quotes": [
+     "Good sushi, very nice and attentive service, cute modern looking place.",
+     "Shrimp roll and alaska are very tasty, also lots of filling."
+    ],
+    "quotesZh": [
+     "寿司好，服务非常好又周到，店面现代可爱。",
+     "鲜虾卷和阿拉斯加卷很好吃，馅料足。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Keisari%20Heidelberg%20-%20Sushi"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "phoung-vietnamese-kitchen",
+   "name": "Phoung Vietnamese Kitchen",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Heinrich-Fuchs-Straße 28, 69126 Heidelberg",
+   "lat": 49.3798909,
+   "lng": 8.6841049,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "越南法棍 Bánh mì",
+     "nameEn": "Banh mi",
+     "must": true
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwich",
+     "must": false
+    },
+    {
+     "name": "素越南法包加蛋",
+     "nameEn": "Vegetarian bánh mì with egg",
+     "orig": "Vegetarisches Baguette Mit Ei",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "越南法包",
+     "nameEn": "Bánh mì",
+     "orig": "Banh Mi Mit Frischem Gemüse",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 151,
+    "checked": "2026-12",
+    "topics": [
+     "banh mi (23)",
+     "Banh cuon (2)",
+     "fresh preparation (20)",
+     "baguette (8)",
+     "snack bar (3)",
+     "mini shop (2)",
+     "sandwich (5)",
+     "quick preparation (2)",
+     "affordable (2)",
+     "authentic food (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Phoung%20Vietnamese%20Kitchen%20Heinrich-Fuchs-Stra%C3%9Fe%2028%2C%2069126%20Heidelberg",
+    "quotes": [
+     "The food was fresh, warm, crispy, sooo flavorful and cute packed.",
+     "This is a really nice little restaurant with amazing food and great prices!"
+    ],
+    "quotesZh": [
+     "吃的新鲜、热乎、酥脆、味道超足，包装可爱。",
+     "真的很好的小餐厅，菜超棒价格很好！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Phoung%20Vietnamese%20Kitchen"
+   },
+   "dishesTopic": [
+    {
+     "name": "越南法棍 Bánh mì",
+     "nameEn": "Banh mi",
+     "must": true
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwich",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：越南法棍 Bánh mì、三明治",
+    "Google reviewers often mention: Banh mi, Sandwich"
+   ]
+  },
+  {
+   "id": "schilling-roofbar-heidelberg",
+   "name": "Schilling Roofbar",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "Alte Glockengießerei 9/7. und 8. Obergeschoss, 69115 Bergheim",
+   "lat": 49.4066942,
+   "lng": 8.6852982,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "松露和牛军舰寿司",
+     "nameEn": "Truffled wagyu gunkan",
+     "orig": "Truffled Gyu Gunkan",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "辣毛豆",
+     "nameEn": "Spicy Edamame",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炙烤牛肉",
+     "nameEn": "Beef tataki",
+     "orig": "Tataki Gyu",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "日秘风味素寿司卷",
+     "nameEn": "Nikkei veggie uramaki",
+     "orig": "Uramaki Nikkei Veggie",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1346,
+    "checked": "2026-12",
+    "topics": [
+     "view over Heidelberg (22)",
+     "rooftop (34)",
+     "cocktails (216)",
+     "cocktail class (13)",
+     "Beef tataki (5)",
+     "rooftop bar (18)",
+     "Uramaki Nikkei Veggie (2)",
+     "ceviche (6)",
+     "Schilling rooftop bar (2)",
+     "Chicken Teriyaki Roll (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Schilling%20Roofbar%20Alte%20Glockengie%C3%9Ferei%209/7.%20und%208.%20Obergeschoss%2C%2069115%20Bergheim",
+    "quotes": [
+     "Was a great night with good food nice atmosphere and smiling staff"
+    ],
+    "quotesZh": [
+     "很棒的一晚，菜好，氛围好，店员笑容满面"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Schilling%20Roofbar"
+   },
+   "dishesTopic": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：酸橘汁腌鱼",
+    "Google reviewers often mention: Ceviche"
+   ]
+  },
+  {
+   "id": "district-siam",
+   "name": "District Siam",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Alte Eppelheimer Str. 36, 69115 Bergheim",
+   "lat": 49.4063833,
+   "lng": 8.6783183,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "越南法棍 Bánh mì",
+     "nameEn": "Banh mi",
+     "must": true
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": true
+    },
+    {
+     "name": "芒果糯米饭",
+     "nameEn": "Mango Sticky Rice",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "越南牛肉粉",
+     "nameEn": "Pho Bo",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉河粉",
+     "nameEn": "Pho Ga",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "柠檬水",
+     "nameEn": "Lemonade",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 213,
+    "checked": "2026-12",
+    "topics": [
+     "mango sticky rice (10)",
+     "banh mi (38)",
+     "thai curry (6)",
+     "summer rolls (14)",
+     "pho bo (6)",
+     "tender beef (3)",
+     "attentive staff (7)",
+     "delicious Thai food (2)",
+     "vegan options (2)",
+     "lemonade (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=District%20Siam%20Alte%20Eppelheimer%20Str.%2036%2C%2069115%20Bergheim",
+    "quotes": [
+     "Fantastic food and atmosphere; friendly staff.",
+     "The Pho broth was really tasty, service very friendly."
+    ],
+    "quotesZh": [
+     "菜和氛围都超棒；店员友好。",
+     "河粉汤头真的好喝，服务非常友好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20District%20Siam"
+   },
+   "dishesTopic": [
+    {
+     "name": "越南法棍 Bánh mì",
+     "nameEn": "Banh mi",
+     "must": true
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": true
+    },
+    {
+     "name": "柠檬水",
+     "nameEn": "Lemonade",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：越南法棍 Bánh mì、越南春卷、柠檬水",
+    "Google reviewers often mention: Banh mi, Summer rolls, Lemonade"
+   ]
+  },
+  {
+   "id": "subarashi",
+   "name": "Subarashi",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Kornmarkt 2, 69117 Heidelberg",
+   "lat": 49.4114402,
+   "lng": 8.7117801,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "炸猪排",
+     "nameEn": "Tonkatsu",
+     "must": true
+    },
+    {
+     "name": "泡菜",
+     "nameEn": "Kimchi",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝士炸猪排配荞麦面",
+     "nameEn": "Cheese tonkatsu with soba",
+     "orig": "Cheese Tonkatsu And Soba Noodles",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "味噌拉面",
+     "nameEn": "Miso ramen",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 227,
+    "checked": "2026-12",
+    "topics": [
+     "Tonkatsu (24)",
+     "Miso ramen (6)",
+     "soba (5)",
+     "Tonkotsu ramen (10)",
+     "ebi fry (4)",
+     "vegetarian ramen (4)",
+     "tofu katsu (3)",
+     "Cheese Katsu (3)",
+     "ramen soup (3)",
+     "crispy katsu (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Subarashi%20Kornmarkt%202%2C%2069117%20Heidelberg",
+    "quotes": [
+     "The Fatty side of Rosu Pork keeps the Tonkatsu juicy and not dry after cooking.",
+     "Delicious food for a good price and great service."
+    ],
+    "quotesZh": [
+     "带肥边的里脊让炸猪排炸完依然多汁不柴。",
+     "价格好菜好吃，服务很棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Subarashi"
+   },
+   "dishesTopic": [
+    {
+     "name": "炸猪排",
+     "nameEn": "Tonkatsu",
+     "must": true
+    },
+    {
+     "name": "味噌拉面",
+     "nameEn": "Miso ramen",
+     "must": false
+    },
+    {
+     "name": "荞麦面",
+     "nameEn": "Soba",
+     "must": false
+    },
+    {
+     "name": "豚骨拉面",
+     "nameEn": "Tonkotsu ramen",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸猪排、味噌拉面、荞麦面",
+    "Google reviewers often mention: Tonkatsu, Miso ramen, Soba"
+   ]
+  },
+  {
+   "id": "x-labruschetta-hd",
+   "name": "La Bruschetta",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "Plöck 56, 69117 Heidelberg-Altstadt",
+   "lat": 49.4093873,
+   "lng": 8.7037525,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "松露意面",
+     "nameEn": "Truffle pasta",
+     "must": true
+    },
+    {
+     "name": "辣香肠披萨",
+     "nameEn": "Pizza Diavola",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "帕尔马火腿披萨",
+     "nameEn": "Pizza Parma",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "意式烩饭",
+     "nameEn": "Risotto",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "玛格丽特披萨",
+     "nameEn": "Pizza Margherita",
+     "must": false
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": null,
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1087,
+    "checked": "2026-12",
+    "topics": [
+     "Truffle pasta (11)",
+     "cash only (10)",
+     "Authentic Italian (24)",
+     "authentic italian pizza (5)",
+     "Pizza Margherita (6)",
+     "vegan cheese (4)",
+     "pizza baker (8)",
+     "Pizza Parma (3)",
+     "freshly sliced ham (2)",
+     "crispy dough (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Bruschetta%20Pl%C3%B6ck%2056%2C%2069117%20Heidelberg-Altstadt",
+    "quotes": [
+     "Superb pizza, superb espresso, great prices, nice staff and funky ambience.",
+     "Great food, unbeatable price, lovely service."
+    ],
+    "quotesZh": [
+     "披萨一流，意式浓缩一流，价格很好，店员好，氛围有趣。",
+     "菜很棒，价格无敌，服务可爱。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：地道意大利小馆，大炉现烤披萨，帕尔马火腿披萨 16 欧够两人",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20La%20Bruschetta"
+   },
+   "dishesTopic": [
+    {
+     "name": "松露意面",
+     "nameEn": "Truffle pasta",
+     "must": true
+    },
+    {
+     "name": "玛格丽特披萨",
+     "nameEn": "Pizza Margherita",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：松露意面、玛格丽特披萨",
+    "Google reviewers often mention: Truffle pasta, Pizza Margherita"
+   ]
+  },
+  {
+   "id": "x-bellini-hd",
+   "name": "Bellini",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "Im Neuenheimer Feld 371, 69120 Heidelberg-Handschuhsheimer Feld",
+   "lat": 49.4138889,
+   "lng": 8.6711111,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "蔬菜披萨",
+     "nameEn": "Vegetarian pizza",
+     "orig": "Pizza Vegetariana",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "青酱意面",
+     "nameEn": "Pesto spaghetti",
+     "orig": "Spaghetti Al Pesto",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "辣香肠披萨",
+     "nameEn": "Pepperoni pizza",
+     "orig": "Pizza Peperoniwurst",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "特拉帕尼风味大披萨",
+     "nameEn": "Trapanese party pizza",
+     "orig": "Party Pizza Trapanese",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.1,
+    "count": 422,
+    "checked": "2026-12",
+    "topics": [
+     "crispy pizza (2)",
+     "outdoor area (7)",
+     "cannelloni (2)",
+     "student-friendly (8)",
+     "arancini (2)",
+     "quiet location (2)",
+     "cappuccino (5)",
+     "portion (3)",
+     "spaghetti (10)",
+     "thin pizza (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bellini%20Im%20Neuenheimer%20Feld%20371%2C%2069120%20Heidelberg-Handschuhsheimer%20Feld"
+   },
+   "xhs": {
+    "summary": "小红书推荐：新区意大利餐厅，限定菜（羊腿、熊葱蝴蝶面）好吃，提拉米苏 5.2 欧必点",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Bellini"
+   },
+   "dishesTopic": [
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：卡布奇诺",
+    "Google reviewers often mention: Cappuccino"
+   ]
+  },
+  {
+   "id": "m-oben",
+   "name": "Oben Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "创意料理",
+   "address": "Kohlhöferweg 5, 69117 Heidelberg",
+   "lat": 49.3872337,
+   "lng": 8.7358068,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "味噌苦菜沙拉",
+     "nameEn": "Bitter leaves with miso",
+     "orig": "Bittersalat In Miso",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "orig": "Tatar",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸭胸",
+     "nameEn": "Duck Breast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鹿肉",
+     "nameEn": "Venison",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "尼格罗尼",
+     "nameEn": "Negroni",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Creative",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 5,
+    "count": 520,
+    "checked": "2026-12",
+    "topics": [
+     "non-alcoholic pairing (29)",
+     "13 courses (9)",
+     "regional ingredients (20)",
+     "wine cellar (8)",
+     "wine pairing (45)",
+     "regional wines (3)",
+     "welcoming feel (15)",
+     "Michelin-starred cuisine (4)",
+     "regional cuisine (6)",
+     "idyllic location (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Oben%20Restaurant%20Kohlh%C3%B6ferweg%205%2C%2069117%20Heidelberg",
+    "quotes": [
+     "Cozy atmosphere, glimpse into the kitchen, great service and amazing food."
+    ],
+    "quotesZh": [
+     "氛围温馨，能看到厨房，服务很棒，菜超棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Oben%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "MICHELIN Selected 2026. Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "m-959",
+   "name": "959 Heidelberg",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "现代料理",
+   "address": "Friedrich-Ebert-Anlage 2, 69117 Heidelberg-Altstadt",
+   "lat": 49.4070662,
+   "lng": 8.6949364,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": true
+    },
+    {
+     "name": "维也纳炸小牛排",
+     "nameEn": "Wiener Schnitzel",
+     "must": true
+    },
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolates",
+     "must": false
+    },
+    {
+     "name": "海鲈鱼",
+     "nameEn": "Sea Bass",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "印度冰淇淋 Kulfi",
+     "nameEn": "Kulfi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼鞑靼",
+     "nameEn": "Tuna tartare",
+     "orig": "Thunfisch Tartar",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 652,
+    "checked": "2026-12",
+    "topics": [
+     "beef fillet (12)",
+     "Wiener Schnitzel (13)",
+     "Le Petit Chef (9)",
+     "tuna tartare (5)",
+     "paternoster (2)",
+     "Pino's Bar (2)",
+     "DJ music (2)",
+     "wine advice (3)",
+     "chocolates (5)",
+     "Chef Michael (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=959%20Heidelberg%20Friedrich-Ebert-Anlage%202%2C%2069117%20Heidelberg-Altstadt",
+    "quotes": [
+     "We especially enjoyed the wine selection and the overall quality of the dishes."
+    ],
+    "quotesZh": [
+     "我们特别喜欢这里的酒单和整体菜品质量。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20959%20Heidelberg"
+   },
+   "dishesTopic": [
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": true
+    },
+    {
+     "name": "维也纳炸小牛排",
+     "nameEn": "Wiener Schnitzel",
+     "must": true
+    },
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolates",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：牛里脊、维也纳炸小牛排、巧克力",
+    "MICHELIN Selected 2026. Google reviewers often mention: Beef fillet, Wiener Schnitzel, Chocolates"
+   ]
+  },
+  {
+   "id": "m-chambao",
+   "name": "Chambao",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "国际料理",
+   "address": "Dreikönigstraße 1-3, 69117 Heidelberg-Kernaltstadt",
+   "lat": 49.4131214,
+   "lng": 8.7078137,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": false
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": false
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Beef Tartare",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芦笋沙拉",
+     "nameEn": "Asparagus Salad",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "International",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 427,
+    "checked": "2026-12",
+    "topics": [
+     "tapas (29)",
+     "6-course menu (5)",
+     "wine recommendation (11)",
+     "tuna tartare (3)",
+     "wine pairing (6)",
+     "creative food (11)",
+     "octopus (3)",
+     "riesling (2)",
+     "open kitchen (3)",
+     "creative dishes (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Chambao%20Dreik%C3%B6nigstra%C3%9Fe%201-3%2C%2069117%20Heidelberg-Kernaltstadt",
+    "quotes": [
+     "The atmosphere, service, food and wine were outstanding."
+    ],
+    "quotesZh": [
+     "氛围、服务、菜和酒都出众。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Chambao"
+   },
+   "dishesTopic": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": false
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：Tapas、六道菜套餐、章鱼",
+    "MICHELIN Selected 2026. Google reviewers often mention: Tapas, 6-course menu, Octopus"
+   ]
+  },
+  {
+   "id": "m-die-kurfrstenstube",
+   "name": "Die Kurfürstenstube",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "经典法餐",
+   "address": "Friedrich-Ebert-Anlage 1, 69117 Heidelberg-Altstadt",
+   "lat": 49.407922,
+   "lng": 8.6955455,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "菲力牛排",
+     "nameEn": "Fillet steak",
+     "orig": "Filet Steak",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "煎牛排",
+     "nameEn": "Seared steak",
+     "orig": "Seared Steak with Side Dishes",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "松露巧克力",
+     "nameEn": "Chocolate Truffles",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛里脊配时蔬",
+     "nameEn": "Beef fillet with seasonal vegetables",
+     "orig": "Rinderfilet Mit Saisonalem Gemüse",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Classic French",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 111,
+    "checked": "2026-12",
+    "topics": [
+     "historic restaurant (2)",
+     "stylish restaurant (4)",
+     "competent staff (3)",
+     "unique cuisine (2)",
+     "Wine list (8)",
+     "child-friendly (2)",
+     "Attentiveness (2)",
+     "wonderful evening (7)",
+     "traditional (3)",
+     "exquisite dishes (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Die%20Kurf%C3%BCrstenstube%20Friedrich-Ebert-Anlage%201%2C%2069117%20Heidelberg-Altstadt",
+    "quotes": [
+     "We enjoyed fantastic food with excellent service",
+     "It was clean and delicious food and nice waitress I like it"
+    ],
+    "quotesZh": [
+     "我们享受了超棒的菜和出色的服务",
+     "干净，菜好吃，服务员好，我喜欢"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Die%20Kurf%C3%BCrstenstube"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "MICHELIN Selected 2026. Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "akam-s-heidelberg",
+   "name": "Akam's Heidelberg",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "餐厅",
+   "address": "Rudolf-Diesel-Straße 9, 69115 Heidelberg",
+   "lat": 49.3975253,
+   "lng": 8.6742218,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": true
+    },
+    {
+     "name": "沙威玛",
+     "nameEn": "Shawarma",
+     "must": true
+    },
+    {
+     "name": "招牌双人拼盘",
+     "nameEn": "House platter for two",
+     "orig": "Akam's Spezial Teller Für 2 Person",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "哈罗米芝士",
+     "nameEn": "Halloumi",
+     "must": false
+    },
+    {
+     "name": "沙威玛盒饭",
+     "nameEn": "Shawarma box",
+     "orig": "Shawarmabox",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "黎巴嫩面包沙拉",
+     "nameEn": "Fattoush",
+     "orig": "Salat Fattoush",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1044,
+    "checked": "2026-12",
+    "topics": [
+     "falafel (52)",
+     "shawarma (30)",
+     "outdoor seating (4)",
+     "Arabic food (10)",
+     "fresh ingredients (79)",
+     "vegan options (36)",
+     "Halloumi (10)",
+     "wraps (31)",
+     "tabbouleh (5)",
+     "special plate (17)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Akam%27s%20Heidelberg%20Rudolf-Diesel-Stra%C3%9Fe%209%2C%2069115%20Heidelberg",
+    "quotes": [
+     "Quality of product or service: Good and healthy food with no wait time.",
+     "Friendly staff, delicious food, amazing atmosphere."
+    ],
+    "quotesZh": [
+     "产品服务质量：健康好吃，不用等。",
+     "店员友好，菜好吃，氛围超棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Akam%27s%20Heidelberg"
+   },
+   "dishesTopic": [
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": true
+    },
+    {
+     "name": "沙威玛",
+     "nameEn": "Shawarma",
+     "must": true
+    },
+    {
+     "name": "哈罗米芝士",
+     "nameEn": "Halloumi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸鹰嘴豆丸 Falafel、沙威玛、哈罗米芝士",
+    "Google reviewers often mention: Falafel, Shawarma, Halloumi"
+   ]
+  },
+  {
+   "id": "heid-s-grill-restaurant",
+   "name": "Heid's Grill & Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "牛排馆",
+   "address": "Speyerer Str. 15, 69124 Heidelberg-Kirchheim",
+   "lat": 49.3967447,
+   "lng": 8.6719641,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": true
+    },
+    {
+     "name": "皇帝煎饼",
+     "nameEn": "Kaiserschmarrn",
+     "must": true
+    },
+    {
+     "name": "肋排",
+     "nameEn": "Spare Ribs",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "生日蛋糕",
+     "nameEn": "Birthday Cake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "肋眼和西冷牛排",
+     "nameEn": "Rib-eye & rump steak",
+     "orig": "RIB Eye Steak En Rumpsteak",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "西班牙小吃拼盘",
+     "nameEn": "Tapas selection",
+     "orig": "Tapas Variationen",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Steak house",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 5288,
+    "checked": "2026-12",
+    "topics": [
+     "rump steak (22)",
+     "outdoor area (30)",
+     "Kaiserschmarrn (16)",
+     "Spare Ribs (19)",
+     "tapas (41)",
+     "conservatory (19)",
+     "Ribeye steak and rump steak (8)",
+     "wine selection (42)",
+     "beef fillet (15)",
+     "sweet potato fries (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Heid%27s%20Grill%20%26%20Restaurant%20Speyerer%20Str.%2015%2C%2069124%20Heidelberg-Kirchheim",
+    "quotes": [
+     "Service was brilliant with prices very reasonable for great quality food.",
+     "Got the steak as wished and the ambience really suits the American vibes."
+    ],
+    "quotesZh": [
+     "服务出色，以高品质的菜来说价格很合理。",
+     "牛排按要求做的，氛围很有美式风格。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Heid%27s%20Grill%20%26%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": true
+    },
+    {
+     "name": "皇帝煎饼",
+     "nameEn": "Kaiserschmarrn",
+     "must": true
+    },
+    {
+     "name": "猪肋排",
+     "nameEn": "Spare Ribs",
+     "must": false
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": false
+    },
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西冷牛排、皇帝煎饼、猪肋排",
+    "Google reviewers often mention: Rump steak, Kaiserschmarrn, Spare Ribs"
+   ]
+  },
+  {
+   "id": "heidelburger",
+   "name": "Heidelburger",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "汉堡",
+   "address": "Hauptstraße 83, 69117 Heidelberg",
+   "lat": 49.41122,
+   "lng": 8.70189,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "红薯条",
+     "nameEn": "Sweet potato fries",
+     "must": true
+    },
+    {
+     "name": "洋葱圈",
+     "nameEn": "Onion Rings",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "马苏里拉芝士条",
+     "nameEn": "Mozzarella Sticks",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌烧烤汉堡",
+     "nameEn": "House BBQ burger",
+     "orig": "Heidel-bbq Burger",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "素汉堡",
+     "nameEn": "Veggie burger",
+     "must": false
+    },
+    {
+     "name": "芝士汉堡配薯条",
+     "nameEn": "Cheeseburger with fries",
+     "orig": "Cheeseburger with Chips and Dip",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hamburger",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1338,
+    "checked": "2026-12",
+    "topics": [
+     "sweet potato fries (34)",
+     "BBQ burger (6)",
+     "dips (25)",
+     "halal (26)",
+     "wedges (13)",
+     "super burger (6)",
+     "juicy burger (6)",
+     "veggie burger (6)",
+     "garlic parmesan fries (3)",
+     "crispy chicken burger (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Heidelburger%20Hauptstra%C3%9Fe%2083%2C%2069117%20Heidelberg",
+    "quotes": [
+     "10/10 burger fries clean and good service Halal meat Friendly staff",
+     "The burgers are yummy, the side dish is also served in big portion."
+    ],
+    "quotesZh": [
+     "满分汉堡薯条，干净服务好，清真肉，店员友好",
+     "汉堡好吃，配菜分量也大。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Heidelburger"
+   },
+   "dishesTopic": [
+    {
+     "name": "红薯条",
+     "nameEn": "Sweet potato fries",
+     "must": true
+    },
+    {
+     "name": "素汉堡",
+     "nameEn": "Veggie burger",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：红薯条、素汉堡",
+    "Google reviewers often mention: Sweet potato fries, Veggie burger"
+   ]
+  },
+  {
+   "id": "athidhi-restaurant-heidelber",
+   "name": "Athidhi Restaurant Heidelberg (HD)",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "印度菜",
+   "address": "Schwetzinger Str. 29, 69124 Kirchheim",
+   "lat": 49.3780579,
+   "lng": 8.6666691,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "南印度菜",
+     "nameEn": "South indian food",
+     "must": true
+    },
+    {
+     "name": "印式炸鸡翅",
+     "nameEn": "Drums of heaven",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "迈索尔马萨拉薄饼",
+     "nameEn": "Mysore Masala Dosa",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "满洲花椰菜",
+     "nameEn": "Gobi Manchurian",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "干炒蔬菜球",
+     "nameEn": "Veg Manchurian",
+     "orig": "Veg Manchurian Dry",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownie",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Indian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1244,
+    "checked": "2026-12",
+    "topics": [
+     "Gobi Manchurian (16)",
+     "dosa (38)",
+     "outdoor area (6)",
+     "chicken dum biryani (11)",
+     "Paneer Lababdar (7)",
+     "drums of heaven (7)",
+     "south indian food (25)",
+     "onam sadhya (4)",
+     "brownie (7)",
+     "Peshwari naan (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Athidhi%20Restaurant%20Heidelberg%20%28HD%29%20Schwetzinger%20Str.%2029%2C%2069124%20Kirchheim",
+    "quotes": [
+     "Such a packed restaurant with tasty food and cozy environment."
+    ],
+    "quotesZh": [
+     "很满座的餐厅，菜好吃，环境温馨。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Athidhi%20Restaurant%20Heidelberg%20%28HD%29"
+   },
+   "dishesTopic": [
+    {
+     "name": "南印度菜",
+     "nameEn": "South indian food",
+     "must": true
+    },
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownie",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：南印度菜、布朗尼",
+    "Google reviewers often mention: South indian food, Brownie"
+   ]
+  },
+  {
+   "id": "heidelberger-kebap-fakultt",
+   "name": "❤️Heidelberger Kebap Fakultät🎓",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Döner",
+   "address": "Neugasse 7, 69117 Heidelberg",
+   "lat": 49.4095186,
+   "lng": 8.6954852,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "纯素 Döner",
+     "nameEn": "Vegan doner",
+     "must": true
+    },
+    {
+     "name": "牛排烤肉卷",
+     "nameEn": "Steak döner",
+     "orig": "Steak-döner",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "Döner 烤肉",
+     "nameEn": "Döner kebab",
+     "orig": "Doner Kebab with Fresh Vegetables",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉三明治",
+     "nameEn": "Döner sandwich",
+     "orig": "Etli Döner Sandviç",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉碗",
+     "nameEn": "Döner Bowl",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其咖啡",
+     "nameEn": "Turkish Coffee",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Doner kebab",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 505,
+    "checked": "2026-12",
+    "topics": [
+     "seitan (16)",
+     "vegan doner (16)",
+     "Steak doner (15)",
+     "vegan options (36)",
+     "steak meat (31)",
+     "tofu (8)",
+     "student discount (6)",
+     "minced meat döner (2)",
+     "falafel wrap (2)",
+     "fresh bread (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=%E2%9D%A4%EF%B8%8FHeidelberger%20Kebap%20Fakult%C3%A4t%F0%9F%8E%93%20Neugasse%207%2C%2069117%20Heidelberg",
+    "quotes": [
+     "Food is delicious, service is amazing, very kind people, smiling people."
+    ],
+    "quotesZh": [
+     "菜好吃，服务超棒，人非常亲切、笑容满面。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20%E2%9D%A4%EF%B8%8FHeidelberger%20Kebap%20Fakult%C3%A4t%F0%9F%8E%93"
+   },
+   "dishesTopic": [
+    {
+     "name": "纯素 Döner",
+     "nameEn": "Vegan doner",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：纯素 Döner",
+    "Google reviewers often mention: Vegan doner"
+   ]
+  },
+  {
+   "id": "casa-mia",
+   "name": "Casa Mia",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "Schillerstraße 28-30, 69115 Heidelberg-Weststadt",
+   "lat": 49.3995725,
+   "lng": 8.6877441,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "奶酪轮培根蛋意面",
+     "nameEn": "Carbonara in a cheese wheel",
+     "orig": "Spaghetti Alla Carbonara Nel Cesti",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "罗马腌猪脸意面",
+     "nameEn": "Rigatoni alla gricia",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Pizza Napoli",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 862,
+    "checked": "2026-12",
+    "topics": [
+     "arancini (4)",
+     "amatriciana (2)",
+     "cacio e pepe (2)",
+     "cozy interior (3)",
+     "Seafood pasta (2)",
+     "Italian pizza (2)",
+     "pizza dough (4)",
+     "focaccia (2)",
+     "cozy place (2)",
+     "authentic food (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Casa%20Mia%20Schillerstra%C3%9Fe%2028-30%2C%2069115%20Heidelberg-Weststadt",
+    "quotes": [
+     "Small relaxing Italian place for thing and crispy pizza.",
+     "Tasty great Italian food in the warm cosy restaurant."
+    ],
+    "quotesZh": [
+     "小而放松的意大利店，薄脆披萨。",
+     "温暖温馨的餐厅里好吃的意大利菜。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Casa%20Mia"
+   },
+   "dishesTopic": [
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：佛卡夏",
+    "Google reviewers often mention: Focaccia"
+   ]
+  },
+  {
+   "id": "restaurant-kilimanjaro",
+   "name": "Restaurant Kilimanjaro",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "厄立特里亚菜",
+   "address": "Dreikönigstraße 6, 69117 Heidelberg",
+   "lat": 49.413,
+   "lng": 8.70764,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "双人素拼盘",
+     "nameEn": "Vegetarian platter for two",
+     "orig": "Gemischte Platte Für 2 Personen Ve",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    },
+    {
+     "name": "咖喱角",
+     "nameEn": "Samosa",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "土豆三角炸饺",
+     "nameEn": "Potato sambusa",
+     "orig": "Sambusa Teigtaschen Mit Kartoffelf",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Eritrean",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 690,
+    "checked": "2026-12",
+    "topics": [
+     "vegetarian dishes (54)",
+     "mixed platter (15)",
+     "tiramisu (2)",
+     "platter for two people (2)",
+     "cozy interior (3)",
+     "flatbread (6)",
+     "fruit beers (3)",
+     "African cuisine (10)",
+     "explanation of the dishes (3)",
+     "individual requests (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Kilimanjaro%20Dreik%C3%B6nigstra%C3%9Fe%206%2C%2069117%20Heidelberg",
+    "quotes": [
+     "Very good restaurant, we enjoyed everything the atmosphere, the food.",
+     "The meats are served in flavourful sauces on top of tasty pancake-like breads."
+    ],
+    "quotesZh": [
+     "非常好的餐厅，氛围和菜我们都很享受。",
+     "肉配浓郁酱汁铺在好吃的薄饼上。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Restaurant%20Kilimanjaro"
+   },
+   "dishesTopic": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：提拉米苏",
+    "Google reviewers often mention: Tiramisu"
+   ]
+  },
+  {
+   "id": "signorpizza-heidelberg",
+   "name": "SIGNORPIZZA HEIDELBERG",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "披萨",
+   "address": "Hauptstraße 135, 69117 Heidelberg-Altstadt",
+   "lat": 49.4116983,
+   "lng": 8.7059878,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "意式辣肠披萨",
+     "nameEn": "Pepperoni Pizza",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "玛格丽特披萨",
+     "nameEn": "Pizza Margherita",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "萨拉米披萨",
+     "nameEn": "Pizza Salami",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pizza",
+    "note": null,
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 647,
+    "checked": "2026-12",
+    "topics": [
+     "Pizza by the slice (24)",
+     "crispy dough (9)",
+     "outdoor seating (3)",
+     "margherita pizza (13)",
+     "fluffy dough (4)",
+     "cash only (3)",
+     "Italian food (29)",
+     "mushroom pizza (2)",
+     "Italian taste (6)",
+     "selection of pizzas (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=SIGNORPIZZA%20HEIDELBERG%20Hauptstra%C3%9Fe%20135%2C%2069117%20Heidelberg-Altstadt",
+    "quotes": [
+     "Best pizza in town 😍 high quality food and customer service ⭐️⭐️⭐️⭐️⭐️",
+     "A small takeaway style pizza by the slice very nice and good helpful staff"
+    ],
+    "quotesZh": [
+     "城里最好的披萨 😍 高品质的菜和服务 ⭐️⭐️⭐️⭐️⭐️",
+     "小小的外卖切片披萨店，非常好，店员热心"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20SIGNORPIZZA%20HEIDELBERG"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（647 条评价）",
+    "Google 4.8 (647 reviews)"
+   ]
+  },
+  {
+   "id": "darwisch",
+   "name": "Darwisch",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "伊朗菜",
+   "address": "Rohrbacher Str. 22, 69115 Heidelberg-Weststadt",
+   "lat": 49.405527,
+   "lng": 8.6924259,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "波斯藏红花饭",
+     "nameEn": "Persian saffron rice",
+     "orig": "Persian Saffron Rice Platters",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "藏红花冰淇淋",
+     "nameEn": "Saffron Ice Cream",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "波斯玫瑰冰粉",
+     "nameEn": "Faloodeh",
+     "orig": "Persian Faloodeh",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其咖啡",
+     "nameEn": "Turkish Coffee",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Persian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 601,
+    "checked": "2026-12",
+    "topics": [
+     "faludeh (6)",
+     "Joojeh kabab (2)",
+     "saffron ice cream (4)",
+     "family-run (5)",
+     "cash-only (2)",
+     "stylish decor (3)",
+     "wine recommendation (3)",
+     "rice portion (2)",
+     "Amuse-bouche (2)",
+     "elegant place (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Darwisch%20Rohrbacher%20Str.%2022%2C%2069115%20Heidelberg-Weststadt",
+    "quotes": [
+     "The food quality, staff hospitality, ambiance, and music was great.",
+     "I ordered mix grilled served with very delicious rice."
+    ],
+    "quotesZh": [
+     "菜品质、待客、环境和音乐都很棒。",
+     "我点了混合烤肉，配的米饭非常好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Darwisch"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "palmyra-heidelberg-restauran",
+   "name": "PALMYRA Heidelberg Restaurant , Middle Eastern (Syrian)",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "叙利亚菜",
+   "address": "Kurfürsten-Anlage 53, 69115 Heidelberg",
+   "lat": 49.4047908,
+   "lng": 8.6823187,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "orig": "Grillplatte",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "酸奶炸肉丸",
+     "nameEn": "Kibbeh Labaniah",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "冷盘拼盘",
+     "nameEn": "Mixed mezze",
+     "orig": "mazzah mushakala مازة مشكلة",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "葡萄叶包饭",
+     "nameEn": "Yabra'a (vine leaves)",
+     "orig": "Yabra'a",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Syrian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1170,
+    "checked": "2026-12",
+    "topics": [
+     "Mixed Grill Platter with Sides (11)",
+     "shish tawouk (8)",
+     "tabouleh (10)",
+     "baba ghanoush (7)",
+     "shisha (10)",
+     "Fattoush (4)",
+     "Moroccan tea (2)",
+     "grill platter for 2 people (2)",
+     "Arabic restaurant (25)",
+     "authentic food (24)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=PALMYRA%20Heidelberg%20Restaurant%20%2C%20Middle%20Eastern%20%28Syrian%29%20Kurf%C3%BCrsten-Anlage%2053%2C%2069115%20Heidelberg",
+    "quotes": [
+     "The food, service, and overall atmosphere made it a memorable experience.",
+     "The host is very kind and explains, patiently, the dishes on the menu."
+    ],
+    "quotesZh": [
+     "菜、服务和整体氛围让这次体验难忘。",
+     "店主非常亲切，耐心讲解菜单上的菜。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20PALMYRA%20Heidelberg%20Restaurant%20%2C%20Middle%20Eastern%20%28Syrian%29"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（1,170 条评价）",
+    "Google 4.7 (1,170 reviews)"
+   ]
+  },
+  {
+   "id": "the-smash-burger-altes-halle",
+   "name": "The Smash Burger Altes Hallenbad",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "汉堡",
+   "address": "Poststraße 36/5, 69115 Bergheim",
+   "lat": 49.4082207,
+   "lng": 8.6885766,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "压扁汉堡",
+     "nameEn": "Smash burger",
+     "must": true
+    },
+    {
+     "name": "培根汉堡",
+     "nameEn": "Bacon burger",
+     "must": true
+    },
+    {
+     "name": "芝士汉堡",
+     "nameEn": "Cheeseburger",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "卷心菜沙拉",
+     "nameEn": "Coleslaw",
+     "must": false
+    },
+    {
+     "name": "压扁汉堡配薯条",
+     "nameEn": "Smash burger with fries",
+     "orig": "Smash Burger with French Fries",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hamburger",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 815,
+    "checked": "2026-12",
+    "topics": [
+     "smash burger (32)",
+     "loaded fries (11)",
+     "bacon burger (8)",
+     "mozzarella sticks (9)",
+     "coleslaw (15)",
+     "garlic parmesan fries (3)",
+     "crispy fries (6)",
+     "halal (12)",
+     "juicy burgers (6)",
+     "vegan burger (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Smash%20Burger%20Altes%20Hallenbad%20Poststra%C3%9Fe%2036/5%2C%2069115%20Bergheim",
+    "quotes": [
+     "Great service- very friendly, great food and atmosphere."
+    ],
+    "quotesZh": [
+     "服务很棒——非常友好，菜和氛围都很棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20The%20Smash%20Burger%20Altes%20Hallenbad"
+   },
+   "dishesTopic": [
+    {
+     "name": "压扁汉堡",
+     "nameEn": "Smash burger",
+     "must": true
+    },
+    {
+     "name": "培根汉堡",
+     "nameEn": "Bacon burger",
+     "must": true
+    },
+    {
+     "name": "卷心菜沙拉",
+     "nameEn": "Coleslaw",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：压扁汉堡、培根汉堡、卷心菜沙拉",
+    "Google reviewers often mention: Smash burger, Bacon burger, Coleslaw"
+   ]
+  },
+  {
+   "id": "da-baggio",
+   "name": "Da Baggio",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "Römerstraße 24-26, 69115 Heidelberg-Weststadt",
+   "lat": 49.404231,
+   "lng": 8.68451,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "意式烤面包",
+     "nameEn": "Bruschetta",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼芝麻菜披萨",
+     "nameEn": "Salmon & rocket pizza",
+     "orig": "Lachs Pizza Mit Ruccula",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "意式烤馅饼",
+     "nameEn": "Calzone",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼披萨",
+     "nameEn": "Tuna pizza",
+     "orig": "Thunfisch Pizza",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1538,
+    "checked": "2026-12",
+    "topics": [
+     "beer garden (19)",
+     "courtyard (6)",
+     "outdoor area (12)",
+     "beautiful courtyard (3)",
+     "tagliatelle with salmon (2)",
+     "deluxe pizza (2)",
+     "sea bass (2)",
+     "short wait times (2)",
+     "pizza quality (2)",
+     "Coziness (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Da%20Baggio%20R%C3%B6merstra%C3%9Fe%2024-26%2C%2069115%20Heidelberg-Weststadt",
+    "quotes": [
+     "Very tasty food, fine flavours and fresh ingredients."
+    ],
+    "quotesZh": [
+     "菜非常好吃，风味细腻，食材新鲜。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Da%20Baggio"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（1,538 条评价）",
+    "Google 4.6 (1,538 reviews)"
+   ]
+  },
+  {
+   "id": "che-pana-resto-bar",
+   "name": "Che Pana Resto Bar",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "South American restaurant",
+   "address": "Alte Sankt Florianstube, Floringasse 4, 69117 Heidelberg",
+   "lat": 49.411405,
+   "lng": 8.7089427,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "must": true
+    },
+    {
+     "name": "Pisco Sour",
+     "nameEn": "Pisco sour",
+     "must": false
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": false
+    },
+    {
+     "name": "味噌汤",
+     "nameEn": "Miso Soup",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "阿佩罗橙光",
+     "nameEn": "Aperol Spritz",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "尼格罗尼",
+     "nameEn": "Negroni",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "South American",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 187,
+    "checked": "2026-12",
+    "topics": [
+     "empanadas (44)",
+     "Argentine empanadas (8)",
+     "arepitas (4)",
+     "pisco sour (4)",
+     "Argentine beer (2)",
+     "cachapita (2)",
+     "Fernet and Coke (2)",
+     "tequeños (2)",
+     "tapas (7)",
+     "tres leches (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Che%20Pana%20Resto%20Bar%20Alte%20Sankt%20Florianstube%2C%20Floringasse%204%2C%2069117%20Heidelberg",
+    "quotes": [
+     "Very friendly service and awesome empanadas - authentic flavors and recipes!",
+     "Nice people, chill vibes, tasty food and incredible wines!"
+    ],
+    "quotesZh": [
+     "服务非常友好，阿根廷馅饼超棒——地道风味和做法！",
+     "人好，氛围放松，菜好吃，酒好得不可思议！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Che%20Pana%20Resto%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "must": true
+    },
+    {
+     "name": "Pisco Sour",
+     "nameEn": "Pisco sour",
+     "must": false
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：阿根廷馅饼、Pisco Sour、Tapas",
+    "Google reviewers often mention: Empanadas, Pisco sour, Tapas"
+   ]
+  },
+  {
+   "id": "asmara-restaurant",
+   "name": "Asmara Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "厄立特里亚菜",
+   "address": "Gaisbergstraße 93, 69115 Heidelberg",
+   "lat": 49.4004026,
+   "lng": 8.6921046,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "厄立特里亚辣炖牛肉",
+     "nameEn": "Zigni (spiced beef stew)",
+     "orig": "- Zigni Berai",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "厄立特里亚炖鸡",
+     "nameEn": "Dorho (chicken stew)",
+     "orig": "- Dorho",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "扁豆汤",
+     "nameEn": "Lentil soup",
+     "orig": "26 - Linsensuppe",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "三角炸饺",
+     "nameEn": "Sambusa",
+     "orig": "- Sambusa",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Eritrean",
+    "note": null,
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 410,
+    "checked": "2026-12",
+    "topics": [
+     "Dju Dju beer (5)",
+     "sampler platter (7)",
+     "Bebeaynetu (2)",
+     "Eritrean tea (2)",
+     "mixed platter (8)",
+     "cash only (3)",
+     "platter for 2 (2)",
+     "vegetarian dishes (23)",
+     "Ethiopian cuisine (8)",
+     "quiet location (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Asmara%20Restaurant%20Gaisbergstra%C3%9Fe%2093%2C%2069115%20Heidelberg",
+    "quotes": [
+     "Lovely food, with selection of drinks and fried to service",
+     "I sat at this place by chance and ordered a mango beer & vegetarian samosas."
+    ],
+    "quotesZh": [
+     "菜可爱，有饮品选择，服务友好",
+     "我偶然坐进这家，点了芒果啤酒和素咖喱角。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Asmara%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（410 条评价）",
+    "Google 4.7 (410 reviews)"
+   ]
+  },
+  {
+   "id": "x-konomi",
+   "name": "Green Tea Cafe Konomi - Heidelberg",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Plöck 75-77, 69117 Heidelberg-Altstadt",
+   "lat": 49.409475,
+   "lng": 8.701139,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": true
+    },
+    {
+     "name": "加州卷",
+     "nameEn": "California Roll",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "抹茶芝士蛋糕",
+     "nameEn": "Matcha cheesecake",
+     "orig": "Matcha Cheesecake & Matcha Latte",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼小丸子",
+     "nameEn": "Takoyaki",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "抹茶布朗尼",
+     "nameEn": "Matcha Brownie",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 469,
+    "checked": "2026-12",
+    "topics": [
+     "matcha (44)",
+     "onigiri (32)",
+     "takoyaki (23)",
+     "hojicha (12)",
+     "Japanese food (72)",
+     "cake (17)",
+     "soba (11)",
+     "matcha cheesecake (7)",
+     "dango (8)",
+     "matcha brownie (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Green%20Tea%20Cafe%20Konomi%20-%20Heidelberg%20Pl%C3%B6ck%2075-77%2C%2069117%20Heidelberg-Altstadt",
+    "quotes": [
+     "The food was amazing, the atmosphere was relaxing and the staff was nice."
+    ],
+    "quotesZh": [
+     "菜超棒，氛围放松，店员好。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：日式抹茶甜品店，栗子抹茶蛋糕口感丰富，抹茶拿铁清淡不甜；11:30–17:00 营业",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Green%20Tea%20Cafe%20Konomi%20-%20Heidelberg"
+   },
+   "dishesTopic": [
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": true
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": false
+    },
+    {
+     "name": "荞麦面",
+     "nameEn": "Soba",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：抹茶、章鱼烧、蛋糕",
+    "Google reviewers often mention: Matcha, Takoyaki, Cake"
+   ]
+  },
+  {
+   "id": "x-koenigstuhl",
+   "name": "Berggasthof Königstuhl",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "餐厅",
+   "address": "Königstuhl 2, 69117 Heidelberg-Altstadt",
+   "lat": 49.4037548,
+   "lng": 8.7276193,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.5 分（2,091 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google 4.5 (2,091 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 2091,
+    "checked": "2026-12",
+    "topics": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Berggasthof%20K%C3%B6nigstuhl%20K%C3%B6nigstuhl%202%2C%2069117%20Heidelberg-Altstadt"
+   },
+   "xhs": {
+    "summary": "小红书推荐：王座山顶家族旅店的蛋糕，巨大一块 5.5 欧，黄油蛋糕超好吃；可看日落",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Berggasthof%20K%C3%B6nigstuhl"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.5 分（2,091 条评价）",
+    "Google 4.5 (2,091 reviews)"
+   ]
+  },
+  {
+   "id": "x-strohauer",
+   "name": "Strohauer's Café Alt Heidelberg",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Hauptstraße 49, 69117 Heidelberg-Altstadt",
+   "lat": 49.4107236,
+   "lng": 8.6984778,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    },
+    {
+     "name": "咖喱香肠",
+     "nameEn": "Currywurst",
+     "orig": "Curry Wurst",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "覆盆子奶油蛋糕",
+     "nameEn": "Raspberry cream cake",
+     "orig": "Himbeer Sahne Kuchen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "热红酒",
+     "nameEn": "Mulled wine",
+     "orig": "Glühwein",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.1,
+    "count": 1284,
+    "checked": "2026-12",
+    "topics": [
+     "cake (110)",
+     "flammkuchen (18)",
+     "outdoor area (42)",
+     "schnitzel (11)",
+     "mulled wine (7)",
+     "beer garden (7)",
+     "Victoria sponge cake (5)",
+     "apple strudel (4)",
+     "bread rolls (11)",
+     "Aperol Spritz (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Strohauer%27s%20Caf%C3%A9%20Alt%20Heidelberg%20Hauptstra%C3%9Fe%2049%2C%2069117%20Heidelberg-Altstadt",
+    "quotes": [
+     "Great location, super friendly staff, awesome food.",
+     "Terrific service, delicious food, delightful clean outside seating."
+    ],
+    "quotesZh": [
+     "位置很棒，店员超友好，菜超棒。",
+     "服务极好，菜好吃，户外座位干净舒服。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：主街安静的露天餐厅，分量足，人均 10–20 欧，可喝冰镇沙棘汁",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Strohauer%27s%20Caf%C3%A9%20Alt%20Heidelberg"
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    },
+    {
+     "name": "苹果卷",
+     "nameEn": "Apple strudel",
+     "must": false
+    },
+    {
+     "name": "小面包",
+     "nameEn": "Bread rolls",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、火焰薄饼、炸肉排",
+    "Google reviewers often mention: Cake, Flammkuchen, Schnitzel"
+   ]
+  },
+  {
+   "id": "rada-coffee-roesterei-100-gl",
+   "name": "Rada Coffee & Roesterei - 100% glutenfrei",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡烘焙",
+   "address": "Untere Str. 21, 69117 Heidelberg-Altstadt",
+   "lat": 49.41225,
+   "lng": 8.70778,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：卡布奇诺、阿根廷馅饼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee roastery",
+    "note": "Google reviewers often mention: Cappuccino, Empanadas",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 521,
+    "checked": "2026-12",
+    "topics": [
+     "arepas (21)",
+     "cozy interior (10)",
+     "in-house roastery (8)",
+     "gluten-free (17)",
+     "cappuccino (19)",
+     "homemade cake (3)",
+     "chocolate cake (3)",
+     "empanadas (7)",
+     "rada drink (2)",
+     "cozy cafe (11)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Rada%20Coffee%20%26%20Roesterei%20-%20100%25%20glutenfrei%20Untere%20Str.%2021%2C%2069117%20Heidelberg-Altstadt",
+    "quotes": [
+     "Nice little coffee shop, cosy inside plus seating in the cute street."
+    ],
+    "quotesZh": [
+     "不错的小咖啡店，店里温馨，可爱的街边也有座位。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Rada%20Coffee%20%26%20Roesterei%20-%20100%25%20glutenfrei"
+   },
+   "dishesTopic": [
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：卡布奇诺、阿根廷馅饼",
+    "Google reviewers often mention: Cappuccino, Empanadas"
+   ]
+  },
+  {
+   "id": "simon-bearns-coffee-roasters",
+   "name": "SIMON & BEARNS Coffee Roasters / Café Bahnstadt",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Simferopolstraße 11, 69115 Heidelberg",
+   "lat": 49.4028488,
+   "lng": 8.6619635,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado Toast",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛油果鸡蛋面包",
+     "nameEn": "Avocado & egg toast",
+     "orig": "Brot Mit Avocado Und Ei",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "抹茶拿铁",
+     "nameEn": "Matcha Latte",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "印度香料奶茶",
+     "nameEn": "Chai Latte",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 941,
+    "checked": "2026-12",
+    "topics": [
+     "view of the fields (22)",
+     "coffee bean selection (22)",
+     "view of greenery (8)",
+     "banana bread (14)",
+     "latte art (9)",
+     "outdoor area (18)",
+     "cappuccino (35)",
+     "avocado toast (7)",
+     "proximity to a playground (8)",
+     "lemon cake (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=SIMON%20%26%20BEARNS%20Coffee%20Roasters%20/%20Caf%C3%A9%20Bahnstadt%20Simferopolstra%C3%9Fe%2011%2C%2069115%20Heidelberg",
+    "quotes": [
+     "High quality coffee, delicious sandwiches Great prices & service.",
+     "Cool place to coffee, variety of cakes, bread and many other products."
+    ],
+    "quotesZh": [
+     "咖啡品质高，三明治好吃，价格和服务都很好。",
+     "喝咖啡的酷地方，蛋糕、面包等选择多。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20SIMON%20%26%20BEARNS%20Coffee%20Roasters%20/%20Caf%C3%A9%20Bahnstadt"
+   },
+   "dishesTopic": [
+    {
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado toast",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：香蕉面包、卡布奇诺、牛油果吐司",
+    "Google reviewers often mention: Banana bread, Cappuccino, Avocado toast"
+   ]
+  },
+  {
+   "id": "ok-kool",
+   "name": "ok kool",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "冰淇淋店",
+   "address": "Wallstraße 3, 69123 Heidelberg-Wieblingen",
+   "lat": 49.4239803,
+   "lng": 8.6486475,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "自制冰淇淋",
+     "nameEn": "Homemade ice cream",
+     "must": true
+    },
+    {
+     "name": "纯素冰淇淋",
+     "nameEn": "Vegan ice cream",
+     "must": true
+    },
+    {
+     "name": "雪葩",
+     "nameEn": "Sorbet",
+     "must": false
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "must": false
+    },
+    {
+     "name": "冰拿铁",
+     "nameEn": "Iced Latte",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "面条冰淇淋",
+     "nameEn": "Spaghetti ice cream",
+     "orig": "Spaghetti Eis",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ice cream shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 686,
+    "checked": "2026-12",
+    "topics": [
+     "homemade ice cream (15)",
+     "vegan ice cream (9)",
+     "outdoor seating (8)",
+     "vegan options (13)",
+     "sorbet (6)",
+     "ice cream selection (11)",
+     "scoop size (7)",
+     "espresso (8)",
+     "fruit ice cream (3)",
+     "tonka bean ice cream (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=ok%20kool%20Wallstra%C3%9Fe%203%2C%2069123%20Heidelberg-Wieblingen",
+    "quotes": [
+     "Lovely small fresh ice cream place, all flavours gluten free."
+    ],
+    "quotesZh": [
+     "可爱的新鲜冰淇淋小店，所有口味都无麸质。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20ok%20kool"
+   },
+   "dishesTopic": [
+    {
+     "name": "自制冰淇淋",
+     "nameEn": "Homemade ice cream",
+     "must": true
+    },
+    {
+     "name": "纯素冰淇淋",
+     "nameEn": "Vegan ice cream",
+     "must": true
+    },
+    {
+     "name": "雪葩",
+     "nameEn": "Sorbet",
+     "must": false
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：自制冰淇淋、纯素冰淇淋、雪葩",
+    "Google reviewers often mention: Homemade ice cream, Vegan ice cream, Sorbet"
+   ]
+  },
+  {
+   "id": "cafe-coffee-n-heidelberg-bah",
+   "name": "Cafe COFFEE!N - Heidelberg-Bahnstadt",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Kopernikusstraße, Grüne Meile 17, 69115 Heidelberg",
+   "lat": 49.4032472,
+   "lng": 8.6693376,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "法式吐司",
+     "nameEn": "French Toast",
+     "must": true
+    },
+    {
+     "name": "牛油果炒蛋",
+     "nameEn": "Scrambled eggs with avocado",
+     "orig": "Rührei Mit Avocado",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    },
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 383,
+    "checked": "2026-12",
+    "topics": [
+     "matcha (58)",
+     "fresh sourdough (10)",
+     "friendly owners (25)",
+     "French Toast (20)",
+     "Avocado toast with salmon (5)",
+     "strawberry matcha (4)",
+     "cappuccino (13)",
+     "tiramisu (4)",
+     "flat white (6)",
+     "family-run cafe (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cafe%20COFFEE%21N%20-%20Heidelberg-Bahnstadt%20Kopernikusstra%C3%9Fe%2C%20Gr%C3%BCne%20Meile%2017%2C%2069115%20Heidelberg",
+    "quotes": [
+     "Nice atmosphere, friendly staff, and good food and drink options.",
+     "Super lovely owners, cute design, delish coffee!"
+    ],
+    "quotesZh": [
+     "氛围好，店员友好，吃喝选择都好。",
+     "老板超可爱，设计可爱，咖啡好喝！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Cafe%20COFFEE%21N%20-%20Heidelberg-Bahnstadt"
+   },
+   "dishesTopic": [
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "法式吐司",
+     "nameEn": "French Toast",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    },
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：抹茶、法式吐司、卡布奇诺",
+    "Google reviewers often mention: Matcha, French Toast, Cappuccino"
+   ]
+  },
+  {
+   "id": "caf-schafheutle",
+   "name": "Café Schafheutle",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Hauptstraße 94, 69117 Heidelberg",
+   "lat": 49.4109666,
+   "lng": 8.7024426,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolates",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "手工巧克力",
+     "nameEn": "Pralines",
+     "orig": "Pralinen Stück Im Café",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力塔",
+     "nameEn": "Praline tier",
+     "orig": "Pralinen Etagere Café",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "德式芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "orig": "Käsekuchen",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 2133,
+    "checked": "2026-12",
+    "topics": [
+     "cake (453)",
+     "chocolates (82)",
+     "outdoor area (12)",
+     "conservatory (68)",
+     "Cakes and tarts (20)",
+     "pastry shop (51)",
+     "courtyard (23)",
+     "Sachertorte (7)",
+     "Praline cake (5)",
+     "desserts (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Schafheutle%20Hauptstra%C3%9Fe%2094%2C%2069117%20Heidelberg",
+    "quotes": [
+     "Breakfast served until 12:30pm... tasty coffee and delicious cakes❤",
+     "They have varieties in chocolate, cakes, biscuits."
+    ],
+    "quotesZh": [
+     "早餐供应到 12:30……咖啡好喝，蛋糕好吃❤",
+     "巧克力、蛋糕、饼干种类多。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Caf%C3%A9%20Schafheutle"
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolates",
+     "must": true
+    },
+    {
+     "name": "甜点",
+     "nameEn": "Desserts",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、巧克力、甜点",
+    "Google reviewers often mention: Cake, Chocolates, Desserts"
+   ]
+  },
+  {
+   "id": "safa-sweets",
+   "name": "SAFA sweets",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡店",
+   "address": "Bergheimer Str. 35, 69115 Bergheim",
+   "lat": 49.4084301,
+   "lng": 8.6891623,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    },
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolate",
+     "must": true
+    },
+    {
+     "name": "开心果松露巧克力",
+     "nameEn": "Pistachio truffle chocolate",
+     "orig": "Pistazien-trüffel-schokolade",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黑巧克力榛子条",
+     "nameEn": "Dark chocolate hazelnut finger",
+     "orig": "Haselnuss-finger Aus Dunkler Schok",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其咖啡配果仁蜜饼",
+     "nameEn": "Turkish coffee with baklava",
+     "orig": "Türkischer Kaffee Mit Baklava Vari",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "马卡龙",
+     "nameEn": "Macarons",
+     "orig": "ماكرون",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 336,
+    "checked": "2026-12",
+    "topics": [
+     "baklava (11)",
+     "cardamom scent (6)",
+     "Arabic coffee (6)",
+     "chocolate (42)",
+     "mocha with cardamom (3)",
+     "Oriental sweets (4)",
+     "freshly ground coffee (3)",
+     "selection of chocolates (2)",
+     "delicious sweets (7)",
+     "gifts (14)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=SAFA%20sweets%20Bergheimer%20Str.%2035%2C%2069115%20Bergheim",
+    "quotes": [
+     "They have the best selection for chocolate boxes gifts.",
+     "Beautiful place, great service, crazy tasty coffee!"
+    ],
+    "quotesZh": [
+     "巧克力礼盒选择最好。",
+     "漂亮的地方，服务很棒，咖啡好喝到疯！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20SAFA%20sweets"
+   },
+   "dishesTopic": [
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    },
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolate",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：果仁蜜饼、巧克力",
+    "Google reviewers often mention: Baklava, Chocolate"
+   ]
+  },
+  {
+   "id": "moro-more",
+   "name": "Moro & More",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡店",
+   "address": "Brückenstraße 4, 69120 Heidelberg",
+   "lat": 49.4140268,
+   "lng": 8.6924082,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": true
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "must": false
+    },
+    {
+     "name": "法式吐司",
+     "nameEn": "French toast",
+     "must": false
+    },
+    {
+     "name": "苹果蛋糕",
+     "nameEn": "Apple Cake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado Toast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 511,
+    "checked": "2026-12",
+    "topics": [
+     "cake (30)",
+     "croissant (9)",
+     "espresso (16)",
+     "cozy interior (7)",
+     "atmosphere (85)",
+     "French toast (4)",
+     "friendly team (10)",
+     "unique owners (3)",
+     "gluten-free food (3)",
+     "family business (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Moro%20%26%20More%20Br%C3%BCckenstra%C3%9Fe%204%2C%2069120%20Heidelberg",
+    "quotes": [
+     "Staff were super attentive, service delivery was quick and the food and coffee."
+    ],
+    "quotesZh": [
+     "店员超周到，上菜快，吃的和咖啡都好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Moro%20%26%20More"
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": true
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "must": false
+    },
+    {
+     "name": "法式吐司",
+     "nameEn": "French toast",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、可颂、意式浓缩",
+    "Google reviewers often mention: Cake, Croissant, Espresso"
+   ]
+  },
+  {
+   "id": "matcha-tofutasche",
+   "name": "Matcha&TofuTasche",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Hauptstraße 139, 69117 Heidelberg-Altstadt",
+   "lat": 49.4117732,
+   "lng": 8.7063921,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "刈包",
+     "nameEn": "Bao bun",
+     "orig": "Savory Bao Bun",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "茄子刈包",
+     "nameEn": "Aubergine bao",
+     "orig": "Eggplant Bao",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 309,
+    "checked": "2026-12",
+    "topics": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Matcha%26TofuTasche%20Hauptstra%C3%9Fe%20139%2C%2069117%20Heidelberg-Altstadt",
+    "quotes": [
+     "Good concept, good food and drinks, likeable staff, would recommend!",
+     "A lot of amazing Matcha drinks and super tasty tofu snacks!"
+    ],
+    "quotesZh": [
+     "概念好，吃喝都好，店员讨喜，推荐！",
+     "很多超棒的抹茶饮品和超好吃的豆腐小吃！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Matcha%26TofuTasche"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（309 条评价）",
+    "Google 4.9 (309 reviews)"
+   ]
+  },
+  {
+   "id": "moms",
+   "name": "Mom‘s",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Europapl. 16, 69115 Heidelberg",
+   "lat": 49.4034912,
+   "lng": 8.6732987,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": true
+    },
+    {
+     "name": "纯素牛油果面包",
+     "nameEn": "Vegan avocado toast",
+     "orig": "Avocadostulle Vegan",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
+     "orig": "Bananenbrot",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "无麸质胡萝卜蛋糕",
+     "nameEn": "Gluten-free carrot cake",
+     "orig": "Carrot Cake Glutenfrei",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado toast",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 281,
+    "checked": "2026-12",
+    "topics": [
+     "matcha (37)",
+     "carrot cake (13)",
+     "outdoor area (4)",
+     "banana bread (11)",
+     "cocktails (28)",
+     "avocado toast (6)",
+     "cookies (19)",
+     "matcha cookie (2)",
+     "Mediterranean plate (2)",
+     "La Marzocco machine (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mom%E2%80%98s%20Europapl.%2016%2C%2069115%20Heidelberg",
+    "quotes": [
+     "Perfect location, tasty coffee ☕️ and food 🥘."
+    ],
+    "quotesZh": [
+     "位置完美，咖啡 ☕️ 和菜 🥘 都好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Mom%E2%80%98s"
+   },
+   "dishesTopic": [
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": true
+    },
+    {
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
+     "must": false
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado toast",
+     "must": false
+    },
+    {
+     "name": "曲奇",
+     "nameEn": "Cookies",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：抹茶、胡萝卜蛋糕、香蕉面包",
+    "Google reviewers often mention: Matcha, Carrot cake, Banana bread"
+   ]
+  },
+  {
+   "id": "weinstube-schnitzelbank",
+   "name": "Weinstube Schnitzelbank",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "餐厅",
+   "address": "Bauamtsgasse 7, 69117 Heidelberg-Altstadt",
+   "lat": 49.4114367,
+   "lng": 8.7023252,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "德式面疙瘩",
+     "nameEn": "Spätzle",
+     "must": true
+    },
+    {
+     "name": "雷司令",
+     "nameEn": "Riesling",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "戈贡佐拉奶酪炸肉排配煎土豆",
+     "nameEn": "Gorgonzola schnitzel with fried potatoes",
+     "orig": "Gorgonzolaschnitzel Mit Bratkartof",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "脆皮炸肉排",
+     "nameEn": "Crispy schnitzel",
+     "orig": "Knusperschnitzel",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蒜香炸肉排",
+     "nameEn": "Garlic schnitzel",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 4102,
+    "checked": "2026-12",
+    "topics": [
+     "schnitzel (513)",
+     "spätzle (81)",
+     "outdoor seating (27)",
+     "German cuisine (113)",
+     "garlic schnitzel (35)",
+     "shared tables (57)",
+     "cordon bleu (44)",
+     "crispy schnitzel (24)",
+     "rustic (126)",
+     "onion soup (22)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Weinstube%20Schnitzelbank%20Bauamtsgasse%207%2C%2069117%20Heidelberg-Altstadt",
+    "quotes": [
+     "Great atmosphere, super friendly service, tasty traditional food.",
+     "The dishes were hearty, and the meats and potatoes were cooked perfectly."
+    ],
+    "quotesZh": [
+     "氛围很棒，服务超友好，传统菜好吃。",
+     "菜实在，肉和土豆火候完美。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Weinstube%20Schnitzelbank"
+   },
+   "dishesTopic": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "德式面疙瘩",
+     "nameEn": "Spätzle",
+     "must": true
+    },
+    {
+     "name": "芝士火腿肉排",
+     "nameEn": "Cordon bleu",
+     "must": false
+    },
+    {
+     "name": "洋葱汤",
+     "nameEn": "Onion soup",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸肉排、德式面疙瘩、芝士火腿肉排",
+    "Google reviewers often mention: Schnitzel, Spätzle, Cordon bleu"
+   ]
+  },
+  {
+   "id": "wild-und-wein",
+   "name": "Wild und Wein",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "餐厅",
+   "address": "Höllenbachweg 20, 69121 Heidelberg",
+   "lat": 49.4384055,
+   "lng": 8.6836982,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "波兰饺子",
+     "nameEn": "Pierogi",
+     "must": true
+    },
+    {
+     "name": "维也纳炸小牛排",
+     "nameEn": "Wiener Schnitzel",
+     "must": true
+    },
+    {
+     "name": "维也纳炸小牛排（小份）",
+     "nameEn": "Wiener schnitzel (small)",
+     "orig": "Original Wiener Schnitzel Kleine P",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力蛋糕配冰淇淋",
+     "nameEn": "Chocolate cake with ice cream",
+     "orig": "Schokokuchen Mit Eis",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "双人前菜拼盘",
+     "nameEn": "Starter platter for two",
+     "orig": "Vorspeisenteller Für Zwei",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酥粒配冰淇淋",
+     "nameEn": "Crumble with ice cream",
+     "orig": "Crumble Mit Eis",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 629,
+    "checked": "2026-12",
+    "topics": [
+     "pierogi (61)",
+     "secluded location (7)",
+     "outdoor area (5)",
+     "Wiener Schnitzel (14)",
+     "goulash (9)",
+     "wild boar (8)",
+     "Polish food (21)",
+     "wedding reception (19)",
+     "game dishes (9)",
+     "rump steak (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Wild%20und%20Wein%20H%C3%B6llenbachweg%2020%2C%2069121%20Heidelberg",
+    "quotes": [
+     "I ordered the vegan menu, and the husband had the original Wiener Schnitzel.",
+     "Great location, yummy Polish and international food and super nice hosts!"
+    ],
+    "quotesZh": [
+     "我点了纯素套餐，先生点了维也纳炸小牛排。",
+     "位置很棒，波兰菜和各国菜好吃，店主超好！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Wild%20und%20Wein"
+   },
+   "dishesTopic": [
+    {
+     "name": "波兰饺子",
+     "nameEn": "Pierogi",
+     "must": true
+    },
+    {
+     "name": "维也纳炸小牛排",
+     "nameEn": "Wiener Schnitzel",
+     "must": true
+    },
+    {
+     "name": "匈牙利炖牛肉",
+     "nameEn": "Goulash",
+     "must": false
+    },
+    {
+     "name": "野猪肉",
+     "nameEn": "Wild boar",
+     "must": false
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：波兰饺子、维也纳炸小牛排、匈牙利炖牛肉",
+    "Google reviewers often mention: Pierogi, Wiener Schnitzel, Goulash"
+   ]
+  },
+  {
+   "id": "lino-s-bar",
+   "name": "LINO'S Bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Bergheimer Str. 21, 69115 Bergheim",
+   "lat": 49.4085681,
+   "lng": 8.6902289,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "金汤力",
+     "nameEn": "Gin & tonic",
+     "orig": "G&T",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "白俄罗斯",
+     "nameEn": "White Russian",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Pisco Sour",
+     "nameEn": "Pisco Sour",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 484,
+    "checked": "2026-12",
+    "topics": [
+     "gin selection (14)",
+     "cocktails (111)",
+     "gin tasting (2)",
+     "gin bar (2)",
+     "cozy bar (5)",
+     "bartender's craft (4)",
+     "cocktail selection (3)",
+     "free shots (2)",
+     "house music (2)",
+     "expert advice (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=LINO%27S%20Bar%20Bergheimer%20Str.%2021%2C%2069115%20Bergheim",
+    "quotes": [
+     "Great people, good house music, and amazing cocktails."
+    ],
+    "quotesZh": [
+     "人很棒，house 音乐好，鸡尾酒超棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20LINO%27S%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒",
+    "Google reviewers often mention: Cocktails"
+   ]
+  },
+  {
+   "id": "neo-bar-und-restaurant",
+   "name": "NEO - Bar und Restaurant",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "餐吧",
+   "address": "Zollhofgarten 2, 69115 Heidelberg",
+   "lat": 49.4018135,
+   "lng": 8.6722106,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "薯条",
+     "nameEn": "French Fries",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤牛排配蔬菜",
+     "nameEn": "Grilled steak with vegetables",
+     "orig": "Gegrilltes Steak Mit Gemüsebeilage",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黑巧克力焦糖布丁",
+     "nameEn": "Dark chocolate crème brûlée",
+     "orig": "Zartbitter-schoko-crème Brulée",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "must": false
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar & grill",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1721,
+    "checked": "2026-12",
+    "topics": [
+     "sushi (160)",
+     "outdoor area (9)",
+     "Wagyu (4)",
+     "soul food (14)",
+     "dry-aged meat (11)",
+     "rump steak (6)",
+     "chalet (16)",
+     "neo chalet (3)",
+     "burrata (3)",
+     "truffle fries (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=NEO%20-%20Bar%20und%20Restaurant%20Zollhofgarten%202%2C%2069115%20Heidelberg",
+    "quotes": [
+     "We had Sushi 🍣, wine and our colleagues had beers too.",
+     "Excellent food, great choice of drinks and all served by friendly staff."
+    ],
+    "quotesZh": [
+     "我们吃了寿司 🍣 喝了酒，同事们也喝了啤酒。",
+     "菜出色，饮品选择多，店员友好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20NEO%20-%20Bar%20und%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "must": false
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    },
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": false
+    },
+    {
+     "name": "松露薯条",
+     "nameEn": "Truffle fries",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：寿司、和牛、西冷牛排",
+    "Google reviewers often mention: Sushi, Wagyu, Rump steak"
+   ]
+  },
+  {
+   "id": "betreutes-trinken-sonder-bar",
+   "name": "Betreutes Trinken (Sonder Bar (Pinte) - Heidelberg)",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Untere Str. 13, 69117 Heidelberg-Altstadt",
+   "lat": 49.4122162,
+   "lng": 8.7073564,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "苦艾酒",
+     "nameEn": "Absinthe",
+     "orig": "Absinth",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "朗姆酒",
+     "nameEn": "Rum",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "长岛冰茶",
+     "nameEn": "Long Island Ice Tea",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "窖藏啤酒",
+     "nameEn": "Kellerbier",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "比较吵",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": "Can be loud",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1037,
+    "checked": "2026-12",
+    "topics": [
+     "smoking pub (8)",
+     "loud music (3)",
+     "drink selection (38)",
+     "strange (4)",
+     "schnapps (5)",
+     "cozy pub (5)",
+     "vinyl music (2)",
+     "friendly bartenders (4)",
+     "smoking allowed (4)",
+     "rock bar (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Betreutes%20Trinken%20%28Sonder%20Bar%20%28Pinte%29%20-%20Heidelberg%29%20Untere%20Str.%2013%2C%2069117%20Heidelberg-Altstadt"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Betreutes%20Trinken%20%28Sonder%20Bar%20%28Pinte%29%20-%20Heidelberg%29"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（1,037 条评价）",
+    "Google 4.6 (1,037 reviews)"
+   ]
+  },
+  {
+   "id": "bairro-caf-bar",
+   "name": "Bairro",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Schulzengasse 11, 69120 Heidelberg",
+   "lat": 49.4147562,
+   "lng": 8.6907824,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "葡式蛋挞",
+     "nameEn": "Pastel de nata",
+     "must": true
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "橄榄",
+     "nameEn": "Olives",
+     "orig": "Oliven",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": false
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    },
+    {
+     "name": "早餐华夫饼",
+     "nameEn": "Breakfast Waffle",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 347,
+    "checked": "2026-12",
+    "topics": [
+     "pastel de nata (11)",
+     "cake (28)",
+     "outdoor area (9)",
+     "cocktails (36)",
+     "lupines (2)",
+     "cherry cake (2)",
+     "location on the market square (5)",
+     "cheese board (2)",
+     "cappuccino (5)",
+     "cozy cafe (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bairro%20Schulzengasse%2011%2C%2069120%20Heidelberg",
+    "quotes": [
+     "Very nice atmosphere, relaxing music, good coffee and desserts, friendly staff",
+     "Food, drinks, service and atmosphere are quite good."
+    ],
+    "quotesZh": [
+     "氛围非常好，音乐放松，咖啡甜点好，店员友好",
+     "吃的喝的、服务和氛围都相当好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Bairro"
+   },
+   "dishesTopic": [
+    {
+     "name": "葡式蛋挞",
+     "nameEn": "Pastel de nata",
+     "must": true
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": false
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：葡式蛋挞、蛋糕、鸡尾酒",
+    "Google reviewers often mention: Pastel de nata, Cake, Cocktails"
+   ]
+  },
+  {
+   "id": "mary-jane",
+   "name": "Mary Jane",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "餐厅",
+   "address": "Poststraße 36/7, 69115 Bergheim",
+   "lat": 49.4078558,
+   "lng": 8.688174,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "惊喜套餐",
+     "nameEn": "Surprise menu",
+     "must": false
+    },
+    {
+     "name": "Omakase",
+     "nameEn": "Omakase",
+     "must": false
+    },
+    {
+     "name": "麻薯",
+     "nameEn": "Mochi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "宽带面",
+     "nameEn": "Pappardelle",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "甜瓜雪葩拼盘",
+     "nameEn": "Melon sorbet variations",
+     "orig": "Sorbet Und Variationen Von Melone",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 152,
+    "checked": "2026-12",
+    "topics": [
+     "wine selection (31)",
+     "sommelier (15)",
+     "wine pairing (14)",
+     "surprise menu (7)",
+     "view of the kitchen (2)",
+     "Amuse-bouche (5)",
+     "open kitchen (3)",
+     "fine dining (8)",
+     "omakase (7)",
+     "magnificent evening (25)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mary%20Jane%20Poststra%C3%9Fe%2036/7%2C%2069115%20Bergheim",
+    "quotes": [
+     "Unique experience, good food",
+     "Regardless, each dish was a delight and we enjoyed it a lot."
+    ],
+    "quotesZh": [
+     "独特的体验，菜好",
+     "不管怎样，每道菜都让人愉快，我们很享受。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%20Mary%20Jane"
+   },
+   "dishesTopic": [
+    {
+     "name": "惊喜套餐",
+     "nameEn": "Surprise menu",
+     "must": false
+    },
+    {
+     "name": "Omakase",
+     "nameEn": "Omakase",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：惊喜套餐、Omakase",
+    "Google reviewers often mention: Surprise menu, Omakase"
+   ]
+  },
+  {
+   "id": "15-high-restaurant-bar",
+   "name": "15 High Restaurant & Bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "餐厅",
+   "address": "Europapl. 1, 69115 Heidelberg",
+   "lat": 49.403156,
+   "lng": 8.6741613,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Beef tartare",
+     "must": true
+    },
+    {
+     "name": "四道菜套餐",
+     "nameEn": "4-course menu",
+     "must": false
+    },
+    {
+     "name": "松露薯条",
+     "nameEn": "Truffle fries",
+     "must": false
+    },
+    {
+     "name": "威士忌酸酒",
+     "nameEn": "Whiskey Sour",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝士通心粉",
+     "nameEn": "Mac 'n' cheese",
+     "orig": "Mac N Cheese",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 462,
+    "checked": "2026-12",
+    "topics": [
+     "cocktails (78)",
+     "view over Heidelberg (11)",
+     "Beef tartare (11)",
+     "4-course menu (5)",
+     "attentive staff (15)",
+     "wine pairing (6)",
+     "porcini ravioli (2)",
+     "rooftop terrace (2)",
+     "whiskey sour (2)",
+     "truffle fries (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=15%20High%20Restaurant%20%26%20Bar%20Europapl.%201%2C%2069115%20Heidelberg",
+    "quotes": [
+     "Absolutely wonderful experience, food and staff."
+    ],
+    "quotesZh": [
+     "体验、菜和店员都绝对很棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%BE%B7%E5%A0%A1%2015%20High%20Restaurant%20%26%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Beef tartare",
+     "must": true
+    },
+    {
+     "name": "四道菜套餐",
+     "nameEn": "4-course menu",
+     "must": false
+    },
+    {
+     "name": "松露薯条",
+     "nameEn": "Truffle fries",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒、鞑靼生牛肉、四道菜套餐",
+    "Google reviewers often mention: Cocktails, Beef tartare, 4-course menu"
+   ]
+  }
+ ]
+}

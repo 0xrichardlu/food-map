@@ -42,11 +42,19 @@ _NEW = {  # id: (zh, en, lat, lng, radius km, [(plz from, plz to)], state, cap, 
  'gelsenkirchen': ('盖尔森基兴', 'Gelsenkirchen', 51.5177, 7.0857, 6, [(45879, 45899)], 'NW', 60, ['nordrhein-westfalen/gelsenkirchen']),
  'krefeld': ('克雷费尔德', 'Krefeld', 51.3388, 6.5853, 6, [(47798, 47839)], 'NW', 60, ['nordrhein-westfalen/krefeld']),
  'oberhausen': ('奥伯豪森', 'Oberhausen', 51.4963, 6.8638, 6, [(46045, 46149)], 'NW', 60, ['nordrhein-westfalen/oberhausen']),
+ 'heidelberg': ('海德堡', 'Heidelberg', 49.4093, 8.6937, 5, [(69115, 69126)], 'BW', 50, ['baden-wurttemberg/heidelberg']),
+ 'regensburg': ('雷根斯堡', 'Regensburg', 49.0195, 12.0974, 5, [(93047, 93059)], 'BY', 50, ['bayern/regensburg']),
+ 'wuerzburg': ('维尔茨堡', 'Würzburg', 49.7925, 9.9320, 5, [(97070, 97084)], 'BY', 50, ['bayern/wurzburg', 'bayern/wrzburg']),
+ 'potsdam': ('波茨坦', 'Potsdam', 52.3989, 13.0657, 6, [(14467, 14482)], 'BB', 50, ['brandenburg/potsdam']),
+ 'bamberg': ('班贝格', 'Bamberg', 49.8916, 10.8868, 4, [(96047, 96052)], 'BY', 40, ['bayern/bamberg']),
+ 'ulm': ('乌尔姆', 'Ulm', 48.3984, 9.9916, 5, [(89073, 89081)], 'BW', 40, ['baden-wurttemberg/ulm']),
+ 'goettingen': ('哥廷根', 'Göttingen', 51.5413, 9.9158, 5, [(37073, 37085)], 'NI', 40, ['niedersachsen/gottingen', 'niedersachsen/gttingen']),
+ 'konstanz': ('康斯坦茨', 'Konstanz', 47.6633, 9.1753, 4, [(78462, 78467)], 'BW', 40, ['baden-wurttemberg/konstanz']),
 }
 STATES = {'NW': ('北莱茵-威斯特法伦州', 'North Rhine-Westphalia'), 'BE': ('柏林', 'Berlin'), 'HH': ('汉堡', 'Hamburg'), 'HB': ('不来梅', 'Bremen'),
           'BY': ('巴伐利亚州', 'Bavaria'), 'BW': ('巴登-符腾堡州', 'Baden-Württemberg'), 'HE': ('黑森州', 'Hesse'), 'RP': ('莱茵兰-普法尔茨州', 'Rhineland-Palatinate'),
           'SN': ('萨克森州', 'Saxony'), 'ST': ('萨克森-安哈尔特州', 'Saxony-Anhalt'), 'TH': ('图林根州', 'Thuringia'), 'NI': ('下萨克森州', 'Lower Saxony'),
-          'SH': ('石勒苏益格-荷尔斯泰因州', 'Schleswig-Holstein'), 'MV': ('梅克伦堡-前波莫瑞州', 'Mecklenburg-Western Pomerania')}
+          'SH': ('石勒苏益格-荷尔斯泰因州', 'Schleswig-Holstein'), 'MV': ('梅克伦堡-前波莫瑞州', 'Mecklenburg-Western Pomerania'), 'BB': ('勃兰登堡州', 'Brandenburg')}
 STATE = {c: 'NW' for c in CENTERS}
 CAP = {c: 60 for c in CENTERS}
 MICHELIN_SLUGS = {}

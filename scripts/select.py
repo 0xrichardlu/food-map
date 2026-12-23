@@ -8,7 +8,7 @@ CHAINS = re.compile(r"mcdonald|burger king|starbucks|vapiano|l'osteria|five guys
 QUOTA = {'german': 6, 'chinese': 5, 'japanese': 8, 'world': 8, 'cafe': 6, 'bar': 4, 'german2': 4, 'chinese2': 4, 'japanese2': 5, 'world2': 14, 'cafe2': 4, 'bar2': 4}
 MINCOUNT = {'german': 300, 'chinese': 150, 'japanese': 150, 'world': 200, 'cafe': 120, 'bar': 120, 'german2': 250, 'chinese2': 100, 'japanese2': 120, 'world2': 150, 'cafe2': 100, 'bar2': 100}
 city = sys.argv[1]
-QUOTA = {k: round(v * CAP[city] / 60) for k, v in QUOTA.items()}  # bigger cities get more candidates
+QUOTA = {k: round(v * max(CAP[city], 60) / 60) for k, v in QUOTA.items()}  # bigger cities get more candidates; small caps still get a full pool
 lat0, lng0, R = CENTERS[city]
 L = json.load(open(f'{ROOT}/out/{city}-list.json'))
 import os
