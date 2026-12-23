@@ -1,0 +1,5608 @@
+{
+ "id": "lille",
+ "name": "里尔",
+ "nameEn": "Lille",
+ "state": "HDF",
+ "country": "FR",
+ "updated": "2026-12-22",
+ "minRating": 4.0,
+ "sources": [
+  "Google Maps",
+  "MICHELIN Guide 2026"
+ ],
+ "shops": [
+  {
+   "id": "m-le-restaurant-du-cerisier",
+   "name": "Le Restaurant du Cerisier",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "创意料理",
+   "address": "14 Av. du Peuple Belge premier étage, 59000 Lille",
+   "lat": 50.6420405,
+   "lng": 3.0643189,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "类蛋白霜冰淇淋蛋糕",
+     "nameEn": "Vacherin-style dessert",
+     "orig": "Comme Un Vacherin",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巴黎式三文鱼",
+     "nameEn": "Salmon à la parisienne",
+     "orig": "Saumon À la Parisienne",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海鳌虾",
+     "nameEn": "Langoustine",
+     "orig": "La Langoustine",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "orig": "La Saint-Jacques",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海螯虾",
+     "nameEn": "Langoustine",
+     "must": false
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Creative",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 1206,
+    "checked": "2026-12",
+    "topics": [
+     "Quintessence menu (7)",
+     "tasting menu (36)",
+     "view of Old Lille (3)",
+     "Conversation with the chef (13)",
+     "red mullet (4)",
+     "pleasant setting (14)",
+     "open kitchen (23)",
+     "Wine pairing (46)",
+     "langoustine (4)",
+     "turbot (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Le%20Restaurant%20du%20Cerisier%2014%20Av.%20du%20Peuple%20Belge%20premier%20%C3%A9tage%2C%2059000%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Le%20Restaurant%20du%20Cerisier"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "海螯虾",
+     "nameEn": "Langoustine",
+     "must": false
+    },
+    {
+     "name": "多宝鱼",
+     "nameEn": "Turbot",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：品鉴套餐、海螯虾、多宝鱼",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu, Langoustine, Turbot"
+   ]
+  },
+  {
+   "id": "m-ginko",
+   "name": "Ginko",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "70 Rue de l'Hôpital Militaire, 59800 Lille",
+   "lat": 50.6353334,
+   "lng": 3.060155,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "芭菲",
+     "nameEn": "Parfait",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芦笋扇贝",
+     "nameEn": "Scallops with asparagus",
+     "orig": "Saint-Jacques Asperges",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "李子杏仁万寿菊",
+     "nameEn": "Plums, almond and marigold",
+     "orig": "Prunes Amande Et Tagète",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "柑橘扇贝",
+     "nameEn": "Scallops with citrus",
+     "orig": "St Jacques Agrumes",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": false
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 767,
+    "checked": "2026-12",
+    "topics": [
+     "amuse-bouche (18)",
+     "Ginko menu (10)",
+     "cozy atmosphere (7)",
+     "cod (14)",
+     "plant-based menu (15)",
+     "Wine pairing (54)",
+     "6-course menu (5)",
+     "sommelier (63)",
+     "original cocktails (3)",
+     "non-alcoholic pairing (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ginko%2070%20Rue%20de%20l%27H%C3%B4pital%20Militaire%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Ginko"
+   },
+   "dishesTopic": [
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：六道菜套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: 6-course menu"
+   ]
+  },
+  {
+   "id": "m-puret",
+   "name": "Restaurant PURETÉ",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "79 Rue de la Monnaie, 59800 Lille",
+   "lat": 50.6414892,
+   "lng": 3.0617631,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": true
+    },
+    {
+     "name": "鸡蛋花菜鱼子酱",
+     "nameEn": "Egg, cauliflower and caviar",
+     "orig": "Oeuf de Poule Chour Fleur Caviar",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "龙虾",
+     "nameEn": "Lobster",
+     "orig": "Homard",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸青口丸",
+     "nameEn": "Mussel cromesquis",
+     "orig": "Cromesqui de Moule",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "小甜点",
+     "nameEn": "Petits fours",
+     "orig": "Mignardise",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海螯虾",
+     "nameEn": "Langoustine",
+     "must": false
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 577,
+    "checked": "2026-12",
+    "topics": [
+     "appetizers (11)",
+     "Wine pairing (14)",
+     "cozy atmosphere (5)",
+     "6-course menu (11)",
+     "Petit four (4)",
+     "pleasant setting (10)",
+     "refined cuisine (39)",
+     "Michelin star (11)",
+     "magnificent setting (3)",
+     "langoustine (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20PURET%C3%89%2079%20Rue%20de%20la%20Monnaie%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Restaurant%20PURET%C3%89"
+   },
+   "dishesTopic": [
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": true
+    },
+    {
+     "name": "小甜点",
+     "nameEn": "Petit four",
+     "must": false
+    },
+    {
+     "name": "海螯虾",
+     "nameEn": "Langoustine",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：六道菜套餐、小甜点、海螯虾",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: 6-course menu, Petit four, Langoustine"
+   ]
+  },
+  {
+   "id": "m-roz",
+   "name": "ROZO",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "创意料理",
+   "address": "34 Rue Raymond Derain, 59700 Marcq-en-Barœul",
+   "lat": 50.6752039,
+   "lng": 3.0909858,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "羊肉",
+     "nameEn": "Lamb",
+     "orig": "Agneau",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "花粉蜂蜜冰淇淋",
+     "nameEn": "Pollen and honey ice cream",
+     "orig": "Glace Au Pollen Et Miel",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "草莓冰甜点",
+     "nameEn": "Iced strawberry dessert",
+     "orig": "Dessert Glacé Autour de la Fraise",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "开胃小点",
+     "nameEn": "Amuse-bouches",
+     "orig": "Mises En Bouche",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林二星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林二星 2026",
+   "en": {
+    "cuisine": "Creative",
+    "note": "MICHELIN 2 Stars 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 2 Stars 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1143,
+    "checked": "2026-12",
+    "topics": [
+     "food and wine pairings (19)",
+     "Petit fours (12)",
+     "magnificent setting (27)",
+     "Conversation with the chef (11)",
+     "minimalist decor (9)",
+     "fig dessert (3)",
+     "upstairs drinks (3)",
+     "modern setting (7)",
+     "food presentation (25)",
+     "taste experience (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=ROZO%2034%20Rue%20Raymond%20Derain%2C%2059700%20Marcq-en-Bar%C5%93ul"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20ROZO"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林二星，谷歌 4.8 分（1,143 条评价）",
+    "MICHELIN 2 Stars 2026. Google 4.8 (1,143 reviews)"
+   ]
+  },
+  {
+   "id": "m-rouge-barre",
+   "name": "Rouge Barre",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "现代料理",
+   "address": "50 Rue de la Halle, 59800 Lille",
+   "lat": 50.6443821,
+   "lng": 3.0593989,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "五道菜套餐",
+     "nameEn": "5-course menu",
+     "must": true
+    },
+    {
+     "name": "鲷鱼配绣球菌",
+     "nameEn": "Sea bream with cauliflower mushroom",
+     "orig": "Daurade Paimpol Sparassis Crépu",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "面包",
+     "nameEn": "Bread",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鳕鱼",
+     "nameEn": "Cod",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 2176,
+    "checked": "2026-12",
+    "topics": [
+     "7-course menu (30)",
+     "wine pairing (88)",
+     "cozy atmosphere (25)",
+     "sommelier (86)",
+     "5-course menu (30)",
+     "inventive cuisine (58)",
+     "flavor pairings (24)",
+     "original cocktails (4)",
+     "original dishes (20)",
+     "explanation of dishes (12)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Rouge%20Barre%2050%20Rue%20de%20la%20Halle%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Rouge%20Barre"
+   },
+   "dishesTopic": [
+    {
+     "name": "五道菜套餐",
+     "nameEn": "5-course menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：五道菜套餐",
+    "MICHELIN Selected 2026. Google reviewers often mention: 5-course menu"
+   ]
+  },
+  {
+   "id": "gueuleton-lille",
+   "name": "Gueuleton Lille",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "Meat dish restaurant",
+   "address": "4 Pl. du Maréchal Leclerc, 59800 Lille",
+   "lat": 50.6292779,
+   "lng": 3.042654,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "肋眼牛排配酱汁",
+     "nameEn": "Côte de bœuf with sauces",
+     "orig": "Côte de Bœuf Avec Sauces",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "猪肉小方块",
+     "nameEn": "Pork bites",
+     "orig": "Bonbons de Cochon",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "冷肉拼盘",
+     "nameEn": "Charcuterie board",
+     "orig": "Planche Charcuteries",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力慕斯",
+     "nameEn": "Chocolate mousse",
+     "must": false
+    },
+    {
+     "name": "烤牛骨髓",
+     "nameEn": "Bone marrow",
+     "orig": "Os À Moelle",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "百香果马天尼",
+     "nameEn": "Pornstar Martini",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Meat dish",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 2235,
+    "checked": "2026-12",
+    "topics": [
+     "Rib of beef (43)",
+     "sommelier (87)",
+     "cozy atmosphere (16)",
+     "sommelier recommendations (28)",
+     "bone-in ribeye (18)",
+     "magnificent setting (12)",
+     "meat quality (56)",
+     "charcuterie board (8)",
+     "dishes to share (13)",
+     "chocolate mousse (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gueuleton%20Lille%204%20Pl.%20du%20Mar%C3%A9chal%20Leclerc%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Gueuleton%20Lille"
+   },
+   "dishesTopic": [
+    {
+     "name": "巧克力慕斯",
+     "nameEn": "Chocolate mousse",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：巧克力慕斯",
+    "Google reviewers often mention: Chocolate mousse"
+   ]
+  },
+  {
+   "id": "brutus",
+   "name": "Brutus",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "可丽饼",
+   "address": "110 Rue Esquermoise, 59800 Lille",
+   "lat": 50.6387971,
+   "lng": 3.0593988,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "原味可丽饼",
+     "nameEn": "Plain crêpe",
+     "orig": "Crêpe Nature",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "沙丁鱼金枪鱼酱",
+     "nameEn": "Sardine and tuna rillettes",
+     "orig": "Rillettes de Sardine Et Thon",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "咸黄油焦糖可丽饼",
+     "nameEn": "Salted caramel crêpe",
+     "orig": "Crêpe Caramel Au Beurre Salé",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼卷",
+     "nameEn": "Salmon Roll",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Creperie",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 2033,
+    "checked": "2026-12",
+    "topics": [
+     "cider (234)",
+     "galettes (385)",
+     "pleasant setting (36)",
+     "original crepes (16)",
+     "original galettes (12)",
+     "cozy atmosphere (3)",
+     "sweet crepes (94)",
+     "buckwheat crepes (12)",
+     "crispy galettes (5)",
+     "friendly team (28)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Brutus%20110%20Rue%20Esquermoise%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Brutus"
+   },
+   "dishesTopic": [
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：苹果酒",
+    "Google reviewers often mention: Cider"
+   ]
+  },
+  {
+   "id": "bistrot-franquette",
+   "name": "Bistrot Franquette",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "法国菜",
+   "address": "16 Rue du Vert Bois, 59000 Lille",
+   "lat": 50.6359496,
+   "lng": 3.0585264,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "法式吐司",
+     "nameEn": "French toast",
+     "must": true
+    },
+    {
+     "name": "松露法式吐司三明治",
+     "nameEn": "Truffle croque",
+     "orig": "Croque Truffé Façon Pain Perdu",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "油醋韭葱",
+     "nameEn": "Leeks vinaigrette",
+     "orig": "Poireaux Vinaigrette",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "青酱青豆米饭可乐饼",
+     "nameEn": "Pesto pea rice croquette",
+     "orig": "Croquette de Riz Pesto Petit Pois",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "French",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 889,
+    "checked": "2026-12",
+    "topics": [
+     "croque monsieur (71)",
+     "Truffle croque monsieur (25)",
+     "quiet setting (6)",
+     "rice croquettes (7)",
+     "shepherd's pie (7)",
+     "historic setting (3)",
+     "leeks in vinaigrette (7)",
+     "chocolate tart (4)",
+     "pleasant setting (14)",
+     "French toast (12)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bistrot%20Franquette%2016%20Rue%20du%20Vert%20Bois%2C%2059000%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Bistrot%20Franquette"
+   },
+   "dishesTopic": [
+    {
+     "name": "法式吐司",
+     "nameEn": "French toast",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：法式吐司",
+    "Google reviewers often mention: French toast"
+   ]
+  },
+  {
+   "id": "estaminet-la-chtite-brigitte",
+   "name": "Estaminet La Ch’Tite Brigitte",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "餐厅",
+   "address": "10 Rue des Bouchers, 59800 Lille",
+   "lat": 50.6384841,
+   "lng": 3.058173,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "葡萄干布里欧修法式吐司",
+     "nameEn": "Cramique French toast",
+     "orig": "Cramique Perdue",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤牛骨髓",
+     "nameEn": "Bone marrow",
+     "orig": "Os À Moelle",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "糖挞（北部特产）",
+     "nameEn": "Sugar tart",
+     "orig": "Tarte Au Sucre",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "菊苣布丁",
+     "nameEn": "Chicory flan",
+     "orig": "Flan À la Chicorée",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 8602,
+    "checked": "2026-12",
+    "topics": [
+     "Carbonnade (319)",
+     "unlimited fries (141)",
+     "pleasant setting (19)",
+     "Northern cuisine (236)",
+     "hearty dishes (329)",
+     "chicken with Maroilles cheese (62)",
+     "estaminet (296)",
+     "pleasant staff (249)",
+     "Welsh rarebit with Sablé de Wissant cheese (36)",
+     "local cuisine (180)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Estaminet%20La%20Ch%E2%80%99Tite%20Brigitte%2010%20Rue%20des%20Bouchers%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Estaminet%20La%20Ch%E2%80%99Tite%20Brigitte"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（8,602 条评价）",
+    "Google 4.7 (8,602 reviews)"
+   ]
+  },
+  {
+   "id": "pancook-lille-znith",
+   "name": "Pancook Lille Zénith",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "法国菜",
+   "address": "2 Av. du Président Hoover, 59000 Lille",
+   "lat": 50.6309238,
+   "lng": 3.0768063,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "熔岩巧克力蛋糕",
+     "nameEn": "Chocolate fondant",
+     "orig": "Fondant Au Chocolat",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "自制薯条",
+     "nameEn": "Homemade fries",
+     "orig": "Frites Maison",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "布拉塔沙拉",
+     "nameEn": "Burrata Salad",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "流心布朗尼",
+     "nameEn": "Molten brownie",
+     "orig": "Brownie w Melted Chocolate Inside",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "佛兰德啤酒炖牛肉",
+     "nameEn": "Carbonnade flamande",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "French",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 859,
+    "checked": "2026-12",
+    "topics": [
+     "pancake (76)",
+     "Carbonnade (27)",
+     "pleasant setting (11)",
+     "chocolate fondant (16)",
+     "proximity to Le Zénith (12)",
+     "unlimited fries (7)",
+     "Maroilles (13)",
+     "Homemade fries (6)",
+     "Flemish pancook (13)",
+     "3D pear (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Pancook%20Lille%20Z%C3%A9nith%202%20Av.%20du%20Pr%C3%A9sident%20Hoover%2C%2059000%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Pancook%20Lille%20Z%C3%A9nith"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（859 条评价）",
+    "Google 4.8 (859 reviews)"
+   ]
+  },
+  {
+   "id": "estaminet-la-cour-de-la-chti",
+   "name": "Estaminet LA COUR de la Ch’tite Brigitte rue de la Monnaie LILLE",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "餐厅",
+   "address": "61 Rue de la Monnaie, 59800 Lille",
+   "lat": 50.6412079,
+   "lng": 3.0623467,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "马鲁瓦耶奶酪鸡",
+     "nameEn": "Chicken with Maroilles cheese",
+     "orig": "Poulet Au Maroilles",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "布里欧修法式吐司",
+     "nameEn": "Brioche French toast",
+     "orig": "Brioche Perdue",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力列日华夫",
+     "nameEn": "Chocolate Liège waffle",
+     "orig": "Gaufre Liégeoise Au Chocolat",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "马鲁瓦耶奶酪挞",
+     "nameEn": "Maroilles flamiche",
+     "orig": "Flamiche Au Maroilles",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "佛兰德啤酒炖牛肉",
+     "nameEn": "Carbonnade flamande",
+     "orig": "Carbonade Flamande",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 6083,
+    "checked": "2026-12",
+    "topics": [
+     "Northern cuisine (139)",
+     "pleasant setting (110)",
+     "unlimited fries (62)",
+     "andouillette (38)",
+     "magnificent setting (50)",
+     "pleasant staff (135)",
+     "original setting (10)",
+     "estaminet (127)",
+     "local cuisine (110)",
+     "hearty cuisine (94)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Estaminet%20LA%20COUR%20de%20la%20Ch%E2%80%99tite%20Brigitte%20rue%20de%20la%20Monnaie%20LILLE%2061%20Rue%20de%20la%20Monnaie%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Estaminet%20LA%20COUR%20de%20la%20Ch%E2%80%99tite%20Brigitte%20rue%20de%20la%20Monnaie%20LILLE"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（6,083 条评价）",
+    "Google 4.7 (6,083 reviews)"
+   ]
+  },
+  {
+   "id": "les-casseroles-lilloises-bis",
+   "name": "Les Casseroles Lilloises, Bistrot de copains",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "餐厅",
+   "address": "150 Rue Solférino, 59800 Lille",
+   "lat": 50.6313854,
+   "lng": 3.054307,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "洋葱汤配焗面包",
+     "nameEn": "Onion soup with cheese toast",
+     "orig": "Soupe À l'oignon Tartine Gratinée",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛骨髓配烤面包",
+     "nameEn": "Bone marrow on toast",
+     "orig": "Os À Moëlle Pain Grillé",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "里昂萨拉米拼盘",
+     "nameEn": "Rosette de Lyon plate",
+     "orig": "Assiette de Rosette de Lyon",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸭肝",
+     "nameEn": "Duck foie gras",
+     "orig": "Foie Gras de Canard",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 5079,
+    "checked": "2026-12",
+    "topics": [
+     "Beef Bourguignon (70)",
+     "welcoming staff (234)",
+     "cozy atmosphere (41)",
+     "crêpe suzette (46)",
+     "hearty dishes (143)",
+     "pleasant setting (63)",
+     "bone marrow (31)",
+     "original setting (10)",
+     "bavette steak (24)",
+     "calf's head (30)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Les%20Casseroles%20Lilloises%2C%20Bistrot%20de%20copains%20150%20Rue%20Solf%C3%A9rino%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Les%20Casseroles%20Lilloises%2C%20Bistrot%20de%20copains"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（5,079 条评价）",
+    "Google 4.7 (5,079 reviews)"
+   ]
+  },
+  {
+   "id": "cercle-restaurant-lille",
+   "name": "Ô Cercle - Restaurant Lille",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "餐厅",
+   "address": "79 Rue Jacquemars Giélée, 59800 Lille",
+   "lat": 50.6340497,
+   "lng": 3.0547047,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "山羊奶酪威尔士焗",
+     "nameEn": "Goat cheese welsh",
+     "orig": "Welsh Au Chèvre",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "肉铺精选牛排",
+     "nameEn": "Butcher's cut",
+     "orig": "Pièce Du Boucher",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "泡芙",
+     "nameEn": "Profiteroles",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "本月汉堡",
+     "nameEn": "Burger of the Month",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 756,
+    "checked": "2026-12",
+    "topics": [
+     "goat cheese Welsh rarebit (57)",
+     "tataki (11)",
+     "pleasant setting (10)",
+     "Petit fours (9)",
+     "homemade fries (7)",
+     "welcoming staff (30)",
+     "original dishes (18)",
+     "butcher's cut (9)",
+     "profiteroles (4)",
+     "café gourmand (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=%C3%94%20Cercle%20-%20Restaurant%20Lille%2079%20Rue%20Jacquemars%20Gi%C3%A9l%C3%A9e%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20%C3%94%20Cercle%20-%20Restaurant%20Lille"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（756 条评价）",
+    "Google 4.8 (756 reviews)"
+   ]
+  },
+  {
+   "id": "melting-pot",
+   "name": "Melting-Pot",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "法国菜",
+   "address": "3 Rue Anatole France, 59800 Lille",
+   "lat": 50.6377009,
+   "lng": 3.0661446,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "鸭胸鹅肝汉堡",
+     "nameEn": "Duck breast and foie gras burger",
+     "orig": "Burger Magret de Canard Et Foie Gr",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "地中海牛肉鞑靼",
+     "nameEn": "Mediterranean beef tartare",
+     "orig": "Tartare de Bœuf Méditerranéen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蔬菜",
+     "nameEn": "Vegetables",
+     "orig": "Légume",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    },
+    {
+     "name": "咖啡配小甜点",
+     "nameEn": "Café gourmand",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "French",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 2043,
+    "checked": "2026-12",
+    "topics": [
+     "risotto (24)",
+     "food presentation (14)",
+     "elegant setting (3)",
+     "original cuisine (25)",
+     "ceviche (3)",
+     "cozy atmosphere (9)",
+     "private room (5)",
+     "refined cuisine (91)",
+     "pleasant setting (53)",
+     "cheesecake (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Melting-Pot%203%20Rue%20Anatole%20France%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Melting-Pot"
+   },
+   "dishesTopic": [
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烩饭、酸橘汁腌鱼、芝士蛋糕",
+    "Google reviewers often mention: Risotto, Ceviche, Cheesecake"
+   ]
+  },
+  {
+   "id": "la-saint-georges",
+   "name": "La Saint-Georges",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "可丽饼",
+   "address": "19 Rue Bartholomé Masurel, 59800 Lille",
+   "lat": 50.6395048,
+   "lng": 3.061205,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "布列塔尼可丽饼",
+     "nameEn": "Breton crêpe",
+     "orig": "Crêpe Bretonne",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "糖姜雪葩",
+     "nameEn": "Candied Ginger Sorbet",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "时令荞麦饼",
+     "nameEn": "Seasonal galette",
+     "orig": "Galette de Saison",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Creperie",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1139,
+    "checked": "2026-12",
+    "topics": [
+     "galettes (150)",
+     "original crepes (31)",
+     "spacious setting (4)",
+     "widely spaced tables (16)",
+     "original recipes (19)",
+     "cozy atmosphere (14)",
+     "cider (31)",
+     "upscale creperie (5)",
+     "pleasant staff (51)",
+     "modern setting (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Saint-Georges%2019%20Rue%20Bartholom%C3%A9%20Masurel%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20La%20Saint-Georges"
+   },
+   "dishesTopic": [
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：苹果酒",
+    "Google reviewers often mention: Cider"
+   ]
+  },
+  {
+   "id": "ch-ti-bao-rpublique",
+   "name": "Ch'ti Bao - République",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "火锅",
+   "address": "2 Rue Gombert, 59800 Lille",
+   "lat": 50.6326637,
+   "lng": 3.0618898,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "包子",
+     "nameEn": "Bao",
+     "must": true
+    },
+    {
+     "name": "红薯条",
+     "nameEn": "Sweet potato fries",
+     "must": true
+    },
+    {
+     "name": "洋葱汤拉面",
+     "nameEn": "Onion soup ramen",
+     "orig": "Ramen Soupe À l'oignon",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "香茅鸡肉饺（3 个）",
+     "nameEn": "Lemongrass chicken dumplings (3)",
+     "orig": "Raviolis Poulet Citronnelle X3",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "黑芝麻焦糖炖蛋",
+     "nameEn": "Black sesame crème brûlée",
+     "orig": "Crème Brûlée Sésame Noir",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "照烧鸡肉包",
+     "nameEn": "Teriyaki chicken bao",
+     "orig": "Bao Poulet Teriyaki",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hot pot",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 841,
+    "checked": "2026-12",
+    "topics": [
+     "bao (77)",
+     "sweet potato fries (20)",
+     "traditional bao (21)",
+     "French onion ramen (16)",
+     "black sesame crème brûlée (12)",
+     "Welsh rarebit bao (10)",
+     "welcoming staff (30)",
+     "ravioli (21)",
+     "passion fruit tart (4)",
+     "soft-boiled eggs (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ch%27ti%20Bao%20-%20R%C3%A9publique%202%20Rue%20Gombert%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Ch%27ti%20Bao%20-%20R%C3%A9publique"
+   },
+   "dishesTopic": [
+    {
+     "name": "包子",
+     "nameEn": "Bao",
+     "must": true
+    },
+    {
+     "name": "红薯条",
+     "nameEn": "Sweet potato fries",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：包子、红薯条",
+    "Google reviewers often mention: Bao, Sweet potato fries"
+   ]
+  },
+  {
+   "id": "red-noodle-lille",
+   "name": "Red Noodle Lille",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "中餐",
+   "address": "62 Rue de Béthune, 59800 Lille",
+   "lat": 50.6331715,
+   "lng": 3.0626075,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "馄饨",
+     "nameEn": "Wontons",
+     "must": true
+    },
+    {
+     "name": "Biangbiang 面",
+     "nameEn": "Biang biang noodles",
+     "must": true
+    },
+    {
+     "name": "自制牛肉面",
+     "nameEn": "Homemade beef noodles",
+     "orig": "Homemade Beef Noodles with Vegetab",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "面条饺子汤",
+     "nameEn": "Noodle and dumpling soups",
+     "orig": "Soupes de Nouilles Et Raviolis",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "肉末面",
+     "nameEn": "Minced pork noodles",
+     "orig": "Nouilles Au Porc Haché",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "红油抄手",
+     "nameEn": "Chili oil wontons",
+     "orig": "Chili Oil Wontons with Scallions",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mandarin",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1943,
+    "checked": "2026-12",
+    "topics": [
+     "wontons (21)",
+     "biang biang noodles (10)",
+     "rib of beef (8)",
+     "Dan Dan noodles (2)",
+     "halal (5)",
+     "warm staff (4)",
+     "decor (19)",
+     "ravioli (10)",
+     "value for money (2)",
+     "typical cuisine (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Red%20Noodle%20Lille%2062%20Rue%20de%20B%C3%A9thune%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Red%20Noodle%20Lille"
+   },
+   "dishesTopic": [
+    {
+     "name": "馄饨",
+     "nameEn": "Wontons",
+     "must": true
+    },
+    {
+     "name": "Biangbiang 面",
+     "nameEn": "Biang biang noodles",
+     "must": true
+    },
+    {
+     "name": "担担面",
+     "nameEn": "Dan Dan noodles",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：馄饨、Biangbiang 面、担担面",
+    "Google reviewers often mention: Wontons, Biang biang noodles, Dan Dan noodles"
+   ]
+  },
+  {
+   "id": "sushi-way-euralille",
+   "name": "Sushi Way Euralille",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Centre Commercial Euralille, 100, 59777 Lille",
+   "lat": 50.638093,
+   "lng": 3.0741552,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "寿司双拼",
+     "nameEn": "Sushi Duo",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": false
+    },
+    {
+     "name": "炸春卷配蘸酱",
+     "nameEn": "Fried spring rolls",
+     "orig": "Gefrituurde Loempia Met Dipsaus",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼寿司",
+     "nameEn": "Salmon sushi",
+     "orig": "三文鱼寿司",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼籽寿司",
+     "nameEn": "Salmon sushi with roe",
+     "orig": "Zalm Sushi Met Viskuit",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1648,
+    "checked": "2026-12",
+    "topics": [
+     "original concept (2)",
+     "affordable menu (2)",
+     "welcoming staff (2)",
+     "food served by train (2)",
+     "value for money (2)",
+     "good time with family (2)",
+     "tablet (9)",
+     "Dishes offered (2)",
+     "Speed (2)",
+     "sushi (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sushi%20Way%20Euralille%20Centre%20Commercial%20Euralille%2C%20100%2C%2059777%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Sushi%20Way%20Euralille"
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：寿司",
+    "Google reviewers often mention: Sushi"
+   ]
+  },
+  {
+   "id": "yena-n",
+   "name": "Yena Né",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "韩餐",
+   "address": "27 Pl. Sébastopol, 59000 Lille",
+   "lat": 50.6293929,
+   "lng": 3.0568737,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "韩式烤牛肉",
+     "nameEn": "Beef bulgogi",
+     "orig": "So Bulgogi",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芝士辣鸡",
+     "nameEn": "Spicy cheese chicken",
+     "orig": "Poulet Épicé Avec Fromage",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "辣炒鱿鱼",
+     "nameEn": "Spicy Stir-Fried Squid",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "辣汤配小菜",
+     "nameEn": "Spicy Soup with Side Dishes",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 622,
+    "checked": "2026-12",
+    "topics": [
+     "warm atmosphere (51)",
+     "Beef Bulgogi (6)",
+     "welcoming staff (31)",
+     "minimalist decor (3)",
+     "authentic cuisine (30)",
+     "dak galbi (4)",
+     "beef mandu (3)",
+     "vegetarian options (16)",
+     "minimalist decor (3)",
+     "cucumber soup (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Yena%20N%C3%A9%2027%20Pl.%20S%C3%A9bastopol%2C%2059000%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Yena%20N%C3%A9"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "bolkiri-lille-gare-flandres-",
+   "name": "BOLKIRI Lille Gare Flandres Street Food Viêt",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "5 Rue du Priez, 59800 Lille",
+   "lat": 50.6363169,
+   "lng": 3.0683824,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad Thai",
+     "must": true
+    },
+    {
+     "name": "天妇罗虾（5 只）",
+     "nameEn": "Shrimp tempura (5)",
+     "orig": "C5- Tempura Crevettes 5 Pcs",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芒果汁",
+     "nameEn": "Mango juice",
+     "orig": "Jus de Mangue",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "叉烧鸡包",
+     "nameEn": "Lacquered chicken bao",
+     "orig": "C8- Banh Bao Poulet Laqué",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "越南牛肉碗",
+     "nameEn": "Vietnamese Beef Bowls",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1380,
+    "checked": "2026-12",
+    "topics": [
+     "bo bun (20)",
+     "Pad Thai (17)",
+     "fortune cookie (3)",
+     "vegetarian spring rolls (2)",
+     "welcoming staff (23)",
+     "Vietnamese street food (2)",
+     "click and collect (2)",
+     "ordering kiosks (2)",
+     "attentive staff (5)",
+     "open kitchen (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=BOLKIRI%20Lille%20Gare%20Flandres%20Street%20Food%20Vi%C3%AAt%205%20Rue%20du%20Priez%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20BOLKIRI%20Lille%20Gare%20Flandres%20Street%20Food%20Vi%C3%AAt"
+   },
+   "dishesTopic": [
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad Thai",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：泰式炒河粉",
+    "Google reviewers often mention: Pad Thai"
+   ]
+  },
+  {
+   "id": "daikanyama-bar-et-restaurant",
+   "name": "Daikanyama - bar et restaurant japonais",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "50 Rue de Gand, 59800 Lille",
+   "lat": 50.642437,
+   "lng": 3.066604,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": true
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "豚骨拉面",
+     "nameEn": "Tonkotsu ramen",
+     "orig": "Ramen Tonkotsu",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "orig": "Gyozas",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼小丸子",
+     "nameEn": "Takoyaki",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1013,
+    "checked": "2026-12",
+    "topics": [
+     "mochis (38)",
+     "cocktails (164)",
+     "happy hour (5)",
+     "ramen (263)",
+     "original cocktails (22)",
+     "karaage (19)",
+     "gyozas (16)",
+     "miso ramen (10)",
+     "gyoza workshop (6)",
+     "takoyaki (12)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Daikanyama%20-%20bar%20et%20restaurant%20japonais%2050%20Rue%20de%20Gand%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Daikanyama%20-%20bar%20et%20restaurant%20japonais"
+   },
+   "dishesTopic": [
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": true
+    },
+    {
+     "name": "味噌拉面",
+     "nameEn": "Miso ramen",
+     "must": false
+    },
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：拉面、唐扬炸鸡、味噌拉面",
+    "Google reviewers often mention: Ramen, Karaage, Miso ramen"
+   ]
+  },
+  {
+   "id": "nagoya-roll",
+   "name": "NAGOYA ROLL",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "125 Av. de Dunkerque, 59000 Lille",
+   "lat": 50.63435,
+   "lng": 3.0303483,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "三文鱼散寿司",
+     "nameEn": "Salmon chirashi",
+     "orig": "Menu C1 Chirashi Saumon",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "味噌汤",
+     "nameEn": "Miso soup",
+     "orig": "Soupe Miso",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛油果奶酪卷",
+     "nameEn": "Avocado cheese roll",
+     "orig": "Royal Roll Avocat Formage",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "卷心菜沙拉",
+     "nameEn": "Coleslaw",
+     "must": false
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 985,
+    "checked": "2026-12",
+    "topics": [
+     "maki rolls (43)",
+     "click and collect (6)",
+     "fresh products (46)",
+     "pleasant staff (20)",
+     "generous portions (20)",
+     "coleslaw (7)",
+     "fried spring rolls (17)",
+     "Assorted sushi (2)",
+     "California (8)",
+     "missing salad (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=NAGOYA%20ROLL%20125%20Av.%20de%20Dunkerque%2C%2059000%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20NAGOYA%20ROLL"
+   },
+   "dishesTopic": [
+    {
+     "name": "卷心菜沙拉",
+     "nameEn": "Coleslaw",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：卷心菜沙拉",
+    "Google reviewers often mention: Coleslaw"
+   ]
+  },
+  {
+   "id": "tiparothai",
+   "name": "Tiparothai",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "泰国菜",
+   "address": "8 Pl. Nouvelle Aventure, 59000 Lille",
+   "lat": 50.6265069,
+   "lng": 3.0486406,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "泰式拼盘",
+     "nameEn": "Thai platter",
+     "orig": "L’assiette Tiparo Thaï",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "五款蒸点",
+     "nameEn": "5 steamed dumplings",
+     "orig": "Assiette de 5 Bouchées Vapeur",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "绿咖喱",
+     "nameEn": "Green curry",
+     "orig": "Kèng Kiao Vanh",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "菠萝酥",
+     "nameEn": "Pineapple crisps",
+     "orig": "Les Croustillants D'ananas",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Thai",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 865,
+    "checked": "2026-12",
+    "topics": [
+     "delicious dishes (18)",
+     "pleasant staff (34)",
+     "pleasant setting (9)",
+     "mango for dessert (5)",
+     "pleasant waiter (8)",
+     "mango sticky rice (2)",
+     "mikti (2)",
+     "authentic cuisine (12)",
+     "refined cuisine (12)",
+     "tasteful decor (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Tiparothai%208%20Pl.%20Nouvelle%20Aventure%2C%2059000%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Tiparothai"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（865 条评价）",
+    "Google 4.8 (865 reviews)"
+   ]
+  },
+  {
+   "id": "pocha-lille",
+   "name": "Pocha Lille",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "韩餐",
+   "address": "6 Pl. de Béthune, 59000 Lille",
+   "lat": 50.6328453,
+   "lng": 3.062334,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "石锅拌饭",
+     "nameEn": "Bibimbap",
+     "must": true
+    },
+    {
+     "name": "芝士玉米鸡肉盖饭",
+     "nameEn": "Corn cheese chicken rice",
+     "orig": "Corn Cheese Dak Deopbap",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "韩式热狗",
+     "nameEn": "Corn Dog",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "泡菜饼",
+     "nameEn": "Kimchi Pancake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "韩式拌冷面",
+     "nameEn": "Bibim guksu",
+     "orig": "Bibim-Guksu",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸鸡",
+     "nameEn": "Fried chicken",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 3612,
+    "checked": "2026-12",
+    "topics": [
+     "pleasant staff (23)",
+     "dishes to share (9)",
+     "immersive decor (5)",
+     "dakgalbi (3)",
+     "Korean street food (5)",
+     "bibimbap (10)",
+     "generous portions (17)",
+     "original decor (3)",
+     "fried chicken (6)",
+     "proximity of tables (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Pocha%20Lille%206%20Pl.%20de%20B%C3%A9thune%2C%2059000%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Pocha%20Lille"
+   },
+   "dishesTopic": [
+    {
+     "name": "石锅拌饭",
+     "nameEn": "Bibimbap",
+     "must": true
+    },
+    {
+     "name": "炸鸡",
+     "nameEn": "Fried chicken",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：石锅拌饭、炸鸡",
+    "Google reviewers often mention: Bibimbap, Fried chicken"
+   ]
+  },
+  {
+   "id": "eat-sushi-lille-centre",
+   "name": "Eat SUSHI Lille-Centre",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "29 Rue Nationale, 59800 Lille",
+   "lat": 50.6363979,
+   "lng": 3.0616247,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": true
+    },
+    {
+     "name": "卷心菜沙拉",
+     "nameEn": "Coleslaw",
+     "must": true
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "寿司套餐（18 件）",
+     "nameEn": "Sushi set (18 pcs)",
+     "orig": "Menu Eat Compo 18 Pièces",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蜂蜜蔬菜卷",
+     "nameEn": "Honey veggie maki",
+     "orig": "Maki Green Veggie Miel",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 3405,
+    "checked": "2026-12",
+    "topics": [
+     "maki rolls (38)",
+     "complimentary coffee (13)",
+     "salmon (29)",
+     "welcoming staff (46)",
+     "fresh sushi (20)",
+     "poké (7)",
+     "sushi quality (6)",
+     "tasty sushi (5)",
+     "coleslaw (9)",
+     "homemade sushi (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Eat%20SUSHI%20Lille-Centre%2029%20Rue%20Nationale%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Eat%20SUSHI%20Lille-Centre"
+   },
+   "dishesTopic": [
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": true
+    },
+    {
+     "name": "卷心菜沙拉",
+     "nameEn": "Coleslaw",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：三文鱼、卷心菜沙拉",
+    "Google reviewers often mention: Salmon, Coleslaw"
+   ]
+  },
+  {
+   "id": "moshi-moshi",
+   "name": "Moshi Moshi",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "145 Rue du Molinel, 59800 Lille",
+   "lat": 50.6325906,
+   "lng": 3.0638963,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "大阪烧",
+     "nameEn": "Okonomiyaki",
+     "must": true
+    },
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蔬菜大阪烧",
+     "nameEn": "Vegetable okonomiyaki",
+     "orig": "Okonomiyaki Aux Légumes",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸鸡便当",
+     "nameEn": "Karaage Bento",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼烧和珍珠奶茶",
+     "nameEn": "Takoyaki and bubble tea",
+     "orig": "Takoyaki Et Bubble Tea",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1078,
+    "checked": "2026-12",
+    "topics": [
+     "okonomiyaki (86)",
+     "kushikatsu (13)",
+     "bento (47)",
+     "takoyaki (27)",
+     "Anmitsu (6)",
+     "small room (20)",
+     "pleasant staff (46)",
+     "vegetarian bento (4)",
+     "traditional dishes (11)",
+     "Dorayaki (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Moshi%20Moshi%20145%20Rue%20du%20Molinel%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Moshi%20Moshi"
+   },
+   "dishesTopic": [
+    {
+     "name": "大阪烧",
+     "nameEn": "Okonomiyaki",
+     "must": true
+    },
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：大阪烧、章鱼烧",
+    "Google reviewers often mention: Okonomiyaki, Takoyaki"
+   ]
+  },
+  {
+   "id": "izumi",
+   "name": "Izumi",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "2 Rue Jean Sans Peur, 59800 Lille",
+   "lat": 50.6341305,
+   "lng": 3.061071,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "天妇罗",
+     "nameEn": "Tempura",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "寿司拼盘",
+     "nameEn": "Assorted sushi",
+     "orig": "Assortiment de Sushis Variés",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼刺身",
+     "nameEn": "Tuna sashimi",
+     "orig": "Sashimi Thon",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "香草麻糬",
+     "nameEn": "Vanilla mochi",
+     "orig": "Mochi Vanille",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "茶配迷你甜点",
+     "nameEn": "Tea with mini desserts",
+     "orig": "Thé Gourmand",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 790,
+    "checked": "2026-12",
+    "topics": [
+     "bento (29)",
+     "refined cuisine (18)",
+     "pleasant setting (5)",
+     "genmaicha tea (2)",
+     "uramaki (2)",
+     "food presentation (11)",
+     "Nigiri sushi (2)",
+     "original dishes (7)",
+     "simple decor (7)",
+     "pleasant staff (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Izumi%202%20Rue%20Jean%20Sans%20Peur%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Izumi"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（790 条评价）",
+    "Google 4.7 (790 reviews)"
+   ]
+  },
+  {
+   "id": "m-le-mana",
+   "name": "Le Mana - Restaurant et Chambres d'hôtes",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "现代料理",
+   "address": "625 Av. du Maréchal de Lattre de Tassigny, 59350 Saint-André-lez-Lille",
+   "lat": 50.671222,
+   "lng": 3.0215394,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸡肉两吃",
+     "nameEn": "Chicken two ways",
+     "orig": "Poulet En 2 Cuissons",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "法式塔可",
+     "nameEn": "French tacos",
+     "orig": "Tacos Garnis",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冰淇淋配瓦片饼",
+     "nameEn": "Ice cream with tuile",
+     "orig": "Dessert Avec Glace Et Tuile",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "藏红花南瓜配南瓜籽",
+     "nameEn": "Squash with saffron and seeds",
+     "orig": "Potimaron Safran Graines de Courge",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "雷司令",
+     "nameEn": "Riesling",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林必比登",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林必比登 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Bib Gourmand 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Bib Gourmand 2026"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 331,
+    "checked": "2026-12",
+    "topics": [
+     "vichyssoise (6)",
+     "refined cuisine (44)",
+     "pleasant setting (11)",
+     "terrace (15)",
+     "food presentation (17)",
+     "inventive cuisine (13)",
+     "amuse-bouche (2)",
+     "wine list (10)",
+     "room cleanliness (2)",
+     "honest flavors (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Le%20Mana%20-%20Restaurant%20et%20Chambres%20d%27h%C3%B4tes%20625%20Av.%20du%20Mar%C3%A9chal%20de%20Lattre%20de%20Tassigny%2C%2059350%20Saint-Andr%C3%A9-lez-Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Le%20Mana%20-%20Restaurant%20et%20Chambres%20d%27h%C3%B4tes"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林必比登，谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "MICHELIN Bib Gourmand 2026. Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "m-sbastopol",
+   "name": "Restaurant Sébastopol",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "现代料理",
+   "address": "1 Pl. Sébastopol, 59000 Lille",
+   "lat": 50.628867,
+   "lng": 3.059011,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鳕鱼",
+     "nameEn": "Cod",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Beef Tartare",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "今日鲜鱼",
+     "nameEn": "Catch of the Day",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "覆盆子",
+     "nameEn": "Raspberries",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1122,
+    "checked": "2026-12",
+    "topics": [
+     "wine list (43)",
+     "refined cuisine (42)",
+     "pleasant setting (17)",
+     "renewed menu (11)",
+     "daily special (14)",
+     "cozy atmosphere (5)",
+     "food quality (22)",
+     "excellent food (43)",
+     "food presentation (14)",
+     "Wine pairing (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20S%C3%A9bastopol%201%20Pl.%20S%C3%A9bastopol%2C%2059000%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Restaurant%20S%C3%A9bastopol"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "MICHELIN Selected 2026. Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "m-pulpe",
+   "name": "Pulpe",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "现代料理",
+   "address": "7 Rue Saint-André, 59800 Lille",
+   "lat": 50.6431525,
+   "lng": 3.0594134,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": true
+    },
+    {
+     "name": "烤白鱼配酱汁",
+     "nameEn": "Roasted White Fish with Sauce",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "小牛肉",
+     "nameEn": "Veal",
+     "orig": "Veau",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "must": false
+    },
+    {
+     "name": "烤蛏子",
+     "nameEn": "Grilled razor clams",
+     "orig": "Grilled Razor Clams with Sauce",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "精酿啤酒",
+     "nameEn": "Craft Beer",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 285,
+    "checked": "2026-12",
+    "topics": [
+     "pâté en croûte (9)",
+     "homemade bread (9)",
+     "cozy atmosphere (3)",
+     "Tarte Tatin (4)",
+     "scallops (7)",
+     "pleasant setting (4)",
+     "refined cuisine (18)",
+     "wines (21)",
+     "wine advice (8)",
+     "Pollack (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Pulpe%207%20Rue%20Saint-Andr%C3%A9%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Pulpe"
+   },
+   "dishesTopic": [
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": true
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：自制面包、扇贝",
+    "MICHELIN Selected 2026. Google reviewers often mention: Homemade bread, Scallops"
+   ]
+  },
+  {
+   "id": "m-coup-de-main",
+   "name": "Coup de main",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "创意料理",
+   "address": "112 Rue Saint-André, 59800 Lille",
+   "lat": 50.6461076,
+   "lng": 3.0557376,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "条纹鳕",
+     "nameEn": "Pouting",
+     "orig": "Tacaud",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "本地羊肉",
+     "nameEn": "Local lamb",
+     "orig": "Agneau Du Pays",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "肉冻",
+     "nameEn": "Terrine",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉",
+     "nameEn": "Roast meat",
+     "orig": "Viande Rôtie",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Creative",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 5,
+    "count": 197,
+    "checked": "2026-12",
+    "topics": [
+     "sommelier (19)",
+     "wines (57)",
+     "intimate spot (5)",
+     "Wine pairing (10)",
+     "open kitchen (10)",
+     "refined cuisine (19)",
+     "set menu (10)",
+     "wine advice (6)",
+     "food presentation (5)",
+     "creative cuisine (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Coup%20de%20main%20112%20Rue%20Saint-Andr%C3%A9%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Coup%20de%20main"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "MICHELIN Selected 2026. Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "amalyne-du-fait-maison-liban",
+   "name": "AMALYNE - DU FAIT MAISON LIBANAIS",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "黎巴嫩菜",
+   "address": "283 Rue Nationale, 59800 Lille",
+   "lat": 50.6293771,
+   "lng": 3.0448242,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "黎巴嫩薄饼 Manakish",
+     "nameEn": "Manakish",
+     "must": true
+    },
+    {
+     "name": "曲奇",
+     "nameEn": "Cookie",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烟熏茄子泥",
+     "nameEn": "Baba ganoush",
+     "orig": "Baba Ghannouje",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自制鹰嘴豆泥",
+     "nameEn": "Homemade hummus",
+     "orig": "Houmous Maison",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "黎巴嫩肉饼",
+     "nameEn": "Lahm bi ajine",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Lebanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1695,
+    "checked": "2026-12",
+    "topics": [
+     "galettes (188)",
+     "Lebanese flatbreads (18)",
+     "lovely staff (65)",
+     "Manakish (12)",
+     "croque monsieurs (11)",
+     "kofta (9)",
+     "eggplant caviar (8)",
+     "za'atar (7)",
+     "lahm bi ajin (4)",
+     "grape leaves (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=AMALYNE%20-%20DU%20FAIT%20MAISON%20LIBANAIS%20283%20Rue%20Nationale%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20AMALYNE%20-%20DU%20FAIT%20MAISON%20LIBANAIS"
+   },
+   "dishesTopic": [
+    {
+     "name": "黎巴嫩薄饼 Manakish",
+     "nameEn": "Manakish",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：黎巴嫩薄饼 Manakish",
+    "Google reviewers often mention: Manakish"
+   ]
+  },
+  {
+   "id": "mezze-royal",
+   "name": "Mezze Royal",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "黎巴嫩菜",
+   "address": "165 Rue Léon Gambetta, 59000 Lille",
+   "lat": 50.6293259,
+   "lng": 3.0547859,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "豪华小菜拼盘",
+     "nameEn": "Royal mezze",
+     "orig": "Mezze Royal",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "薄饼",
+     "nameEn": "Flatbread",
+     "orig": "Flat Bread",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "橙花布丁",
+     "nameEn": "Orange blossom flan",
+     "orig": "Flan Fleur Orangé",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "咖啡配迷你甜点",
+     "nameEn": "Café gourmand",
+     "orig": "Café Gourmend",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Lebanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1281,
+    "checked": "2026-12",
+    "topics": [
+     "royal mezze (20)",
+     "skewers (53)",
+     "cozy atmosphere (3)",
+     "Iraqi cuisine (6)",
+     "vegetarian plate (12)",
+     "kofta (6)",
+     "crispy falafels (3)",
+     "welcoming server (6)",
+     "smiling staff (47)",
+     "food presentation (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mezze%20Royal%20165%20Rue%20L%C3%A9on%20Gambetta%2C%2059000%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Mezze%20Royal"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（1,281 条评价）",
+    "Google 4.9 (1,281 reviews)"
+   ]
+  },
+  {
+   "id": "la-bellezza-lille",
+   "name": "La Bellezza Lille",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "126 Rue Esquermoise, 59800 Lille",
+   "lat": 50.6389756,
+   "lng": 3.058805,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "松露意面",
+     "nameEn": "Truffle pasta",
+     "must": true
+    },
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": true
+    },
+    {
+     "name": "玛格丽特披萨",
+     "nameEn": "Margherita pizza",
+     "orig": "Mammargherita V",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisù",
+     "orig": "Tigramisù",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "布拉塔配番茄面包汤",
+     "nameEn": "Burrata with pappa al pomodoro",
+     "orig": "Burrata E Pappa Al Pomodoro V",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力慕斯",
+     "nameEn": "Chocolate mousse",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 30460,
+    "checked": "2026-12",
+    "topics": [
+     "truffle pasta (424)",
+     "truffle pizza (44)",
+     "magnificent setting (205)",
+     "pleasant servers (82)",
+     "pleasant staff (261)",
+     "burrata (45)",
+     "food quality (152)",
+     "Italian waiters (68)",
+     "chocolate mousse (19)",
+     "carpaccio (38)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Bellezza%20Lille%20126%20Rue%20Esquermoise%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20La%20Bellezza%20Lille"
+   },
+   "dishesTopic": [
+    {
+     "name": "松露意面",
+     "nameEn": "Truffle pasta",
+     "must": true
+    },
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": true
+    },
+    {
+     "name": "巧克力慕斯",
+     "nameEn": "Chocolate mousse",
+     "must": false
+    },
+    {
+     "name": "生牛肉片",
+     "nameEn": "Carpaccio",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：松露意面、布拉塔奶酪、巧克力慕斯",
+    "Google reviewers often mention: Truffle pasta, Burrata, Chocolate mousse"
+   ]
+  },
+  {
+   "id": "le-bon-jeune-burger-hot-dog",
+   "name": "Le Bon Jeune ( 🍔Burger & Hot Dog🌭)",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "汉堡",
+   "address": "36 Rue des Postes, 59000 Lille",
+   "lat": 50.6273902,
+   "lng": 3.0572078,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "热狗",
+     "nameEn": "Hot dog",
+     "must": true
+    },
+    {
+     "name": "费城热狗",
+     "nameEn": "Philly hot dog",
+     "orig": "Le Hot-Dog Philly",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌鸡",
+     "nameEn": "House chicken",
+     "orig": "Le Bon Poulet",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉三明治",
+     "nameEn": "Chicken sandwich",
+     "orig": "Chicken Sandwich with Side",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "热狗配薯条",
+     "nameEn": "Hot Dog and Fries",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hamburger",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1099,
+    "checked": "2026-12",
+    "topics": [
+     "homemade fries (33)",
+     "tiramisu (16)",
+     "homemade burger (12)",
+     "fresh products (65)",
+     "Burger of the Month (9)",
+     "welcoming staff (40)",
+     "hot dog (42)",
+     "complimentary tea (8)",
+     "original burgers (5)",
+     "homemade white sauce (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Le%20Bon%20Jeune%20%28%20%F0%9F%8D%94Burger%20%26%20Hot%20Dog%F0%9F%8C%AD%29%2036%20Rue%20des%20Postes%2C%2059000%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Le%20Bon%20Jeune%20%28%20%F0%9F%8D%94Burger%20%26%20Hot%20Dog%F0%9F%8C%AD%29"
+   },
+   "dishesTopic": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "热狗",
+     "nameEn": "Hot dog",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：提拉米苏、热狗",
+    "Google reviewers often mention: Tiramisu, Hot dog"
+   ]
+  },
+  {
+   "id": "aux-filles-du-cambodge",
+   "name": "Aux Filles du Cambodge",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Cambodian restaurant",
+   "address": "63 Rue Masséna, 59800 Lille",
+   "lat": 50.6319181,
+   "lng": 3.0550331,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad Thai",
+     "must": true
+    },
+    {
+     "name": "红咖喱",
+     "nameEn": "Red curry",
+     "must": true
+    },
+    {
+     "name": "鸡肉泰式炒河粉",
+     "nameEn": "Chicken pad thai",
+     "orig": "Pad Thaï Poulet",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "素咖喱",
+     "nameEn": "Vegetarian curry",
+     "orig": "Curry Végétarien",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "柬埔寨三文鱼阿莫克",
+     "nameEn": "Salmon amok",
+     "orig": "Amok de Saumon",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "柬式黑椒牛肉",
+     "nameEn": "Beef lok lak",
+     "orig": "Boeuf Lok Lak",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cambodian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 749,
+    "checked": "2026-12",
+    "topics": [
+     "Pad Thai (62)",
+     "bo bun (29)",
+     "red curry (13)",
+     "pleasant staff (37)",
+     "amok (8)",
+     "Caramel chicken (3)",
+     "vegetarian curry (4)",
+     "warm welcome (28)",
+     "Beef Lok Lak (2)",
+     "chicken spring rolls (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Aux%20Filles%20du%20Cambodge%2063%20Rue%20Mass%C3%A9na%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Aux%20Filles%20du%20Cambodge"
+   },
+   "dishesTopic": [
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad Thai",
+     "must": true
+    },
+    {
+     "name": "红咖喱",
+     "nameEn": "Red curry",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：泰式炒河粉、红咖喱",
+    "Google reviewers often mention: Pad Thai, Red curry"
+   ]
+  },
+  {
+   "id": "duda-s",
+   "name": "Duda's",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "餐厅",
+   "address": "18 Rue Léon Gambetta, 59800 Lille",
+   "lat": 50.6313924,
+   "lng": 3.0590895,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "格鲁吉亚饺子",
+     "nameEn": "Khinkali",
+     "must": true
+    },
+    {
+     "name": "格鲁吉亚奶酪饼",
+     "nameEn": "Khachapuri",
+     "must": true
+    },
+    {
+     "name": "格鲁吉亚蒜香奶油鸡",
+     "nameEn": "Chkmeruli",
+     "orig": "Chkmeruli Solo",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其船形饼",
+     "nameEn": "Pide",
+     "must": false
+    },
+    {
+     "name": "格鲁吉亚船形奶酪饼",
+     "nameEn": "Adjarian khachapuri",
+     "orig": "Ajaruli Classique",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 669,
+    "checked": "2026-12",
+    "topics": [
+     "Georgian cuisine (77)",
+     "khinkali (40)",
+     "warm atmosphere (20)",
+     "khachapuri (17)",
+     "pide (5)",
+     "ravioli (16)",
+     "dish explanations (13)",
+     "welcoming staff (14)",
+     "generous portions (9)",
+     "kiosk ordering (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Duda%27s%2018%20Rue%20L%C3%A9on%20Gambetta%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Duda%27s"
+   },
+   "dishesTopic": [
+    {
+     "name": "格鲁吉亚饺子",
+     "nameEn": "Khinkali",
+     "must": true
+    },
+    {
+     "name": "格鲁吉亚奶酪饼",
+     "nameEn": "Khachapuri",
+     "must": true
+    },
+    {
+     "name": "土耳其船形饼",
+     "nameEn": "Pide",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：格鲁吉亚饺子、格鲁吉亚奶酪饼、土耳其船形饼",
+    "Google reviewers often mention: Khinkali, Khachapuri, Pide"
+   ]
+  },
+  {
+   "id": "ppita",
+   "name": "Pépita",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "餐厅",
+   "address": "7 Rue du Priez, 59800 Lille",
+   "lat": 50.6363916,
+   "lng": 3.0683795,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "墨西哥风皮塔",
+     "nameEn": "Mexican pita",
+     "orig": "Pita Mexicaine",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "哈罗米芝士",
+     "nameEn": "Halloumi",
+     "must": false
+    },
+    {
+     "name": "地中海皮塔",
+     "nameEn": "Mediterranean Pita",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冰沙",
+     "nameEn": "Smoothie",
+     "orig": "Smoothie Drink",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸豆丸沙拉碗",
+     "nameEn": "Falafel salad bowl",
+     "orig": "Falafel Salad Bowl with Vegetables",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 605,
+    "checked": "2026-12",
+    "topics": [
+     "welcoming staff (76)",
+     "falafels (13)",
+     "pitas (26)",
+     "halloumi (7)",
+     "fresh products (50)",
+     "Mexican pita (6)",
+     "Lille Flandres (7)",
+     "healthy food (38)",
+     "homemade lemonade (4)",
+     "basil lemonade (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=P%C3%A9pita%207%20Rue%20du%20Priez%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20P%C3%A9pita"
+   },
+   "dishesTopic": [
+    {
+     "name": "哈罗米芝士",
+     "nameEn": "Halloumi",
+     "must": false
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：哈罗米芝士、自制柠檬水",
+    "Google reviewers often mention: Halloumi, Homemade lemonade"
+   ]
+  },
+  {
+   "id": "chimi",
+   "name": "chimi",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "餐厅",
+   "address": "225 Rue Léon Gambetta, 59000 Lille",
+   "lat": 50.6286976,
+   "lng": 3.0529615,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "石锅拌饭",
+     "nameEn": "Bibimbap",
+     "must": true
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "orig": "Gyoza 6pcs",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "叉烧拉面",
+     "nameEn": "Chashu ramen",
+     "orig": "Ramen Au Porc Laqué",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉拌饭",
+     "nameEn": "Chicken bibimbap",
+     "orig": "Bibimbap Aux Poulets",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "咖喱猪排",
+     "nameEn": "Katsu Curry",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 527,
+    "checked": "2026-12",
+    "topics": [
+     "bibimbap (25)",
+     "hearty dishes (46)",
+     "quiet atmosphere (28)",
+     "gyozas (12)",
+     "Lok lak (13)",
+     "ramen (11)",
+     "friendly waiter (10)",
+     "bo bun (11)",
+     "pleasant staff (16)",
+     "fried spring rolls (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=chimi%20225%20Rue%20L%C3%A9on%20Gambetta%2C%2059000%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20chimi"
+   },
+   "dishesTopic": [
+    {
+     "name": "石锅拌饭",
+     "nameEn": "Bibimbap",
+     "must": true
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：石锅拌饭、拉面",
+    "Google reviewers often mention: Bibimbap, Ramen"
+   ]
+  },
+  {
+   "id": "quai-38",
+   "name": "Quai 38",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "鱼餐厅",
+   "address": "38 Rue Saint-Sébastien, 59000 Lille",
+   "lat": 50.6468332,
+   "lng": 3.0577148,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "龙虾古斯古斯",
+     "nameEn": "Lobster couscous",
+     "orig": "Couscous de Homard",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黄油扇贝",
+     "nameEn": "Scallops in butter",
+     "orig": "St Jacques Au Beurre",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "千层酥",
+     "nameEn": "Millefeuille",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蒜烤蛏子",
+     "nameEn": "Garlic roasted razor clams",
+     "orig": "Couteaux Rôtis À l'Ail",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Fish",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 948,
+    "checked": "2026-12",
+    "topics": [
+     "lobster couscous (19)",
+     "knives (7)",
+     "pleasant setting (16)",
+     "seared tuna (5)",
+     "rum baba (5)",
+     "refined setting (4)",
+     "Mille-feuille (5)",
+     "pleasant staff (23)",
+     "cozy atmosphere (5)",
+     "sea bream carpaccio (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Quai%2038%2038%20Rue%20Saint-S%C3%A9bastien%2C%2059000%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Quai%2038"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（948 条评价）",
+    "Google 4.8 (948 reviews)"
+   ]
+  },
+  {
+   "id": "naan-street-lille",
+   "name": "NAAN STREET - LILLE",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "清真餐厅",
+   "address": "25 Rue du Faubourg des Postes, 59000 Lille",
+   "lat": 50.6144529,
+   "lng": 3.0481394,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "印度烤饼",
+     "nameEn": "Naan",
+     "must": true
+    },
+    {
+     "name": "芝士烤饼",
+     "nameEn": "Cheese naan",
+     "must": true
+    },
+    {
+     "name": "芝士汉堡",
+     "nameEn": "Cheeseburger",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "洋葱圈（5 个）",
+     "nameEn": "Onion rings (5)",
+     "orig": "Onion Rings x5",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "街头馕卷",
+     "nameEn": "Street naan",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自选奶昔",
+     "nameEn": "Build-your-own milkshake",
+     "orig": "Milkshake a Composer",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Halal",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 4353,
+    "checked": "2026-12",
+    "topics": [
+     "naan (91)",
+     "cheese naan (21)",
+     "positive review (3)",
+     "naan burger (14)",
+     "smash naan meal combo (6)",
+     "Chicken tikka (6)",
+     "from Lille (4)",
+     "Naan Tikka (3)",
+     "street naan (4)",
+     "Royal Naan (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=NAAN%20STREET%20-%20LILLE%2025%20Rue%20du%20Faubourg%20des%20Postes%2C%2059000%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20NAAN%20STREET%20-%20LILLE"
+   },
+   "dishesTopic": [
+    {
+     "name": "印度烤饼",
+     "nameEn": "Naan",
+     "must": true
+    },
+    {
+     "name": "芝士烤饼",
+     "nameEn": "Cheese naan",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：印度烤饼、芝士烤饼",
+    "Google reviewers often mention: Naan, Cheese naan"
+   ]
+  },
+  {
+   "id": "tigermilk-lille",
+   "name": "Tigermilk Lille",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "餐厅",
+   "address": "4 Pl. Louise de Bettignies, 59800 Lille",
+   "lat": 50.6404572,
+   "lng": 3.0645968,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "墨西哥烤饼",
+     "nameEn": "Quesadilla",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "Spritz",
+     "nameEn": "Spritz",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烧烤肋排配烤土豆",
+     "nameEn": "Barbecue Ribs with Roasted Potatoes",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤花菜",
+     "nameEn": "Roasted Cauliflower",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 9449,
+    "checked": "2026-12",
+    "topics": [
+     "ceviche (202)",
+     "quesadillas (183)",
+     "pleasant setting (88)",
+     "pleasant staff (223)",
+     "guacamole (119)",
+     "original dishes (58)",
+     "cheesecake (28)",
+     "brioche French toast (20)",
+     "ribs (29)",
+     "Mexican restaurant (251)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Tigermilk%20Lille%204%20Pl.%20Louise%20de%20Bettignies%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Tigermilk%20Lille"
+   },
+   "dishesTopic": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "肋排",
+     "nameEn": "Ribs",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：酸橘汁腌鱼、芝士蛋糕、肋排",
+    "Google reviewers often mention: Ceviche, Cheesecake, Ribs"
+   ]
+  },
+  {
+   "id": "la-wilderie",
+   "name": "La Wilderie",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "餐厅",
+   "address": "2 Rue Saint-Etienne, 59000 Lille",
+   "lat": 50.6374742,
+   "lng": 3.0618074,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownie",
+     "must": true
+    },
+    {
+     "name": "酥皮点心",
+     "nameEn": "Pastries",
+     "must": true
+    },
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "orig": "Chocolat Chaud",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": "Cappuccino Latte",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": false
+    },
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 2338,
+    "checked": "2026-12",
+    "topics": [
+     "brownie (25)",
+     "terrace (48)",
+     "pastries (65)",
+     "pleasant staff (67)",
+     "matcha (21)",
+     "plants (280)",
+     "original concept (14)",
+     "carrot cake (8)",
+     "tea room (10)",
+     "cookie (20)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Wilderie%202%20Rue%20Saint-Etienne%2C%2059000%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20La%20Wilderie"
+   },
+   "dishesTopic": [
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownie",
+     "must": true
+    },
+    {
+     "name": "酥皮点心",
+     "nameEn": "Pastries",
+     "must": true
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": false
+    },
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：布朗尼、酥皮点心、抹茶",
+    "Google reviewers often mention: Brownie, Pastries, Matcha"
+   ]
+  },
+  {
+   "id": "quentin-bailly",
+   "name": "Quentin Bailly",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "巧克力店",
+   "address": "65 Rue des Arts, 59800 Lille",
+   "lat": 50.639284,
+   "lng": 3.0652328,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "马卡龙",
+     "nameEn": "Macarons",
+     "must": true
+    },
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownie",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冰淇淋",
+     "nameEn": "Ice cream",
+     "orig": "Glace",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "夹心巧克力",
+     "nameEn": "Pralines",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "朗姆巴巴",
+     "nameEn": "Rum baba",
+     "orig": "Baba Au Rhum",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chocolate shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 755,
+    "checked": "2026-12",
+    "topics": [
+     "macarons (52)",
+     "marshmallows (19)",
+     "fruit pastes (6)",
+     "original chocolates (6)",
+     "chocolate quality (15)",
+     "Easter chocolates (6)",
+     "advent calendar (9)",
+     "Briquettes du Nord (4)",
+     "Bintje potatoes (4)",
+     "shop (37)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Quentin%20Bailly%2065%20Rue%20des%20Arts%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Quentin%20Bailly"
+   },
+   "dishesTopic": [
+    {
+     "name": "马卡龙",
+     "nameEn": "Macarons",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：马卡龙",
+    "Google reviewers often mention: Macarons"
+   ]
+  },
+  {
+   "id": "hanami-caf-caf-bar-cole-japo",
+   "name": "Hanami Café - Café, bar & école japonaise",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡店",
+   "address": "13 Rue de la Clef, 59800 Lille",
+   "lat": 50.6384807,
+   "lng": 3.0647998,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": true
+    },
+    {
+     "name": "鲷鱼烧",
+     "nameEn": "Taiyaki",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "姜味嗨棒",
+     "nameEn": "Ginger Highball",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "黑加仑乌龙",
+     "nameEn": "Cassis Oolong",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "日式蛋三明治",
+     "nameEn": "Tamago Sando",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 749,
+    "checked": "2026-12",
+    "topics": [
+     "taiyaki (55)",
+     "matcha (41)",
+     "welcoming staff (49)",
+     "ube latte (10)",
+     "karaage (14)",
+     "bentos (14)",
+     "Japanese lessons (10)",
+     "mochis (6)",
+     "Japanese culture (40)",
+     "decor (72)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Hanami%20Caf%C3%A9%20-%20Caf%C3%A9%2C%20bar%20%26%20%C3%A9cole%20japonaise%2013%20Rue%20de%20la%20Clef%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Hanami%20Caf%C3%A9%20-%20Caf%C3%A9%2C%20bar%20%26%20%C3%A9cole%20japonaise"
+   },
+   "dishesTopic": [
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：抹茶、唐扬炸鸡",
+    "Google reviewers often mention: Matcha, Karaage"
+   ]
+  },
+  {
+   "id": "caf-joyeux",
+   "name": "Café Joyeux",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "餐厅",
+   "address": "34 Rue Pierre Mauroy, 59000 Lille",
+   "lat": 50.6364482,
+   "lng": 3.0653522,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownie",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "冰茶",
+     "nameEn": "Iced tea",
+     "orig": "Thé Glacé",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado Toast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 729,
+    "checked": "2026-12",
+    "topics": [
+     "croque monsieur (14)",
+     "lovely staff (38)",
+     "pleasant setting (16)",
+     "orange blossom pound cake (6)",
+     "cookie (14)",
+     "Valrhona hot chocolate (2)",
+     "brownie (4)",
+     "charlotte (27)",
+     "cheerful café (10)",
+     "homemade iced tea (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Joyeux%2034%20Rue%20Pierre%20Mauroy%2C%2059000%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Caf%C3%A9%20Joyeux"
+   },
+   "dishesTopic": [
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownie",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：布朗尼",
+    "Google reviewers often mention: Brownie"
+   ]
+  },
+  {
+   "id": "dona-bica-vieux-lille",
+   "name": "Dona Bica - Vieux-Lille",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "法式甜点",
+   "address": "14 Rue de la Monnaie, 59800 Lille",
+   "lat": 50.6408177,
+   "lng": 3.0637315,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "葡式蛋挞",
+     "nameEn": "Pasteis de Nata",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "葡式椰丝甜面包",
+     "nameEn": "Pão de Deus",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "葡式国王蛋糕",
+     "nameEn": "Bolo Rei",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "浓缩咖啡配葡挞",
+     "nameEn": "Espresso and pastéis",
+     "orig": "Expresso Et Pasteis",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Patisserie",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1210,
+    "checked": "2026-12",
+    "topics": [
+     "pastéis de nata (379)",
+     "crispy crust (17)",
+     "Portuguese atmosphere (20)",
+     "Portuguese bakery (10)",
+     "custard tarts (9)",
+     "puff pastry (15)",
+     "Portuguese cuisine (23)",
+     "smooth cream (9)",
+     "terrace (25)",
+     "pleasant staff (34)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Dona%20Bica%20-%20Vieux-Lille%2014%20Rue%20de%20la%20Monnaie%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Dona%20Bica%20-%20Vieux-Lille"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（1,210 条评价）",
+    "Google 4.8 (1,210 reviews)"
+   ]
+  },
+  {
+   "id": "sylvana-briocherie-gonfle",
+   "name": "Sylvana Briocherie Gonflée",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "面包房",
+   "address": "24 Bd Victor Hugo, 59000 Lille",
+   "lat": 50.6239568,
+   "lng": 3.0660833,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon roll",
+     "must": true
+    },
+    {
+     "name": "曲奇",
+     "nameEn": "Cookies",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "布里欧修拼盘",
+     "nameEn": "Assorted Brioche",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "南瓜香料拿铁",
+     "nameEn": "Pumpkin Spice",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "肉桂布里欧修",
+     "nameEn": "Cinnamon brioche",
+     "orig": "Brioche Cannelle",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bakery",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 836,
+    "checked": "2026-12",
+    "topics": [
+     "brioches (245)",
+     "cinnamon roll (34)",
+     "soft brioches (28)",
+     "brioche bakery (32)",
+     "savory brioches (16)",
+     "orange blossom brioche (9)",
+     "chocolate hazelnut brioche (8)",
+     "cozy place (36)",
+     "cookies (41)",
+     "limited-edition brioches (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sylvana%20Briocherie%20Gonfl%C3%A9e%2024%20Bd%20Victor%20Hugo%2C%2059000%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Sylvana%20Briocherie%20Gonfl%C3%A9e"
+   },
+   "dishesTopic": [
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon roll",
+     "must": true
+    },
+    {
+     "name": "曲奇",
+     "nameEn": "Cookies",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：肉桂卷、曲奇",
+    "Google reviewers often mention: Cinnamon roll, Cookies"
+   ]
+  },
+  {
+   "id": "l-ogre-de-carrouselberg",
+   "name": "L'Ogre de Carrouselberg",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "甜点店",
+   "address": "17 Rue des Vieux Murs, 59800 Lille",
+   "lat": 50.6405425,
+   "lng": 3.0610803,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "巧克力面包",
+     "nameEn": "Pain au chocolat",
+     "orig": "Petit Pain Au Chocolat",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "开心果草莓帕芙洛娃",
+     "nameEn": "Pistachio strawberry pavlova",
+     "orig": "Pavlova Pistache Et Fraises de Pha",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "柠檬柚子饼干",
+     "nameEn": "Lemon yuzu cookies",
+     "orig": "Palet de Dames - Citron Et Yuzu",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黄油可颂",
+     "nameEn": "Butter croissant",
+     "orig": "Croissant Au Beurre",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pastry shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 802,
+    "checked": "2026-12",
+    "topics": [
+     "pouchins (87)",
+     "pavlova (16)",
+     "pain au chocolat (34)",
+     "eclair (20)",
+     "fine pastries (35)",
+     "desert rose (5)",
+     "original pastries (6)",
+     "palet de dame (5)",
+     "Fraisier cake (5)",
+     "Palets de dame (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=L%27Ogre%20de%20Carrouselberg%2017%20Rue%20des%20Vieux%20Murs%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20L%27Ogre%20de%20Carrouselberg"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（802 条评价）",
+    "Google 4.8 (802 reviews)"
+   ]
+  },
+  {
+   "id": "bravas-restaurant",
+   "name": "Bravas Restaurant",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "餐厅",
+   "address": "33 Rue de Marquillies, 59000 Lille",
+   "lat": 50.6137459,
+   "lng": 3.0600121,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "西班牙海鲜饭",
+     "nameEn": "Paella",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：西班牙海鲜饭、提拉米苏",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google reviewers often mention: Paella, Tiramisu",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 480,
+    "checked": "2026-12",
+    "topics": [
+     "paella (23)",
+     "warm atmosphere (43)",
+     "escalopes (16)",
+     "tiramisu (7)",
+     "pleasant setting (9)",
+     "generous portions (25)",
+     "Milanese cutlet (4)",
+     "modern setting (3)",
+     "welcoming staff (18)",
+     "pistachio lava cake (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bravas%20Restaurant%2033%20Rue%20de%20Marquillies%2C%2059000%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Bravas%20Restaurant"
+   }
+  },
+  {
+   "id": "sweet-flamingo",
+   "name": "Sweet Flamingo",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "茶馆",
+   "address": "24 Rue Nicolas Leblanc, 59000 Lille",
+   "lat": 50.6295214,
+   "lng": 3.0612041,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": true
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cakes",
+     "must": true
+    },
+    {
+     "name": "纸杯蛋糕",
+     "nameEn": "Cupcake",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "早午餐套餐",
+     "nameEn": "Brunch set",
+     "orig": "Formule Brunch",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "贝果",
+     "nameEn": "Bagels",
+     "must": false
+    },
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownie",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Tea house",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1034,
+    "checked": "2026-12",
+    "topics": [
+     "carrot cake (18)",
+     "homemade pastries (15)",
+     "smiling staff (60)",
+     "cakes (44)",
+     "cupcakes (18)",
+     "pumpkin spice latte (6)",
+     "bagels (16)",
+     "board games (10)",
+     "cozy (17)",
+     "brownie (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sweet%20Flamingo%2024%20Rue%20Nicolas%20Leblanc%2C%2059000%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Sweet%20Flamingo"
+   },
+   "dishesTopic": [
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": true
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cakes",
+     "must": true
+    },
+    {
+     "name": "纸杯蛋糕",
+     "nameEn": "Cupcakes",
+     "must": false
+    },
+    {
+     "name": "贝果",
+     "nameEn": "Bagels",
+     "must": false
+    },
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownie",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：胡萝卜蛋糕、蛋糕、纸杯蛋糕",
+    "Google reviewers often mention: Carrot cake, Cakes, Cupcakes"
+   ]
+  },
+  {
+   "id": "quai-des-bananas",
+   "name": "Quai Des Bananas",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "84 Rue Royale, 59800 Lille",
+   "lat": 50.6419127,
+   "lng": 3.056694,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "招牌鸡尾酒",
+     "nameEn": "Signature cocktails",
+     "orig": "Nos Tops Cocktails",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "焦糖咖啡",
+     "nameEn": "Caramel Coffee",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 4133,
+    "checked": "2026-12",
+    "topics": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Quai%20Des%20Bananas%2084%20Rue%20Royale%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Quai%20Des%20Bananas"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（4,133 条评价）",
+    "Google 4.8 (4,133 reviews)"
+   ]
+  },
+  {
+   "id": "brasserie-fives-cail",
+   "name": "Brasserie Fives Cail",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "自酿啤酒屋",
+   "address": "22 place des ouvriers, 59800 Lille",
+   "lat": 50.627623,
+   "lng": 3.091843,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "单一酒花 IPA",
+     "nameEn": "Single Hop IPA",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "精酿啤酒",
+     "nameEn": "Craft Beer",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "披萨",
+     "nameEn": "Pizza",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意式拼盘",
+     "nameEn": "Italian plate",
+     "orig": "Assiette Italienne",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Brewpub",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 763,
+    "checked": "2026-12",
+    "topics": [
+     "beers brewed on site (14)",
+     "terrace (17)",
+     "brasserie (38)",
+     "beer festival (7)",
+     "original beers (6)",
+     "small sharing platters menu (6)",
+     "baked camembert (2)",
+     "focaccias (2)",
+     "Italian platter (4)",
+     "brewery tour (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Brasserie%20Fives%20Cail%2022%20place%20des%20ouvriers%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Brasserie%20Fives%20Cail"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（763 条评价）",
+    "Google 4.9 (763 reviews)"
+   ]
+  },
+  {
+   "id": "the-fridge",
+   "name": "THE FRIDGE",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "166 Rue Solférino, 59000 Lille",
+   "lat": 50.6308673,
+   "lng": 3.0552112,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "风干肠",
+     "nameEn": "Dry sausage",
+     "orig": "Saucisson Sec",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪拼盘",
+     "nameEn": "Cheese board",
+     "orig": "Planche Fromage",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "野格炸弹",
+     "nameEn": "Jager Bomb",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 965,
+    "checked": "2026-12",
+    "topics": [
+     "pinball machine (11)",
+     "darts (15)",
+     "DJs (14)",
+     "pole dancing (3)",
+     "cocktails (21)",
+     "minibar (2)",
+     "original decor (2)",
+     "Océane and Anouk (2)",
+     "student night (2)",
+     "birthday party (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=THE%20FRIDGE%20166%20Rue%20Solf%C3%A9rino%2C%2059000%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20THE%20FRIDGE"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒",
+    "Google reviewers often mention: Cocktails"
+   ]
+  },
+  {
+   "id": "monsieur-le-zinc-lille",
+   "name": "Monsieur le Zinc - Lille",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "啤酒馆",
+   "address": "5 Rue du Faisan, 59800 Lille",
+   "lat": 50.6327875,
+   "lng": 3.0537415,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：鸡尾酒",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Beer hall",
+    "note": "Google reviewers often mention: Cocktails",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 347,
+    "checked": "2026-12",
+    "topics": [
+     "beer pong (26)",
+     "croque monsieurs (13)",
+     "happy hour (9)",
+     "welcoming staff (11)",
+     "cocktails (28)",
+     "darts (22)",
+     "birthday party (23)",
+     "original cocktails (3)",
+     "nirvana (2)",
+     "mango beer (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Monsieur%20le%20Zinc%20-%20Lille%205%20Rue%20du%20Faisan%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Monsieur%20le%20Zinc%20-%20Lille"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒",
+    "Google reviewers often mention: Cocktails"
+   ]
+  },
+  {
+   "id": "soultrain-caf-restaurant-bar",
+   "name": "Soultrain Café - Restaurant - Bar à cocktails - Lille",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "197 Bd de la Liberté, 59800 Lille",
+   "lat": 50.6299362,
+   "lng": 3.0655557,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "面包",
+     "nameEn": "Bread",
+     "orig": "Pain",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "乐飞啤酒",
+     "nameEn": "Leffe",
+     "orig": "Leffe Beer",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "椰林飘香",
+     "nameEn": "Pina Colada",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojitos",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1668,
+    "checked": "2026-12",
+    "topics": [
+     "DJ set (26)",
+     "R&B music (26)",
+     "tapas (59)",
+     "old school music (8)",
+     "welcoming staff (23)",
+     "hip hop music (4)",
+     "delicious cocktails (11)",
+     "karaoke night (2)",
+     "soul music (4)",
+     "black music (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Soultrain%20Caf%C3%A9%20-%20Restaurant%20-%20Bar%20%C3%A0%20cocktails%20-%20Lille%20197%20Bd%20de%20la%20Libert%C3%A9%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Soultrain%20Caf%C3%A9%20-%20Restaurant%20-%20Bar%20%C3%A0%20cocktails%20-%20Lille"
+   },
+   "dishesTopic": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Tapas",
+    "Google reviewers often mention: Tapas"
+   ]
+  },
+  {
+   "id": "beerchope",
+   "name": "Beerchope",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "18 Rue de Gand, 59800 Lille",
+   "lat": 50.6415644,
+   "lng": 3.0656882,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "啤酒品鉴",
+     "nameEn": "Beer tasting",
+     "must": false
+    },
+    {
+     "name": "风干肠",
+     "nameEn": "Cured Sausage",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "水果生啤",
+     "nameEn": "Fruit draught beer",
+     "orig": "Bière Pression Aux Fruits",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "淡啤与红莓啤酒",
+     "nameEn": "Blonde and red berry beer",
+     "orig": "Bière Blonde Et Bière Fruits Rouges",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "琥珀啤酒",
+     "nameEn": "Amber beer",
+     "orig": "Bière Ambrée",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 787,
+    "checked": "2026-12",
+    "topics": [
+     "beer selection (127)",
+     "craft beers (9)",
+     "local beers (31)",
+     "beer advice (21)",
+     "beer bar (15)",
+     "regionally brewed beers (10)",
+     "sound advice (8)",
+     "beer tasting (4)",
+     "original beers (4)",
+     "beer quality (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Beerchope%2018%20Rue%20de%20Gand%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Beerchope"
+   },
+   "dishesTopic": [
+    {
+     "name": "啤酒品鉴",
+     "nameEn": "Beer tasting",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：啤酒品鉴",
+    "Google reviewers often mention: Beer tasting"
+   ]
+  },
+  {
+   "id": "hpi",
+   "name": "hôpi",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "餐厅",
+   "address": "75 Rue de l'Hôpital Militaire, 59800 Lille",
+   "lat": 50.6361852,
+   "lng": 3.0589122,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "精酿啤酒",
+     "nameEn": "Craft beer",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "地中海皮尔森",
+     "nameEn": "Mediterranean Pilsner",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "啤酒品鉴",
+     "nameEn": "Beer tasting",
+     "must": false
+    },
+    {
+     "name": "薯条配蛋黄酱",
+     "nameEn": "Fries with mayo",
+     "orig": "Frites Mayo",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鹰嘴豆泥",
+     "nameEn": "Hummus",
+     "orig": "Houmous",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 352,
+    "checked": "2026-12",
+    "topics": [
+     "craft beer (26)",
+     "beers (83)",
+     "beers brewed on site (11)",
+     "tapas (18)",
+     "brewpub (9)",
+     "house beers (6)",
+     "homemade fries (2)",
+     "delicious dessert (2)",
+     "beer tasting (2)",
+     "variety of beers (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=h%C3%B4pi%2075%20Rue%20de%20l%27H%C3%B4pital%20Militaire%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20h%C3%B4pi"
+   },
+   "dishesTopic": [
+    {
+     "name": "精酿啤酒",
+     "nameEn": "Craft beer",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "啤酒品鉴",
+     "nameEn": "Beer tasting",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：精酿啤酒、Tapas、啤酒品鉴",
+    "Google reviewers often mention: Craft beer, Tapas, Beer tasting"
+   ]
+  },
+  {
+   "id": "thida-angkor-bar",
+   "name": "Thida Angkor Bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "Cambodian restaurant",
+   "address": "97 Rue Saint-André, 59800 Lille",
+   "lat": 50.6454463,
+   "lng": 3.0562403,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸭胸",
+     "nameEn": "Duck breast",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：鸭胸",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cambodian",
+    "note": "Google reviewers often mention: Duck breast",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 176,
+    "checked": "2026-12",
+    "topics": [
+     "Crying tiger (9)",
+     "duck breast (4)",
+     "terrace (13)",
+     "samosas (2)",
+     "lok lak (3)",
+     "pleasant staff (12)",
+     "tasteful decor (5)",
+     "the small courtyard (2)",
+     "attentive staff (5)",
+     "food presentation (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Thida%20Angkor%20Bar%2097%20Rue%20Saint-Andr%C3%A9%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Thida%20Angkor%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸭胸",
+     "nameEn": "Duck breast",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸭胸",
+    "Google reviewers often mention: Duck breast"
+   ]
+  },
+  {
+   "id": "mama-shelter-lille",
+   "name": "Mama Shelter Lille",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "餐厅",
+   "address": "97 Pl. Saint-Hubert, 59800 Lille",
+   "lat": 50.6386156,
+   "lng": 3.0716155,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.4 分（3,722 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google 4.4 (3,722 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 3722,
+    "checked": "2026-12",
+    "topics": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mama%20Shelter%20Lille%2097%20Pl.%20Saint-Hubert%2C%2059800%20Lille"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%B0%94%20Mama%20Shelter%20Lille"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.4 分（3,722 条评价）",
+    "Google 4.4 (3,722 reviews)"
+   ]
+  }
+ ]
+}
