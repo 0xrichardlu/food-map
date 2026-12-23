@@ -83,7 +83,7 @@ for sid, r in scan.items():
     elif sid not in picked: continue
     elif km((r['lat'], r['lng']), (picked[sid]['lat'], picked[sid]['lng'])) > 0.5: continue  # search hit a different shop
     if r['rating'] <= 4.0 or r.get('closed'): continue
-    if re.search(r'catering|baristakurs|cloud kitchen|museum|health|sports club|hochzeitstorten|maschinen|party box|karaoke|lieferservice|delikatessen|feinkost|\\bhotel\\b', (r['name'] or '').lower()) or re.search(r'caterer|museum|gym|store|supermarket|grocery|wedding|pool hall|bowling|event venue|night club|entertainment|hotel|school|supplier|^park$|barbecue area|function room|wholesaler|tourism|event management|pottery|theater|theatre|karaoke', (r.get('kind') or '').lower()):
+    if re.search(r'catering|baristakurs|cloud kitchen|museum|health|sports club|hochzeitstorten|maschinen|party box|karaoke|opernhaus|kabarett|domino.s pizza|lieferservice|delikatessen|feinkost|\\bhotel\\b', (r['name'] or '').lower()) or re.search(r'caterer|museum|gym|store|supermarket|grocery|wedding|pool hall|bowling|event venue|night club|entertainment|hotel|school|supplier|^park$|barbecue area|function room|wholesaler|tourism|event management|pottery|theater|theatre|karaoke|opera|cabaret|comedy club', (r.get('kind') or '').lower()):
         if sid not in extra: continue
     if km((r['lat'], r['lng']), (lat0, lng0)) > R + (6 if is_m or sid in extra else 0): continue
     plz = re.search(r'\b(\d{5})\b', r.get('address') or '')
