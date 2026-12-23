@@ -183,7 +183,7 @@ async function openCard(uid, { fly = true } = {}) {
     <div class="card-meta">${esc(EN() ? s.cityNameEn : s.cityName)} · ${esc(s.price)} · ${esc(s.address)}</div>
     <h3>${T().mustTitle}</h3>
     <ul class="dishes">${s.dishes.map((d) => `<li class="${d.must ? 'must' : ''}">${esc(dishName(d))}${d.orig && d.orig !== dishName(d) ? ` <small class="orig">${esc(d.orig)}</small>` : ''}</li>`).join('')}</ul>
-    ${s.google?.quotes?.length ? `<h3>${T().quotesTitle}</h3><div class="quotes">${s.google.quotes.map((q) => `<blockquote>“${esc(q)}”</blockquote>`).join('')}</div>` : ''}
+    ${s.google?.quotes?.length ? `<h3>${T().quotesTitle}</h3><div class="quotes">${s.google.quotes.map((q, i) => { const zh = lang === 'zh' && s.google.quotesZh?.[i]; return zh ? `<blockquote>“${esc(zh)}”<small class="orig">${esc(q)}</small></blockquote>` : `<blockquote>“${esc(q)}”</blockquote>`; }).join('')}</div>` : ''}
     ${f(s, 'note') ? `<p class="note">${esc(f(s, 'note'))}</p>` : ''}
     ${f(s, 'warn') ? `<p class="warn">⚠ ${esc(f(s, 'warn'))}</p>` : ''}
     ${f(s, 'tip') ? `<p class="tip">💡 ${esc(f(s, 'tip'))}</p>` : ''}

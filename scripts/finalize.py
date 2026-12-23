@@ -21,6 +21,11 @@ def lookup(o):
         if t: return True, [t, k[:1].upper() + k[1:]]
     return False, None
 missing = {}
+# review-quote translations: quote-zh.json {qid: "中文"}, qid = sha1(quote)[:10]; sources in quote-tr/*.tsv (qid \t 中文)
+import hashlib
+QZ = json.load(open(os.path.join(HERE, 'quote-zh.json'))) if os.path.exists(os.path.join(HERE, 'quote-zh.json')) else {}
+qid = lambda x: hashlib.sha1(x.encode()).hexdigest()[:10]
+qmissing = {}
 DRINKRE = re.compile(r'酒|啤|咖啡|拿铁|卡布奇诺|馥芮白|浓缩|奶茶|茶$|^茶|柠檬水|汽水|果昔|奶昔|拉西|可乐|Spritz|鸡尾酒|莫吉托|马天尼|尼格罗尼|骡子|司令|Ouzo|IPA|艾尔|世涛|拉格|皮尔森|香槟|Kölsch|Alt')
 def merge_dishes(s, menu):
     base = s.setdefault('dishesTopic', s.get('dishes', []))  # dishes as built, before menu merge
@@ -64,7 +69,7 @@ def merge_dishes(s, menu):
     FOOD = re.compile(r'\b(food|dish|dishes|taste|tasty|delicious|flavou?r|fresh|cooked|meat|fish|soup|noodles?|sauce|dessert|cake|coffee|beer|wine|ramen|sushi|pizza|burger|steak|menu|portion|spicy|crispy)\b', re.I)
     NEG = re.compile(r"\b(bad|terrible|awful|horrible|rude|worst|disappoint\w*|overpriced|unfriendly|dirty|bland|never again|waited|wait(ing)? (for|almost)|cold food|not (good|worth|recommend\w*)|don'?t|didn'?t|wasn'?t|no one|expensive|mediocre|poor|slow|lack\\w*|tough|tho|would have|expected|but|not much|however|unfortunately)\b", re.I)
     score = lambda x: 2 * any(n and len(n) > 3 and n in x.lower() for n in names) + bool(FOOD.search(x))
-    q = [x for x in menu.get('quotes', []) if len(x) > 20 and not NEG.search(x) and score(x)]
+    q = [x for x in menu.get('quotes', []) if len(x) > 20 and not NEG.search(x) and score(x) and QZ.get(qid(x)) != '-']
     q.sort(key=lambda x: -score(x))
     # the auto note ("谷歌评论常提到：…") only repeats the dish list once menu dishes exist
     s.setdefault('noteTopic', [s.get('note'), s.get('en', {}).get('note')])
@@ -75,7 +80,12 @@ def merge_dishes(s, menu):
     s['note'] = nz
     s.setdefault('en', {})['note'] = ne
     s.setdefault('google', {}).pop('quotes', None)
-    if q: s['google']['quotes'] = q[:2]
+    s['google'].pop('quotesZh', None)
+    if q:
+        s['google']['quotes'] = q[:2]
+        for x in q[:2]:
+            if qid(x) not in QZ: qmissing[qid(x)] = x
+        s['google']['quotesZh'] = [QZ.get(qid(x)) for x in q[:2]]
 ROOT = '/Users/richard/Projects/food-map/src/data/cities'
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from select_lib import STATE, STATES, CAP
@@ -121,6 +131,8 @@ json.dump(markers, open(f'{ROOT}/../markers.json', 'w'), ensure_ascii=False, sep
 print(' · '.join(f"{c['name']} {c['count']}" for c in idx), '| total', sum(c['count'] for c in idx))
 bad += [('xhs-summaries', k, 'no such shop') for k in XS if k not in used]
 if missing: print('untranslated menu dishes:', len(missing), '(run with --missing to dump)')
+if qmissing: print('untranslated quotes:', len(qmissing))
+if '--missing' in sys.argv: open(f'{HERE}/out/quote-missing.tsv', 'w').write(''.join(f'{k}\t{v}\n' for k, v in qmissing.items()))
 if '--missing' in sys.argv: json.dump(sorted(missing, key=lambda k: -missing[k]), open(f'{HERE}/out/dish-missing.json', 'w'), ensure_ascii=False, indent=0)
 print('PROBLEMS', bad) if bad else print('all checks passed')
 sys.exit(1 if bad else 0)
