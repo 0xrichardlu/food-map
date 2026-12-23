@@ -29,7 +29,7 @@ if (COUNTRY === "FR") {  // France: French/English terms, local cuisine first
     world: ["Italian restaurant pizza", "burger", "Lebanese restaurant", "Indian restaurant", "seafood restaurant"],
     cafe: ["boulangerie", "pâtisserie", "specialty coffee", "brunch", "glacier"],
     bar: ["cave à vin wine bar", "cocktail bar"],
-    french2: ["bouillon", "crêperie", CITY === "nice" ? "socca cuisine niçoise" : "cuisine provençale", "néo-bistrot"],
+    french2: ["bouillon", "crêperie", ({ nice: "socca cuisine niçoise", lyon: "bouchon lyonnais", strasbourg: "winstub alsacienne", colmar: "winstub alsacienne", bordeaux: "bar à vin bordelais", lille: "estaminet", toulouse: "cassoulet", annecy: "fondue savoyarde", dijon: "cuisine bourguignonne", reims: "bar à champagne", biarritz: "pintxos" })[CITY] || "cuisine provençale", "néo-bistrot"],
     chinese2: ["Sichuan restaurant", "Chinese noodles", "bubble tea"],
     japanese2: ["izakaya", "udon", "Korean BBQ", "Cambodian Laotian restaurant"],
     world2: ["Moroccan couscous", "Greek restaurant", "Mexican restaurant", "steakhouse", "vegan restaurant", "Spanish tapas", "Italian trattoria", "Middle Eastern restaurant", "Peruvian restaurant", "African restaurant"],
@@ -42,6 +42,7 @@ const DISTRICTS = {
   berlin: ["Kreuzberg", "Neukölln", "Prenzlauer Berg", "Friedrichshain", "Mitte", "Charlottenburg", "Schöneberg", "Wedding"],
   hamburg: ["Schanzenviertel", "St. Pauli", "Ottensen", "Eimsbüttel", "St. Georg", "HafenCity", "Winterhude"],
   paris: ["Le Marais", "Saint-Germain-des-Prés", "Montmartre", "Belleville", "Bastille", "Canal Saint-Martin", "Batignolles", "Quartier Latin", "Chinatown 13e", "SoPi Pigalle", "Oberkampf"],
+  lyon: ["Vieux Lyon", "Croix-Rousse", "Presqu'île", "Part-Dieu"],
   muenchen: ["Maxvorstadt", "Glockenbachviertel", "Schwabing", "Haidhausen", "Westend", "Altstadt", "Neuhausen"],
 }[CITY] || [];
 for (const d of DISTRICTS) { if (CATS.french2) CATS.french2.push(`bistrot ${d}`); CATS.world2.push(`Restaurant ${d}`); CATS.cafe2.push(`Café ${d}`); CATS.bar2.push(`Bar ${d}`); }

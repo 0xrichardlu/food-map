@@ -60,12 +60,24 @@ _NEW_FR = {
  'cannes': ('戛纳', 'Cannes', 43.5528, 7.0174, 4, [(6150, 6150), (6400, 6400)], 'PACA', 40, ['provence-alpes-cote-dazur/cannes']),
  'avignon': ('阿维尼翁', 'Avignon', 43.9493, 4.8055, 4, [(84000, 84000), (84140, 84140)], 'PACA', 40, ['provence-alpes-cote-dazur/avignon']),
  'monaco': ('摩纳哥', 'Monaco', 43.7384, 7.4246, 2, [(98000, 98000)], 'MC', 40, ['monaco-region/monaco']),
+ 'lyon': ('里昂', 'Lyon', 45.7640, 4.8357, 5, [(69001, 69009)], 'ARA', 100, ['auvergne-rhone-alpes/lyon']),
+ 'bordeaux': ('波尔多', 'Bordeaux', 44.8378, -0.5792, 5, [(33000, 33000), (33100, 33100), (33200, 33200), (33300, 33300), (33800, 33800)], 'NAQ', 60, ['nouvelle-aquitaine/bordeaux']),
+ 'toulouse': ('图卢兹', 'Toulouse', 43.6047, 1.4442, 5, [(31000, 31500)], 'OCC', 60, ['occitanie/toulouse']),
+ 'strasbourg': ('斯特拉斯堡', 'Strasbourg', 48.5734, 7.7521, 5, [(67000, 67000), (67100, 67100), (67200, 67200)], 'GES', 60, ['grand-est/strasbourg']),
+ 'lille': ('里尔', 'Lille', 50.6292, 3.0573, 4, [(59000, 59000), (59160, 59160), (59260, 59260), (59777, 59777), (59800, 59800)], 'HDF', 60, ['hauts-de-france/lille']),
+ 'colmar': ('科尔马', 'Colmar', 48.0794, 7.3585, 3, [(68000, 68000)], 'GES', 40, ['grand-est/colmar']),
+ 'annecy': ('安纳西', 'Annecy', 45.8992, 6.1294, 3, [(74000, 74000), (74370, 74370), (74600, 74600), (74940, 74940), (74960, 74960)], 'ARA', 40, ['auvergne-rhone-alpes/annecy']),
+ 'dijon': ('第戎', 'Dijon', 47.3220, 5.0415, 3, [(21000, 21000)], 'BFC', 40, ['bourgogne-franche-comte/dijon']),
+ 'reims': ('兰斯', 'Reims', 49.2583, 4.0317, 3, [(51100, 51100)], 'GES', 40, ['grand-est/reims']),
+ 'biarritz': ('比亚里茨', 'Biarritz', 43.4832, -1.5586, 3, [(64200, 64200)], 'NAQ', 40, ['nouvelle-aquitaine/biarritz']),
 }
 STATES = {'NW': ('北莱茵-威斯特法伦州', 'North Rhine-Westphalia'), 'BE': ('柏林', 'Berlin'), 'HH': ('汉堡', 'Hamburg'), 'HB': ('不来梅', 'Bremen'),
           'BY': ('巴伐利亚州', 'Bavaria'), 'BW': ('巴登-符腾堡州', 'Baden-Württemberg'), 'HE': ('黑森州', 'Hesse'), 'RP': ('莱茵兰-普法尔茨州', 'Rhineland-Palatinate'),
           'SN': ('萨克森州', 'Saxony'), 'ST': ('萨克森-安哈尔特州', 'Saxony-Anhalt'), 'TH': ('图林根州', 'Thuringia'), 'NI': ('下萨克森州', 'Lower Saxony'),
           'SH': ('石勒苏益格-荷尔斯泰因州', 'Schleswig-Holstein'), 'MV': ('梅克伦堡-前波莫瑞州', 'Mecklenburg-Western Pomerania'), 'BB': ('勃兰登堡州', 'Brandenburg'),
-          'IDF': ('法兰西岛', 'Île-de-France'), 'PACA': ('普罗旺斯-阿尔卑斯-蓝色海岸', "Provence-Alpes-Côte d'Azur"), 'MC': ('摩纳哥', 'Monaco')}
+          'IDF': ('法兰西岛', 'Île-de-France'), 'PACA': ('普罗旺斯-阿尔卑斯-蓝色海岸', "Provence-Alpes-Côte d'Azur"), 'MC': ('摩纳哥', 'Monaco'),
+          'ARA': ('奥弗涅-罗讷-阿尔卑斯', 'Auvergne-Rhône-Alpes'), 'NAQ': ('新阿基坦', 'Nouvelle-Aquitaine'), 'OCC': ('奥克西塔尼', 'Occitanie'),
+          'GES': ('大东部', 'Grand Est'), 'HDF': ('上法兰西', 'Hauts-de-France'), 'BFC': ('勃艮第-弗朗什-孔泰', 'Bourgogne-Franche-Comté')}
 STATE = {c: 'NW' for c in CENTERS}
 CAP = {c: 60 for c in CENTERS}
 MICHELIN_SLUGS = {}

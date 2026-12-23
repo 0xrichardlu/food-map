@@ -33,7 +33,7 @@ KIND_RULES = (
     ('bar', ['bar', 'cocktail', 'pub', 'beer garden', 'wine', 'lounge', 'beer', 'hookah', 'shisha']),
 )
 NAME_RULES = (
-    ('french', r'bistrot|brasserie|bouillon|cr[êe]perie|\bchez\b'),
+    ('french', r'bistrot|brasserie|bouillon|cr[êe]perie|\bchez\b|winstub|\bbouchon\b|estaminet'),
     ('german', r'brauhaus|brauerei|gaststätte|gasthaus|gaststaette|bierhaus|wirtshaus|stammhaus|kiepenkerl|hofbräu|paulaner'),
     ('chinese', r'china|chinese|uigur|uyghur|lagman|nudelhaus|noodle|panda|dim ?sum|中'),
     ('japanese', r'sushi|ramen|takumi|korea|seoul|kimbap|bibim|pho|viet|saigon|hanoi|thai|wok|asia|bento|sumo|izakaya|bunsik'),
@@ -58,7 +58,7 @@ def _category(kind, mlevel, name='', fallback='world', topics=()):
     for cat, rx in NAME_RULES:
         if re.search(rx, n): return cat
     t = ' '.join(topics).lower()
-    if FR and re.search(r'confit|duck|escargot|steak frites|tartare|boeuf bourguignon|bourguignon|coq au vin|onion soup|crêpe|crepe|galette|bouillabaisse|socca|ratatouille|cassoulet|foie gras|souffl', t): return 'french'
+    if FR and re.search(r'confit|duck|escargot|steak frites|tartare|boeuf bourguignon|bourguignon|coq au vin|onion soup|crêpe|crepe|galette|bouillabaisse|socca|ratatouille|cassoulet|foie gras|souffl|bouchon|quenelle|tarte flamb|flammekueche|choucroute|fondue|raclette|tartiflette|pintxo|andouillette|welsh', t): return 'french'
     if not FR and re.search(r'schnitzel|haxe|pork knuckle|sauerbraten|currywurst|roulade|spätzle|spaetzle|kaiserschmarr|potato pancake|reibekuchen|fried potatoes|pan-fried potatoes|bratwurst|kölsch|altbier|pils|goulash|venison|cordon bleu', t): return 'german'
     if re.search(r'cake|coffee|cappuccino|croissant|waffle|ice cream|breakfast|brunch', t): return 'cafe'
     if re.search(r'momo|dumpling|noodle|kimchi|sushi|curry', t): return 'japanese' if not re.search(r'curry|tikka|naan', t) else 'world'
