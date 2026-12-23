@@ -11,6 +11,100 @@
  ],
  "shops": [
   {
+   "id": "x-ratskeller",
+   "name": "Bremen Ratskeller",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Am Markt, 28195 Bremen",
+   "lat": 53.0761132,
+   "lng": 8.8073733,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "不来梅燕麦猪肉饼",
+     "nameEn": "Bremer Knipp",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "不来梅海员乱炖",
+     "nameEn": "Bremer Labskaus",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "羽衣甘蓝炖",
+     "nameEn": "Grünkohl",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "荷尔斯泰因肋眼牛排 300g",
+     "nameEn": "Holstein rib-eye 300 g",
+     "orig": "Holsteiner RIB Eye Steak 300g",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 2677,
+    "checked": "2026-12",
+    "topics": [
+     "labskaus (33)",
+     "Knipp (44)",
+     "outdoor area (5)",
+     "vaulted cellar (24)",
+     "Pannfisch (21)",
+     "private room (27)",
+     "soused herring (13)",
+     "Ratskeller (8)",
+     "Fried Fish with Potatoes (20)",
+     "Bremer Pannfisch (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bremen%20Ratskeller%20Am%20Markt%2C%2028195%20Bremen",
+    "quotes": [
+     "I had a beef broth soup that tasted very beefy, warm and flavorful."
+    ],
+    "quotesZh": [
+     "我喝了牛肉清汤，牛肉味浓，暖胃有味。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：市政厅下的百年酒窖餐厅，试试海员乱炖（Labskaus）配腌鲱鱼和酸黄瓜",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20Bremen%20Ratskeller"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.5 分（2,677 条评价）",
+    "Google 4.5 (2,677 reviews)"
+   ]
+  },
+  {
    "id": "m-chapeau-la-vache",
    "name": "Chapeau la Vache",
    "nameZh": "",
@@ -1394,6 +1488,107 @@
    "noteTopic": [
     "谷歌评论常提到：手工面、汤、春卷",
     "Google reviewers often mention: Homemade noodles, Soups, Spring roll"
+   ]
+  },
+  {
+   "id": "x-mrdumpling",
+   "name": "Mr. Dumpling",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Sögestraße 37-39, 28195 Bremen",
+   "lat": 53.0779063,
+   "lng": 8.8080305,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": true
+    },
+    {
+     "name": "肉末面",
+     "nameEn": "Minced Meat Noodles",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "咖喱鸡饭",
+     "nameEn": "Curry Chicken with Rice",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Pan-fried dumplings",
+     "orig": "Pan-Fried Dumplings with Soy Sauce",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "猪肉饭",
+     "nameEn": "Pork rice bowl",
+     "orig": "Pork Rice Bowls",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 392,
+    "checked": "2026-12",
+    "topics": [
+     "authentic food (26)",
+     "dumplings (72)",
+     "chicken dumplings (9)",
+     "cold noodles (9)",
+     "vegetarian dumplings (4)",
+     "mushroom dumplings (4)",
+     "vegetarian options (18)",
+     "pork dumplings (3)",
+     "fresh dumplings (3)",
+     "Sweet and sour pork ribs (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mr.%20Dumpling%20S%C3%B6gestra%C3%9Fe%2037-39%2C%2028195%20Bremen",
+    "quotes": [
+     "Very kind employees, tasty food in a cute petit’ location.",
+     "The homemade soy sauce was also great packed with umami flavor"
+    ],
+    "quotesZh": [
+     "员工非常亲切，小巧可爱的店里菜好吃。",
+     "自制酱油也很棒，鲜味十足"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：市中心步行街的小中餐馆，主营盖饭和煎饺，烤鸭饭好吃，留意黑板上的时令菜",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20Mr.%20Dumpling"
+   },
+   "dishesTopic": [
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：饺子 / 丸子",
+    "Google reviewers often mention: Dumplings"
    ]
   },
   {
@@ -2931,50 +3126,40 @@
    ]
   },
   {
-   "id": "restaurant-kimchi",
-   "name": "Restaurant Kimchi",
+   "id": "x-notos",
+   "name": "Restaurant Notos Bremen",
    "nameZh": "",
-   "category": "japanese",
-   "cuisine": "韩餐",
-   "address": "Humboldtstraße 188 A, 28203 Bremen-Östliche Vorstadt",
-   "lat": 53.07401,
-   "lng": 8.8346871,
+   "category": "world",
+   "cuisine": "希腊菜",
+   "address": "Am Wall 186, 28195 Bremen",
+   "lat": 53.0757046,
+   "lng": 8.8123158,
    "price": "€€",
    "dishes": [
     {
-     "name": "烤牛肉 Bulgogi",
-     "nameEn": "Bulgogi",
-     "must": true
-    },
-    {
-     "name": "韩式烤肉",
-     "nameEn": "Korean BBQ",
-     "must": true
-    },
-    {
-     "name": "韩式炒豆腐",
-     "nameEn": "Stir-fried tofu",
-     "orig": "Tofu Bokgum",
+     "name": "希腊葡萄叶卷",
+     "nameEn": "Dolmadakia",
+     "orig": null,
      "must": true,
      "src": "menu"
     },
     {
-     "name": "韩式杂菜",
-     "nameEn": "Japchae",
+     "name": "煎奶酪",
+     "nameEn": "Saganaki",
      "orig": null,
-     "must": false,
+     "must": true,
      "src": "menu"
     },
     {
-     "name": "辣炒年糕",
-     "nameEn": "Tteokbokki",
-     "orig": null,
-     "must": false,
+     "name": "冷盘拼盘",
+     "nameEn": "Mezze platter",
+     "orig": "Meze-platte",
+     "must": true,
      "src": "menu"
     },
     {
-     "name": "韩式烤鸡",
-     "nameEn": "Dak Bulgogi",
+     "name": "希腊沙拉",
+     "nameEn": "Greek Salad",
      "orig": null,
      "must": false,
      "src": "menu"
@@ -2985,64 +3170,561 @@
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Korean",
+    "cuisine": "Greek",
     "note": null,
     "warn": null,
     "tip": null,
-    "michelin": null
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
    },
    "google": {
-    "rating": 4.5,
-    "count": 608,
+    "rating": 4.4,
+    "count": 778,
     "checked": "2026-12",
     "topics": [
-     "bulgogi (15)",
-     "Korean BBQ (11)",
-     "mandu (3)",
-     "Kimchi pancake (2)",
-     "Korean beer (2)",
-     "authentic food (10)",
-     "small and cozy (2)",
-     "small restaurant (11)",
-     "vegetarian options (3)",
-     "portions (7)"
+     "Gyros Metaxa with rice (2)",
+     "free ouzo (2)",
+     "tomato rice (2)",
+     "gyros plate (2)",
+     "Christmas party (2)",
+     "liver (2)",
+     "vegetarian-friendly (2)",
+     "dog-friendly (2)",
+     "meat quality (3)",
+     "plentiful food (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Kimchi%20Humboldtstra%C3%9Fe%20188%20A%2C%2028203%20Bremen-%C3%96stliche%20Vorstadt",
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Notos%20Bremen%20Am%20Wall%20186%2C%2028195%20Bremen",
     "quotes": [
-     "They have various menu with appetizer, main dish, side dish, dessert and snack.",
-     "A wide variety of tasty food, and a nice cozy atmosphere."
+     "Very nice caring owner and good food, especially grilled veggies and meat.",
+     "The soup, vegetables, legumes, and lamb dishes were simply delicious."
     ],
     "quotesZh": [
-     "菜单丰富，有开胃菜、主菜、配菜、甜点和小吃。",
-     "好吃的菜种类很多，氛围温馨。"
+     "老板非常用心，菜好，尤其是烤蔬菜和烤肉。",
+     "汤、蔬菜、豆类和羊肉菜都太好吃了。"
     ]
    },
    "xhs": {
-    "summary": null,
+    "summary": "小红书推荐：本地老熟客多的希腊菜，性价比高；必点烤肉配炸鱿鱼（41.B），菜单只有德语",
     "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20Restaurant%20Kimchi"
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20Restaurant%20Notos%20Bremen"
    },
    "dishesTopic": [
     {
-     "name": "烤牛肉 Bulgogi",
-     "nameEn": "Bulgogi",
-     "must": true
-    },
-    {
-     "name": "韩式烤肉",
-     "nameEn": "Korean BBQ",
-     "must": true
-    },
-    {
-     "name": "韩式饺子",
-     "nameEn": "Mandu",
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
      "must": false
     }
    ],
    "noteTopic": [
-    "谷歌评论常提到：烤牛肉 Bulgogi、韩式烤肉、韩式饺子",
-    "Google reviewers often mention: Bulgogi, Korean BBQ, Mandu"
+    "谷歌 4.4 分（778 条评价）",
+    "Google 4.4 (778 reviews)"
+   ]
+  },
+  {
+   "id": "x-upperriver",
+   "name": "The Grill Upper River",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "牛排馆",
+   "address": "Ludwig-Franzius-Platz 14, 28217 Bremen",
+   "lat": 53.0860888,
+   "lng": 8.7804742,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "牛里脊 300g",
+     "nameEn": "Beef tenderloin 300 g",
+     "orig": "Tenderloin Rinderfilet 300g",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "菲力牛排",
+     "nameEn": "Filet Mignon",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海陆前菜",
+     "nameEn": "Surf & turf starter",
+     "orig": "Surf & Turf Vorspeise",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": false
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Beef tartare",
+     "must": false
+    },
+    {
+     "name": "生牛肉片",
+     "nameEn": "Carpaccio",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Steak house",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1090,
+    "checked": "2026-12",
+    "topics": [
+     "beef fillet (6)",
+     "onion bread (8)",
+     "Nebraska tenderloin (2)",
+     "meat advice (3)",
+     "peppers (3)",
+     "filet steak (4)",
+     "beef tartare (2)",
+     "chanterelles (2)",
+     "freshly baked bread (2)",
+     "carpaccio (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Grill%20Upper%20River%20Ludwig-Franzius-Platz%2014%2C%2028217%20Bremen",
+    "quotes": [
+     "It is the best steak in town, absolut super service and food.",
+     "A high quality steak house with great people in it."
+    ],
+    "quotesZh": [
+     "城里最好的牛排，服务和菜都超棒。",
+     "高品质牛排馆，人都很好。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：河景牛排餐厅，鳕鱼鲜甜，可从日落吃到天黑，适合庆生约会",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20The%20Grill%20Upper%20River"
+   },
+   "dishesTopic": [
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": false
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Beef tartare",
+     "must": false
+    },
+    {
+     "name": "生牛肉片",
+     "nameEn": "Carpaccio",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：牛里脊、鞑靼生牛肉、生牛肉片",
+    "Google reviewers often mention: Beef fillet, Beef tartare, Carpaccio"
+   ]
+  },
+  {
+   "id": "x-fishermans",
+   "name": "FISHERMAN'S Seafood",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "鱼餐厅",
+   "address": "Am Wall 201, 28195 Bremen",
+   "lat": 53.073553,
+   "lng": 8.8126989,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "土豆沙拉",
+     "nameEn": "Potato salad",
+     "must": true
+    },
+    {
+     "name": "豪华海鲜拼盘",
+     "nameEn": "Deluxe seafood platter",
+     "orig": "Fisherman’S Deluxe",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜拼盘",
+     "nameEn": "Seafood Mix",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸鱼薯条",
+     "nameEn": "Fish & chips",
+     "orig": "Fish & Chips Very British",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "叙尔特岛烤海鲜拼盘",
+     "nameEn": "Sylt grill platter",
+     "orig": "Sylter Grillteller",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "生蚝",
+     "nameEn": "Oysters",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Fish",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1546,
+    "checked": "2026-12",
+    "topics": [
+     "potato salad (39)",
+     "remoulade (7)",
+     "battered fish (54)",
+     "soused herring (6)",
+     "Amuse-bouche (12)",
+     "fried eel (3)",
+     "oysters (6)",
+     "seafood buffet (4)",
+     "pasta with salmon (3)",
+     "portions (68)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=FISHERMAN%27S%20Seafood%20Am%20Wall%20201%2C%2028195%20Bremen"
+   },
+   "xhs": {
+    "summary": "小红书推荐：朴素扎实的北海海鲜，烤鲽鱼铺北海小虾很鲜甜",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20FISHERMAN%27S%20Seafood"
+   },
+   "dishesTopic": [
+    {
+     "name": "土豆沙拉",
+     "nameEn": "Potato salad",
+     "must": true
+    },
+    {
+     "name": "生蚝",
+     "nameEn": "Oysters",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：土豆沙拉、生蚝",
+    "Google reviewers often mention: Potato salad, Oysters"
+   ]
+  },
+  {
+   "id": "x-zafar",
+   "name": "ZAFAR Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "中东菜",
+   "address": "Hemmstraße 246, 28215 Bremen",
+   "lat": 53.0967796,
+   "lng": 8.8108959,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鹰嘴豆泥",
+     "nameEn": "Hummus",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": false
+    },
+    {
+     "name": "沙威玛",
+     "nameEn": "Shawarma",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉",
+     "nameEn": "Kebab",
+     "orig": "Kabab",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Middle Eastern",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 356,
+    "checked": "2026-12",
+    "topics": [
+     "well-seasoned food (16)",
+     "grill platter (4)",
+     "stuffed grape leaves (2)",
+     "non-alcoholic cocktails (5)",
+     "family business (8)",
+     "restaurant in Findorff (2)",
+     "Syrian cuisine (2)",
+     "small restaurant (10)",
+     "mixed appetizers (2)",
+     "dips (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=ZAFAR%20Restaurant%20Hemmstra%C3%9Fe%20246%2C%2028215%20Bremen",
+    "quotes": [
+     "Very good food (especially the meat), nice service and all that for a good price",
+     "We ordered baba Ganush, falafel, lamb, dessert seen in the picture."
+    ],
+    "quotesZh": [
+     "菜非常好（尤其是肉），服务好，价格还好",
+     "我们点了茄子泥、炸鹰嘴豆丸子、羊肉和图里的甜点。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书力荐：库尔德菜，博主年度前三；石榴醋汁配牛羊肉、玫瑰糖浆开心果甜品，随便点都好吃",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20ZAFAR%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤肉拼盘",
+    "Google reviewers often mention: Grill platter"
+   ]
+  },
+  {
+   "id": "x-maamado",
+   "name": "MAA MADO'S FOOD",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "非洲菜",
+   "address": "Rembertiring 26, 28195 Bremen",
+   "lat": 53.0793215,
+   "lng": 8.8164933,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "西非富富",
+     "nameEn": "Fufu",
+     "must": true
+    },
+    {
+     "name": "煎海鲈鱼",
+     "nameEn": "Pan-fried sea bass",
+     "orig": "Gebratener Wolfsbarsch",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉串配沙拉",
+     "nameEn": "Beef skewers with salad",
+     "orig": "Rindfleischspieße Soya Und Salat",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "African",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 250,
+    "checked": "2026-12",
+    "topics": [
+     "Cameroonian food (15)",
+     "Fufu (11)",
+     "plantains (5)",
+     "taro (2)",
+     "jollof rice (7)",
+     "Cameroon (2)",
+     "Ndolé (2)",
+     "peanut sauce (2)",
+     "fresh preparation (8)",
+     "helpful owner (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=MAA%20MADO%27S%20FOOD%20Rembertiring%2026%2C%2028195%20Bremen",
+    "quotes": [
+     "Amazing food, good service, and nice atmosphere",
+     "I also asked for hot sauce, and they gave me some spicy peri sauce."
+    ],
+    "quotesZh": [
+     "菜超棒，服务好，氛围好",
+     "我要了辣酱，他们给了辣的霹雳酱。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：喀麦隆菜，浓酱菜为主，木薯叶必点，辣酱超辣",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20MAA%20MADO%27S%20FOOD"
+   },
+   "dishesTopic": [
+    {
+     "name": "西非富富",
+     "nameEn": "Fufu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西非富富",
+    "Google reviewers often mention: Fufu"
+   ]
+  },
+  {
+   "id": "x-mommys",
+   "name": "Mommie's Corner",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "West African restaurant",
+   "address": "Rembertiring 13-15, 28195 Bremen",
+   "lat": 53.0796698,
+   "lng": 8.8146476,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "西非富富",
+     "nameEn": "Fufu",
+     "must": true
+    },
+    {
+     "name": "黄米饭配半条罗非鱼",
+     "nameEn": "Yellow rice with half tilapia",
+     "orig": "Gelber Reis Mit Halben Tilapia",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸山药配火鸡",
+     "nameEn": "Fried yam with turkey",
+     "orig": "Frittierte Yamwurzel Mit Pute",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "山药泥配瓜子酱汤",
+     "nameEn": "Pounded yam with egusi",
+     "orig": "Gestampfte Yamwurzel Mit Egusi",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "乔洛夫饭配鲭鱼",
+     "nameEn": "Jollof rice with mackerel",
+     "orig": "Jollof Makrele Fisch",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "高峰要等位",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "West African",
+    "note": null,
+    "warn": "Expect a wait at peak times",
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 816,
+    "checked": "2026-12",
+    "topics": [
+     "fufu (52)",
+     "hot sauce (19)",
+     "ghanaian food (8)",
+     "waakye (5)",
+     "plantain (10)",
+     "portions (41)",
+     "Rice and beans (4)",
+     "Fufu with peanut sauce (2)",
+     "mommies corner (2)",
+     "wait time (25)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mommie%27s%20Corner%20Rembertiring%2013-15%2C%2028195%20Bremen",
+    "quotes": [
+     "Tasty, hearty food, very fair pricing, and an overall very nice experience:)",
+     "Big portion meal, the chili sauce is hot and spicy, great 😊"
+    ],
+    "quotesZh": [
+     "菜好吃实在，价格非常公道，整体体验很好:)",
+     "分量大，辣椒酱又辣又香，很棒 😊"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：加纳菜，炸鸡腿/火鸡/鱼配米饭或 fufu，价格实惠",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20Mommie%27s%20Corner"
+   },
+   "dishesTopic": [
+    {
+     "name": "西非富富",
+     "nameEn": "Fufu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西非富富",
+    "Google reviewers often mention: Fufu"
    ]
   },
   {
@@ -3254,6 +3936,93 @@
    "noteTopic": [
     "米其林推荐，谷歌评论常提到：西冷牛排、薯条",
     "MICHELIN Selected 2026. Google reviewers often mention: Rump steak, Fries"
+   ]
+  },
+  {
+   "id": "papais",
+   "name": "PAPAI‘S",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Döner",
+   "address": "Vor dem Steintor 36, 28203 Bremen",
+   "lat": 53.0731497,
+   "lng": 8.8253615,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "牛排卷饼",
+     "nameEn": "Steak Rollo",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛排 Döner",
+     "nameEn": "Steak Döner",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉烤肉卷",
+     "nameEn": "Chicken Döner",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "混合肉烤肉卷",
+     "nameEn": "Mixed-meat döner",
+     "orig": "Döner Mit Gemischtem Fleisch",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Doner kebab",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1161,
+    "checked": "2026-12",
+    "topics": [
+     "roller blind (15)",
+     "Steak Döner (5)",
+     "halloumi roll (3)",
+     "Falafel wrap (2)",
+     "steak meat (21)",
+     "standing room (2)",
+     "short wait time (5)",
+     "toppings (8)",
+     "doner bread (3)",
+     "giveaway (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=PAPAI%E2%80%98S%20Vor%20dem%20Steintor%2036%2C%2028203%20Bremen"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20PAPAI%E2%80%98S"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（1,161 条评价）",
+    "Google 4.9 (1,161 reviews)"
    ]
   },
   {
@@ -4189,70 +4958,6 @@
    ]
   },
   {
-   "id": "griechisches-restaurant-kret",
-   "name": "Griechisches Restaurant Kreta",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "希腊菜",
-   "address": "Gastfeldstraße 20, 28201 Bremen-Neustadt",
-   "lat": 53.0660658,
-   "lng": 8.7946469,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
-    }
-   ],
-   "note": "谷歌 4.7 分（1,807 条评价）",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Greek",
-    "note": "Google 4.7 (1,807 reviews)",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 1807,
-    "checked": "2026-12",
-    "topics": [
-     "ouzo on the house (9)",
-     "conservatory (5)",
-     "outdoor area (4)",
-     "lamb fillet (3)",
-     "liver (11)",
-     "birthday serenade (3)",
-     "fish platter (3)",
-     "bifteki (10)",
-     "juicy meat (4)",
-     "lovingly presented (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Griechisches%20Restaurant%20Kreta%20Gastfeldstra%C3%9Fe%2020%2C%2028201%20Bremen-Neustadt"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20Griechisches%20Restaurant%20Kreta"
-   },
-   "dishesTopic": [
-    {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌 4.7 分（1,807 条评价）",
-    "Google 4.7 (1,807 reviews)"
-   ]
-  },
-  {
    "id": "antepli-baklava-knefe",
    "name": "Antepli Baklava Künefe",
    "nameZh": "",
@@ -4956,6 +5661,125 @@
    "noteTopic": [
     "谷歌评论常提到：蛋糕、华夫饼、土耳其炒蛋",
     "Google reviewers often mention: Cake, Waffles, Menemen"
+   ]
+  },
+  {
+   "id": "harbour-coffee",
+   "name": "Harbour Coffee",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Auf den Häfen 4, 28203 Bremen",
+   "lat": 53.0754034,
+   "lng": 8.8220191,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon rolls",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": true
+    },
+    {
+     "name": "馥芮白",
+     "nameEn": "Flat White",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    },
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": false
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 613,
+    "checked": "2026-12",
+    "topics": [
+     "cinnamon rolls (110)",
+     "outdoor area (19)",
+     "croissant (10)",
+     "cappuccino (18)",
+     "small café (19)",
+     "horchata (3)",
+     "carrot cake (2)",
+     "cash only (2)",
+     "oat milk (2)",
+     "sandwiches (11)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Harbour%20Coffee%20Auf%20den%20H%C3%A4fen%204%2C%2028203%20Bremen",
+    "quotes": [
+     "Lovely service, great croissant and high quality coffee!",
+     "Cozy coffee shop with friendly staff and super yummy cinnamon bun!"
+    ],
+    "quotesZh": [
+     "服务可爱，可颂很棒，咖啡品质高！",
+     "温馨的咖啡店，店员友好，肉桂卷超好吃！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E6%9D%A5%E6%A2%85%20Harbour%20Coffee"
+   },
+   "dishesTopic": [
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon rolls",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    },
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": false
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：肉桂卷、可颂、卡布奇诺",
+    "Google reviewers often mention: Cinnamon rolls, Croissant, Cappuccino"
    ]
   },
   {
