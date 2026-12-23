@@ -16,14 +16,14 @@ const CATS = {
 };
 const UI = {
   zh: {
-    title: '德国美食地图', list: '列表', search: '搜店名、菜名、城市…', high: '评分 4.6+', all: '德国全部', mustTitle: '必点 / 推荐', rec: '推荐：',
+    title: '德国美食地图', list: '列表', search: '搜店名、菜名、城市…', high: '评分 4.6+', all: '德国全部', mustTitle: '招牌菜 · 必点', quotesTitle: '食客怎么说', rec: '推荐：',
     inView: (n, m) => `视野内 ${n} 家 · 全德 ${m} 家`, results: (n) => `全德搜索结果 ${n} 家`, none: '没有符合条件的店', noneHere: '这片区域还没有收录，缩小地图看看',
     reviews: (n) => `${n} 条评价`, checked: (d) => `${d} 查询`, xhsEmpty: '点下方按钮看最新笔记', gmaps: '谷歌地图', xhs: '小红书', nav: '导航', close: '关闭',
     credits: (c, n, min, st) => `德国 ${st} 个州 ${c} 座城市 · 共 ${n} 家（只收谷歌评分高于 ${min} 的店）<br>评分为查询时快照，菜品来自谷歌评论高频词、米其林指南与网络口碑，出发前请在地图上确认营业时间。`,
     lang: 'EN', htmlLang: 'zh',
   },
   en: {
-    title: 'Germany Food Map', list: 'List', search: 'Search shop, dish, city…', high: 'Rated 4.6+', all: 'All of Germany', mustTitle: 'Must-try / Recommended', rec: 'Try: ',
+    title: 'Germany Food Map', list: 'List', search: 'Search shop, dish, city…', high: 'Rated 4.6+', all: 'All of Germany', mustTitle: 'Signature dishes', quotesTitle: 'What diners say', rec: 'Try: ',
     inView: (n, m) => `${n} in view · ${m} in Germany`, results: (n) => `${n} results across Germany`, none: 'No matching places', noneHere: 'Nothing listed here yet — zoom out',
     reviews: (n) => `${n} reviews`, checked: (d) => `checked ${d}`, xhsEmpty: 'Tap below for the latest notes', gmaps: 'Google Maps', xhs: 'Xiaohongshu', nav: 'Directions', close: 'Close',
     credits: (c, n, min, st) => `${c} ${c === 1 ? "city" : "cities"} in ${st} German states · ${n} places (only Google rating above ${min})<br>Ratings are snapshots; dishes come from Google review topics, the MICHELIN Guide and online reviews. Check opening hours before you go.`,
@@ -107,7 +107,7 @@ function matches(s) {
   if (!state.cats.has(s.category)) return false;
   if (state.high && !(s.google?.rating >= 4.6)) return false;
   if (state.q) {
-    const hay = [s.name, s.nameZh, s.cuisine, s.en?.cuisine, s.michelin, s.cityName, s.cityNameEn, CATS[s.category].zh, CATS[s.category].en, s.address, s.note, s.en?.note, ...s.dishes.flatMap((d) => [d.name, d.nameEn])].join(' ').toLowerCase();
+    const hay = [s.name, s.nameZh, s.cuisine, s.en?.cuisine, s.michelin, s.cityName, s.cityNameEn, CATS[s.category].zh, CATS[s.category].en, s.address, s.note, s.en?.note, ...s.dishes.flatMap((d) => [d.name, d.nameEn, d.orig])].join(' ').toLowerCase();
     if (!hay.includes(state.q)) return false;
   }
   return true;
@@ -182,7 +182,8 @@ async function openCard(uid, { fly = true } = {}) {
     ${s.michelin ? `<div class="michelin">✿ ${esc(f(s, 'michelin'))}</div>` : ''}
     <div class="card-meta">${esc(EN() ? s.cityNameEn : s.cityName)} · ${esc(s.price)} · ${esc(s.address)}</div>
     <h3>${T().mustTitle}</h3>
-    <ul class="dishes">${s.dishes.map((d) => `<li class="${d.must ? 'must' : ''}">${esc(dishName(d))}</li>`).join('')}</ul>
+    <ul class="dishes">${s.dishes.map((d) => `<li class="${d.must ? 'must' : ''}">${esc(dishName(d))}${d.orig && d.orig !== dishName(d) ? ` <small class="orig">${esc(d.orig)}</small>` : ''}</li>`).join('')}</ul>
+    ${s.google?.quotes?.length ? `<h3>${T().quotesTitle}</h3><div class="quotes">${s.google.quotes.map((q) => `<blockquote>“${esc(q)}”</blockquote>`).join('')}</div>` : ''}
     ${f(s, 'note') ? `<p class="note">${esc(f(s, 'note'))}</p>` : ''}
     ${f(s, 'warn') ? `<p class="warn">⚠ ${esc(f(s, 'warn'))}</p>` : ''}
     ${f(s, 'tip') ? `<p class="tip">💡 ${esc(f(s, 'tip'))}</p>` : ''}

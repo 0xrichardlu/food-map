@@ -34,15 +34,36 @@
      "name": "牛里脊",
      "nameEn": "Beef fillet",
      "must": false
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "麻薯",
+     "nameEn": "Mochi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Creme Brulee",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林二星，谷歌评论常提到：酸橘汁腌鱼、松露意面、牛里脊",
+   "note": "米其林二星",
    "warn": null,
    "tip": null,
    "michelin": "米其林二星 2026",
    "en": {
     "cuisine": "Modern cuisine",
-    "note": "MICHELIN 2 Stars 2026. Google reviewers often mention: Ceviche, Truffle pasta, Beef fillet",
+    "note": "MICHELIN 2 Stars 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN 2 Stars 2026"
@@ -63,14 +84,39 @@
      "cozy interior (2)",
      "fine dining (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=charlie%20Gastrobar%20Goldstra%C3%9Fe%209%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=charlie%20Gastrobar%20Goldstra%C3%9Fe%209%2C%2033602%20Bielefeld",
+    "quotes": [
+     "Great menu, tasty food, lovely interior and friendly staff.",
+     "Super nice place with good atmosphere and delicious food!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20charlie%20Gastrobar"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    },
+    {
+     "name": "松露意面",
+     "nameEn": "Truffle pasta",
+     "must": false
+    },
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林二星，谷歌评论常提到：酸橘汁腌鱼、松露意面、牛里脊",
+    "MICHELIN 2 Stars 2026. Google reviewers often mention: Ceviche, Truffle pasta, Beef fillet"
+   ]
   },
   {
    "id": "schlichte-hof-bielefeld",
@@ -84,18 +130,41 @@
    "price": "€€€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "松露宽面",
+     "nameEn": "Truffle tagliatelle",
+     "orig": "Tagliatelle Mit Trüffel",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸭胸",
+     "nameEn": "Duck Breast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "尼格罗尼",
+     "nameEn": "Negroni",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芒果糯米饭",
+     "nameEn": "Mango Sticky Rice",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.8 分（476 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google 4.8 (476 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -112,7 +181,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Schlichte%20Hof%20-%20Bielefeld"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（476 条评价）",
+    "Google 4.8 (476 reviews)"
+   ]
   },
   {
    "id": "restaurant-kreuzkrug",
@@ -126,23 +206,44 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "白芦笋",
+     "nameEn": "Asparagus",
+     "must": true
+    },
+    {
      "name": "维也纳炸小牛排",
      "nameEn": "Wiener Schnitzel",
      "must": false
     },
     {
-     "name": "白芦笋",
-     "nameEn": "Asparagus",
-     "must": true
+     "name": "维也纳炸肉排",
+     "nameEn": "Wiener Schnitzel",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤小鹿肉",
+     "nameEn": "Roast venison",
+     "orig": "Hirschkalbsbraten In Sauce",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "荷尔斯泰因炸肉排",
+     "nameEn": "Holsteiner Schnitzel",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：维也纳炸小牛排、白芦笋",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "German",
-    "note": "Google reviewers often mention: Wiener Schnitzel, Asparagus",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -170,7 +271,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Restaurant%20Kreuzkrug"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "维也纳炸小牛排",
+     "nameEn": "Wiener Schnitzel",
+     "must": false
+    },
+    {
+     "name": "白芦笋",
+     "nameEn": "Asparagus",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：维也纳炸小牛排、白芦笋",
+    "Google reviewers often mention: Wiener Schnitzel, Asparagus"
+   ]
   },
   {
    "id": "wirtshaus-1802-im-bltmannsho",
@@ -189,18 +306,46 @@
      "must": true
     },
     {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "苹果卷",
      "nameEn": "Apple strudel",
      "must": false
+    },
+    {
+     "name": "煎蛋卷",
+     "nameEn": "Omelette",
+     "orig": "Omelett",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "石板烤肉",
+     "nameEn": "Hot stone grill",
+     "orig": "Heißer Stein",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛菲力",
+     "nameEn": "Beef fillet",
+     "orig": "Rinderfilet",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：炸肉排、苹果卷",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Schnitzel, Apple strudel",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -221,14 +366,34 @@
      "half-timbered house (12)",
      "calf's liver (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Wirtshaus%201802%20im%20B%C3%BCltmannshof%20Kurt-Schumacher-Stra%C3%9Fe%2017a%2C%2033615%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Wirtshaus%201802%20im%20B%C3%BCltmannshof%20Kurt-Schumacher-Stra%C3%9Fe%2017a%2C%2033615%20Bielefeld",
+    "quotes": [
+     "The restaurant, food and service were really good",
+     "Very tasty and a quiet, nice atmosphere"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Wirtshaus%201802%20im%20B%C3%BCltmannshof"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "苹果卷",
+     "nameEn": "Apple strudel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸肉排、苹果卷",
+    "Google reviewers often mention: Schnitzel, Apple strudel"
+   ]
   },
   {
    "id": "restaurant-mpken-bielefeld",
@@ -242,18 +407,46 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "羊奶酪蔓越莓汉堡",
+     "nameEn": "Goat cheese & cranberry burger",
+     "orig": "Burger Mit Ziegenkäse Und Preiselb",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "提拉米苏",
      "nameEn": "Tiramisu",
      "must": false
+    },
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownies",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉汉堡",
+     "nameEn": "Beef Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "土豆饼配烟熏三文鱼",
+     "nameEn": "Potato pancakes with smoked salmon",
+     "orig": "Kartoffelpuffer Mit Räucherlachs U",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：提拉米苏",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "German",
-    "note": "Google reviewers often mention: Tiramisu",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -274,14 +467,28 @@
      "beer selection (3)",
      "weekly menu (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20M%C3%B6pken%20Bielefeld%20Im%20Stift%205%2C%2033611%20Bielefeld-Schildesche"
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20M%C3%B6pken%20Bielefeld%20Im%20Stift%205%2C%2033611%20Bielefeld-Schildesche",
+    "quotes": [
+     "I would 100% recommend Café Restaurant Möpken for the quality of their food."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Restaurant%20M%C3%B6pken%20Bielefeld"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：提拉米苏",
+    "Google reviewers often mention: Tiramisu"
+   ]
   },
   {
    "id": "glckundseligkeit",
@@ -300,23 +507,46 @@
      "must": true
     },
     {
+     "name": "意面",
+     "nameEn": "Pasta",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "熔岩巧克力蛋糕",
+     "nameEn": "Molten chocolate cake",
+     "orig": "Flüssiger Schokoladenkuchen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "生牛肉薄片",
+     "nameEn": "Beef carpaccio",
+     "orig": "Carpaccio Vom Rind",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "维也纳炸肉排配土豆沙拉",
+     "nameEn": "Wiener schnitzel with potato salad",
+     "orig": "Wiener Schnitzel Mit Kartoffelsalat",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "西冷牛排",
      "nameEn": "Rump steak",
      "must": false
-    },
-    {
-     "name": "牛里脊",
-     "nameEn": "Beef fillet",
-     "must": false
     }
    ],
-   "note": "谷歌评论常提到：生牛肉片、西冷牛排、牛里脊",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Carpaccio, Rump steak, Beef fillet",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -337,14 +567,38 @@
      "beef fillet (9)",
      "restaurant in an old church (11)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Gl%C3%BCckundSeligkeit%20Artur-Ladebeck-Stra%C3%9Fe%2057%2C%2033617%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Gl%C3%BCckundSeligkeit%20Artur-Ladebeck-Stra%C3%9Fe%2057%2C%2033617%20Bielefeld",
+    "quotes": [
+     "Excellent ambiance, friendly and efficient service, good food for decent price"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Gl%C3%BCckundSeligkeit"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "生牛肉片",
+     "nameEn": "Carpaccio",
+     "must": true
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    },
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：生牛肉片、西冷牛排、牛里脊",
+    "Google reviewers often mention: Carpaccio, Rump steak, Beef fillet"
+   ]
   },
   {
    "id": "hofbru-am-alten-rathaus",
@@ -368,23 +622,41 @@
      "must": true
     },
     {
-     "name": "奶酪面疙瘩",
-     "nameEn": "Käsespätzle",
-     "must": false
+     "name": "皇家啤酒屋烤猪肉",
+     "nameEn": "Hofbräu roast pork",
+     "orig": "Hofbräu Schweinsbraten 1",
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "炸肉排",
-     "nameEn": "Schnitzel",
-     "must": false
+     "name": "巴伐利亚啤酒",
+     "nameEn": "Bavarian beer",
+     "orig": "Bier Aus Bayern",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "皇帝煎饼",
+     "nameEn": "Kaiserschmarrn",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "白香肠配扭结饼",
+     "nameEn": "Weisswurst & pretzel",
+     "orig": "Weißwürste Und Brezel",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：烤猪肘、煎土豆、奶酪面疙瘩",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Pork knuckle, Pan-fried potatoes, Käsespätzle",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -405,14 +677,43 @@
      "Roast pork with crackling (8)",
      "portions (44)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Hofbr%C3%A4u%20am%20Alten%20Rathaus%20Niederwall%2025%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Hofbr%C3%A4u%20am%20Alten%20Rathaus%20Niederwall%2025%2C%2033602%20Bielefeld",
+    "quotes": [
+     "Good beer, reasonably priced tasty food."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Hofbr%C3%A4u%20am%20Alten%20Rathaus"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "煎土豆",
+     "nameEn": "Pan-fried potatoes",
+     "must": true
+    },
+    {
+     "name": "奶酪面疙瘩",
+     "nameEn": "Käsespätzle",
+     "must": false
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤猪肘、煎土豆、奶酪面疙瘩",
+    "Google reviewers often mention: Pork knuckle, Pan-fried potatoes, Käsespätzle"
+   ]
   },
   {
    "id": "x-wang",
@@ -436,18 +737,39 @@
      "must": true
     },
     {
+     "name": "素照烧卷",
+     "nameEn": "Veggie Teriyaki Roll",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "双人商务午餐",
+     "nameEn": "Business lunch for two",
+     "orig": "Business Lunch Für 2 Personen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡蛋炒面",
+     "nameEn": "Fried noodles with egg",
+     "orig": "Gebratene Nudeln Mit Eiern",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "北京烤鸭",
      "nameEn": "Peking duck",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：火锅、寿司、北京烤鸭",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Chinese",
-    "note": "Google reviewers often mention: Hot pot, Sushi, Peking duck",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null,
@@ -469,14 +791,39 @@
      "Mongolian buffet (2)",
      "dessert buffet (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Wang%20China%20Restaurant%20Niederwall%2012%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Wang%20China%20Restaurant%20Niederwall%2012%2C%2033602%20Bielefeld",
+    "quotes": [
+     "Good location and great food",
+     "Tasty and nice place."
+    ]
    },
    "xhs": {
     "summary": "小红书热门笔记推荐",
     "mentions": [],
     "checked": "2026-12",
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Wang%20China%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "火锅",
+     "nameEn": "Hot pot",
+     "must": true
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "北京烤鸭",
+     "nameEn": "Peking duck",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：火锅、寿司、北京烤鸭",
+    "Google reviewers often mention: Hot pot, Sushi, Peking duck"
+   ]
   },
   {
    "id": "lagmanchi-uigurisches-restau",
@@ -500,18 +847,39 @@
      "must": true
     },
     {
+     "name": "炒拌面",
+     "nameEn": "Fried laghman",
+     "orig": "Gebratenen Lagman",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "新疆羊肉串",
+     "nameEn": "Uyghur lamb skewers",
+     "orig": "Uigurische Lammspieße",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Fried dumplings",
+     "orig": "Gebratene Teigtaschen",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "饺子 / 丸子",
      "nameEn": "Dumplings",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：面条、羊肉串、饺子 / 丸子",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Noodles, Lamb skewers, Dumplings",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -539,7 +907,28 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20LAGMANCHI%20-%20Uigurisches%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "面条",
+     "nameEn": "Noodles",
+     "must": true
+    },
+    {
+     "name": "羊肉串",
+     "nameEn": "Lamb skewers",
+     "must": true
+    },
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：面条、羊肉串、饺子 / 丸子",
+    "Google reviewers often mention: Noodles, Lamb skewers, Dumplings"
+   ]
   },
   {
    "id": "china-restaurant-panda-king",
@@ -553,18 +942,41 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜自助",
+     "nameEn": "Fish buffet",
+     "orig": "Fisch Buffet",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸鱿鱼圈",
+     "nameEn": "Calamari rings",
+     "orig": "Tintenfischringe",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "冰淇淋",
+     "nameEn": "Ice cream",
+     "orig": "Мороженое",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Chinese",
-    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -585,14 +997,29 @@
      "cake buffet (5)",
      "all-you-can-eat buffet (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=China%20Restaurant%20PANDA%20KING%20Stadtring%2013%2C%2033647%20Bielefeld-Brackwede"
+    "url": "https://www.google.com/maps/search/?api=1&query=China%20Restaurant%20PANDA%20KING%20Stadtring%2013%2C%2033647%20Bielefeld-Brackwede",
+    "quotes": [
+     "Sushi, chicken, lamb, pork, beef, ice creams, sweets and many more.",
+     "I eat here and the food was very good .The price is accesible for everyone."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20China%20Restaurant%20PANDA%20KING"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
   },
   {
    "id": "donglong-noodles",
@@ -605,6 +1032,20 @@
    "lng": 8.530642,
    "price": "€",
    "dishes": [
+    {
+     "name": "牛肉拉面",
+     "nameEn": "Hand-pulled beef noodles",
+     "orig": "Handgezogene Nudeln Mit Rindfleisch",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "番茄牛肉手工面",
+     "nameEn": "Tomato beef handmade noodles",
+     "orig": "番茄 牛肉 手工 面",
+     "must": true,
+     "src": "menu"
+    },
     {
      "name": "羊肉串",
      "nameEn": "Lamb skewers",
@@ -619,15 +1060,22 @@
      "name": "黄瓜沙拉",
      "nameEn": "Cucumber salad",
      "must": false
+    },
+    {
+     "name": "牛肉汤",
+     "nameEn": "Beef Soup",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：羊肉串、手工面、黄瓜沙拉",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Chinese",
-    "note": "Google reviewers often mention: Lamb skewers, Homemade noodles, Cucumber salad",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -648,14 +1096,39 @@
      "authentic food (4)",
      "cucumber salad (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Donglong%20Noodles%20Arndtstra%C3%9Fe%204%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Donglong%20Noodles%20Arndtstra%C3%9Fe%204%2C%2033602%20Bielefeld",
+    "quotes": [
+     "The ambience was good, and the food was tasty.",
+     "All in all happy to finally have a Chinese noodle place in Bielefeld!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Donglong%20Noodles"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "羊肉串",
+     "nameEn": "Lamb skewers",
+     "must": false
+    },
+    {
+     "name": "手工面",
+     "nameEn": "Homemade noodles",
+     "must": false
+    },
+    {
+     "name": "黄瓜沙拉",
+     "nameEn": "Cucumber salad",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：羊肉串、手工面、黄瓜沙拉",
+    "Google reviewers often mention: Lamb skewers, Homemade noodles, Cucumber salad"
+   ]
   },
   {
    "id": "s-j-ramen",
@@ -672,15 +1145,43 @@
      "name": "芝士蛋糕",
      "nameEn": "Cheesecake",
      "must": true
+    },
+    {
+     "name": "熊本豚骨拉面",
+     "nameEn": "Kumamoto Tonkotsu Ramen",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "叉烧拉面",
+     "nameEn": "Chashu Ramen",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉煎饺",
+     "nameEn": "Chicken gyoza",
+     "orig": "Hänchen Gyoza",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "麻薯",
+     "nameEn": "Mochi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：芝士蛋糕",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Ramen",
-    "note": "Google reviewers often mention: Cheesecake",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -701,14 +1202,28 @@
      "dango (6)",
      "Osaka ramen (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=S%27j%20Ramen%20Arndtstra%C3%9Fe%209%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=S%27j%20Ramen%20Arndtstra%C3%9Fe%209%2C%2033602%20Bielefeld",
+    "quotes": [
+     "These homemade noodles and tofu 😍 Such an amazing place!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20S%27j%20Ramen"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：芝士蛋糕",
+    "Google reviewers often mention: Cheesecake"
+   ]
   },
   {
    "id": "takumi-bielefeld",
@@ -730,15 +1245,43 @@
      "name": "唐扬炸鸡",
      "nameEn": "Karaage",
      "must": true
+    },
+    {
+     "name": "煎饺三拼",
+     "nameEn": "Gyoza Trio",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸鸡酱油拉面",
+     "nameEn": "Karaage Shoyu Ramen",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸鸡味噌拉面",
+     "nameEn": "Karaage Miso Ramen",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "猪肉溏心蛋豚骨拉面",
+     "nameEn": "Butatama Tonkotsu Ramen",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：章鱼烧、唐扬炸鸡",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Ramen",
-    "note": "Google reviewers often mention: Takoyaki, Karaage",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -759,14 +1302,34 @@
      "claw machine (3)",
      "Shoyu broth (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Takumi%20Bielefeld%20Wilhelmstra%C3%9Fe%203%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Takumi%20Bielefeld%20Wilhelmstra%C3%9Fe%203%2C%2033602%20Bielefeld",
+    "quotes": [
+     "Visited this place, very tasty ramen and friendly waiters.",
+     "The food was great, prices are affordable, and the experience is unforgettable"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Takumi%20Bielefeld"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": true
+    },
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：章鱼烧、唐扬炸鸡",
+    "Google reviewers often mention: Takoyaki, Karaage"
+   ]
   },
   {
    "id": "bento-san",
@@ -785,18 +1348,46 @@
      "must": true
     },
     {
+     "name": "蜂蜜鸡便当",
+     "nameEn": "Honey chicken bento",
+     "orig": "Bento Meal Honey Chicken",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "素拌饭",
+     "nameEn": "Vegetarian bibimbap",
+     "orig": "Bibimbap Vegetarisch",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "照烧鸡",
+     "nameEn": "Chicken Teriyaki",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "洋葱烤肉",
+     "nameEn": "Bulgogi with onions",
+     "orig": "Bulgogi Mit Zwiebeln",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "越南春卷",
      "nameEn": "Summer rolls",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：石锅拌饭、越南春卷",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Asian",
-    "note": "Google reviewers often mention: Bibimbap, Summer rolls",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -817,14 +1408,34 @@
      "dog-friendly (5)",
      "summer rolls (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Bento-San%20Eckendorfer%20Str.%2037b%2C%2033609%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Bento-San%20Eckendorfer%20Str.%2037b%2C%2033609%20Bielefeld",
+    "quotes": [
+     "Nice atmosphere, clean tables, friendly service, good and tasty food.",
+     "Fast delivery, friendly staff and delicious food."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Bento-San"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "石锅拌饭",
+     "nameEn": "Bibimbap",
+     "must": true
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：石锅拌饭、越南春卷",
+    "Google reviewers often mention: Bibimbap, Summer rolls"
+   ]
   },
   {
    "id": "korea-essstation-korea-eatin",
@@ -848,23 +1459,39 @@
      "must": true
     },
     {
+     "name": "紫菜包饭",
+     "nameEn": "Kimbap",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "石锅拌饭",
      "nameEn": "Bibimbap",
-     "must": false
+     "orig": null,
+     "must": false,
+     "src": "menu"
     },
     {
      "name": "炒面",
      "nameEn": "Fried noodles",
      "must": false
+    },
+    {
+     "name": "春卷",
+     "nameEn": "Spring rolls",
+     "orig": "Frühlingsrollen",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：韩式饺子、烤牛肉 Bulgogi、石锅拌饭",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Korean",
-    "note": "Google reviewers often mention: Mandu, Bulgogi, Bibimbap",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -885,14 +1512,44 @@
      "fried noodles (2)",
      "Korean snacks (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Korea%20Essstation%20%E2%80%93%20Korea%20eating%20station%20Universit%C3%A4t%20Haltestelle%2C%2033615%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Korea%20Essstation%20%E2%80%93%20Korea%20eating%20station%20Universit%C3%A4t%20Haltestelle%2C%2033615%20Bielefeld",
+    "quotes": [
+     "The sweetest man running alone a food spot serving some of the best Korean food.",
+     "Owner is nice, prices a bit high, its a good option for lazy quick food."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Korea%20Essstation%20%E2%80%93%20Korea%20eating%20station"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "韩式饺子",
+     "nameEn": "Mandu",
+     "must": true
+    },
+    {
+     "name": "烤牛肉 Bulgogi",
+     "nameEn": "Bulgogi",
+     "must": true
+    },
+    {
+     "name": "石锅拌饭",
+     "nameEn": "Bibimbap",
+     "must": false
+    },
+    {
+     "name": "炒面",
+     "nameEn": "Fried noodles",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：韩式饺子、烤牛肉 Bulgogi、石锅拌饭",
+    "Google reviewers often mention: Mandu, Bulgogi, Bibimbap"
+   ]
   },
   {
    "id": "sushi-kometsu",
@@ -906,18 +1563,46 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "日式烤鸡串",
+     "nameEn": "Yakitori",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "寿司拼盘",
+     "nameEn": "Sushi selection",
+     "orig": "Sushi Auswahl",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "豆腐海带素拉面",
+     "nameEn": "Vegetarian tofu ramen",
+     "orig": "Ramen Mit Tofu Seetang Vegetarisch",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "刺身（小份）",
+     "nameEn": "Sashimi (small)",
+     "orig": "Sashimi Klein",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "自制柠檬水",
      "nameEn": "Lemonades",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：自制柠檬水",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Sushi",
-    "note": "Google reviewers often mention: Lemonades",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -945,7 +1630,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Sushi%20Kometsu"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Lemonades",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：自制柠檬水",
+    "Google reviewers often mention: Lemonades"
+   ]
   },
   {
    "id": "l-goi-restaurant",
@@ -959,18 +1655,46 @@
    "price": "€",
    "dishes": [
     {
+     "name": "椰香花生豆腐",
+     "nameEn": "Coco Peanuts Tofu",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸寿司卷",
+     "nameEn": "Fried Rolls",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "寿司卷拼盘",
+     "nameEn": "Assorted sushi rolls",
+     "orig": "Assorted Sushi Rolls with Wasabi",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鱼籽加州卷",
+     "nameEn": "California Rolls with Fish Roe",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "自制柠檬水",
      "nameEn": "Lemonades",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：自制柠檬水",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Vietnamese",
-    "note": "Google reviewers often mention: Lemonades",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -991,14 +1715,29 @@
      "beautifully presented (2)",
      "polite staff (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=L%C3%81%20GOI%20Restaurant%20August-Bebel-Stra%C3%9Fe%20112%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=L%C3%81%20GOI%20Restaurant%20August-Bebel-Stra%C3%9Fe%20112%2C%2033602%20Bielefeld",
+    "quotes": [
+     "Really nice food and friendly service.",
+     "We are a family of four; ordered 5 different menu's."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20L%C3%81%20GOI%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Lemonades",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：自制柠檬水",
+    "Google reviewers often mention: Lemonades"
+   ]
   },
   {
    "id": "pho-ba-gai",
@@ -1011,6 +1750,81 @@
    "lng": 8.5395464,
    "price": "€",
    "dishes": [
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": true
+    },
+    {
+     "name": "越南牛肉粉",
+     "nameEn": "Pho bo",
+     "orig": "Pho Bo - Beef Pho",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "越南春卷（米纸卷）",
+     "nameEn": "Summer rolls",
+     "orig": "Sommerrollen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "素河粉",
+     "nameEn": "Vegetarian pho",
+     "must": false
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    },
+    {
+     "name": "米粉",
+     "nameEn": "Rice noodles",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Soup",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 201,
+    "checked": "2026-12",
+    "topics": [
+     "Pho (34)",
+     "vegetarian pho (7)",
+     "summer rolls (9)",
+     "authentic food (17)",
+     "fresh pho (2)",
+     "small menu (12)",
+     "Vietnamese restaurant (22)",
+     "rice noodles (6)",
+     "beef pho (5)",
+     "fresh ingredients (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Pho%20Ba%20Gai%20August-Bebel-Stra%C3%9Fe%20122%2C%2033602%20Bielefeld",
+    "quotes": [
+     "Food was delicious, I took a beef pho, bowl was full and yummy.",
+     "We had beef phở and beef dry noodles, both very good."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Pho%20Ba%20Gai"
+   },
+   "dishesTopic": [
     {
      "name": "越南河粉 Pho",
      "nameEn": "Pho",
@@ -1032,41 +1846,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：越南河粉 Pho、素河粉、越南春卷",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Soup",
-    "note": "Google reviewers often mention: Pho, Vegetarian pho, Summer rolls",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 201,
-    "checked": "2026-12",
-    "topics": [
-     "Pho (34)",
-     "vegetarian pho (7)",
-     "summer rolls (9)",
-     "authentic food (17)",
-     "fresh pho (2)",
-     "small menu (12)",
-     "Vietnamese restaurant (22)",
-     "rice noodles (6)",
-     "beef pho (5)",
-     "fresh ingredients (5)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Pho%20Ba%20Gai%20August-Bebel-Stra%C3%9Fe%20122%2C%2033602%20Bielefeld"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Pho%20Ba%20Gai"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：越南河粉 Pho、素河粉、越南春卷",
+    "Google reviewers often mention: Pho, Vegetarian pho, Summer rolls"
+   ]
   },
   {
    "id": "soul-kitchen-bielefeld",
@@ -1085,6 +1868,27 @@
      "must": true
     },
     {
+     "name": "花生酱泰式咖喱",
+     "nameEn": "Thai curry with peanut sauce",
+     "orig": "Thai Curry Mit Erdnuss Sauce",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "椰汁鸡汤",
+     "nameEn": "Tom kha gai",
+     "orig": "Tom Kha Gai Suppe",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "春卷",
+     "nameEn": "Spring rolls",
+     "orig": "Frühlingsrollen",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "越南河粉 Pho",
      "nameEn": "Pho",
      "must": false
@@ -1095,13 +1899,13 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：越南春卷、越南河粉 Pho、鸭肉",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Asian",
-    "note": "Google reviewers often mention: Summer rolls, Pho, Duck",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1122,14 +1926,39 @@
      "Tom Kha Gai soup (2)",
      "cozy interior (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Soul%20Kitchen%20Bielefeld%20Arndtstra%C3%9Fe%2044%2C%2033615%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Soul%20Kitchen%20Bielefeld%20Arndtstra%C3%9Fe%2044%2C%2033615%20Bielefeld",
+    "quotes": [
+     "I highly recommend the Thai curry with crispy chicken.",
+     "The food here it's very delicious, honest price and a lot of choice."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Soul%20Kitchen%20Bielefeld"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": true
+    },
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": false
+    },
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：越南春卷、越南河粉 Pho、鸭肉",
+    "Google reviewers often mention: Summer rolls, Pho, Duck"
+   ]
   },
   {
    "id": "sushifreunde-bielefeld",
@@ -1143,6 +1972,27 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼脆卷",
+     "nameEn": "Crunchy salmon roll",
+     "orig": "Crunchy Syake",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "散寿司午市套餐",
+     "nameEn": "Chirashi lunch set",
+     "orig": "Mittagsmenü 1 – Chirashi",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "春卷",
      "nameEn": "Spring rolls",
      "must": false
@@ -1151,15 +2001,22 @@
      "name": "寿司卷",
      "nameEn": "Maki",
      "must": false
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：春卷、寿司卷",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Sushi",
-    "note": "Google reviewers often mention: Spring rolls, Maki",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1180,14 +2037,33 @@
      "maki (2)",
      "punctuality (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=SUSHIFREUNDE%20Bielefeld%20Beckhausstra%C3%9Fe%20118%2C%2033611%20Bielefeld-Schildesche"
+    "url": "https://www.google.com/maps/search/?api=1&query=SUSHIFREUNDE%20Bielefeld%20Beckhausstra%C3%9Fe%20118%2C%2033611%20Bielefeld-Schildesche",
+    "quotes": [
+     "Large and delicious sushi"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20SUSHIFREUNDE%20Bielefeld"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "春卷",
+     "nameEn": "Spring rolls",
+     "must": false
+    },
+    {
+     "name": "寿司卷",
+     "nameEn": "Maki",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：春卷、寿司卷",
+    "Google reviewers often mention: Spring rolls, Maki"
+   ]
   },
   {
    "id": "wok-roll",
@@ -1204,15 +2080,43 @@
      "name": "寿司",
      "nameEn": "Sushi",
      "must": true
+    },
+    {
+     "name": "烤鸡串",
+     "nameEn": "Chicken skewers",
+     "orig": "Hähnchen Spieße",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "腌萝卜卷",
+     "nameEn": "Oshinko maki",
+     "orig": "Sushi Oshinko",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "叉烧炒面",
+     "nameEn": "Fried noodles with BBQ pork",
+     "orig": "Gebratene Nudeln Mit BBQ Pork",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酸辣汤",
+     "nameEn": "Peking soup",
+     "orig": "Peking Suppe",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：寿司",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Sushi",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1233,14 +2137,29 @@
      "vegan options (2)",
      "salad bar (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Wok%20%26%20Roll%20Boulevard%204%2C%2033613%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Wok%20%26%20Roll%20Boulevard%204%2C%2033613%20Bielefeld",
+    "quotes": [
+     "Great wok restaurant, good food, friendly service and nice atmosphere.",
+     "Good quality food (for a buffet) at a more than reasonable price."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Wok%20%26%20Roll"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：寿司",
+    "Google reviewers often mention: Sushi"
+   ]
   },
   {
    "id": "sumo-sushi-grill-bar-japanis",
@@ -1254,6 +2173,34 @@
    "price": "€€€",
    "dishes": [
     {
+     "name": "寿司拼盘",
+     "nameEn": "Sushi Mix",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "orig": "Jakobsmuscheln",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼反卷",
+     "nameEn": "Maguro inside-out roll",
+     "orig": "Insideout Maguro",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼三文鱼手卷",
+     "nameEn": "Tuna & salmon hand roll",
+     "orig": "Gewickelte Tuna&Lachs Tütte",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "章鱼烧",
      "nameEn": "Takoyaki",
      "must": false
@@ -1264,13 +2211,13 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：章鱼烧、寿司卷",
+   "note": null,
    "warn": "比较吵；份量偏小",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Japanese",
-    "note": "Google reviewers often mention: Takoyaki, Sushi rolls",
+    "note": null,
     "warn": "Can be loud; Small portions",
     "tip": null,
     "michelin": null
@@ -1291,14 +2238,34 @@
      "fresh ingredients (41)",
      "sushi rolls (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=SUMO%20Oberntorwall%2016-18%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=SUMO%20Oberntorwall%2016-18%2C%2033602%20Bielefeld",
+    "quotes": [
+     "Tasty food, large variety, quick and friendly service.",
+     "Sushi, beer, drinks, fried stuff…recommend you come and enjoy"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20SUMO"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": false
+    },
+    {
+     "name": "寿司卷",
+     "nameEn": "Sushi rolls",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：章鱼烧、寿司卷",
+    "Google reviewers often mention: Takoyaki, Sushi rolls"
+   ]
   },
   {
    "id": "seoul-grillhaus-bielefeld",
@@ -1325,15 +2292,36 @@
      "name": "甜点",
      "nameEn": "Desserts",
      "must": false
+    },
+    {
+     "name": "寿司卷拼盘",
+     "nameEn": "Assorted sushi rolls",
+     "orig": "Auswahl An Verschiedenen Sushi Rol",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "orig": "Lachs",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝士肉卷",
+     "nameEn": "Cheese-stuffed meat rolls",
+     "orig": "Mit Käse Gefüllte Fleischröllchen",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：寿司、羊肉、甜点",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Korean barbecue",
-    "note": "Google reviewers often mention: Sushi, Lamb, Desserts",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1354,14 +2342,39 @@
      "beer and wine (2)",
      "halal (8)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Seoul%20Grillhaus%20Bielefeld%20Feilenstra%C3%9Fe%2031%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Seoul%20Grillhaus%20Bielefeld%20Feilenstra%C3%9Fe%2031%2C%2033602%20Bielefeld",
+    "quotes": [
+     "A great place to enjoy a variety of Asian dishes.",
+     "Friendly staffs and wonderfull food ❤️"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Seoul%20Grillhaus%20Bielefeld"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "羊肉",
+     "nameEn": "Lamb",
+     "must": false
+    },
+    {
+     "name": "甜点",
+     "nameEn": "Desserts",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：寿司、羊肉、甜点",
+    "Google reviewers often mention: Sushi, Lamb, Desserts"
+   ]
   },
   {
    "id": "m-gui",
@@ -1375,18 +2388,41 @@
    "price": "€€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海鲈鱼",
+     "nameEn": "Sea Bass",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "莓果芝士蛋糕",
+     "nameEn": "Cheesecake with berries",
+     "orig": "Dessert Cheesecake Mit Beeren",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "橙香火焰可丽饼",
+     "nameEn": "Crêpe Suzette",
+     "orig": "Creppe Suzette",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林推荐，谷歌 4.9 分（157 条评价）",
+   "note": "米其林推荐",
    "warn": null,
    "tip": null,
    "michelin": "米其林推荐 2026",
    "en": {
     "cuisine": "Mediterranean",
-    "note": "MICHELIN Selected 2026. Google 4.9 (157 reviews)",
+    "note": "MICHELIN Selected 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN Selected 2026"
@@ -1407,14 +2443,29 @@
      "fresh ingredients (3)",
      "gourmet restaurant (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Gui%20Restaurant%20Gehrenberg%208%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Gui%20Restaurant%20Gehrenberg%208%2C%2033602%20Bielefeld",
+    "quotes": [
+     "Good food 👌 excellent location 🌟",
+     "Delicious food and good wine selection."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Gui%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌 4.9 分（157 条评价）",
+    "MICHELIN Selected 2026. Google 4.9 (157 reviews)"
+   ]
   },
   {
    "id": "m-tomatissimo",
@@ -1431,15 +2482,43 @@
      "name": "维也纳炸小牛排",
      "nameEn": "Wiener Schnitzel",
      "must": false
+    },
+    {
+     "name": "炸鱼薯条",
+     "nameEn": "Fish and Chips",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "干式熟成肋眼",
+     "nameEn": "Dry Aged Rib Eye",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意式生火腿",
+     "nameEn": "Prosciutto",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "松露宽面",
+     "nameEn": "Truffle tagliatelle",
+     "orig": "Trüffel Tagliatelle",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林推荐，谷歌评论常提到：维也纳炸小牛排",
+   "note": "米其林推荐",
    "warn": null,
    "tip": null,
    "michelin": "米其林推荐 2026",
    "en": {
     "cuisine": "Italian",
-    "note": "MICHELIN Selected 2026. Google reviewers often mention: Wiener Schnitzel",
+    "note": "MICHELIN Selected 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN Selected 2026"
@@ -1460,14 +2539,28 @@
      "Christmas party (2)",
      "Artisanal (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Tomatissimo%20Am%20Tie%2015%2C%2033619%20Bielefeld-Kirchdornberg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Tomatissimo%20Am%20Tie%2015%2C%2033619%20Bielefeld-Kirchdornberg",
+    "quotes": [
+     "Very good food, nice place"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Tomatissimo"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "维也纳炸小牛排",
+     "nameEn": "Wiener Schnitzel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：维也纳炸小牛排",
+    "MICHELIN Selected 2026. Google reviewers often mention: Wiener Schnitzel"
+   ]
   },
   {
    "id": "rancho-steakhouse",
@@ -1480,6 +2573,85 @@
    "lng": 8.5346147,
    "price": "€€€",
    "dishes": [
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": true
+    },
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": true
+    },
+    {
+     "name": "红屋牛排",
+     "nameEn": "Porterhouse Steak",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "肋排",
+     "nameEn": "Spare Ribs",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "安格斯汉堡配红薯薯条",
+     "nameEn": "Angus burger with sweet potato fries",
+     "orig": "Agnus Burger Mit Süßkartoffelpommes",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "夏多布里昂牛排",
+     "nameEn": "Chateaubriand",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Steak house",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1401,
+    "checked": "2026-12",
+    "topics": [
+     "rump steak (14)",
+     "Amuse-bouche (21)",
+     "outdoor area (5)",
+     "beef fillet (16)",
+     "Wagyu (6)",
+     "truffle pasta (3)",
+     "pulled beef burger (3)",
+     "Dry Aged Steaks (3)",
+     "hot stone (8)",
+     "porterhouse (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Rancho%20Steakhouse%20Niederwall%2037%2C%2033602%20Bielefeld",
+    "quotes": [
+     "Lovely place to eat with friends and family with great food and ambiance .",
+     "Great first dishes with variety and attention to cooking."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Rancho%20Steakhouse"
+   },
+   "dishesTopic": [
     {
      "name": "西冷牛排",
      "nameEn": "Rump steak",
@@ -1506,41 +2678,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：西冷牛排、牛里脊、和牛",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Steak house",
-    "note": "Google reviewers often mention: Rump steak, Beef fillet, Wagyu",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.9,
-    "count": 1401,
-    "checked": "2026-12",
-    "topics": [
-     "rump steak (14)",
-     "Amuse-bouche (21)",
-     "outdoor area (5)",
-     "beef fillet (16)",
-     "Wagyu (6)",
-     "truffle pasta (3)",
-     "pulled beef burger (3)",
-     "Dry Aged Steaks (3)",
-     "hot stone (8)",
-     "porterhouse (6)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Rancho%20Steakhouse%20Niederwall%2037%2C%2033602%20Bielefeld"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Rancho%20Steakhouse"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：西冷牛排、牛里脊、和牛",
+    "Google reviewers often mention: Rump steak, Beef fillet, Wagyu"
+   ]
   },
   {
    "id": "jivino-enoteca-bielefeld",
@@ -1559,6 +2700,13 @@
      "must": true
     },
     {
+     "name": "加泰罗尼亚焦糖布丁",
+     "nameEn": "Crema Catalana",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "自制面包",
      "nameEn": "Homemade bread",
      "must": false
@@ -1567,15 +2715,29 @@
      "name": "意式奶冻",
      "nameEn": "Panna cotta",
      "must": false
+    },
+    {
+     "name": "美国牛肉薄片",
+     "nameEn": "US beef carpaccio",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：Tapas、自制面包、意式奶冻",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Mediterranean",
-    "note": "Google reviewers often mention: Tapas, Homemade bread, Panna cotta",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1596,14 +2758,38 @@
      "Primitivo (3)",
      "panna cotta (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Jivino%20Enoteca%20-%20Bielefeld%20Obernstra%C3%9Fe%2051%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Jivino%20Enoteca%20-%20Bielefeld%20Obernstra%C3%9Fe%2051%2C%2033602%20Bielefeld",
+    "quotes": [
+     "First class food, service, ambience and the loveliest location."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Jivino%20Enoteca%20-%20Bielefeld"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    },
+    {
+     "name": "意式奶冻",
+     "nameEn": "Panna cotta",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Tapas、自制面包、意式奶冻",
+    "Google reviewers often mention: Tapas, Homemade bread, Panna cotta"
+   ]
   },
   {
    "id": "rachids-kitchen-tacos-de-lyo",
@@ -1627,6 +2813,13 @@
      "must": true
     },
     {
+     "name": "土耳其酸奶饮",
+     "nameEn": "Ayran",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "旋转烤肉 Döner",
      "nameEn": "Doner kebab",
      "must": false
@@ -1635,15 +2828,22 @@
      "name": "鸡翅",
      "nameEn": "Chicken wings",
      "must": false
+    },
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffle",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：法棍、炸鹰嘴豆丸 Falafel、旋转烤肉 Döner",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Fast food",
-    "note": "Google reviewers often mention: Baguettes, Falafel, Doner kebab",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1664,14 +2864,43 @@
      "portions (14)",
      "chicken wings (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Rachids%20Kitchen%20-%20Tacos%20de%20Lyon%20August-Bebel-Stra%C3%9Fe%2084%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Rachids%20Kitchen%20-%20Tacos%20de%20Lyon%20August-Bebel-Stra%C3%9Fe%2084%2C%2033602%20Bielefeld",
+    "quotes": [
+     "Sweetest street shop with the best food."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Rachids%20Kitchen%20-%20Tacos%20de%20Lyon"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "法棍",
+     "nameEn": "Baguettes",
+     "must": true
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": true
+    },
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": false
+    },
+    {
+     "name": "鸡翅",
+     "nameEn": "Chicken wings",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：法棍、炸鹰嘴豆丸 Falafel、旋转烤肉 Döner",
+    "Google reviewers often mention: Baguettes, Falafel, Doner kebab"
+   ]
   },
   {
    "id": "antep-grillhaus-bielefeld",
@@ -1695,6 +2924,20 @@
      "must": true
     },
     {
+     "name": "阿达纳烤肉串",
+     "nameEn": "Adana Kebab",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "orig": "Pommes",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "旋转烤肉 Döner",
      "nameEn": "Doner kebab",
      "must": false
@@ -1705,13 +2948,13 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：烤肉拼盘、阿达纳烤串、旋转烤肉 Döner",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Turkish",
-    "note": "Google reviewers often mention: Grill platter, Adana, Doner kebab",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1732,14 +2975,44 @@
      "Antep platter (2)",
      "no long wait times (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Antep%20Grillhaus%20Bielefeld%20Herforder%20Str.%20108%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Antep%20Grillhaus%20Bielefeld%20Herforder%20Str.%20108%2C%2033602%20Bielefeld",
+    "quotes": [
+     "I was surprise about the quality of food and service.",
+     "Delicious, especially the meat is tasty and (halal)."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Antep%20Grillhaus%20Bielefeld"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "阿达纳烤串",
+     "nameEn": "Adana",
+     "must": true
+    },
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": false
+    },
+    {
+     "name": "炭烤",
+     "nameEn": "Charcoal grill",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤肉拼盘、阿达纳烤串、旋转烤肉 Döner",
+    "Google reviewers often mention: Grill platter, Adana, Doner kebab"
+   ]
   },
   {
    "id": "best-dner-bielefeld",
@@ -1753,18 +3026,39 @@
    "price": "€",
    "dishes": [
     {
+     "name": "手撕猪肉",
+     "nameEn": "Pulled Pork",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "Döner 烤肉",
+     "nameEn": "Döner kebab",
+     "orig": "Döner Im Fladenbrot Mit Gemüse",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "Döner 烤肉盘",
+     "nameEn": "Döner plate",
+     "orig": "Dönerteller",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "土耳其薄饼",
      "nameEn": "Lahmacun",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：土耳其薄饼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Doner kebab",
-    "note": "Google reviewers often mention: Lahmacun",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1785,14 +3079,28 @@
      "fresh salads (3)",
      "crispy bread (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=BEST%20D%C3%96NER%20BIELEFELD%20Amtmann-Bullrich-Stra%C3%9Fe%208%2C%2033719%20Bielefeld-Heepen"
+    "url": "https://www.google.com/maps/search/?api=1&query=BEST%20D%C3%96NER%20BIELEFELD%20Amtmann-Bullrich-Stra%C3%9Fe%208%2C%2033719%20Bielefeld-Heepen",
+    "quotes": [
+     "Amazing food, great price, no complaints"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20BEST%20D%C3%96NER%20BIELEFELD"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "土耳其薄饼",
+     "nameEn": "Lahmacun",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：土耳其薄饼",
+    "Google reviewers often mention: Lahmacun"
+   ]
   },
   {
    "id": "cosa-nostra-bielefeld",
@@ -1814,15 +3122,43 @@
      "name": "披萨卷",
      "nameEn": "Pizza rolls",
      "must": false
+    },
+    {
+     "name": "薯条",
+     "nameEn": "French Fries",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "夏威夷披萨",
+     "nameEn": "Pizza Hawaii",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝麻菜素披萨",
+     "nameEn": "Vegetarian rocket pizza",
+     "orig": "Pizza Rucola Vegetarisch",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "德州烧烤披萨",
+     "nameEn": "Pizza Texas Barbecue",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：纯素披萨、披萨卷",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Pizza takeaway",
-    "note": "Google reviewers often mention: Vegan pizza, Pizza rolls",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1843,14 +3179,34 @@
      "quick preparation (6)",
      "friendly staff (13)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Cosa%20Nostra%20Bielefeld%20Herforder%20Str.%20162%2C%2033609%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Cosa%20Nostra%20Bielefeld%20Herforder%20Str.%20162%2C%2033609%20Bielefeld",
+    "quotes": [
+     "Best vegan pizza in all of Bielefeld, ONG",
+     "The staff was amazing, the food was perfect and the service was quick."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Cosa%20Nostra%20Bielefeld"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "纯素披萨",
+     "nameEn": "Vegan pizza",
+     "must": false
+    },
+    {
+     "name": "披萨卷",
+     "nameEn": "Pizza rolls",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：纯素披萨、披萨卷",
+    "Google reviewers often mention: Vegan pizza, Pizza rolls"
+   ]
   },
   {
    "id": "kest-na-pizzeria-napoletana",
@@ -1863,6 +3219,81 @@
    "lng": 8.5395157,
    "price": "€",
    "dishes": [
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "布拉塔番茄披萨",
+     "nameEn": "Pizza marinara with burrata",
+     "orig": "Pizza Marinara Mit Burrata",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "意式烤馅饼",
+     "nameEn": "Calzone",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "前菜拼盘",
+     "nameEn": "Antipasti",
+     "must": false
+    },
+    {
+     "name": "纯素披萨",
+     "nameEn": "Vegan pizza",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pizza",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 629,
+    "checked": "2026-12",
+    "topics": [
+     "Neapolitan pizza (67)",
+     "high-quality ingredients (35)",
+     "tiramisu (14)",
+     "pizza chef (10)",
+     "authentic pizza (11)",
+     "airy crust (2)",
+     "antipasti (6)",
+     "vegan pizza (2)",
+     "burrata (2)",
+     "crispy crust (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kest%27%C3%A8%20%27na%20pizzeria%20napoletana%20August-Bebel-Stra%C3%9Fe%20130%2C%2033602%20Bielefeld",
+    "quotes": [
+     "Friendly staff, made sure we get everything we needed and yummy food.",
+     "Top Pizza, Top service."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Kest%27%C3%A8%20%27na%20pizzeria%20napoletana"
+   },
+   "dishesTopic": [
     {
      "name": "那不勒斯披萨",
      "nameEn": "Neapolitan pizza",
@@ -1889,41 +3320,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：那不勒斯披萨、提拉米苏、前菜拼盘",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Pizza",
-    "note": "Google reviewers often mention: Neapolitan pizza, Tiramisu, Antipasti",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.9,
-    "count": 629,
-    "checked": "2026-12",
-    "topics": [
-     "Neapolitan pizza (67)",
-     "high-quality ingredients (35)",
-     "tiramisu (14)",
-     "pizza chef (10)",
-     "authentic pizza (11)",
-     "airy crust (2)",
-     "antipasti (6)",
-     "vegan pizza (2)",
-     "burrata (2)",
-     "crispy crust (4)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Kest%27%C3%A8%20%27na%20pizzeria%20napoletana%20August-Bebel-Stra%C3%9Fe%20130%2C%2033602%20Bielefeld"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Kest%27%C3%A8%20%27na%20pizzeria%20napoletana"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：那不勒斯披萨、提拉米苏、前菜拼盘",
+    "Google reviewers often mention: Neapolitan pizza, Tiramisu, Antipasti"
+   ]
   },
   {
    "id": "pizzeria-prima",
@@ -1942,6 +3342,13 @@
      "must": true
     },
     {
+     "name": "小牛肉 Döner 盘配薯条",
+     "nameEn": "Veal döner plate with fries",
+     "orig": "2 Dönerteller Kalb Mit Pommes",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "土耳其薄饼",
      "nameEn": "Lahmacun",
      "must": false
@@ -1950,15 +3357,29 @@
      "name": "炸肉排",
      "nameEn": "Schnitzel",
      "must": false
+    },
+    {
+     "name": "海鲜披萨",
+     "nameEn": "Seafood Pizza",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Döner 披萨",
+     "nameEn": "Döner Pizza",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：披萨卷、土耳其薄饼、炸肉排",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Doner kebab",
-    "note": "Google reviewers often mention: Pizza rolls, Lahmacun, Schnitzel",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1979,14 +3400,39 @@
      "portions (48)",
      "schnitzel (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Pizzeria%20Prima%20Herforder%20Str.%20262a%2C%2033609%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Pizzeria%20Prima%20Herforder%20Str.%20262a%2C%2033609%20Bielefeld",
+    "quotes": [
+     "Very kind and respectful staff and the food was absolutely delicious.",
+     "And my kebab was a bit dry, not enough sauce."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Pizzeria%20Prima"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "披萨卷",
+     "nameEn": "Pizza rolls",
+     "must": true
+    },
+    {
+     "name": "土耳其薄饼",
+     "nameEn": "Lahmacun",
+     "must": false
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：披萨卷、土耳其薄饼、炸肉排",
+    "Google reviewers often mention: Pizza rolls, Lahmacun, Schnitzel"
+   ]
   },
   {
    "id": "biryani-restaurant-indisch-u",
@@ -2000,18 +3446,41 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "蒜香馕",
+     "nameEn": "Garlic naan",
+     "orig": "Knoblauch Naan",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蔬菜香饭",
+     "nameEn": "Vegetable Biryani",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉香饭",
+     "nameEn": "Chicken Biryani",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "坦都里烤鸡",
+     "nameEn": "Tandoori Chicken",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Indian",
-    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2032,14 +3501,29 @@
      "dips (2)",
      "spacious (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Biryani%20Restaurant%20Indisch%20und%20Singaporean%20Speisen%20Herforder%20Str.%205-7%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Biryani%20Restaurant%20Indisch%20und%20Singaporean%20Speisen%20Herforder%20Str.%205-7%2C%2033602%20Bielefeld",
+    "quotes": [
+     "The food and ambience was great and also cooperative staff.",
+     "Delicious food, big portions, affordable prices."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Biryani%20Restaurant%20Indisch%20und%20Singaporean%20Speisen"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
   },
   {
    "id": "nohut",
@@ -2053,18 +3537,48 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "炸鹰嘴豆丸拼盘",
+     "nameEn": "Falafel Plate",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "焗茄子",
+     "nameEn": "Baked aubergine",
+     "orig": "Überbackene Aubergine",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "雪茄卷饼 Börek",
+     "nameEn": "Cigar börek",
+     "orig": "Zigarrenbörek",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "西葫芦饼",
+     "nameEn": "Courgette fritters",
+     "orig": "Zucchinipuffer",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "开心果咖啡",
+     "nameEn": "Pistachio coffee",
+     "orig": "Pistazien Kaffee",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.8 分（988 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Mediterranean",
-    "note": "Google 4.8 (988 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2085,14 +3599,28 @@
      "cozy interior (5)",
      "view of the kitchen (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=nohut%20Welle%2036%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=nohut%20Welle%2036%2C%2033602%20Bielefeld",
+    "quotes": [
+     "Very friendly service and big portions of tasty food."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20nohut"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（988 条评价）",
+    "Google 4.8 (988 reviews)"
+   ]
   },
   {
    "id": "yalla-habibi-restaurant",
@@ -2106,18 +3634,41 @@
    "price": "€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "沙威玛",
+     "nameEn": "Shawarma",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "沙威玛 Mandi 饭",
+     "nameEn": "Shawarma mandi",
+     "orig": "Schawarma Mandy",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "也门 Mandi 鸡饭",
+     "nameEn": "Chicken mandi",
+     "orig": "Mandy Hähnchen Mit Reis",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "沙威玛拼盘",
+     "nameEn": "Shawarma plate",
+     "orig": "Teller Schawarma",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.8 分（725 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Middle Eastern",
-    "note": "Google 4.8 (725 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2138,14 +3689,29 @@
      "Mandi (3)",
      "homey feeling (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Yalla%20Habibi%20Restaurant%20Kesselbrink%203%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Yalla%20Habibi%20Restaurant%20Kesselbrink%203%2C%2033602%20Bielefeld",
+    "quotes": [
+     "This place has really nice service and food One of the best in Bielefeld",
+     "The having chicken burrito is my favourite, fresh and yummy (:"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Yalla%20Habibi%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（725 条评价）",
+    "Google 4.8 (725 reviews)"
+   ]
   },
   {
    "id": "christos-restaurant",
@@ -2159,18 +3725,41 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "意式奶冻",
+     "nameEn": "Panna Cotta",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "农家拼盘",
+     "nameEn": "Farmer's platter",
+     "orig": "Bauernplatte",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蘑菇奶酪猪里脊",
+     "nameEn": "Pork fillet with mushrooms & cheese",
+     "orig": "Schweinefilet Mit Champions Käse U",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "希腊鸡肉蘑菇",
+     "nameEn": "Chicken with mushrooms",
+     "orig": "Kotopoulo Me Manetaria",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Greek",
-    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2191,14 +3780,28 @@
      "Amuse-bouche (2)",
      "mocha (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Christos%20Restaurant%20Otto-Brenner-Stra%C3%9Fe%2081%2C%2033607%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Christos%20Restaurant%20Otto-Brenner-Stra%C3%9Fe%2081%2C%2033607%20Bielefeld",
+    "quotes": [
+     "Stunning food great service"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Christos%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
   },
   {
    "id": "argentina-steakhouse",
@@ -2212,18 +3815,46 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "烤牛排配烤土豆",
+     "nameEn": "Grilled Steak with Baked Potato",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "沙拉自助",
+     "nameEn": "Salad buffet",
+     "orig": "Salatbuffet",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "双人牛排拼盘",
+     "nameEn": "Steak platter for two",
+     "orig": "Steak Platte Für 2 Personen",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "西冷牛排",
      "nameEn": "Rump steak",
      "must": false
+    },
+    {
+     "name": "马尔贝克红葡萄酒",
+     "nameEn": "Malbec",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：西冷牛排",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Steak house",
-    "note": "Google reviewers often mention: Rump steak",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -2244,14 +3875,28 @@
      "platter for 2 people (2)",
      "Argentine meat (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Argentina%20Steakhouse%20Niederwall%2047%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Argentina%20Steakhouse%20Niederwall%2047%2C%2033602%20Bielefeld",
+    "quotes": [
+     "Price is ok for ok steak and tasty sidedish and good desert."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Argentina%20Steakhouse"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西冷牛排",
+    "Google reviewers often mention: Rump steak"
+   ]
   },
   {
    "id": "habichtshhe-restaurant-event",
@@ -2265,6 +3910,20 @@
    "price": "€€€",
    "dishes": [
     {
+     "name": "意式烤面包",
+     "nameEn": "Bruschetta",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼酱小牛肉",
+     "nameEn": "Vitello Tonnato",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "牛里脊",
      "nameEn": "Beef fillet",
      "must": false
@@ -2273,15 +3932,29 @@
      "name": "炸肉排",
      "nameEn": "Schnitzel",
      "must": false
+    },
+    {
+     "name": "海陆双拼牛菲力",
+     "nameEn": "Surf & turf",
+     "orig": "Rinderfilet Surf & Turf Royal",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "正宗提拉米苏",
+     "nameEn": "Original tiramisu",
+     "orig": "Tiramisu - Originale",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：牛里脊、炸肉排",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Italian",
-    "note": "Google reviewers often mention: Beef fillet, Schnitzel",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2302,14 +3975,33 @@
      "covered terrace (3)",
      "schnitzel (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Habichtsh%C3%B6he%20Restaurant%20%26%20Events%20Bodelschwinghstra%C3%9Fe%2079%2C%2033604%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Habichtsh%C3%B6he%20Restaurant%20%26%20Events%20Bodelschwinghstra%C3%9Fe%2079%2C%2033604%20Bielefeld",
+    "quotes": [
+     "Awesome location and good food as well service"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Habichtsh%C3%B6he%20Restaurant%20%26%20Events"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": false
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：牛里脊、炸肉排",
+    "Google reviewers often mention: Beef fillet, Schnitzel"
+   ]
   },
   {
    "id": "fontana-restaurant",
@@ -2336,15 +4028,36 @@
      "name": "巴尔干烤肉卷",
      "nameEn": "Cevapcici",
      "must": false
+    },
+    {
+     "name": "果仁蜜饼 Baklava",
+     "nameEn": "Baklava",
+     "orig": "Baclava",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "西西里奶酪卷",
+     "nameEn": "Cannoli",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巴尔干烤肉肠配薯条",
+     "nameEn": "Ćevapčići with fries",
+     "orig": "Cevapcici with Fries and Vegetables",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：烤肉拼盘、巴尔干肉馅酥饼 Burek、巴尔干烤肉卷",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Eastern European",
-    "note": "Google reviewers often mention: Grill platter, Burek, Cevapcici",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2365,14 +4078,39 @@
      "Trileçe (2)",
      "ground meat dishes (6)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Fontana%20Restaurant%20Cheruskerstra%C3%9Fe%2082%2C%2033647%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Fontana%20Restaurant%20Cheruskerstra%C3%9Fe%2082%2C%2033647%20Bielefeld",
+    "quotes": [
+     "Perfect food and sweets and very frendly staff👌",
+     "Grill is also super tasty and prices are really good for Germany."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Fontana%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "巴尔干肉馅酥饼 Burek",
+     "nameEn": "Burek",
+     "must": true
+    },
+    {
+     "name": "巴尔干烤肉卷",
+     "nameEn": "Cevapcici",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤肉拼盘、巴尔干肉馅酥饼 Burek、巴尔干烤肉卷",
+    "Google reviewers often mention: Grill platter, Burek, Cevapcici"
+   ]
   },
   {
    "id": "la-bodega",
@@ -2386,18 +4124,41 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "辣味土豆",
+     "nameEn": "Patatas Bravas",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蒜香大虾",
+     "nameEn": "Gambas Al Ajillo",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "帕德龙小青椒",
+     "nameEn": "Pimientos de Padrón",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸鳀鱼",
+     "nameEn": "Boquerones Fritos",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Tapas bar",
-    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2418,14 +4179,28 @@
      "Spanish food (10)",
      "friendly owner (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=La%20Bodega%20Goldstra%C3%9Fe%204%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Bodega%20Goldstra%C3%9Fe%204%2C%2033602%20Bielefeld",
+    "quotes": [
+     "Amazing food , excellent friendly service, lovely atmosphere!!!!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20La%20Bodega"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
   },
   {
    "id": "restaurant-kdw",
@@ -2439,6 +4214,34 @@
    "price": "€€€",
    "dishes": [
     {
+     "name": "烤羊排",
+     "nameEn": "Rack of lamb",
+     "orig": "Lammcarreé",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "三重菲力拼盘",
+     "nameEn": "Fillet trilogy",
+     "orig": "Trilogie Vom Filet",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "自制焦糖布丁",
+     "nameEn": "Homemade crème brûlée",
+     "orig": "Creme Brulee Hausgemacht",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "焗土豆",
+     "nameEn": "Potato gratin",
+     "orig": "Kartoffelgratin",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "牛里脊",
      "nameEn": "Beef fillet",
      "must": false
@@ -2449,13 +4252,13 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：牛里脊、肋眼牛排",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Greek",
-    "note": "Google reviewers often mention: Beef fillet, Entrecôte",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -2476,14 +4279,34 @@
      "cozy interior (2)",
      "Volume (8)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20KDW%20Wertherstra%C3%9Fe%2058%2C%2033615%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20KDW%20Wertherstra%C3%9Fe%2058%2C%2033615%20Bielefeld",
+    "quotes": [
+     "Great service, food, wine and atmosphere.",
+     "Lamb in many forms, fish, and other higher value food."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Restaurant%20KDW"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": false
+    },
+    {
+     "name": "肋眼牛排",
+     "nameEn": "Entrecôte",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：牛里脊、肋眼牛排",
+    "Google reviewers often mention: Beef fillet, Entrecôte"
+   ]
   },
   {
    "id": "syrtaki-bei-meister",
@@ -2497,6 +4320,34 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "牛排",
+     "nameEn": "Steak",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "希腊烤肉配肉串",
+     "nameEn": "Gyros with souvlaki",
+     "orig": "Gyros Mit Suflakispieß",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "希腊酸奶黄瓜酱",
+     "nameEn": "Tzatziki",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "希腊烤肉串",
+     "nameEn": "Souvlaki",
+     "orig": "Suflaki",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "西冷牛排",
      "nameEn": "Rump steak",
      "must": false
@@ -2507,13 +4358,13 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：西冷牛排、烤肉拼盘",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Greek",
-    "note": "Google reviewers often mention: Rump steak, Grill platter",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2534,14 +4385,34 @@
      "grill platter (2)",
      "complimentary dessert (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Syrtaki%20bei%20Meister%20Potsdamer%20Str.%20121%2C%2033719%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Syrtaki%20bei%20Meister%20Potsdamer%20Str.%20121%2C%2033719%20Bielefeld",
+    "quotes": [
+     "Great food quality Very friendly staff Traditional Greek, lovely atmosphere",
+     "Service was good, main dishes were big and tasty."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Syrtaki%20bei%20Meister"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西冷牛排、烤肉拼盘",
+    "Google reviewers often mention: Rump steak, Grill platter"
+   ]
   },
   {
    "id": "medivino-bielefeld",
@@ -2567,16 +4438,32 @@
     {
      "name": "炸鱿鱼",
      "nameEn": "Calamari",
-     "must": false
+     "orig": "Calamares",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼薄片",
+     "nameEn": "Octopus Carpaccio",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "桑格利亚酒",
+     "nameEn": "Sangria",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：金枪鱼酱小牛肉、Tapas、炸鱿鱼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Mediterranean",
-    "note": "Google reviewers often mention: Vitello tonnato, Tapas, Calamari",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2597,14 +4484,38 @@
      "porcini ravioli (3)",
      "pistachio tiramisu (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=MEDIVINO%20-%20Bielefeld%20Klosterpl.%2013%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=MEDIVINO%20-%20Bielefeld%20Klosterpl.%2013%2C%2033602%20Bielefeld",
+    "quotes": [
+     "The food tasted great and was infused with care en thought."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20MEDIVINO%20-%20Bielefeld"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "金枪鱼酱小牛肉",
+     "nameEn": "Vitello tonnato",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "炸鱿鱼",
+     "nameEn": "Calamari",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：金枪鱼酱小牛肉、Tapas、炸鱿鱼",
+    "Google reviewers often mention: Vitello tonnato, Tapas, Calamari"
+   ]
   },
   {
    "id": "beef-and-bun",
@@ -2617,6 +4528,81 @@
    "lng": 8.5283074,
    "price": "€€",
    "dishes": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "焦糖花生芝士蛋糕",
+     "nameEn": "Caramel peanut cheesecake",
+     "orig": "Cheesecake Karamell Und Erdnuss-cr",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼芒果碗",
+     "nameEn": "Salmon mango bowl",
+     "orig": "Lachs Mango Bowl",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "Eggdrop 鸡蛋三明治",
+     "nameEn": "Eggdrop sandwich",
+     "must": false
+    },
+    {
+     "name": "红薯条",
+     "nameEn": "Sweet potato fries",
+     "must": false
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hamburger",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 677,
+    "checked": "2026-12",
+    "topics": [
+     "homemade lemonade (8)",
+     "QR code ordering (16)",
+     "outdoor area (3)",
+     "cheesecake (17)",
+     "Eggdrop sandwich (8)",
+     "vegan burgers (9)",
+     "crispy fries (12)",
+     "crunchy chicken avocado bowl (5)",
+     "sweet potato fries (9)",
+     "crossfit bowl (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Beef%20and%20Bun%20J%C3%B6llenbecker%20Str.%2036%2C%2033613%20Bielefeld",
+    "quotes": [
+     "Excellent service, staff that speaks English and very fasty food.",
+     "It was fresh and the meat was so tasty and burger was juicy!!"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Beef%20and%20Bun"
+   },
+   "dishesTopic": [
     {
      "name": "自制柠檬水",
      "nameEn": "Homemade lemonade",
@@ -2638,41 +4624,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：自制柠檬水、芝士蛋糕、Eggdrop 鸡蛋三明治",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Hamburger",
-    "note": "Google reviewers often mention: Homemade lemonade, Cheesecake, Eggdrop sandwich",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 677,
-    "checked": "2026-12",
-    "topics": [
-     "homemade lemonade (8)",
-     "QR code ordering (16)",
-     "outdoor area (3)",
-     "cheesecake (17)",
-     "Eggdrop sandwich (8)",
-     "vegan burgers (9)",
-     "crispy fries (12)",
-     "crunchy chicken avocado bowl (5)",
-     "sweet potato fries (9)",
-     "crossfit bowl (3)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Beef%20and%20Bun%20J%C3%B6llenbecker%20Str.%2036%2C%2033613%20Bielefeld"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Beef%20and%20Bun"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：自制柠檬水、芝士蛋糕、Eggdrop 鸡蛋三明治",
+    "Google reviewers often mention: Homemade lemonade, Cheesecake, Eggdrop sandwich"
+   ]
   },
   {
    "id": "kostas-restaurant-greek-medi",
@@ -2686,18 +4641,41 @@
    "price": "€€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "前菜拼盘",
+     "nameEn": "Starter plate",
+     "orig": "Vorspeisenteller",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海鲈鱼",
+     "nameEn": "Sea Bass",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤羊排",
+     "nameEn": "Rack of Lamb",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意面",
+     "nameEn": "Pasta",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Greek",
-    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2718,14 +4696,29 @@
      "2-course menu (2)",
      "changing menu (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Kostas%20Restaurant%20greek%20mediterran%20cuisine%20Salzufler%20Str.%20108%2C%2033719%20Bielefeld-Heepen"
+    "url": "https://www.google.com/maps/search/?api=1&query=Kostas%20Restaurant%20greek%20mediterran%20cuisine%20Salzufler%20Str.%20108%2C%2033719%20Bielefeld-Heepen",
+    "quotes": [
+     "Fantastic modern and high-end Greek food and wine.",
+     "Interesting coffee making experience at the table."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Kostas%20Restaurant%20greek%20mediterran%20cuisine"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
   },
   {
    "id": "eiscaf-los-andes",
@@ -2752,15 +4745,36 @@
      "name": "吉事果",
      "nameEn": "Churros",
      "must": false
+    },
+    {
+     "name": "香蕉船",
+     "nameEn": "Banana Split",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "热狗",
+     "nameEn": "Hot Dogs",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "华夫饼配冰淇淋",
+     "nameEn": "Waffles with ice cream",
+     "orig": "Waffeln Und Eis",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：意面冰淇淋、阿根廷馅饼、吉事果",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Ice cream shop",
-    "note": "Google reviewers often mention: Spaghetti ice cream, Empanadas, Churros",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2781,14 +4795,39 @@
      "plum cake (3)",
      "churros (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Eiscaf%C3%A9%20los%20Andes%20Dornberger%20Str.%20274%2C%2033619%20Bielefeld-Hoberge-Uerentrup"
+    "url": "https://www.google.com/maps/search/?api=1&query=Eiscaf%C3%A9%20los%20Andes%20Dornberger%20Str.%20274%2C%2033619%20Bielefeld-Hoberge-Uerentrup",
+    "quotes": [
+     "Lovely place, great food and drinks, lovely lady behind the counter~",
+     "Good coffee and tasty cakes."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Eiscaf%C3%A9%20los%20Andes"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "意面冰淇淋",
+     "nameEn": "Spaghetti ice cream",
+     "must": true
+    },
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "must": true
+    },
+    {
+     "name": "吉事果",
+     "nameEn": "Churros",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：意面冰淇淋、阿根廷馅饼、吉事果",
+    "Google reviewers often mention: Spaghetti ice cream, Empanadas, Churros"
+   ]
   },
   {
    "id": "meryvan-restaurant-caf-loung",
@@ -2801,6 +4840,83 @@
    "lng": 8.5227429,
    "price": "€€",
    "dishes": [
+    {
+     "name": "土耳其饺子",
+     "nameEn": "Manti",
+     "must": true
+    },
+    {
+     "name": "土耳其炒蛋",
+     "nameEn": "Menemen",
+     "must": true
+    },
+    {
+     "name": "果仁蜜饼 Baklava",
+     "nameEn": "Baklava",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其小饺子配酸奶酱",
+     "nameEn": "Turkish manti with yogurt",
+     "orig": "Türkische Manti Mit Joghurtsoße",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "前菜拼盘",
+     "nameEn": "Meze platter",
+     "orig": "Meze Platte",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1165,
+    "checked": "2026-12",
+    "topics": [
+     "Turkish food (64)",
+     "fresh ingredients (110)",
+     "outdoor area (5)",
+     "manti (21)",
+     "gözleme (10)",
+     "Menemen (8)",
+     "baklava (7)",
+     "falafel (9)",
+     "homemade bread (7)",
+     "attentive staff (25)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=meryVAN%20J%C3%B6llenbecker%20Str.%20171%2C%2033613%20Bielefeld",
+    "quotes": [
+     "Yummy food, nice portions, good service",
+     "The breakfast set is great for two people! Definitely try the dessert!"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20meryVAN"
+   },
+   "dishesTopic": [
     {
      "name": "土耳其饺子",
      "nameEn": "Manti",
@@ -2827,41 +4943,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：土耳其饺子、土耳其炒蛋、果仁蜜饼",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Manti, Menemen, Baklava",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 1165,
-    "checked": "2026-12",
-    "topics": [
-     "Turkish food (64)",
-     "fresh ingredients (110)",
-     "outdoor area (5)",
-     "manti (21)",
-     "gözleme (10)",
-     "Menemen (8)",
-     "baklava (7)",
-     "falafel (9)",
-     "homemade bread (7)",
-     "attentive staff (25)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=meryVAN%20J%C3%B6llenbecker%20Str.%20171%2C%2033613%20Bielefeld"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20meryVAN"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：土耳其饺子、土耳其炒蛋、果仁蜜饼",
+    "Google reviewers often mention: Manti, Menemen, Baklava"
+   ]
   },
   {
    "id": "caf-de-mola",
@@ -2880,18 +4965,46 @@
      "must": true
     },
     {
+     "name": "土耳其皇家早餐",
+     "nameEn": "Turkish royal breakfast",
+     "orig": "Kuymak Menemen Sucuk Royal Frühstü",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其早餐",
+     "nameEn": "Turkish breakfast",
+     "orig": "Türkisches Frühstück",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "土耳其炒蛋",
      "nameEn": "Menemen",
      "must": false
+    },
+    {
+     "name": "巴西莓碗",
+     "nameEn": "Acai Bowl",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado Toast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：抹茶、土耳其炒蛋",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Breakfast",
-    "note": "Google reviewers often mention: Matcha, Menemen",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -2919,7 +5032,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Caf%C3%A9%20de%20Mola"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "土耳其炒蛋",
+     "nameEn": "Menemen",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：抹茶、土耳其炒蛋",
+    "Google reviewers often mention: Matcha, Menemen"
+   ]
   },
   {
    "id": "cerdo-breakfast-gelato-club-",
@@ -2938,6 +5067,13 @@
      "must": true
     },
     {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "土耳其炒蛋",
      "nameEn": "Menemen",
      "must": false
@@ -2946,15 +5082,29 @@
      "name": "蛋糕",
      "nameEn": "Cake",
      "must": false
+    },
+    {
+     "name": "意式烘蛋",
+     "nameEn": "Frittata",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "纯素面条冰淇淋",
+     "nameEn": "Vegan spaghetti ice cream",
+     "orig": "Veganes Spaghettieis",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：小面包、土耳其炒蛋、蛋糕",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Breakfast",
-    "note": "Google reviewers often mention: Bread rolls, Menemen, Cake",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2975,14 +5125,38 @@
      "friendly reception (7)",
      "relaxed start to the day (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Cerdo%20%E2%80%A2Breakfast%20%26%20Gelato%20Club%E2%80%A2%20%28Giovanni%20L.%29%20Heeperholz%2010%2C%2033719%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Cerdo%20%E2%80%A2Breakfast%20%26%20Gelato%20Club%E2%80%A2%20%28Giovanni%20L.%29%20Heeperholz%2010%2C%2033719%20Bielefeld",
+    "quotes": [
+     "Excellent breakfast and sandwiches and delicious coffee as well."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Cerdo%20%E2%80%A2Breakfast%20%26%20Gelato%20Club%E2%80%A2%20%28Giovanni%20L.%29"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "小面包",
+     "nameEn": "Bread rolls",
+     "must": true
+    },
+    {
+     "name": "土耳其炒蛋",
+     "nameEn": "Menemen",
+     "must": false
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：小面包、土耳其炒蛋、蛋糕",
+    "Google reviewers often mention: Bread rolls, Menemen, Cake"
+   ]
   },
   {
    "id": "caf-gemach",
@@ -3001,6 +5175,20 @@
      "must": true
     },
     {
+     "name": "自选早餐",
+     "nameEn": "Build-your-own breakfast",
+     "orig": "Frühstück Selbst Zusammengestellt",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "德式芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "orig": "Käsekuchen",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "芝士蛋糕",
      "nameEn": "Cheesecake",
      "must": false
@@ -3009,15 +5197,22 @@
      "name": "贝果",
      "nameEn": "Bagel",
      "must": false
+    },
+    {
+     "name": "蓝莓松饼",
+     "nameEn": "Blueberry Pancakes",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：华夫饼、芝士蛋糕、贝果",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Waffles, Cheesecake, Bagel",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3038,14 +5233,38 @@
      "lovingly presented (8)",
      "bagel (13)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Gemach%20Neust%C3%A4dter%20Str.%2010%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Gemach%20Neust%C3%A4dter%20Str.%2010%2C%2033602%20Bielefeld",
+    "quotes": [
+     "Super helpful and friendly staff, tasty food!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Caf%C3%A9%20Gemach"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": true
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    },
+    {
+     "name": "贝果",
+     "nameEn": "Bagel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：华夫饼、芝士蛋糕、贝果",
+    "Google reviewers often mention: Waffles, Cheesecake, Bagel"
+   ]
   },
   {
    "id": "caf-knstlerei",
@@ -3062,15 +5281,43 @@
      "name": "蛋糕",
      "nameEn": "Cake",
      "must": true
+    },
+    {
+     "name": "贝果",
+     "nameEn": "Bagel",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "馥芮白",
+     "nameEn": "Flat White",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "覆盆子蛋糕",
+     "nameEn": "Raspberry cake",
+     "orig": "Himbeer Torte",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "梨子蛋糕",
+     "nameEn": "Pear cake",
+     "orig": "Birnenkuchen",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：蛋糕",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Cake",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3091,14 +5338,28 @@
      "quiet coffee break (2)",
      "Small bites (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20K%C3%BCnstlerei%20Turmstra%C3%9Fe%2010%2C%2033615%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20K%C3%BCnstlerei%20Turmstra%C3%9Fe%2010%2C%2033615%20Bielefeld",
+    "quotes": [
+     "The cakes and pies were delicious."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Caf%C3%A9%20K%C3%BCnstlerei"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕",
+    "Google reviewers often mention: Cake"
+   ]
   },
   {
    "id": "all-day-caf-bistro-papilio",
@@ -3130,15 +5391,29 @@
      "name": "松饼",
      "nameEn": "Pancakes",
      "must": false
+    },
+    {
+     "name": "蘑菇牛油果煎蛋卷",
+     "nameEn": "Mushroom Omelet with Sliced Avocado",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡蛋仔配冰淇淋",
+     "nameEn": "Bubble waffle with ice cream",
+     "orig": "Bubble-waffel Mit Eis",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：罗马披萨 Pinsa、抹茶、柠檬水",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Pinsa, Matcha, Lemonade",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3159,14 +5434,43 @@
      "pancakes (9)",
      "nice team (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=All-Day-Caf%C3%A9%20%26%20Bistro%20Papilio%20Im%20Marktkauf%2C%20Oldentruper%20Str.%20236%2C%2033719%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=All-Day-Caf%C3%A9%20%26%20Bistro%20Papilio%20Im%20Marktkauf%2C%20Oldentruper%20Str.%20236%2C%2033719%20Bielefeld",
+    "quotes": [
+     "The food and drinks are also very tasty."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20All-Day-Caf%C3%A9%20%26%20Bistro%20Papilio"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "罗马披萨 Pinsa",
+     "nameEn": "Pinsa",
+     "must": true
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "柠檬水",
+     "nameEn": "Lemonade",
+     "must": false
+    },
+    {
+     "name": "松饼",
+     "nameEn": "Pancakes",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：罗马披萨 Pinsa、抹茶、柠檬水",
+    "Google reviewers often mention: Pinsa, Matcha, Lemonade"
+   ]
   },
   {
    "id": "japanische-crepes-bubble-tea",
@@ -3183,15 +5487,43 @@
      "name": "珍珠奶茶",
      "nameEn": "Bubble tea",
      "must": true
+    },
+    {
+     "name": "草莓珍珠奶茶",
+     "nameEn": "Strawberry bubble tea",
+     "orig": "GT Strawberry Bubble Tea",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "油豆腐乌冬",
+     "nameEn": "Kitsune-Udon",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "刨冰",
+     "nameEn": "Shaved Ice",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "奶茶",
+     "nameEn": "Milk Tea",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：珍珠奶茶",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Creperie",
-    "note": "Google reviewers often mention: Bubble tea",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3212,14 +5544,29 @@
      "friendly staff (72)",
      "caramel sauce (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Japanische%20Crepes%20%26%20Bubble%20Tea%20Bahnhofstra%C3%9Fe%2015%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Japanische%20Crepes%20%26%20Bubble%20Tea%20Bahnhofstra%C3%9Fe%2015%2C%2033602%20Bielefeld",
+    "quotes": [
+     "Great selection, friendly staff and tasty food!",
+     "Despite it being a small place, the food is absolutely awesome!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Japanische%20Crepes%20%26%20Bubble%20Tea"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "珍珠奶茶",
+     "nameEn": "Bubble tea",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：珍珠奶茶",
+    "Google reviewers often mention: Bubble tea"
+   ]
   },
   {
    "id": "torsten-schade-cafe-schumach",
@@ -3241,15 +5588,43 @@
      "name": "小面包",
      "nameEn": "Bread rolls",
      "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "大份早餐",
+     "nameEn": "Big breakfast",
+     "orig": "2 X Großes Frühstück",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "菠菜羊奶酪卷",
+     "nameEn": "Spinach & feta strudel",
+     "orig": "Spinat Strudel Mit Schafskäse",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "肉桂慕斯",
+     "nameEn": "Cinnamon mousse",
+     "orig": "Zimtmoussee",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：蛋糕、小面包",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Cake, Bread rolls",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3277,7 +5652,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Torsten%20Schade%20Cafe%20Schumacher"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "小面包",
+     "nameEn": "Bread rolls",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、小面包",
+    "Google reviewers often mention: Cake, Bread rolls"
+   ]
   },
   {
    "id": "the-barley",
@@ -3294,15 +5685,43 @@
      "name": "鸡尾酒",
      "nameEn": "Cocktails",
      "must": true
+    },
+    {
+     "name": "迈泰",
+     "nameEn": "Mai tai",
+     "orig": "Mai Tai Cocktail",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "浓缩咖啡马天尼",
+     "nameEn": "Espresso Martini",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "百香果马天尼",
+     "nameEn": "Passion Fruit Martinis",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "莫斯科骡子",
+     "nameEn": "Moscow Mule",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：鸡尾酒",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bar",
-    "note": "Google reviewers often mention: Cocktails",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3323,14 +5742,28 @@
      "creative drinks (10)",
      "cocktail menu (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=the%20Barley%20Herforder%20Str.%2029%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=the%20Barley%20Herforder%20Str.%2029%2C%2033602%20Bielefeld",
+    "quotes": [
+     "The cocktails are special with a lot of variety and the music as well."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20the%20Barley"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒",
+    "Google reviewers often mention: Cocktails"
+   ]
   },
   {
    "id": "owls-listeningbar-restaurant",
@@ -3346,16 +5779,39 @@
     {
      "name": "肉汁奶酪薯条",
      "nameEn": "Poutine",
-     "must": false
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "中东拼盘 Mezze",
+     "nameEn": "Mezze",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "桑格利亚酒",
+     "nameEn": "Sangria",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "红椒核桃酱",
+     "nameEn": "Muhammara",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：肉汁奶酪薯条",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cocktail bar",
-    "note": "Google reviewers often mention: Poutine",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3376,14 +5832,28 @@
      "beer selection (4)",
      "atmosphere (100)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=OWLs%20Listeningbar%20%26%20Restaurant%20Arndtstra%C3%9Fe%2045%2C%2033615%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=OWLs%20Listeningbar%20%26%20Restaurant%20Arndtstra%C3%9Fe%2045%2C%2033615%20Bielefeld",
+    "quotes": [
+     "Very good food, fast service and reasonable prices."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20OWLs%20Listeningbar%20%26%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "肉汁奶酪薯条",
+     "nameEn": "Poutine",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：肉汁奶酪薯条",
+    "Google reviewers often mention: Poutine"
+   ]
   },
   {
    "id": "irish-pub-bielefeld",
@@ -3397,18 +5867,41 @@
    "price": "€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "健力士 & Kilkenny",
+     "nameEn": "Guinness & Kilkenny",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "苏格兰威士忌",
+     "nameEn": "Scottish Whisky",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "健力士 Hop House 13",
+     "nameEn": "Hop House 13",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.6 分（1,003 条评价）",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Irish pub",
-    "note": "Google 4.6 (1,003 reviews)",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -3429,14 +5922,28 @@
      "english-speaking staff (2)",
      "cozy shop (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Irish%20Pub%20Bielefeld%20Mauerstra%C3%9Fe%2038%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Irish%20Pub%20Bielefeld%20Mauerstra%C3%9Fe%2038%2C%2033602%20Bielefeld",
+    "quotes": [
+     "Nice irish pub that does good food & good drinks at a good price"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Irish%20Pub%20Bielefeld"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（1,003 条评价）",
+    "Google 4.6 (1,003 reviews)"
+   ]
   },
   {
    "id": "die-villa",
@@ -3453,15 +5960,22 @@
      "name": "自制柠檬水",
      "nameEn": "Homemade lemonade",
      "must": false
+    },
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "orig": "Heiße Schokolade",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：自制柠檬水",
+   "note": null,
    "warn": "高峰要等位",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bar",
-    "note": "Google reviewers often mention: Homemade lemonade",
+    "note": null,
     "warn": "Expect a wait at peak times",
     "tip": null,
     "michelin": null
@@ -3489,7 +6003,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Die%20Villa"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：自制柠檬水",
+    "Google reviewers often mention: Homemade lemonade"
+   ]
   },
   {
    "id": "plan-b-bielefeld",
@@ -3516,15 +6041,36 @@
      "name": "薯条",
      "nameEn": "Fries",
      "must": false
+    },
+    {
+     "name": "招牌汉堡",
+     "nameEn": "House burger",
+     "orig": "Plan B Burger",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝士汉堡",
+     "nameEn": "Cheeseburger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡排",
+     "nameEn": "Chicken schnitzel",
+     "orig": "Hähnchenschnitzel",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：汉堡、苹果酒、薯条",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bar",
-    "note": "Google reviewers often mention: Burger, Cider, Fries",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3545,14 +6091,39 @@
      "concerts (2)",
      "rock music (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Plan%20B%20Bielefeld%20Friedrichstra%C3%9Fe%2065%2C%2033615%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Plan%20B%20Bielefeld%20Friedrichstra%C3%9Fe%2065%2C%2033615%20Bielefeld",
+    "quotes": [
+     "Check out their self brewed beer and Schnitzel with fries.",
+     "Friendly personal and tasty food."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Plan%20B%20Bielefeld"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    },
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "must": false
+    },
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：汉堡、苹果酒、薯条",
+    "Google reviewers often mention: Burger, Cider, Fries"
+   ]
   },
   {
    "id": "faces-lounge-bar-bielefeld",
@@ -3569,15 +6140,29 @@
      "name": "鸡尾酒",
      "nameEn": "Cocktails",
      "must": true
+    },
+    {
+     "name": "经典汉堡",
+     "nameEn": "Classic burger",
+     "orig": "Burger Classic",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "白俄罗斯",
+     "nameEn": "White Russian",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：鸡尾酒",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bar",
-    "note": "Google reviewers often mention: Cocktails",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3598,14 +6183,28 @@
      "friendly team (2)",
      "atmosphere (17)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Faces%20Lounge%20%26%20Bar%20-%20Bielefeld%20%40%20L%C3%A9g%C3%A8re%20Hotel%2C%20Neumarkt%202%2C%2033602%20Bielefeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Faces%20Lounge%20%26%20Bar%20-%20Bielefeld%20%40%20L%C3%A9g%C3%A8re%20Hotel%2C%20Neumarkt%202%2C%2033602%20Bielefeld",
+    "quotes": [
+     "Had dinner one night and food was excellent"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E5%8B%92%E8%B4%B9%E5%B0%94%E5%BE%B7%20Faces%20Lounge%20%26%20Bar%20-%20Bielefeld"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒",
+    "Google reviewers often mention: Cocktails"
+   ]
   }
  ]
 }

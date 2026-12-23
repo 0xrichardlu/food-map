@@ -21,18 +21,46 @@
    "price": "€€€€",
    "dishes": [
     {
+     "name": "鱼子酱白黄油西兰花",
+     "nameEn": "Caviar, beurre blanc, broccoli",
+     "orig": "Kaviar Beurre Blanc Brokkoli",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黑森林蛋糕",
+     "nameEn": "Black Forest cake",
+     "orig": "Schwarzwälder Kirsch",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "鱼子酱",
      "nameEn": "Caviar",
      "must": false
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "西拉红葡萄酒",
+     "nameEn": "Shiraz",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林一星，谷歌评论常提到：鱼子酱",
+   "note": "米其林一星",
    "warn": null,
    "tip": null,
    "michelin": "米其林一星 2026",
    "en": {
     "cuisine": "Creative",
-    "note": "MICHELIN 1 Star 2026. Google reviewers often mention: Caviar",
+    "note": "MICHELIN 1 Star 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN 1 Star 2026"
@@ -53,14 +81,29 @@
      "creative cuisine (6)",
      "Michelin-star level (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Shiraz%20Einern%20120%2C%2042279%20Wuppertal"
+    "url": "https://www.google.com/maps/search/?api=1&query=Shiraz%20Einern%20120%2C%2042279%20Wuppertal",
+    "quotes": [
+     "The service, the food, and the wine is a must to pair.",
+     "Tasty food with plenty of off-menu additions."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Shiraz"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "鱼子酱",
+     "nameEn": "Caviar",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：鱼子酱",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Caviar"
+   ]
   },
   {
    "id": "king-s-head-pub",
@@ -74,18 +117,46 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "健力士黑啤",
+     "nameEn": "Guinness Draught",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "大麦酒",
+     "nameEn": "Barley Wine",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "啤酒品鉴",
      "nameEn": "Beer tasting",
      "must": false
+    },
+    {
+     "name": "全日英式早餐",
+     "nameEn": "All Day Full English Breakfast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸鱼薯条",
+     "nameEn": "Fish & Chips",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：啤酒品鉴",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Gastropub",
-    "note": "Google reviewers often mention: Beer tasting",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -106,14 +177,28 @@
      "drink selection (13)",
      "charismatic staff (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=King%27s%20Head%20Pub%20Friedrich-Ebert-Stra%C3%9Fe%2077%2C%2042103%20Wuppertal-Elberfeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=King%27s%20Head%20Pub%20Friedrich-Ebert-Stra%C3%9Fe%2077%2C%2042103%20Wuppertal-Elberfeld",
+    "quotes": [
+     "Very kind Excellent food and beer"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20King%27s%20Head%20Pub"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "啤酒品鉴",
+     "nameEn": "Beer tasting",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：啤酒品鉴",
+    "Google reviewers often mention: Beer tasting"
+   ]
   },
   {
    "id": "gaststtte-michael-nolzen",
@@ -135,15 +220,43 @@
      "name": "西冷牛排",
      "nameEn": "Rump steak",
      "must": false
+    },
+    {
+     "name": "蓝带肉排",
+     "nameEn": "Cordon Bleu",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "猪里脊圆排",
+     "nameEn": "Pork medallions",
+     "orig": "Schweinefiletmedaillons",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "小份煎肉面包配煎土豆",
+     "nameEn": "Small Krüstchen with fried potatoes",
+     "orig": "Krüstchen Kleine Portion Mit Bratk",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蔬菜土豆饼",
+     "nameEn": "Vegetable rösti",
+     "orig": "Gemüserösti Mit Salat",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：烤鹅、西冷牛排",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "German",
-    "note": "Google reviewers often mention: Goose, Rump steak",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -171,7 +284,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Gastst%C3%A4tte%20Michael%20Nolzen"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "烤鹅",
+     "nameEn": "Goose",
+     "must": false
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤鹅、西冷牛排",
+    "Google reviewers often mention: Goose, Rump steak"
+   ]
   },
   {
    "id": "pinocchio",
@@ -195,6 +324,13 @@
      "must": true
     },
     {
+     "name": "肋排无限量",
+     "nameEn": "All-you-can-eat ribs",
+     "orig": "Rippchen all-you-can-eat",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "猪肋排",
      "nameEn": "Spare ribs",
      "must": false
@@ -203,15 +339,22 @@
      "name": "烤肉拼盘",
      "nameEn": "Grill platter",
      "must": false
+    },
+    {
+     "name": "招牌肋排",
+     "nameEn": "House ribs",
+     "orig": "Rippchen Pinocchio In Wuppertal",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：肋排、卷心菜沙拉、猪肋排",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "German",
-    "note": "Google reviewers often mention: Ribs, Coleslaw, Spare ribs",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -232,14 +375,44 @@
      "garlic butter (2)",
      "eating ribs (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Pinocchio%20Holzer%20Str.%2039%2C%2042119%20Wuppertal"
+    "url": "https://www.google.com/maps/search/?api=1&query=Pinocchio%20Holzer%20Str.%2039%2C%2042119%20Wuppertal",
+    "quotes": [
+     "Delicious all you can eat spare-ribs.",
+     "The best food and service!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Pinocchio"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "肋排",
+     "nameEn": "Ribs",
+     "must": true
+    },
+    {
+     "name": "卷心菜沙拉",
+     "nameEn": "Coleslaw",
+     "must": true
+    },
+    {
+     "name": "猪肋排",
+     "nameEn": "Spare ribs",
+     "must": false
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：肋排、卷心菜沙拉、猪肋排",
+    "Google reviewers often mention: Ribs, Coleslaw, Spare ribs"
+   ]
   },
   {
    "id": "kakkoii-sushi-wuppertal",
@@ -258,23 +431,46 @@
      "must": true
     },
     {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "泡菜",
+     "nameEn": "Kimchi",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "寿司拼盘",
+     "nameEn": "Mixed sushi platter",
+     "orig": "Gemischte Sushiplatte",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "三文鱼",
      "nameEn": "Salmon",
      "must": false
     },
     {
-     "name": "煎饺",
-     "nameEn": "Gyoza",
-     "must": false
+     "name": "寿司船自助",
+     "nameEn": "Sushi boat (all you can eat)",
+     "orig": "Sushi Schiff All You Can Eat",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：寿司、三文鱼、煎饺",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Asian",
-    "note": "Google reviewers often mention: Sushi, Salmon, Gyoza",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -295,14 +491,39 @@
      "Gyoza (2)",
      "sushi quality (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Kakkoii%20Sushi%20Wuppertal%20R%C3%B6ttgen%203%2C%2042109%20Wuppertal"
+    "url": "https://www.google.com/maps/search/?api=1&query=Kakkoii%20Sushi%20Wuppertal%20R%C3%B6ttgen%203%2C%2042109%20Wuppertal",
+    "quotes": [
+     "Best Sushi in town , nice atmosphere very polite waitresses and bosses !",
+     "Prices are medium and the quality of the food is nice."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Kakkoii%20Sushi%20Wuppertal"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": false
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：寿司、三文鱼、煎饺",
+    "Google reviewers often mention: Sushi, Salmon, Gyoza"
+   ]
   },
   {
    "id": "osaka-sushi",
@@ -318,21 +539,39 @@
     {
      "name": "煎饺",
      "nameEn": "Gyoza",
-     "must": false
+     "orig": null,
+     "must": true,
+     "src": "menu"
     },
     {
      "name": "泡菜",
      "nameEn": "Kimchi",
-     "must": false
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "红薯卷",
+     "nameEn": "Sweet potato roll",
+     "orig": "Süßkartoffelroll Und Irgendetwas",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：煎饺、泡菜",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Sushi",
-    "note": "Google reviewers often mention: Gyoza, Kimchi",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -353,14 +592,34 @@
      "loving preparation (4)",
      "Pickup (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Osaka%20Sushi%20H%C3%B6fen%2093%2C%2042277%20Wuppertal-Langerfeld-Beyenburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Osaka%20Sushi%20H%C3%B6fen%2093%2C%2042277%20Wuppertal-Langerfeld-Beyenburg",
+    "quotes": [
+     "Also, I very much enjoyed the Gyoza appetizer.",
+     "Excellent food, reasonable prices, very nice staff."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Osaka%20Sushi"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    },
+    {
+     "name": "泡菜",
+     "nameEn": "Kimchi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：煎饺、泡菜",
+    "Google reviewers often mention: Gyoza, Kimchi"
+   ]
   },
   {
    "id": "modu-korean-kitchen",
@@ -382,15 +641,43 @@
      "name": "韩式炸鸡",
      "nameEn": "Korean fried chicken",
      "must": true
+    },
+    {
+     "name": "蔬菜鸡蛋拌饭",
+     "nameEn": "Bibimbap with Vegetables and Egg",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Fried dumplings",
+     "orig": "Fried Dumplings with Side Salad",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "辣炒猪肉",
+     "nameEn": "Spicy Pork",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "韩式炸鸡 & 煎饼",
+     "nameEn": "Korean Fried Chicken and Pancakes",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：韩式刨冰、韩式炸鸡",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Korean",
-    "note": "Google reviewers often mention: Bingsu, Korean fried chicken",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -411,14 +698,34 @@
      "vegan options (6)",
      "Korean beer (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=MODU-Korean%20Kitchen%20Sch%C3%B6ne%20G.%206%2C%2042103%20Wuppertal"
+    "url": "https://www.google.com/maps/search/?api=1&query=MODU-Korean%20Kitchen%20Sch%C3%B6ne%20G.%206%2C%2042103%20Wuppertal",
+    "quotes": [
+     "My boyfriend and I really enjoyed both the restaurant and the food.",
+     "Friendly staff, great atmosphere and very delicious food!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20MODU-Korean%20Kitchen"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "韩式刨冰",
+     "nameEn": "Bingsu",
+     "must": true
+    },
+    {
+     "name": "韩式炸鸡",
+     "nameEn": "Korean fried chicken",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：韩式刨冰、韩式炸鸡",
+    "Google reviewers often mention: Bingsu, Korean fried chicken"
+   ]
   },
   {
    "id": "mu-kii",
@@ -437,9 +744,30 @@
      "must": true
     },
     {
+     "name": "烤鸡",
+     "nameEn": "Grilled chicken",
+     "orig": "Tori No Yaki",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "握寿司",
      "nameEn": "Nigiri",
      "must": false
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "味噌汤",
+     "nameEn": "Miso soup",
+     "orig": "Miso Suppe",
+     "must": false,
+     "src": "menu"
     },
     {
      "name": "自制柠檬水",
@@ -447,13 +775,13 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：Tapas、握寿司、自制柠檬水",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Pan-Asian",
-    "note": "Google reviewers often mention: Tapas, Nigiri, Lemonades",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -474,14 +802,38 @@
      "grilled fish (2)",
      "lemonades (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Mu-Kii%20Neumarkt%201%2C%2042103%20Wuppertal-Elberfeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Mu-Kii%20Neumarkt%201%2C%2042103%20Wuppertal-Elberfeld",
+    "quotes": [
+     "Great food, quick service and reasonable price"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Mu-Kii"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "握寿司",
+     "nameEn": "Nigiri",
+     "must": false
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Lemonades",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Tapas、握寿司、自制柠檬水",
+    "Google reviewers often mention: Tapas, Nigiri, Lemonades"
+   ]
   },
   {
    "id": "fuyu-sushi",
@@ -508,15 +860,36 @@
      "name": "三文鱼",
      "nameEn": "Salmon",
      "must": false
+    },
+    {
+     "name": "麻薯",
+     "nameEn": "Mochi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "味噌汤",
+     "nameEn": "Miso Soup",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼小丸子",
+     "nameEn": "Takoyaki",
+     "orig": "Takoyaki 6 Stk",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：寿司、握寿司、三文鱼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Asian",
-    "note": "Google reviewers often mention: Sushi, Nigiri, Salmon",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -537,14 +910,38 @@
      "vegetarian sushi (2)",
      "free tea (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Fuyu%20Sushi%20Tannenbergstra%C3%9Fe%2036%2C%2042103%20Wuppertal"
+    "url": "https://www.google.com/maps/search/?api=1&query=Fuyu%20Sushi%20Tannenbergstra%C3%9Fe%2036%2C%2042103%20Wuppertal",
+    "quotes": [
+     "Salmon Nigiri was delicious, Chicken Katsu Curry as well as Salmon Maki were OK."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Fuyu%20Sushi"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "握寿司",
+     "nameEn": "Nigiri",
+     "must": false
+    },
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：寿司、握寿司、三文鱼",
+    "Google reviewers often mention: Sushi, Nigiri, Salmon"
+   ]
   },
   {
    "id": "kabayan-filipino-cuisine",
@@ -558,18 +955,41 @@
    "price": "€",
    "dishes": [
     {
+     "name": "菲律宾醋焖鸡",
+     "nameEn": "Chicken Adobo",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "鸡翅",
-     "nameEn": "Chicken wings",
-     "must": false
+     "nameEn": "Chicken Wings",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "刨冰",
+     "nameEn": "Shaved Ice",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛小排",
+     "nameEn": "Short Ribs",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：鸡翅",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Filipino",
-    "note": "Google reviewers often mention: Chicken wings",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -590,14 +1010,29 @@
      "lumpia (3)",
      "soft music (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=kabayan-%20FILIPINO%20CUISINE%20Hofkamp%2099%2C%2042103%20Wuppertal"
+    "url": "https://www.google.com/maps/search/?api=1&query=kabayan-%20FILIPINO%20CUISINE%20Hofkamp%2099%2C%2042103%20Wuppertal",
+    "quotes": [
+     "Really nice food, great prices and super friendly staff!",
+     "The adobo chicken was fantastic with an amazing sauce."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20kabayan-%20FILIPINO%20CUISINE"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡翅",
+     "nameEn": "Chicken wings",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡翅",
+    "Google reviewers often mention: Chicken wings"
+   ]
   },
   {
    "id": "zaiko-premium-sushi-asian-ki",
@@ -610,6 +1045,82 @@
    "lng": 7.1372197,
    "price": "€€",
    "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "双人寿司",
+     "nameEn": "Sushi for two",
+     "orig": "Sushi Für 2",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    },
+    {
+     "name": "寿司拼盘",
+     "nameEn": "Sushi platter",
+     "must": false
+    },
+    {
+     "name": "味噌汤",
+     "nameEn": "Miso Soup",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 493,
+    "checked": "2026-12",
+    "topics": [
+     "sushi (110)",
+     "gyoza (6)",
+     "mochi ice cream (2)",
+     "sushi platter (2)",
+     "great addition to Wuppertal (2)",
+     "edamame (5)",
+     "cash only (2)",
+     "fresh preparation (20)",
+     "attentive staff (5)",
+     "fresh fish (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Zaiko%20Premium%20Sushi%20%26%20Asian%20Kitchen%20Friedrich-Ebert-Stra%C3%9Fe%2049%2C%2042103%20Wuppertal",
+    "quotes": [
+     "I love the food here and staff is very friendly can speak english ."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Zaiko%20Premium%20Sushi%20%26%20Asian%20Kitchen"
+   },
+   "dishesTopic": [
     {
      "name": "寿司",
      "nameEn": "Sushi",
@@ -631,41 +1142,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：寿司、煎饺、寿司拼盘",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Asian",
-    "note": "Google reviewers often mention: Sushi, Gyoza, Sushi platter",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 493,
-    "checked": "2026-12",
-    "topics": [
-     "sushi (110)",
-     "gyoza (6)",
-     "mochi ice cream (2)",
-     "sushi platter (2)",
-     "great addition to Wuppertal (2)",
-     "edamame (5)",
-     "cash only (2)",
-     "fresh preparation (20)",
-     "attentive staff (5)",
-     "fresh fish (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Zaiko%20Premium%20Sushi%20%26%20Asian%20Kitchen%20Friedrich-Ebert-Stra%C3%9Fe%2049%2C%2042103%20Wuppertal"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Zaiko%20Premium%20Sushi%20%26%20Asian%20Kitchen"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：寿司、煎饺、寿司拼盘",
+    "Google reviewers often mention: Sushi, Gyoza, Sushi platter"
+   ]
   },
   {
    "id": "kiro-wuppertal",
@@ -687,15 +1167,43 @@
      "name": "鸭肉",
      "nameEn": "Duck",
      "must": false
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "orig": "Div Sushi",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "饺子",
+     "nameEn": "Dumplings",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冰茶",
+     "nameEn": "Iced Tea",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：越南河粉 Pho、鸭肉",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Sushi",
-    "note": "Google reviewers often mention: Pho, Duck",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -716,14 +1224,34 @@
      "duck (6)",
      "lemongrass beef (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=KIRO%20Wuppertal%20Erbschl%C3%B6er%20Str.%202%2C%2042369%20Wuppertal"
+    "url": "https://www.google.com/maps/search/?api=1&query=KIRO%20Wuppertal%20Erbschl%C3%B6er%20Str.%202%2C%2042369%20Wuppertal",
+    "quotes": [
+     "I ha e tried as well thier lemon grass beef and Anans filled with beef steak.",
+     "Delicious food and very friendly service."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20KIRO%20Wuppertal"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": false
+    },
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：越南河粉 Pho、鸭肉",
+    "Google reviewers often mention: Pho, Duck"
+   ]
   },
   {
    "id": "chang-thai-restaurant",
@@ -737,18 +1265,41 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "泰式辣椒酱炒饭",
+     "nameEn": "Thai chili paste fried rice",
+     "orig": "Kau Pad Num Prik Pau",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "椰汁鸡汤",
+     "nameEn": "Tom kha gai",
+     "orig": "Tom Kha Gai Suppe",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "泰式酸甜炒",
+     "nameEn": "Thai sweet & sour stir-fry",
+     "orig": "Süß-sauer Pad Preuw Waan",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "菲律宾香蕉春卷",
+     "nameEn": "Turon",
+     "orig": "Turon - Lumpiang Saging At Langka",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Thai",
-    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -769,14 +1320,28 @@
      "authentic food (28)",
      "cozy interior (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Chang%20Thai-Restaurant%20Hochstra%C3%9Fe%209%2C%2042105%20Wuppertal-Elberfeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Chang%20Thai-Restaurant%20Hochstra%C3%9Fe%209%2C%2042105%20Wuppertal-Elberfeld",
+    "quotes": [
+     "Delicious food, stellar service and great atmosphere."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Chang%20Thai-Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
   },
   {
    "id": "sushi-bowls-asian-kitchen",
@@ -798,15 +1363,43 @@
      "name": "咖喱香肠",
      "nameEn": "Currywurst",
      "must": false
+    },
+    {
+     "name": "杂碎炒菜",
+     "nameEn": "Chop Suey",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意式辣肠披萨",
+     "nameEn": "Pepperoni Pizza",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "焗烤鸡寿司卷",
+     "nameEn": "Yakitori Baked Roll",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "毛豆沙拉",
+     "nameEn": "Edamame salad",
+     "orig": "Edamame Salat",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：希腊烤肉 Gyros、咖喱香肠",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Asian",
-    "note": "Google reviewers often mention: Gyros, Currywurst",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -827,14 +1420,34 @@
      "salami pizza (2)",
      "gyros and fries (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Sushi%20%26%20Bowls%20Asian%20Kitchen%20Marbodstra%C3%9Fe%201%2C%2042389%20Wuppertal"
+    "url": "https://www.google.com/maps/search/?api=1&query=Sushi%20%26%20Bowls%20Asian%20Kitchen%20Marbodstra%C3%9Fe%201%2C%2042389%20Wuppertal",
+    "quotes": [
+     "Food is very good i think the best in Wuppertal ,place for good eat",
+     "Had pizza and a gyro pita."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Sushi%20%26%20Bowls%20Asian%20Kitchen"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "希腊烤肉 Gyros",
+     "nameEn": "Gyros",
+     "must": true
+    },
+    {
+     "name": "咖喱香肠",
+     "nameEn": "Currywurst",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：希腊烤肉 Gyros、咖喱香肠",
+    "Google reviewers often mention: Gyros, Currywurst"
+   ]
   },
   {
    "id": "x-san-leo",
@@ -851,15 +1464,43 @@
      "name": "雪葩",
      "nameEn": "Sorbet",
      "must": false
+    },
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "卡普里沙拉",
+     "nameEn": "Caprese Salad",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼酱小牛肉",
+     "nameEn": "Vitello Tonnato",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Creme Brulee",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：雪葩",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Italian",
-    "note": "Google reviewers often mention: Sorbet",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null,
@@ -881,14 +1522,28 @@
      "high-quality food (4)",
      "fine dining (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=San%20Leo%20Obergr%C3%BCnewalder%20Str.%207%2C%2042103%20Wuppertal-Elberfeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=San%20Leo%20Obergr%C3%BCnewalder%20Str.%207%2C%2042103%20Wuppertal-Elberfeld",
+    "quotes": [
+     "The Steak was perfectly well done & the suggested wine a nice fitted in tast :-)"
+    ]
    },
    "xhs": {
     "summary": "小红书热门笔记推荐",
     "mentions": [],
     "checked": "2026-12",
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20San%20Leo"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "雪葩",
+     "nameEn": "Sorbet",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：雪葩",
+    "Google reviewers often mention: Sorbet"
+   ]
   },
   {
    "id": "kapadokya-deluxe-restaurant-",
@@ -910,15 +1565,43 @@
      "name": "库纳法甜点",
      "nameEn": "Kunafa",
      "must": true
+    },
+    {
+     "name": "果仁蜜饼 Baklava",
+     "nameEn": "Baklava",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "库纳法芝士甜点",
+     "nameEn": "Künefe",
+     "orig": "Künefe Groß",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛排 Döner 盘",
+     "nameEn": "Steak döner plate",
+     "orig": "Steak Döner Teller",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其煎饼",
+     "nameEn": "Gözleme",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：烤肉拼盘、库纳法甜点",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Turkish",
-    "note": "Google reviewers often mention: Grill platter, Kunafa",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -939,14 +1622,34 @@
      "mini lahmacun (2)",
      "ayran (6)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Kapadokya%20Deluxe%20Restaurant%20Wuppertal%20Neumarkt%2038%2C%2042103%20Wuppertal"
+    "url": "https://www.google.com/maps/search/?api=1&query=Kapadokya%20Deluxe%20Restaurant%20Wuppertal%20Neumarkt%2038%2C%2042103%20Wuppertal",
+    "quotes": [
+     "Good food and great service friendly staff",
+     "Very kind people, reasonable prices and very good food."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Kapadokya%20Deluxe%20Restaurant%20Wuppertal"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "库纳法甜点",
+     "nameEn": "Kunafa",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤肉拼盘、库纳法甜点",
+    "Google reviewers often mention: Grill platter, Kunafa"
+   ]
   },
   {
    "id": "alaturka",
@@ -960,6 +1663,34 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "果仁蜜饼 Baklava",
+     "nameEn": "Baklava",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "阿达纳烤肉配饭",
+     "nameEn": "Adana kebab with rice",
+     "orig": "Adana Kebab Mit Reis",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤大虾",
+     "nameEn": "Grilled prawns",
+     "orig": "Karides İzgara",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力慕斯",
+     "nameEn": "Mousse Au Chocolat",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "烤肉拼盘",
      "nameEn": "Grill platter",
      "must": false
@@ -970,13 +1701,13 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：烤肉拼盘、阿达纳烤串",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Turkish",
-    "note": "Google reviewers often mention: Grill platter, Adana kebab",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -997,14 +1728,34 @@
      "vegetarian dishes (7)",
      "bulgur (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Alaturka%20Luisenstra%C3%9Fe%2063%2C%2042103%20Wuppertal-Elberfeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Alaturka%20Luisenstra%C3%9Fe%2063%2C%2042103%20Wuppertal-Elberfeld",
+    "quotes": [
+     "Very nice location, friendly staff and tasty grilled food.",
+     "Delicious food, excellent service, generous portions, loved it!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Alaturka"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": false
+    },
+    {
+     "name": "阿达纳烤串",
+     "nameEn": "Adana kebab",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤肉拼盘、阿达纳烤串",
+    "Google reviewers often mention: Grill platter, Adana kebab"
+   ]
   },
   {
    "id": "taormina-1979",
@@ -1019,8 +1770,17 @@
    "dishes": [
     {
      "name": "金枪鱼酱小牛肉",
-     "nameEn": "Vitello tonnato",
-     "must": false
+     "nameEn": "Vitello Tonnato",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "乳清奶酪石榴烤面包",
+     "nameEn": "Bruschetta Ricotta E Melograno",
+     "orig": null,
+     "must": true,
+     "src": "menu"
     },
     {
      "name": "松露意面",
@@ -1031,15 +1791,29 @@
      "name": "卡邦尼意面",
      "nameEn": "Carbonara",
      "must": false
+    },
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "orig": "Burrata 2 0",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：金枪鱼酱小牛肉、松露意面、卡邦尼意面",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Sicilian",
-    "note": "Google reviewers often mention: Vitello tonnato, Truffle pasta, Carbonara",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -1060,14 +1834,39 @@
      "wine selection (11)",
      "creative dishes (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Taormina%201979%20S%C3%BCdstra%C3%9Fe%2026%2C%2042103%20Wuppertal"
+    "url": "https://www.google.com/maps/search/?api=1&query=Taormina%201979%20S%C3%BCdstra%C3%9Fe%2026%2C%2042103%20Wuppertal",
+    "quotes": [
+     "Nice place and service, tasty food.",
+     "Great Italian restaurant , variety of Salads, Pizza's and Sweet dishes."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Taormina%201979"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "金枪鱼酱小牛肉",
+     "nameEn": "Vitello tonnato",
+     "must": false
+    },
+    {
+     "name": "松露意面",
+     "nameEn": "Truffle pasta",
+     "must": false
+    },
+    {
+     "name": "卡邦尼意面",
+     "nameEn": "Carbonara",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：金枪鱼酱小牛肉、松露意面、卡邦尼意面",
+    "Google reviewers often mention: Vitello tonnato, Truffle pasta, Carbonara"
+   ]
   },
   {
    "id": "meson-alegria",
@@ -1081,18 +1880,53 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "Tapas 拼盘",
+     "nameEn": "Tapas selection",
+     "orig": "10 Verschiedene Tapas",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鱼肉海鲜饭",
+     "nameEn": "Fish paella",
+     "orig": "Paella de Pescado",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "西冷牛排",
      "nameEn": "Rump steak",
      "must": false
+    },
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Creme Brulee",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛排",
+     "nameEn": "Steak",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "桑格利亚酒",
+     "nameEn": "Sangria",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：西冷牛排",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Spanish",
-    "note": "Google reviewers often mention: Rump steak",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1113,14 +1947,29 @@
      "Rioja (2)",
      "Spanish flair (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Meson%20Alegria%20Briller%20Str.%2019%2C%2042105%20Wuppertal-Elberfeld-West"
+    "url": "https://www.google.com/maps/search/?api=1&query=Meson%20Alegria%20Briller%20Str.%2019%2C%2042105%20Wuppertal-Elberfeld-West",
+    "quotes": [
+     "Delicious food, tapas and main courses of great taste and high quality.",
+     "The service is absolutely amazing and the food as well!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Meson%20Alegria"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西冷牛排",
+    "Google reviewers often mention: Rump steak"
+   ]
   },
   {
    "id": "bens-tacos",
@@ -1137,15 +1986,43 @@
      "name": "法棍",
      "nameEn": "Baguettes",
      "must": true
+    },
+    {
+     "name": "莲花饼干芝士蛋糕",
+     "nameEn": "Lotus Cheesecake",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "梅格斯香肠塔可",
+     "nameEn": "Merguez Taco",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "墨西哥卷",
+     "nameEn": "Burrito",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：法棍",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Fast food",
-    "note": "Google reviewers often mention: Baguettes",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1166,14 +2043,28 @@
      "toasty burger (2)",
      "new concept (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=bens%20tacos.%20Werth%2040%2C%2042275%20Barmen"
+    "url": "https://www.google.com/maps/search/?api=1&query=bens%20tacos.%20Werth%2040%2C%2042275%20Barmen",
+    "quotes": [
+     "Food was very good, definitely recommend the tacos over burgers."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20bens%20tacos."
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "法棍",
+     "nameEn": "Baguettes",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：法棍",
+    "Google reviewers often mention: Baguettes"
+   ]
   },
   {
    "id": "restaurant-kreta-wuppertal",
@@ -1187,18 +2078,46 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "烤猪排拼盘",
+     "nameEn": "Pork steak grill plate",
+     "orig": "Grillteller Schweinesteak",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "希腊酸奶黄瓜酱",
+     "nameEn": "Tzatziki",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "烤肉拼盘",
      "nameEn": "Grill platter",
      "must": false
+    },
+    {
+     "name": "希腊烤肉 & 肉饼",
+     "nameEn": "Gyros Bifteki",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "焗烤 Metaxa 酱希腊烤肉",
+     "nameEn": "Gyros baked in Metaxa sauce",
+     "orig": "Gyros In Metaxasoße Überbacken",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：烤肉拼盘",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Greek",
-    "note": "Google reviewers often mention: Grill platter",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1226,7 +2145,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Restaurant%20Kreta%20Wuppertal"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤肉拼盘",
+    "Google reviewers often mention: Grill platter"
+   ]
   },
   {
    "id": "troja-caf-restaurant",
@@ -1250,23 +2180,41 @@
      "must": true
     },
     {
-     "name": "土耳其炒蛋",
-     "nameEn": "Menemen",
-     "must": false
+     "name": "果仁蜜饼 Baklava",
+     "nameEn": "Baklava",
+     "orig": null,
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "库纳法甜点",
-     "nameEn": "Kunafa",
-     "must": false
+     "name": "小牛肉 Döner 盘",
+     "nameEn": "Veal döner plate",
+     "orig": "Döner Teller Kalb",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "库纳法芝士甜点",
+     "nameEn": "Künefe",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "伊斯坎德尔烤肉",
+     "nameEn": "İskender kebab",
+     "orig": "İskender Kebap",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：烤肉拼盘、旋转烤肉 Döner、土耳其炒蛋",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Middle Eastern",
-    "note": "Google reviewers often mention: Grill platter, Doner kebab, Menemen",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -1287,14 +2235,44 @@
      "Kunafa (3)",
      "cozy interior (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=TROJA%20Caf%C3%A9%20%26%20Restaurant%20Kipdorf%2011%2C%2042103%20Wuppertal-Elberfeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=TROJA%20Caf%C3%A9%20%26%20Restaurant%20Kipdorf%2011%2C%2042103%20Wuppertal-Elberfeld",
+    "quotes": [
+     "Very good food, great selection of Turkish wines and very attentive service",
+     "The menu offers a large variety of option with good prices."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20TROJA%20Caf%C3%A9%20%26%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "土耳其炒蛋",
+     "nameEn": "Menemen",
+     "must": false
+    },
+    {
+     "name": "库纳法甜点",
+     "nameEn": "Kunafa",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤肉拼盘、旋转烤肉 Döner、土耳其炒蛋",
+    "Google reviewers often mention: Grill platter, Doner kebab, Menemen"
+   ]
   },
   {
    "id": "steinofen-pizzeria-aron",
@@ -1321,15 +2299,29 @@
      "name": "纯素披萨",
      "nameEn": "Vegan pizza",
      "must": false
+    },
+    {
+     "name": "萨拉米披萨",
+     "nameEn": "Pizza Salami",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "罗勒海鲜披萨",
+     "nameEn": "Seafood pizza with basil",
+     "orig": "Pizza Mit Meeresfrüchten Und Basil",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：披萨卷、提拉米苏、纯素披萨",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Pizza",
-    "note": "Google reviewers often mention: Pizza rolls, Tiramisu, Vegan pizza",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1350,14 +2342,39 @@
      "handmade pizza (2)",
      "salami pizza (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Steinofen%20Pizzeria%20Aron%20Hufschmiedstra%C3%9Fe%202%2C%2042105%20Wuppertal"
+    "url": "https://www.google.com/maps/search/?api=1&query=Steinofen%20Pizzeria%20Aron%20Hufschmiedstra%C3%9Fe%202%2C%2042105%20Wuppertal",
+    "quotes": [
+     "The food is so delicious and the restaurant is very clean , I reccomend it",
+     "Super pizza and super price"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Steinofen%20Pizzeria%20Aron"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "披萨卷",
+     "nameEn": "Pizza rolls",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    },
+    {
+     "name": "纯素披萨",
+     "nameEn": "Vegan pizza",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：披萨卷、提拉米苏、纯素披萨",
+    "Google reviewers often mention: Pizza rolls, Tiramisu, Vegan pizza"
+   ]
   },
   {
    "id": "da-noi",
@@ -1394,15 +2411,22 @@
      "name": "披萨卷",
      "nameEn": "Pizza rolls",
      "must": false
+    },
+    {
+     "name": "牛肉汉堡",
+     "nameEn": "Beef Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：旋转烤肉 Döner、玛格丽特披萨、炸肉排",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Indian",
-    "note": "Google reviewers often mention: Doner kebab, Pizza Margherita, Schnitzel",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1423,14 +2447,49 @@
      "dürüm (3)",
      "family business (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Da%20Noi%20Beckmannshof%2020%2C%2042275%20Barmen"
+    "url": "https://www.google.com/maps/search/?api=1&query=Da%20Noi%20Beckmannshof%2020%2C%2042275%20Barmen",
+    "quotes": [
+     "Good halal food at reasonable price with good ambiance and friendly staff.",
+     "Good service, nice people, delicious food."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Da%20Noi"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "玛格丽特披萨",
+     "nameEn": "Pizza Margherita",
+     "must": false
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    },
+    {
+     "name": "披萨卷",
+     "nameEn": "Pizza rolls",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：旋转烤肉 Döner、玛格丽特披萨、炸肉排",
+    "Google reviewers often mention: Doner kebab, Pizza Margherita, Schnitzel"
+   ]
   },
   {
    "id": "al-howara",
@@ -1444,23 +2503,46 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "羊肉串",
-     "nameEn": "Lamb skewers",
-     "must": false
+     "name": "传统前菜拼盘",
+     "nameEn": "Traditional mixed starter",
+     "orig": "Mix Traditional Starter",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤鲷鱼",
+     "nameEn": "Grilled sea bream",
+     "orig": "Gegrillte Dorade",
+     "must": true,
+     "src": "menu"
     },
     {
      "name": "烤肉拼盘",
      "nameEn": "Grill platter",
+     "orig": "Grillteller",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸花椰菜",
+     "nameEn": "Fried cauliflower",
+     "orig": "Nr 28 Karnabit",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "羊肉串",
+     "nameEn": "Lamb skewers",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：羊肉串、烤肉拼盘",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Lebanese",
-    "note": "Google reviewers often mention: Lamb skewers, Grill platter",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1481,14 +2563,33 @@
      "appetizer platter (15)",
      "Arabic style (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Al%20Howara%20Bembergstra%C3%9Fe%2020%2C%2042103%20Wuppertal-Elberfeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Al%20Howara%20Bembergstra%C3%9Fe%2020%2C%2042103%20Wuppertal-Elberfeld",
+    "quotes": [
+     "Tasty food, very generous portions and the prices are suitable."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Al%20Howara"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "羊肉串",
+     "nameEn": "Lamb skewers",
+     "must": false
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：羊肉串、烤肉拼盘",
+    "Google reviewers often mention: Lamb skewers, Grill platter"
+   ]
   },
   {
    "id": "belchicken-wuppertal",
@@ -1512,18 +2613,39 @@
      "must": true
     },
     {
+     "name": "辣鸡翅桶",
+     "nameEn": "Hot Wings Bucket",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "照烧鸡",
+     "nameEn": "Teriyaki chicken",
+     "orig": "Hähnchen Teriyaki",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "脆皮鸡",
      "nameEn": "Crispy chicken",
      "must": false
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：薯条、汉堡、脆皮鸡",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Pizza takeaway",
-    "note": "Google reviewers often mention: Fries, Burger, Crispy chicken",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1544,14 +2666,39 @@
      "clean restrooms (4)",
      "wraps (6)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Belchicken%20Robertstra%C3%9Fe%201%2C%2042107%20Wuppertal"
+    "url": "https://www.google.com/maps/search/?api=1&query=Belchicken%20Robertstra%C3%9Fe%201%2C%2042107%20Wuppertal",
+    "quotes": [
+     "The quality and layout of the place is far above a fast food restaurant.",
+     "Very good chicken, tastes like real food not like KFC."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Belchicken"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "must": true
+    },
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    },
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：薯条、汉堡、脆皮鸡",
+    "Google reviewers often mention: Fries, Burger, Crispy chicken"
+   ]
   },
   {
    "id": "esskultrk",
@@ -1568,15 +2715,50 @@
      "name": "三道菜套餐",
      "nameEn": "3-course menu",
      "must": true
+    },
+    {
+     "name": "鸭胸",
+     "nameEn": "Duck Breast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪拼盘",
+     "nameEn": "Cheese plate",
+     "orig": "Käseteller",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "红扁豆汤",
+     "nameEn": "Red lentil soup",
+     "orig": "Rotes Linsensüppchen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冰茶",
+     "nameEn": "Iced Tea",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：三道菜套餐",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Fusion",
-    "note": "Google reviewers often mention: 3-course menu",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1597,14 +2779,28 @@
      "finely balanced dishes (2)",
      "Turkish hospitality (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Esskult%C3%BCrk%20Besenbruchstra%C3%9Fe%207%2C%2042285%20Barmen"
+    "url": "https://www.google.com/maps/search/?api=1&query=Esskult%C3%BCrk%20Besenbruchstra%C3%9Fe%207%2C%2042285%20Barmen",
+    "quotes": [
+     "Unique/delicious food, impeccable service, very quiet and enjoyable environment."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Esskult%C3%BCrk"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "三道菜套餐",
+     "nameEn": "3-course menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：三道菜套餐",
+    "Google reviewers often mention: 3-course menu"
+   ]
   },
   {
    "id": "delhi-roma",
@@ -1618,18 +2814,46 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "印度烤饼",
+     "nameEn": "Naan",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黄油坦都里鸡",
+     "nameEn": "Butter Tandoori Chicken",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸花椰菜 Pakora",
+     "nameEn": "Gobi Pakoras",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "扁豆汤",
+     "nameEn": "Lentil soup",
+     "orig": "Linsensuppe",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "芒果拉西",
      "nameEn": "Mango lassi",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：芒果拉西",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Indian",
-    "note": "Google reviewers often mention: Mango lassi",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1650,14 +2874,29 @@
      "mango lassi (7)",
      "fresh ingredients (11)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Delhi-Roma%20Friedrich-Ebert-Stra%C3%9Fe%2037%2C%2042103%20Wuppertal-Elberfeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Delhi-Roma%20Friedrich-Ebert-Stra%C3%9Fe%2037%2C%2042103%20Wuppertal-Elberfeld",
+    "quotes": [
+     "We ordered Prawn Biryani and Veg Korma with Naan (Bread)",
+     "Beautiful ambiance Great service Excellent location Yummy food Affordable price"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Delhi-Roma"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "芒果拉西",
+     "nameEn": "Mango lassi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：芒果拉西",
+    "Google reviewers often mention: Mango lassi"
+   ]
   },
   {
    "id": "pirus",
@@ -1671,23 +2910,46 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "希腊肉饼盘",
+     "nameEn": "Bifteki plate",
+     "orig": "Bifteki Teller",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "orig": "Grillteller",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "维也纳炸小牛排",
      "nameEn": "Wiener Schnitzel",
      "must": false
     },
     {
-     "name": "烤肉拼盘",
-     "nameEn": "Grill platter",
-     "must": false
+     "name": "Metaxa 白兰地酱煎锅",
+     "nameEn": "Metaxa pan",
+     "orig": "Metaxapfanne",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "希腊烤串",
+     "nameEn": "Souvlaki",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：维也纳炸小牛排、烤肉拼盘",
+   "note": null,
    "warn": "只收现金",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Greek",
-    "note": "Google reviewers often mention: Wiener Schnitzel, Grill platter",
+    "note": null,
     "warn": "Cash only",
     "tip": null,
     "michelin": null
@@ -1708,14 +2970,34 @@
      "Grill platter (4)",
      "attentive staff (14)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Pir%C3%A4us%20H%C3%B6hne%2099%2C%2042275%20Barmen"
+    "url": "https://www.google.com/maps/search/?api=1&query=Pir%C3%A4us%20H%C3%B6hne%2099%2C%2042275%20Barmen",
+    "quotes": [
+     "Very nice waiters, amazing food, good price",
+     "Very pleasant restaurant and food and wine 😍"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Pir%C3%A4us"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "维也纳炸小牛排",
+     "nameEn": "Wiener Schnitzel",
+     "must": false
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：维也纳炸小牛排、烤肉拼盘",
+    "Google reviewers often mention: Wiener Schnitzel, Grill platter"
+   ]
   },
   {
    "id": "essen-z-restaurant-am-jgerha",
@@ -1734,18 +3016,46 @@
      "must": true
     },
     {
+     "name": "烤鹅配紫甘蓝和土豆丸",
+     "nameEn": "Goose with red cabbage & dumplings",
+     "orig": "Gans Mit Rotkohl Und Knödel",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "焗土豆",
+     "nameEn": "Potato gratin",
+     "orig": "Kartoffelgratin",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "维也纳炸小牛排",
      "nameEn": "Wiener Schnitzel",
      "must": false
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "黑安格斯牛菲力",
+     "nameEn": "Black Angus beef fillet",
+     "orig": "Rinderfilet Black Angus",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：烤鹅、维也纳炸小牛排",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Fine dining",
-    "note": "Google reviewers often mention: Goose, Wiener Schnitzel",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1773,7 +3083,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Essen%27z%20Restaurant%20am%20J%C3%A4gerhaus"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "烤鹅",
+     "nameEn": "Goose",
+     "must": true
+    },
+    {
+     "name": "维也纳炸小牛排",
+     "nameEn": "Wiener Schnitzel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤鹅、维也纳炸小牛排",
+    "Google reviewers often mention: Goose, Wiener Schnitzel"
+   ]
   },
   {
    "id": "levanthia",
@@ -1786,6 +3112,84 @@
    "lng": 7.1811865,
    "price": "€€",
    "dishes": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "牛排",
+     "nameEn": "Steak",
+     "must": true
+    },
+    {
+     "name": "黎巴嫩炸肉丸",
+     "nameEn": "Kibbeh",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鹰嘴豆泥",
+     "nameEn": "Hummus",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "综合烤肉拼盘",
+     "nameEn": "Mixed grill plate",
+     "orig": "Mix Grill Teller",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巴勒斯坦洋葱烤鸡卷",
+     "nameEn": "Musakhan",
+     "orig": "Musakhan Vorspeise",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Middle Eastern",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 688,
+    "checked": "2026-12",
+    "topics": [
+     "tapas (32)",
+     "meat skewers (10)",
+     "steak (21)",
+     "terrace (11)",
+     "goose menu (2)",
+     "homemade bread (3)",
+     "sangria (2)",
+     "fish soup (2)",
+     "First Communion celebration (2)",
+     "3-course menu (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Levanthia%20Hatzfelder%20Str.%2041%2C%2042281%20Barmen",
+    "quotes": [
+     "The Eastern food was very delicious and full of authentic flavors."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Levanthia"
+   },
+   "dishesTopic": [
     {
      "name": "Tapas",
      "nameEn": "Tapas",
@@ -1812,41 +3216,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：Tapas、牛排、自制面包",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Middle Eastern",
-    "note": "Google reviewers often mention: Tapas, Steak, Homemade bread",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 688,
-    "checked": "2026-12",
-    "topics": [
-     "tapas (32)",
-     "meat skewers (10)",
-     "steak (21)",
-     "terrace (11)",
-     "goose menu (2)",
-     "homemade bread (3)",
-     "sangria (2)",
-     "fish soup (2)",
-     "First Communion celebration (2)",
-     "3-course menu (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Levanthia%20Hatzfelder%20Str.%2041%2C%2042281%20Barmen"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Levanthia"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：Tapas、牛排、自制面包",
+    "Google reviewers often mention: Tapas, Steak, Homemade bread"
+   ]
   },
   {
    "id": "60-seconds-to-napoli-wuppert",
@@ -1868,15 +3241,43 @@
      "name": "那不勒斯披萨",
      "nameEn": "Neapolitan pizza",
      "must": true
+    },
+    {
+     "name": "意式前菜拼盘",
+     "nameEn": "Mixed Antipasti",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自制提拉米苏",
+     "nameEn": "Homemade tiramisu",
+     "orig": "Hausgemachtes Tiramisu",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意式烤面包拼盘",
+     "nameEn": "Bruschetta selection",
+     "orig": "Best Of Bruschetta",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：布拉塔奶酪、那不勒斯披萨",
+   "note": null,
    "warn": "高峰要等位",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Burrata, Neapolitan pizza",
+    "note": null,
     "warn": "Expect a wait at peak times",
     "tip": null,
     "michelin": null
@@ -1897,14 +3298,34 @@
      "vegan options (68)",
      "wait time (199)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=60%20Seconds%20to%20napoli%20Wuppertal%20Alte%20Freiheit%2024A%2C%2042103%20Wuppertal"
+    "url": "https://www.google.com/maps/search/?api=1&query=60%20Seconds%20to%20napoli%20Wuppertal%20Alte%20Freiheit%2024A%2C%2042103%20Wuppertal",
+    "quotes": [
+     "Great Date Place, Food was good, music wasn’t too loud and friendly staff.",
+     "Great service, tasty food and fun location under the Schwebebahn"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%2060%20Seconds%20to%20napoli%20Wuppertal"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": true
+    },
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：布拉塔奶酪、那不勒斯披萨",
+    "Google reviewers often mention: Burrata, Neapolitan pizza"
+   ]
   },
   {
    "id": "kriegsfuss",
@@ -1917,6 +3338,13 @@
    "lng": 7.1635403,
    "price": "€€",
    "dishes": [
+    {
+     "name": "牛胸肉汉堡配迷迭香薯条",
+     "nameEn": "Brisket burger with rosemary fries",
+     "orig": "Brisket Burger Mit Rosmarin Pommes",
+     "must": true,
+     "src": "menu"
+    },
     {
      "name": "烤鹅",
      "nameEn": "Goose",
@@ -1931,15 +3359,29 @@
      "name": "汉堡",
      "nameEn": "Burger",
      "must": false
+    },
+    {
+     "name": "手撕牛肉汉堡",
+     "nameEn": "Pulled Beef Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "雪葩",
+     "nameEn": "Sorbet",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：烤鹅、华夫饼、汉堡",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Modern European",
-    "note": "Google reviewers often mention: Goose, Waffles, Burger",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1967,7 +3409,28 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20kriegsfuss"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "烤鹅",
+     "nameEn": "Goose",
+     "must": false
+    },
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": false
+    },
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤鹅、华夫饼、汉堡",
+    "Google reviewers often mention: Goose, Waffles, Burger"
+   ]
   },
   {
    "id": "baro-welt-restaurant",
@@ -1981,18 +3444,39 @@
    "price": "€€€",
    "dishes": [
     {
+     "name": "美式汉堡",
+     "nameEn": "USA Burger",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "西冷牛排",
      "nameEn": "Rump steak",
      "must": false
+    },
+    {
+     "name": "黑安格斯 T 骨牛排",
+     "nameEn": "T-Bone Black Angus",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "T 骨牛排",
+     "nameEn": "T-Bone Steak",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：西冷牛排",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "European",
-    "note": "Google reviewers often mention: Rump steak",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2013,14 +3497,29 @@
      "great addition to Wuppertal (2)",
      "side dishes (35)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=BARO%20Welt%20Restaurant%20Neumarkt%2010%2C%2042103%20Wuppertal"
+    "url": "https://www.google.com/maps/search/?api=1&query=BARO%20Welt%20Restaurant%20Neumarkt%2010%2C%2042103%20Wuppertal",
+    "quotes": [
+     "Our steak (and other meals) were tasty and they offer kid-friendly options.",
+     "Does not accept credit cards, steaks are the main food"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20BARO%20Welt%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西冷牛排",
+    "Google reviewers often mention: Rump steak"
+   ]
   },
   {
    "id": "restaurant-mamounia",
@@ -2034,18 +3533,41 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "鹰嘴豆泥",
+     "nameEn": "Hummus",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "茄子烤肉串",
+     "nameEn": "Eggplant Kabab",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "黎巴嫩啤酒",
+     "nameEn": "Lebanese Beer",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.7 分（472 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Middle Eastern",
-    "note": "Google 4.7 (472 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2066,14 +3588,29 @@
      "attentive staff (6)",
      "cozy place (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Mamounia%20Hansastra%C3%9Fe%2089%2C%2042109%20Wuppertal-Uellendahl-Katernberg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Mamounia%20Hansastra%C3%9Fe%2089%2C%2042109%20Wuppertal-Uellendahl-Katernberg",
+    "quotes": [
+     "Very tasty, good prices, warm Cosy room and great service.",
+     "Good, taste and honest food, friendly staff and a very chilled atmoshere."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Restaurant%20Mamounia"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（472 条评价）",
+    "Google 4.7 (472 reviews)"
+   ]
   },
   {
    "id": "dimis-greek-house",
@@ -2095,15 +3632,43 @@
      "name": "卷心菜沙拉",
      "nameEn": "Coleslaw",
      "must": false
+    },
+    {
+     "name": "牛肉汉堡",
+     "nameEn": "Beef Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "希腊烤串",
+     "nameEn": "Souvlaki",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "希腊烤肉盘",
+     "nameEn": "Gyros plate",
+     "orig": "Gyros Teller",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "咖喱香肠配薯条",
+     "nameEn": "Currywurst with fries",
+     "orig": "Currywurst Mit Pommes Frites",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：咖喱香肠、卷心菜沙拉",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Greek",
-    "note": "Google reviewers often mention: Currywurst, Coleslaw",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2124,14 +3689,34 @@
      "gyros meat (2)",
      "pork (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Dimi%E2%80%98s%20Greek%20House%20Fischertal%2048%2C%2042287%20Barmen"
+    "url": "https://www.google.com/maps/search/?api=1&query=Dimi%E2%80%98s%20Greek%20House%20Fischertal%2048%2C%2042287%20Barmen",
+    "quotes": [
+     "Very good and tasty food !",
+     "Very nice and strong taste of the foods"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Dimi%E2%80%98s%20Greek%20House"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "咖喱香肠",
+     "nameEn": "Currywurst",
+     "must": false
+    },
+    {
+     "name": "卷心菜沙拉",
+     "nameEn": "Coleslaw",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：咖喱香肠、卷心菜沙拉",
+    "Google reviewers often mention: Currywurst, Coleslaw"
+   ]
   },
   {
    "id": "mama-africa-restaurant",
@@ -2148,15 +3733,43 @@
      "name": "西非富富",
      "nameEn": "Fufu",
      "must": true
+    },
+    {
+     "name": "牛肉配炸大蕉",
+     "nameEn": "Beef Dodo",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸大蕉",
+     "nameEn": "Fried Plantain",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "山药配蔬菜",
+     "nameEn": "Yam with vegetables",
+     "orig": "Yam Mit Vegetables",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "山药泥 Fufu",
+     "nameEn": "Poundo Yam Fufu",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：西非富富",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "African",
-    "note": "Google reviewers often mention: Fufu",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2177,14 +3790,29 @@
      "explanation of the dishes (4)",
      "authentic food (11)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Mama%20Africa%20Restaurant%20Schwarzbach%2084%2C%2042277%20Wuppertal"
+    "url": "https://www.google.com/maps/search/?api=1&query=Mama%20Africa%20Restaurant%20Schwarzbach%2084%2C%2042277%20Wuppertal",
+    "quotes": [
+     "The Service was good The food tastes good.",
+     "We were there as a group and got a buffet to try the different dishes."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Mama%20Africa%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "西非富富",
+     "nameEn": "Fufu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西非富富",
+    "Google reviewers often mention: Fufu"
+   ]
   },
   {
    "id": "jey-jey-s-tapas-mehr",
@@ -2198,18 +3826,46 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "Tapas 拼盘",
+     "nameEn": "Tapas platter",
+     "orig": "Tapasplatte",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "双人海鲜饭",
+     "nameEn": "Paella for two",
+     "orig": "Paella Für 2 Personen",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "西冷牛排",
      "nameEn": "Rump steak",
      "must": false
+    },
+    {
+     "name": "西班牙土豆蛋饼",
+     "nameEn": "Tortilla",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "加泰罗尼亚焦糖布丁",
+     "nameEn": "Crema Catalana",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：西冷牛排",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Spanish",
-    "note": "Google reviewers often mention: Rump steak",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2230,14 +3886,28 @@
      "attentive staff (7)",
      "fish dishes (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Jey%20Jey%27s%20Tapas%20%26%20mehr%20Aue%2056%20direkt%20an%20der%2C%20B7%2C%2042103%20Wuppertal"
+    "url": "https://www.google.com/maps/search/?api=1&query=Jey%20Jey%27s%20Tapas%20%26%20mehr%20Aue%2056%20direkt%20an%20der%2C%20B7%2C%2042103%20Wuppertal",
+    "quotes": [
+     "Asa main dish I had Pasta which was also delicious."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Jey%20Jey%27s%20Tapas%20%26%20mehr"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西冷牛排",
+    "Google reviewers often mention: Rump steak"
+   ]
   },
   {
    "id": "hdmona-eritreisches-thiopisc",
@@ -2251,18 +3921,20 @@
    "price": "€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "埃塞俄比亚拼盘配英杰拉",
+     "nameEn": "Ethiopian platter with injera",
+     "orig": "Äthiopische Platte Mit Injera Flad",
+     "must": true,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Ethiopian",
-    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2283,14 +3955,29 @@
      "cocktails (2)",
      "Warm welcome (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=HDMONA%20Eritreisches%20/%20%C3%84thiopisches%20Restaurant%20%26%20Bar%20Rudolfstra%C3%9Fe%20145%2C%2042285%20Barmen"
+    "url": "https://www.google.com/maps/search/?api=1&query=HDMONA%20Eritreisches%20/%20%C3%84thiopisches%20Restaurant%20%26%20Bar%20Rudolfstra%C3%9Fe%20145%2C%2042285%20Barmen",
+    "quotes": [
+     "Good food, nice staff, funky music.",
+     "Delicious food, friendly service."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20HDMONA%20Eritreisches%20/%20%C3%84thiopisches%20Restaurant%20%26%20Bar"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
   },
   {
    "id": "ganesh",
@@ -2304,18 +3991,46 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "印度套餐 Thali",
+     "nameEn": "Thali",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "南瓜汤",
+     "nameEn": "Butternut Squash Soup",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "坦都里烤鸡",
+     "nameEn": "Tandoori Chicken",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芒果马斯卡彭慕斯",
+     "nameEn": "Mango Mascarpone Mousse",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "拉西",
      "nameEn": "Lassi",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：拉西",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Indian",
-    "note": "Google reviewers often mention: Lassi",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2336,14 +4051,29 @@
      "vegetarian dishes (6)",
      "cozy restaurant (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Ganesh%20W%C3%BClfrather%20Str.%2017%2C%2042105%20Wuppertal"
+    "url": "https://www.google.com/maps/search/?api=1&query=Ganesh%20W%C3%BClfrather%20Str.%2017%2C%2042105%20Wuppertal",
+    "quotes": [
+     "The food taste really good and the Service is on top!!!!",
+     "The chicken leg briyani was really good with so much flavor."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Ganesh"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "拉西",
+     "nameEn": "Lassi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：拉西",
+    "Google reviewers often mention: Lassi"
+   ]
   },
   {
    "id": "restaurant-marines",
@@ -2360,15 +4090,50 @@
      "name": "Tapas",
      "nameEn": "Tapas",
      "must": false
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸭胸",
+     "nameEn": "Duck breast",
+     "orig": "Entenbrust",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "菠萝薄片",
+     "nameEn": "Pineapple carpaccio",
+     "orig": "Ananas Carpaccio",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "梨子羊奶酪挞",
+     "nameEn": "Pear & goat cheese tart",
+     "orig": "Birnen-ziegenkäse-tarta",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "德国起泡酒",
+     "nameEn": "German sparkling wine",
+     "orig": "Deutscher Schaumwein",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：Tapas",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Tapas",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2396,7 +4161,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Restaurant%20Marines"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Tapas",
+    "Google reviewers often mention: Tapas"
+   ]
   },
   {
    "id": "bukhara-zentralasiatische-kc",
@@ -2420,6 +4196,20 @@
      "must": true
     },
     {
+     "name": "抓饭",
+     "nameEn": "Plov",
+     "orig": "Plow Tee Salat Und Kulcha",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "阿富汗抓饭",
+     "nameEn": "Kabuli pulao",
+     "orig": "Qabuli Palaw",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "新疆拌面 Laghman",
      "nameEn": "Lagman",
      "must": false
@@ -2430,13 +4220,13 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：手抓饭、土耳其饺子、新疆拌面 Laghman",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Middle Eastern",
-    "note": "Google reviewers often mention: Plov, Manti, Lagman",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2464,7 +4254,33 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Bukhara%20Zentralasiatische%20K%C3%BCche"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "手抓饭",
+     "nameEn": "Plov",
+     "must": true
+    },
+    {
+     "name": "土耳其饺子",
+     "nameEn": "Manti",
+     "must": true
+    },
+    {
+     "name": "新疆拌面 Laghman",
+     "nameEn": "Lagman",
+     "must": false
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：手抓饭、土耳其饺子、新疆拌面 Laghman",
+    "Google reviewers often mention: Plov, Manti, Lagman"
+   ]
   },
   {
    "id": "caf-du-congo",
@@ -2478,18 +4294,48 @@
    "price": "€€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "orig": "Jakobsmuscheln",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "生蚝",
+     "nameEn": "Oysters",
+     "orig": "Austern",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "肉酱意面",
+     "nameEn": "Spaghetti Bolognese",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "金汤力",
+     "nameEn": "Gin Tonic",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.4 分（672 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Modern European",
-    "note": "Google 4.4 (672 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2510,14 +4356,29 @@
      "cool location (2)",
      "food quality (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20du%20Congo%20Luisenstra%C3%9Fe%20118%2C%2042103%20Wuppertal-Elberfeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20du%20Congo%20Luisenstra%C3%9Fe%20118%2C%2042103%20Wuppertal-Elberfeld",
+    "quotes": [
+     "Small place, very comfortable atmosphere, good service and excellent food!",
+     "Tasty dishes and good people working there..."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Caf%C3%A9%20du%20Congo"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.4 分（672 条评价）",
+    "Google 4.4 (672 reviews)"
+   ]
   },
   {
    "id": "born-caf-im-hause-vom-cleff",
@@ -2541,18 +4402,39 @@
      "must": true
     },
     {
+     "name": "双人早餐",
+     "nameEn": "Breakfast for two",
+     "orig": "Frühstück Für Zwei",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "火焰薄饼",
      "nameEn": "Flammkuchen",
      "must": false
+    },
+    {
+     "name": "卡普里沙拉",
+     "nameEn": "Caprese Salad",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烟熏三文鱼",
+     "nameEn": "Smoked Salmon",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：蛋糕、华夫饼、火焰薄饼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Cake, Waffles, Flammkuchen",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2573,14 +4455,39 @@
      "attentive staff (29)",
      "walnut bread (7)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=BORN%20Caf%C3%A9%20im%20Hause%20vom%20Cleff%20Schorfer%20Str.%207%2C%2042349%20Wuppertal"
+    "url": "https://www.google.com/maps/search/?api=1&query=BORN%20Caf%C3%A9%20im%20Hause%20vom%20Cleff%20Schorfer%20Str.%207%2C%2042349%20Wuppertal",
+    "quotes": [
+     "Super friendly service and amazing homemade dishes.",
+     "With great service and the food is delicious"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20BORN%20Caf%C3%A9%20im%20Hause%20vom%20Cleff"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": true
+    },
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、华夫饼、火焰薄饼",
+    "Google reviewers often mention: Cake, Waffles, Flammkuchen"
+   ]
   },
   {
    "id": "kivamo-kaffeersterei",
@@ -2626,14 +4533,29 @@
      "coffee tasting (2)",
      "fresh beans (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=KIVAMO%20Kaffeer%C3%B6sterei%20Uellendahler%20Str.%20312%2C%2042109%20Wuppertal-Uellendahl-Katernberg"
+    "url": "https://www.google.com/maps/search/?api=1&query=KIVAMO%20Kaffeer%C3%B6sterei%20Uellendahler%20Str.%20312%2C%2042109%20Wuppertal-Uellendahl-Katernberg",
+    "quotes": [
+     "They have a wide range of tasty beans, fresh roasted in the location.",
+     "This is the only place I found good coffee in Wuppertal."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20KIVAMO%20Kaffeer%C3%B6sterei"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：卡布奇诺",
+    "Google reviewers often mention: Cappuccino"
+   ]
   },
   {
    "id": "makki-orientalische-sigkeite",
@@ -2647,6 +4569,27 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "果仁蜜饼 Baklava",
+     "nameEn": "Baklava",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "阿拉伯甜点拼盘",
+     "nameEn": "Mixed sweets",
+     "orig": "حلو مشكل",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芝士库纳法",
+     "nameEn": "Künefe with cheese",
+     "orig": "Künefe Mit Käse",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "果仁蜜饼",
      "nameEn": "Baklava",
      "must": false
@@ -2655,15 +4598,22 @@
      "name": "甜点",
      "nameEn": "Desserts",
      "must": false
+    },
+    {
+     "name": "婚礼蛋糕",
+     "nameEn": "Wedding Cake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：果仁蜜饼、甜点",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bakery",
-    "note": "Google reviewers often mention: Baklava, Desserts",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2691,7 +4641,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Makki%20orientalische%20S%C3%BC%C3%9Figkeiten"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": false
+    },
+    {
+     "name": "甜点",
+     "nameEn": "Desserts",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：果仁蜜饼、甜点",
+    "Google reviewers often mention: Baklava, Desserts"
+   ]
   },
   {
    "id": "milia-s-coffee",
@@ -2715,18 +4681,39 @@
      "must": true
     },
     {
+     "name": "炼奶咖啡",
+     "nameEn": "Café bombón",
+     "orig": "Cafe Bonbon",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "拿铁玛奇朵",
+     "nameEn": "Latte Macchiato",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "印度奶茶",
      "nameEn": "Chai latte",
      "must": false
+    },
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownie",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：卡布奇诺、蛋糕、印度奶茶",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Cappuccino, Cake, Chai latte",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2747,14 +4734,38 @@
      "Andalusian cortado (2)",
      "vegan carrot cake (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Milia%27s%20Coffee%20Kirchstra%C3%9Fe%2010%2C%2042103%20Wuppertal-Elberfeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Milia%27s%20Coffee%20Kirchstra%C3%9Fe%2010%2C%2042103%20Wuppertal-Elberfeld",
+    "quotes": [
+     "Cosy place, lovely team, great food & drinks!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Milia%27s%20Coffee"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "印度奶茶",
+     "nameEn": "Chai latte",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：卡布奇诺、蛋糕、印度奶茶",
+    "Google reviewers often mention: Cappuccino, Cake, Chai latte"
+   ]
   },
   {
    "id": "caff-senatore",
@@ -2807,7 +4818,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Caff%C3%A8%20Senatore"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：卡布奇诺",
+    "Google reviewers often mention: Cappuccino"
+   ]
   },
   {
    "id": "das-johanns-caf-wuppertal",
@@ -2831,6 +4853,20 @@
      "must": true
     },
     {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "双人大份早餐",
+     "nameEn": "Big breakfast for two",
+     "orig": "Große Frühstück Für Zwei Plus Rühr",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "苹果卷",
      "nameEn": "Apple strudel",
      "must": false
@@ -2841,13 +4877,13 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：火焰薄饼、蛋糕、苹果卷",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Flammkuchen, Cake, Apple strudel",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2868,14 +4904,44 @@
      "fireplace (5)",
      "potato pancakes (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Das%20Johann%E2%80%99s%20Caf%C3%A9-Wuppertal%20In%20d.%20Beek%2033%2C%2042113%20Wuppertal-Uellendahl-Katernberg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Das%20Johann%E2%80%99s%20Caf%C3%A9-Wuppertal%20In%20d.%20Beek%2033%2C%2042113%20Wuppertal-Uellendahl-Katernberg",
+    "quotes": [
+     "Very nice place for tasty breakfast and coffee.",
+     "Tasty lunch and pies, nice and original building, and very friendly service"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Das%20Johann%E2%80%99s%20Caf%C3%A9-Wuppertal"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "苹果卷",
+     "nameEn": "Apple strudel",
+     "must": false
+    },
+    {
+     "name": "土豆饼 Reibekuchen",
+     "nameEn": "Potato pancakes",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：火焰薄饼、蛋糕、苹果卷",
+    "Google reviewers often mention: Flammkuchen, Cake, Apple strudel"
+   ]
   },
   {
    "id": "the-loft",
@@ -2888,6 +4954,81 @@
    "lng": 7.1406234,
    "price": "€€",
    "dishes": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    },
+    {
+     "name": "早餐转盘",
+     "nameEn": "Breakfast carousel",
+     "orig": "Frühstück Karussell",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巴斯克芝士蛋糕",
+     "nameEn": "San Sebastian Cheesecake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "饭碗",
+     "nameEn": "Bowls",
+     "must": false
+    },
+    {
+     "name": "土耳其炒蛋",
+     "nameEn": "Menemen",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Brunch",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 562,
+    "checked": "2026-12",
+    "topics": [
+     "cheesecake (20)",
+     "San Sebastian cheesecake (12)",
+     "shisha (13)",
+     "burger (31)",
+     "bowls (18)",
+     "vegan bowl (3)",
+     "rooftop terrace (3)",
+     "Menemen (3)",
+     "curly fries (3)",
+     "Coziness (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Loft%20Friedrich-Ebert-Stra%C3%9Fe%2014%2C%2042103%20Wuppertal",
+    "quotes": [
+     "Tasty vegeterian burgers tried the sweet potato & veggie patties.",
+     "Super friendly service and really tasty food!"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20The%20Loft"
+   },
+   "dishesTopic": [
     {
      "name": "芝士蛋糕",
      "nameEn": "Cheesecake",
@@ -2914,41 +5055,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：芝士蛋糕、汉堡、饭碗",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Brunch",
-    "note": "Google reviewers often mention: Cheesecake, Burger, Bowls",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 562,
-    "checked": "2026-12",
-    "topics": [
-     "cheesecake (20)",
-     "San Sebastian cheesecake (12)",
-     "shisha (13)",
-     "burger (31)",
-     "bowls (18)",
-     "vegan bowl (3)",
-     "rooftop terrace (3)",
-     "Menemen (3)",
-     "curly fries (3)",
-     "Coziness (3)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=The%20Loft%20Friedrich-Ebert-Stra%C3%9Fe%2014%2C%2042103%20Wuppertal"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20The%20Loft"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：芝士蛋糕、汉堡、饭碗",
+    "Google reviewers often mention: Cheesecake, Burger, Bowls"
+   ]
   },
   {
    "id": "eiscaf-colucci",
@@ -2961,6 +5071,81 @@
    "lng": 7.2224599,
    "price": "€€",
    "dishes": [
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": true
+    },
+    {
+     "name": "意面冰淇淋",
+     "nameEn": "Spaghetti ice cream",
+     "must": false
+    },
+    {
+     "name": "自制冰淇淋",
+     "nameEn": "Homemade ice cream",
+     "must": false
+    },
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "must": false
+    },
+    {
+     "name": "冰淇淋",
+     "nameEn": "Ice cream",
+     "orig": "Assorted Ice Cream Scoops",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酸奶面条冰淇淋",
+     "nameEn": "Yogurt spaghetti ice cream",
+     "orig": "Joghurt Spaghetti Eis",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ice cream shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 421,
+    "checked": "2026-12",
+    "topics": [
+     "spaghetti ice cream (5)",
+     "ice cream sundae (4)",
+     "waffles (23)",
+     "cinnamon ice cream (2)",
+     "Italian ice cream (3)",
+     "ice cream parlor (12)",
+     "friendly staff (64)",
+     "homemade ice cream (2)",
+     "hot chocolate (2)",
+     "clean restrooms (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Eiscaf%C3%A9%20Colucci%20Werl%C3%A9stra%C3%9Fe%2027%2C%2042289%20Wuppertal-Heckinghausen",
+    "quotes": [
+     "The hot chocolate was very thick and the owner is very attentive and sweet.",
+     "The food good and the workers are also friendly in all i had a great experience."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Eiscaf%C3%A9%20Colucci"
+   },
+   "dishesTopic": [
     {
      "name": "意面冰淇淋",
      "nameEn": "Spaghetti ice cream",
@@ -2982,41 +5167,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：意面冰淇淋、华夫饼、自制冰淇淋",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Ice cream shop",
-    "note": "Google reviewers often mention: Spaghetti ice cream, Waffles, Homemade ice cream",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 421,
-    "checked": "2026-12",
-    "topics": [
-     "spaghetti ice cream (5)",
-     "ice cream sundae (4)",
-     "waffles (23)",
-     "cinnamon ice cream (2)",
-     "Italian ice cream (3)",
-     "ice cream parlor (12)",
-     "friendly staff (64)",
-     "homemade ice cream (2)",
-     "hot chocolate (2)",
-     "clean restrooms (3)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Eiscaf%C3%A9%20Colucci%20Werl%C3%A9stra%C3%9Fe%2027%2C%2042289%20Wuppertal-Heckinghausen"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Eiscaf%C3%A9%20Colucci"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：意面冰淇淋、华夫饼、自制冰淇淋",
+    "Google reviewers often mention: Spaghetti ice cream, Waffles, Homemade ice cream"
+   ]
   },
   {
    "id": "laurenz-cafe",
@@ -3038,15 +5192,43 @@
      "name": "印度奶茶",
      "nameEn": "Chai latte",
      "must": false
+    },
+    {
+     "name": "激情海岸",
+     "nameEn": "Sex on the Beach",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：蛋糕、印度奶茶",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Cake, Chai latte",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3067,14 +5249,33 @@
      "chai latte (2)",
      "clean restrooms (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Laurenz%20Cafe%20Friedrich-Ebert-Stra%C3%9Fe%2018%2C%2042103%20Wuppertal-Elberfeld"
+    "url": "https://www.google.com/maps/search/?api=1&query=Laurenz%20Cafe%20Friedrich-Ebert-Stra%C3%9Fe%2018%2C%2042103%20Wuppertal-Elberfeld",
+    "quotes": [
+     "Great location with tasty food and good prices."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Laurenz%20Cafe"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "印度奶茶",
+     "nameEn": "Chai latte",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、印度奶茶",
+    "Google reviewers often mention: Cake, Chai latte"
+   ]
   },
   {
    "id": "eismanufaktur-vito",
@@ -3111,15 +5312,22 @@
      "name": "华夫饼",
      "nameEn": "Waffles",
      "must": false
+    },
+    {
+     "name": "千层面",
+     "nameEn": "Lasagne",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：意面冰淇淋、罗马披萨 Pinsa、开心果冰淇淋",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Ice cream shop",
-    "note": "Google reviewers often mention: Spaghetti ice cream, Pinsa, Pistachio ice cream",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3147,7 +5355,38 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Eismanufaktur%20Vito"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "意面冰淇淋",
+     "nameEn": "Spaghetti ice cream",
+     "must": true
+    },
+    {
+     "name": "罗马披萨 Pinsa",
+     "nameEn": "Pinsa",
+     "must": true
+    },
+    {
+     "name": "开心果冰淇淋",
+     "nameEn": "Pistachio ice cream",
+     "must": false
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "must": false
+    },
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：意面冰淇淋、罗马披萨 Pinsa、开心果冰淇淋",
+    "Google reviewers often mention: Spaghetti ice cream, Pinsa, Pistachio ice cream"
+   ]
   },
   {
    "id": "haus-kraykamp-wuppertal",
@@ -3200,7 +5439,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Haus%20Kraykamp%20-%20Wuppertal"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（350 条评价）",
+    "Google 4.9 (350 reviews)"
+   ]
   },
   {
    "id": "room-thirteen",
@@ -3253,7 +5503,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Room%20Thirteen"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（1,493 条评价）",
+    "Google 4.7 (1,493 reviews)"
+   ]
   },
   {
    "id": "locke",
@@ -3275,15 +5536,43 @@
      "name": "威士忌",
      "nameEn": "Whisky",
      "must": false
+    },
+    {
+     "name": "爱尔兰咖啡",
+     "nameEn": "Irish Coffee",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "健力士 Hop House 13",
+     "nameEn": "Guinness Hop House 13",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意式烤面包",
+     "nameEn": "Bruschetta",
+     "orig": "Bruscetta",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "帕尼尼",
+     "nameEn": "Panini",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：精酿啤酒、威士忌",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Pub",
-    "note": "Google reviewers often mention: Craft beer, Whisky",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3311,7 +5600,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Locke"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "精酿啤酒",
+     "nameEn": "Craft beer",
+     "must": false
+    },
+    {
+     "name": "威士忌",
+     "nameEn": "Whisky",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：精酿啤酒、威士忌",
+    "Google reviewers often mention: Craft beer, Whisky"
+   ]
   },
   {
    "id": "pelzhaus-classic-bar",
@@ -3333,15 +5638,43 @@
      "name": "金酒",
      "nameEn": "Gin",
      "must": true
+    },
+    {
+     "name": "百香果马天尼",
+     "nameEn": "Pornstar Martini",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "罗勒金酒",
+     "nameEn": "Gin Basil Smash",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "莓果皇家莫吉托",
+     "nameEn": "Mojito Berry Royal",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "威士忌酸酒",
+     "nameEn": "Whiskey Sour",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：鸡尾酒、金酒",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bar",
-    "note": "Google reviewers often mention: Cocktails, Gin",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3369,7 +5702,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Pelzhaus%20-%20Classic%20Bar"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "金酒",
+     "nameEn": "Gin",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒、金酒",
+    "Google reviewers often mention: Cocktails, Gin"
+   ]
   },
   {
    "id": "luise-bar-caf",
@@ -3383,18 +5732,27 @@
    "price": "€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "皮尔森啤酒",
+     "nameEn": "Pils",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酒庄热红酒",
+     "nameEn": "Winemaker's mulled wine",
+     "orig": "Winzer Glühwein",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bar",
-    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3422,7 +5780,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Luise%20Bar%20%26%20Caf%C3%A9"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
   },
   {
    "id": "viertelbar-wuppertal",
@@ -3439,15 +5808,29 @@
      "name": "啤酒",
      "nameEn": "Beer",
      "must": false
+    },
+    {
+     "name": "威士忌酸酒",
+     "nameEn": "Whiskey Sour",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "浓缩咖啡马天尼",
+     "nameEn": "Espresso Martini",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：啤酒",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bar",
-    "note": "Google reviewers often mention: Beer",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3475,7 +5858,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E7%8F%80%E5%A1%94%E5%B0%94%20Viertelbar%20-%20Wuppertal"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "啤酒",
+     "nameEn": "Beer",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：啤酒",
+    "Google reviewers often mention: Beer"
+   ]
   }
  ]
 }

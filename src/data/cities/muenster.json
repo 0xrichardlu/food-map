@@ -21,18 +21,53 @@
    "price": "€€€",
    "dishes": [
     {
+     "name": "特级鹅肝",
+     "nameEn": "Foie gras",
+     "orig": "Foie Gras Grand Crû",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "五道菜套餐",
      "nameEn": "5-course menu",
      "must": false
+    },
+    {
+     "name": "水煮鱼配扁豆",
+     "nameEn": "Poached Fish with Lentils",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤羊排配蔬菜",
+     "nameEn": "Roasted Lamb Chop with Vegetables",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "威灵顿牛排",
+     "nameEn": "Beef Wellington",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "白葡萄酒",
+     "nameEn": "White Wine",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林一星，谷歌评论常提到：五道菜套餐",
+   "note": "米其林一星",
    "warn": null,
    "tip": null,
    "michelin": "米其林一星 2026",
    "en": {
     "cuisine": "Modern French",
-    "note": "MICHELIN 1 Star 2026. Google reviewers often mention: 5-course menu",
+    "note": "MICHELIN 1 Star 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN 1 Star 2026"
@@ -53,14 +88,29 @@
      "5-course menu (2)",
      "fine dining (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Spitzner%20K%C3%B6nigsstra%C3%9Fe%2042%2C%2048143%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Spitzner%20K%C3%B6nigsstra%C3%9Fe%2042%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "Great food, wines, and impeccable service.",
+     "Excellent service, beautiful back garden, delicious food, relaxed atmosphere."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Restaurant%20Spitzner"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "五道菜套餐",
+     "nameEn": "5-course menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：五道菜套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: 5-course menu"
+   ]
   },
   {
    "id": "m-bok-restaurant-brust-oder-",
@@ -74,18 +124,46 @@
    "price": "€€€€",
    "dishes": [
     {
+     "name": "巧克力橘子金桔甜点",
+     "nameEn": "Chocolate, mandarin & kumquat",
+     "orig": "Jeans Schoko Mandarine Kumquat",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "六道菜套餐",
      "nameEn": "6-course menu",
      "must": false
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "麻薯",
+     "nameEn": "Mochi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林一星，谷歌评论常提到：六道菜套餐",
+   "note": "米其林一星",
    "warn": null,
    "tip": null,
    "michelin": "米其林一星 2026",
    "en": {
     "cuisine": "Creative",
-    "note": "MICHELIN 1 Star 2026. Google reviewers often mention: 6-course menu",
+    "note": "MICHELIN 1 Star 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN 1 Star 2026"
@@ -106,14 +184,28 @@
      "Riesling (2)",
      "amuse-bouche (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=BOK%20Restaurant%20Melchersstra%C3%9Fe%2032%2C%2048149%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=BOK%20Restaurant%20Melchersstra%C3%9Fe%2032%2C%2048149%20M%C3%BCnster",
+    "quotes": [
+     "Beautifully presented food served by an enthusiastic wait staff and chef team."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20BOK%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：六道菜套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: 6-course menu"
+   ]
   },
   {
    "id": "x-tddenhoek",
@@ -127,28 +219,49 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "朗姆奶油布丁 Herrencreme",
-     "nameEn": "Herrencreme",
-     "must": false
-    },
-    {
      "name": "可乐饼",
      "nameEn": "Croquettes",
      "must": true
     },
     {
+     "name": "香肠配羽衣甘蓝",
+     "nameEn": "Sausage With Kale",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "明斯特炖小牛肉 Töttchen",
+     "nameEn": "Töttchen",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "朗姆奶油布丁 Herrencreme",
+     "nameEn": "Herrencreme",
+     "must": false
+    },
+    {
      "name": "生猪肉面包 Mett",
      "nameEn": "Minced pork roll",
      "must": false
+    },
+    {
+     "name": "Schlösser 老啤酒",
+     "nameEn": "Schlösser Altbier",
+     "orig": "Schlösser Alt Bier",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：朗姆奶油布丁 Herrencreme、可乐饼、生猪肉面包 Mett",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "German",
-    "note": "Google reviewers often mention: Herrencreme, Croquettes, Minced pork roll",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null,
@@ -170,14 +283,39 @@
      "beautiful old building (2)",
      "regional cuisine (19)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Gastst%C3%A4tte%20T%C3%B6ddenhoek%20Rothenburg%2041%2C%2048143%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Gastst%C3%A4tte%20T%C3%B6ddenhoek%20Rothenburg%2041%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "Perfect food, good beer, nice interior and very kind staff.",
+     "Fast and friendly service, delicious food and cozy place."
+    ]
    },
    "xhs": {
     "summary": "小红书热门笔记推荐",
     "mentions": [],
     "checked": "2026-12",
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Gastst%C3%A4tte%20T%C3%B6ddenhoek"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "朗姆奶油布丁 Herrencreme",
+     "nameEn": "Herrencreme",
+     "must": false
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    },
+    {
+     "name": "生猪肉面包 Mett",
+     "nameEn": "Minced pork roll",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：朗姆奶油布丁 Herrencreme、可乐饼、生猪肉面包 Mett",
+    "Google reviewers often mention: Herrencreme, Croquettes, Minced pork roll"
+   ]
   },
   {
    "id": "fegefeuer",
@@ -199,15 +337,43 @@
      "name": "德式面疙瘩",
      "nameEn": "Spätzle",
      "must": true
+    },
+    {
+     "name": "面包布丁 Scheiterhaufen",
+     "nameEn": "Scheiterhaufen",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "兔肉丸",
+     "nameEn": "Rabbit Meatballs",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "陶罐面包配蘸酱",
+     "nameEn": "Clay-pot bread with dips",
+     "orig": "Brot Im Tontopf Mit Dips",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉串",
+     "nameEn": "Grill skewer",
+     "orig": "Grillspieß",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：蜂蜜酒、德式面疙瘩",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Mead, Spätzle",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -228,14 +394,34 @@
      "cherry beer (2)",
      "creative dishes (10)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Fegefeuer%20Engelstra%C3%9Fe%2060%2C%2048143%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Fegefeuer%20Engelstra%C3%9Fe%2060%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "It is a good place to eat tasty food in a medieval atmosphere.",
+     "Delicious food, great beer, amazing staff, lovely place!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Fegefeuer"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "蜂蜜酒",
+     "nameEn": "Mead",
+     "must": true
+    },
+    {
+     "name": "德式面疙瘩",
+     "nameEn": "Spätzle",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蜂蜜酒、德式面疙瘩",
+    "Google reviewers often mention: Mead, Spätzle"
+   ]
   },
   {
    "id": "altes-gasthaus-leve",
@@ -259,18 +445,39 @@
      "must": true
     },
     {
+     "name": "大份脆皮猪肘",
+     "nameEn": "Large crispy pork knuckle",
+     "orig": "Große Schweinshaxe Klassisch Knusp",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "Pinkus 皮尔森",
+     "nameEn": "Pinkus Pils",
+     "orig": "Leckeres Pinkus Pils",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "肉饼配煎土豆煎蛋",
+     "nameEn": "Leberkäse with fried potatoes",
+     "orig": "Leberkäse Mit Bratkartoffeln Und S",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "羊腿",
      "nameEn": "Lamb shank",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：烤猪肘、朗姆奶油布丁 Herrencreme、羊腿",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "German",
-    "note": "Google reviewers often mention: Pork knuckle, Herrencreme, Lamb shank",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -291,14 +498,39 @@
      "cozy interior (17)",
      "Small Münsterländer (18)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Altes%20Gasthaus%20Leve%20Alter%20Steinweg%2037%2C%2048143%20M%C3%BCnster-Altstadt"
+    "url": "https://www.google.com/maps/search/?api=1&query=Altes%20Gasthaus%20Leve%20Alter%20Steinweg%2037%2C%2048143%20M%C3%BCnster-Altstadt",
+    "quotes": [
+     "It was a great dinner love the pork knuckle very crispy skin and tasty.",
+     "Delicious dishes and beer, and I highly recommend to eat knuckle (roasted one)."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Altes%20Gasthaus%20Leve"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "朗姆奶油布丁 Herrencreme",
+     "nameEn": "Herrencreme",
+     "must": true
+    },
+    {
+     "name": "羊腿",
+     "nameEn": "Lamb shank",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤猪肘、朗姆奶油布丁 Herrencreme、羊腿",
+    "Google reviewers often mention: Pork knuckle, Herrencreme, Lamb shank"
+   ]
   },
   {
    "id": "kleiner-kiepenkerl",
@@ -322,18 +554,41 @@
      "must": true
     },
     {
-     "name": "朗姆奶油布丁 Herrencreme",
-     "nameEn": "Herrencreme",
-     "must": false
+     "name": "维也纳炸肉排",
+     "nameEn": "Wiener schnitzel",
+     "orig": "Perfektes Wiener Schnitzel",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌拼盘",
+     "nameEn": "House platter",
+     "orig": "Hausteller Kleiner Kiepenkerl",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Büble 淡啤 & 黑啤",
+     "nameEn": "Büble Helles & Dunkles",
+     "orig": "A Helles Und A Dunkles Allgäuer Bü",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "小份皇帝煎饼",
+     "nameEn": "Small Kaiserschmarrn",
+     "orig": "Kleiner Kaiserschmarrn",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：醋焖牛肉 Sauerbraten、皇帝煎饼、朗姆奶油布丁 Herrencreme",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Sauerbraten, Kaiserschmarren, Herrencreme",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -354,14 +609,39 @@
      "regional cuisine (28)",
      "goose breast (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Kleiner%20Kiepenkerl%20Spiekerhof%2047%2C%2048143%20M%C3%BCnster-Kreuzviertel"
+    "url": "https://www.google.com/maps/search/?api=1&query=Kleiner%20Kiepenkerl%20Spiekerhof%2047%2C%2048143%20M%C3%BCnster-Kreuzviertel",
+    "quotes": [
+     "Great food and large selection, nice atmosphere, good service",
+     "We enjoyed a very tasty lunch, and enjoyed people watching and the sun."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Kleiner%20Kiepenkerl"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "醋焖牛肉 Sauerbraten",
+     "nameEn": "Sauerbraten",
+     "must": true
+    },
+    {
+     "name": "皇帝煎饼",
+     "nameEn": "Kaiserschmarren",
+     "must": true
+    },
+    {
+     "name": "朗姆奶油布丁 Herrencreme",
+     "nameEn": "Herrencreme",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：醋焖牛肉 Sauerbraten、皇帝煎饼、朗姆奶油布丁 Herrencreme",
+    "Google reviewers often mention: Sauerbraten, Kaiserschmarren, Herrencreme"
+   ]
   },
   {
    "id": "gaststtte-kortmann-mnster",
@@ -375,18 +655,41 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "煎肉面包 Krüstchen",
+     "nameEn": "Krüstchen",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "醋焖牛肉 Sauerbraten",
+     "nameEn": "Sauerbraten",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌拼盘",
+     "nameEn": "House platter",
+     "orig": "Drosteteller",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "家常羽衣甘蓝",
+     "nameEn": "Home-style kale",
+     "orig": "Grünkohl Nach Hausfrauen-art",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.7 分（464 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "German",
-    "note": "Google 4.7 (464 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -407,14 +710,29 @@
      "Coziness (3)",
      "Bavarian weeks (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Gastst%C3%A4tte%20Kortmann%20-%20M%C3%BCnster%20Pantaleonstra%C3%9Fe%2010%2C%2048161%20Roxel"
+    "url": "https://www.google.com/maps/search/?api=1&query=Gastst%C3%A4tte%20Kortmann%20-%20M%C3%BCnster%20Pantaleonstra%C3%9Fe%2010%2C%2048161%20Roxel",
+    "quotes": [
+     "The service was quick all evening and all food served hot.",
+     "Very tasty, no further explanation needed"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Gastst%C3%A4tte%20Kortmann%20-%20M%C3%BCnster"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（464 条评价）",
+    "Google 4.7 (464 reviews)"
+   ]
   },
   {
    "id": "finne-viertelbrauerei",
@@ -470,14 +788,38 @@
      "hoptails (4)",
      "Helles (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=FINNE%20Viertelbrauerei%20Ker%C3%9Fenbrockstra%C3%9Fe%208%2C%2048147%20M%C3%BCnster-Kreuzviertel"
+    "url": "https://www.google.com/maps/search/?api=1&query=FINNE%20Viertelbrauerei%20Ker%C3%9Fenbrockstra%C3%9Fe%208%2C%2048147%20M%C3%BCnster-Kreuzviertel",
+    "quotes": [
+     "Great beer, lovely atmosphere and fantastic service!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20FINNE%20Viertelbrauerei"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    },
+    {
+     "name": "啤酒品鉴",
+     "nameEn": "Beer tasting",
+     "must": true
+    },
+    {
+     "name": "淡色啤酒 Helles",
+     "nameEn": "Helles",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：火焰薄饼、啤酒品鉴、淡色啤酒 Helles",
+    "Google reviewers often mention: Flammkuchen, Beer tasting, Helles"
+   ]
   },
   {
    "id": "spooky-s-mnster",
@@ -491,18 +833,41 @@
    "price": "€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "健力士黑啤",
+     "nameEn": "Guinness",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Murphy's 世涛",
+     "nameEn": "Murphy's Stout",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "爱尔兰咖啡",
+     "nameEn": "Irish Coffee",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Murphy's 爱尔兰红艾尔",
+     "nameEn": "Murphy's Red Irish Ale",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.6 分（803 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Gastropub",
-    "note": "Google 4.6 (803 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -523,14 +888,28 @@
      "rock bar (2)",
      "student discount (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Spooky%27s%20-%20M%C3%BCnster%20Horstmarer%20Landweg%20101%2C%2048149%20M%C3%BCnster-Gievenbeck"
+    "url": "https://www.google.com/maps/search/?api=1&query=Spooky%27s%20-%20M%C3%BCnster%20Horstmarer%20Landweg%20101%2C%2048149%20M%C3%BCnster-Gievenbeck",
+    "quotes": [
+     "Staff were super friendly and it was normal prices (~€4 per beer)."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Spooky%27s%20-%20M%C3%BCnster"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（803 条评价）",
+    "Google 4.6 (803 reviews)"
+   ]
   },
   {
    "id": "groer-kiepenkerl-gasthaus",
@@ -543,6 +922,85 @@
    "lng": 7.6260552,
    "price": "€€",
    "dishes": [
+    {
+     "name": "煎土豆",
+     "nameEn": "Pan-fried potatoes",
+     "must": true
+    },
+    {
+     "name": "德式面疙瘩",
+     "nameEn": "Spätzle",
+     "must": true
+    },
+    {
+     "name": "威斯特法伦冷盘",
+     "nameEn": "Westphalian Antipasti",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "自酿淡啤",
+     "nameEn": "House-brewed helles",
+     "orig": "Heimat Bier Hell Eigenen Brauerei",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "朗姆奶油布丁 Herrencreme",
+     "nameEn": "Herrencreme",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "土豆汤",
+     "nameEn": "Potato soup",
+     "orig": "Kartoffelsuppe",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 3936,
+    "checked": "2026-12",
+    "topics": [
+     "pan-fried potatoes (64)",
+     "spätzle (41)",
+     "outdoor area (30)",
+     "sauerbraten (38)",
+     "vegetarian dishes (113)",
+     "Töttchen (34)",
+     "schnitzel (36)",
+     "Herrencreme (23)",
+     "Jägerschnitzel (19)",
+     "Westphalian cuisine (43)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gro%C3%9Fer%20Kiepenkerl%20Gasthaus%20Spiekerhof%2045%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "Price included main course, alcoholic drinks and coffee afterwards.",
+     "Very special attention to taste and dishes well served in a German environment."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Gro%C3%9Fer%20Kiepenkerl%20Gasthaus"
+   },
+   "dishesTopic": [
     {
      "name": "煎土豆",
      "nameEn": "Pan-fried potatoes",
@@ -569,41 +1027,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：煎土豆、德式面疙瘩、醋焖牛肉 Sauerbraten",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Pan-fried potatoes, Spätzle, Sauerbraten",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.5,
-    "count": 3936,
-    "checked": "2026-12",
-    "topics": [
-     "pan-fried potatoes (64)",
-     "spätzle (41)",
-     "outdoor area (30)",
-     "sauerbraten (38)",
-     "vegetarian dishes (113)",
-     "Töttchen (34)",
-     "schnitzel (36)",
-     "Herrencreme (23)",
-     "Jägerschnitzel (19)",
-     "Westphalian cuisine (43)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Gro%C3%9Fer%20Kiepenkerl%20Gasthaus%20Spiekerhof%2045%2C%2048143%20M%C3%BCnster"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Gro%C3%9Fer%20Kiepenkerl%20Gasthaus"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：煎土豆、德式面疙瘩、醋焖牛肉 Sauerbraten",
+    "Google reviewers often mention: Pan-fried potatoes, Spätzle, Sauerbraten"
+   ]
   },
   {
    "id": "gasthaus-stuhlmacher",
@@ -617,18 +1044,46 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "orig": "Tartar",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "威斯特法伦煎肉面包",
+     "nameEn": "Westphalian Krüstchen",
+     "orig": "Westfälisches Krüstchen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "Hacker-Pschorr 啤酒",
+     "nameEn": "Hacker-Pschorr Bier",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "羽衣甘蓝配香肠土豆",
+     "nameEn": "Kale with sausage & potatoes",
+     "orig": "Grünkohl Mit Mettenchen Und Kartof",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "胡椒炖牛肉",
      "nameEn": "Pfefferpotthast",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：胡椒炖牛肉",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "German",
-    "note": "Google reviewers often mention: Pfefferpotthast",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -649,14 +1104,29 @@
      "Stuhlmacher (4)",
      "Pfefferpotthast (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Gasthaus%20Stuhlmacher%20Prinzipalmarkt%206/7%2C%2048143%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Gasthaus%20Stuhlmacher%20Prinzipalmarkt%206/7%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "I recomend the fish and spinach with butter sauce and white wine helf sweet.",
+     "I absolutely love the atmosphere here and they had a nice selection of beer."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Gasthaus%20Stuhlmacher"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "胡椒炖牛肉",
+     "nameEn": "Pfefferpotthast",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：胡椒炖牛肉",
+    "Google reviewers often mention: Pfefferpotthast"
+   ]
   },
   {
    "id": "hong-bin-ii",
@@ -673,15 +1143,43 @@
      "name": "鱿鱼",
      "nameEn": "Squid",
      "must": false
+    },
+    {
+     "name": "海带沙拉",
+     "nameEn": "Wakame Salad",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉捞面",
+     "nameEn": "Chicken Lo Mein",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤蔬菜牛肉沙拉",
+     "nameEn": "Grilled vegetable & beef salad",
+     "orig": "Salat Grillgemüse Rindfleisch",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "铁板腰果鸡",
+     "nameEn": "Sizzling cashew chicken",
+     "orig": "Tie Ban Shao Hühnerfleisch Mit Cas",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：鱿鱼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Chinese",
-    "note": "Google reviewers often mention: Squid",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -702,14 +1200,28 @@
      "Chinese buffet (2)",
      "cozy premises (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Hong%20Bin%20II%20Auf%20d.%20Laer%209%2C%2048157%20M%C3%BCnster-Ost"
+    "url": "https://www.google.com/maps/search/?api=1&query=Hong%20Bin%20II%20Auf%20d.%20Laer%209%2C%2048157%20M%C3%BCnster-Ost",
+    "quotes": [
+     "Great food and selection, so glad I found this place."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Hong%20Bin%20II"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "鱿鱼",
+     "nameEn": "Squid",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鱿鱼",
+    "Google reviewers often mention: Squid"
+   ]
   },
   {
    "id": "la-que",
@@ -726,15 +1238,36 @@
      "name": "越南春卷",
      "nameEn": "Summer rolls",
      "must": true
+    },
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad Thai",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "传统牛肉越南粉",
+     "nameEn": "Traditional beef pho",
+     "orig": "Soupe Pho Au Bœuf Traditionnel",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "米粉",
+     "nameEn": "Vermicelli",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：越南春卷",
+   "note": null,
    "warn": "只收现金",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Vietnamese",
-    "note": "Google reviewers often mention: Summer rolls",
+    "note": null,
     "warn": "Cash only",
     "tip": null,
     "michelin": null
@@ -755,14 +1288,29 @@
      "free sweets (2)",
      "authentic Vietnamese (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=La%20Que%20Wolbecker%20Str.%2038%2C%2048155%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Que%20Wolbecker%20Str.%2038%2C%2048155%20M%C3%BCnster",
+    "quotes": [
+     "Tasty food, good portions, very nice owners and affordable prices.",
+     "A small Vietnamese restaurant with great food for reasonable prices."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20La%20Que"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：越南春卷",
+    "Google reviewers often mention: Summer rolls"
+   ]
   },
   {
    "id": "jusho-sushi-grill",
@@ -776,18 +1324,41 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "芒果三文鱼反卷",
+     "nameEn": "Mango salmon uramaki",
+     "orig": "Inside Out Shake Mango Uramaki",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "加州卷",
+     "nameEn": "California roll",
+     "orig": "Uramaki - California Roll",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "扇贝握寿司",
+     "nameEn": "Scallop nigiri",
+     "orig": "Hotategal Nigiri",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "迷你春卷",
+     "nameEn": "Mini spring rolls",
+     "orig": "Mini Frühlingsrollen",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "note": null,
    "warn": "比较吵；份量偏小",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Sushi",
-    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "note": null,
     "warn": "Can be loud; Small portions",
     "tip": null,
     "michelin": null
@@ -808,14 +1379,29 @@
      "attentive staff (9)",
      "clean restrooms (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Jusho%20Sushi%20%2B%20Grill%20Von-Steuben-Stra%C3%9Fe%2017%2C%2048143%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Jusho%20Sushi%20%2B%20Grill%20Von-Steuben-Stra%C3%9Fe%2017%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "Classy set of meals for lunch time: dragon rolls, miso soup, gyoza dumplings.",
+     "Delicious food and I ENJOYED all you can eat on Thursday ... comfy place .."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Jusho%20Sushi%20%2B%20Grill"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
   },
   {
    "id": "mmaah-korean-fried-chicken-k",
@@ -837,15 +1423,36 @@
      "name": "烤牛肉 Bulgogi",
      "nameEn": "Bulgogi",
      "must": false
+    },
+    {
+     "name": "牛肉烤肉",
+     "nameEn": "Beef bulgogi",
+     "orig": "Bulgogi Beef",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "泡菜煎饼",
+     "nameEn": "Kimchi Pancakes",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝士薯条",
+     "nameEn": "Cheesy Fries",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：韩式饺子、烤牛肉 Bulgogi",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Korean",
-    "note": "Google reviewers often mention: Mandu, Bulgogi",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -866,14 +1473,34 @@
      "Korean music (3)",
      "Korean fast food (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Mmaah%21%20-%20Korean%20Fried%20Chicken%20%26%20Korean%20BBQ%20Windthorststra%C3%9Fe%2011%2C%2048143%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Mmaah%21%20-%20Korean%20Fried%20Chicken%20%26%20Korean%20BBQ%20Windthorststra%C3%9Fe%2011%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "If you like tasty korean food, this is the place for you",
+     "I absolutely love it the price is reasonable for the portion."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Mmaah%21%20-%20Korean%20Fried%20Chicken%20%26%20Korean%20BBQ"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "韩式饺子",
+     "nameEn": "Mandu",
+     "must": false
+    },
+    {
+     "name": "烤牛肉 Bulgogi",
+     "nameEn": "Bulgogi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：韩式饺子、烤牛肉 Bulgogi",
+    "Google reviewers often mention: Mandu, Bulgogi"
+   ]
   },
   {
    "id": "xian-kche",
@@ -892,18 +1519,46 @@
      "must": true
     },
     {
+     "name": "肉夹馍",
+     "nameEn": "Rou jia mo",
+     "orig": "pork burger肉夹馍",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "葱油拌面",
+     "nameEn": "Scallion oil noodles",
+     "orig": "Nudeln Mit Frühlingszwiebelöl 葱油拌面",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "酸菜豆腐面",
+     "nameEn": "Pickled cabbage tofu noodles",
+     "orig": "sauerkraut-tofu-nudeln vegan 酸菜豆腐面",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "油泼面",
+     "nameEn": "Biang biang noodles",
+     "orig": "biangbiang - vegan nudeln油泼面",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "手工面",
      "nameEn": "Homemade noodles",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：Biangbiang 面、手工面",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Chinese",
-    "note": "Google reviewers often mention: Biang biang noodles, Homemade noodles",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -924,14 +1579,34 @@
      "small menu (2)",
      "authentic taste (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=XiAn%20K%C3%BCche%20Bernhard-Ernst-Stra%C3%9Fe%2021%2C%2048155%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=XiAn%20K%C3%BCche%20Bernhard-Ernst-Stra%C3%9Fe%2021%2C%2048155%20M%C3%BCnster",
+    "quotes": [
+     "撩咋咧！Really authentic biang biang noodles, meanwhile really good innovation.",
+     "It's such a cozy spot with delicious food and great service overall."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20XiAn%20K%C3%BCche"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "Biangbiang 面",
+     "nameEn": "Biang biang noodles",
+     "must": true
+    },
+    {
+     "name": "手工面",
+     "nameEn": "Homemade noodles",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Biangbiang 面、手工面",
+    "Google reviewers often mention: Biang biang noodles, Homemade noodles"
+   ]
   },
   {
    "id": "makimaki-sushi-green",
@@ -948,15 +1623,43 @@
      "name": "纯素寿司",
      "nameEn": "Vegan sushi",
      "must": true
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "辣味噌拉面",
+     "nameEn": "Spicy Miso Ramen",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉盖饭",
+     "nameEn": "Yaki-don",
+     "orig": "Yakidon Ricebowl",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "咖喱",
+     "nameEn": "Curry",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：纯素寿司",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Sushi",
-    "note": "Google reviewers often mention: Vegan sushi",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -977,14 +1680,29 @@
      "bento (5)",
      "cozy restaurant (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Makimaki%20sushi-green%20Hammer%20Str.%2063%2C%2048153%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Makimaki%20sushi-green%20Hammer%20Str.%2063%2C%2048153%20M%C3%BCnster",
+    "quotes": [
+     "My first vegan sushi experience in a little place called Maki Maki Sushi Green.",
+     "Very small place serving great food!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Makimaki%20sushi-green"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "纯素寿司",
+     "nameEn": "Vegan sushi",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：纯素寿司",
+    "Google reviewers often mention: Vegan sushi"
+   ]
   },
   {
    "id": "cho-riso",
@@ -997,6 +1715,81 @@
    "lng": 7.6332971,
    "price": "€€",
    "dishes": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "Tapas 拼盘",
+     "nameEn": "Tapas Mix",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    },
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": false
+    },
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": false
+    },
+    {
+     "name": "韩式素炸鸡",
+     "nameEn": "Korean vegan fried chicken",
+     "orig": "Korean Vegan Fried Jerk",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 425,
+    "checked": "2026-12",
+    "topics": [
+     "tapas (82)",
+     "vegan options (33)",
+     "cocktails (59)",
+     "gyoza (7)",
+     "Coziness (3)",
+     "friendly waitress (3)",
+     "cocktail menu (4)",
+     "cozy interior (3)",
+     "dumplings (3)",
+     "Pho (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cho%26Riso%20Sonnenstra%C3%9Fe%2042%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "The korean vegan fried chicken was interesting and tasty.",
+     "FOOD & DRINKS I had some fried fish and short ribs tacos."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Cho%26Riso"
+   },
+   "dishesTopic": [
     {
      "name": "Tapas",
      "nameEn": "Tapas",
@@ -1018,41 +1811,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：Tapas、煎饺、饺子 / 丸子",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Tapas, Gyoza, Dumplings",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 425,
-    "checked": "2026-12",
-    "topics": [
-     "tapas (82)",
-     "vegan options (33)",
-     "cocktails (59)",
-     "gyoza (7)",
-     "Coziness (3)",
-     "friendly waitress (3)",
-     "cocktail menu (4)",
-     "cozy interior (3)",
-     "dumplings (3)",
-     "Pho (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Cho%26Riso%20Sonnenstra%C3%9Fe%2042%2C%2048143%20M%C3%BCnster"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Cho%26Riso"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：Tapas、煎饺、饺子 / 丸子",
+    "Google reviewers often mention: Tapas, Gyoza, Dumplings"
+   ]
   },
   {
    "id": "acacia",
@@ -1066,6 +1828,20 @@
    "price": "€€€€",
    "dishes": [
     {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "刺身拼盘",
+     "nameEn": "Sashimi platter",
+     "orig": "Assorted Fresh Sashimi Platter",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "五道菜套餐",
      "nameEn": "5-course menu",
      "must": false
@@ -1074,15 +1850,29 @@
      "name": "唐扬炸鸡",
      "nameEn": "Karaage",
      "must": false
+    },
+    {
+     "name": "牛排盖饭",
+     "nameEn": "Sliced Beef Steak Rice Bowl",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤鸡饭碗",
+     "nameEn": "Grilled Chicken Rice Bowl",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：五道菜套餐、唐扬炸鸡",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Japanese",
-    "note": "Google reviewers often mention: 5-course menu, Karaage",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1103,14 +1893,33 @@
      "fantastic food (2)",
      "open kitchen (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Acacia%20Friedrich-Ebert-Platz%202%2C%2048153%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Acacia%20Friedrich-Ebert-Platz%202%2C%2048153%20M%C3%BCnster",
+    "quotes": [
+     "We had the five-course menu and enjoyed every one of them."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Acacia"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "五道菜套餐",
+     "nameEn": "5-course menu",
+     "must": false
+    },
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：五道菜套餐、唐扬炸鸡",
+    "Google reviewers often mention: 5-course menu, Karaage"
+   ]
   },
   {
    "id": "asia-bar-thien-kim-mnster",
@@ -1142,15 +1951,29 @@
      "name": "汤",
      "nameEn": "Soups",
      "must": false
+    },
+    {
+     "name": "鸡肉面",
+     "nameEn": "Noodles with Chicken",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "泰式咖喱脆皮鸭鸡",
+     "nameEn": "Crispy duck & chicken Thai curry",
+     "orig": "Knusprige Ente & Huhn Thai-curry S",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：越南河粉 Pho、鸭肉、炒面",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Asian",
-    "note": "Google reviewers often mention: Pho, Duck, Fried noodles",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1171,14 +1994,44 @@
      "crisp vegetables (2)",
      "attentive staff (6)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=ASIA%20BAR%20Thien%20Kim%20M%C3%BCnster%20H%C3%B6tteweg%209-11%2C%2048143%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=ASIA%20BAR%20Thien%20Kim%20M%C3%BCnster%20H%C3%B6tteweg%209-11%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "Great food, capable service, located at a shopping mall kinda area.",
+     "A great place, really lovely atmosphere, delicious food"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20ASIA%20BAR%20Thien%20Kim%20M%C3%BCnster"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": true
+    },
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    },
+    {
+     "name": "炒面",
+     "nameEn": "Fried noodles",
+     "must": false
+    },
+    {
+     "name": "汤",
+     "nameEn": "Soups",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：越南河粉 Pho、鸭肉、炒面",
+    "Google reviewers often mention: Pho, Duck, Fried noodles"
+   ]
   },
   {
    "id": "umami-bowl",
@@ -1197,9 +2050,30 @@
      "must": true
     },
     {
+     "name": "韩式牛肉饭",
+     "nameEn": "Korean Beef Bowl",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "波奇饭",
      "nameEn": "Poke bowl",
      "must": false
+    },
+    {
+     "name": "咖喱鸡",
+     "nameEn": "Chicken Curry",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     },
     {
      "name": "珍珠奶茶",
@@ -1207,13 +2081,13 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：三文鱼、波奇饭、珍珠奶茶",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Asian",
-    "note": "Google reviewers often mention: Salmon, Poke bowl, Bubble tea",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1234,14 +2108,39 @@
      "vegan options (8)",
      "karaage chicken (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Umami%20Bowl%20Wolbecker%20Str.%2016A%2C%2048155%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Umami%20Bowl%20Wolbecker%20Str.%2016A%2C%2048155%20M%C3%BCnster",
+    "quotes": [
+     "Amazing Poke Bowl Experience – Fresh & Flavorful!",
+     "We also had the shoyu ebi, tuna wasabi and spicy salmon."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Umami%20Bowl"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": true
+    },
+    {
+     "name": "波奇饭",
+     "nameEn": "Poke bowl",
+     "must": false
+    },
+    {
+     "name": "珍珠奶茶",
+     "nameEn": "Bubble tea",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：三文鱼、波奇饭、珍珠奶茶",
+    "Google reviewers often mention: Salmon, Poke bowl, Bubble tea"
+   ]
   },
   {
    "id": "dan-dan-mnster",
@@ -1260,23 +2159,46 @@
      "must": true
     },
     {
+     "name": "石锅牛肉",
+     "nameEn": "Stone Bowl Beef",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤鸡串卷",
+     "nameEn": "Yakitori roll",
+     "orig": "Yakitori Roll 8 Stück",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸭肉咖喱",
+     "nameEn": "Duck Curry",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡白汤拉面",
+     "nameEn": "Tori Paitan Ramen",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "石锅拌饭",
      "nameEn": "Bibimbap",
      "must": false
-    },
-    {
-     "name": "泡菜",
-     "nameEn": "Kimchi",
-     "must": false
     }
    ],
-   "note": "谷歌评论常提到：拉面、石锅拌饭、泡菜",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Asian fusion",
-    "note": "Google reviewers often mention: Ramen, Bibimbap, Kimchi",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1297,14 +2219,39 @@
      "birthday surprise (2)",
      "vegan (7)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=DAN%20DAN%20M%C3%BCnster%20Alter%20Steinweg%2021%2C%2048143%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=DAN%20DAN%20M%C3%BCnster%20Alter%20Steinweg%2021%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "Ramen was worth for the price and big portions 👌.",
+     "Cozy interior, friendly staff and yummy food!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20DAN%20DAN%20M%C3%BCnster"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "石锅拌饭",
+     "nameEn": "Bibimbap",
+     "must": false
+    },
+    {
+     "name": "泡菜",
+     "nameEn": "Kimchi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：拉面、石锅拌饭、泡菜",
+    "Google reviewers often mention: Ramen, Bibimbap, Kimchi"
+   ]
   },
   {
    "id": "x-mangal",
@@ -1317,6 +2264,86 @@
    "lng": 7.6336749,
    "price": "€",
    "dishes": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "炭烤",
+     "nameEn": "Charcoal grill",
+     "must": true
+    },
+    {
+     "name": "果仁蜜饼 Baklava",
+     "nameEn": "Baklava",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤羊肉串拼盘",
+     "nameEn": "Lamb skewer plate",
+     "orig": "Lammspieß Teller",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Döner 盘配薯条",
+     "nameEn": "Döner plate with fries",
+     "orig": "Dönerteller Mit Pommes Frites",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其咖啡",
+     "nameEn": "Turkish Coffee",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 686,
+    "checked": "2026-12",
+    "topics": [
+     "grill platter (21)",
+     "charcoal grill (10)",
+     "Adana (14)",
+     "skewers (8)",
+     "doner kebab (11)",
+     "free turkish tea (3)",
+     "bulgur (5)",
+     "Adana skewer (2)",
+     "rice pudding (2)",
+     "pide (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mangal%20Ocakbasi%20M%C3%BCnster%20Berliner%20Pl.%2039%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "Super friendly staff, very nice mixed meat plate, open late 👍",
+     "An amazing place to eat healthy, hefty and delicious Turkish food."
+    ]
+   },
+   "xhs": {
+    "summary": "小红书热门笔记推荐",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Mangal%20Ocakbasi%20M%C3%BCnster"
+   },
+   "dishesTopic": [
     {
      "name": "烤肉拼盘",
      "nameEn": "Grill platter",
@@ -1343,42 +2370,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：烤肉拼盘、炭烤、阿达纳烤串",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Turkish",
-    "note": "Google reviewers often mention: Grill platter, Charcoal grill, Adana",
-    "warn": null,
-    "tip": null,
-    "michelin": null,
-    "xhsSummary": "Recommended in popular Xiaohongshu notes"
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 686,
-    "checked": "2026-12",
-    "topics": [
-     "grill platter (21)",
-     "charcoal grill (10)",
-     "Adana (14)",
-     "skewers (8)",
-     "doner kebab (11)",
-     "free turkish tea (3)",
-     "bulgur (5)",
-     "Adana skewer (2)",
-     "rice pudding (2)",
-     "pide (7)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Mangal%20Ocakbasi%20M%C3%BCnster%20Berliner%20Pl.%2039%2C%2048143%20M%C3%BCnster"
-   },
-   "xhs": {
-    "summary": "小红书热门笔记推荐",
-    "mentions": [],
-    "checked": "2026-12",
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Mangal%20Ocakbasi%20M%C3%BCnster"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：烤肉拼盘、炭烤、阿达纳烤串",
+    "Google reviewers often mention: Grill platter, Charcoal grill, Adana"
+   ]
   },
   {
    "id": "m-villa-medici",
@@ -1392,18 +2387,41 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "布拉塔松子沙拉",
+     "nameEn": "Burrata Salad with Pine Nuts",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪拼盘配无花果酱",
+     "nameEn": "Cheese selection with fig",
+     "orig": "Käsevariation Mit Feigenmus",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力慕斯",
+     "nameEn": "Chocolate mousse",
+     "orig": "Mousse Au Chocolate",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝士轮松露宽面",
+     "nameEn": "Truffle fettuccine in a cheese wheel",
+     "orig": "Fettuccine Al Tartufo In Forma Di",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林推荐，谷歌 4.6 分（376 条评价）",
+   "note": "米其林推荐",
    "warn": null,
    "tip": null,
    "michelin": "米其林推荐 2026",
    "en": {
     "cuisine": "Mediterranean",
-    "note": "MICHELIN Selected 2026. Google 4.6 (376 reviews)",
+    "note": "MICHELIN Selected 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN Selected 2026"
@@ -1420,7 +2438,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Villa%20Medici"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌 4.6 分（376 条评价）",
+    "MICHELIN Selected 2026. Google 4.6 (376 reviews)"
+   ]
   },
   {
    "id": "m-von-rhemen",
@@ -1465,7 +2494,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Von%20Rhemen"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌 4.7 分（3 条评价）",
+    "MICHELIN Selected 2026. Google 4.7 (3 reviews)"
+   ]
   },
   {
    "id": "les-cdres",
@@ -1479,18 +2519,41 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "果仁蜜饼 Baklava",
+     "nameEn": "Baklava",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黎巴嫩前菜拼盘",
+     "nameEn": "Lebanese mezze",
+     "orig": "Mäsa Lubnanieh",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "塔布勒沙拉",
+     "nameEn": "Tabbouleh",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "咖喱角",
+     "nameEn": "Samosa",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.9 分（1,655 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Lebanese",
-    "note": "Google 4.9 (1,655 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1511,14 +2574,29 @@
      "vegetarian meze (6)",
      "Coziness (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Les%20C%C3%A8dres%20Warendorfer%20Str.%20161%2C%2048145%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Les%20C%C3%A8dres%20Warendorfer%20Str.%20161%2C%2048145%20M%C3%BCnster",
+    "quotes": [
+     "Very tasty food, excellent service and friendly staff.",
+     "Plus: Nice food, good portion size, quick service and nice atmosphere."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Les%20C%C3%A8dres"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（1,655 条评价）",
+    "Google 4.9 (1,655 reviews)"
+   ]
   },
   {
    "id": "namaste-indisches-restaurant",
@@ -1535,15 +2613,43 @@
      "name": "菠菜奶酪",
      "nameEn": "Palak paneer",
      "must": true
+    },
+    {
+     "name": "黄油鸡",
+     "nameEn": "Butter Chicken",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蒜香烤饼",
+     "nameEn": "Garlic Naan",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "印度咖喱烤鸡",
+     "nameEn": "Chicken Tikka Masala",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "羊肉香饭",
+     "nameEn": "Lamb biryani",
+     "orig": "Lamm Biriyani",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：菠菜奶酪",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Modern Indian",
-    "note": "Google reviewers often mention: Palak paneer",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -1564,14 +2670,29 @@
      "Lamb Madras (5)",
      "palak paneer (11)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Namaste%20Indisches%20Restaurant%20M%C3%BCnster%20Hamburger%20Str.%204%2C%2048155%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Namaste%20Indisches%20Restaurant%20M%C3%BCnster%20Hamburger%20Str.%204%2C%2048155%20M%C3%BCnster",
+    "quotes": [
+     "I ordered the Chicken Tika Masala with rice, Garlic Naan, and a Mango Lassi.",
+     "They have staff in the kitchen to handle North and South Indian inspired dishes."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Namaste%20Indisches%20Restaurant%20M%C3%BCnster"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "菠菜奶酪",
+     "nameEn": "Palak paneer",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：菠菜奶酪",
+    "Google reviewers often mention: Palak paneer"
+   ]
   },
   {
    "id": "my-dner-mnster",
@@ -1585,18 +2706,46 @@
    "price": "€",
    "dishes": [
     {
+     "name": "土耳其卷饼 Dürüm",
+     "nameEn": "Dürüm",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "哈塔伊卷饼",
+     "nameEn": "Hatay dürüm",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "炸鹰嘴豆丸 Falafel",
      "nameEn": "Falafel",
      "must": false
+    },
+    {
+     "name": "咖喱香肠",
+     "nameEn": "Currywurst",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Döner 盘",
+     "nameEn": "Döner plate",
+     "orig": "Döner Teller",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：炸鹰嘴豆丸 Falafel",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Doner kebab",
-    "note": "Google reviewers often mention: Falafel",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1617,14 +2766,29 @@
      "courteous staff (6)",
      "falafel (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=MY%20D%C3%96NER%20M%C3%9CNSTER%20Ludgeristra%C3%9Fe%2063%2C%2048143%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=MY%20D%C3%96NER%20M%C3%9CNSTER%20Ludgeristra%C3%9Fe%2063%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "A very nice location, tasty food and friendly staff",
+     "Lovely place with good food and service"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20MY%20D%C3%96NER%20M%C3%9CNSTER"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸鹰嘴豆丸 Falafel",
+    "Google reviewers often mention: Falafel"
+   ]
   },
   {
    "id": "amo-ali-schnellrestaurant",
@@ -1637,6 +2801,81 @@
    "lng": 7.635609,
    "price": "€",
    "dishes": [
+    {
+     "name": "鹰嘴豆泥",
+     "nameEn": "Hummus",
+     "must": true
+    },
+    {
+     "name": "炭烤",
+     "nameEn": "Charcoal grill",
+     "must": true
+    },
+    {
+     "name": "特色炸鹰嘴豆丸拼盘",
+     "nameEn": "Special falafel plate",
+     "orig": "Falafel Teller Spezial",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "Döner 沙拉",
+     "nameEn": "Döner Salat",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "阿达纳烤串",
+     "nameEn": "Adana kebab",
+     "must": false
+    },
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Kebab shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 714,
+    "checked": "2026-12",
+    "topics": [
+     "chicken skewers (9)",
+     "hummus (15)",
+     "charcoal grill (9)",
+     "Special Falafel Plate (5)",
+     "Adana kebab (5)",
+     "Shish Tawook platter (2)",
+     "doner kebab (37)",
+     "minced meat skewer (2)",
+     "grill platter (11)",
+     "Manakish (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Amo%20Ali%20Schnellrestaurant%20Robert-Bosch-Stra%C3%9Fe%2021%2C%2048153%20M%C3%BCnster",
+    "quotes": [
+     "The food was great, and welcoming people.",
+     "The food tasted really good."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Amo%20Ali%20Schnellrestaurant"
+   },
+   "dishesTopic": [
     {
      "name": "鹰嘴豆泥",
      "nameEn": "Hummus",
@@ -1663,41 +2902,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：鹰嘴豆泥、炭烤、阿达纳烤串",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Kebab shop",
-    "note": "Google reviewers often mention: Hummus, Charcoal grill, Adana kebab",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.9,
-    "count": 714,
-    "checked": "2026-12",
-    "topics": [
-     "chicken skewers (9)",
-     "hummus (15)",
-     "charcoal grill (9)",
-     "Special Falafel Plate (5)",
-     "Adana kebab (5)",
-     "Shish Tawook platter (2)",
-     "doner kebab (37)",
-     "minced meat skewer (2)",
-     "grill platter (11)",
-     "Manakish (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Amo%20Ali%20Schnellrestaurant%20Robert-Bosch-Stra%C3%9Fe%2021%2C%2048153%20M%C3%BCnster"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Amo%20Ali%20Schnellrestaurant"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：鹰嘴豆泥、炭烤、阿达纳烤串",
+    "Google reviewers often mention: Hummus, Charcoal grill, Adana kebab"
+   ]
   },
   {
    "id": "el-flamenco",
@@ -1716,18 +2924,46 @@
      "must": true
     },
     {
+     "name": "牛排配煎土豆和蔬菜",
+     "nameEn": "Steak with fried potatoes & veg",
+     "orig": "Steak Mit Bratkartoffeln Und Gemüse",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "加泰罗尼亚焦糖布丁",
+     "nameEn": "Crema catalana",
+     "orig": "Dessert Crema Catalan",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "阿根廷烤肉拼盘",
+     "nameEn": "Parrillada",
+     "orig": "Parillada De Carne",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "熔岩巧克力",
+     "nameEn": "Chocolate coulant",
+     "orig": "Culant De Chocolate",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "牛里脊",
      "nameEn": "Beef fillet",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：西冷牛排、牛里脊",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Spanish",
-    "note": "Google reviewers often mention: Rump steak, Beef fillet",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -1748,14 +2984,34 @@
      "Spanish restaurant (5)",
      "aioli (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=El%20Flamenco%20Marktallee%209%2C%2048165%20Hiltrup"
+    "url": "https://www.google.com/maps/search/?api=1&query=El%20Flamenco%20Marktallee%209%2C%2048165%20Hiltrup",
+    "quotes": [
+     "Good atmosphere, friendly service and on top the food was super.",
+     "My husband really enjoyed his rare steak and the house Rioja was excellent."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20El%20Flamenco"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": true
+    },
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西冷牛排、牛里脊",
+    "Google reviewers often mention: Rump steak, Beef fillet"
+   ]
   },
   {
    "id": "gustav-grn-wolbecker-strae-k",
@@ -1777,15 +3033,43 @@
      "name": "鹰嘴豆泥",
      "nameEn": "Hummus",
      "must": true
+    },
+    {
+     "name": "鸡肉饭碗",
+     "nameEn": "Chicken bowl",
+     "orig": "Die Chicken Bowl",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸鹰嘴豆丸",
+     "nameEn": "Falafel",
+     "orig": "5 Falafel",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉卷",
+     "nameEn": "Chicken wrap",
+     "orig": "Die Chicken Rolle",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "素食碗",
+     "nameEn": "Veggie bowl",
+     "orig": "Die Veggie Bowl",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：炸鹰嘴豆丸 Falafel、鹰嘴豆泥",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Falafel, Hummus",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1806,14 +3090,34 @@
      "toppings (47)",
      "vegan feta (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Gustav%20Gr%C3%BCn%20Wolbecker%20Stra%C3%9Fe%20Wolbecker%20Str.%2020%2C%2048155%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Gustav%20Gr%C3%BCn%20Wolbecker%20Stra%C3%9Fe%20Wolbecker%20Str.%2020%2C%2048155%20M%C3%BCnster",
+    "quotes": [
+     "Many tasty and healthy options of rolls or boxes to eat there or take away.",
+     "Kind staff, good food, massive portions."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Gustav%20Gr%C3%BCn%20Wolbecker%20Stra%C3%9Fe"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": true
+    },
+    {
+     "name": "鹰嘴豆泥",
+     "nameEn": "Hummus",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸鹰嘴豆丸 Falafel、鹰嘴豆泥",
+    "Google reviewers often mention: Falafel, Hummus"
+   ]
   },
   {
    "id": "happy-kebab",
@@ -1830,15 +3134,43 @@
      "name": "纯素 Döner",
      "nameEn": "Vegan doner",
      "must": true
+    },
+    {
+     "name": "素 Döner",
+     "nameEn": "Vegan döner",
+     "orig": "Happy Salat Vegan Döner Mit Rucola",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "orig": "Pommes Frites",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "Döner 配薯条",
+     "nameEn": "Doner Kebab with French Fries",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "素烤肉卷饼",
+     "nameEn": "Vegan kebab dürüm",
+     "orig": "Veganer Kebab Dürum",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：纯素 Döner",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Doner kebab",
-    "note": "Google reviewers often mention: Vegan doner",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1859,14 +3191,29 @@
      "Doner sandwich (6)",
      "kebab guy (10)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=HAPPY%20KEBAB%20Aegidiistra%C3%9Fe%2013%2C%2048143%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=HAPPY%20KEBAB%20Aegidiistra%C3%9Fe%2013%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "Friendly service, delicious vegan kebab, great fresh salad lots of flavour",
+     "Amazing Seitan döner, Good selection of sauces, fresh warm and moist bread."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20HAPPY%20KEBAB"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "纯素 Döner",
+     "nameEn": "Vegan doner",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：纯素 Döner",
+    "Google reviewers often mention: Vegan doner"
+   ]
   },
   {
    "id": "peperoni-mnster",
@@ -1883,15 +3230,36 @@
      "name": "水果沙拉",
      "nameEn": "Fruit salad",
      "must": true
+    },
+    {
+     "name": "西班牙海鲜饭",
+     "nameEn": "Paella",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蔬菜炖饭",
+     "nameEn": "Vegetable Stew with Rice",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "素炒时蔬",
+     "nameEn": "Vegan vegetable pan",
+     "orig": "Vegane Gemüsepfanne",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：水果沙拉",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Vegan",
-    "note": "Google reviewers often mention: Fruit salad",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1912,14 +3280,29 @@
      "Djahan (5)",
      "cozy interior (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Peperoni%20M%C3%BCnster%20Wolbecker%20Str.%2024%2C%2048155%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Peperoni%20M%C3%BCnster%20Wolbecker%20Str.%2024%2C%2048155%20M%C3%BCnster",
+    "quotes": [
+     "Cozy and relaxed atmosphere, pleasant staff, friendly owner, and wonderul food!",
+     "Delicious, Healthy, Vegan and nice place to enjoy your meal with fair price ."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Peperoni%20M%C3%BCnster"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "水果沙拉",
+     "nameEn": "Fruit salad",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：水果沙拉",
+    "Google reviewers often mention: Fruit salad"
+   ]
   },
   {
    "id": "level-up-kebab",
@@ -1932,6 +3315,83 @@
    "lng": 7.6263919,
    "price": "€",
    "dishes": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": true
+    },
+    {
+     "name": "烤肉 Kebab",
+     "nameEn": "Kebab",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "披萨",
+     "nameEn": "Pizza",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其薄饼 Lahmacun",
+     "nameEn": "Lahmacun",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其卷饼 Dürüm",
+     "nameEn": "Dürüm",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Kebab shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1263,
+    "checked": "2026-12",
+    "topics": [
+     "doner kebab (438)",
+     "falafel (55)",
+     "dürüm (74)",
+     "homemade sauces (20)",
+     "Doner sandwich (10)",
+     "veal (24)",
+     "grilled vegetables (22)",
+     "bag (12)",
+     "veal dürüm (3)",
+     "lahmacun (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Level%20up%20Kebab%20Marievengasse%205%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "Good staff, delicious foods, clean place, little bit small.",
+     "Fresh bread, fresh salad, quality meat and good prices."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Level%20up%20Kebab"
+   },
+   "dishesTopic": [
     {
      "name": "旋转烤肉 Döner",
      "nameEn": "Doner kebab",
@@ -1958,41 +3418,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：旋转烤肉 Döner、炸鹰嘴豆丸 Falafel、土耳其卷饼 Dürüm",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Kebab shop",
-    "note": "Google reviewers often mention: Doner kebab, Falafel, Dürüm",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 1263,
-    "checked": "2026-12",
-    "topics": [
-     "doner kebab (438)",
-     "falafel (55)",
-     "dürüm (74)",
-     "homemade sauces (20)",
-     "Doner sandwich (10)",
-     "veal (24)",
-     "grilled vegetables (22)",
-     "bag (12)",
-     "veal dürüm (3)",
-     "lahmacun (9)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Level%20up%20Kebab%20Marievengasse%205%2C%2048143%20M%C3%BCnster"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Level%20up%20Kebab"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：旋转烤肉 Döner、炸鹰嘴豆丸 Falafel、土耳其卷饼 Dürüm",
+    "Google reviewers often mention: Doner kebab, Falafel, Dürüm"
+   ]
   },
   {
    "id": "mero-buddha-nepali-kitchen",
@@ -2009,15 +3438,43 @@
      "name": "咖喱角",
      "nameEn": "Samosa",
      "must": true
+    },
+    {
+     "name": "馍馍（藏式饺子）",
+     "nameEn": "Momo",
+     "orig": "Portion Momo",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蔬菜香饭",
+     "nameEn": "Vegetable biryani",
+     "orig": "Little Buddha's Biriani Vegetable",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "印度套餐 Thali",
+     "nameEn": "Thali",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "萨莫萨三角饺",
+     "nameEn": "Samosas",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：咖喱角",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Nepalese",
-    "note": "Google reviewers often mention: Samosa",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2038,14 +3495,28 @@
      "portions (29)",
      "chicken korma (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=MERO%20BUDDHA%20Nepali%20Kitchen%20Verspoel%2021-22%2C%2048143%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=MERO%20BUDDHA%20Nepali%20Kitchen%20Verspoel%2021-22%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "Tasty food, nice atmosphere and top service."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20MERO%20BUDDHA%20Nepali%20Kitchen"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "咖喱角",
+     "nameEn": "Samosa",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：咖喱角",
+    "Google reviewers often mention: Samosa"
+   ]
   },
   {
    "id": "phoenicia",
@@ -2059,18 +3530,46 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "中东前菜拼盘",
+     "nameEn": "Mezze",
+     "orig": "Mäsa",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "惊喜套餐",
      "nameEn": "Surprise menu",
      "must": false
+    },
+    {
+     "name": "前菜拼盘",
+     "nameEn": "Mixed Starters",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "塔布勒沙拉",
+     "nameEn": "Tabbouleh",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "综合烤肉配饭",
+     "nameEn": "Mixed Grill Platter with Rice",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：惊喜套餐",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Lebanese",
-    "note": "Google reviewers often mention: Surprise menu",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2091,14 +3590,29 @@
      "oriental music (2)",
      "fish dishes (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Phoenicia%20Steinfurter%20Str.%2037%2C%2048149%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Phoenicia%20Steinfurter%20Str.%2037%2C%2048149%20M%C3%BCnster",
+    "quotes": [
+     "The food was excellent and the service also ..special experience",
+     "Beautiful interior, delicious food, pleasant staff."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Phoenicia"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "惊喜套餐",
+     "nameEn": "Surprise menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：惊喜套餐",
+    "Google reviewers often mention: Surprise menu"
+   ]
   },
   {
    "id": "cuchara-mnster-steinfurter-s",
@@ -2112,18 +3626,41 @@
    "price": "€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "天贝咖喱",
+     "nameEn": "Tempeh Curry",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "西非花生咖喱",
+     "nameEn": "West African peanut curry",
+     "orig": "Westafrikanisches Erdnusscurry",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "咖喱",
+     "nameEn": "Curries",
+     "orig": "Currys",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "菲律宾醋焖鸡",
+     "nameEn": "Chicken Adobo",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2144,14 +3681,29 @@
      "Basmati rice (8)",
      "tofu curry (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=CUCHARA%20M%C3%BCnster%20Steinfurter%20Str.%202%2C%2048149%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=CUCHARA%20M%C3%BCnster%20Steinfurter%20Str.%202%2C%2048149%20M%C3%BCnster",
+    "quotes": [
+     "I liked everything about the place , the food, the service and the vibes !",
+     "The chicken is so tender and the sauces are flavorful and tasty."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20CUCHARA%20M%C3%BCnster"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
   },
   {
    "id": "alem-mar",
@@ -2168,15 +3720,43 @@
      "name": "鱼汤",
      "nameEn": "Fish soup",
      "must": false
+    },
+    {
+     "name": "羊里脊",
+     "nameEn": "Lamb fillet",
+     "orig": "Lammfilet",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "番茄汤",
+     "nameEn": "Tomato soup",
+     "orig": "Tomatensuppe",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "瑞士土豆饼",
+     "nameEn": "Rösti",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "前菜拼盘",
+     "nameEn": "Starter platter",
+     "orig": "Vorspeisen Platte",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：鱼汤",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Portuguese",
-    "note": "Google reviewers often mention: Fish soup",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2197,14 +3777,28 @@
      "perfectly cooked fish (2)",
      "restaurant in Münster (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Alem%20Mar%20Aegidiistra%C3%9Fe%201%2C%2048143%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Alem%20Mar%20Aegidiistra%C3%9Fe%201%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "Great food, fish, noodle, salat, soup are all really good."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Alem%20Mar"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "鱼汤",
+     "nameEn": "Fish soup",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鱼汤",
+    "Google reviewers often mention: Fish soup"
+   ]
   },
   {
    "id": "roccos-weinlager-pizzeria",
@@ -2226,15 +3820,43 @@
      "name": "前菜拼盘",
      "nameEn": "Antipasti",
      "must": true
+    },
+    {
+     "name": "意式烤面包",
+     "nameEn": "Bruschetta",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼沙拉",
+     "nameEn": "Tuna salad",
+     "orig": "Thunfischsalat",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意式前菜拼盘",
+     "nameEn": "Antipasto Italiano",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意式松露冰淇淋",
+     "nameEn": "Tartufo",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：披萨、前菜拼盘",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Pizza, Antipasti",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2255,14 +3877,34 @@
      "pizza crust (2)",
      "balsamic (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Roccos%20Weinlager%20%26%20Pizzeria%20Handorfer%20Str.%2021%2C%2048157%20M%C3%BCnster-Ost"
+    "url": "https://www.google.com/maps/search/?api=1&query=Roccos%20Weinlager%20%26%20Pizzeria%20Handorfer%20Str.%2021%2C%2048157%20M%C3%BCnster-Ost",
+    "quotes": [
+     "The service was fast and the pizza was perfect!",
+     "One of the few places in Münster with a really good wine selection"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Roccos%20Weinlager%20%26%20Pizzeria"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "披萨",
+     "nameEn": "Pizza",
+     "must": true
+    },
+    {
+     "name": "前菜拼盘",
+     "nameEn": "Antipasti",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：披萨、前菜拼盘",
+    "Google reviewers often mention: Pizza, Antipasti"
+   ]
   },
   {
    "id": "griechischer-grill",
@@ -2276,18 +3918,46 @@
    "price": "€",
    "dishes": [
     {
+     "name": "希腊烤肉盘",
+     "nameEn": "Gyros plate",
+     "orig": "Gyros Teller",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "orig": "Grillteller",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "卷心菜沙拉",
      "nameEn": "Coleslaw",
      "must": false
+    },
+    {
+     "name": "阿根廷西冷牛排",
+     "nameEn": "Argentine rump steak",
+     "orig": "Argentinisches Hüftsteak",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "咖喱香肠薯条拼盘",
+     "nameEn": "Manta platter",
+     "orig": "Mantaplatte",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：卷心菜沙拉",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Greek",
-    "note": "Google reviewers often mention: Coleslaw",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2308,14 +3978,28 @@
      "restaurant quality (2)",
      "meat quality (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Griechischer%20Grill%20Warendorfer%20Str.%2033%2C%2048145%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Griechischer%20Grill%20Warendorfer%20Str.%2033%2C%2048145%20M%C3%BCnster",
+    "quotes": [
+     "Small and cozy place to eat greek food."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Griechischer%20Grill"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "卷心菜沙拉",
+     "nameEn": "Coleslaw",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：卷心菜沙拉",
+    "Google reviewers often mention: Coleslaw"
+   ]
   },
   {
    "id": "restaurant-ackermann",
@@ -2328,6 +4012,81 @@
    "lng": 7.5534386,
    "price": "€€€€",
    "dishes": [
+    {
+     "name": "维也纳炸肉排",
+     "nameEn": "Wiener Schnitzel",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "生牛肉薄片",
+     "nameEn": "Beef carpaccio",
+     "orig": "Rindercarpaccio",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "维也纳炸小牛排",
+     "nameEn": "Wiener Schnitzel",
+     "must": false
+    },
+    {
+     "name": "朗姆奶油布丁 Herrencreme",
+     "nameEn": "Herrencreme",
+     "must": false
+    },
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": false
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Fine dining",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 758,
+    "checked": "2026-12",
+    "topics": [
+     "Wiener Schnitzel (5)",
+     "chef's quintet (4)",
+     "outdoor area (3)",
+     "Herrencreme (2)",
+     "6-course menu (3)",
+     "rump steak (2)",
+     "restaurant in Münster (3)",
+     "red cabbage (2)",
+     "fine dining (8)",
+     "wine cellar (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Ackermann%20Roxeler%20Str.%20522%2C%2048161%20M%C3%BCnster",
+    "quotes": [
+     "Very professional service, food and nice ambiance!",
+     "The steak with a crust of mustard was absolutely delicious."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Restaurant%20Ackermann"
+   },
+   "dishesTopic": [
     {
      "name": "维也纳炸小牛排",
      "nameEn": "Wiener Schnitzel",
@@ -2354,41 +4113,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：维也纳炸小牛排、朗姆奶油布丁 Herrencreme、六道菜套餐",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Fine dining",
-    "note": "Google reviewers often mention: Wiener Schnitzel, Herrencreme, 6-course menu",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 758,
-    "checked": "2026-12",
-    "topics": [
-     "Wiener Schnitzel (5)",
-     "chef's quintet (4)",
-     "outdoor area (3)",
-     "Herrencreme (2)",
-     "6-course menu (3)",
-     "rump steak (2)",
-     "restaurant in Münster (3)",
-     "red cabbage (2)",
-     "fine dining (8)",
-     "wine cellar (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Ackermann%20Roxeler%20Str.%20522%2C%2048161%20M%C3%BCnster"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Restaurant%20Ackermann"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：维也纳炸小牛排、朗姆奶油布丁 Herrencreme、六道菜套餐",
+    "Google reviewers often mention: Wiener Schnitzel, Herrencreme, 6-course menu"
+   ]
   },
   {
    "id": "fischbrathalle",
@@ -2407,18 +4135,39 @@
      "must": true
     },
     {
+     "name": "鱼汤",
+     "nameEn": "Fish soup",
+     "orig": "Fischsuppe",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "煎红鲈配芥末酱",
+     "nameEn": "Fried redfish with mustard sauce",
+     "orig": "Rotbarsch Gebraten Mit Senfsosse",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "土豆饼 Reibekuchen",
      "nameEn": "Potato pancakes",
      "must": false
+    },
+    {
+     "name": "里脊拼盘",
+     "nameEn": "Fillet mix",
+     "orig": "Filet-Mix",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：土豆沙拉、土豆饼 Reibekuchen",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Fish",
-    "note": "Google reviewers often mention: Potato salad, Potato pancakes",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -2439,14 +4188,33 @@
      "fresh ingredients (15)",
      "fish mix (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Fischbrathalle%20Schlaunstra%C3%9Fe%208%2C%2048143%20M%C3%BCnster-Kreuzviertel"
+    "url": "https://www.google.com/maps/search/?api=1&query=Fischbrathalle%20Schlaunstra%C3%9Fe%208%2C%2048143%20M%C3%BCnster-Kreuzviertel",
+    "quotes": [
+     "Best place where they serve fish in town!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Fischbrathalle"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "土豆沙拉",
+     "nameEn": "Potato salad",
+     "must": true
+    },
+    {
+     "name": "土豆饼 Reibekuchen",
+     "nameEn": "Potato pancakes",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：土豆沙拉、土豆饼 Reibekuchen",
+    "Google reviewers often mention: Potato salad, Potato pancakes"
+   ]
   },
   {
    "id": "cappadocia",
@@ -2459,6 +4227,85 @@
    "lng": 7.6333928,
    "price": "€",
    "dishes": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "薯条 Döner",
+     "nameEn": "Pommdöner",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸鹰嘴豆丸口袋饼",
+     "nameEn": "Falafel pita",
+     "orig": "Falafel Tasche",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉串口袋饼",
+     "nameEn": "Shashlik pita",
+     "orig": "Schaschlik Tasche",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其薄饼 Lahmacun",
+     "nameEn": "Lahmacun",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Turkish",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 674,
+    "checked": "2026-12",
+    "topics": [
+     "grill platter (5)",
+     "çiğ köfte plate (2)",
+     "doner kebab (60)",
+     "Doner Pizza (3)",
+     "lentil soup (6)",
+     "shop in Münster (2)",
+     "restaurant in Münster (3)",
+     "pide (4)",
+     "snack bar (5)",
+     "baklava (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=CAPPADOCIA%20Berliner%20Pl.%208-12%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "Absolutely delicious and tasty Turkish dishes and desserts.",
+     "Lovely food,lovely staff and great place."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20CAPPADOCIA"
+   },
+   "dishesTopic": [
     {
      "name": "烤肉拼盘",
      "nameEn": "Grill platter",
@@ -2485,41 +4332,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：烤肉拼盘、旋转烤肉 Döner、扁豆汤",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Turkish",
-    "note": "Google reviewers often mention: Grill platter, Doner kebab, Lentil soup",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 674,
-    "checked": "2026-12",
-    "topics": [
-     "grill platter (5)",
-     "çiğ köfte plate (2)",
-     "doner kebab (60)",
-     "Doner Pizza (3)",
-     "lentil soup (6)",
-     "shop in Münster (2)",
-     "restaurant in Münster (3)",
-     "pide (4)",
-     "snack bar (5)",
-     "baklava (3)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=CAPPADOCIA%20Berliner%20Pl.%208-12%2C%2048143%20M%C3%BCnster"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20CAPPADOCIA"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：烤肉拼盘、旋转烤肉 Döner、扁豆汤",
+    "Google reviewers often mention: Grill platter, Doner kebab, Lentil soup"
+   ]
   },
   {
    "id": "60-seconds-to-napoli-mnster",
@@ -2541,15 +4357,43 @@
      "name": "布拉塔奶酪",
      "nameEn": "Burrata",
      "must": true
+    },
+    {
+     "name": "凯撒沙拉",
+     "nameEn": "Caesar Salad",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "纯素草莓酥",
+     "nameEn": "Vegan Strawberry Crumble",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "能多益披萨",
+     "nameEn": "Pizza Nutella",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：那不勒斯披萨、布拉塔奶酪",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Neapolitan pizza, Burrata",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -2570,14 +4414,33 @@
      "courtyard (31)",
      "Don Diablo pizza (10)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=60%20seconds%20to%20napoli%20M%C3%BCnster%20Alter%20Steinweg%2032%2C%2048143%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=60%20seconds%20to%20napoli%20M%C3%BCnster%20Alter%20Steinweg%2032%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "Quick service, clean restaurant and very tasty food."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%2060%20seconds%20to%20napoli%20M%C3%BCnster"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": true
+    },
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：那不勒斯披萨、布拉塔奶酪",
+    "Google reviewers often mention: Neapolitan pizza, Burrata"
+   ]
   },
   {
    "id": "pesto-pesto-espaa-mnster",
@@ -2591,18 +4454,53 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "阿根廷冷盘",
+     "nameEn": "Picada",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "西冷牛排",
      "nameEn": "Rump steak",
      "must": false
+    },
+    {
+     "name": "法式焗蜗牛",
+     "nameEn": "Escargot",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "羊里脊",
+     "nameEn": "Lamb loin",
+     "orig": "Lammlachse",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "桑格利亚酒",
+     "nameEn": "Sangria",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：西冷牛排",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Spanish",
-    "note": "Google reviewers often mention: Rump steak",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2623,14 +4521,28 @@
      "attentive staff (7)",
      "wine advice (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Pesto%20Pesto%20Espa%C3%B1a%20-%20M%C3%BCnster%20Salzstra%C3%9Fe%2026%2C%2048143%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Pesto%20Pesto%20Espa%C3%B1a%20-%20M%C3%BCnster%20Salzstra%C3%9Fe%2026%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "Great tasting food and nice lunch specials!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Pesto%20Pesto%20Espa%C3%B1a%20-%20M%C3%BCnster"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西冷牛排",
+    "Google reviewers often mention: Rump steak"
+   ]
   },
   {
    "id": "the-city-caf",
@@ -2654,18 +4566,41 @@
      "must": true
     },
     {
-     "name": "蛋糕",
-     "nameEn": "Cake",
-     "must": false
+     "name": "巧克力华夫饼",
+     "nameEn": "Chocolate waffles",
+     "orig": "Waffeln Mit Schokolade",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巴黎式早餐",
+     "nameEn": "Parisian breakfast",
+     "orig": "Frühstück Wie In Paris",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "菠菜火焰薄饼",
+     "nameEn": "Spinach tarte flambée",
+     "orig": "Flammkuchen Spinat",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "小份早餐",
+     "nameEn": "Small breakfast",
+     "orig": "Kleines Frühstück",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：火焰薄饼、华夫饼、蛋糕",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Flammkuchen, Waffles, Cake",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2686,14 +4621,38 @@
      "sun terrace (2)",
      "free shot (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=The%20City%20Caf%C3%A9%20Klemensstra%C3%9Fe%209%2C%2048143%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20City%20Caf%C3%A9%20Klemensstra%C3%9Fe%209%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "I loved the food, the ambience, the wall paintings , and also the staff."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20The%20City%20Caf%C3%A9"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    },
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": true
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：火焰薄饼、华夫饼、蛋糕",
+    "Google reviewers often mention: Flammkuchen, Waffles, Cake"
+   ]
   },
   {
    "id": "monsieur-macaron",
@@ -2715,15 +4674,36 @@
      "name": "小挞",
      "nameEn": "Tartlets",
      "must": true
+    },
+    {
+     "name": "婚礼蛋糕",
+     "nameEn": "Wedding Cake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "歌剧院蛋糕",
+     "nameEn": "Opéra cake",
+     "orig": "Opera",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "玛奇朵",
+     "nameEn": "Espresso Macchiato",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：马卡龙、小挞",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Macarons, Tartlets",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2751,7 +4731,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Monsieur%20Macaron"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "马卡龙",
+     "nameEn": "Macarons",
+     "must": true
+    },
+    {
+     "name": "小挞",
+     "nameEn": "Tartlets",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：马卡龙、小挞",
+    "Google reviewers often mention: Macarons, Tartlets"
+   ]
   },
   {
    "id": "unico-bar",
@@ -2770,18 +4766,46 @@
      "must": true
     },
     {
+     "name": "凤尾鱼刺山柑披萨",
+     "nameEn": "Anchovy & caper pizza",
+     "orig": "Pizza Karpern Sardellen Mit Käse",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "阿佩罗橙光",
+     "nameEn": "Aperol Spritz",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "前菜拼盘",
      "nameEn": "Antipasti",
      "must": false
+    },
+    {
+     "name": "番茄大蒜披萨",
+     "nameEn": "Pizza marinara",
+     "orig": "Marinara",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "帕尼尼",
+     "nameEn": "Panini",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：披萨、前菜拼盘",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Pizza, Antipasti",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -2802,14 +4826,34 @@
      "antipasti (5)",
      "cannolo (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Unico%20Bar%20Hammer%20Str.%2052-54%2C%2048153%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Unico%20Bar%20Hammer%20Str.%2052-54%2C%2048153%20M%C3%BCnster",
+    "quotes": [
+     "Very very tasty Pizza and Pasta I highly recommend it 👌",
+     "As the main course, we both chose pizzas, and these also tasted great."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Unico%20Bar"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "披萨",
+     "nameEn": "Pizza",
+     "must": true
+    },
+    {
+     "name": "前菜拼盘",
+     "nameEn": "Antipasti",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：披萨、前菜拼盘",
+    "Google reviewers often mention: Pizza, Antipasti"
+   ]
   },
   {
    "id": "teilchen-beschleuniger-mnste",
@@ -2828,18 +4872,46 @@
      "must": true
     },
     {
+     "name": "馥芮白",
+     "nameEn": "Flat White",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌贝果",
+     "nameEn": "House bagel",
+     "orig": "Andreas Bagel",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛奶咖啡",
+     "nameEn": "Café au lait",
+     "orig": "Milchkaffee",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "拿铁",
+     "nameEn": "Latte",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "芝士蛋糕",
      "nameEn": "Cheesecake",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：贝果、芝士蛋糕",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Bagels, Cheesecake",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2860,14 +4932,34 @@
      "golden milk (2)",
      "popular with students (11)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Teilchen%20%26%20Beschleuniger%20-%20M%C3%BCnster%20Wolbecker%20Str.%2055%2C%2048155%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Teilchen%20%26%20Beschleuniger%20-%20M%C3%BCnster%20Wolbecker%20Str.%2055%2C%2048155%20M%C3%BCnster",
+    "quotes": [
+     "Good selection of bagels and good prices if ordering before 12.",
+     "Super friendly and helpfull staff, great price for a coffee and a bagel."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Teilchen%20%26%20Beschleuniger%20-%20M%C3%BCnster"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "贝果",
+     "nameEn": "Bagels",
+     "must": true
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：贝果、芝士蛋糕",
+    "Google reviewers often mention: Bagels, Cheesecake"
+   ]
   },
   {
    "id": "karda-mo-m-patisserie-und-ca",
@@ -2899,15 +4991,29 @@
      "name": "烘焙点心",
      "nameEn": "Baked goods",
      "must": false
+    },
+    {
+     "name": "牛油果吐司 & 馥芮白",
+     "nameEn": "Avocado Toast and Flat White",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛油果吐司 & 可颂",
+     "nameEn": "Avocado Toast and Butter Croissant",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：小挞、三明治、豆蔻卷",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Tartlets, Sandwiches, Cardamom buns",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2935,7 +5041,33 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20karda%60mo%3Am%20Patisserie%20und%20Cafe"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "小挞",
+     "nameEn": "Tartlets",
+     "must": true
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": true
+    },
+    {
+     "name": "豆蔻卷",
+     "nameEn": "Cardamom buns",
+     "must": false
+    },
+    {
+     "name": "烘焙点心",
+     "nameEn": "Baked goods",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：小挞、三明治、豆蔻卷",
+    "Google reviewers often mention: Tartlets, Sandwiches, Cardamom buns"
+   ]
   },
   {
    "id": "haferkater-mnster-hbf",
@@ -2959,23 +5091,41 @@
      "must": true
     },
     {
-     "name": "抹茶",
-     "nameEn": "Matcha",
-     "must": false
+     "name": "招牌燕麦粥",
+     "nameEn": "House porridge",
+     "orig": "Powerkater",
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "香蕉面包",
-     "nameEn": "Banana bread",
-     "must": false
+     "name": "炸鹰嘴豆丸碗",
+     "nameEn": "Falafel Bowl",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝麻酱薄荷燕麦碗",
+     "nameEn": "Tahini mint bowl",
+     "orig": "Tahin Minze Bowl Kalt",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "味噌豆腐碗",
+     "nameEn": "Miso tofu bowl",
+     "orig": "Miso Tofu Bowl Kalt",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：卡布奇诺、燕麦粥、抹茶",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Cappuccino, Porridge, Matcha",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2996,14 +5146,44 @@
      "location in the train station (44)",
      "chai chocolate (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Haferkater%2C%20M%C3%BCnster%20Hbf%20Berliner%20Pl.%2025%2C%2048143%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Haferkater%2C%20M%C3%BCnster%20Hbf%20Berliner%20Pl.%2025%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "Staff are always so friendly and provide great service and awesome coffee.",
+     "Great place with nice atmosphere and tasty food!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Haferkater%2C%20M%C3%BCnster%20Hbf"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "燕麦粥",
+     "nameEn": "Porridge",
+     "must": true
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": false
+    },
+    {
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：卡布奇诺、燕麦粥、抹茶",
+    "Google reviewers often mention: Cappuccino, Porridge, Matcha"
+   ]
   },
   {
    "id": "caf-i-love-mnster",
@@ -3035,15 +5215,29 @@
      "name": "蛋糕",
      "nameEn": "Cake",
      "must": false
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado Toast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "香蕉冰抹茶拿铁",
+     "nameEn": "Iced Matcha Latte Banana",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：抹茶、马卡龙、曲奇",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Coffee shop",
-    "note": "Google reviewers often mention: Matcha, Macarons, Cookies",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3064,14 +5258,43 @@
      "friendly staff (5)",
      "cute cafe (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20I%20love%20M%C3%BCnster%20Hansaring%2046-48%2C%2048155%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20I%20love%20M%C3%BCnster%20Hansaring%2046-48%2C%2048155%20M%C3%BCnster",
+    "quotes": [
+     "Loved the food and the people."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Caf%C3%A9%20I%20love%20M%C3%BCnster"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "马卡龙",
+     "nameEn": "Macarons",
+     "must": true
+    },
+    {
+     "name": "曲奇",
+     "nameEn": "Cookies",
+     "must": false
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：抹茶、马卡龙、曲奇",
+    "Google reviewers often mention: Matcha, Macarons, Cookies"
+   ]
   },
   {
    "id": "caf-classique-mnster",
@@ -3095,18 +5318,39 @@
      "must": true
     },
     {
+     "name": "手工巧克力",
+     "nameEn": "Pralines",
+     "orig": "Pralinen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "冰淇淋",
      "nameEn": "Ice cream",
      "must": false
+    },
+    {
+     "name": "婚礼蛋糕",
+     "nameEn": "Wedding Cake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：蛋糕、巧克力、冰淇淋",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Cake, Chocolates, Ice cream",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3127,14 +5371,39 @@
      "raspberry cake (2)",
      "ice cream (26)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Classique%20-%20M%C3%BCnster%20Rudolfstra%C3%9Fe%201%2C%2048145%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Classique%20-%20M%C3%BCnster%20Rudolfstra%C3%9Fe%201%2C%2048145%20M%C3%BCnster",
+    "quotes": [
+     "Nice atmosphere with a good variety of cakes and coffee on offer.",
+     "Not to mention: four options for gluten free cake!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Caf%C3%A9%20Classique%20-%20M%C3%BCnster"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolates",
+     "must": true
+    },
+    {
+     "name": "冰淇淋",
+     "nameEn": "Ice cream",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、巧克力、冰淇淋",
+    "Google reviewers often mention: Cake, Chocolates, Ice cream"
+   ]
   },
   {
    "id": "die-3-schwestern",
@@ -3153,23 +5422,46 @@
      "must": true
     },
     {
+     "name": "蓝色海洋碗",
+     "nameEn": "Blue ocean bowl",
+     "orig": "Blue Oceanbowl",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "馥芮白",
+     "nameEn": "Flat White",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "羊奶酪无花果面包",
+     "nameEn": "Feta & Fig Bread",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "格兰诺拉麦片",
+     "nameEn": "Granola",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "牛油果吐司",
      "nameEn": "Avocado toast",
      "must": false
-    },
-    {
-     "name": "蛋糕",
-     "nameEn": "Cake",
-     "must": false
     }
    ],
-   "note": "谷歌评论常提到：香蕉面包、牛油果吐司、蛋糕",
+   "note": null,
    "warn": "只收现金",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Breakfast",
-    "note": "Google reviewers often mention: Banana bread, Avocado toast, Cake",
+    "note": null,
     "warn": "Cash only",
     "tip": null,
     "michelin": null
@@ -3190,14 +5482,39 @@
      "cozy cafe (13)",
      "fresh ingredients (25)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Die%203%20Schwestern%20Wolbecker%20Str.%2026%2C%2048155%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Die%203%20Schwestern%20Wolbecker%20Str.%2026%2C%2048155%20M%C3%BCnster",
+    "quotes": [
+     "Delicious food, super friendly staff and great gluten free options",
+     "Nice and cosy atmosphere, tasty fresh food!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Die%203%20Schwestern"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
+     "must": true
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado toast",
+     "must": false
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：香蕉面包、牛油果吐司、蛋糕",
+    "Google reviewers often mention: Banana bread, Avocado toast, Cake"
+   ]
   },
   {
    "id": "1648-caf-lounge-gastronomie",
@@ -3219,15 +5536,43 @@
      "name": "炒蛋",
      "nameEn": "Scrambled eggs",
      "must": true
+    },
+    {
+     "name": "双人小份早餐",
+     "nameEn": "Small breakfast for two",
+     "orig": "Kleines Frühstück 2 Personen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Finne 有机皮尔森",
+     "nameEn": "Finne Bio Pils",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "雷司令",
+     "nameEn": "Riesling",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：蛋糕、炒蛋",
+   "note": null,
    "warn": "高峰要等位",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Cake, Scrambled eggs",
+    "note": null,
     "warn": "Expect a wait at peak times",
     "tip": null,
     "michelin": null
@@ -3248,14 +5593,34 @@
      "wait time (28)",
      "fresh rolls (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=1648%20CAF%C3%89%20Heinrich-Br%C3%BCning-Stra%C3%9Fe%205%2C%2048143%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=1648%20CAF%C3%89%20Heinrich-Br%C3%BCning-Stra%C3%9Fe%205%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "Breakfast was delicious, including deli cuts, 2 fresh rolls and scrambled eggs.",
+     "Great restaurant with tasty dishes, good service and nice atmosphere."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%201648%20CAF%C3%89"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "炒蛋",
+     "nameEn": "Scrambled eggs",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、炒蛋",
+    "Google reviewers often mention: Cake, Scrambled eggs"
+   ]
   },
   {
    "id": "kliewe",
@@ -3274,6 +5639,13 @@
      "must": true
     },
     {
+     "name": "燕麦奶馥芮白",
+     "nameEn": "Oat milk flat white",
+     "orig": "Flat White Mit Hafermilch",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "抹茶",
      "nameEn": "Matcha",
      "must": false
@@ -3282,15 +5654,29 @@
      "name": "胡萝卜蛋糕",
      "nameEn": "Carrot cake",
      "must": false
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冰拿铁",
+     "nameEn": "Iced Latte",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：卡布奇诺、抹茶、胡萝卜蛋糕",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Cappuccino, Matcha, Carrot cake",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3311,14 +5697,38 @@
      "coffee specialties (7)",
      "carrot cake (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Kliewe%20Hammer%20Str.%2060%2C%2048153%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Kliewe%20Hammer%20Str.%2060%2C%2048153%20M%C3%BCnster",
+    "quotes": [
+     "Banging Limo, nice coffee shop in a nice area:)"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Kliewe"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": false
+    },
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：卡布奇诺、抹茶、胡萝卜蛋糕",
+    "Google reviewers often mention: Cappuccino, Matcha, Carrot cake"
+   ]
   },
   {
    "id": "ami-aki",
@@ -3342,23 +5752,41 @@
      "must": true
     },
     {
-     "name": "三明治",
-     "nameEn": "Sandwiches",
-     "must": false
+     "name": "冰草莓抹茶",
+     "nameEn": "Iced Strawberry Matcha",
+     "orig": null,
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "烤牛肉 Bulgogi",
-     "nameEn": "Bulgogi",
-     "must": false
+     "name": "肋眼烤肉吐司",
+     "nameEn": "Rib Eye Bulgogi Toast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "培根蛋芝士吐司",
+     "nameEn": "Bacon Egg Cheese Toast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "黑糖珍珠",
+     "nameEn": "Brown Sugar Tapioca",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：抹茶、Eggdrop 鸡蛋三明治、三明治",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Matcha, Eggdrop sandwich, Sandwiches",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3379,14 +5807,44 @@
      "bulgogi (5)",
      "Bulgogi Egg Drop sandwich (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=ami%20%26%20aki%20Frauenstra%C3%9Fe%2040%2C%2048143%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=ami%20%26%20aki%20Frauenstra%C3%9Fe%2040%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "Strawberry matcha latte is soooo delicious!😍",
+     "I had a yummy iced Matcha Latte."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20ami%20%26%20aki"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "Eggdrop 鸡蛋三明治",
+     "nameEn": "Eggdrop sandwich",
+     "must": true
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": false
+    },
+    {
+     "name": "烤牛肉 Bulgogi",
+     "nameEn": "Bulgogi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：抹茶、Eggdrop 鸡蛋三明治、三明治",
+    "Google reviewers often mention: Matcha, Eggdrop sandwich, Sandwiches"
+   ]
   },
   {
    "id": "kaffeegiesserei",
@@ -3410,6 +5868,13 @@
      "must": true
     },
     {
+     "name": "馥芮白",
+     "nameEn": "Flat White",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "蛋糕",
      "nameEn": "Cake",
      "must": false
@@ -3418,15 +5883,22 @@
      "name": "芝士蛋糕",
      "nameEn": "Cheesecake",
      "must": false
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado Toast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：肉桂卷、卡布奇诺、蛋糕",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Cinnamon roll, Cappuccino, Cake",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3447,14 +5919,44 @@
      "egg in a glass (3)",
      "cheesecake (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Kaffeegiesserei%20Hansaring%2014%2C%2048155%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Kaffeegiesserei%20Hansaring%2014%2C%2048155%20M%C3%BCnster",
+    "quotes": [
+     "Perfect espresso, super friendly and absolutely delicious food.",
+     "Great coffee, sweet interior, delicious food and lemonade."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Kaffeegiesserei"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon roll",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": false
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：肉桂卷、卡布奇诺、蛋糕",
+    "Google reviewers often mention: Cinnamon roll, Cappuccino, Cake"
+   ]
   },
   {
    "id": "whisky-dungeon",
@@ -3471,15 +5973,36 @@
      "name": "苹果酒",
      "nameEn": "Cider",
      "must": true
+    },
+    {
+     "name": "纽卡斯尔棕色艾尔",
+     "nameEn": "Newcastle Brown Ale",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "单一麦芽威士忌",
+     "nameEn": "Single Malt Whisky",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "BrewDog Punk IPA",
+     "nameEn": "Brewdog Punk IPA",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：苹果酒",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bar",
-    "note": "Google reviewers often mention: Cider",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3500,14 +6023,28 @@
      "gin selection (4)",
      "Bullshit beer (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Whisky%20Dungeon%20Verspoel%2013%2C%2048143%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Whisky%20Dungeon%20Verspoel%2013%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "Awesome place, cool music, cold beer and nice people."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Whisky%20Dungeon"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：苹果酒",
+    "Google reviewers often mention: Cider"
+   ]
   },
   {
    "id": "balthazar-bar",
@@ -3529,15 +6066,36 @@
      "name": "无酒精鸡尾酒",
      "nameEn": "Non-alcoholic cocktails",
      "must": false
+    },
+    {
+     "name": "法式 75",
+     "nameEn": "French 75",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "爱尔兰咖啡",
+     "nameEn": "Irish Coffee",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "马天尼",
+     "nameEn": "Martini",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：创意鸡尾酒、无酒精鸡尾酒",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cocktail bar",
-    "note": "Google reviewers often mention: Fancy cocktails, Non-alcoholic cocktails",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3558,14 +6116,33 @@
      "beverage consultation (4)",
      "non-alcoholic cocktails (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=balthazar%20bar%20Bremer%20Platz%2012%2C%2048155%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=balthazar%20bar%20Bremer%20Platz%2012%2C%2048155%20M%C3%BCnster",
+    "quotes": [
+     "Delicious coctails, always served with water and keep you fresh."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20balthazar%20bar"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "创意鸡尾酒",
+     "nameEn": "Fancy cocktails",
+     "must": true
+    },
+    {
+     "name": "无酒精鸡尾酒",
+     "nameEn": "Non-alcoholic cocktails",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：创意鸡尾酒、无酒精鸡尾酒",
+    "Google reviewers often mention: Fancy cocktails, Non-alcoholic cocktails"
+   ]
   },
   {
    "id": "dock-bar",
@@ -3589,6 +6166,13 @@
      "must": true
     },
     {
+     "name": "韩式炸鸡",
+     "nameEn": "Korean Fried Chicken",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "IPA 精酿",
      "nameEn": "IPA",
      "must": false
@@ -3597,15 +6181,22 @@
      "name": "啤酒品鉴",
      "nameEn": "Beer tasting",
      "must": false
+    },
+    {
+     "name": "精酿啤酒",
+     "nameEn": "Craft beer",
+     "orig": "Craftbeer",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：波兰饺子、鸡尾酒、IPA 精酿",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bar",
-    "note": "Google reviewers often mention: Pierogi, Cocktails, IPA",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3626,14 +6217,44 @@
      "cozy place (7)",
      "friendly reception (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Dock%20Bar%20Aegidiistra%C3%9Fe%2035%2C%2048143%20M%C3%BCnster"
+    "url": "https://www.google.com/maps/search/?api=1&query=Dock%20Bar%20Aegidiistra%C3%9Fe%2035%2C%2048143%20M%C3%BCnster",
+    "quotes": [
+     "Cozy place with nice selection of craft beers and friendly staff.",
+     "Very nice people, dogs allowed, good beer, good drinks!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20Dock%20Bar"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "波兰饺子",
+     "nameEn": "Pierogi",
+     "must": true
+    },
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "IPA 精酿",
+     "nameEn": "IPA",
+     "must": false
+    },
+    {
+     "name": "啤酒品鉴",
+     "nameEn": "Beer tasting",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：波兰饺子、鸡尾酒、IPA 精酿",
+    "Google reviewers often mention: Pierogi, Cocktails, IPA"
+   ]
   },
   {
    "id": "atlantic-hotel-mnster",
@@ -3675,7 +6296,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E6%96%AF%E7%89%B9%20ATLANTIC%20Hotel%20M%C3%BCnster"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（1,515 条评价）",
+    "Google 4.6 (1,515 reviews)"
+   ]
   }
  ]
 }

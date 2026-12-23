@@ -22,18 +22,46 @@
    "price": "€€€€",
    "dishes": [
     {
+     "name": "鸭肝慕斯",
+     "nameEn": "Duck Liver Mousse",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Crème Brûlée",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "六道菜套餐",
      "nameEn": "6-course menu",
      "must": false
+    },
+    {
+     "name": "布里欧面包",
+     "nameEn": "Brioche",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海鲈鱼",
+     "nameEn": "Sea Bass",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林一星，谷歌评论常提到：六道菜套餐",
+   "note": "米其林一星",
    "warn": null,
    "tip": null,
    "michelin": "米其林一星 2026",
    "en": {
     "cuisine": "Modern cuisine",
-    "note": "MICHELIN 1 Star 2026. Google reviewers often mention: 6-course menu",
+    "note": "MICHELIN 1 Star 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN 1 Star 2026"
@@ -54,14 +82,28 @@
      "wine pairing (15)",
      "michelin star (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Hupperts%20Restaurant%20Gebelsbergstra%C3%9Fe%2097%2C%2070199%20S%C3%BCd"
+    "url": "https://www.google.com/maps/search/?api=1&query=Hupperts%20Restaurant%20Gebelsbergstra%C3%9Fe%2097%2C%2070199%20S%C3%BCd",
+    "quotes": [
+     "We were seated right away and had so many delicious, local wines with our meal."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Hupperts%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：六道菜套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: 6-course menu"
+   ]
   },
   {
    "id": "m-zur-weinsteige",
@@ -103,7 +145,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20ZUR%20WEINSTEIGE%20-%20Hotel"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌 4.7 分（429 条评价）",
+    "MICHELIN 1 Star 2026. Google 4.7 (429 reviews)"
+   ]
   },
   {
    "id": "m-5",
@@ -120,15 +173,43 @@
      "name": "五道菜套餐",
      "nameEn": "5-course menu",
      "must": true
+    },
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef Tenderloin",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "银鳕鱼",
+     "nameEn": "Black Cod",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林一星，谷歌评论常提到：五道菜套餐",
+   "note": "米其林一星",
    "warn": null,
    "tip": null,
    "michelin": "米其林一星 2026",
    "en": {
     "cuisine": "Modern cuisine",
-    "note": "MICHELIN 1 Star 2026. Google reviewers often mention: 5-course menu",
+    "note": "MICHELIN 1 Star 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN 1 Star 2026"
@@ -149,14 +230,29 @@
      "wine tour (2)",
      "creative cuisine (14)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=5%20Gourmet%20Restaurant%20%26%20Wein%20Bar%20Bolzstra%C3%9Fe%208%2C%2070173%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=5%20Gourmet%20Restaurant%20%26%20Wein%20Bar%20Bolzstra%C3%9Fe%208%2C%2070173%20Stuttgart",
+    "quotes": [
+     "Great food , chill atmosphere , lovely staff and owner.",
+     "When I asked for an English menu, the server gave me a German one instead."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%205%20Gourmet%20Restaurant%20%26%20Wein%20Bar"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "五道菜套餐",
+     "nameEn": "5-course menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：五道菜套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: 5-course menu"
+   ]
   },
   {
    "id": "m-der-zauberlehrling",
@@ -173,15 +269,43 @@
      "name": "品鉴套餐",
      "nameEn": "Tasting menu",
      "must": true
+    },
+    {
+     "name": "雪葩",
+     "nameEn": "Sorbet",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "orig": "Wagyu Rind",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "帕玛森意式小馄饨",
+     "nameEn": "Parmesan tortellini",
+     "orig": "Parmesan Tortellini with Tomato an",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力芒果杏仁甜点",
+     "nameEn": "Chocolate, mango & almond",
+     "orig": "Dessert Schokolade Mango Mandel",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林一星，谷歌 4.6 分（473 条评价）",
+   "note": "米其林一星",
    "warn": null,
    "tip": null,
    "michelin": "米其林一星 2026",
    "en": {
     "cuisine": "Creative",
-    "note": "MICHELIN 1 Star 2026. Google 4.6 (473 reviews)",
+    "note": "MICHELIN 1 Star 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN 1 Star 2026"
@@ -198,7 +322,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Der%20Zauberlehrling"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌 4.6 分（473 条评价）",
+    "MICHELIN 1 Star 2026. Google 4.6 (473 reviews)"
+   ]
   },
   {
    "id": "m-laes",
@@ -212,6 +347,13 @@
    "price": "€€€€",
    "dishes": [
     {
+     "name": "龙虾尾配鱼子酱",
+     "nameEn": "Lobster Tail with Caviar",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "海螯虾",
      "nameEn": "Langoustine",
      "must": false
@@ -220,15 +362,36 @@
      "name": "六道菜套餐",
      "nameEn": "6-course menu",
      "must": false
+    },
+    {
+     "name": "三文鱼鱼子酱前菜",
+     "nameEn": "Salmon Appetizer with Caviar",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "马卡龙",
+     "nameEn": "Macaron",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "精酿苹果酒",
+     "nameEn": "Craft Cider",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林一星，谷歌评论常提到：海螯虾、六道菜套餐",
+   "note": "米其林一星",
    "warn": null,
    "tip": null,
    "michelin": "米其林一星 2026",
    "en": {
     "cuisine": "Modern cuisine",
-    "note": "MICHELIN 1 Star 2026. Google reviewers often mention: Langoustine, 6-course menu",
+    "note": "MICHELIN 1 Star 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN 1 Star 2026"
@@ -249,14 +412,34 @@
      "casual concept (3)",
      "Wine list (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Laes%C3%A2%20Wilhelmspl.%206%2C%2070182%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Laes%C3%A2%20Wilhelmspl.%206%2C%2070182%20Stuttgart",
+    "quotes": [
+     "Delicious menu, incredible service, beautiful interior.",
+     "Really high quality ingredients cooked creatively and to perfection."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Restaurant%20Laes%C3%A2"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "海螯虾",
+     "nameEn": "Langoustine",
+     "must": false
+    },
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：海螯虾、六道菜套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Langoustine, 6-course menu"
+   ]
   },
   {
    "id": "m-speisemeisterei",
@@ -273,15 +456,43 @@
      "name": "和牛",
      "nameEn": "Wagyu",
      "must": true
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallop",
+     "orig": "Jakobsmuschel",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "A5 和牛",
+     "nameEn": "Wagyu A5",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "生蚝",
+     "nameEn": "Oyster",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "罗勒白巧克力甜点",
+     "nameEn": "White chocolate with basil",
+     "orig": "Weiße Schokolade Mit Basilikum",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林二星，谷歌评论常提到：和牛",
+   "note": "米其林二星",
    "warn": null,
    "tip": null,
    "michelin": "米其林二星 2026",
    "en": {
     "cuisine": "Creative",
-    "note": "MICHELIN 2 Stars 2026. Google reviewers often mention: Wagyu",
+    "note": "MICHELIN 2 Stars 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN 2 Stars 2026"
@@ -302,14 +513,29 @@
      "artfully presented courses (2)",
      "wine recommendation (6)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Speisemeisterei%20Schloss%20Hohenheim%2C%201B%2C%2070599%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Speisemeisterei%20Schloss%20Hohenheim%2C%201B%2C%2070599%20Stuttgart",
+    "quotes": [
+     "Superb service and atmosphere, would recommend the food and best for kids too.",
+     "Your palate will experience entirely new flavors with many of the dishes."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Speisemeisterei"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林二星，谷歌评论常提到：和牛",
+    "MICHELIN 2 Stars 2026. Google reviewers often mention: Wagyu"
+   ]
   },
   {
    "id": "m-oettinger-s-restaurant",
@@ -326,15 +552,36 @@
      "name": "品鉴套餐",
      "nameEn": "Tasting menu",
      "must": true
+    },
+    {
+     "name": "甜点拼盘",
+     "nameEn": "Dessert selection",
+     "orig": "Nachtischvariation",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸭肉多吃",
+     "nameEn": "Duck variation",
+     "orig": "Variation Von Der Ente",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鹅肝",
+     "nameEn": "Foie Gras",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林一星，谷歌评论常提到：品鉴套餐",
+   "note": "米其林一星",
    "warn": null,
    "tip": null,
    "michelin": "米其林一星 2026",
    "en": {
     "cuisine": "Modern French",
-    "note": "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu",
+    "note": "MICHELIN 1 Star 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN 1 Star 2026"
@@ -355,14 +602,28 @@
      "wine pairing (5)",
      "gourmet food (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Oettinger%27s%20Restaurant%20Fellbacher%20Str.%202-6%2C%2070736%20Fellbach"
+    "url": "https://www.google.com/maps/search/?api=1&query=Oettinger%27s%20Restaurant%20Fellbacher%20Str.%202-6%2C%2070736%20Fellbach",
+    "quotes": [
+     "Good food, yummy wine selection, nice service"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Oettinger%27s%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：品鉴套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu"
+   ]
   },
   {
    "id": "m-knausbira-stble",
@@ -381,23 +642,46 @@
      "must": true
     },
     {
+     "name": "洋葱烤牛排",
+     "nameEn": "Zwiebelrostbraten",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤鹅配紫甘蓝和土豆丸",
+     "nameEn": "Goose with red cabbage & dumplings",
+     "orig": "Gans Mit Rotkraut Rosenkohl Und Kn",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "维也纳炸肉排配土豆沙拉",
+     "nameEn": "Wiener schnitzel with potato salad",
+     "orig": "Wiener Schnitzel Mit Kartoffelsalat",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤牛排",
+     "nameEn": "Rostbraten",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "清炖牛肉",
      "nameEn": "Tafelspitz",
      "must": false
-    },
-    {
-     "name": "鞑靼生牛肉",
-     "nameEn": "Tatar",
-     "must": false
     }
    ],
-   "note": "米其林推荐，谷歌评论常提到：烤鹅、清炖牛肉、鞑靼生牛肉",
+   "note": "米其林推荐",
    "warn": null,
    "tip": null,
    "michelin": "米其林推荐 2026",
    "en": {
     "cuisine": "Regional",
-    "note": "MICHELIN Selected 2026. Google reviewers often mention: Goose, Tafelspitz, Tatar",
+    "note": "MICHELIN Selected 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN Selected 2026"
@@ -418,14 +702,38 @@
      "warm hosts (5)",
      "Tatar (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Knausbira%20St%C3%BCble%20Heumadener%20Str.%2015%2C%2070329%20Stuttgart-Hedelfingen"
+    "url": "https://www.google.com/maps/search/?api=1&query=Knausbira%20St%C3%BCble%20Heumadener%20Str.%2015%2C%2070329%20Stuttgart-Hedelfingen",
+    "quotes": [
+     "Great atmosphere and quality food."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Knausbira%20St%C3%BCble"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "烤鹅",
+     "nameEn": "Goose",
+     "must": true
+    },
+    {
+     "name": "清炖牛肉",
+     "nameEn": "Tafelspitz",
+     "must": false
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tatar",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：烤鹅、清炖牛肉、鞑靼生牛肉",
+    "MICHELIN Selected 2026. Google reviewers often mention: Goose, Tafelspitz, Tatar"
+   ]
   },
   {
    "id": "m-zur-linde",
@@ -449,6 +757,20 @@
      "must": true
     },
     {
+     "name": "维也纳炸肉排",
+     "nameEn": "Wiener Schnitzel",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "施瓦本饺子汤",
+     "nameEn": "Maultaschen soup",
+     "orig": "Maultaschen Suppe",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "土豆沙拉",
      "nameEn": "Potato salad",
      "must": false
@@ -459,13 +781,13 @@
      "must": false
     }
    ],
-   "note": "米其林推荐，谷歌评论常提到：德式面疙瘩、烤鹅、土豆沙拉",
+   "note": "米其林推荐",
    "warn": null,
    "tip": null,
    "michelin": "米其林推荐 2026",
    "en": {
     "cuisine": "Regional",
-    "note": "MICHELIN Selected 2026. Google reviewers often mention: Spätzle, Goose, Potato salad",
+    "note": "MICHELIN Selected 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN Selected 2026"
@@ -486,14 +808,44 @@
      "Wiener Schnitzel (3)",
      "apple fritters (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Gasthaus%20zur%20Linde%20-%20Trautweins%20Linde%20GmbH%20Sigmaringer%20Str.%2049%2C%2070567%20Stuttgart-M%C3%B6hringen"
+    "url": "https://www.google.com/maps/search/?api=1&query=Gasthaus%20zur%20Linde%20-%20Trautweins%20Linde%20GmbH%20Sigmaringer%20Str.%2049%2C%2070567%20Stuttgart-M%C3%B6hringen",
+    "quotes": [
+     "Wonderful food, impeccable service and great atmosphere.",
+     "Good wine (mainly German) and high quality cooking."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Gasthaus%20zur%20Linde%20-%20Trautweins%20Linde%20GmbH"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "德式面疙瘩",
+     "nameEn": "Spätzle",
+     "must": true
+    },
+    {
+     "name": "烤鹅",
+     "nameEn": "Goose",
+     "must": true
+    },
+    {
+     "name": "土豆沙拉",
+     "nameEn": "Potato salad",
+     "must": false
+    },
+    {
+     "name": "维也纳炸小牛排",
+     "nameEn": "Wiener Schnitzel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：德式面疙瘩、烤鹅、土豆沙拉",
+    "MICHELIN Selected 2026. Google reviewers often mention: Spätzle, Goose, Potato salad"
+   ]
   },
   {
    "id": "schnitzelhaus-post",
@@ -525,15 +877,29 @@
      "name": "芝士火腿肉排",
      "nameEn": "Cordon bleu",
      "must": false
+    },
+    {
+     "name": "BBQ 肋排",
+     "nameEn": "BBQ Spare Ribs",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪面疙瘩",
+     "nameEn": "Käsespätzle",
+     "orig": "Cheese Spatzle",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：炸肉排、土豆沙拉、德式面疙瘩",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Schnitzel, Potato salad, Spätzle",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -554,14 +920,43 @@
      "Maultaschen (5)",
      "Schnitzel house (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Schnitzelhaus%20Post%20Sontheimer%20Str.%206%2C%2070437%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Schnitzelhaus%20Post%20Sontheimer%20Str.%206%2C%2070437%20Stuttgart",
+    "quotes": [
+     "😋 Lightly fried, crispy edges, not dry, and the lemon set it off!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Schnitzelhaus%20Post"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "土豆沙拉",
+     "nameEn": "Potato salad",
+     "must": true
+    },
+    {
+     "name": "德式面疙瘩",
+     "nameEn": "Spätzle",
+     "must": false
+    },
+    {
+     "name": "芝士火腿肉排",
+     "nameEn": "Cordon bleu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸肉排、土豆沙拉、德式面疙瘩",
+    "Google reviewers often mention: Schnitzel, Potato salad, Spätzle"
+   ]
   },
   {
    "id": "zum-becher-restaurant-bierga",
@@ -585,18 +980,39 @@
      "must": true
     },
     {
+     "name": "炸苹果圈配香草冰淇淋",
+     "nameEn": "Apple fritters with vanilla ice cream",
+     "orig": "Apfelküchle Mit Vanilleeis",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "清炖牛肉",
      "nameEn": "Tafelspitz",
      "must": false
+    },
+    {
+     "name": "巧克力小蛋糕配核桃冰淇淋",
+     "nameEn": "Chocolate cake with walnut ice cream",
+     "orig": "Schokoküchlein Mit Walnusseis",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸苹果圈配香草酱",
+     "nameEn": "Apple fritters with vanilla sauce",
+     "orig": "Apfelküchle Mit Vanillesauce Und E",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：醋焖牛肉 Sauerbraten、猎人炸肉排、清炖牛肉",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Swabian",
-    "note": "Google reviewers often mention: Sauerbraten, Jägerschnitzel, Tafelspitz",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -617,14 +1033,39 @@
      "tripe (4)",
      "small chocolate cake (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Zum%20Becher%20Urbanstra%C3%9Fe%2033%2C%2070182%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Zum%20Becher%20Urbanstra%C3%9Fe%2033%2C%2070182%20Stuttgart",
+    "quotes": [
+     "Really cozy place with nice service and good food for affordable prices.",
+     "Great food, friendly staff and cosy atmosphere."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Zum%20Becher"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "醋焖牛肉 Sauerbraten",
+     "nameEn": "Sauerbraten",
+     "must": true
+    },
+    {
+     "name": "猎人炸肉排",
+     "nameEn": "Jägerschnitzel",
+     "must": true
+    },
+    {
+     "name": "清炖牛肉",
+     "nameEn": "Tafelspitz",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：醋焖牛肉 Sauerbraten、猎人炸肉排、清炖牛肉",
+    "Google reviewers often mention: Sauerbraten, Jägerschnitzel, Tafelspitz"
+   ]
   },
   {
    "id": "restaurant-zum-ackerbrger-st",
@@ -646,15 +1087,43 @@
      "name": "奶酪面疙瘩",
      "nameEn": "Käsespätzle",
      "must": true
+    },
+    {
+     "name": "手刮面疙瘩",
+     "nameEn": "Hand-scraped spätzle",
+     "orig": "Handgeschabte Spätzle Mit",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "施瓦本烤牛排",
+     "nameEn": "Swabian Rostbraten",
+     "orig": "Rostbraten Wie Gewachsen Mit Fettr",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鹌鹑配葡萄干",
+     "nameEn": "Quail with raisins",
+     "orig": "Wachtel Rosini",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "羊肉清汤",
+     "nameEn": "Lamb consommé",
+     "orig": "Consommé Double Vom Lamm",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：德式面疙瘩、奶酪面疙瘩",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "German",
-    "note": "Google reviewers often mention: Spätzle, Käsespätzle",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -675,14 +1144,34 @@
      "Käsespätzle (9)",
      "Wiener Schnitzel from Veal Loin (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20%E2%80%9CZum%20Ackerb%C3%BCrger%E2%80%9C%20-%20Stuttgart%20Spreuergasse%2038%2C%2070372%20Stuttgart-Bad%20Cannstatt"
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20%E2%80%9CZum%20Ackerb%C3%BCrger%E2%80%9C%20-%20Stuttgart%20Spreuergasse%2038%2C%2070372%20Stuttgart-Bad%20Cannstatt",
+    "quotes": [
+     "Excellent atmosphere, food, and service.",
+     "We ate regional speciality dishes, and the portions were generous and filling."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Restaurant%20%E2%80%9CZum%20Ackerb%C3%BCrger%E2%80%9C%20-%20Stuttgart"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "德式面疙瘩",
+     "nameEn": "Spätzle",
+     "must": true
+    },
+    {
+     "name": "奶酪面疙瘩",
+     "nameEn": "Käsespätzle",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：德式面疙瘩、奶酪面疙瘩",
+    "Google reviewers often mention: Spätzle, Käsespätzle"
+   ]
   },
   {
    "id": "platzhirsch",
@@ -695,6 +1184,85 @@
    "lng": 9.1770427,
    "price": "€",
    "dishes": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "德式面疙瘩",
+     "nameEn": "Spätzle",
+     "must": true
+    },
+    {
+     "name": "炸肉排配面疙瘩",
+     "nameEn": "Schnitzel with spätzle",
+     "orig": "Paniertes Schnitzel Mit Spätzle",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "自制施瓦本大饺子",
+     "nameEn": "Homemade Maultaschen",
+     "orig": "Hausgemachte Maultaschen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "施瓦本 Döner",
+     "nameEn": "Swabian döner",
+     "orig": "Schwabendöner",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "德式煎饼配苹果泥",
+     "nameEn": "Pancake with apple sauce",
+     "orig": "Platzhirsch-pfannkuchen Mit Apfelm",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1240,
+    "checked": "2026-12",
+    "topics": [
+     "Maultaschen (41)",
+     "schnitzel (28)",
+     "outdoor area (25)",
+     "spätzle (28)",
+     "Käsespätzle (19)",
+     "Swabian cuisine (21)",
+     "potato salad (18)",
+     "german dishes (4)",
+     "smoking area (17)",
+     "beer (72)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Platzhirsch%20Gei%C3%9Fstra%C3%9Fe%2012%2C%2070173%20Stuttgart",
+    "quotes": [
+     "Nice atmosphere, friendly staff, good variety of drinks and food.",
+     "The food was tasty, the portions were good and the prices were also fair."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Platzhirsch"
+   },
+   "dishesTopic": [
     {
      "name": "炸肉排",
      "nameEn": "Schnitzel",
@@ -721,41 +1289,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：炸肉排、德式面疙瘩、奶酪面疙瘩",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Schnitzel, Spätzle, Käsespätzle",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 1240,
-    "checked": "2026-12",
-    "topics": [
-     "Maultaschen (41)",
-     "schnitzel (28)",
-     "outdoor area (25)",
-     "spätzle (28)",
-     "Käsespätzle (19)",
-     "Swabian cuisine (21)",
-     "potato salad (18)",
-     "german dishes (4)",
-     "smoking area (17)",
-     "beer (72)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Platzhirsch%20Gei%C3%9Fstra%C3%9Fe%2012%2C%2070173%20Stuttgart"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Platzhirsch"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：炸肉排、德式面疙瘩、奶酪面疙瘩",
+    "Google reviewers often mention: Schnitzel, Spätzle, Käsespätzle"
+   ]
   },
   {
    "id": "stuttgarter-stffele",
@@ -779,18 +1316,39 @@
      "must": true
     },
     {
+     "name": "洋葱盅洋葱汤",
+     "nameEn": "Onion soup in an onion",
+     "orig": "Zwiebelsuppe In Der Echten Zwiebel",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "施瓦本特色拼盘",
+     "nameEn": "Swabian specialties platter",
+     "orig": "Etwas Von Allen Schwabischen Spezi",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "洋葱烤牛排",
+     "nameEn": "Zwiebelrostbraten",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "炸肉排",
      "nameEn": "Schnitzel",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：奶酪面疙瘩、洋葱汤、炸肉排",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Käsespätzle, Onion soup, Schnitzel",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -811,14 +1369,39 @@
      "Lentils with spätzle (6)",
      "schnitzel (8)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Stuttgarter%20St%C3%A4ffele%20Buschlestra%C3%9Fe%202a/b%2C%2070178%20Stuttgart-West"
+    "url": "https://www.google.com/maps/search/?api=1&query=Stuttgarter%20St%C3%A4ffele%20Buschlestra%C3%9Fe%202a/b%2C%2070178%20Stuttgart-West",
+    "quotes": [
+     "Nice place, nice staff, good food, correct pricing.",
+     "Delicious food, outdoor seating is nice, and a wonderful great location."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Stuttgarter%20St%C3%A4ffele"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "奶酪面疙瘩",
+     "nameEn": "Käsespätzle",
+     "must": true
+    },
+    {
+     "name": "洋葱汤",
+     "nameEn": "Onion soup",
+     "must": true
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：奶酪面疙瘩、洋葱汤、炸肉排",
+    "Google reviewers often mention: Käsespätzle, Onion soup, Schnitzel"
+   ]
   },
   {
    "id": "spelunkerei",
@@ -832,6 +1415,34 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "施瓦本洋葱烤牛排",
+     "nameEn": "Swabian onion roast beef",
+     "orig": "Schwäbischer Zwiebelrostbraten",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "维也纳式炸猪排",
+     "nameEn": "Schnitzel Vienna style",
+     "orig": "Schnitzel Wiener Art",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪面疙瘩",
+     "nameEn": "Käsespätzle",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "煎饼丝清汤",
+     "nameEn": "Pancake strip soup",
+     "orig": "Flädlesuppe",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "德式面疙瘩",
      "nameEn": "Spätzle",
      "must": false
@@ -840,20 +1451,15 @@
      "name": "土豆沙拉",
      "nameEn": "Potato salad",
      "must": false
-    },
-    {
-     "name": "炸肉排",
-     "nameEn": "Schnitzel",
-     "must": false
     }
    ],
-   "note": "谷歌评论常提到：德式面疙瘩、土豆沙拉、炸肉排",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Spätzle, Potato salad, Schnitzel",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -874,14 +1480,39 @@
      "potato salad (7)",
      "schnitzel (6)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Spelunkerei%20Wolfeggstra%C3%9Fe%202%2C%2070327%20Stuttgart-Wangen"
+    "url": "https://www.google.com/maps/search/?api=1&query=Spelunkerei%20Wolfeggstra%C3%9Fe%202%2C%2070327%20Stuttgart-Wangen",
+    "quotes": [
+     "Food was good quality and tasty and the service was great.",
+     "The decor and atmosphere make it feel as if I’m tasting the flavor of time."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Spelunkerei"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "德式面疙瘩",
+     "nameEn": "Spätzle",
+     "must": false
+    },
+    {
+     "name": "土豆沙拉",
+     "nameEn": "Potato salad",
+     "must": false
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：德式面疙瘩、土豆沙拉、炸肉排",
+    "Google reviewers often mention: Spätzle, Potato salad, Schnitzel"
+   ]
   },
   {
    "id": "wirtshaus-garbe",
@@ -895,18 +1526,41 @@
    "price": "€€€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "炖鹿肉",
+     "nameEn": "Venison ragout",
+     "orig": "Rehragout",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "施瓦本芝士薄饼",
+     "nameEn": "Dinnete with cheese",
+     "orig": "Dinnete Flammkuchen Mit Käse",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "白香肠配扁豆和面疙瘩",
+     "nameEn": "Sausages with lentils & spätzle",
+     "orig": "Seidewürschtle Mit Linsen Und Spät",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "淡色拉格",
+     "nameEn": "Helles",
+     "orig": "Helles Bier",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.6 分（2,928 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google 4.6 (2,928 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -923,7 +1577,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Wirtshaus%20Garbe"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（2,928 条评价）",
+    "Google 4.6 (2,928 reviews)"
+   ]
   },
   {
    "id": "mauritius-restaurant-stuttga",
@@ -955,15 +1620,29 @@
      "name": "炸肉排",
      "nameEn": "Schnitzel",
      "must": false
+    },
+    {
+     "name": "路易港烤鸡",
+     "nameEn": "Port Louis Grilled Chicken",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巴斯克芝士蛋糕",
+     "nameEn": "San Sebastian Cheesecake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：鸡尾酒、奶酪面疙瘩、罗马披萨 Pinsa",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Cocktails, Käsespätzle, Pinsa",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -991,7 +1670,33 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Mauritius%20Restaurant%20Stuttgart-S%C3%BCd"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "奶酪面疙瘩",
+     "nameEn": "Käsespätzle",
+     "must": true
+    },
+    {
+     "name": "罗马披萨 Pinsa",
+     "nameEn": "Pinsa",
+     "must": false
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒、奶酪面疙瘩、罗马披萨 Pinsa",
+    "Google reviewers often mention: Cocktails, Käsespätzle, Pinsa"
+   ]
   },
   {
    "id": "nesenbach-brauhaus-eventloca",
@@ -1015,23 +1720,41 @@
      "must": true
     },
     {
-     "name": "土豆沙拉",
-     "nameEn": "Potato salad",
-     "must": false
+     "name": "早餐自助",
+     "nameEn": "Breakfast buffet",
+     "orig": "Frühstück Buffet",
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "维也纳炸小牛排",
-     "nameEn": "Wiener schnitzel",
-     "must": false
+     "name": "皇帝煎饼",
+     "nameEn": "Kaiserschmarrn",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "施瓦本拼盘",
+     "nameEn": "Swabian platter",
+     "orig": "Schwabenteller",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "熔岩巧克力蛋糕",
+     "nameEn": "Lava cake",
+     "orig": "Lavakuchen",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：奥古斯丁啤酒、奶酪面疙瘩、土豆沙拉",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Augustiner beer, Käsespätzle, Potato salad",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -1052,14 +1775,43 @@
      "Volume (14)",
      "beer garden (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Nesenbach%20Brauhaus%20%26%20Eventlocation%20-%20Stuttgart%20Dorotheenstra%C3%9Fe%206%2C%2070173%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Nesenbach%20Brauhaus%20%26%20Eventlocation%20-%20Stuttgart%20Dorotheenstra%C3%9Fe%206%2C%2070173%20Stuttgart",
+    "quotes": [
+     "Great atmosphere, very good food, amazing beer and very friendly staff"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Nesenbach%20Brauhaus%20%26%20Eventlocation%20-%20Stuttgart"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "奥古斯丁啤酒",
+     "nameEn": "Augustiner beer",
+     "must": true
+    },
+    {
+     "name": "奶酪面疙瘩",
+     "nameEn": "Käsespätzle",
+     "must": true
+    },
+    {
+     "name": "土豆沙拉",
+     "nameEn": "Potato salad",
+     "must": false
+    },
+    {
+     "name": "维也纳炸小牛排",
+     "nameEn": "Wiener schnitzel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：奥古斯丁啤酒、奶酪面疙瘩、土豆沙拉",
+    "Google reviewers often mention: Augustiner beer, Käsespätzle, Potato salad"
+   ]
   },
   {
    "id": "carls-brewery",
@@ -1083,18 +1835,41 @@
      "must": true
     },
     {
-     "name": "火焰薄饼",
-     "nameEn": "Flammkuchen",
-     "must": false
+     "name": "窖藏啤酒",
+     "nameEn": "Kellerbier",
+     "orig": "Keller Beer",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "酒馆牛排",
+     "nameEn": "Brewhouse steak",
+     "orig": "Brauhaus Steak",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "面疙瘩配猎人蘑菇酱",
+     "nameEn": "Spätzle with hunter's sauce",
+     "orig": "Spätzle Mit Jägersoße",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "经典火焰薄饼",
+     "nameEn": "Classic tarte flambée",
+     "orig": "Flammkuchen Klassisch",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：烤猪肘、奶酪面疙瘩、火焰薄饼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "German",
-    "note": "Google reviewers often mention: Pork knuckle, Käsespätzle, Flammkuchen",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1115,14 +1890,39 @@
      "Käsespätzle (33)",
      "flammkuchen (27)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Carls%20Brewery%20Stauffenbergstra%C3%9Fe%201%2C%2070173%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Carls%20Brewery%20Stauffenbergstra%C3%9Fe%201%2C%2070173%20Stuttgart",
+    "quotes": [
+     "Good service, quick and polite staff, food is tasty, good choice of beers.",
+     "A good place for a beer for sure, great atmosphere, decent prices."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Carls%20Brewery"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "奶酪面疙瘩",
+     "nameEn": "Käsespätzle",
+     "must": true
+    },
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤猪肘、奶酪面疙瘩、火焰薄饼",
+    "Google reviewers often mention: Pork knuckle, Käsespätzle, Flammkuchen"
+   ]
   },
   {
    "id": "sophies-brauhaus",
@@ -1146,23 +1946,41 @@
      "must": true
     },
     {
-     "name": "炸肉排",
-     "nameEn": "Schnitzel",
-     "must": false
+     "name": "煎施瓦本大饺子配蛋",
+     "nameEn": "Fried Maultaschen with egg",
+     "orig": "Geröstete Maultaschen Mit Ei Und S",
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "火焰薄饼",
-     "nameEn": "Flammkuchen",
-     "must": false
+     "name": "苹果卷配香草酱",
+     "nameEn": "Apple strudel with vanilla sauce",
+     "orig": "Apfelstrudel Mit Vanillesosse Und",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "黄油扭结饼",
+     "nameEn": "Butter pretzel",
+     "orig": "Butterbrezel",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "瑞士香肠沙拉",
+     "nameEn": "Swiss sausage salad",
+     "orig": "Schweizer Wurstsalat",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：德式面疙瘩、自酿啤酒、炸肉排",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Beer hall",
-    "note": "Google reviewers often mention: Spätzle, House-brewed beer, Schnitzel",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1183,14 +2001,44 @@
      "Swabian cuisine (11)",
      "atmosphere (176)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Sophie%E2%80%99s%20Brauhaus%20Marienstra%C3%9Fe%2028%2C%2070178%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Sophie%E2%80%99s%20Brauhaus%20Marienstra%C3%9Fe%2028%2C%2070178%20Stuttgart",
+    "quotes": [
+     "Friendly staff, good beer, and quality German food at a reasonable price.",
+     "Nice cosy place with very friendly waiter and delicious food."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Sophie%E2%80%99s%20Brauhaus"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "德式面疙瘩",
+     "nameEn": "Spätzle",
+     "must": true
+    },
+    {
+     "name": "自酿啤酒",
+     "nameEn": "House-brewed beer",
+     "must": true
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    },
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：德式面疙瘩、自酿啤酒、炸肉排",
+    "Google reviewers often mention: Spätzle, House-brewed beer, Schnitzel"
+   ]
   },
   {
    "id": "brauereigaststtte-dinkelacke",
@@ -1214,18 +2062,39 @@
      "must": true
     },
     {
+     "name": "洋葱烤牛排",
+     "nameEn": "Zwiebelrostbraten",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "猪肉蓝带",
+     "nameEn": "Pork cordon bleu",
+     "orig": "Cordon Bleu Vom Schwein",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "扁豆配面疙瘩",
+     "nameEn": "Lentils with spätzle",
+     "orig": "Linsen Mit Spätzle",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "啤酒品鉴",
      "nameEn": "Beer tasting",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：奶酪面疙瘩、炸肉排、啤酒品鉴",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Käsespätzle, Schnitzel, Beer tasting",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1246,14 +2115,38 @@
      "beer tasting (4)",
      "sausage salad (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Brauereigastst%C3%A4tte%20Dinkelacker%20T%C3%BCbinger%20Str.%2046%2C%2070178%20S%C3%BCd"
+    "url": "https://www.google.com/maps/search/?api=1&query=Brauereigastst%C3%A4tte%20Dinkelacker%20T%C3%BCbinger%20Str.%2046%2C%2070178%20S%C3%BCd",
+    "quotes": [
+     "The food and beer options were very good and the staff were friendly."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Brauereigastst%C3%A4tte%20Dinkelacker"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "奶酪面疙瘩",
+     "nameEn": "Käsespätzle",
+     "must": true
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "啤酒品鉴",
+     "nameEn": "Beer tasting",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：奶酪面疙瘩、炸肉排、啤酒品鉴",
+    "Google reviewers often mention: Käsespätzle, Schnitzel, Beer tasting"
+   ]
   },
   {
    "id": "m-christophorus",
@@ -1267,18 +2160,46 @@
    "price": "€€€",
    "dishes": [
     {
+     "name": "香煎牛排",
+     "nameEn": "Seared steak",
+     "orig": "Seared Beef Steak Entree",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "450 克肋眼牛排",
+     "nameEn": "Rib-eye 450 g",
+     "orig": "Rib Eye 450g",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛排",
+     "nameEn": "Steaks",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "菲力牛排配半只龙虾",
+     "nameEn": "Filet mignon & half lobster",
+     "orig": "Filet Mignon Und Halber Hummer",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "巧克力",
      "nameEn": "Chocolates",
      "must": false
     }
    ],
-   "note": "米其林推荐，谷歌评论常提到：巧克力",
+   "note": "米其林推荐",
    "warn": null,
    "tip": null,
    "michelin": "米其林推荐 2026",
    "en": {
     "cuisine": "International",
-    "note": "MICHELIN Selected 2026. Google reviewers often mention: Chocolates",
+    "note": "MICHELIN Selected 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN Selected 2026"
@@ -1299,14 +2220,29 @@
      "side dishes (20)",
      "welcoming staff (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Christophorus%20Porsche%20Museum%2C%20Porscheplatz%205%2C%2070435%20Stuttgart-Zuffenhausen"
+    "url": "https://www.google.com/maps/search/?api=1&query=Christophorus%20Porsche%20Museum%2C%20Porscheplatz%205%2C%2070435%20Stuttgart-Zuffenhausen",
+    "quotes": [
+     "High quality fine dining menu with fantastic wine pairing service",
+     "Stunning place💪 Food, atmosphere, cars..."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Christophorus"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolates",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：巧克力",
+    "MICHELIN Selected 2026. Google reviewers often mention: Chocolates"
+   ]
   },
   {
    "id": "earth-tokyo-stuttgart-calwer",
@@ -1328,15 +2264,43 @@
      "name": "拉面",
      "nameEn": "Authentic ramen",
      "must": true
+    },
+    {
+     "name": "抹茶焦糖布丁",
+     "nameEn": "Matcha Brulee",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "东京味噌拉面",
+     "nameEn": "Tokyo Miso Ramen",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼小丸子",
+     "nameEn": "Takoyaki",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蘸面",
+     "nameEn": "Tsukemen",
+     "orig": "Dive Ramen -Tsukemen",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：章鱼烧、拉面",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Ramen",
-    "note": "Google reviewers often mention: Takoyaki, Authentic ramen",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1357,14 +2321,33 @@
      "authentic ramen (23)",
      "authentic food (43)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=EArth%20Tokyo%20Stuttgart%20Calwer%20-%20Japanese%20Ramen%20Restaurant%20Roteb%C3%BChlpl.%2020%2C%20UG%2C%2070173%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=EArth%20Tokyo%20Stuttgart%20Calwer%20-%20Japanese%20Ramen%20Restaurant%20Roteb%C3%BChlpl.%2020%2C%20UG%2C%2070173%20Stuttgart",
+    "quotes": [
+     "The food and drinks were very tasty, and vegan/vegetarian options were great."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20EArth%20Tokyo%20Stuttgart%20Calwer%20-%20Japanese%20Ramen%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": true
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Authentic ramen",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：章鱼烧、拉面",
+    "Google reviewers often mention: Takoyaki, Authentic ramen"
+   ]
   },
   {
    "id": "kwan-kao-taste-of-thailand",
@@ -1378,18 +2361,46 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "黑胡椒炒",
+     "nameEn": "Black pepper stir-fry",
+     "orig": "Pad Prik Thai Dam",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉泰式炒河粉",
+     "nameEn": "Chicken pad thai",
+     "orig": "Pad Thai Hähnchen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芒果糯米饭",
+     "nameEn": "Mango sticky rice",
+     "orig": "Kao Niew Mamuang",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "泰式素炸春卷",
+     "nameEn": "Thai fried spring rolls",
+     "orig": "Popia Phak Tord",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "椰汁鸡汤",
      "nameEn": "Tom Kha Gai",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：椰汁鸡汤",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Thai",
-    "note": "Google reviewers often mention: Tom Kha Gai",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1410,14 +2421,29 @@
      "authentic food (47)",
      "beer garden (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Kwan%20Kao%20-%20Taste%20of%20Thailand%20Roteb%C3%BChlstra%C3%9Fe%20155%2C%2070197%20Stuttgart-West"
+    "url": "https://www.google.com/maps/search/?api=1&query=Kwan%20Kao%20-%20Taste%20of%20Thailand%20Roteb%C3%BChlstra%C3%9Fe%20155%2C%2070197%20Stuttgart-West",
+    "quotes": [
+     "Good menu selections, fresh food, friendly staff, nice atmosphere",
+     "Very tasty dishes, great service and cozy place."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Kwan%20Kao%20-%20Taste%20of%20Thailand"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "椰汁鸡汤",
+     "nameEn": "Tom Kha Gai",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：椰汁鸡汤",
+    "Google reviewers often mention: Tom Kha Gai"
+   ]
   },
   {
    "id": "pho-nho-68",
@@ -1436,23 +2462,46 @@
      "must": true
     },
     {
-     "name": "芒果拉西",
-     "nameEn": "Mango lassi",
-     "must": false
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": true,
+     "src": "menu"
     },
     {
      "name": "春卷",
      "nameEn": "Spring rolls",
+     "orig": "Frühlingsrollen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "越南牛肉粉",
+     "nameEn": "Pho Bo",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "越南芒果沙拉",
+     "nameEn": "Mango salad",
+     "orig": "Goi Xoai",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芒果拉西",
+     "nameEn": "Mango lassi",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：越南河粉 Pho、芒果拉西、春卷",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Asian",
-    "note": "Google reviewers often mention: Pho, Mango lassi, Spring rolls",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1473,14 +2522,39 @@
      "chicken bowl (2)",
      "spring rolls (10)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Pho%20Nho%2068%20Katzenbachstra%C3%9Fe%2022%2C%2070563%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Pho%20Nho%2068%20Katzenbachstra%C3%9Fe%2022%2C%2070563%20Stuttgart",
+    "quotes": [
+     "Lovely atmosphere, kind staff, quick service and really really good food.",
+     "I love their dragon roll sushi, crispy duck, and Vietnamese iced coffee."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Pho%20Nho%2068"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": true
+    },
+    {
+     "name": "芒果拉西",
+     "nameEn": "Mango lassi",
+     "must": false
+    },
+    {
+     "name": "春卷",
+     "nameEn": "Spring rolls",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：越南河粉 Pho、芒果拉西、春卷",
+    "Google reviewers often mention: Pho, Mango lassi, Spring rolls"
+   ]
   },
   {
    "id": "viet-green-restaurant",
@@ -1499,18 +2573,46 @@
      "must": true
     },
     {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "越式青咖喱",
+     "nameEn": "Viet Green Curry",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "木瓜沙拉",
+     "nameEn": "Papaya salad",
+     "orig": "Goi Du Du – Papaya Salat",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "越式炒饭",
+     "nameEn": "Fried rice",
+     "orig": "Com Rang – Gebratener Reis",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "越南春卷",
      "nameEn": "Summer rolls",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：寿司、越南春卷",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Vietnamese",
-    "note": "Google reviewers often mention: Sushi, Summer rolls",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1531,14 +2633,34 @@
      "vegetarian options (13)",
      "fresh Vietnamese touch (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Viet%20Green%20Restaurant%20Katzenbachstra%C3%9Fe%2046%2C%2070563%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Viet%20Green%20Restaurant%20Katzenbachstra%C3%9Fe%2046%2C%2070563%20Stuttgart",
+    "quotes": [
+     "If you are into sushi or pho recommend you check out this place.",
+     "Fried rice noodles was fantastic (i would order prawns insteadof fried duck)."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Viet%20Green%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：寿司、越南春卷",
+    "Google reviewers often mention: Sushi, Summer rolls"
+   ]
   },
   {
    "id": "jin-s-food-milaneo",
@@ -1562,6 +2684,20 @@
      "must": true
     },
     {
+     "name": "辣 biangbiang 面",
+     "nameEn": "Spicy biang biang noodles",
+     "orig": "Biang-biang Scharf Nudeln - Spezia",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Fried jiaozi",
+     "orig": "Gebratene Jiaozi-kleine Teigtaschen",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "手工面",
      "nameEn": "Homemade noodles",
      "must": false
@@ -1572,13 +2708,13 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：Biangbiang 面、包子、手工面",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Biang biang noodles, Baozi, Homemade noodles",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1599,14 +2735,44 @@
      "friendly staff (99)",
      "chili oil (6)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Jin%27s%20Food%20Milaneo%20Shop%2033%20Milaneo%2C%20Mail%C3%A4nder%20Platz%207/EG%201%2C%2070173%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Jin%27s%20Food%20Milaneo%20Shop%2033%20Milaneo%2C%20Mail%C3%A4nder%20Platz%207/EG%201%2C%2070173%20Stuttgart",
+    "quotes": [
+     "Tasty food, big portions, great service !",
+     "Newly opened fresh Chinese noodles 🍜 with beef or tofu shop."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Jin%27s%20Food%20Milaneo"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "Biangbiang 面",
+     "nameEn": "Biang biang noodles",
+     "must": true
+    },
+    {
+     "name": "包子",
+     "nameEn": "Baozi",
+     "must": true
+    },
+    {
+     "name": "手工面",
+     "nameEn": "Homemade noodles",
+     "must": false
+    },
+    {
+     "name": "饺子",
+     "nameEn": "Jiaozi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Biangbiang 面、包子、手工面",
+    "Google reviewers often mention: Biang biang noodles, Baozi, Homemade noodles"
+   ]
   },
   {
    "id": "seoul-express",
@@ -1630,23 +2796,41 @@
      "must": true
     },
     {
-     "name": "韩式饺子",
-     "nameEn": "Mandu",
-     "must": false
+     "name": "白菜泡菜",
+     "nameEn": "Baechu Kimchi",
+     "orig": null,
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "石锅拌饭",
+     "name": "素葱饼",
+     "nameEn": "Vegan pajeon",
+     "orig": "Pajeon Vegan",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "辣炒鸡排盖饭",
+     "nameEn": "Dakgalbi rice",
+     "orig": "Dakgalbi Deopbab",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "正宗拌饭",
      "nameEn": "Bibimbap",
-     "must": false
+     "orig": "Original Bibimbap",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：烤牛肉 Bulgogi、韩式炸鸡、韩式饺子",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Korean",
-    "note": "Google reviewers often mention: Bulgogi, Korean fried chicken, Mandu",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1667,14 +2851,44 @@
      "halal chicken (2)",
      "fresh ingredients (14)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Seoul%20Express%20Kirchtalstra%C3%9Fe%203%2C%2070435%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Seoul%20Express%20Kirchtalstra%C3%9Fe%203%2C%2070435%20Stuttgart",
+    "quotes": [
+     "The food we ordered, bibimbap and Korean chicken, was really good.",
+     "Amazing, delicious chicken wings, and super friendly staff!!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Seoul%20Express"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "烤牛肉 Bulgogi",
+     "nameEn": "Bulgogi",
+     "must": true
+    },
+    {
+     "name": "韩式炸鸡",
+     "nameEn": "Korean fried chicken",
+     "must": true
+    },
+    {
+     "name": "韩式饺子",
+     "nameEn": "Mandu",
+     "must": false
+    },
+    {
+     "name": "石锅拌饭",
+     "nameEn": "Bibimbap",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤牛肉 Bulgogi、韩式炸鸡、韩式饺子",
+    "Google reviewers often mention: Bulgogi, Korean fried chicken, Mandu"
+   ]
   },
   {
    "id": "minmin-city-stuttgart",
@@ -1696,15 +2910,43 @@
      "name": "越南春卷",
      "nameEn": "Summer rolls",
      "must": true
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "泰式红咖喱",
+     "nameEn": "Red Thai curry",
+     "orig": "Rotes Thai Curry",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炒时蔬",
+     "nameEn": "Vegetable wok",
+     "orig": "Gemüsewok",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "佛陀碗",
+     "nameEn": "Buddha Bowl",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：泰式炒河粉、越南春卷",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Asian",
-    "note": "Google reviewers often mention: Pad Thai, Summer rolls",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1725,14 +2967,34 @@
      "red Thai curry (2)",
      "Tom Kha (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=minmin%20City%20Stuttgart%20K%C3%B6nigStr.%204%2C%2070173%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=minmin%20City%20Stuttgart%20K%C3%B6nigStr.%204%2C%2070173%20Stuttgart",
+    "quotes": [
+     "The food tastes good and the price is alright.",
+     "Tasty smoothies and speedy service"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20minmin%20City%20Stuttgart"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad Thai",
+     "must": true
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：泰式炒河粉、越南春卷",
+    "Google reviewers often mention: Pad Thai, Summer rolls"
+   ]
   },
   {
    "id": "tibet-kueche",
@@ -1746,18 +3008,41 @@
    "price": "€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "藏式奶酪面疙瘩",
+     "nameEn": "Bhaktsa markhu",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "藏式馅饼",
+     "nameEn": "Bhakleb",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "藏式牛肉汤面",
+     "nameEn": "Beef thukpa",
+     "orig": "Rindfleisch Thukpa",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "藏式汤面",
+     "nameEn": "Momo thukpa",
+     "orig": "Mokthuk",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Tibetan",
-    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1778,14 +3063,29 @@
      "sha bhakleb (2)",
      "fried dumplings (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Tibet%20Kueche%20Arlbergstra%C3%9Fe%2030%2C%2070327%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Tibet%20Kueche%20Arlbergstra%C3%9Fe%2030%2C%2070327%20Stuttgart",
+    "quotes": [
+     "Unique and tasty food, and amazing staff and atmosphere there.",
+     "Incredible Dish, lovely environment and service."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Tibet%20Kueche"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
   },
   {
    "id": "restaurant-annam",
@@ -1804,23 +3104,46 @@
      "must": true
     },
     {
+     "name": "红咖喱鸡",
+     "nameEn": "Red curry with chicken",
+     "orig": "Rotes Curry Mit Huhn",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "越南牛肉粉",
+     "nameEn": "Beef pho",
+     "orig": "Pho Mit Rindfleisch",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鲜虾越南春卷",
+     "nameEn": "Prawn summer rolls",
+     "orig": "Sommerrollen Mit Garnelen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "红咖喱鸭",
+     "nameEn": "Red curry with duck",
+     "orig": "Rotes Curry Mit Ente",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "香酥鸭",
      "nameEn": "Crispy duck",
      "must": false
-    },
-    {
-     "name": "红咖喱",
-     "nameEn": "Red curry",
-     "must": false
     }
    ],
-   "note": "谷歌评论常提到：鸭肉、香酥鸭、红咖喱",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Vietnamese",
-    "note": "Google reviewers often mention: Duck, Crispy duck, Red curry",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1841,14 +3164,39 @@
      "fresh preparation (13)",
      "Volume (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Annam%20Kesselstra%C3%9Fe%201%2C%2070327%20Stuttgart-Wangen"
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Annam%20Kesselstra%C3%9Fe%201%2C%2070327%20Stuttgart-Wangen",
+    "quotes": [
+     "Friendly staff, delicious food and amazing prices",
+     "Fantastic food, quick service, and all for a good price."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Restaurant%20Annam"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    },
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "must": false
+    },
+    {
+     "name": "红咖喱",
+     "nameEn": "Red curry",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸭肉、香酥鸭、红咖喱",
+    "Google reviewers often mention: Duck, Crispy duck, Red curry"
+   ]
   },
   {
    "id": "mikto-stuttgart",
@@ -1862,18 +3210,46 @@
    "price": "€€€",
    "dishes": [
     {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "照烧三文鱼",
+     "nameEn": "Salmon Teriyaki",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸鸭排拉面",
+     "nameEn": "Kamo Katsu Ramen",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "照烧三文鱼拉面",
+     "nameEn": "Teriyaki salmon ramen",
+     "orig": "Sake Teri Ramen",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "纯素寿司",
      "nameEn": "Vegan sushi",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：纯素寿司",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Japanese",
-    "note": "Google reviewers often mention: Vegan sushi",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -1894,14 +3270,29 @@
      "Coziness (2)",
      "modern decor (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Mik%C3%B4to%20Stuttgart%20T%C3%BCbinger%20Str.%2041-43%2C%2070178%20S%C3%BCd"
+    "url": "https://www.google.com/maps/search/?api=1&query=Mik%C3%B4to%20Stuttgart%20T%C3%BCbinger%20Str.%2041-43%2C%2070178%20S%C3%BCd",
+    "quotes": [
+     "Tasty japanese cuisine, nice atmosphere and above avarage service.",
+     "I had the ramen with chicken and my partner ordered a few sushi types."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Mik%C3%B4to%20Stuttgart"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "纯素寿司",
+     "nameEn": "Vegan sushi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：纯素寿司",
+    "Google reviewers often mention: Vegan sushi"
+   ]
   },
   {
    "id": "ro-stuttgart-finest-bowls-da",
@@ -1918,15 +3309,22 @@
      "name": "饭碗",
      "nameEn": "Bowls",
      "must": true
+    },
+    {
+     "name": "烤鸡饭碗",
+     "nameEn": "Yakitori bowl",
+     "orig": "Yakitori Streets Bowl",
+     "must": true,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：饭碗",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Asian fusion",
-    "note": "Google reviewers often mention: Bowls",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1947,14 +3345,29 @@
      "turmeric cauliflower (2)",
      "lemongrass tofu (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=%C3%81RO%20Stuttgart%20-%20Finest%20Bowls%20Bolzstra%C3%9Fe%207%2C%2070173%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=%C3%81RO%20Stuttgart%20-%20Finest%20Bowls%20Bolzstra%C3%9Fe%207%2C%2070173%20Stuttgart",
+    "quotes": [
+     "Nice place at Milaneo to enjoy some vegetarian or Vegan Salad bowls.",
+     "Aro Stuttgart offers healthy and tasty food at a reasonable price."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20%C3%81RO%20Stuttgart%20-%20Finest%20Bowls"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "饭碗",
+     "nameEn": "Bowls",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：饭碗",
+    "Google reviewers often mention: Bowls"
+   ]
   },
   {
    "id": "tokio-dining",
@@ -1976,15 +3389,43 @@
      "name": "章鱼烧",
      "nameEn": "Takoyaki",
      "must": true
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "天妇罗虾丼",
+     "nameEn": "Ebi tempura don",
+     "orig": "Ebitempura Don",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "寿司刺身套餐",
+     "nameEn": "Sushi Sashimi Set",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼小丸子",
+     "nameEn": "Takoyaki",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：大阪烧、章鱼烧",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Japanese",
-    "note": "Google reviewers often mention: Okonomiyaki, Takoyaki",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2005,14 +3446,34 @@
      "Katsudon (3)",
      "attentive staff (15)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Tokio%20Dining%20Steubenstra%C3%9Fe%2012%2C%2070190%20Stuttgart%20Ost"
+    "url": "https://www.google.com/maps/search/?api=1&query=Tokio%20Dining%20Steubenstra%C3%9Fe%2012%2C%2070190%20Stuttgart%20Ost",
+    "quotes": [
+     "Very tasty Japanese food, the Ramen was excellent and the staff very friendly",
+     "The fish tastes always fresh and the quality is of the dishes is good as well."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Tokio%20Dining"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "大阪烧",
+     "nameEn": "Okonomiyaki",
+     "must": true
+    },
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：大阪烧、章鱼烧",
+    "Google reviewers often mention: Okonomiyaki, Takoyaki"
+   ]
   },
   {
    "id": "suzuna",
@@ -2036,18 +3497,41 @@
      "must": true
     },
     {
-     "name": "豚骨拉面",
-     "nameEn": "Tonkotsu ramen",
-     "must": false
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛丼",
+     "nameEn": "Gyudon",
+     "orig": "Gyudon Beef Bowl",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "迷你大阪烧",
+     "nameEn": "Mini Okonomiyaki",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "日式炸鸡",
+     "nameEn": "Karaage",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：唐扬炸鸡、Tapas、豚骨拉面",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Japanese",
-    "note": "Google reviewers often mention: Karaage, Tapas, Tonkotsu ramen",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2068,14 +3552,39 @@
      "matcha ice cream (3)",
      "terrace (11)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Suzuna%20Christophstra%C3%9Fe%2014%2C%2070178%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Suzuna%20Christophstra%C3%9Fe%2014%2C%2070178%20Stuttgart",
+    "quotes": [
+     "Tasty food, super nice stuff and service as well pet friendly 🐶",
+     "We only wish they offered sushi and japanese beer to complete the menu."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Suzuna"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "豚骨拉面",
+     "nameEn": "Tonkotsu ramen",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：唐扬炸鸡、Tapas、豚骨拉面",
+    "Google reviewers often mention: Karaage, Tapas, Tonkotsu ramen"
+   ]
   },
   {
    "id": "m-schweizers-restaurant",
@@ -2094,18 +3603,46 @@
      "must": true
     },
     {
+     "name": "煎牛菲力",
+     "nameEn": "Pan-fried beef fillet",
+     "orig": "Gebratenes Rinderfilet",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "六道菜套餐",
      "nameEn": "6-course menu",
      "must": false
+    },
+    {
+     "name": "红点鲑",
+     "nameEn": "Char",
+     "orig": "Saibling",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "雪葩",
+     "nameEn": "Sorbet",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林推荐，谷歌评论常提到：素食套餐、六道菜套餐",
+   "note": "米其林推荐",
    "warn": null,
    "tip": null,
    "michelin": "米其林推荐 2026",
    "en": {
     "cuisine": "Classic cuisine",
-    "note": "MICHELIN Selected 2026. Google reviewers often mention: Vegetarian menu, 6-course menu",
+    "note": "MICHELIN Selected 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN Selected 2026"
@@ -2126,14 +3663,34 @@
      "last-minute table (2)",
      "Wine list (6)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=SCHWEIZERS%20RESTAURANT%20Olgastra%C3%9Fe%20133%2C%20B%2C%2070180%20S%C3%BCd"
+    "url": "https://www.google.com/maps/search/?api=1&query=SCHWEIZERS%20RESTAURANT%20Olgastra%C3%9Fe%20133%2C%20B%2C%2070180%20S%C3%BCd",
+    "quotes": [
+     "The French wine we had was very good and we enjoyed the meal very much.",
+     "There was no food on our table for first one hour."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20SCHWEIZERS%20RESTAURANT"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "素食套餐",
+     "nameEn": "Vegetarian menu",
+     "must": true
+    },
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：素食套餐、六道菜套餐",
+    "MICHELIN Selected 2026. Google reviewers often mention: Vegetarian menu, 6-course menu"
+   ]
   },
   {
    "id": "dilgelay-der-stuttgarter-dne",
@@ -2157,23 +3714,41 @@
      "must": true
     },
     {
-     "name": "纯素披萨",
-     "nameEn": "Vegan pizza",
-     "must": false
+     "name": "素 Döner",
+     "nameEn": "Vegan döner",
+     "orig": "Veganer Döner",
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "自制面包",
-     "nameEn": "Homemade bread",
-     "must": false
+     "name": "牛排 Döner",
+     "nameEn": "Steak Döner",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "经典 Döner",
+     "nameEn": "Classic döner",
+     "orig": "Klassischer Döner Im Fladenbrot",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "纯素披萨",
+     "nameEn": "Vegan pizza",
+     "orig": "Vegane Pizza",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：旋转烤肉 Döner、纯素 Döner、纯素披萨",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Turkish",
-    "note": "Google reviewers often mention: Doner kebab, Vegan doner, Vegan pizza",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2194,14 +3769,44 @@
      "vegan pizza (13)",
      "homemade bread (19)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Dilgelay%20-%20Der%20Stuttgarter%20D%C3%B6ner%20Neckarstra%C3%9Fe%20156%2C%2070190%20Stuttgart%20Ost"
+    "url": "https://www.google.com/maps/search/?api=1&query=Dilgelay%20-%20Der%20Stuttgarter%20D%C3%B6ner%20Neckarstra%C3%9Fe%20156%2C%2070190%20Stuttgart%20Ost",
+    "quotes": [
+     "Came on a Saturday and ordered a Steak Döner and Steak Lahmacun with Cheese.",
+     "The food is very delicious yet cheap, very kind service, and a good atmosphere!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Dilgelay%20-%20Der%20Stuttgarter%20D%C3%B6ner"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "纯素 Döner",
+     "nameEn": "Vegan doner",
+     "must": true
+    },
+    {
+     "name": "纯素披萨",
+     "nameEn": "Vegan pizza",
+     "must": false
+    },
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：旋转烤肉 Döner、纯素 Döner、纯素披萨",
+    "Google reviewers often mention: Doner kebab, Vegan doner, Vegan pizza"
+   ]
   },
   {
    "id": "ahmad-restaurant",
@@ -2220,6 +3825,27 @@
      "must": true
     },
     {
+     "name": "招牌土耳其船饼",
+     "nameEn": "House pide",
+     "orig": "Ahmad Pide",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤茄子泥",
+     "nameEn": "Mutabbal",
+     "orig": "Mutabal",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸鹰嘴豆丸拼盘",
+     "nameEn": "Falafel plate",
+     "orig": "Falafel-teller",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "约旦羊肉饭",
      "nameEn": "Mansaf",
      "must": false
@@ -2230,13 +3856,13 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：黎巴嫩薄饼 Manakish、约旦羊肉饭、土耳其薄饼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Manakish, Mansaf, Lahmacun",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2257,14 +3883,39 @@
      "Arabic restaurant (11)",
      "Lahmacun (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Ahmad%20Restaurant%20Leobener%20Str.%2032%2C%2070469%20Feuerbach"
+    "url": "https://www.google.com/maps/search/?api=1&query=Ahmad%20Restaurant%20Leobener%20Str.%2032%2C%2070469%20Feuerbach",
+    "quotes": [
+     "Delicious and tasty food, best resturant in town for pie and pizza",
+     "Very good restaurant, awesome food..specially Mannsaf(rice with salted lamb)."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Ahmad%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "黎巴嫩薄饼 Manakish",
+     "nameEn": "Manakish",
+     "must": true
+    },
+    {
+     "name": "约旦羊肉饭",
+     "nameEn": "Mansaf",
+     "must": false
+    },
+    {
+     "name": "土耳其薄饼",
+     "nameEn": "Lahmacun",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：黎巴嫩薄饼 Manakish、约旦羊肉饭、土耳其薄饼",
+    "Google reviewers often mention: Manakish, Mansaf, Lahmacun"
+   ]
   },
   {
    "id": "la-farina",
@@ -2278,18 +3929,41 @@
    "price": "€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "水牛奶酪披萨",
+     "nameEn": "Pizza Bufala",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "熟肉拼盘",
+     "nameEn": "Charcuterie",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "随意披萨",
+     "nameEn": "Pizza Capricciosa",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.9 分（717 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Italian",
-    "note": "Google 4.9 (717 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2310,14 +3984,29 @@
      "authentic pizza (5)",
      "high-quality ingredients (14)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=La%20Farina%20Heidestra%C3%9Fe%201%2C%2070469%20Feuerbach"
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Farina%20Heidestra%C3%9Fe%201%2C%2070469%20Feuerbach",
+    "quotes": [
+     "Very good food, the best pizza and overall the best Tiramisu I ever tasted",
+     "Cozy place with excellent pizza, reasonable pricing, and a lovely service."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20La%20Farina"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（717 条评价）",
+    "Google 4.9 (717 reviews)"
+   ]
   },
   {
    "id": "los-locos-latinos-argentinis",
@@ -2336,18 +4025,46 @@
      "must": true
     },
     {
+     "name": "芝士汉堡",
+     "nameEn": "Cheeseburger",
+     "orig": "Cheese Burger",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉馅饼",
+     "nameEn": "Empanada de Carne",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "orig": "Grillplatte",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "汉堡",
+     "nameEn": "Hamburger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "西冷牛排",
      "nameEn": "Rump steak",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：阿根廷馅饼、西冷牛排",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Steak house",
-    "note": "Google reviewers often mention: Empanadas, Rump steak",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2368,14 +4085,34 @@
      "chorizo (3)",
      "tomahawk steak (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Los%20Locos%20Latinos%20Argentinische%20Steakhouse%20Stammheimer%20Str.%2070%2C%2070435%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Los%20Locos%20Latinos%20Argentinische%20Steakhouse%20Stammheimer%20Str.%2070%2C%2070435%20Stuttgart",
+    "quotes": [
+     "The drinks come very quickly, the empanadas are tasty as a starter.",
+     "I paid €6 for a piece of burger bread, tomato and one slice of cheese."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Los%20Locos%20Latinos%20Argentinische%20Steakhouse"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "must": true
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：阿根廷馅饼、西冷牛排",
+    "Google reviewers often mention: Empanadas, Rump steak"
+   ]
   },
   {
    "id": "doen-doen-kebap",
@@ -2399,18 +4136,41 @@
      "must": true
     },
     {
-     "name": "果仁蜜饼",
-     "nameEn": "Baklava",
-     "must": false
+     "name": "雪茄卷饼 Börek",
+     "nameEn": "Sigara Börek",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌薄饼卷",
+     "nameEn": "House yufka",
+     "orig": "Doen Doen Yufka",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "orig": "Pommes Frites",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌饭碗",
+     "nameEn": "House bowl",
+     "orig": "Doen Doen Bowl",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：旋转烤肉 Döner、纯素 Döner、果仁蜜饼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Vegan",
-    "note": "Google reviewers often mention: Doner kebab, Vegan doner, Baklava",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2431,14 +4191,39 @@
      "doner kebab plate (19)",
      "crispy bread (13)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=doen%20doen%C2%AE%20kebap%20Josef-Hirn-Platz%208%2C%2070173%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=doen%20doen%C2%AE%20kebap%20Josef-Hirn-Platz%208%2C%2070173%20Stuttgart",
+    "quotes": [
+     "Fabulous place with amazing vegan food and friendly service.",
+     "The portion was generous and everything tasted yummy."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20doen%20doen%C2%AE%20kebap"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "纯素 Döner",
+     "nameEn": "Vegan doner",
+     "must": true
+    },
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：旋转烤肉 Döner、纯素 Döner、果仁蜜饼",
+    "Google reviewers often mention: Doner kebab, Vegan doner, Baklava"
+   ]
   },
   {
    "id": "ristorante-u-pizzeria-da-pep",
@@ -2457,6 +4242,27 @@
      "must": true
     },
     {
+     "name": "意式烤面包",
+     "nameEn": "Bruschetta",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "辣香肠披萨",
+     "nameEn": "Pizza Diavola",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "前菜拼盘",
+     "nameEn": "Antipasti",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "那不勒斯披萨",
      "nameEn": "Neapolitan pizza",
      "must": false
@@ -2467,13 +4273,13 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：提拉米苏、那不勒斯披萨、意式奶冻",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Pizza takeaway",
-    "note": "Google reviewers often mention: Tiramisu, Neapolitan pizza, Panna cotta",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2494,14 +4300,39 @@
      "panna cotta (2)",
      "primitivo (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Ristorante%20u.%20Pizzeria%20Da%20Peppone%20Bopser%C3%A4cker%201%2C%2070597%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Ristorante%20u.%20Pizzeria%20Da%20Peppone%20Bopser%C3%A4cker%201%2C%2070597%20Stuttgart",
+    "quotes": [
+     "Food was high quality and service was super friendly!",
+     "Tasty Italian dishes with amazing staff🤩"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Ristorante%20u.%20Pizzeria%20Da%20Peppone"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": false
+    },
+    {
+     "name": "意式奶冻",
+     "nameEn": "Panna cotta",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：提拉米苏、那不勒斯披萨、意式奶冻",
+    "Google reviewers often mention: Tiramisu, Neapolitan pizza, Panna cotta"
+   ]
   },
   {
    "id": "big-bunss",
@@ -2518,15 +4349,43 @@
      "name": "压扁汉堡",
      "nameEn": "Smash burger",
      "must": true
+    },
+    {
+     "name": "红薯条",
+     "nameEn": "Sweet Potato Fries",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "洋葱圈",
+     "nameEn": "Onion Rings",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "Smash 芝士汉堡",
+     "nameEn": "Smash Cheeseburger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉汉堡",
+     "nameEn": "Beef Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：压扁汉堡",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Hamburger",
-    "note": "Google reviewers often mention: Smash burger",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2547,14 +4406,29 @@
      "friendly staff (37)",
      "smash cheeseburger (11)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Big%20Bunss%20Silberburgstra%C3%9Fe%20132%2C%2070176%20Stuttgart-West"
+    "url": "https://www.google.com/maps/search/?api=1&query=Big%20Bunss%20Silberburgstra%C3%9Fe%20132%2C%2070176%20Stuttgart-West",
+    "quotes": [
+     "Very tasty smash burgers and friendly service.",
+     "Smashed Cheese Burger und Chilie Cheese Fries."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Big%20Bunss"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "压扁汉堡",
+     "nameEn": "Smash burger",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：压扁汉堡",
+    "Google reviewers often mention: Smash burger"
+   ]
   },
   {
    "id": "delhi-cious-indian-restauran",
@@ -2578,18 +4452,41 @@
      "must": true
     },
     {
-     "name": "香料饭 Biryani",
-     "nameEn": "Biryani",
-     "must": false
+     "name": "土豆馅饼",
+     "nameEn": "Aloo Paratha",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "坦都里烤奶酪",
+     "nameEn": "Tandoori Paneer Tikka",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "萨莫萨酸辣小吃",
+     "nameEn": "Samosa Chaat",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "印度炸奶球",
+     "nameEn": "Gulab Jamun",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：黄油鸡、印度烤饼、香料饭 Biryani",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Butter chicken, Naan, Biryani",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2610,14 +4507,39 @@
      "aloo paratha (6)",
      "biryani (14)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Delhi-cious%20Indian%20Restaurant%20Wilhelm-Geiger-Platz%208%2C%2070469%20Feuerbach"
+    "url": "https://www.google.com/maps/search/?api=1&query=Delhi-cious%20Indian%20Restaurant%20Wilhelm-Geiger-Platz%208%2C%2070469%20Feuerbach",
+    "quotes": [
+     "Very friendly staff, English is not a problem, many meat and vegetarian options.",
+     "Lovely food, good atmosphere friendly service great food !"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Delhi-cious%20Indian%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "黄油鸡",
+     "nameEn": "Butter chicken",
+     "must": true
+    },
+    {
+     "name": "印度烤饼",
+     "nameEn": "Naan",
+     "must": true
+    },
+    {
+     "name": "香料饭 Biryani",
+     "nameEn": "Biryani",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：黄油鸡、印度烤饼、香料饭 Biryani",
+    "Google reviewers often mention: Butter chicken, Naan, Biryani"
+   ]
   },
   {
    "id": "arda-kebap",
@@ -2634,15 +4556,29 @@
      "name": "旋转烤肉 Döner",
      "nameEn": "Doner kebab",
      "must": true
+    },
+    {
+     "name": "Döner 烤肉",
+     "nameEn": "Döner kebab",
+     "orig": "Döner Kebab Mit Fladenbrot",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其烤肉卷饼",
+     "nameEn": "Döner wrap",
+     "orig": "土耳其烤肉卷饼",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：旋转烤肉 Döner",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Turkish",
-    "note": "Google reviewers often mention: Doner kebab",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2663,14 +4599,28 @@
      "Turkish doner (2)",
      "chicken döner (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Arda%20Kebap%20Nadlerstra%C3%9Fe%2018%2C%2070173%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Arda%20Kebap%20Nadlerstra%C3%9Fe%2018%2C%2070173%20Stuttgart",
+    "quotes": [
+     "Crispy bread, flavorful meat, balanced sauces — everything was excellent."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Arda%20Kebap"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：旋转烤肉 Döner",
+    "Google reviewers often mention: Doner kebab"
+   ]
   },
   {
    "id": "mayhosch-burger",
@@ -2692,15 +4642,43 @@
      "name": "红薯条",
      "nameEn": "Sweet potato fries",
      "must": true
+    },
+    {
+     "name": "双层汉堡",
+     "nameEn": "Double Double Burger",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉汉堡",
+     "nameEn": "Chicken Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌汉堡",
+     "nameEn": "House burger",
+     "orig": "Mayhosch Burger",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝士汉堡套餐",
+     "nameEn": "Cheesy Burger Menu",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：压扁汉堡、红薯条",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Smash burger, Sweet potato fries",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2721,14 +4699,34 @@
      "juicy burger (4)",
      "brioche buns (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=MAYHOSCH%20BURGER%20Krailenshaldenstra%C3%9Fe%2047/1%2C%2070469%20Feuerbach"
+    "url": "https://www.google.com/maps/search/?api=1&query=MAYHOSCH%20BURGER%20Krailenshaldenstra%C3%9Fe%2047/1%2C%2070469%20Feuerbach",
+    "quotes": [
+     "The quality of food, the service, atmosphere, price, all of it was superb.",
+     "Juicy, flavorful burger with perfectly melted cheese and a soft bun."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20MAYHOSCH%20BURGER"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "压扁汉堡",
+     "nameEn": "Smash burger",
+     "must": true
+    },
+    {
+     "name": "红薯条",
+     "nameEn": "Sweet potato fries",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：压扁汉堡、红薯条",
+    "Google reviewers often mention: Smash burger, Sweet potato fries"
+   ]
   },
   {
    "id": "eatdoori-indisches-restauran",
@@ -2742,18 +4740,53 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "萨莫萨三角饺",
+     "nameEn": "Samosas",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "酸甜花椰菜",
+     "nameEn": "Gobi Sweet & Sour",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "羊肉香饭",
+     "nameEn": "Lamb Biryani",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "尼泊尔饺子 Momo",
      "nameEn": "Momos",
      "must": false
+    },
+    {
+     "name": "孜然炒时蔬",
+     "nameEn": "Jeera Veg",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "印度奶茶芝士蛋糕",
+     "nameEn": "Chai Cheese Cake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：尼泊尔饺子 Momo",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Modern Indian",
-    "note": "Google reviewers often mention: Momos",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2774,14 +4807,28 @@
      "authentic indian taste (2)",
      "friendly team (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=eatDOORI%20-%20Indisches%20Restaurant%20Stuttgart%20Eberhardstra%C3%9Fe%2018-20%2C%2070173%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=eatDOORI%20-%20Indisches%20Restaurant%20Stuttgart%20Eberhardstra%C3%9Fe%2018-20%2C%2070173%20Stuttgart",
+    "quotes": [
+     "Excellent food and service and ambience Staff very friendly"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20eatDOORI%20-%20Indisches%20Restaurant%20Stuttgart"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "尼泊尔饺子 Momo",
+     "nameEn": "Momos",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：尼泊尔饺子 Momo",
+    "Google reviewers often mention: Momos"
+   ]
   },
   {
    "id": "greek-cuisine",
@@ -2803,15 +4850,43 @@
      "name": "章鱼",
      "nameEn": "Octopus",
      "must": true
+    },
+    {
+     "name": "果仁蜜饼 Baklava",
+     "nameEn": "Baklava",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "希腊沙拉",
+     "nameEn": "Greek Salad",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤茄子",
+     "nameEn": "Grilled Eggplant",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "羊排",
+     "nameEn": "Lamb Chops",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：希腊烤串、章鱼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Souvlaki, Octopus",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2832,14 +4907,33 @@
      "ouzo (8)",
      "Greek flavors (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Greek%20Cuisine%20Eberhardstra%C3%9Fe%2041-43%2C%20Eberhardstra%C3%9Fe%2043%2C%2070173%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Greek%20Cuisine%20Eberhardstra%C3%9Fe%2041-43%2C%20Eberhardstra%C3%9Fe%2043%2C%2070173%20Stuttgart",
+    "quotes": [
+     "Delicious Greek food, nice people and amazing service."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Greek%20Cuisine"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "希腊烤串",
+     "nameEn": "Souvlaki",
+     "must": true
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：希腊烤串、章鱼",
+    "Google reviewers often mention: Souvlaki, Octopus"
+   ]
   },
   {
    "id": "ambiente-africa",
@@ -2861,15 +4955,43 @@
      "name": "埃塞俄比亚薄饼",
      "nameEn": "Injera",
      "must": true
+    },
+    {
+     "name": "埃塞俄比亚鹰嘴豆炖",
+     "nameEn": "Shiro",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "异国肉类拼盘",
+     "nameEn": "Exotic Meat Platter",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "埃塞俄比亚生牛肉碎",
+     "nameEn": "Kitfo",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "非洲啤酒",
+     "nameEn": "African Beer",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：西非富富、埃塞俄比亚薄饼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "East African",
-    "note": "Google reviewers often mention: Fufu, Injera",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2890,14 +5012,34 @@
      "authentic food (31)",
      "sampler platter (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Ambiente%20Africa%20Werastra%C3%9Fe%201%2C%2070182%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Ambiente%20Africa%20Werastra%C3%9Fe%201%2C%2070182%20Stuttgart",
+    "quotes": [
+     "My meat stew was spicy and flavorful and served with a nice side of injera.",
+     "Quality food and drinks, excellent atmosphere, super friendly staff."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Ambiente%20Africa"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "西非富富",
+     "nameEn": "Fufu",
+     "must": true
+    },
+    {
+     "name": "埃塞俄比亚薄饼",
+     "nameEn": "Injera",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西非富富、埃塞俄比亚薄饼",
+    "Google reviewers often mention: Fufu, Injera"
+   ]
   },
   {
    "id": "kke-aa-baklava",
@@ -2914,15 +5056,43 @@
      "name": "果仁蜜饼",
      "nameEn": "Baklava",
      "must": true
+    },
+    {
+     "name": "三奶蛋糕",
+     "nameEn": "Trileçe",
+     "orig": "Trilece 1 Stück",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "冷果仁蜜饼",
+     "nameEn": "Cold baklava",
+     "orig": "Soğuk Baklava",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "胡萝卜片果仁蜜饼",
+     "nameEn": "Havuç dilimi baklava",
+     "orig": "Havuç Dilimi",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "开心果卷",
+     "nameEn": "Pistachio dürüm baklava",
+     "orig": "Pistazien Dürüm",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：果仁蜜饼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Dessert shop",
-    "note": "Google reviewers often mention: Baklava",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2943,14 +5113,28 @@
      "Turkish sweets (4)",
      "fresh baklava (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=%C3%96kke%C5%9F%20A%C4%9Fa%20Baklava%20Heilbronner%20Str.%2077%2C%2070191%20Nord"
+    "url": "https://www.google.com/maps/search/?api=1&query=%C3%96kke%C5%9F%20A%C4%9Fa%20Baklava%20Heilbronner%20Str.%2077%2C%2070191%20Nord",
+    "quotes": [
+     "The staff was friendly and the desserts were fresh and delicious."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20%C3%96kke%C5%9F%20A%C4%9Fa%20Baklava"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：果仁蜜饼",
+    "Google reviewers often mention: Baklava"
+   ]
   },
   {
    "id": "gottlieb-caf-bar",
@@ -2974,18 +5158,39 @@
      "must": true
     },
     {
+     "name": "皇家班尼迪克蛋",
+     "nameEn": "Eggs Benedict Royal",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "馥芮白",
+     "nameEn": "Flat White",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "肉桂卷",
      "nameEn": "Cinnamon roll",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：蛋糕、芝士蛋糕、肉桂卷",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Cake, Cheesecake, Cinnamon roll",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3006,14 +5211,39 @@
      "asset to Cannstatt (3)",
      "vegan options (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Gottlieb%20Caf%C3%A9%20%26%20Bar%20K%C3%B6nig-Karl-Stra%C3%9Fe%2035%2C%2070372%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Gottlieb%20Caf%C3%A9%20%26%20Bar%20K%C3%B6nig-Karl-Stra%C3%9Fe%2035%2C%2070372%20Stuttgart",
+    "quotes": [
+     "Excellent food and drinks, nice and friendly staff, great vibes overall.",
+     "Nice coffee and really tasty butter croissant."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Gottlieb%20Caf%C3%A9%20%26%20Bar"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon roll",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、芝士蛋糕、肉桂卷",
+    "Google reviewers often mention: Cake, Cheesecake, Cinnamon roll"
+   ]
   },
   {
    "id": "bckerei-konditorei-storchenb",
@@ -3035,15 +5265,36 @@
      "name": "小面包",
      "nameEn": "Bread rolls",
      "must": true
+    },
+    {
+     "name": "甜甜圈",
+     "nameEn": "Doughnut",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力磅蛋糕",
+     "nameEn": "Chocolate Loaf Cake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "扭结饼",
+     "nameEn": "Pretzel",
+     "orig": "Brezel",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：碱水结、小面包",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bakery",
-    "note": "Google reviewers often mention: Pretzels, Bread rolls",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3064,14 +5315,34 @@
      "friendly staff (58)",
      "Nut braid (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=B%C3%A4ckerei%20Konditorei%20Storchenb%C3%A4ckerei%20Benhelm%20Biklenstra%C3%9Fe%205%2C%2070327%20Stuttgart-Untert%C3%BCrkheim"
+    "url": "https://www.google.com/maps/search/?api=1&query=B%C3%A4ckerei%20Konditorei%20Storchenb%C3%A4ckerei%20Benhelm%20Biklenstra%C3%9Fe%205%2C%2070327%20Stuttgart-Untert%C3%BCrkheim",
+    "quotes": [
+     "Super friendly staff, super delicious baked goods and coffee.",
+     "I just ordered an Italian cake today for my 'Einstand', it was really good."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20B%C3%A4ckerei%20Konditorei%20Storchenb%C3%A4ckerei%20Benhelm"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "碱水结",
+     "nameEn": "Pretzels",
+     "must": true
+    },
+    {
+     "name": "小面包",
+     "nameEn": "Bread rolls",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：碱水结、小面包",
+    "Google reviewers often mention: Pretzels, Bread rolls"
+   ]
   },
   {
    "id": "mkuska-kaffeersterei",
@@ -3084,6 +5355,83 @@
    "lng": 9.1619974,
    "price": "€",
    "dishes": [
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon rolls",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "氮气冷萃",
+     "nameEn": "Nitro Cold Brew",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛奶咖啡",
+     "nameEn": "Café au lait",
+     "orig": "Milchkaffee",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1435,
+    "checked": "2026-12",
+    "topics": [
+     "cinnamon rolls (56)",
+     "cappuccino (84)",
+     "outdoor seating (10)",
+     "banana bread (23)",
+     "flat white (29)",
+     "brownie (18)",
+     "coffee roastery (20)",
+     "specialty coffee (15)",
+     "croissants (12)",
+     "pain au chocolat (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=M%C3%B3kuska%20Kaffeer%C3%B6sterei%20Johannesstra%C3%9Fe%2034%2C%2070176%20Stuttgart-West",
+    "quotes": [
+     "Best Cappuccino in the town, love the atmosphere and the staff!",
+     "Excellent coffee selection and kind waiters/baristas."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20M%C3%B3kuska%20Kaffeer%C3%B6sterei"
+   },
+   "dishesTopic": [
     {
      "name": "肉桂卷",
      "nameEn": "Cinnamon rolls",
@@ -3110,41 +5458,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：肉桂卷、卡布奇诺、香蕉面包",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Cinnamon rolls, Cappuccino, Banana bread",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 1435,
-    "checked": "2026-12",
-    "topics": [
-     "cinnamon rolls (56)",
-     "cappuccino (84)",
-     "outdoor seating (10)",
-     "banana bread (23)",
-     "flat white (29)",
-     "brownie (18)",
-     "coffee roastery (20)",
-     "specialty coffee (15)",
-     "croissants (12)",
-     "pain au chocolat (7)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=M%C3%B3kuska%20Kaffeer%C3%B6sterei%20Johannesstra%C3%9Fe%2034%2C%2070176%20Stuttgart-West"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20M%C3%B3kuska%20Kaffeer%C3%B6sterei"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：肉桂卷、卡布奇诺、香蕉面包",
+    "Google reviewers often mention: Cinnamon rolls, Cappuccino, Banana bread"
+   ]
   },
   {
    "id": "lderach",
@@ -3190,14 +5507,28 @@
      "free sample (2)",
      "Advice (16)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=L%C3%A4derach%20Schulstra%C3%9Fe%2012%2C%2070173%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=L%C3%A4derach%20Schulstra%C3%9Fe%2012%2C%2070173%20Stuttgart",
+    "quotes": [
+     "Great chocolates and a good variety to choose from."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20L%C3%A4derach"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolates",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：巧克力",
+    "Google reviewers often mention: Chocolates"
+   ]
   },
   {
    "id": "take-a-break",
@@ -3221,6 +5552,13 @@
      "must": true
     },
     {
+     "name": "抹茶拿铁",
+     "nameEn": "Matcha Latte",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "蛋糕",
      "nameEn": "Cake",
      "must": false
@@ -3229,15 +5567,22 @@
      "name": "果仁蜜饼",
      "nameEn": "Baklava",
      "must": false
+    },
+    {
+     "name": "纽约芝士蛋糕",
+     "nameEn": "New York cheesecake",
+     "orig": "New York Cheescake",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：芝士蛋糕、卡布奇诺、蛋糕",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Cheesecake, Cappuccino, Cake",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3258,14 +5603,43 @@
      "cake (18)",
      "baklava (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Take%20a%20Break%20Nesenbachstra%C3%9Fe%2050%2C%2070178%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Take%20a%20Break%20Nesenbachstra%C3%9Fe%2050%2C%2070178%20Stuttgart",
+    "quotes": [
+     "Cute little cafe with very good coffee and pastries and great service :)"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Take%20a%20Break"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": false
+    },
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：芝士蛋糕、卡布奇诺、蛋糕",
+    "Google reviewers often mention: Cheesecake, Cappuccino, Cake"
+   ]
   },
   {
    "id": "taraba-1-0",
@@ -3278,6 +5652,85 @@
    "lng": 9.2015914,
    "price": "€",
    "dishes": [
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": true
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado toast",
+     "must": true
+    },
+    {
+     "name": "牛油果三文鱼水波蛋吐司",
+     "nameEn": "Avocado toast with salmon & poached egg",
+     "orig": "Avocado Bread with Salmon & Poache",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "冰浓缩",
+     "nameEn": "Espresso on Ice",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "抹茶拿铁 & 香蕉面包",
+     "nameEn": "Matcha Latte Und Bananenbrot",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "燕麦奶馥芮白",
+     "nameEn": "Oat milk flat white",
+     "orig": "Flat White Mit Hafermilch",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 812,
+    "checked": "2026-12",
+    "topics": [
+     "carrot cake (40)",
+     "avocado toast (29)",
+     "flat white (21)",
+     "oat milk (16)",
+     "banana bread (12)",
+     "specialty coffee (20)",
+     "apple cake (6)",
+     "matcha (11)",
+     "cheesecake (8)",
+     "bagels (12)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=TARABA%201.0%20Neckarstra%C3%9Fe%20216%2C%2070190%20Stuttgart%20Ost",
+    "quotes": [
+     "Great coffee, lovely atmosphere, stylish decor, super friendly staff ❤️",
+     "Amazing place with top service and high quality food!"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20TARABA%201.0"
+   },
+   "dishesTopic": [
     {
      "name": "胡萝卜蛋糕",
      "nameEn": "Carrot cake",
@@ -3304,41 +5757,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：胡萝卜蛋糕、牛油果吐司、Flat White",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Carrot cake, Avocado toast, Flat white",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 812,
-    "checked": "2026-12",
-    "topics": [
-     "carrot cake (40)",
-     "avocado toast (29)",
-     "flat white (21)",
-     "oat milk (16)",
-     "banana bread (12)",
-     "specialty coffee (20)",
-     "apple cake (6)",
-     "matcha (11)",
-     "cheesecake (8)",
-     "bagels (12)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=TARABA%201.0%20Neckarstra%C3%9Fe%20216%2C%2070190%20Stuttgart%20Ost"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20TARABA%201.0"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：胡萝卜蛋糕、牛油果吐司、Flat White",
+    "Google reviewers often mention: Carrot cake, Avocado toast, Flat white"
+   ]
   },
   {
    "id": "knigsbck",
@@ -3360,15 +5782,36 @@
      "name": "可颂",
      "nameEn": "Croissants",
      "must": true
+    },
+    {
+     "name": "施瓦本扭结饼",
+     "nameEn": "Swabian pretzel",
+     "orig": "Schwäbische Laugenbrezel",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "酸种面包",
+     "nameEn": "Sourdough",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "通心粉",
+     "nameEn": "Penne",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：碱水结、可颂",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bakery",
-    "note": "Google reviewers often mention: Pretzels, Croissants",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3389,14 +5832,33 @@
      "friendly staff (79)",
      "organic bakery (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=K%C3%B6nigsb%C3%A4ck%20Gablenberger%20Hauptstra%C3%9Fe%2077%2C%2070186%20Stuttgart%20Ost"
+    "url": "https://www.google.com/maps/search/?api=1&query=K%C3%B6nigsb%C3%A4ck%20Gablenberger%20Hauptstra%C3%9Fe%2077%2C%2070186%20Stuttgart%20Ost",
+    "quotes": [
+     "Excellent bakery with high quality bread, croissants, pretzels and coffee."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20K%C3%B6nigsb%C3%A4ck"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "碱水结",
+     "nameEn": "Pretzels",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：碱水结、可颂",
+    "Google reviewers often mention: Pretzels, Croissants"
+   ]
   },
   {
    "id": "jami-cafe-stuttgart-portugie",
@@ -3423,15 +5885,29 @@
      "name": "开心果可颂",
      "nameEn": "Pistachio croissant",
      "must": false
+    },
+    {
+     "name": "夹馅可颂",
+     "nameEn": "Filled croissants",
+     "orig": "Gefüllte Croissants",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "香草夹馅可颂",
+     "nameEn": "Vanilla-filled croissant",
+     "orig": "Gefüllter Croissant Mit Vanille Un",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：葡式蛋挞、可颂、开心果可颂",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Pastel de nata, Croissants, Pistachio croissant",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3452,14 +5928,38 @@
      "creative toppings (5)",
      "brigadeiro (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Jami%20Cafe%20Stuttgart%20-%20Portugiesische%20B%C3%A4ckerei%20Schulstra%C3%9Fe%207%2C%2070173%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Jami%20Cafe%20Stuttgart%20-%20Portugiesische%20B%C3%A4ckerei%20Schulstra%C3%9Fe%207%2C%2070173%20Stuttgart",
+    "quotes": [
+     "Excellent location and excellent food."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Jami%20Cafe%20Stuttgart%20-%20Portugiesische%20B%C3%A4ckerei"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "葡式蛋挞",
+     "nameEn": "Pastel de nata",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "开心果可颂",
+     "nameEn": "Pistachio croissant",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：葡式蛋挞、可颂、开心果可颂",
+    "Google reviewers often mention: Pastel de nata, Croissants, Pistachio croissant"
+   ]
   },
   {
    "id": "skylounge-327",
@@ -3512,7 +6012,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Skylounge%20327"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "吉事果",
+     "nameEn": "Churros",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：吉事果",
+    "Google reviewers often mention: Churros"
+   ]
   },
   {
    "id": "reboots-stuttgart",
@@ -3529,15 +6040,43 @@
      "name": "鸡尾酒",
      "nameEn": "Cocktails",
      "must": true
+    },
+    {
+     "name": "莫斯科骡子",
+     "nameEn": "Moscow Mule",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝士豆子玉米片",
+     "nameEn": "Nachos with Cheese and Beans",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "激情海岸",
+     "nameEn": "Sex on the Beach",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：鸡尾酒",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bar",
-    "note": "Google reviewers often mention: Cocktails",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3558,14 +6097,29 @@
      "Christmas decorations (4)",
      "cheesecake shots (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=reBOOTS%20-%20Stuttgart%20Bopserstra%C3%9Fe%209%2C%2070180%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=reBOOTS%20-%20Stuttgart%20Bopserstra%C3%9Fe%209%2C%2070180%20Stuttgart",
+    "quotes": [
+     "Great place, great people, great cocktails.",
+     "Yummy food and a drinks menu to tickle your fancy."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20reBOOTS%20-%20Stuttgart"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒",
+    "Google reviewers often mention: Cocktails"
+   ]
   },
   {
    "id": "hanky-panky-cocktail-co",
@@ -3579,18 +6133,41 @@
    "price": "€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "尼格罗尼",
+     "nameEn": "Negroni",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "玉米片",
+     "nameEn": "Nachos",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "萨泽拉克",
+     "nameEn": "Sazerac",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "曼哈顿",
+     "nameEn": "Manhattan",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.9 分（618 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cocktail bar",
-    "note": "Google 4.9 (618 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3611,14 +6188,28 @@
      "Gin Basil Smash (2)",
      "speak easy style (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Hanky%20Panky%20Cocktail%20%26%20Co.%20Sophienstra%C3%9Fe%203%2C%2070180%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Hanky%20Panky%20Cocktail%20%26%20Co.%20Sophienstra%C3%9Fe%203%2C%2070180%20Stuttgart",
+    "quotes": [
+     "Beautiful beer garden, friendly service, and quality drinks."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Hanky%20Panky%20Cocktail%20%26%20Co."
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（618 条评价）",
+    "Google 4.9 (618 reviews)"
+   ]
   },
   {
    "id": "alte-schule",
@@ -3640,15 +6231,43 @@
      "name": "土豆沙拉",
      "nameEn": "Potato salad",
      "must": true
+    },
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸肉排配薯条",
+     "nameEn": "Schnitzel with fries",
+     "orig": "Schnitzel Mit Pommes Und Salat",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "肉饼配土豆沙拉",
+     "nameEn": "Meat patties with potato salad",
+     "orig": "Fleischküchle Mit Kartoffelsalat",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "雨果起泡酒",
+     "nameEn": "Hugo spritz",
+     "orig": "Hugo",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：炸肉排、土豆沙拉",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Irish pub",
-    "note": "Google reviewers often mention: Schnitzel, Potato salad",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3669,14 +6288,34 @@
      "live music (10)",
      "terrace (17)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Alte%20Schule%20Gablenberger%20Hauptstra%C3%9Fe%20128%2C%2070186%20Stuttgart%20Ost"
+    "url": "https://www.google.com/maps/search/?api=1&query=Alte%20Schule%20Gablenberger%20Hauptstra%C3%9Fe%20128%2C%2070186%20Stuttgart%20Ost",
+    "quotes": [
+     "Good food, good beer, good service, good company!",
+     "Nice selection of beers, food comes in big portions and taste amazing."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Alte%20Schule"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "土豆沙拉",
+     "nameEn": "Potato salad",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸肉排、土豆沙拉",
+    "Google reviewers often mention: Schnitzel, Potato salad"
+   ]
   },
   {
    "id": "peeches-im-bohnenviertel",
@@ -3703,15 +6342,36 @@
      "name": "意面",
      "nameEn": "Pasta",
      "must": false
+    },
+    {
+     "name": "炖野味配菠菜丸子",
+     "nameEn": "Game ragout with spinach dumplings",
+     "orig": "Wildragout Mit Spinatknödeln Oder",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意式烤面包",
+     "nameEn": "Bruschetta",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "时令蘑菇烩饭",
+     "nameEn": "Seasonal mushroom risotto",
+     "orig": "Risotto Mit Pilzen Der Saison",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：烩饭、葡萄酒、意面",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Risotto, Wine, Pasta",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3732,14 +6392,38 @@
      "kind staff (5)",
      "small place (7)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Peeches%20im%20Bohnenviertel%20Brennerstra%C3%9Fe%2027%2C%2070182%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Peeches%20im%20Bohnenviertel%20Brennerstra%C3%9Fe%2027%2C%2070182%20Stuttgart",
+    "quotes": [
+     "Amazing food, wine and service"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Peeches%20im%20Bohnenviertel"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wine",
+     "must": true
+    },
+    {
+     "name": "意面",
+     "nameEn": "Pasta",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烩饭、葡萄酒、意面",
+    "Google reviewers often mention: Risotto, Wine, Pasta"
+   ]
   },
   {
    "id": "jaz-in-the-city-stuttgart",
@@ -3781,7 +6465,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Jaz%20in%20the%20City%20Stuttgart"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（1,619 条评价）",
+    "Google 4.7 (1,619 reviews)"
+   ]
   },
   {
    "id": "mon-petit-caf",
@@ -3803,15 +6498,36 @@
      "name": "自制柠檬水",
      "nameEn": "Lemonades",
      "must": true
+    },
+    {
+     "name": "印度香料奶茶",
+     "nameEn": "Chai Latte",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芝士玉米片",
+     "nameEn": "Nachos",
+     "orig": "Nachos with Cheese and Salsa",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "orig": "Cheese Cake",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：精酿啤酒、自制柠檬水",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bar",
-    "note": "Google reviewers often mention: Craft beer, Lemonades",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3832,14 +6548,33 @@
      "gin tasting (2)",
      "atmosphere (121)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Mon%20Petit%20Caf%C3%A9%20K%C3%BCblergasse%203%2C%2070372%20Stuttgart-Bad%20Cannstatt"
+    "url": "https://www.google.com/maps/search/?api=1&query=Mon%20Petit%20Caf%C3%A9%20K%C3%BCblergasse%203%2C%2070372%20Stuttgart-Bad%20Cannstatt",
+    "quotes": [
+     "Cute, cosy, serving decent coffee and even nicer craft beer."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Mon%20Petit%20Caf%C3%A9"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "精酿啤酒",
+     "nameEn": "Craft beer",
+     "must": true
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Lemonades",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：精酿啤酒、自制柠檬水",
+    "Google reviewers often mention: Craft beer, Lemonades"
+   ]
   },
   {
    "id": "schwarz-wei-bar",
@@ -3861,15 +6596,43 @@
      "name": "无酒精鸡尾酒",
      "nameEn": "Non-alcoholic cocktails",
      "must": false
+    },
+    {
+     "name": "尼格罗尼",
+     "nameEn": "Negroni",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "威士忌酸酒",
+     "nameEn": "Whiskey Sour",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Pisco Sour",
+     "nameEn": "Pisco Sour",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：创意鸡尾酒、无酒精鸡尾酒",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cocktail bar",
-    "note": "Google reviewers often mention: Fancy cocktails, Non-alcoholic cocktails",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3897,7 +6660,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Schwarz%20Wei%C3%9F%20Bar"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "创意鸡尾酒",
+     "nameEn": "Fancy cocktails",
+     "must": false
+    },
+    {
+     "name": "无酒精鸡尾酒",
+     "nameEn": "Non-alcoholic cocktails",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：创意鸡尾酒、无酒精鸡尾酒",
+    "Google reviewers often mention: Fancy cocktails, Non-alcoholic cocktails"
+   ]
   },
   {
    "id": "waldauerle",
@@ -3916,18 +6695,39 @@
      "must": true
     },
     {
+     "name": "香辣施瓦本薄饼",
+     "nameEn": "Spicy Dinnete",
+     "orig": "Dinette Pikant",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芝麻菜施瓦本薄饼",
+     "nameEn": "Dinnete with rocket",
+     "orig": "Dinnette Versuchung - Rucola Und L",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "罗马披萨 Pinsa",
      "nameEn": "Pinsa",
      "must": false
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：火焰薄饼、罗马披萨 Pinsa",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Beer garden",
-    "note": "Google reviewers often mention: Flammkuchen, Pinsa",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3948,14 +6748,33 @@
      "barrels to sit in (2)",
      "kiosk (14)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=waldauerle%20K%C3%B6nigstr%C3%A4%C3%9Fle%203%2C%2070597%20Stuttgart-Degerloch"
+    "url": "https://www.google.com/maps/search/?api=1&query=waldauerle%20K%C3%B6nigstr%C3%A4%C3%9Fle%203%2C%2070597%20Stuttgart-Degerloch",
+    "quotes": [
+     "The food was delightful, and the staff were exceptionally friendly as well."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20waldauerle"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    },
+    {
+     "name": "罗马披萨 Pinsa",
+     "nameEn": "Pinsa",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：火焰薄饼、罗马披萨 Pinsa",
+    "Google reviewers often mention: Flammkuchen, Pinsa"
+   ]
   },
   {
    "id": "rotenberger-weingrtle",
@@ -3977,15 +6796,36 @@
      "name": "烩饭",
      "nameEn": "Risotto",
      "must": true
+    },
+    {
+     "name": "洋葱烤牛排",
+     "nameEn": "Zwiebelrostbraten",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪面疙瘩",
+     "nameEn": "Käsespätzle",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "施瓦本煎锅",
+     "nameEn": "Swabian pan",
+     "orig": "Schwabenpfännle",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：皇帝煎饼、烩饭",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Swabian",
-    "note": "Google reviewers often mention: Kaiserschmarrn, Risotto",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -4006,14 +6846,33 @@
      "pork cheeks (11)",
      "risotto (19)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Rotenberger%20Weing%C3%A4rtle%20W%C3%BCrttembergstra%C3%9Fe%20317%2C%2070327%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Rotenberger%20Weing%C3%A4rtle%20W%C3%BCrttembergstra%C3%9Fe%20317%2C%2070327%20Stuttgart",
+    "quotes": [
+     "Lovely restaurant serving local food and wine, great service."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Rotenberger%20Weing%C3%A4rtle"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "皇帝煎饼",
+     "nameEn": "Kaiserschmarrn",
+     "must": true
+    },
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：皇帝煎饼、烩饭",
+    "Google reviewers often mention: Kaiserschmarrn, Risotto"
+   ]
   },
   {
    "id": "jigger-spoon",
@@ -4027,18 +6886,41 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "威士忌酸酒",
+     "nameEn": "Whisky sour",
+     "orig": "Whisky Sourc",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "莫斯科骡子",
+     "nameEn": "Moscow Mule",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "古典鸡尾酒",
+     "nameEn": "Old Fashioned",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.6 分（2,494 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cocktail bar",
-    "note": "Google 4.6 (2,494 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -4059,14 +6941,29 @@
      "former vault (6)",
      "atmosphere (378)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Jigger%20%26%20Spoon%20Gymnasiumstra%C3%9Fe%2033%2C%2070174%20Stuttgart"
+    "url": "https://www.google.com/maps/search/?api=1&query=Jigger%20%26%20Spoon%20Gymnasiumstra%C3%9Fe%2033%2C%2070174%20Stuttgart",
+    "quotes": [
+     "Delicious cocktails in a very cool setting with a classy vibe.",
+     "Great service, great drinks menu Lisann Great server"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Jigger%20%26%20Spoon"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（2,494 条评价）",
+    "Google 4.6 (2,494 reviews)"
+   ]
   },
   {
    "id": "fischlabor-stuttgart",
@@ -4080,23 +6977,51 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    },
+    {
+     "name": "纽卡斯尔棕色艾尔",
+     "nameEn": "Newcastle Brown Ale",
+     "orig": "Bier Newcastle Brown Ale",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "咖喱香肠",
      "nameEn": "Currywurst",
      "must": false
     },
     {
-     "name": "汉堡",
-     "nameEn": "Burger",
-     "must": true
+     "name": "炸鱼薯条",
+     "nameEn": "Fish and Chips",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "威士忌酸酒",
+     "nameEn": "Whisky Sour",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "小麦啤",
+     "nameEn": "Hefeweizen",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：咖喱香肠、汉堡",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Pub",
-    "note": "Google reviewers often mention: Currywurst, Burger",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -4117,14 +7042,33 @@
      "cozy backyard (2)",
      "after-work beer (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Fischlabor%20-%20Stuttgart%20Ludwigstra%C3%9Fe%2036%2C%2070176%20Stuttgart-West"
+    "url": "https://www.google.com/maps/search/?api=1&query=Fischlabor%20-%20Stuttgart%20Ludwigstra%C3%9Fe%2036%2C%2070176%20Stuttgart-West",
+    "quotes": [
+     "Cosy place with good food and beer."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%AF%E5%9B%BE%E5%8A%A0%E7%89%B9%20Fischlabor%20-%20Stuttgart"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "咖喱香肠",
+     "nameEn": "Currywurst",
+     "must": false
+    },
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：咖喱香肠、汉堡",
+    "Google reviewers often mention: Currywurst, Burger"
+   ]
   }
  ]
 }

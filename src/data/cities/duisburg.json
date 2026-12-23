@@ -29,15 +29,36 @@
      "name": "素食套餐",
      "nameEn": "Vegetarian menu",
      "must": false
+    },
+    {
+     "name": "鹿肉",
+     "nameEn": "Venison",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "德式冷餐",
+     "nameEn": "Brotzeit",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "霞多丽白葡萄酒",
+     "nameEn": "Chardonnay",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林一星，谷歌评论常提到：醋焖牛肉 Sauerbraten、素食套餐",
+   "note": "米其林一星",
    "warn": null,
    "tip": null,
    "michelin": "米其林一星 2026",
    "en": {
     "cuisine": "Modern cuisine",
-    "note": "MICHELIN 1 Star 2026. Google reviewers often mention: Sauerbraten, Vegetarian menu",
+    "note": "MICHELIN 1 Star 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN 1 Star 2026"
@@ -58,14 +79,33 @@
      "explanation of the courses (2)",
      "vegetarian menu (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=MOD%20-%20by%20Sven%20N%C3%B6thel%20Grafschafter%20Str.%20197A%2C%2047199%20Homberg-Ruhrort-Baerl"
+    "url": "https://www.google.com/maps/search/?api=1&query=MOD%20-%20by%20Sven%20N%C3%B6thel%20Grafschafter%20Str.%20197A%2C%2047199%20Homberg-Ruhrort-Baerl",
+    "quotes": [
+     "Great one star option for great food in Duisburg."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20MOD%20-%20by%20Sven%20N%C3%B6thel"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "醋焖牛肉 Sauerbraten",
+     "nameEn": "Sauerbraten",
+     "must": false
+    },
+    {
+     "name": "素食套餐",
+     "nameEn": "Vegetarian menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：醋焖牛肉 Sauerbraten、素食套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Sauerbraten, Vegetarian menu"
+   ]
   },
   {
    "id": "m-freya-by-nthel",
@@ -84,18 +124,46 @@
      "must": true
     },
     {
+     "name": "肋排",
+     "nameEn": "Spare Ribs",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "Burn Out 汉堡",
+     "nameEn": "Burn Out Burger",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "炸肉排",
      "nameEn": "Schnitzel",
      "must": false
+    },
+    {
+     "name": "素食汉堡",
+     "nameEn": "Veggie Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤牛肉",
+     "nameEn": "Roast Beef",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林推荐，谷歌评论常提到：猪肋排、炸肉排",
+   "note": "米其林推荐",
    "warn": null,
    "tip": null,
    "michelin": "米其林推荐 2026",
    "en": {
     "cuisine": "Seasonal",
-    "note": "MICHELIN Selected 2026. Google reviewers often mention: Spare Ribs, Schnitzel",
+    "note": "MICHELIN Selected 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN Selected 2026"
@@ -116,14 +184,34 @@
      "cozy interior (11)",
      "schnitzel (7)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Freya%20by%20N%C3%B6thel%20Grafschafter%20Str.%20197%2C%2047199%20Homberg-Ruhrort-Baerl"
+    "url": "https://www.google.com/maps/search/?api=1&query=Freya%20by%20N%C3%B6thel%20Grafschafter%20Str.%20197%2C%2047199%20Homberg-Ruhrort-Baerl",
+    "quotes": [
+     "Great service, tasty food and drinks in an enjoyable atmosphere.",
+     "The main was a steak with fries and a salad which was great!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Freya%20by%20N%C3%B6thel"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "猪肋排",
+     "nameEn": "Spare Ribs",
+     "must": true
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：猪肋排、炸肉排",
+    "MICHELIN Selected 2026. Google reviewers often mention: Spare Ribs, Schnitzel"
+   ]
   },
   {
    "id": "rheinhausener-schnitzelhaus",
@@ -140,15 +228,43 @@
      "name": "希腊烤肉 Gyros",
      "nameEn": "Gyros",
      "must": true
+    },
+    {
+     "name": "猎人肉排配薯条",
+     "nameEn": "Jägerschnitzel with fries",
+     "orig": "Jägerschnitzel Spezial Mit Pommes",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蒂罗尔式炸肉排",
+     "nameEn": "Tyrolean schnitzel",
+     "orig": "Schnitzel Tiroler Art Tiroler Schn",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "咖喱香肠",
+     "nameEn": "Currywurst",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "爷爷炸肉排",
+     "nameEn": "Grandpa schnitzel",
+     "orig": "Opa Schnitzel",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：希腊烤肉 Gyros",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "German",
-    "note": "Google reviewers often mention: Gyros",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -169,14 +285,29 @@
      "chanterelles (3)",
      "Grandpa's Schnitzel (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Rheinhausener%20Schnitzelhaus%20Friedrich-Alfred-Stra%C3%9Fe%2058%2C%2047226%20Rheinhausen"
+    "url": "https://www.google.com/maps/search/?api=1&query=Rheinhausener%20Schnitzelhaus%20Friedrich-Alfred-Stra%C3%9Fe%2058%2C%2047226%20Rheinhausen",
+    "quotes": [
+     "Good food, nice service and a clean place :-)",
+     "Quality ingredients cooked amazing!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Rheinhausener%20Schnitzelhaus"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "希腊烤肉 Gyros",
+     "nameEn": "Gyros",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：希腊烤肉 Gyros",
+    "Google reviewers often mention: Gyros"
+   ]
   },
   {
    "id": "bootshaus-ehingen",
@@ -193,15 +324,43 @@
      "name": "汉堡",
      "nameEn": "Burger",
      "must": true
+    },
+    {
+     "name": "小麦啤酒",
+     "nameEn": "Wheat beer",
+     "orig": "Weizenbier",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "辣火鸡汉堡",
+     "nameEn": "Fire Turkey Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉汉堡",
+     "nameEn": "Beef Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：汉堡",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "German",
-    "note": "Google reviewers often mention: Burger",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -229,7 +388,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Bootshaus%20Ehingen"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：汉堡",
+    "Google reviewers often mention: Burger"
+   ]
   },
   {
    "id": "knig-pilsener-wirtshaus-duis",
@@ -248,18 +418,46 @@
      "must": true
     },
     {
+     "name": "酿酒师煎锅",
+     "nameEn": "Brewmaster's pan",
+     "orig": "Braumeisterpfanne",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "维也纳炸肉排配煎土豆",
+     "nameEn": "Wiener schnitzel with fried potatoes",
+     "orig": "Wiener Schnitzel Mit Bratkartoffeln",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芝士汉堡配薯片",
+     "nameEn": "Cheeseburger with fries",
+     "orig": "Cheeseburger Mit Scheiben Pommes",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "König 皮尔森",
+     "nameEn": "König Pilsener",
+     "orig": "TH König Pilsener",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "火焰薄饼",
      "nameEn": "Flammkuchen",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：炸肉排、火焰薄饼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Schnitzel, Flammkuchen",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -280,14 +478,34 @@
      "open kitchen (9)",
      "Camembert burger (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=K%C3%B6nig%20Pilsener%20Wirtshaus%20Duisburg%20Innenhafen%20Am%20Innenhafen%208-10%2C%2047059%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=K%C3%B6nig%20Pilsener%20Wirtshaus%20Duisburg%20Innenhafen%20Am%20Innenhafen%208-10%2C%2047059%20Duisburg",
+    "quotes": [
+     "Nice modern place, food was tasty, service very good",
+     "Good location, fine beer, friendly staff."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20K%C3%B6nig%20Pilsener%20Wirtshaus%20Duisburg%20Innenhafen"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸肉排、火焰薄饼",
+    "Google reviewers often mention: Schnitzel, Flammkuchen"
+   ]
   },
   {
    "id": "mein-stbchen",
@@ -300,6 +518,85 @@
    "lng": 6.7630976,
    "price": "€€",
    "dishes": [
+    {
+     "name": "罗马披萨 Pinsa",
+     "nameEn": "Pinsa",
+     "must": true
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "招牌拼盘",
+     "nameEn": "House platter",
+     "orig": "Hausteller",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "米兰通心粉",
+     "nameEn": "Penne Milano",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉饼",
+     "nameEn": "Beef patty Adria",
+     "orig": "Rinderhacksteak Adria",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸冰淇淋",
+     "nameEn": "Fried ice cream",
+     "orig": "Gebackenes Eis",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1902,
+    "checked": "2026-12",
+    "topics": [
+     "pinsa (16)",
+     "grill platter (11)",
+     "outdoor area (16)",
+     "tiramisu (7)",
+     "attentive staff (24)",
+     "rump steak (5)",
+     "cozy restaurant (25)",
+     "schnitzel (6)",
+     "Aperol Spritz (4)",
+     "pizza (56)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mein%20St%C3%BCbchen%20Kuhstra%C3%9Fe%2021%2C%2047051%20Duisburg",
+    "quotes": [
+     "Friendly staff and service, tasty food and big portions.",
+     "Mein Stübchen offers a cozy atmosphere and a decent selection of dishes."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Mein%20St%C3%BCbchen"
+   },
+   "dishesTopic": [
     {
      "name": "罗马披萨 Pinsa",
      "nameEn": "Pinsa",
@@ -326,41 +623,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：罗马披萨 Pinsa、烤肉拼盘、提拉米苏",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Pinsa, Grill platter, Tiramisu",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 1902,
-    "checked": "2026-12",
-    "topics": [
-     "pinsa (16)",
-     "grill platter (11)",
-     "outdoor area (16)",
-     "tiramisu (7)",
-     "attentive staff (24)",
-     "rump steak (5)",
-     "cozy restaurant (25)",
-     "schnitzel (6)",
-     "Aperol Spritz (4)",
-     "pizza (56)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Mein%20St%C3%BCbchen%20Kuhstra%C3%9Fe%2021%2C%2047051%20Duisburg"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Mein%20St%C3%BCbchen"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：罗马披萨 Pinsa、烤肉拼盘、提拉米苏",
+    "Google reviewers often mention: Pinsa, Grill platter, Tiramisu"
+   ]
   },
   {
    "id": "zur-laterne",
@@ -384,23 +650,39 @@
      "must": true
     },
     {
+     "name": "烤猪肉",
+     "nameEn": "Roast pork",
+     "orig": "Roast Pork Meals",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "现烤猪肘",
+     "nameEn": "Oven-fresh pork knuckle",
+     "orig": "Ofenfrische Schweinshaxe",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "柏林式小牛肝",
+     "nameEn": "Berlin-style calf liver",
+     "orig": "Kalbsleber Berliner Art",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "牛肉卷",
      "nameEn": "Beef roulade",
      "must": false
-    },
-    {
-     "name": "啤酒品鉴",
-     "nameEn": "Beer tasting",
-     "must": false
     }
    ],
-   "note": "谷歌评论常提到：青口贝、烤猪肘、牛肉卷",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "German",
-    "note": "Google reviewers often mention: Mussels, Pork knuckle, Beef roulade",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -421,14 +703,44 @@
      "rustic restaurant (33)",
      "roast beef with onions (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Zur%20Laterne%20Sonnenwall%2023%2C%2047051%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Zur%20Laterne%20Sonnenwall%2023%2C%2047051%20Duisburg",
+    "quotes": [
+     "The food was tasty, the service was excellent, and the staff was extremely kind!",
+     "Loved this place - a cosy, authentic German restaurant with a lovely menu."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Zur%20Laterne"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": true
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "牛肉卷",
+     "nameEn": "Beef roulade",
+     "must": false
+    },
+    {
+     "name": "啤酒品鉴",
+     "nameEn": "Beer tasting",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：青口贝、烤猪肘、牛肉卷",
+    "Google reviewers often mention: Mussels, Pork knuckle, Beef roulade"
+   ]
   },
   {
    "id": "grafschafter-wirtshaus-duisb",
@@ -452,23 +764,41 @@
      "must": true
     },
     {
-     "name": "皇帝煎饼",
-     "nameEn": "Kaiserschmarrn",
-     "must": false
+     "name": "蘑菇炸肉排配土豆",
+     "nameEn": "Schnitzel with mushrooms & potatoes",
+     "orig": "Schnitzel with Mushrooms and Potat",
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "咖喱香肠",
-     "nameEn": "Currywurst",
-     "must": false
+     "name": "酸菜",
+     "nameEn": "Sauerkraut",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "皇帝煎饼",
+     "nameEn": "Kaiserschmarrn",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：烤猪肘、炸肉排、皇帝煎饼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Pork knuckle, Schnitzel, Kaiserschmarrn",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -489,14 +819,44 @@
      "Tavern skillet (5)",
      "vegan dishes (12)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Grafschafter%20Wirtshaus%20-%20Duisburg%20Philosophenweg%2033%2C%2047051%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Grafschafter%20Wirtshaus%20-%20Duisburg%20Philosophenweg%2033%2C%2047051%20Duisburg",
+    "quotes": [
+     "Kind attention and good meals, all kind, fish, beef, pork vegetarian and vegan.",
+     "Good food, cold beer and friendly service."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Grafschafter%20Wirtshaus%20-%20Duisburg"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "皇帝煎饼",
+     "nameEn": "Kaiserschmarrn",
+     "must": false
+    },
+    {
+     "name": "咖喱香肠",
+     "nameEn": "Currywurst",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤猪肘、炸肉排、皇帝煎饼",
+    "Google reviewers often mention: Pork knuckle, Schnitzel, Kaiserschmarrn"
+   ]
   },
   {
    "id": "gaststtte-stimmt-so",
@@ -510,18 +870,41 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "肋排",
+     "nameEn": "Spare ribs",
+     "orig": "Spareribs",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "荷尔斯泰因炸肉排",
+     "nameEn": "Schnitzel Holsteiner",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "自腌铁锅希腊烤肉",
+     "nameEn": "House-marinated pan gyros",
+     "orig": "Hausmarinierter Pfannen Gyros",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "维也纳炸肉排",
+     "nameEn": "Wiener Schnitzel",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "German",
-    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -549,7 +932,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Gastst%C3%A4tte%20%22Stimmt%20so...%22"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
   },
   {
    "id": "finkenkrug",
@@ -566,15 +960,43 @@
      "name": "炸肉排",
      "nameEn": "Schnitzel",
      "must": true
+    },
+    {
+     "name": "健力士黑啤",
+     "nameEn": "Guinness Draught",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "汉堡",
+     "nameEn": "Hamburger",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "伐木工汉堡",
+     "nameEn": "Lumberjack burger",
+     "orig": "Holzfäller-burger",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鲜酿 König 皮尔森",
+     "nameEn": "König Pilsener on tap",
+     "orig": "König Pilsener Vom Fass",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：炸肉排",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Gastropub",
-    "note": "Google reviewers often mention: Schnitzel",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -595,14 +1017,29 @@
      "schnitzel (11)",
      "drink selection (84)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Finkenkrug%20Sternbuschweg%2071%2C%2047057%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Finkenkrug%20Sternbuschweg%2071%2C%2047057%20Duisburg",
+    "quotes": [
+     "I really enjoyed the hamburger and the fries was fresh and really tasty.",
+     "…, love that place - FOOD:AAA Service:AAA Price:AAA TEAM:AAA Parking:AAA"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Finkenkrug"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸肉排",
+    "Google reviewers often mention: Schnitzel"
+   ]
   },
   {
    "id": "x-mandarin",
@@ -629,15 +1066,36 @@
      "name": "甜点",
      "nameEn": "Desserts",
      "must": false
+    },
+    {
+     "name": "北京烤鸭",
+     "nameEn": "Peking Duck",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "五花肉",
+     "nameEn": "Pork Belly",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "咕咾肉",
+     "nameEn": "Sweet and Sour Pork",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：点心、鸭肉、甜点",
+   "note": null,
    "warn": "高峰要等位",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Chinese",
-    "note": "Google reviewers often mention: Dim sum, Duck, Desserts",
+    "note": null,
     "warn": "Expect a wait at peak times",
     "tip": null,
     "michelin": null,
@@ -666,7 +1124,28 @@
     "mentions": [],
     "checked": "2026-12",
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20China-Restaurant%20Mandarin"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "点心",
+     "nameEn": "Dim sum",
+     "must": true
+    },
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    },
+    {
+     "name": "甜点",
+     "nameEn": "Desserts",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：点心、鸭肉、甜点",
+    "Google reviewers often mention: Dim sum, Duck, Desserts"
+   ]
   },
   {
    "id": "fu-tong-noodle-house",
@@ -690,18 +1169,41 @@
      "must": true
     },
     {
-     "name": "饺子 / 丸子",
-     "nameEn": "Dumplings",
-     "must": false
+     "name": "兰州牛肉面",
+     "nameEn": "Lanzhou beef noodles",
+     "orig": "Lan Zhou Rindfleischnudeln",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "手工包子",
+     "nameEn": "Handmade baozi",
+     "orig": "包子 hand made dumplings",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "云吞",
+     "nameEn": "Wonton",
+     "orig": "Wan-Tan",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸鱿鱼",
+     "nameEn": "Fried squid",
+     "orig": "炸鲮鱼 Frittierte Tintenfisch Mit May",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：Biangbiang 面、手拉面、饺子 / 丸子",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Biang biang noodles, Hand-pulled noodles, Dumplings",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -722,14 +1224,39 @@
      "duck burger (3)",
      "braised beef (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=FU%20Tong%20Noodle%20House%20Hohe%20Str.%2017%2C%2047051%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=FU%20Tong%20Noodle%20House%20Hohe%20Str.%2017%2C%2047051%20Duisburg",
+    "quotes": [
+     "Great handmade noodles and side dishes for reasonable prices.",
+     "Nice place to get food."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20FU%20Tong%20Noodle%20House"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "Biangbiang 面",
+     "nameEn": "Biang biang noodles",
+     "must": true
+    },
+    {
+     "name": "手拉面",
+     "nameEn": "Hand-pulled noodles",
+     "must": true
+    },
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Biangbiang 面、手拉面、饺子 / 丸子",
+    "Google reviewers often mention: Biang biang noodles, Hand-pulled noodles, Dumplings"
+   ]
   },
   {
    "id": "ana-yurt-uigurisches-restaur",
@@ -743,23 +1270,51 @@
    "price": "€",
    "dishes": [
     {
+     "name": "汤面",
+     "nameEn": "Noodle soup",
+     "must": true
+    },
+    {
+     "name": "维吾尔炒拌面",
+     "nameEn": "Fried Uyghur noodles",
+     "orig": "Gebratene Uigurische Nudeln Mit Ri",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "手工面",
      "nameEn": "Homemade noodles",
      "must": false
     },
     {
-     "name": "汤面",
-     "nameEn": "Noodle soup",
-     "must": true
+     "name": "乌冬面",
+     "nameEn": "Udon",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "肉汤面",
+     "nameEn": "Noodle soup with meat",
+     "orig": "Nudelsuppe Mit Fleisch",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉蔬菜面",
+     "nameEn": "Noodles with beef & veg",
+     "orig": "Nudeln Mit Gemüse Und Rindfleisch",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：手工面、汤面",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Uyghur cuisine",
-    "note": "Google reviewers often mention: Homemade noodles, Noodle soup",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -780,14 +1335,34 @@
      "fresh ingredients (18)",
      "vegetarian options (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Ana%20Yurt%20Uigurisches%20Restaurant%20Duisburg%20M%C3%BCnzstra%C3%9Fe%2019%2C%2047051%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Ana%20Yurt%20Uigurisches%20Restaurant%20Duisburg%20M%C3%BCnzstra%C3%9Fe%2019%2C%2047051%20Duisburg",
+    "quotes": [
+     "Soup tasted like instant noodle soup mixed with some real broth.",
+     "Excellent food Special experience Nice staff"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Ana%20Yurt%20Uigurisches%20Restaurant%20Duisburg"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "手工面",
+     "nameEn": "Homemade noodles",
+     "must": false
+    },
+    {
+     "name": "汤面",
+     "nameEn": "Noodle soup",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：手工面、汤面",
+    "Google reviewers often mention: Homemade noodles, Noodle soup"
+   ]
   },
   {
    "id": "meyuki-sushi-asian-food",
@@ -804,15 +1379,43 @@
      "name": "寿司",
      "nameEn": "Sushi",
      "must": true
+    },
+    {
+     "name": "三文鱼脆卷",
+     "nameEn": "Crunchy salmon roll",
+     "orig": "Sake Crunchy",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "泰式鸡汤",
+     "nameEn": "Thai chicken soup",
+     "orig": "Thai Suppe Mit Hähnchen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芒果脆皮鸭饭",
+     "nameEn": "Crispy duck with rice & mango",
+     "orig": "Knusprige Ente Mit Reis Und Mangos",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：寿司",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Asian",
-    "note": "Google reviewers often mention: Sushi",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -833,14 +1436,29 @@
      "sushi quality (2)",
      "vegetarian options (6)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=MeYuki%20Sushi%20%26%20Asian%20Food%20Oststra%C3%9Fe%20119%2C%2047057%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=MeYuki%20Sushi%20%26%20Asian%20Food%20Oststra%C3%9Fe%20119%2C%2047057%20Duisburg",
+    "quotes": [
+     "This restaurant serves sushi, a single Asian dish and some Asian snacks.",
+     "The crunchy sushi roll with BBQ chicken became my new favorite."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20MeYuki%20Sushi%20%26%20Asian%20Food"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：寿司",
+    "Google reviewers often mention: Sushi"
+   ]
   },
   {
    "id": "bonjour-vietnam-duisburg",
@@ -859,18 +1477,46 @@
      "must": true
     },
     {
+     "name": "咕咾鸡",
+     "nameEn": "Sweet and Sour Chicken",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "香酥鸭",
      "nameEn": "Crispy duck",
      "must": false
+    },
+    {
+     "name": "椰汁鸡汤",
+     "nameEn": "Tom Kah Gai",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "红咖喱脆皮鸭",
+     "nameEn": "Crispy duck with red curry",
+     "orig": "Knusprige Ente Mit Rote Curry",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸鸡排",
+     "nameEn": "Breaded chicken",
+     "orig": "Paniertes Hühnerfleisch",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：炒面、香酥鸭",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Vietnamese",
-    "note": "Google reviewers often mention: Fried noodles, Crispy duck",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -891,14 +1537,34 @@
      "takeout boxes (2)",
      "fresh preparation (19)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Bonjour%20Vietnam%20Duisburg%20Oststra%C3%9Fe%20141%2C%2047057%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Bonjour%20Vietnam%20Duisburg%20Oststra%C3%9Fe%20141%2C%2047057%20Duisburg",
+    "quotes": [
+     "Good prices and tasty food, staff is very kind and friendly",
+     "I was looking for a great Vietnamese place to eat Pho cause it is my fav soup."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Bonjour%20Vietnam%20Duisburg"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "炒面",
+     "nameEn": "Fried noodles",
+     "must": true
+    },
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炒面、香酥鸭",
+    "Google reviewers often mention: Fried noodles, Crispy duck"
+   ]
   },
   {
    "id": "fr-dich-korean-soul-food",
@@ -920,15 +1586,43 @@
      "name": "炸猪排",
      "nameEn": "Tonkatsu",
      "must": true
+    },
+    {
+     "name": "韩式炒面",
+     "nameEn": "Bokkeumguksu",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "肉饺子",
+     "nameEn": "Gogi mandu",
+     "orig": "Gogi Mandu 3 Stück",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "甜辣炸鸡",
+     "nameEn": "Yangnyeom Chicken",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "韩国 Cass 啤酒",
+     "nameEn": "Cass beer",
+     "orig": "Cass 0 33 L",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：韩式海鲜辣汤面、炸猪排",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Korean",
-    "note": "Google reviewers often mention: Jjamppong, Tonkatsu",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -949,14 +1643,34 @@
      "authentic food (20)",
      "cozy interior (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=F%C3%BCr%20Dich%20%28Korean%20Soul%20Food%29%20Kaiserswerther%20Str.%20324%2C%2047259%20Duisburg%20S%C3%BCd"
+    "url": "https://www.google.com/maps/search/?api=1&query=F%C3%BCr%20Dich%20%28Korean%20Soul%20Food%29%20Kaiserswerther%20Str.%20324%2C%2047259%20Duisburg%20S%C3%BCd",
+    "quotes": [
+     "Very good food, great service and friendly staff!",
+     "Super tasty korean food- cheolpan bulgogi had a real kick of charred flavour."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20F%C3%BCr%20Dich%20%28Korean%20Soul%20Food%29"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "韩式海鲜辣汤面",
+     "nameEn": "Jjamppong",
+     "must": true
+    },
+    {
+     "name": "炸猪排",
+     "nameEn": "Tonkatsu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：韩式海鲜辣汤面、炸猪排",
+    "Google reviewers often mention: Jjamppong, Tonkatsu"
+   ]
   },
   {
    "id": "gong-gan",
@@ -980,18 +1694,41 @@
      "must": true
     },
     {
-     "name": "烤牛肉 Bulgogi",
-     "nameEn": "Bulgogi",
-     "must": false
+     "name": "煎饺",
+     "nameEn": "Fried mandu",
+     "orig": "Gebratene Mandus 군만두",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "泡菜汤",
+     "nameEn": "Kimchi jjigae",
+     "orig": "kimchi-eintopf kimchi jjigae 김치찌개",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "泡菜炒饭",
+     "nameEn": "Kimchi fried rice",
+     "orig": "Gebratener Kimchi-reis 김치볶음밥",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炒码面",
+     "nameEn": "Jjamppong",
+     "orig": "jjamppong 짬뽕",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：韩式海鲜辣汤面、石锅拌饭、烤牛肉 Bulgogi",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Korean",
-    "note": "Google reviewers often mention: Jjamppong, Bibimbap, Bulgogi",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1012,14 +1749,39 @@
      "Decor (29)",
      "small menu (8)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Gong%20Gan%20Am%20Buchenbaum%2020%2C%2047051%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Gong%20Gan%20Am%20Buchenbaum%2020%2C%2047051%20Duisburg",
+    "quotes": [
+     "And I recomend you bibimbap and champpong(spicy noodle) to enjoy their menu.",
+     "Real korean people making real authentic korean food."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Gong%20Gan"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "韩式海鲜辣汤面",
+     "nameEn": "Jjamppong",
+     "must": true
+    },
+    {
+     "name": "石锅拌饭",
+     "nameEn": "Bibimbap",
+     "must": true
+    },
+    {
+     "name": "烤牛肉 Bulgogi",
+     "nameEn": "Bulgogi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：韩式海鲜辣汤面、石锅拌饭、烤牛肉 Bulgogi",
+    "Google reviewers often mention: Jjamppong, Bibimbap, Bulgogi"
+   ]
   },
   {
    "id": "amazing-thai-restaurant",
@@ -1033,18 +1795,46 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "红咖喱",
+     "nameEn": "Red curry",
+     "orig": "Rotes Curry",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "春卷",
+     "nameEn": "Spring roll",
+     "orig": "Frühlingsrolle",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "蜜汁鸭",
      "nameEn": "Honey duck",
      "must": false
+    },
+    {
+     "name": "青木瓜沙拉",
+     "nameEn": "Papaya Salad",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "沙爹",
+     "nameEn": "Satay",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：蜜汁鸭",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Thai",
-    "note": "Google reviewers often mention: Honey duck",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1065,14 +1855,29 @@
      "vegan options (4)",
      "cocktails (12)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Amazing%20Thai%20Restaurant%20Stresemannstra%C3%9Fe%202%2C%2047051%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Amazing%20Thai%20Restaurant%20Stresemannstra%C3%9Fe%202%2C%2047051%20Duisburg",
+    "quotes": [
+     "Friendly service, great food, price - quality ratio is outstanding",
+     "Tasty food, available in different spice levels."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Amazing%20Thai%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "蜜汁鸭",
+     "nameEn": "Honey duck",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蜜汁鸭",
+    "Google reviewers often mention: Honey duck"
+   ]
   },
   {
    "id": "si-gn-vietnamese-cuisine",
@@ -1089,15 +1894,43 @@
      "name": "越南春卷",
      "nameEn": "Summer rolls",
      "must": true
+    },
+    {
+     "name": "越南粉",
+     "nameEn": "Pho",
+     "orig": "Phở - Reisbandnudelsuppe",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "越南春卷（米纸卷）",
+     "nameEn": "Summer rolls",
+     "orig": "Sommerrollen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "春卷",
+     "nameEn": "Spring rolls",
+     "orig": "Frühlingsrollen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：越南春卷",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Vietnamese",
-    "note": "Google reviewers often mention: Summer rolls",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1118,14 +1951,28 @@
      "attentive staff (6)",
      "clean restrooms (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=s%C3%A0i%20g%C3%B2n%20-%20vietnamese%20cuisine%20Salvatorweg%2016%2C%2047051%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=s%C3%A0i%20g%C3%B2n%20-%20vietnamese%20cuisine%20Salvatorweg%2016%2C%2047051%20Duisburg",
+    "quotes": [
+     "The services was beautiful, food was delicious, the serve cocktails."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20s%C3%A0i%20g%C3%B2n%20-%20vietnamese%20cuisine"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：越南春卷",
+    "Google reviewers often mention: Summer rolls"
+   ]
   },
   {
    "id": "takumi-duisburg",
@@ -1139,6 +1986,20 @@
    "price": "€",
    "dishes": [
     {
+     "name": "虾章鱼担担面",
+     "nameEn": "Ebi Tako Tan Tan Men",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "素章鱼小丸子",
+     "nameEn": "Vegan takoyaki",
+     "orig": "Vegane Takoyaki",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "章鱼烧",
      "nameEn": "Takoyaki",
      "must": false
@@ -1147,15 +2008,29 @@
      "name": "唐扬炸鸡",
      "nameEn": "Karaage",
      "must": false
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "煎饺炸鸡味噌拉面",
+     "nameEn": "Gyoza & Karaage Miso Ramen",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：章鱼烧、唐扬炸鸡",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Ramen",
-    "note": "Google reviewers often mention: Takoyaki, Karaage",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1176,14 +2051,34 @@
      "fresh ingredients (6)",
      "central location (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Takumi%20Duisburg%20Friedrich-Wilhelm-Stra%C3%9Fe%2094%2C%2047051%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Takumi%20Duisburg%20Friedrich-Wilhelm-Stra%C3%9Fe%2094%2C%2047051%20Duisburg",
+    "quotes": [
+     "Service was very good and fast, the food was also very delicious!",
+     "Quite nice, big portion as well, perfect location."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Takumi%20Duisburg"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": false
+    },
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：章鱼烧、唐扬炸鸡",
+    "Google reviewers often mention: Takoyaki, Karaage"
+   ]
   },
   {
    "id": "ph-37-restaurant",
@@ -1196,6 +2091,76 @@
    "lng": 6.7816285,
    "price": "€",
    "dishes": [
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": true
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "椰香脆皮鸭",
+     "nameEn": "Crispy duck in coconut",
+     "orig": "Knusprige Ente In Kokos",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "咖喱",
+     "nameEn": "Curry",
+     "must": false
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Lemonades",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 221,
+    "checked": "2026-12",
+    "topics": [
+     "Pho (20)",
+     "lemonades (8)",
+     "Bun Vietnam bowl (2)",
+     "sushi (27)",
+     "mango lassi (2)",
+     "Udon noodle dishes (2)",
+     "peanut coconut sauce (2)",
+     "fresh ingredients (16)",
+     "good portions (7)",
+     "curry (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%2037%20Restaurant%20Hansastra%C3%9Fe%2090%2C%2047058%20Duisburg",
+    "quotes": [
+     "Delicious food, especially pho bo and sushi!!",
+     "Very flavorful and fresh food."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Ph%E1%BB%9F%2037%20Restaurant"
+   },
+   "dishesTopic": [
     {
      "name": "越南河粉 Pho",
      "nameEn": "Pho",
@@ -1222,41 +2187,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：越南河粉 Pho、自制柠檬水、寿司",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Asian",
-    "note": "Google reviewers often mention: Pho, Lemonades, Sushi",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 221,
-    "checked": "2026-12",
-    "topics": [
-     "Pho (20)",
-     "lemonades (8)",
-     "Bun Vietnam bowl (2)",
-     "sushi (27)",
-     "mango lassi (2)",
-     "Udon noodle dishes (2)",
-     "peanut coconut sauce (2)",
-     "fresh ingredients (16)",
-     "good portions (7)",
-     "curry (7)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%2037%20Restaurant%20Hansastra%C3%9Fe%2090%2C%2047058%20Duisburg"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Ph%E1%BB%9F%2037%20Restaurant"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：越南河粉 Pho、自制柠檬水、寿司",
+    "Google reviewers often mention: Pho, Lemonades, Sushi"
+   ]
   },
   {
    "id": "asia-xi",
@@ -1270,18 +2204,48 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "海鲜",
+     "nameEn": "Seafood",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "白巧克力喷泉",
+     "nameEn": "White chocolate fountain",
+     "orig": "Weißer Schokobrunnen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "自助餐",
+     "nameEn": "All you can eat",
+     "orig": "All U Can Eat",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "寿司拼盘",
+     "nameEn": "Sushi Mix",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "咖啡",
+     "nameEn": "Coffee",
+     "orig": "Kaffee",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Asian",
-    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -1302,14 +2266,29 @@
      "drinks included (45)",
      "Mongolian grill (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Asia%20Xi%20Auf%20d.%20H%C3%B6he%2047%2C%2047059%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Asia%20Xi%20Auf%20d.%20H%C3%B6he%2047%2C%2047059%20Duisburg",
+    "quotes": [
+     "We liked all you can eat options especially with drinks and desserts included.",
+     "Bevegare's included in price, big selection of food, nice decor !"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Asia%20Xi"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
   },
   {
    "id": "ichigo-buffet",
@@ -1326,15 +2305,36 @@
      "name": "寿司",
      "nameEn": "Sushi",
      "must": true
+    },
+    {
+     "name": "塔布勒沙拉",
+     "nameEn": "Tabbouleh",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "印度炸糖圈",
+     "nameEn": "Jalebi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "寿司配毛豆春卷",
+     "nameEn": "Sushi with edamame & spring rolls",
+     "orig": "Sushi Mit Edamame Und Frühlingsrol",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：寿司",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Sushi",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1355,14 +2355,29 @@
      "Recommended (2)",
      "evening (6)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=IchiGo%20Buffet%20Ruhrorter%20Str.%2058a%2C%2047059%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=IchiGo%20Buffet%20Ruhrorter%20Str.%2058a%2C%2047059%20Duisburg",
+    "quotes": [
+     "Excellent sushi, fresh ingredients, friendly staff, and great service.",
+     "Absolutely delicious food with a great variety of dishes at the buffet!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20IchiGo%20Buffet"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：寿司",
+    "Google reviewers often mention: Sushi"
+   ]
   },
   {
    "id": "burari-japanische-ramen-dump",
@@ -1375,6 +2390,85 @@
    "lng": 6.7638972,
    "price": "€",
    "dishes": [
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "泡菜",
+     "nameEn": "Kimchi",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海带沙拉",
+     "nameEn": "Wakame salad",
+     "orig": "Wakame Salat",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "素担担面",
+     "nameEn": "Veggie tantanmen",
+     "orig": "Veggie-Yaki Tantan Men",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "麻薯冰淇淋",
+     "nameEn": "Mochi ice cream",
+     "orig": "Mochi Eis",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 283,
+    "checked": "2026-12",
+    "topics": [
+     "gyoza (30)",
+     "ramen (75)",
+     "vegetarian ramen (2)",
+     "karaage (9)",
+     "QR code ordering (15)",
+     "kimchi (10)",
+     "taiyaki (4)",
+     "Shoyu ramen (3)",
+     "chicken teriyaki (3)",
+     "tonkotsu ramen (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Burari%20-%20Japanische%20Ramen%20%26%20dumpling%20Gutenbergstra%C3%9Fe%2010%2C%2047051%20Duisburg",
+    "quotes": [
+     "Super friendly staff and delicious ramen.",
+     "The best Gyoza I‘ve ever tasted; homemade, fresh and juicy !"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Burari%20-%20Japanische%20Ramen%20%26%20dumpling"
+   },
+   "dishesTopic": [
     {
      "name": "煎饺",
      "nameEn": "Gyoza",
@@ -1401,41 +2495,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：煎饺、拉面、唐扬炸鸡",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Asian",
-    "note": "Google reviewers often mention: Gyoza, Ramen, Karaage",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 283,
-    "checked": "2026-12",
-    "topics": [
-     "gyoza (30)",
-     "ramen (75)",
-     "vegetarian ramen (2)",
-     "karaage (9)",
-     "QR code ordering (15)",
-     "kimchi (10)",
-     "taiyaki (4)",
-     "Shoyu ramen (3)",
-     "chicken teriyaki (3)",
-     "tonkotsu ramen (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Burari%20-%20Japanische%20Ramen%20%26%20dumpling%20Gutenbergstra%C3%9Fe%2010%2C%2047051%20Duisburg"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Burari%20-%20Japanische%20Ramen%20%26%20dumpling"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：煎饺、拉面、唐扬炸鸡",
+    "Google reviewers often mention: Gyoza, Ramen, Karaage"
+   ]
   },
   {
    "id": "m-villa-patrizia",
@@ -1449,18 +2512,41 @@
    "price": "€€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "雪葩",
+     "nameEn": "Sorbet",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛菲力",
+     "nameEn": "Beef fillet",
+     "orig": "Rinderfilet",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "甜点双拼",
+     "nameEn": "Duetto Di Dolce",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "小鱿鱼",
+     "nameEn": "Baby squid",
+     "orig": "Calamaretti",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林推荐，谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "note": "米其林推荐",
    "warn": null,
    "tip": null,
    "michelin": "米其林推荐 2026",
    "en": {
     "cuisine": "Italian",
-    "note": "MICHELIN Selected 2026. Google reviewers often mention: House specialties (see Google review topics)",
+    "note": "MICHELIN Selected 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN Selected 2026"
@@ -1481,14 +2567,29 @@
      "monthly menu (2)",
      "Food quality (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Villa%20Patrizia%20-%20exklusives%20italienisches%20Restaurant%20am%20Kaiserberg%20M%C3%BClheimer%20Str.%20213%2C%2047058%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Villa%20Patrizia%20-%20exklusives%20italienisches%20Restaurant%20am%20Kaiserberg%20M%C3%BClheimer%20Str.%20213%2C%2047058%20Duisburg",
+    "quotes": [
+     "Great food, wine card & service.",
+     "It’s a great restaurant with delicious food and very friendly staff."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Villa%20Patrizia%20-%20exklusives%20italienisches%20Restaurant%20am%20Kaiserberg"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "MICHELIN Selected 2026. Google reviewers often mention: House specialties (see Google review topics)"
+   ]
   },
   {
    "id": "m-kppersmhle-restaurant",
@@ -1510,15 +2611,43 @@
      "name": "四道菜套餐",
      "nameEn": "4-course menu",
      "must": true
+    },
+    {
+     "name": "意式前菜拼盘",
+     "nameEn": "Antipasti selection",
+     "orig": "Antipasti Variation",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "雪葩",
+     "nameEn": "Sorbet",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "马赛鱼汤",
+     "nameEn": "Bouillabaisse",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "小牛肉排配薯条",
+     "nameEn": "Veal schnitzel with fries",
+     "orig": "Kalbsschnitzel Mit Pommes",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林推荐，谷歌评论常提到：维也纳炸小牛排、四道菜套餐",
+   "note": "米其林推荐",
    "warn": null,
    "tip": null,
    "michelin": "米其林推荐 2026",
    "en": {
     "cuisine": "Modern cuisine",
-    "note": "MICHELIN Selected 2026. Google reviewers often mention: Wiener Schnitzel, 4-course menu",
+    "note": "MICHELIN Selected 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN Selected 2026"
@@ -1539,14 +2668,34 @@
      "milk coffee (2)",
      "wedding venue (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=K%C3%BCppersm%C3%BChle%20Restaurant%20Philosophenweg%2049-51%2C%2047051%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=K%C3%BCppersm%C3%BChle%20Restaurant%20Philosophenweg%2049-51%2C%2047051%20Duisburg",
+    "quotes": [
+     "Great food, attentive service, high end location by the Wood port in Duisburg.",
+     "Great tasting menu with wines."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20K%C3%BCppersm%C3%BChle%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "维也纳炸小牛排",
+     "nameEn": "Wiener Schnitzel",
+     "must": true
+    },
+    {
+     "name": "四道菜套餐",
+     "nameEn": "4-course menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：维也纳炸小牛排、四道菜套餐",
+    "MICHELIN Selected 2026. Google reviewers often mention: Wiener Schnitzel, 4-course menu"
+   ]
   },
   {
    "id": "m-frau-specht",
@@ -1563,15 +2712,43 @@
      "name": "素食套餐",
      "nameEn": "Vegetarian menu",
      "must": false
+    },
+    {
+     "name": "香草布丁",
+     "nameEn": "Vanilla Pudding",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪拼盘",
+     "nameEn": "Cheese selection",
+     "orig": "Käse Auswahl Zum Abschluss",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼鞑靼",
+     "nameEn": "Salmon tartare",
+     "orig": "Lachstatar",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛嘴沙拉奶酪卷",
+     "nameEn": "Cannoli with ox-muzzle salad",
+     "orig": "Canolli Mit Ochsenmaulsalat",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林推荐，谷歌评论常提到：素食套餐",
+   "note": "米其林推荐",
    "warn": null,
    "tip": null,
    "michelin": "米其林推荐 2026",
    "en": {
     "cuisine": "Seasonal",
-    "note": "MICHELIN Selected 2026. Google reviewers often mention: Vegetarian menu",
+    "note": "MICHELIN Selected 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN Selected 2026"
@@ -1599,7 +2776,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20FRAU%20SPECHT"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "素食套餐",
+     "nameEn": "Vegetarian menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：素食套餐",
+    "MICHELIN Selected 2026. Google reviewers often mention: Vegetarian menu"
+   ]
   },
   {
    "id": "haus-des-dners-duisburg-stad",
@@ -1613,18 +2801,46 @@
    "price": "€",
    "dishes": [
     {
+     "name": "Döner 三明治",
+     "nameEn": "Döner Sandwich",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "大份 Döner",
+     "nameEn": "Big Döner",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "旋转烤肉 Döner",
      "nameEn": "Doner",
      "must": false
+    },
+    {
+     "name": "Döner 盒",
+     "nameEn": "Döner box",
+     "orig": "Dönerbox",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Döner 烤肉",
+     "nameEn": "Döner",
+     "orig": "Dönner",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：旋转烤肉 Döner",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Doner kebab",
-    "note": "Google reviewers often mention: Doner",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1645,14 +2861,29 @@
      "fresh salad (6)",
      "fresh ingredients (38)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Haus%20des%20D%C3%B6ners%20Duisburg%20Stadtmitte%20Friedrich-Wilhelm-Stra%C3%9Fe%2057%2C%2047051%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Haus%20des%20D%C3%B6ners%20Duisburg%20Stadtmitte%20Friedrich-Wilhelm-Stra%C3%9Fe%2057%2C%2047051%20Duisburg",
+    "quotes": [
+     "Delicious food, great hours, good price, the staff is super friendly.",
+     "Pluses: super quality meat and feta cheese, very good tortilla minuses: none"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Haus%20des%20D%C3%B6ners%20Duisburg%20Stadtmitte"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：旋转烤肉 Döner",
+    "Google reviewers often mention: Doner"
+   ]
   },
   {
    "id": "bursa-kebap-evi",
@@ -1676,18 +2907,41 @@
      "must": true
     },
     {
-     "name": "库纳法甜点",
-     "nameEn": "Kunafa",
-     "must": false
+     "name": "肉饼沙拉",
+     "nameEn": "Salad with meatballs",
+     "orig": "Salat Mit Frikadellen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "茄子泥配 Döner",
+     "nameEn": "Döner on beğendi",
+     "orig": "Beğendi Yatağında Kıyma - Döner",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "沙拉自助",
+     "nameEn": "Salad buffet",
+     "orig": "Salatbuffet",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其炒蛋",
+     "nameEn": "Menemen",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：土耳其酸奶烤肉 İskender、烤肉拼盘、库纳法甜点",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Turkish",
-    "note": "Google reviewers often mention: Iskender kebab, Grill platter, Kunafa",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1708,14 +2962,39 @@
      "doner kebab plate (5)",
      "lamb tenderloin (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Bursa%20Kebap%20Evi%20M%C3%BCnzstra%C3%9Fe%2044%2C%2047051%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Bursa%20Kebap%20Evi%20M%C3%BCnzstra%C3%9Fe%2044%2C%2047051%20Duisburg",
+    "quotes": [
+     "Service is standard and waiting time is like 10-15 mins for easy menu like us.",
+     "Good food, friendly staff and good prices."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Bursa%20Kebap%20Evi"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "土耳其酸奶烤肉 İskender",
+     "nameEn": "Iskender kebab",
+     "must": true
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "库纳法甜点",
+     "nameEn": "Kunafa",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：土耳其酸奶烤肉 İskender、烤肉拼盘、库纳法甜点",
+    "Google reviewers often mention: Iskender kebab, Grill platter, Kunafa"
+   ]
   },
   {
    "id": "la-savi",
@@ -1739,18 +3018,41 @@
      "must": true
     },
     {
-     "name": "阿达纳烤串",
-     "nameEn": "Adana kebab",
-     "must": false
+     "name": "牛仔牛排",
+     "nameEn": "Cowboy Steak",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "1 公斤 T 骨牛排",
+     "nameEn": "T-bone steak (1 kg)",
+     "orig": "T-Bone Steak CA 1000 gr",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "综合烤肉拼盘",
+     "nameEn": "Mixed grill plate",
+     "orig": "Gemischter Grill Teller",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "湿式熟成伊斯坎德尔烤肉",
+     "nameEn": "Wet-aged İskender döner",
+     "orig": "Wet Aged Iskender Döner",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：旋转烤肉 Döner、烤肉拼盘、阿达纳烤串",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Steak house",
-    "note": "Google reviewers often mention: Doner kebab, Grill platter, Adana kebab",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1771,14 +3073,39 @@
      "ayran (20)",
      "Turkish cuisine (33)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=La%20Savi%20Ecke%20K%C3%B6nigstrasse%2C%20Untermauerstra%C3%9Fe%204%2C%2047051%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Savi%20Ecke%20K%C3%B6nigstrasse%2C%20Untermauerstra%C3%9Fe%204%2C%2047051%20Duisburg",
+    "quotes": [
+     "We all enjoyed our delicious meals, the atmosphere, and the service.",
+     "No french fries with meat ordered with no explanation at barely 21h."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20La%20Savi"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "阿达纳烤串",
+     "nameEn": "Adana kebab",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：旋转烤肉 Döner、烤肉拼盘、阿达纳烤串",
+    "Google reviewers often mention: Doner kebab, Grill platter, Adana kebab"
+   ]
   },
   {
    "id": "der-afghane",
@@ -1797,23 +3124,46 @@
      "must": true
     },
     {
+     "name": "阿富汗韭菜饺 Ashak",
+     "nameEn": "Homemade ashak",
+     "orig": "Hausgemachte Ashak",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "阿富汗馅饼 Bolani",
+     "nameEn": "Homemade bolani",
+     "orig": "Hausgemachte Bolani",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "香草炖肉",
+     "nameEn": "Ghormeh sabzi",
+     "orig": "Qorme Sabzi",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "米粉布丁",
+     "nameEn": "Fereni",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "羊肉串",
      "nameEn": "Lamb skewers",
      "must": false
-    },
-    {
-     "name": "炸鹰嘴豆丸 Falafel",
-     "nameEn": "Falafel",
-     "must": false
     }
    ],
-   "note": "谷歌评论常提到：旋转烤肉 Döner、羊肉串、炸鹰嘴豆丸 Falafel",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Afghan",
-    "note": "Google reviewers often mention: Doner kebab, Lamb skewers, Falafel",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1834,14 +3184,39 @@
      "bolani (9)",
      "falafel (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Der%20Afghane%20Sternbuschweg%20134%2C%2047057%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Der%20Afghane%20Sternbuschweg%20134%2C%2047057%20Duisburg",
+    "quotes": [
+     "Phenomenal service, wonderful homemade food and very sizeable portions.",
+     "Amazingly delicious food, we ordered almost everything on their menu to taste."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Der%20Afghane"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "羊肉串",
+     "nameEn": "Lamb skewers",
+     "must": false
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：旋转烤肉 Döner、羊肉串、炸鹰嘴豆丸 Falafel",
+    "Google reviewers often mention: Doner kebab, Lamb skewers, Falafel"
+   ]
   },
   {
    "id": "la-coppia",
@@ -1865,18 +3240,41 @@
      "must": true
     },
     {
-     "name": "纯素披萨",
-     "nameEn": "Vegan pizza",
-     "must": false
+     "name": "蔬菜披萨",
+     "nameEn": "Veggie pizza",
+     "orig": "Pizza Veggie",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "青酱意面",
+     "nameEn": "Pesto pasta",
+     "orig": "Pasta Pesto",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "培根蛋酱意面",
+     "nameEn": "Spaghetti Carbonara",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "菠菜披萨",
+     "nameEn": "Pizza Spinaci",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：那不勒斯披萨、提拉米苏、纯素披萨",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Pizza",
-    "note": "Google reviewers often mention: Neapolitan pizza, Tiramisu, Vegan pizza",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1897,14 +3295,39 @@
      "Italian pizza (4)",
      "bruschetta (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=La%20Coppia%20Grabenstra%C3%9Fe%20117A%2C%2047057%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Coppia%20Grabenstra%C3%9Fe%20117A%2C%2047057%20Duisburg",
+    "quotes": [
+     "Great food, lovely service, and a very warm atmosphere.",
+     "Delicious dough, great seasoning, fresh and flavorful ingredients."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20La%20Coppia"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "纯素披萨",
+     "nameEn": "Vegan pizza",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：那不勒斯披萨、提拉米苏、纯素披萨",
+    "Google reviewers often mention: Neapolitan pizza, Tiramisu, Vegan pizza"
+   ]
   },
   {
    "id": "brasil-live-rodizio-restaura",
@@ -1918,18 +3341,41 @@
    "price": "€€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "自助餐",
+     "nameEn": "All you can eat",
+     "orig": "All You Con Eat",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巴西烤肉拼盘",
+     "nameEn": "Rodízio plate",
+     "orig": "Rodizio Teller Mini Rodizio",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "卡琵莉亚",
+     "nameEn": "Caipirinha",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Brazilian",
-    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1950,14 +3396,29 @@
      "dessert buffet (9)",
      "grilled pineapple (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Brasil%20Live%20Rodizio%20Restaurant%20Schwanenstra%C3%9Fe%2019%2C%2047051%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Brasil%20Live%20Rodizio%20Restaurant%20Schwanenstra%C3%9Fe%2019%2C%2047051%20Duisburg",
+    "quotes": [
+     "Great meat, fantastic service friendly and professional, good prices",
+     "They have a salad bar that has a variety of traditional Brazilian food."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Brasil%20Live%20Rodizio%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
   },
   {
    "id": "restaurant-poseidon",
@@ -1971,18 +3432,41 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "希腊茄子千层",
+     "nameEn": "Moussaka",
+     "orig": "Kulinarisches Moussaka",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "希腊烤肉串",
+     "nameEn": "Souvlaki",
+     "orig": "Souvlaki Auf Gyros",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力舒芙蕾",
+     "nameEn": "Chocolate soufflé",
+     "orig": "Chocolat Au Soufflé",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "小鱿鱼配薯条",
+     "nameEn": "Baby calamari with fries",
+     "orig": "Baby Kalamari Mit Pommes Frites",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.8 分（1,600 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Greek",
-    "note": "Google 4.8 (1,600 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2003,14 +3487,29 @@
      "liver (5)",
      "rustic area (6)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Poseidon%20J%C3%A4gerstra%C3%9Fe%202%2C%2047228%20Rheinhausen"
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Poseidon%20J%C3%A4gerstra%C3%9Fe%202%2C%2047228%20Rheinhausen",
+    "quotes": [
+     "100% satisfaction both on food and service 👍 also super friendly waitress",
+     "I love the number 75 fron the menu (absolutely try it if you eat here)"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Restaurant%20Poseidon"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（1,600 条评价）",
+    "Google 4.8 (1,600 reviews)"
+   ]
   },
   {
    "id": "la-casa-comer",
@@ -2024,23 +3523,51 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "牛排",
+     "nameEn": "Steak",
+     "must": true
+    },
+    {
+     "name": "综合烤肉拼盘",
+     "nameEn": "Mixed grill platter",
+     "orig": "Gemischter Grillteller",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "煎鲷鱼配蔬菜",
+     "nameEn": "Fried sea bream with vegetables",
+     "orig": "Gebratene Dorade Mit Gemüsebeilage",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "orig": "Lachs",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "阿达纳烤串",
      "nameEn": "Adana kebab",
      "must": false
     },
     {
-     "name": "牛排",
-     "nameEn": "Steak",
-     "must": true
+     "name": "安格斯肋眼",
+     "nameEn": "Angus entrecôte",
+     "orig": "Angus Entrecote",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：阿达纳烤串、牛排",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Adana kebab, Steak",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2061,14 +3588,34 @@
      "steak (10)",
      "fresh bread (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=La%20Casa%20Comer%20D%C3%BCsseldorfer%20Str.%2022%2C%2047051%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Casa%20Comer%20D%C3%BCsseldorfer%20Str.%2022%2C%2047051%20Duisburg",
+    "quotes": [
+     "Great staff, excellent service, superb food and nice variaty of healthy choices.",
+     "Great good, good prices cold beer and a place to sit down."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20La%20Casa%20Comer"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "阿达纳烤串",
+     "nameEn": "Adana kebab",
+     "must": false
+    },
+    {
+     "name": "牛排",
+     "nameEn": "Steak",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：阿达纳烤串、牛排",
+    "Google reviewers often mention: Adana kebab, Steak"
+   ]
   },
   {
    "id": "atlantic-fischhaus",
@@ -2082,18 +3629,41 @@
    "price": "€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "辣椒大虾",
+     "nameEn": "Hot chili prawns",
+     "orig": "Hot Chili Garnelen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海鲈鱼配农夫沙拉",
+     "nameEn": "Sea bass with farmer's salad",
+     "orig": "Wolfsbarsch Kleiner Bauernsalat Un",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "双人海鲜拼盘",
+     "nameEn": "Fish platter for two",
+     "orig": "Gem Fischplatte Für Zwei Personen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "荷兰炸鱼块",
+     "nameEn": "Kibbeling",
+     "orig": "Kibbeling Mit Dip",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.8 分（808 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Seafood",
-    "note": "Google 4.8 (808 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2114,14 +3684,29 @@
      "remoulade (4)",
      "shrimp in butter sauce (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Atlantic%20Fischhaus%20D%C3%BCsseldorfer%20Str.%20500%2C%2047055%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Atlantic%20Fischhaus%20D%C3%BCsseldorfer%20Str.%20500%2C%2047055%20Duisburg",
+    "quotes": [
+     "I can't imagine how good this place and how tasty the food was...",
+     "The food was very good, fast service and reasonable price."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Atlantic%20Fischhaus"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（808 条评价）",
+    "Google 4.8 (808 reviews)"
+   ]
   },
   {
    "id": "faktorei21",
@@ -2138,15 +3723,43 @@
      "name": "汉堡",
      "nameEn": "Burger",
      "must": true
+    },
+    {
+     "name": "意式奶冻",
+     "nameEn": "Panna Cotta",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "大虾",
+     "nameEn": "Prawns",
+     "orig": "Garnelen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "前菜拼盘",
+     "nameEn": "Starter platter",
+     "orig": "Vorspeisenplatte",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "美国 Prime 牛肉薄片",
+     "nameEn": "US prime beef carpaccio",
+     "orig": "Carpaccio Vom Us Prime Beef",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：汉堡",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Burger",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2167,14 +3780,29 @@
      "salmon burger (2)",
      "water view (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=faktorei21%20Philosophenweg%2021%2C%2047051%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=faktorei21%20Philosophenweg%2021%2C%2047051%20Duisburg",
+    "quotes": [
+     "Really nice place, good service & good food!",
+     "As does the explanation concerning the served dishes."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20faktorei21"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：汉堡",
+    "Google reviewers often mention: Burger"
+   ]
   },
   {
    "id": "albeek-abu-amer",
@@ -2206,15 +3834,29 @@
      "name": "酥皮点心",
      "nameEn": "Pastries",
      "must": false
+    },
+    {
+     "name": "卷心菜沙拉",
+     "nameEn": "Coleslaw",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "双份炸鹰嘴豆丸卷",
+     "nameEn": "Double falafel wrap",
+     "orig": "Doppelte Falafel Rolle",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：沙威玛、压力炸鸡、炸鹰嘴豆丸 Falafel",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Shawarma, Broasted chicken, Falafel",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2235,14 +3877,44 @@
      "Cleanliness (41)",
      "Al Baik Abu Amer Restaurant (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%A8%D9%8A%D9%83%20%D8%A3%D8%A8%D9%88%20%D8%B9%D8%A7%D9%85%D8%B1%20Albeek%20Abu%20Amer%20Krefelder%20Str.%2029%2C%2047226%20Rheinhausen"
+    "url": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%A8%D9%8A%D9%83%20%D8%A3%D8%A8%D9%88%20%D8%B9%D8%A7%D9%85%D8%B1%20Albeek%20Abu%20Amer%20Krefelder%20Str.%2029%2C%2047226%20Rheinhausen",
+    "quotes": [
+     "I love the taste of their chickens (fried was so crispy and the grilled ones).",
+     "The food is so yummy i recommend"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%A8%D9%8A%D9%83%20%D8%A3%D8%A8%D9%88%20%D8%B9%D8%A7%D9%85%D8%B1%20Albeek%20Abu%20Amer"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "沙威玛",
+     "nameEn": "Shawarma",
+     "must": true
+    },
+    {
+     "name": "压力炸鸡",
+     "nameEn": "Broasted chicken",
+     "must": true
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": false
+    },
+    {
+     "name": "酥皮点心",
+     "nameEn": "Pastries",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：沙威玛、压力炸鸡、炸鹰嘴豆丸 Falafel",
+    "Google reviewers often mention: Shawarma, Broasted chicken, Falafel"
+   ]
   },
   {
    "id": "41n-bbq",
@@ -2259,15 +3931,43 @@
      "name": "蛋挞",
      "nameEn": "Egg tart",
      "must": true
+    },
+    {
+     "name": "烤肉鲜虾拼盘",
+     "nameEn": "Grilled meat & prawn platter",
+     "orig": "烤肉与鲜虾拼盘",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "酥皮蛋挞",
+     "nameEn": "Flaky Egg Tarts",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蒜蓉粉丝蒸扇贝",
+     "nameEn": "Steamed Scallops with Glass Noodles",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜烤肉",
+     "nameEn": "Seafood and Meat Barbecue",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：蛋挞",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Buffet",
-    "note": "Google reviewers often mention: Egg tart",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2288,14 +3988,29 @@
      "table (10)",
      "ingredients (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=41%C2%B0N%20BBQ%20D%C3%BCsseldorfer%20Str.%2090%2C%2047051%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=41%C2%B0N%20BBQ%20D%C3%BCsseldorfer%20Str.%2090%2C%2047051%20Duisburg",
+    "quotes": [
+     "Very good food quality and service!",
+     "Very nice staff, fresh ingridients with good quality!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%2041%C2%B0N%20BBQ"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋挞",
+     "nameEn": "Egg tart",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋挞",
+    "Google reviewers often mention: Egg tart"
+   ]
   },
   {
    "id": "roqqa-steakhouse-restaurant-",
@@ -2312,15 +4027,36 @@
      "name": "西冷牛排",
      "nameEn": "Rump steak",
      "must": true
+    },
+    {
+     "name": "果仁蜜饼 Baklava",
+     "nameEn": "Baklava",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "综合烤肉拼盘",
+     "nameEn": "Mixed grill platter",
+     "orig": "Gemischter Grillteller",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "肋眼牛排套餐",
+     "nameEn": "Entrecôte menu",
+     "orig": "Entrecote Menü",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：西冷牛排",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Turkish",
-    "note": "Google reviewers often mention: Rump steak",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -2341,14 +4077,29 @@
      "Waiter Baki (6)",
      "attentive staff (19)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=ROQQA%20Steakhouse%20Restaurant%20%26%20Cafe%20Alleestra%C3%9Fe%2085%2C%2047166%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=ROQQA%20Steakhouse%20Restaurant%20%26%20Cafe%20Alleestra%C3%9Fe%2085%2C%2047166%20Duisburg",
+    "quotes": [
+     "Very good restaurant with high quality food and nice service.",
+     "Very tasty meat platter 👌"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20ROQQA%20Steakhouse%20Restaurant%20%26%20Cafe"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西冷牛排",
+    "Google reviewers often mention: Rump steak"
+   ]
   },
   {
    "id": "alabolu",
@@ -2394,14 +4145,29 @@
      "seasoned meat (2)",
      "sauces (13)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=ALABOLU%20M%C3%BCnzstra%C3%9Fe%2050%2C%2047051%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=ALABOLU%20M%C3%BCnzstra%C3%9Fe%2050%2C%2047051%20Duisburg",
+    "quotes": [
+     "Tasty food and friendly staff",
+     "The food taste really good,good customer service and clean environment."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20ALABOLU"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（1,666 条评价）",
+    "Google 4.7 (1,666 reviews)"
+   ]
   },
   {
    "id": "restaurant-da-rosario",
@@ -2415,18 +4181,41 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "海鲜拼盘",
+     "nameEn": "Mixed fish platter",
+     "orig": "Gemischte Fischplatte",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "培根蛋酱意面",
+     "nameEn": "Spaghetti Carbonara",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肝菌土豆团子",
+     "nameEn": "Gnocchi with porcini",
+     "orig": "Gnocchi Wit Steinpilze",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Italian",
-    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2447,14 +4236,29 @@
      "family-run (3)",
      "spaghetti carbonara (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Da%20Rosario%20Masurenallee%2034a%2C%2047055%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Da%20Rosario%20Masurenallee%2034a%2C%2047055%20Duisburg",
+    "quotes": [
+     "Atmosphere, service, and food are all very nice.",
+     "We ordered a pasta and a pizza and both were really good."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Restaurant%20Da%20Rosario"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
   },
   {
    "id": "crossy-cream-duisburg",
@@ -2476,15 +4280,43 @@
      "name": "可颂",
      "nameEn": "Croissants",
      "must": true
+    },
+    {
+     "name": "纽约卷（圆形可颂）",
+     "nameEn": "New York roll",
+     "orig": "New York Rolls",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "半熟曲奇杯",
+     "nameEn": "Half Baked Cookie Dough Cup",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "迪拜巧克力可颂",
+     "nameEn": "Dubai chocolate croissant",
+     "orig": "Croissants Dubai Chocolate",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "夹馅可颂",
+     "nameEn": "Filled croissants",
+     "orig": "Gefüllte Croissants",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：抹茶、可颂",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Matcha, Croissants",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2505,14 +4337,34 @@
      "speculaas (7)",
      "creamy filling (6)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Crossy%20%26%20Cream%C2%AE%20DUISBURG%20K%C3%B6nigstra%C3%9Fe%206%2C%2047051%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Crossy%20%26%20Cream%C2%AE%20DUISBURG%20K%C3%B6nigstra%C3%9Fe%206%2C%2047051%20Duisburg",
+    "quotes": [
+     "I ordered a Lotus cheesecake and a matcha, and it was truly delicious.",
+     "Concluding, good food, reasonable prices and friendly staff."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Crossy%20%26%20Cream%C2%AE%20DUISBURG"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：抹茶、可颂",
+    "Google reviewers often mention: Matcha, Croissants"
+   ]
   },
   {
    "id": "passione-espresso-duisburg",
@@ -2544,15 +4396,29 @@
      "name": "烘焙点心",
      "nameEn": "Baked goods",
      "must": false
+    },
+    {
+     "name": "土耳其咖啡",
+     "nameEn": "Turkish Coffee",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "浓缩配开心果曲奇",
+     "nameEn": "Espresso with pistachio cookie",
+     "orig": "Espresso Mit Pistazien Cookie",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：卡布奇诺、意式浓缩、西西里奶酪卷",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Cappuccino, Espresso, Cannoli",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2573,14 +4439,44 @@
      "aromatic coffee (3)",
      "latte art (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Passione%20Espresso%20-%20Duisburg%20Claubergstra%C3%9Fe%201%2C%2047051%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Passione%20Espresso%20-%20Duisburg%20Claubergstra%C3%9Fe%201%2C%2047051%20Duisburg",
+    "quotes": [
+     "Great place with tasty coffee, very nice service and atmosphere.",
+     "They have a variety of fresh pastry, for the fellow sweet lovers, like me😋☕🍰🍪"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Passione%20Espresso%20-%20Duisburg"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "must": true
+    },
+    {
+     "name": "西西里奶酪卷",
+     "nameEn": "Cannoli",
+     "must": false
+    },
+    {
+     "name": "烘焙点心",
+     "nameEn": "Baked goods",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：卡布奇诺、意式浓缩、西西里奶酪卷",
+    "Google reviewers often mention: Cappuccino, Espresso, Cannoli"
+   ]
   },
   {
    "id": "caf-konditorei-kurz-duisburg",
@@ -2604,18 +4500,39 @@
      "must": true
     },
     {
+     "name": "冰淇淋",
+     "nameEn": "Ice cream",
+     "orig": "Eis",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "自制冰淇淋",
      "nameEn": "Homemade ice cream",
      "must": false
+    },
+    {
+     "name": "婚礼蛋糕",
+     "nameEn": "Wedding Cake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "西西里奶酪卷",
+     "nameEn": "Cannoli",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：蛋糕、巧克力、自制冰淇淋",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Cake, Chocolates, Homemade ice cream",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2636,14 +4553,39 @@
      "fresh cakes (3)",
      "nut triangles (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Konditorei%20Kurz%20/%20Duisburg%20Fabrikstra%C3%9Fe%2050%2C%2047119%20Homberg-Ruhrort-Baerl"
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Konditorei%20Kurz%20/%20Duisburg%20Fabrikstra%C3%9Fe%2050%2C%2047119%20Homberg-Ruhrort-Baerl",
+    "quotes": [
+     "Loved the cake, great coffee, lovely friendly service and a cozy ambience",
+     "I bought it home today and the staff is very helpful to explain what cake it is."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Caf%C3%A9%20Konditorei%20Kurz%20/%20Duisburg"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolates",
+     "must": true
+    },
+    {
+     "name": "自制冰淇淋",
+     "nameEn": "Homemade ice cream",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、巧克力、自制冰淇淋",
+    "Google reviewers often mention: Cake, Chocolates, Homemade ice cream"
+   ]
   },
   {
    "id": "elif-s-tortenwelt",
@@ -2660,15 +4602,43 @@
      "name": "蛋糕",
      "nameEn": "Cakes",
      "must": true
+    },
+    {
+     "name": "生日蛋糕",
+     "nameEn": "Birthday Cake",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "婚礼蛋糕",
+     "nameEn": "Wedding Cake",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "青蛙蛋糕",
+     "nameEn": "Frog Cake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "棒棒糖蛋糕",
+     "nameEn": "Cake Pop",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：蛋糕",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Pastry shop",
-    "note": "Google reviewers often mention: Cakes",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2689,14 +4659,29 @@
      "ordering process (20)",
      "San Sebastian cheesecake (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Elif%27s%20Tortenwelt%20Weseler%20Str.%20111%2C%2047169%20Duisburg-Hamborn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Elif%27s%20Tortenwelt%20Weseler%20Str.%20111%2C%2047169%20Duisburg-Hamborn",
+    "quotes": [
+     "Best service around & very delicious cakes.",
+     "Ordered cake for my daughter's birthday ."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Elif%27s%20Tortenwelt"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cakes",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕",
+    "Google reviewers often mention: Cakes"
+   ]
   },
   {
    "id": "rehana-restaurant",
@@ -2709,6 +4694,79 @@
    "lng": 6.7704992,
    "price": "€",
    "dishes": [
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": true
+    },
+    {
+     "name": "沙威玛",
+     "nameEn": "Shawarma",
+     "must": true
+    },
+    {
+     "name": "鹰嘴豆泥炸丸薯条",
+     "nameEn": "Hummus falafel fries",
+     "orig": "Hummus-falafel-pommes Frites",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鹰嘴豆泥",
+     "nameEn": "Hummus",
+     "must": false
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    },
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 324,
+    "checked": "2026-12",
+    "topics": [
+     "falafel (25)",
+     "shawarma (17)",
+     "wraps (11)",
+     "Lotus cheesecake (2)",
+     "vegan options (7)",
+     "hummus (5)",
+     "friendly owner (14)",
+     "fresh ingredients (14)",
+     "tiramisu (2)",
+     "crispy chicken (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Rehana%20Restaurant%20Alleestra%C3%9Fe%205%2C%2047166%20Duisburg",
+    "quotes": [
+     "Best falafel sandwich in Germany and the service is unmatched",
+     "Overall, a great restaurant with very good food and a lovely atmosphere."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Rehana%20Restaurant"
+   },
+   "dishesTopic": [
     {
      "name": "炸鹰嘴豆丸 Falafel",
      "nameEn": "Falafel",
@@ -2735,41 +4793,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：炸鹰嘴豆丸 Falafel、沙威玛、鹰嘴豆泥",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Falafel, Shawarma, Hummus",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.9,
-    "count": 324,
-    "checked": "2026-12",
-    "topics": [
-     "falafel (25)",
-     "shawarma (17)",
-     "wraps (11)",
-     "Lotus cheesecake (2)",
-     "vegan options (7)",
-     "hummus (5)",
-     "friendly owner (14)",
-     "fresh ingredients (14)",
-     "tiramisu (2)",
-     "crispy chicken (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Rehana%20Restaurant%20Alleestra%C3%9Fe%205%2C%2047166%20Duisburg"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Rehana%20Restaurant"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：炸鹰嘴豆丸 Falafel、沙威玛、鹰嘴豆泥",
+    "Google reviewers often mention: Falafel, Shawarma, Hummus"
+   ]
   },
   {
    "id": "eiscaf-romeo",
@@ -2788,18 +4815,46 @@
      "must": true
     },
     {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "自制冰淇淋",
      "nameEn": "Homemade ice cream",
      "must": false
+    },
+    {
+     "name": "香蕉船",
+     "nameEn": "Banana split",
+     "orig": "Bananasplit",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "面条冰淇淋华夫饼",
+     "nameEn": "Waffle with Spaghetti Ice Cream",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力圣代",
+     "nameEn": "Chocolate Sundae",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：意面冰淇淋、自制冰淇淋",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Ice cream shop",
-    "note": "Google reviewers often mention: Spaghetti ice cream, Homemade ice cream",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2820,14 +4875,33 @@
      "Italian ice cream (3)",
      "hazelnut ice cream (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Eiscaf%C3%A9%20Romeo%20Kaiserstra%C3%9Fe%2032%2C%2047229%20Rheinhausen"
+    "url": "https://www.google.com/maps/search/?api=1&query=Eiscaf%C3%A9%20Romeo%20Kaiserstra%C3%9Fe%2032%2C%2047229%20Rheinhausen",
+    "quotes": [
+     "Nice ice-cream, big portion 😅even if you will choose \"klein\") enjoy it."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Eiscaf%C3%A9%20Romeo"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "意面冰淇淋",
+     "nameEn": "Spaghetti ice cream",
+     "must": true
+    },
+    {
+     "name": "自制冰淇淋",
+     "nameEn": "Homemade ice cream",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：意面冰淇淋、自制冰淇淋",
+    "Google reviewers often mention: Spaghetti ice cream, Homemade ice cream"
+   ]
   },
   {
    "id": "fino-espressobar-duisburg",
@@ -2854,15 +4928,36 @@
      "name": "牛油果吐司",
      "nameEn": "Avocado toast",
      "must": false
+    },
+    {
+     "name": "辣萨拉米面包",
+     "nameEn": "Spicy salami roll",
+     "orig": "Salamibrötchen Scharf",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "浓缩汤力",
+     "nameEn": "Espresso Tonic",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力蛋糕",
+     "nameEn": "Chocolate cake",
+     "orig": "Schoko-kuchen",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：蛋糕、乡村面包、牛油果吐司",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Cake, Country bread, Avocado toast",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2883,14 +4978,39 @@
      "cozy cafe (6)",
      "friendly staff (40)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Fino%20Espressobar%20/%20Duisburg%20Salvatorweg%206%2C%2047051%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Fino%20Espressobar%20/%20Duisburg%20Salvatorweg%206%2C%2047051%20Duisburg",
+    "quotes": [
+     "Lovely quiet place, nice atmosphere, fabulous cakes 😁",
+     "Perfect stuff and creamy cappuccino, Italian taste in Duisburg :d"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Fino%20Espressobar%20/%20Duisburg"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "乡村面包",
+     "nameEn": "Country bread",
+     "must": false
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado toast",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、乡村面包、牛油果吐司",
+    "Google reviewers often mention: Cake, Country bread, Avocado toast"
+   ]
   },
   {
    "id": "kaffee-am-kuhlenwall-k54",
@@ -2903,6 +5023,79 @@
    "lng": 6.7668566,
    "price": "€",
    "dishes": [
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "拉花拿铁",
+     "nameEn": "Latte",
+     "orig": "Latte With Heart Latte Art",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": false
+    },
+    {
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
+     "must": false
+    },
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownie",
+     "must": false
+    },
+    {
+     "name": "烘焙点心",
+     "nameEn": "Baked goods",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 264,
+    "checked": "2026-12",
+    "topics": [
+     "latte with oat milk (5)",
+     "cozy atmosphere (71)",
+     "cappuccino (11)",
+     "flat white (6)",
+     "banana bread (3)",
+     "brownie (5)",
+     "cozy interior (3)",
+     "baked goods (16)",
+     "espresso (7)",
+     "stylish decor (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kaffee%20am%20Kuhlenwall%20%28K54%29%20Kuhlenwall%2054%2C%2047051%20Duisburg",
+    "quotes": [
+     "Good coffee and cake, free veggie milk options, and always super nice staff 🫶🏻",
+     "Very cozy coffee shop, the food delicious, the service excelente."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Kaffee%20am%20Kuhlenwall%20%28K54%29"
+   },
+   "dishesTopic": [
     {
      "name": "卡布奇诺",
      "nameEn": "Cappuccino",
@@ -2929,41 +5122,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：卡布奇诺、Flat White、香蕉面包",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Coffee shop",
-    "note": "Google reviewers often mention: Cappuccino, Flat white, Banana bread",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.9,
-    "count": 264,
-    "checked": "2026-12",
-    "topics": [
-     "latte with oat milk (5)",
-     "cozy atmosphere (71)",
-     "cappuccino (11)",
-     "flat white (6)",
-     "banana bread (3)",
-     "brownie (5)",
-     "cozy interior (3)",
-     "baked goods (16)",
-     "espresso (7)",
-     "stylish decor (4)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Kaffee%20am%20Kuhlenwall%20%28K54%29%20Kuhlenwall%2054%2C%2047051%20Duisburg"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Kaffee%20am%20Kuhlenwall%20%28K54%29"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：卡布奇诺、Flat White、香蕉面包",
+    "Google reviewers often mention: Cappuccino, Flat white, Banana bread"
+   ]
   },
   {
    "id": "knnchen",
@@ -2980,15 +5142,36 @@
      "name": "可颂",
      "nameEn": "Croissant",
      "must": false
+    },
+    {
+     "name": "特色煎蛋卷",
+     "nameEn": "Special Omelette",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其早餐",
+     "nameEn": "Turkish Breakfast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "焗布里奶酪",
+     "nameEn": "Baked Brie",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：可颂",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Breakfast",
-    "note": "Google reviewers often mention: Croissant",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3006,14 +5189,28 @@
      "loving presentation (5)",
      "lovely decor (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=K%C3%A4nnchen%20B%C3%B6rsenstra%C3%9Fe%2014%2C%2047051%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=K%C3%A4nnchen%20B%C3%B6rsenstra%C3%9Fe%2014%2C%2047051%20Duisburg",
+    "quotes": [
+     "Food was very nice, with great variety of warm and cold breakfasts."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20K%C3%A4nnchen"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可颂",
+    "Google reviewers often mention: Croissant"
+   ]
   },
   {
    "id": "kaffeersterei-rstcult",
@@ -3059,14 +5256,29 @@
      "friendly staff (54)",
      "friendly owners (9)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Kaffeer%C3%B6sterei%20R%C3%B6stCult%20M%C3%BCnchener%20Str.%2064%2C%2047249%20Duisburg%20S%C3%BCd"
+    "url": "https://www.google.com/maps/search/?api=1&query=Kaffeer%C3%B6sterei%20R%C3%B6stCult%20M%C3%BCnchener%20Str.%2064%2C%2047249%20Duisburg%20S%C3%BCd",
+    "quotes": [
+     "Yummy food, great coffee, friendly staff and fantastic location.",
+     "Always great service, tasty coffee and pleasant atmosphere."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Kaffeer%C3%B6sterei%20R%C3%B6stCult"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（247 条评价）",
+    "Google 4.8 (247 reviews)"
+   ]
   },
   {
    "id": "kalenda-music-caf-afrikanisc",
@@ -3083,15 +5295,43 @@
      "name": "西非富富",
      "nameEn": "Fufu",
      "must": false
+    },
+    {
+     "name": "脆皮肉末卷",
+     "nameEn": "Crispy minced meat roll",
+     "orig": "Hackfleisch In Knuspermantel",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "大蕉萨莫萨",
+     "nameEn": "Plantain samosa",
+     "orig": "Samosa Mit Kochbanane",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉配蔬菜饭",
+     "nameEn": "Beef with vegetable rice",
+     "orig": "Rindfleisch Mit Gemüsereis Und Sal",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "非洲美食拼盘",
+     "nameEn": "African platter",
+     "orig": "Platte Afrikanische Leckereien",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：西非富富",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Fufu",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3112,14 +5352,28 @@
      "cocktails (6)",
      "explanation of the dishes (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Kalenda%20Music%20Caf%C3%A9%20-%20Afrikanisches%20Bistro%20Harmoniestra%C3%9Fe%2045%2C%2047119%20Homberg-Ruhrort-Baerl"
+    "url": "https://www.google.com/maps/search/?api=1&query=Kalenda%20Music%20Caf%C3%A9%20-%20Afrikanisches%20Bistro%20Harmoniestra%C3%9Fe%2045%2C%2047119%20Homberg-Ruhrort-Baerl",
+    "quotes": [
+     "Food delicious ,home made and fresh ,and low priced for sochbgood quality."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Kalenda%20Music%20Caf%C3%A9%20-%20Afrikanisches%20Bistro"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "西非富富",
+     "nameEn": "Fufu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西非富富",
+    "Google reviewers often mention: Fufu"
+   ]
   },
   {
    "id": "the-coffee-house-duisburg",
@@ -3132,6 +5386,78 @@
    "lng": 6.779943,
    "price": "€",
    "dishes": [
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "土耳其早餐配番茄炒蛋",
+     "nameEn": "Turkish breakfast with menemen",
+     "orig": "Türkisches Frühstück Mit Menemen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "法式吐司",
+     "nameEn": "French toast",
+     "must": false
+    },
+    {
+     "name": "土耳其炒蛋",
+     "nameEn": "Menemen",
+     "must": false
+    },
+    {
+     "name": "炒蛋",
+     "nameEn": "Scrambled eggs",
+     "must": false
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 338,
+    "checked": "2026-12",
+    "topics": [
+     "country breads (9)",
+     "outdoor area (3)",
+     "cozy cafe (17)",
+     "French toast (5)",
+     "cappuccino (10)",
+     "freshly squeezed orange juice (2)",
+     "attentive staff (10)",
+     "Menemen (2)",
+     "scrambled eggs (7)",
+     "matcha (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Coffee%20House%20Duisburg%20Sternbuschweg%20310%2C%2047057%20Duisburg",
+    "quotes": [
+     "Everything was so lovely From the service to the food Highly recommend"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20The%20Coffee%20House%20Duisburg"
+   },
+   "dishesTopic": [
     {
      "name": "法式吐司",
      "nameEn": "French toast",
@@ -3158,41 +5484,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：法式吐司、卡布奇诺、土耳其炒蛋",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Cafe",
-    "note": "Google reviewers often mention: French toast, Cappuccino, Menemen",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 338,
-    "checked": "2026-12",
-    "topics": [
-     "country breads (9)",
-     "outdoor area (3)",
-     "cozy cafe (17)",
-     "French toast (5)",
-     "cappuccino (10)",
-     "freshly squeezed orange juice (2)",
-     "attentive staff (10)",
-     "Menemen (2)",
-     "scrambled eggs (7)",
-     "matcha (3)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=The%20Coffee%20House%20Duisburg%20Sternbuschweg%20310%2C%2047057%20Duisburg"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20The%20Coffee%20House%20Duisburg"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：法式吐司、卡布奇诺、土耳其炒蛋",
+    "Google reviewers often mention: French toast, Cappuccino, Menemen"
+   ]
   },
   {
    "id": "edel",
@@ -3209,15 +5504,36 @@
      "name": "蛋糕",
      "nameEn": "Cake",
      "must": true
+    },
+    {
+     "name": "馥芮白",
+     "nameEn": "Flat White",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "百香果柠檬水",
+     "nameEn": "Passion fruit lemonade",
+     "orig": "Maracuja Limonade",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "瑞典苹果蛋糕",
+     "nameEn": "Swedish apple cake",
+     "orig": "Schwedischer Apfelkuchen Und Marac",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：蛋糕",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Cake",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3238,14 +5554,29 @@
      "games to borrow (2)",
      "DJs (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Edel.%20M%C3%BClheimer%20Str.%2097a%2C%2047058%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Edel.%20M%C3%BClheimer%20Str.%2097a%2C%2047058%20Duisburg",
+    "quotes": [
+     "The staff is really friendly and the food is always fresh specially the cakes.",
+     "Good atmosphere with good service and great coffee, what more do you need 😉"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Edel."
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕",
+    "Google reviewers often mention: Cake"
+   ]
   },
   {
    "id": "shah-zad",
@@ -3259,6 +5590,13 @@
    "price": "€",
    "dishes": [
     {
+     "name": "自助餐",
+     "nameEn": "All You Can Eat",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "库纳法甜点",
      "nameEn": "Kunafa",
      "must": false
@@ -3267,15 +5605,29 @@
      "name": "土耳其船形饼",
      "nameEn": "Pide",
      "must": false
+    },
+    {
+     "name": "库纳法芝士甜点",
+     "nameEn": "Künefe",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其肉丸",
+     "nameEn": "Köfte",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：库纳法甜点、土耳其船形饼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Kunafa, Pide",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3296,14 +5648,34 @@
      "attentive staff (8)",
      "Turkey vibes (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Shah%20Zad%20Dieselstra%C3%9Fe%20184%2C%2047166%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Shah%20Zad%20Dieselstra%C3%9Fe%20184%2C%2047166%20Duisburg",
+    "quotes": [
+     "Perfect service perfect food high quality.",
+     "Delicious and fresh dishes will satisfy the tastes of a wide variety of guests."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Shah%20Zad"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "库纳法甜点",
+     "nameEn": "Kunafa",
+     "must": false
+    },
+    {
+     "name": "土耳其船形饼",
+     "nameEn": "Pide",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：库纳法甜点、土耳其船形饼",
+    "Google reviewers often mention: Kunafa, Pide"
+   ]
   },
   {
    "id": "luna-bistro-bar",
@@ -3322,6 +5694,13 @@
      "must": true
     },
     {
+     "name": "土耳其小饺子",
+     "nameEn": "Manti",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "土耳其饺子",
      "nameEn": "Manti",
      "must": false
@@ -3330,15 +5709,29 @@
      "name": "压扁汉堡",
      "nameEn": "Smash burger",
      "must": false
+    },
+    {
+     "name": "草莓抹茶",
+     "nameEn": "Strawberry Matcha",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冰抹茶拿铁",
+     "nameEn": "Iced Matcha Latte",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：抹茶、土耳其饺子、压扁汉堡",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Matcha, Manti, Smash burger",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3366,7 +5759,28 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20LUNA%20Bistro%20%26%20Bar"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "土耳其饺子",
+     "nameEn": "Manti",
+     "must": false
+    },
+    {
+     "name": "压扁汉堡",
+     "nameEn": "Smash burger",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：抹茶、土耳其饺子、压扁汉堡",
+    "Google reviewers often mention: Matcha, Manti, Smash burger"
+   ]
   },
   {
    "id": "bettys-weinhock",
@@ -3383,15 +5797,43 @@
      "name": "火焰薄饼",
      "nameEn": "Flammkuchen",
      "must": false
+    },
+    {
+     "name": "柠檬酒",
+     "nameEn": "Limoncello",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "灰皮诺白葡萄酒",
+     "nameEn": "Pinot gris",
+     "orig": "Wein Grauburgunder",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "大份奶酪拼盘",
+     "nameEn": "Large cheese platter",
+     "orig": "Großer Käseteller",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪拼盘",
+     "nameEn": "Cheese platter",
+     "orig": "Käseplatte Mit Brot Und Wein",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：火焰薄饼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Wine bar",
-    "note": "Google reviewers often mention: Flammkuchen",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3412,14 +5854,29 @@
      "snacks (11)",
      "wine quality (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Bettys%20Weinhock%20Alter%20Markt%207%2C%2047051%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Bettys%20Weinhock%20Alter%20Markt%207%2C%2047051%20Duisburg",
+    "quotes": [
+     "We had a lovely evening tasting wine, cheese, schwarzwald ham...",
+     "Superb collection of wine."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Bettys%20Weinhock"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：火焰薄饼",
+    "Google reviewers often mention: Flammkuchen"
+   ]
   },
   {
    "id": "ankerbar-duisburg",
@@ -3432,6 +5889,78 @@
    "lng": 6.7311577,
    "price": "€€",
    "dishes": [
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    },
+    {
+     "name": "咖喱香肠",
+     "nameEn": "Currywurst",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": false
+    },
+    {
+     "name": "披萨卷",
+     "nameEn": "Pizza rolls",
+     "must": false
+    },
+    {
+     "name": "冰淇淋",
+     "nameEn": "Ice cream",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 838,
+    "checked": "2026-12",
+    "topics": [
+     "flammkuchen (45)",
+     "currywurst (26)",
+     "outdoor area (4)",
+     "waffles (13)",
+     "Ankerbar (5)",
+     "pizza rolls (5)",
+     "ice cream (31)",
+     "pub quiz (2)",
+     "cream puff (2)",
+     "cozy pub (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ankerbar%20Duisburg%20K%C3%B6nig-Friedrich-Wilhelm-Stra%C3%9Fe%2018%2C%2047119%20Homberg-Ruhrort-Baerl",
+    "quotes": [
+     "My buddy was in town so we came here for dinner, wonderful food And atmosphere."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Ankerbar%20Duisburg"
+   },
+   "dishesTopic": [
     {
      "name": "火焰薄饼",
      "nameEn": "Flammkuchen",
@@ -3458,41 +5987,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：火焰薄饼、咖喱香肠、华夫饼",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Bar",
-    "note": "Google reviewers often mention: Flammkuchen, Currywurst, Waffles",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 838,
-    "checked": "2026-12",
-    "topics": [
-     "flammkuchen (45)",
-     "currywurst (26)",
-     "outdoor area (4)",
-     "waffles (13)",
-     "Ankerbar (5)",
-     "pizza rolls (5)",
-     "ice cream (31)",
-     "pub quiz (2)",
-     "cream puff (2)",
-     "cozy pub (4)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Ankerbar%20Duisburg%20K%C3%B6nig-Friedrich-Wilhelm-Stra%C3%9Fe%2018%2C%2047119%20Homberg-Ruhrort-Baerl"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20Ankerbar%20Duisburg"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：火焰薄饼、咖喱香肠、华夫饼",
+    "Google reviewers often mention: Flammkuchen, Currywurst, Waffles"
+   ]
   },
   {
    "id": "indie",
@@ -3538,14 +6036,28 @@
      "cozy shop (3)",
      "relaxed guests (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=INDIE%20Am%20Buchenbaum%2041%2C%2047051%20Duisburg"
+    "url": "https://www.google.com/maps/search/?api=1&query=INDIE%20Am%20Buchenbaum%2041%2C%2047051%20Duisburg",
+    "quotes": [
+     "Very friendly atmosphere, great beer, and great music."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20INDIE"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（332 条评价）",
+    "Google 4.7 (332 reviews)"
+   ]
   },
   {
    "id": "city-vinum-weinhandel-und-vi",
@@ -3559,18 +6071,34 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "霞多丽白葡萄酒",
+     "nameEn": "Chardonnay",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意式前菜拼盘",
+     "nameEn": "Antipasto",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "莫斯卡托甜白",
+     "nameEn": "Moscato D' Asti",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.6 分（192 条评价）",
+   "note": null,
    "warn": "建议提前订位",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Wine bar",
-    "note": "Google 4.6 (192 reviews)",
+    "note": null,
     "warn": "Book ahead",
     "tip": null,
     "michelin": null
@@ -3598,7 +6126,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%9C%E4%BC%8A%E6%96%AF%E5%A0%A1%20City%20Vinum%20Weinhandel%20und%20Vinobar"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（192 条评价）",
+    "Google 4.6 (192 reviews)"
+   ]
   }
  ]
 }

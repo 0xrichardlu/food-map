@@ -29,15 +29,43 @@
      "name": "五道菜套餐",
      "nameEn": "5-course menu",
      "must": false
+    },
+    {
+     "name": "香煎扇贝",
+     "nameEn": "Seared Scallop",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "生蚝",
+     "nameEn": "Oyster",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鹅肝前菜",
+     "nameEn": "Starter with Foie Gras",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海鲈鱼中菜",
+     "nameEn": "Sea bass course",
+     "orig": "Intermediate Course with Sea Bass",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林一星，谷歌评论常提到：鞑靼生牛肉、五道菜套餐",
+   "note": "米其林一星",
    "warn": null,
    "tip": null,
    "michelin": "米其林一星 2026",
    "en": {
     "cuisine": "Creative",
-    "note": "MICHELIN 1 Star 2026. Google reviewers often mention: Tartare, 5-course menu",
+    "note": "MICHELIN 1 Star 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN 1 Star 2026"
@@ -58,14 +86,33 @@
      "creative menu (6)",
      "friendly team (7)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Theodor%27s%20Restaurant%20Friedrich-Breuer-Str.%2098%2C%2053225%20Bonn-Beuel"
+    "url": "https://www.google.com/maps/search/?api=1&query=Theodor%27s%20Restaurant%20Friedrich-Breuer-Str.%2098%2C%2053225%20Bonn-Beuel",
+    "quotes": [
+     "Great food, great service!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Theodor%27s%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": false
+    },
+    {
+     "name": "五道菜套餐",
+     "nameEn": "5-course menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：鞑靼生牛肉、五道菜套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tartare, 5-course menu"
+   ]
   },
   {
    "id": "m-yunico",
@@ -84,18 +131,46 @@
      "must": true
     },
     {
+     "name": "刺身",
+     "nameEn": "Sashimi",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "和牛主菜",
+     "nameEn": "Wagyu main course",
+     "orig": "Wagiu Rind Eine Der Hauptgänge",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "轻煮生蚝",
+     "nameEn": "Lightly poached oyster",
+     "orig": "Leicht Gegarte Auster",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "Omakase",
      "nameEn": "Omakase",
      "must": false
+    },
+    {
+     "name": "清酒",
+     "nameEn": "Sake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林一星，谷歌评论常提到：六道菜套餐、Omakase",
+   "note": "米其林一星",
    "warn": null,
    "tip": null,
    "michelin": "米其林一星 2026",
    "en": {
     "cuisine": "Japanese",
-    "note": "MICHELIN 1 Star 2026. Google reviewers often mention: 6-course menu, Omakase",
+    "note": "MICHELIN 1 Star 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN 1 Star 2026"
@@ -116,14 +191,34 @@
      "omakase (4)",
      "Chef's table (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=YUNICO%20-%20Japanese%20Fine%20Dining%20Am%20Bonner%20Bogen%201%2C%2053227%20Bonn-Beuel"
+    "url": "https://www.google.com/maps/search/?api=1&query=YUNICO%20-%20Japanese%20Fine%20Dining%20Am%20Bonner%20Bogen%201%2C%2053227%20Bonn-Beuel",
+    "quotes": [
+     "The service, atmosphere and food were all top tier.",
+     "The menu brings with a lot of plates accompanied with a especial wine."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20YUNICO%20-%20Japanese%20Fine%20Dining"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": true
+    },
+    {
+     "name": "Omakase",
+     "nameEn": "Omakase",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：六道菜套餐、Omakase",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: 6-course menu, Omakase"
+   ]
   },
   {
    "id": "m-halbedel-s-gasthaus",
@@ -140,15 +235,43 @@
      "name": "品鉴套餐",
      "nameEn": "Tasting menu",
      "must": true
+    },
+    {
+     "name": "西西里奶酪卷",
+     "nameEn": "Cannoli",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "清汤饺 & 牛肉鞑靼",
+     "nameEn": "Consommé ravioli & tartare",
+     "orig": "Essenz Ravioli & Tartar Vom Stocky",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "菲力牛排",
+     "nameEn": "Filet Mignon",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林一星，谷歌评论常提到：品鉴套餐",
+   "note": "米其林一星",
    "warn": null,
    "tip": null,
    "michelin": "米其林一星 2026",
    "en": {
     "cuisine": "Modern French",
-    "note": "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu",
+    "note": "MICHELIN 1 Star 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN 1 Star 2026"
@@ -169,14 +292,29 @@
      "Wine list (3)",
      "culinary quartet (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Halbedel%E2%80%99s%20Gasthaus%20Rheinallee%2047%2C%2053173%20Bonn-Bad%20Godesberg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Halbedel%E2%80%99s%20Gasthaus%20Rheinallee%2047%2C%2053173%20Bonn-Bad%20Godesberg",
+    "quotes": [
+     "Fantastic food served solely by the owners.",
+     "His wife looks after the wine and service."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Halbedel%E2%80%99s%20Gasthaus"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：品鉴套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu"
+   ]
   },
   {
    "id": "x-sudhaus",
@@ -200,28 +338,41 @@
      "must": true
     },
     {
-     "name": "醋焖牛肉 Sauerbraten",
-     "nameEn": "Sauerbraten",
-     "must": false
+     "name": "农家煎锅",
+     "nameEn": "Farmer's pan",
+     "orig": "Bauernpfanne",
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "猎人炸肉排",
-     "nameEn": "Jägerschnitzel",
-     "must": false
+     "name": "醋焖牛肉配土豆丸和苹果泥",
+     "nameEn": "Sauerbraten with dumplings & apple sauce",
+     "orig": "Sauerbraten Mit Klöße Und Apfelmus",
+     "must": false,
+     "src": "menu"
     },
     {
-     "name": "土豆饼 Reibekuchen",
-     "nameEn": "Potato pancakes",
-     "must": false
+     "name": "Sion 科隆啤酒",
+     "nameEn": "Sion Kölsch",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "波恩烤肉饼",
+     "nameEn": "Bonn meatloaf",
+     "orig": "Bonner Hackbraten",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：青口贝、烤猪肘、醋焖牛肉 Sauerbraten",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "German",
-    "note": "Google reviewers often mention: Mussels, Pork knuckle, Sauerbraten",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null,
@@ -250,7 +401,38 @@
     "mentions": [],
     "checked": "2026-12",
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Sudhaus"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": true
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "醋焖牛肉 Sauerbraten",
+     "nameEn": "Sauerbraten",
+     "must": false
+    },
+    {
+     "name": "猎人炸肉排",
+     "nameEn": "Jägerschnitzel",
+     "must": false
+    },
+    {
+     "name": "土豆饼 Reibekuchen",
+     "nameEn": "Potato pancakes",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：青口贝、烤猪肘、醋焖牛肉 Sauerbraten",
+    "Google reviewers often mention: Mussels, Pork knuckle, Sauerbraten"
+   ]
   },
   {
    "id": "x-polonia",
@@ -269,18 +451,39 @@
      "must": true
     },
     {
+     "name": "匈牙利风味土豆饼",
+     "nameEn": "Hungarian-style potato pancake",
+     "orig": "Placek Po Węgiersku",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "鞑靼生牛肉",
      "nameEn": "Steak tartare",
      "must": false
+    },
+    {
+     "name": "辣味波兰饺子",
+     "nameEn": "Spicy pierogi",
+     "orig": "Pierogi Pikant Große Portion",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "波兰啤酒",
+     "nameEn": "Polish beer",
+     "orig": "Polnisches Bier",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：炸肉排、鞑靼生牛肉",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Polish",
-    "note": "Google reviewers often mention: Schnitzel, Steak tartare",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null,
@@ -302,14 +505,34 @@
      "platter for two (2)",
      "beetroot soup (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Restauracja%20Polonia%20ehem.%20Gasthaus%20Nolden%2C%20Magdalenenstra%C3%9Fe%2033%2C%2053121%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Restauracja%20Polonia%20ehem.%20Gasthaus%20Nolden%2C%20Magdalenenstra%C3%9Fe%2033%2C%2053121%20Bonn",
+    "quotes": [
+     "Food was great and plenty, the staff was super friendly and prices fully ok!",
+     "Nice service, comfort food and heavenly cheesecake!"
+    ]
    },
    "xhs": {
     "summary": "小红书热门笔记推荐",
     "mentions": [],
     "checked": "2026-12",
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Restauracja%20Polonia"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Steak tartare",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸肉排、鞑靼生牛肉",
+    "Google reviewers often mention: Schnitzel, Steak tartare"
+   ]
   },
   {
    "id": "m-redttchen",
@@ -333,6 +556,20 @@
      "must": true
     },
     {
+     "name": "雪葩",
+     "nameEn": "Sorbet",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "粉嫩烤老牛肉",
+     "nameEn": "Aged-beef roast beef, pink",
+     "orig": "Alte Kuh Roastbeef Rosa Gegrillt",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "巧克力",
      "nameEn": "Chocolates",
      "must": false
@@ -343,13 +580,13 @@
      "must": false
     }
    ],
-   "note": "米其林推荐，谷歌评论常提到：五道菜套餐、素食套餐、巧克力",
+   "note": "米其林推荐",
    "warn": null,
    "tip": null,
    "michelin": "米其林推荐 2026",
    "en": {
     "cuisine": "Modern cuisine",
-    "note": "MICHELIN Selected 2026. Google reviewers often mention: 5-course menu, Vegetarian menu, Chocolates",
+    "note": "MICHELIN Selected 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN Selected 2026"
@@ -370,14 +607,44 @@
      "Redüttchen (2)",
      "venison (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Red%C3%BCttchen%20Weinbar%20%26%20Restaurant%20Kurf%C3%BCrstenallee%201%2C%2053177%20Bonn-Bad%20Godesberg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Red%C3%BCttchen%20Weinbar%20%26%20Restaurant%20Kurf%C3%BCrstenallee%201%2C%2053177%20Bonn-Bad%20Godesberg",
+    "quotes": [
+     "Great food and wine in an easy going atmosphere and adequate service.",
+     "Tasty and pleasant experience, great place, delicious food, nice staff."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Red%C3%BCttchen%20Weinbar%20%26%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "五道菜套餐",
+     "nameEn": "5-course menu",
+     "must": true
+    },
+    {
+     "name": "素食套餐",
+     "nameEn": "Vegetarian menu",
+     "must": true
+    },
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolates",
+     "must": false
+    },
+    {
+     "name": "鹿肉",
+     "nameEn": "Venison",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：五道菜套餐、素食套餐、巧克力",
+    "MICHELIN Selected 2026. Google reviewers often mention: 5-course menu, Vegetarian menu, Chocolates"
+   ]
   },
   {
    "id": "schumann-s",
@@ -394,15 +661,43 @@
      "name": "炸肉排",
      "nameEn": "Schnitzel",
      "must": true
+    },
+    {
+     "name": "Ontario 汉堡",
+     "nameEn": "Ontario Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "正宗维也纳小牛肉排",
+     "nameEn": "Original veal Wiener schnitzel",
+     "orig": "Original Wiener Schnitzel Vom Kalb",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "手工意式饺子",
+     "nameEn": "Handmade ravioli",
+     "orig": "Handgemachte Ravioli",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "松露白酱小牛肉意面",
+     "nameEn": "Truffled white veal bolognese",
+     "orig": "Getrüffelte Weiße Kalbsbolognese",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：炸肉排",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Schnitzel",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -423,14 +718,29 @@
      "fresh ingredients (9)",
      "welcoming staff (8)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Schumann%27s%20Weberstra%C3%9Fe%2043%2C%2053113%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Schumann%27s%20Weberstra%C3%9Fe%2043%2C%2053113%20Bonn",
+    "quotes": [
+     "Very well prepared food and friendly service, in a nice location.",
+     "Great interior with a delicious food and tasty drinks."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Schumann%27s"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸肉排",
+    "Google reviewers often mention: Schnitzel"
+   ]
   },
   {
    "id": "bawabet-halep-restaurant",
@@ -462,15 +772,29 @@
      "name": "脆皮鸡",
      "nameEn": "Crispy chicken",
      "must": false
+    },
+    {
+     "name": "招牌阿勒颇披萨",
+     "nameEn": "Bawabet Halep pizza",
+     "orig": "Pizza Bawabet Halep",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Fatteh 酸奶鹰嘴豆盘",
+     "nameEn": "Fatteh plate",
+     "orig": "Fatteh Teller Nr 74",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：沙威玛、炸鹰嘴豆丸 Falafel、旋转烤肉 Döner",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Shawarma, Falafel, Doner kebab",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -491,14 +815,44 @@
      "portions (6)",
      "free falafel (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Bawabet%20Halep%20Restaurant%20-%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D9%88%D8%A7%D8%A8%D8%A9%20%D8%AD%D9%84%D8%A8%20Maximilianstra%C3%9Fe%204%2C%2053111%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Bawabet%20Halep%20Restaurant%20-%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D9%88%D8%A7%D8%A8%D8%A9%20%D8%AD%D9%84%D8%A8%20Maximilianstra%C3%9Fe%204%2C%2053111%20Bonn",
+    "quotes": [
+     "The place provides very tasty items at a very cheap price.",
+     "The food was worth it and the service was good!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Bawabet%20Halep%20Restaurant%20-%20%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D9%88%D8%A7%D8%A8%D8%A9%20%D8%AD%D9%84%D8%A8"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "沙威玛",
+     "nameEn": "Shawarma",
+     "must": true
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": true
+    },
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": false
+    },
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：沙威玛、炸鹰嘴豆丸 Falafel、旋转烤肉 Döner",
+    "Google reviewers often mention: Shawarma, Falafel, Doner kebab"
+   ]
   },
   {
    "id": "saporium-bonn",
@@ -530,15 +884,29 @@
      "name": "提拉米苏",
      "nameEn": "Tiramisu",
      "must": false
+    },
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "素食碗",
+     "nameEn": "Veggie Bowl",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：土豆团子 Gnocchi、西冷牛排、意式奶冻",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Gnocchi, Rump steak, Panna cotta",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -559,14 +927,44 @@
      "beer garden (2)",
      "creative dishes (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Saporium%20Bonn%20Euskirchener%20Str.%2012%2C%2053121%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Saporium%20Bonn%20Euskirchener%20Str.%2012%2C%2053121%20Bonn",
+    "quotes": [
+     "The food was mind blowing and the service and atmosphere were really great.",
+     "Every dish was full of flavor and clearly made with care and fresh ingredients."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Saporium%20Bonn"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "土豆团子 Gnocchi",
+     "nameEn": "Gnocchi",
+     "must": true
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    },
+    {
+     "name": "意式奶冻",
+     "nameEn": "Panna cotta",
+     "must": false
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：土豆团子 Gnocchi、西冷牛排、意式奶冻",
+    "Google reviewers often mention: Gnocchi, Rump steak, Panna cotta"
+   ]
   },
   {
    "id": "harmonie",
@@ -588,15 +986,43 @@
      "name": "Kölsch 啤酒",
      "nameEn": "Kölsch",
      "must": false
+    },
+    {
+     "name": "芝士汉堡",
+     "nameEn": "Cheeseburger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "山羊奶酪",
+     "nameEn": "Goat cheese",
+     "orig": "Ziegenkäse",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "肉酱意面",
+     "nameEn": "Spaghetti Bolognese",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "匈牙利牛肉汤",
+     "nameEn": "Goulash soup",
+     "orig": "Gulasch Suppe",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：炸肉排、Kölsch 啤酒",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Schnitzel, Kölsch",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -617,14 +1043,33 @@
      "Kölsch (3)",
      "food before the concert (6)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Harmonie%20Frongasse%2028-30%2C%2053121%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Harmonie%20Frongasse%2028-30%2C%2053121%20Bonn",
+    "quotes": [
+     "Good food, service and atmosphere."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Harmonie"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "Kölsch 啤酒",
+     "nameEn": "Kölsch",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸肉排、Kölsch 啤酒",
+    "Google reviewers often mention: Schnitzel, Kölsch"
+   ]
   },
   {
    "id": "zumtreppchen-restaurant-kege",
@@ -646,15 +1091,43 @@
      "name": "Kölsch 啤酒",
      "nameEn": "Kölsch",
      "must": false
+    },
+    {
+     "name": "通心粉",
+     "nameEn": "Penne",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "铁板烤肉",
+     "nameEn": "Grill pan",
+     "orig": "Grill-pfanne",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸肉排小锅",
+     "nameEn": "Schnitzel skillet",
+     "orig": "Schnitzel Pfännchen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸卡门贝尔",
+     "nameEn": "Fried camembert",
+     "orig": "Gebackener Camembert",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：猪肋排、Kölsch 啤酒",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "German",
-    "note": "Google reviewers often mention: Spare ribs, Kölsch",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -675,14 +1148,33 @@
      "traditional home cooking (6)",
      "attentive service (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=ZumTreppchen%20Marktstra%C3%9Fe%208%2C%2053229%20Bonn-Beuel"
+    "url": "https://www.google.com/maps/search/?api=1&query=ZumTreppchen%20Marktstra%C3%9Fe%208%2C%2053229%20Bonn-Beuel",
+    "quotes": [
+     "Surprising to find such amazing food in a pub atmosphere."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20ZumTreppchen"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "猪肋排",
+     "nameEn": "Spare ribs",
+     "must": false
+    },
+    {
+     "name": "Kölsch 啤酒",
+     "nameEn": "Kölsch",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：猪肋排、Kölsch 啤酒",
+    "Google reviewers often mention: Spare ribs, Kölsch"
+   ]
   },
   {
    "id": "ennert-bru",
@@ -695,6 +1187,79 @@
    "lng": 7.150013,
    "price": "€€",
    "dishes": [
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": true
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": true
+    },
+    {
+     "name": "Ennert 自酿啤酒",
+     "nameEn": "Ennert-Bräu house beer",
+     "orig": "Ennert-bräu Lokalpatriot",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "自酿啤酒",
+     "nameEn": "House-brewed beer",
+     "must": false
+    },
+    {
+     "name": "猪肋排",
+     "nameEn": "Spare ribs",
+     "must": false
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 431,
+    "checked": "2026-12",
+    "topics": [
+     "flammkuchen (16)",
+     "schnitzel (22)",
+     "house-brewed beer (20)",
+     "spare ribs (6)",
+     "pork knuckle (4)",
+     "homemade fries (4)",
+     "burger (29)",
+     "terrace (11)",
+     "beer garden (3)",
+     "COVID-19 safety measures (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ennert-Br%C3%A4u%20An%20den%20Hecken%201%2C%2053229%20Bonn-Beuel",
+    "quotes": [
+     "Quiet place, outdoor seating, home-made beer, great food!",
+     "Super nice restaurant with homemade beers and delicious food."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Ennert-Br%C3%A4u"
+   },
+   "dishesTopic": [
     {
      "name": "火焰薄饼",
      "nameEn": "Flammkuchen",
@@ -721,41 +1286,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：火焰薄饼、炸肉排、自酿啤酒",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Flammkuchen, Schnitzel, House-brewed beer",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 431,
-    "checked": "2026-12",
-    "topics": [
-     "flammkuchen (16)",
-     "schnitzel (22)",
-     "house-brewed beer (20)",
-     "spare ribs (6)",
-     "pork knuckle (4)",
-     "homemade fries (4)",
-     "burger (29)",
-     "terrace (11)",
-     "beer garden (3)",
-     "COVID-19 safety measures (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Ennert-Br%C3%A4u%20An%20den%20Hecken%201%2C%2053229%20Bonn-Beuel"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Ennert-Br%C3%A4u"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：火焰薄饼、炸肉排、自酿啤酒",
+    "Google reviewers often mention: Flammkuchen, Schnitzel, House-brewed beer"
+   ]
   },
   {
    "id": "elefant-bonn",
@@ -769,18 +1303,46 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "里脊牛排",
+     "nameEn": "Tenderloin Steak",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "维也纳炸肉排配薯条",
+     "nameEn": "Wiener schnitzel with fries",
+     "orig": "Wiener Schnitzel Mit Pommes Frites",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "熔岩巧克力蛋糕",
+     "nameEn": "Warm chocolate tart",
+     "orig": "Warmes Schokoladentörtchen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "奶奶版柯尼斯堡肉丸",
+     "nameEn": "Grandma's Königsberger Klopse",
+     "orig": "Königsberger Klopse À La Omi",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "西冷牛排",
      "nameEn": "Rump steak",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：西冷牛排",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "German",
-    "note": "Google reviewers often mention: Rump steak",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -801,14 +1363,28 @@
      "Rhineland cuisine (8)",
      "rump steak (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Elefant%20Bonn%20Sternstra%C3%9Fe%2078%2C%2053111%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Elefant%20Bonn%20Sternstra%C3%9Fe%2078%2C%2053111%20Bonn",
+    "quotes": [
+     "Great atmophere, tasty food and good selection of beers."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Elefant%20Bonn"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西冷牛排",
+    "Google reviewers often mention: Rump steak"
+   ]
   },
   {
    "id": "mukam-uigurisches-restaurant",
@@ -832,18 +1408,34 @@
      "must": true
     },
     {
+     "name": "过油肉拌面",
+     "nameEn": "Stir-Fried Lagman with Vegetables",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "丁丁炒面",
+     "nameEn": "Xinjiang diced noodles",
+     "orig": "丁丁炒面",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "烤包子",
-     "nameEn": "Baked baozi",
-     "must": false
+     "nameEn": "Samsa",
+     "orig": "烤包子",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：手工面、大盘鸡、烤包子",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Uyghur cuisine",
-    "note": "Google reviewers often mention: Homemade noodles, Big Plate Chicken, Baked baozi",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null,
@@ -865,14 +1457,39 @@
      "Stir-fried Roasted Meat (2)",
      "beef dumplings (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Mukam%20Uigurisches%20Restaurant%20Schieffelingsweg%2012%2C%2053123%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Mukam%20Uigurisches%20Restaurant%20Schieffelingsweg%2012%2C%2053123%20Bonn",
+    "quotes": [
+     "Very tasty food and super friendly service.",
+     "I ordered noodles with beef and mushrooms (#22 in the menu)."
+    ]
    },
    "xhs": {
     "summary": "波恩久负盛名的新疆馆：黄面烤肉被评「夯」，烤肉嫩、拉条子劲道；羊肉串略有膻味。",
     "mentions": [],
     "checked": "2026-12",
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Mukam%20Uigurisches%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "手工面",
+     "nameEn": "Homemade noodles",
+     "must": true
+    },
+    {
+     "name": "大盘鸡",
+     "nameEn": "Big Plate Chicken",
+     "must": true
+    },
+    {
+     "name": "烤包子",
+     "nameEn": "Baked baozi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：手工面、大盘鸡、烤包子",
+    "Google reviewers often mention: Homemade noodles, Big Plate Chicken, Baked baozi"
+   ]
   },
   {
    "id": "china-house-restaurant",
@@ -891,23 +1508,46 @@
      "must": true
     },
     {
+     "name": "杂碎炒菜",
+     "nameEn": "Chop Suey",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "八宝香酥鸭",
+     "nameEn": "Crispy eight-treasure duck",
+     "orig": "Knusprige Ente Mit Acht Kostbarkei",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "印尼炒饭",
+     "nameEn": "Nasi Goreng",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "印尼烤猪肉",
+     "nameEn": "Babi Pangang",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "香酥鸭",
      "nameEn": "Crispy duck",
      "must": false
-    },
-    {
-     "name": "春卷",
-     "nameEn": "Spring rolls",
-     "must": false
     }
    ],
-   "note": "谷歌评论常提到：鸭肉、香酥鸭、春卷",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Chinese",
-    "note": "Google reviewers often mention: Duck, Crispy duck, Spring rolls",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -928,14 +1568,39 @@
      "Food quality (4)",
      "cleanliness (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=China%20House%20Restaurant%20Ellerstra%C3%9Fe%2013%2C%2053119%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=China%20House%20Restaurant%20Ellerstra%C3%9Fe%2013%2C%2053119%20Bonn",
+    "quotes": [
+     "Tasty food with a big Portion.",
+     "Average Food, average serving, no free crab chips."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20China%20House%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    },
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "must": false
+    },
+    {
+     "name": "春卷",
+     "nameEn": "Spring rolls",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸭肉、香酥鸭、春卷",
+    "Google reviewers often mention: Duck, Crispy duck, Spring rolls"
+   ]
   },
   {
    "id": "china-imbiss-kanton",
@@ -952,15 +1617,43 @@
      "name": "炒面",
      "nameEn": "Fried noodles",
      "must": false
+    },
+    {
+     "name": "宫保鸡丁",
+     "nameEn": "Kung pao chicken",
+     "orig": "Hähnchen Kung-bao",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "虾仁炒饭",
+     "nameEn": "Shrimp fried rice",
+     "orig": "Gebratener Reis Mit Garnelen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酸辣汤",
+     "nameEn": "Peking soup",
+     "orig": "Peking Suppe",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "洋葱炒鸡",
+     "nameEn": "Chicken with onions",
+     "orig": "Hühnchen Mit Zwiebeln",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：炒面",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Chinese takeaway",
-    "note": "Google reviewers often mention: Fried noodles",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -981,14 +1674,29 @@
      "phone pre-order (2)",
      "friendly (21)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=China%20Imbiss%20Kanton%20Hohe%20Str.%2069%2C%2053119%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=China%20Imbiss%20Kanton%20Hohe%20Str.%2069%2C%2053119%20Bonn",
+    "quotes": [
+     "The food looked great, tasted great and the staff was really really lovely.",
+     "Best Chinese food in Bonn, considering the taste, price and quantity"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20China%20Imbiss%20Kanton"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "炒面",
+     "nameEn": "Fried noodles",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炒面",
+    "Google reviewers often mention: Fried noodles"
+   ]
   },
   {
    "id": "kleiner-herd-groes-feuer",
@@ -1012,6 +1720,20 @@
      "must": true
     },
     {
+     "name": "牛肉面",
+     "nameEn": "Beef noodles",
+     "orig": "Noodles Beef",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉馍馍（藏式饺子）",
+     "nameEn": "Beef momos",
+     "orig": "Momos Mit Rindfleisch",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "面条",
      "nameEn": "Noodles",
      "must": false
@@ -1022,13 +1744,13 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：尼泊尔饺子 Momo、饺子 / 丸子、面条",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Takeout",
-    "note": "Google reviewers often mention: Momos, Dumplings, Noodles",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null,
@@ -1050,14 +1772,44 @@
      "fresh pasta (6)",
      "Noodles Beef (6)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Kleiner%20Herd%2CGro%C3%9Fes%20Feuer%20Wiesenweg%2040%2C%2053121%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Kleiner%20Herd%2CGro%C3%9Fes%20Feuer%20Wiesenweg%2040%2C%2053121%20Bonn",
+    "quotes": [
+     "A very cute \"hole in the wall\" with tasty momo and noodles!",
+     "Tiny, small place with amazing fresh cooked food🍲🫕🥟🍛!"
+    ]
    },
    "xhs": {
     "summary": "数学学院附近的西藏小店，蒸饺（momo）和面条好吃，被学生称为 N 刷食堂。",
     "mentions": [],
     "checked": "2026-12",
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Kleiner%20Herd%2CGro%C3%9Fes%20Feuer"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "尼泊尔饺子 Momo",
+     "nameEn": "Momos",
+     "must": true
+    },
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": true
+    },
+    {
+     "name": "面条",
+     "nameEn": "Noodles",
+     "must": false
+    },
+    {
+     "name": "汤面",
+     "nameEn": "Noodle soup",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：尼泊尔饺子 Momo、饺子 / 丸子、面条",
+    "Google reviewers often mention: Momos, Dumplings, Noodles"
+   ]
   },
   {
    "id": "haimi-sushi-to-go",
@@ -1071,18 +1823,46 @@
    "price": "€",
    "dishes": [
     {
+     "name": "炙烤寿司拼盘",
+     "nameEn": "Aburi Moriawase",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "煎饺",
      "nameEn": "Gyoza",
      "must": false
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "主厨发办",
+     "nameEn": "Omakase",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "帆立贝",
+     "nameEn": "Hotate",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：煎饺",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Sushi takeaway",
-    "note": "Google reviewers often mention: Gyoza",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1110,7 +1890,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20HAIMI%20Sushi%20to%20go"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：煎饺",
+    "Google reviewers often mention: Gyoza"
+   ]
   },
   {
    "id": "kiu-bonn",
@@ -1123,6 +1914,80 @@
    "lng": 7.099255,
    "price": "€€",
    "dishes": [
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "must": true
+    },
+    {
+     "name": "日式炸鸡",
+     "nameEn": "Karaage",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼刺身",
+     "nameEn": "Tuna sashimi",
+     "orig": "Thunfisch Sashimi",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": false
+    },
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": false
+    },
+    {
+     "name": "清酒",
+     "nameEn": "Sake",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian fusion",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 263,
+    "checked": "2026-12",
+    "topics": [
+     "sake (39)",
+     "Wagyu (12)",
+     "fresh wasabi (11)",
+     "tapas (40)",
+     "Japanese tapas (7)",
+     "Izakaya style (6)",
+     "cauliflower (10)",
+     "karaage (5)",
+     "truffled spinach (3)",
+     "Tuna Sashimi (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kiu%20Bonn%20Friedrichstra%C3%9Fe%2013%2C%2053111%20Bonn",
+    "quotes": [
+     "High quality ingredients, house made sauces with so much flavor."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Kiu%20Bonn"
+   },
+   "dishesTopic": [
     {
      "name": "清酒",
      "nameEn": "Sake",
@@ -1144,41 +2009,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：清酒、和牛、Tapas",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Asian fusion",
-    "note": "Google reviewers often mention: Sake, Wagyu, Tapas",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.9,
-    "count": 263,
-    "checked": "2026-12",
-    "topics": [
-     "sake (39)",
-     "Wagyu (12)",
-     "fresh wasabi (11)",
-     "tapas (40)",
-     "Japanese tapas (7)",
-     "Izakaya style (6)",
-     "cauliflower (10)",
-     "karaage (5)",
-     "truffled spinach (3)",
-     "Tuna Sashimi (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Kiu%20Bonn%20Friedrichstra%C3%9Fe%2013%2C%2053111%20Bonn"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Kiu%20Bonn"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：清酒、和牛、Tapas",
+    "Google reviewers often mention: Sake, Wagyu, Tapas"
+   ]
   },
   {
    "id": "osaka",
@@ -1191,6 +2025,20 @@
    "lng": 7.1028815,
    "price": "€€",
    "dishes": [
+    {
+     "name": "天妇罗煎饺（素）",
+     "nameEn": "Tempura gyoza (vegan)",
+     "orig": "Tempura Gyoza Vg",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "龙卷",
+     "nameEn": "Dragon Roll",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
     {
      "name": "炒面",
      "nameEn": "Fried noodles",
@@ -1205,15 +2053,22 @@
      "name": "拉面",
      "nameEn": "Ramen",
      "must": false
+    },
+    {
+     "name": "辣味噌汤",
+     "nameEn": "Spicy Miso Soup",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：炒面、春卷、拉面",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Authentic Japanese",
-    "note": "Google reviewers often mention: Fried noodles, Spring rolls, Ramen",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null,
@@ -1235,14 +2090,39 @@
      "spring rolls (7)",
      "ramen (27)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Osaka%20Sandkaule%203%2C%2053111%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Osaka%20Sandkaule%203%2C%2053111%20Bonn",
+    "quotes": [
+     "Tonkotsu ramen tasted like miso soup and definately had no pork broth.",
+     "Very fresh sushi and very kind service, really enjoyed eating here"
+    ]
    },
    "xhs": {
     "summary": "华人经营的日料店，煎饺很脆，拉面中规中矩。",
     "mentions": [],
     "checked": "2026-12",
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Osaka"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "炒面",
+     "nameEn": "Fried noodles",
+     "must": false
+    },
+    {
+     "name": "春卷",
+     "nameEn": "Spring rolls",
+     "must": false
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炒面、春卷、拉面",
+    "Google reviewers often mention: Fried noodles, Spring rolls, Ramen"
+   ]
   },
   {
    "id": "maisen-restaurant-vietnamese",
@@ -1259,15 +2139,50 @@
      "name": "寿司",
      "nameEn": "Sushi",
      "must": true
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "寿司卷拼盘",
+     "nameEn": "Assorted Sushi Rolls and Maki",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芒果布丁",
+     "nameEn": "Mango Pudding",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "墨西哥玉米饼汤",
+     "nameEn": "Tortilla Soup",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：寿司",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Vietnamese",
-    "note": "Google reviewers often mention: Sushi",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -1295,7 +2210,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20MAISEN%20-%20Restaurant%20-%20vietnamese%20kitchen%20-%20sushi%20-%20grill"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：寿司",
+    "Google reviewers often mention: Sushi"
+   ]
   },
   {
    "id": "bonjour-vietnam",
@@ -1309,9 +2235,32 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "拉西",
-     "nameEn": "Lassi",
-     "must": true
+     "name": "芒果鸭",
+     "nameEn": "Mango duck",
+     "orig": "Vit Xoai - Mango-Ente",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "河内米粉",
+     "nameEn": "Hanoi-style rice noodles",
+     "orig": "Reisbandnudeln Nach Hanoi-art",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "越南素炸春卷",
+     "nameEn": "Vegetarian fried spring rolls",
+     "orig": "Nem Ran Chay",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸云吞",
+     "nameEn": "Fried wontons",
+     "orig": "Wantan Chien",
+     "must": false,
+     "src": "menu"
     },
     {
      "name": "越南春卷",
@@ -1319,18 +2268,18 @@
      "must": false
     },
     {
-     "name": "馄饨汤",
-     "nameEn": "Wonton soup",
+     "name": "拉西",
+     "nameEn": "Lassi",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：拉西、越南春卷、馄饨汤",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Vietnamese",
-    "note": "Google reviewers often mention: Lassi, Summer rolls, Wonton soup",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null,
@@ -1352,14 +2301,39 @@
      "non-pushy staff (2)",
      "wonton soup (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Bonjour%20Vietnam%20Rochusstra%C3%9Fe%20241%2C%2053123%20Bonn-Hardtberg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Bonjour%20Vietnam%20Rochusstra%C3%9Fe%20241%2C%2053123%20Bonn-Hardtberg",
+    "quotes": [
+     "A great combination of tasty food, nice service and pretty interior.",
+     "My family had various dishes - all were making yum yum noises!"
+    ]
    },
    "xhs": {
     "summary": "服务热情、环境安静，招牌椰奶河粉配脆皮鸭胸值得一试。",
     "mentions": [],
     "checked": "2026-12",
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Bonjour%20Vietnam"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "拉西",
+     "nameEn": "Lassi",
+     "must": true
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": false
+    },
+    {
+     "name": "馄饨汤",
+     "nameEn": "Wonton soup",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：拉西、越南春卷、馄饨汤",
+    "Google reviewers often mention: Lassi, Summer rolls, Wonton soup"
+   ]
   },
   {
    "id": "nomiya-ramen-bonn",
@@ -1372,6 +2346,86 @@
    "lng": 7.0988227,
    "price": "€",
    "dishes": [
+    {
+     "name": "唐扬炸鸡",
+     "nameEn": "Karaage",
+     "must": true
+    },
+    {
+     "name": "素酱油拉面",
+     "nameEn": "Veggie Shoyu Ramen",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "酱油拉面",
+     "nameEn": "Shoyu ramen",
+     "orig": "shoyu ramen 醬油ラーメン",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉味噌拉面",
+     "nameEn": "Chicken Miso Ramen",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": "edamame 枝豆",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ramen",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Central ramen shop; kimchi ramen ~€18 is good, overall 'decent'."
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 787,
+    "checked": "2026-12",
+    "topics": [
+     "karaage (10)",
+     "shoyu ramen (5)",
+     "portions (42)",
+     "takoyaki (8)",
+     "chicken ramen (6)",
+     "tonkotsu ramen (17)",
+     "fried octopus (3)",
+     "veggie ramen (4)",
+     "pork belly (5)",
+     "chicken gyoza (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=NOMIYA%20RAMEN%20BONN%20M%C3%BCnsterpl.%205%2C%2053111%20Bonn",
+    "quotes": [
+     "Cute ramen place in central Bonn - great service and menu!",
+     "Is this a Japanese ramen restaurant run by Chinese owners?"
+    ]
+   },
+   "xhs": {
+    "summary": "市中心日式拉面，辣白菜拉面不错（约 18€），厨房华人；评价「还行」。",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20NOMIYA%20RAMEN%20BONN"
+   },
+   "dishesTopic": [
     {
      "name": "唐扬炸鸡",
      "nameEn": "Karaage",
@@ -1398,42 +2452,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：唐扬炸鸡、酱油拉面、章鱼烧",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Ramen",
-    "note": "Google reviewers often mention: Karaage, Shoyu ramen, Takoyaki",
-    "warn": null,
-    "tip": null,
-    "michelin": null,
-    "xhsSummary": "Central ramen shop; kimchi ramen ~€18 is good, overall 'decent'."
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 787,
-    "checked": "2026-12",
-    "topics": [
-     "karaage (10)",
-     "shoyu ramen (5)",
-     "portions (42)",
-     "takoyaki (8)",
-     "chicken ramen (6)",
-     "tonkotsu ramen (17)",
-     "fried octopus (3)",
-     "veggie ramen (4)",
-     "pork belly (5)",
-     "chicken gyoza (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=NOMIYA%20RAMEN%20BONN%20M%C3%BCnsterpl.%205%2C%2053111%20Bonn"
-   },
-   "xhs": {
-    "summary": "市中心日式拉面，辣白菜拉面不错（约 18€），厨房华人；评价「还行」。",
-    "mentions": [],
-    "checked": "2026-12",
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20NOMIYA%20RAMEN%20BONN"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：唐扬炸鸡、酱油拉面、章鱼烧",
+    "Google reviewers often mention: Karaage, Shoyu ramen, Takoyaki"
+   ]
   },
   {
    "id": "tibet-imbiss",
@@ -1446,6 +2468,83 @@
    "lng": 7.0893036,
    "price": "€",
    "dishes": [
+    {
+     "name": "手拉面",
+     "nameEn": "Hand-pulled noodles",
+     "must": true
+    },
+    {
+     "name": "饺子",
+     "nameEn": "Dumplings",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炒拉面",
+     "nameEn": "Fried hand-pulled noodles",
+     "orig": "Gebratene Handgezogene Nudeln Mit",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "馍馍（藏式饺子）",
+     "nameEn": "Momo",
+     "orig": "SchA Momo",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "汤面",
+     "nameEn": "Noodle soup",
+     "must": false
+    },
+    {
+     "name": "拉西",
+     "nameEn": "Lassi",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Tibetan",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 767,
+    "checked": "2026-12",
+    "topics": [
+     "hand-pulled noodles (50)",
+     "lassi (8)",
+     "snack bar (22)",
+     "hot sauce (14)",
+     "noodle soup (12)",
+     "homemade noodles (3)",
+     "fried noodles (7)",
+     "vegetarian noodles (2)",
+     "portions (19)",
+     "freshly prepared (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Tibet%20Imbiss%20Clemens-August-Stra%C3%9Fe%2039%2C%2053115%20Bonn",
+    "quotes": [
+     "The noodles were firm enough, soft and crispy, and the sauce was very delicious.",
+     "Huge portion sizes, friendly staff, reasonable price."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Tibet%20Imbiss"
+   },
+   "dishesTopic": [
     {
      "name": "手拉面",
      "nameEn": "Hand-pulled noodles",
@@ -1472,41 +2571,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：手拉面、拉西、汤面",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Tibetan",
-    "note": "Google reviewers often mention: Hand-pulled noodles, Lassi, Noodle soup",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 767,
-    "checked": "2026-12",
-    "topics": [
-     "hand-pulled noodles (50)",
-     "lassi (8)",
-     "snack bar (22)",
-     "hot sauce (14)",
-     "noodle soup (12)",
-     "homemade noodles (3)",
-     "fried noodles (7)",
-     "vegetarian noodles (2)",
-     "portions (19)",
-     "freshly prepared (13)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Tibet%20Imbiss%20Clemens-August-Stra%C3%9Fe%2039%2C%2053115%20Bonn"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Tibet%20Imbiss"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：手拉面、拉西、汤面",
+    "Google reviewers often mention: Hand-pulled noodles, Lassi, Noodle soup"
+   ]
   },
   {
    "id": "sushi-for-you-bonn",
@@ -1520,18 +2588,41 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "脆皮鸡反卷寿司",
+     "nameEn": "Inside-Out Crispy Chicken",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼饭碗",
+     "nameEn": "Salmon bowl",
+     "orig": "Bowl Lachs",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸寿司卷",
+     "nameEn": "Fried sushi rolls",
+     "orig": "Frittierte Sushi-rollen Mit Sojasa",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.7 分（302 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Sushi",
-    "note": "Google 4.7 (302 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1559,7 +2650,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Sushi%20For%20You%20Bonn"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（302 条评价）",
+    "Google 4.7 (302 reviews)"
+   ]
   },
   {
    "id": "cobami-bonn",
@@ -1572,6 +2674,81 @@
    "lng": 7.08868,
    "price": "€€",
    "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "脆皮鸡饭碗",
+     "nameEn": "Crispy Chicken Bowl",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "越南春卷（米纸卷）",
+     "nameEn": "Summer rolls",
+     "orig": "Sommerrollen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "红薯条",
+     "nameEn": "Sweet potato fries",
+     "must": false
+    },
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": false
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 580,
+    "checked": "2026-12",
+    "topics": [
+     "sushi (64)",
+     "outdoor area (16)",
+     "short wait time (9)",
+     "homemade lemonades (2)",
+     "sweet potato fries (2)",
+     "salmon (8)",
+     "coconut soup (2)",
+     "sushi variations (3)",
+     "gyoza (2)",
+     "restaurant in Bonn (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=COBAMI%20Bonn%20Clemens-August-Stra%C3%9Fe%2069%2C%2053115%20Bonn",
+    "quotes": [
+     "I got the crispy duck with rice and coconut curry sauce.🤌 Service is great.",
+     "The food is always great, service and atmosphere are top class."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20COBAMI%20Bonn"
+   },
+   "dishesTopic": [
     {
      "name": "寿司",
      "nameEn": "Sushi",
@@ -1593,41 +2770,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：寿司、红薯条、三文鱼",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Vietnamese",
-    "note": "Google reviewers often mention: Sushi, Sweet potato fries, Salmon",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 580,
-    "checked": "2026-12",
-    "topics": [
-     "sushi (64)",
-     "outdoor area (16)",
-     "short wait time (9)",
-     "homemade lemonades (2)",
-     "sweet potato fries (2)",
-     "salmon (8)",
-     "coconut soup (2)",
-     "sushi variations (3)",
-     "gyoza (2)",
-     "restaurant in Bonn (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=COBAMI%20Bonn%20Clemens-August-Stra%C3%9Fe%2069%2C%2053115%20Bonn"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20COBAMI%20Bonn"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：寿司、红薯条、三文鱼",
+    "Google reviewers often mention: Sushi, Sweet potato fries, Salmon"
+   ]
   },
   {
    "id": "tasty-sumo",
@@ -1646,6 +2792,13 @@
      "must": true
     },
     {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "手拉面",
      "nameEn": "Hand-pulled noodles",
      "must": false
@@ -1654,15 +2807,29 @@
      "name": "炒面",
      "nameEn": "Fried noodles",
      "must": false
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "加州反卷",
+     "nameEn": "Inside-out California roll",
+     "orig": "InsideOut California",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：尼泊尔饺子 Momo、手拉面、炒面",
+   "note": null,
    "warn": "只收现金",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Japanese",
-    "note": "Google reviewers often mention: Momos, Hand-pulled noodles, Fried noodles",
+    "note": null,
     "warn": "Cash only",
     "tip": null,
     "michelin": null,
@@ -1684,14 +2851,39 @@
      "cash only (3)",
      "fried rolls (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Tasty%20Sumo%20Vorgebirgsstra%C3%9Fe%208%2C%2053111%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Tasty%20Sumo%20Vorgebirgsstra%C3%9Fe%208%2C%2053111%20Bonn",
+    "quotes": [
+     "Amazing sushi, really nice atmosphere and service and the prices are very good!!",
+     "Friendly staff and yummy food for affordable prices."
+    ]
    },
    "xhs": {
     "summary": "西藏菜 + 日料组合，牛肉大饺子巨多汁强推，寿司也不踩雷，人均约 15€；只收现金。",
     "mentions": [],
     "checked": "2026-12",
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Tasty%20Sumo"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "尼泊尔饺子 Momo",
+     "nameEn": "Momos",
+     "must": true
+    },
+    {
+     "name": "手拉面",
+     "nameEn": "Hand-pulled noodles",
+     "must": false
+    },
+    {
+     "name": "炒面",
+     "nameEn": "Fried noodles",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：尼泊尔饺子 Momo、手拉面、炒面",
+    "Google reviewers often mention: Momos, Hand-pulled noodles, Fried noodles"
+   ]
   },
   {
    "id": "x-orazio",
@@ -1710,23 +2902,46 @@
      "must": true
     },
     {
+     "name": "意式蛋黄酱甜点",
+     "nameEn": "Zabaione",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "金枪鱼酱小牛肉",
      "nameEn": "Vitello tonnato",
      "must": false
     },
     {
-     "name": "提拉米苏",
-     "nameEn": "Tiramisu",
-     "must": false
+     "name": "意式前菜拼盘",
+     "nameEn": "Antipasto",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "龙虾",
+     "nameEn": "Lobster",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：前菜拼盘、金枪鱼酱小牛肉、提拉米苏",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Pizza",
-    "note": "Google reviewers often mention: Antipasti, Vitello tonnato, Tiramisu",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null,
@@ -1748,14 +2963,39 @@
      "appetizer platter (3)",
      "singing waiter (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Ristorante%20Pizzeria%20da%20Orazio%20Euskirchener%20Str.%2088%2C%2053121%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Ristorante%20Pizzeria%20da%20Orazio%20Euskirchener%20Str.%2088%2C%2053121%20Bonn",
+    "quotes": [
+     "Delicious food, pleasant stuff and good atmosphere.",
+     "Classic Italian dishes, with good quality products."
+    ]
    },
    "xhs": {
     "summary": "小红书热门笔记推荐",
     "mentions": [],
     "checked": "2026-12",
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Ristorante%20Pizzeria%20da%20Orazio"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "前菜拼盘",
+     "nameEn": "Antipasti",
+     "must": true
+    },
+    {
+     "name": "金枪鱼酱小牛肉",
+     "nameEn": "Vitello tonnato",
+     "must": false
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：前菜拼盘、金枪鱼酱小牛肉、提拉米苏",
+    "Google reviewers often mention: Antipasti, Vitello tonnato, Tiramisu"
+   ]
   },
   {
    "id": "x-patio",
@@ -1771,16 +3011,51 @@
     {
      "name": "西冷牛排",
      "nameEn": "Rump steak",
-     "must": false
+     "must": true
+    },
+    {
+     "name": "烤乳猪",
+     "nameEn": "Suckling pig",
+     "orig": "Milchferkel",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "黑安格斯汉堡",
+     "nameEn": "Black Angus Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜饭",
+     "nameEn": "Seafood paella",
+     "orig": "Paella Seafood Paella",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "西冷牛排配土豆",
+     "nameEn": "Rump steak with potatoes",
+     "orig": "Rumpsteak Mit Patatas",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "桑格利亚酒",
+     "nameEn": "Sangria",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：西冷牛排",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Spanish",
-    "note": "Google reviewers often mention: Rump steak",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null,
@@ -1802,14 +3077,29 @@
      "family business (4)",
      "welcoming staff (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=El%20Patio%20%E2%80%93%20Heiderh%C3%B6fchen%20Sommerbergweg%204%2C%2053177%20Bonn-Bad%20Godesberg"
+    "url": "https://www.google.com/maps/search/?api=1&query=El%20Patio%20%E2%80%93%20Heiderh%C3%B6fchen%20Sommerbergweg%204%2C%2053177%20Bonn-Bad%20Godesberg",
+    "quotes": [
+     "Delicios food, nice staff and good prices",
+     "Enjoyed the sea food while watching world cup on a big screen.."
+    ]
    },
    "xhs": {
     "summary": "小红书热门笔记推荐",
     "mentions": [],
     "checked": "2026-12",
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20El%20Patio%20%E2%80%93%20Heiderh%C3%B6fchen"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西冷牛排",
+    "Google reviewers often mention: Rump steak"
+   ]
   },
   {
    "id": "x-saray",
@@ -1828,18 +3118,46 @@
      "must": true
     },
     {
+     "name": "果仁蜜饼 Baklava",
+     "nameEn": "Baklava",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "双人烤肉拼盘",
+     "nameEn": "Grill platter for two",
+     "orig": "Grillplatte Für Zwei",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其横烤肉 Cağ Kebab",
+     "nameEn": "Cağ Kebabı",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "炭烤",
      "nameEn": "Charcoal grill",
      "must": false
+    },
+    {
+     "name": "库纳法芝士甜点",
+     "nameEn": "Kanafeh",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：烤肉拼盘、炭烤",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Turkish",
-    "note": "Google reviewers often mention: Grill platter, Charcoal grill",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null,
@@ -1861,14 +3179,34 @@
      "chicken skewer (2)",
      "charcoal grill (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Saray%20Restaurant%20/%20Bonn%20K%C3%B6lnstra%C3%9Fe%205%2C%2053111%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Saray%20Restaurant%20/%20Bonn%20K%C3%B6lnstra%C3%9Fe%205%2C%2053111%20Bonn",
+    "quotes": [
+     "Staff and the food the place all of them very good the price was normal.",
+     "Family and children friendly restaurant with tasty foods"
+    ]
    },
    "xhs": {
     "summary": "小红书热门笔记推荐",
     "mentions": [],
     "checked": "2026-12",
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Saray%20Restaurant%20/%20Bonn"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "炭烤",
+     "nameEn": "Charcoal grill",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤肉拼盘、炭烤",
+    "Google reviewers often mention: Grill platter, Charcoal grill"
+   ]
   },
   {
    "id": "m-strandhaus",
@@ -1895,15 +3233,36 @@
      "name": "素食套餐",
      "nameEn": "Vegetarian menu",
      "must": false
+    },
+    {
+     "name": "鹿肉",
+     "nameEn": "Venison",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸭胸",
+     "nameEn": "Duck Breast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "本地黑皮诺",
+     "nameEn": "Local Pinot Noir",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林推荐，谷歌评论常提到：六道菜套餐、惊喜套餐、素食套餐",
+   "note": "米其林推荐",
    "warn": null,
    "tip": null,
    "michelin": "米其林推荐 2026",
    "en": {
     "cuisine": "Mediterranean",
-    "note": "MICHELIN Selected 2026. Google reviewers often mention: 6-course menu, Surprise menu, Vegetarian menu",
+    "note": "MICHELIN Selected 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN Selected 2026"
@@ -1924,14 +3283,38 @@
      "culinary delight (3)",
      "wines (11)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Strandhaus%20Georgstra%C3%9Fe%2028%2C%2053111%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Strandhaus%20Georgstra%C3%9Fe%2028%2C%2053111%20Bonn",
+    "quotes": [
+     "High quality food and service, definitely worth a visit if you are in town."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Strandhaus"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "六道菜套餐",
+     "nameEn": "6-course menu",
+     "must": false
+    },
+    {
+     "name": "惊喜套餐",
+     "nameEn": "Surprise menu",
+     "must": false
+    },
+    {
+     "name": "素食套餐",
+     "nameEn": "Vegetarian menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：六道菜套餐、惊喜套餐、素食套餐",
+    "MICHELIN Selected 2026. Google reviewers often mention: 6-course menu, Surprise menu, Vegetarian menu"
+   ]
   },
   {
    "id": "m-konrad-s",
@@ -1948,15 +3331,43 @@
      "name": "五道菜套餐",
      "nameEn": "5-course menu",
      "must": true
+    },
+    {
+     "name": "鸭胸",
+     "nameEn": "Duck breast",
+     "orig": "Entenbrust",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "美国牛排",
+     "nameEn": "US steak",
+     "orig": "U S Steak",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌汉堡",
+     "nameEn": "House burger",
+     "orig": "Marriott Burger",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "纽约酸酒",
+     "nameEn": "New York Sour",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林推荐，谷歌评论常提到：五道菜套餐",
+   "note": "米其林推荐",
    "warn": null,
    "tip": null,
    "michelin": "米其林推荐 2026",
    "en": {
     "cuisine": "Modern cuisine",
-    "note": "MICHELIN Selected 2026. Google reviewers often mention: 5-course menu",
+    "note": "MICHELIN Selected 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN Selected 2026"
@@ -1977,14 +3388,28 @@
      "wines (22)",
      "open kitchen (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Konrad%E2%80%99s%20Platz%20d.%20Vereinten%20Nationen%204%2C%2053113%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Konrad%E2%80%99s%20Platz%20d.%20Vereinten%20Nationen%204%2C%2053113%20Bonn",
+    "quotes": [
+     "The main waiter is very helpful and is able to recommend great wine and meals."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Konrad%E2%80%99s"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "五道菜套餐",
+     "nameEn": "5-course menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：五道菜套餐",
+    "MICHELIN Selected 2026. Google reviewers often mention: 5-course menu"
+   ]
   },
   {
    "id": "restaurant-hanedan",
@@ -2008,23 +3433,41 @@
      "must": true
     },
     {
-     "name": "库纳法甜点",
-     "nameEn": "Kunafa",
-     "must": false
+     "name": "牛排",
+     "nameEn": "Steak",
+     "orig": null,
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "牛里脊",
-     "nameEn": "Beef fillet",
-     "must": false
+     "name": "肋眼牛排",
+     "nameEn": "Rib Eye Steak",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "干式熟成肋排",
+     "nameEn": "Dry-aged rib",
+     "orig": "Dry Aged Rib",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "干式熟成肋眼",
+     "nameEn": "Dry Aged Ribeye",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：烤肉拼盘、西冷牛排、库纳法甜点",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Turkish",
-    "note": "Google reviewers often mention: Grill platter, Rump steak, Kunafa",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -2045,14 +3488,44 @@
      "Volume (20)",
      "restaurant in Bonn (7)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Hanedan%20Bornheimer%20Str.%20146%2C%2053119%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Hanedan%20Bornheimer%20Str.%20146%2C%2053119%20Bonn",
+    "quotes": [
+     "Everything is verg good, the food, vibe, service and prices.",
+     "Turkish restauant with tasty fresh food/ meat for a reasonable price."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Restaurant%20Hanedan"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": true
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": true
+    },
+    {
+     "name": "库纳法甜点",
+     "nameEn": "Kunafa",
+     "must": false
+    },
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤肉拼盘、西冷牛排、库纳法甜点",
+    "Google reviewers often mention: Grill platter, Rump steak, Kunafa"
+   ]
   },
   {
    "id": "bonnz-burger",
@@ -2071,18 +3544,46 @@
      "must": true
     },
     {
+     "name": "Bonnz 招牌汉堡",
+     "nameEn": "Bonnz Burger",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "鸡翅",
      "nameEn": "Chicken wings",
      "must": false
+    },
+    {
+     "name": "Smash 芝士汉堡",
+     "nameEn": "Smash Cheeseburger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "长鸡排汉堡",
+     "nameEn": "Long Chicken Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸鸡翅配薯条",
+     "nameEn": "Fried chicken wings with fries",
+     "orig": "Frittierte Hähnchenflügel Mit Pomm",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：压扁汉堡、鸡翅",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Hamburger",
-    "note": "Google reviewers often mention: Smash burger, Chicken wings",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2103,14 +3604,34 @@
      "friendly team (16)",
      "chicken wings (6)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Bonnz-Burger%20Rheingasse%207%2C%2053113%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Bonnz-Burger%20Rheingasse%207%2C%2053113%20Bonn",
+    "quotes": [
+     "Tasty burgers, well prepared fries with mayo, good drinks and nice staff.",
+     "The food was delicious, prices affordable and the service was amazing."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Bonnz-Burger"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "压扁汉堡",
+     "nameEn": "Smash burger",
+     "must": true
+    },
+    {
+     "name": "鸡翅",
+     "nameEn": "Chicken wings",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：压扁汉堡、鸡翅",
+    "Google reviewers often mention: Smash burger, Chicken wings"
+   ]
   },
   {
    "id": "royal-india-bonn-restaurant",
@@ -2124,18 +3645,41 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "辣炒印度奶酪",
+     "nameEn": "Chilli Paneer",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "坦都里烤肉拼盘",
+     "nameEn": "Mix Tandoori Platter",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "印度咖喱烤鸡",
+     "nameEn": "Chicken Tikka Masala",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "印度薄脆饼",
+     "nameEn": "Papadam",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Indian",
-    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2156,14 +3700,28 @@
      "jalebi (5)",
      "friendly reception (20)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Royal%20India%20Bonn%20Restaurant%20Kesselgasse%201%2C%20und%2C%20Friedrichstra%C3%9Fe%209%2C%2053111%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Royal%20India%20Bonn%20Restaurant%20Kesselgasse%201%2C%20und%2C%20Friedrichstra%C3%9Fe%209%2C%2053111%20Bonn",
+    "quotes": [
+     "Amazing atmosphere and tasty food and good service by the owner and staff"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Royal%20India%20Bonn%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
   },
   {
    "id": "nonna-s",
@@ -2183,17 +3741,40 @@
     },
     {
      "name": "玛格丽特披萨",
-     "nameEn": "Pizza Margherita",
-     "must": false
+     "nameEn": "Margherita",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "纯素坎帕尼亚披萨",
+     "nameEn": "Vegan pizza Campania",
+     "orig": "Vegane Pizza Campania",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "辣香肠披萨",
+     "nameEn": "Rustica Diavola",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "青酱布拉塔披萨",
+     "nameEn": "Pizza Pesto Burrata Bomb",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：那不勒斯披萨、玛格丽特披萨",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Pizza takeaway",
-    "note": "Google reviewers often mention: Neapolitan pizza, Pizza Margherita",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2214,14 +3795,34 @@
      "halal (7)",
      "great addition to Dransdorf (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Nonna%27s%20Siemensstra%C3%9Fe%20265%2C%2053121%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Nonna%27s%20Siemensstra%C3%9Fe%20265%2C%2053121%20Bonn",
+    "quotes": [
+     "If you are looking for quality Italian pizza, this is your place!",
+     "The Salami Pizza was so well seasoned and tasty, I immediately ordered more."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Nonna%27s"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": true
+    },
+    {
+     "name": "玛格丽特披萨",
+     "nameEn": "Pizza Margherita",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：那不勒斯披萨、玛格丽特披萨",
+    "Google reviewers often mention: Neapolitan pizza, Pizza Margherita"
+   ]
   },
   {
    "id": "mano-s-burger",
@@ -2240,18 +3841,46 @@
      "must": true
     },
     {
+     "name": "汉堡",
+     "nameEn": "Hamburger",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "红薯薯条",
+     "nameEn": "Sweet potato fries",
+     "orig": "Süßkartoffel-pommes",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "脆皮鸡",
      "nameEn": "Crispy chicken",
      "must": false
+    },
+    {
+     "name": "乡村土豆角",
+     "nameEn": "Country Potatoes",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉汉堡",
+     "nameEn": "Beef Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：红薯条、脆皮鸡",
+   "note": null,
    "warn": "只收现金",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Hamburger",
-    "note": "Google reviewers often mention: Sweet potato fries, Crispy chicken",
+    "note": null,
     "warn": "Cash only",
     "tip": null,
     "michelin": null
@@ -2272,14 +3901,34 @@
      "fresh burgers (10)",
      "vegetarian burger (6)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Mano%27s%20Burger%20Weberstra%C3%9Fe%202%2C%2053113%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Mano%27s%20Burger%20Weberstra%C3%9Fe%202%2C%2053113%20Bonn",
+    "quotes": [
+     "Super friendly staff and a chili cheeseburger that’s legit spicy.",
+     "Very tasty burgers, service and atmosphere were ideal"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Mano%27s%20Burger"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "红薯条",
+     "nameEn": "Sweet potato fries",
+     "must": true
+    },
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：红薯条、脆皮鸡",
+    "Google reviewers often mention: Sweet potato fries, Crispy chicken"
+   ]
   },
   {
    "id": "sefa-beef-dner",
@@ -2301,15 +3950,43 @@
      "name": "土耳其薄饼",
      "nameEn": "Lahmacun",
      "must": true
+    },
+    {
+     "name": "土耳其薄饼 Lahmacun",
+     "nameEn": "Lahmacun",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉 Beyti 卷",
+     "nameEn": "Beef Dönerli Beyti",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉 Döner 卷饼",
+     "nameEn": "Beef döner dürüm",
+     "orig": "Beef-döner-dürüm",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉 Döner 口袋饼",
+     "nameEn": "Beef döner kebab",
+     "orig": "Beef-dönertasche",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：牛肉 Döner、土耳其薄饼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Doner kebab",
-    "note": "Google reviewers often mention: Beef döner, Lahmacun",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2330,14 +4007,34 @@
      "lahmacun (20)",
      "crispy bread (20)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Sefa%20Beef%20D%C3%B6ner%20Kaiserpl.%2010%2C%2053113%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Sefa%20Beef%20D%C3%B6ner%20Kaiserpl.%2010%2C%2053113%20Bonn",
+    "quotes": [
+     "So nice place, I will come again 5☆ Location Taste Price combination",
+     "Delicious crunchy bread, super tasty & savory meat."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Sefa%20Beef%20D%C3%B6ner"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "牛肉 Döner",
+     "nameEn": "Beef döner",
+     "must": true
+    },
+    {
+     "name": "土耳其薄饼",
+     "nameEn": "Lahmacun",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：牛肉 Döner、土耳其薄饼",
+    "Google reviewers often mention: Beef döner, Lahmacun"
+   ]
   },
   {
    "id": "eat-italian-pasta-wine-bar",
@@ -2356,23 +4053,46 @@
      "must": true
     },
     {
+     "name": "提拉米苏芝士蛋糕",
+     "nameEn": "Cheesecake Tiramisu",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼酱小牛肉",
+     "nameEn": "Vitello Tonnato",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "生牛肉薄片",
+     "nameEn": "Beef carpaccio",
+     "orig": "Rindercarpaccio",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "牛里脊",
      "nameEn": "Beef fillet",
      "must": false
     },
     {
-     "name": "金枪鱼酱小牛肉",
-     "nameEn": "Vitello tonnato",
-     "must": false
+     "name": "小鱿鱼",
+     "nameEn": "Baby calamari",
+     "orig": "Babycalamari",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：松露意面、牛里脊、金枪鱼酱小牛肉",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Italian",
-    "note": "Google reviewers often mention: Truffle pasta, Beef fillet, Vitello tonnato",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2393,14 +4113,39 @@
      "Vitello tonnato (2)",
      "prawns (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=eat/ITALIAN%20PASTA%20%26%20WINE%20BAR%20Rosenstra%C3%9Fe%2034%2C%2053111%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=eat/ITALIAN%20PASTA%20%26%20WINE%20BAR%20Rosenstra%C3%9Fe%2034%2C%2053111%20Bonn",
+    "quotes": [
+     "Great restaurant with delicious food, cosy atmosphere and wonderful staff!",
+     "Perfect location, amazing service and tasty food!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20eat/ITALIAN%20PASTA%20%26%20WINE%20BAR"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "松露意面",
+     "nameEn": "Truffle pasta",
+     "must": true
+    },
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef fillet",
+     "must": false
+    },
+    {
+     "name": "金枪鱼酱小牛肉",
+     "nameEn": "Vitello tonnato",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：松露意面、牛里脊、金枪鱼酱小牛肉",
+    "Google reviewers often mention: Truffle pasta, Beef fillet, Vitello tonnato"
+   ]
   },
   {
    "id": "al-safa-restaurant",
@@ -2424,18 +4169,41 @@
      "must": true
     },
     {
-     "name": "烤肉拼盘",
-     "nameEn": "Grill platter",
-     "must": false
+     "name": "烤肉 Kebab",
+     "nameEn": "Kebab",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "馕坑烤饼",
+     "nameEn": "Tandoor bread",
+     "orig": "خبز تنور",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Al Safa 综合拼盘",
+     "nameEn": "Mixed Al Safa platter",
+     "orig": "Gemischter Al Safa Teller",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "果仁蜜饼 Baklava",
+     "nameEn": "Baklava",
+     "orig": "بقلاوة baklava",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：旋转烤肉 Döner、果仁蜜饼、烤肉拼盘",
+   "note": null,
    "warn": "只收现金",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Middle Eastern",
-    "note": "Google reviewers often mention: Doner kebab, Baklava, Grill platter",
+    "note": null,
     "warn": "Cash only",
     "tip": null,
     "michelin": null
@@ -2456,14 +4224,39 @@
      "Iraqi restaurant (12)",
      "Kurdish cuisine (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Al%20Safa%20Restaurant%20Alte%20Bahnhofstra%C3%9Fe%2032%2C%2053173%20Bonn-Bad%20Godesberg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Al%20Safa%20Restaurant%20Alte%20Bahnhofstra%C3%9Fe%2032%2C%2053173%20Bonn-Bad%20Godesberg",
+    "quotes": [
+     "Friendly service, good food a place to go with family and friends.",
+     "They served us soups, and unlimited crispy bread which our kids loved it."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Al%20Safa%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": true
+    },
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：旋转烤肉 Döner、果仁蜜饼、烤肉拼盘",
+    "Google reviewers often mention: Doner kebab, Baklava, Grill platter"
+   ]
   },
   {
    "id": "greek-corner",
@@ -2477,18 +4270,41 @@
    "price": "€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "希腊烤肉配薯条和酸奶酱",
+     "nameEn": "Gyros with fries & tzatziki",
+     "orig": "Gyros Mit Pommes Frites Und Tzatzi",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "手撕猪肉",
+     "nameEn": "Pulled Pork",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "希腊烤肉",
+     "nameEn": "Gyros",
+     "orig": "Gyros Greet Style",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤蔬菜",
+     "nameEn": "Grilled vegetables",
+     "orig": "Grillgemüse",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.8 分（659 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Greek",
-    "note": "Google 4.8 (659 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2509,14 +4325,29 @@
      "chicken skewers (3)",
      "friendly host (10)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Greek%20Corner%20R%C3%B6merstra%C3%9Fe%2029%2C%2053111%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Greek%20Corner%20R%C3%B6merstra%C3%9Fe%2029%2C%2053111%20Bonn",
+    "quotes": [
+     "Amazing Turkish and Greek dishes for a cheap price.",
+     "Excellent service and tasty food."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Greek%20Corner"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（659 条评价）",
+    "Google 4.8 (659 reviews)"
+   ]
   },
   {
    "id": "casa-del-gatto",
@@ -2530,18 +4361,48 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "千层面",
+     "nameEn": "Lasagne",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "意式肉卷",
+     "nameEn": "Cannelloni",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "卡普里沙拉",
+     "nameEn": "Insalata Caprese",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "生牛肉片",
+     "nameEn": "Carpaccio",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.8 分（602 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Italian",
-    "note": "Google 4.8 (602 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2562,14 +4423,29 @@
      "friendly team (6)",
      "watch football (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Casa%20del%20Gatto%20Kaiserpl.%2020%2C%2053113%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Casa%20del%20Gatto%20Kaiserpl.%2020%2C%2053113%20Bonn",
+    "quotes": [
+     "Amazing atmosphere, fantastic food and superb service - five stars all round!",
+     "Best pollo salad ever with great honey mustard sauce ❤️"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Casa%20del%20Gatto"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（602 条评价）",
+    "Google 4.8 (602 reviews)"
+   ]
   },
   {
    "id": "mr-and-mrs-humus",
@@ -2593,18 +4469,39 @@
      "must": true
     },
     {
+     "name": "炸鹰嘴豆丸",
+     "nameEn": "Falafel",
+     "orig": "Falafelbällchen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "皮塔饼",
+     "nameEn": "Pita Bread",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "北非蛋",
+     "nameEn": "Shakshuka",
+     "orig": "Shakshuka Classic",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "自制柠檬水",
      "nameEn": "Homemade lemonade",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：番茄炖蛋 Shakshuka、中东拼盘 Mezze、自制柠檬水",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Middle Eastern",
-    "note": "Google reviewers often mention: Shakshuka, Mezze, Homemade lemonade",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2625,14 +4522,39 @@
      "tabbouleh (7)",
      "pomegranate seeds (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Mr%20and%20Mrs%20Humus%20Kaiser-Karl-Ring%2027%2C%2053111%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Mr%20and%20Mrs%20Humus%20Kaiser-Karl-Ring%2027%2C%2053111%20Bonn",
+    "quotes": [
+     "Great food (especially the falafel), almost everything vegan, friendly staff",
+     "My personal favourite is their aubergine hummus and their homemade lemonade."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Mr%20and%20Mrs%20Humus"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "番茄炖蛋 Shakshuka",
+     "nameEn": "Shakshuka",
+     "must": true
+    },
+    {
+     "name": "中东拼盘 Mezze",
+     "nameEn": "Mezze",
+     "must": true
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：番茄炖蛋 Shakshuka、中东拼盘 Mezze、自制柠檬水",
+    "Google reviewers often mention: Shakshuka, Mezze, Homemade lemonade"
+   ]
   },
   {
    "id": "el-tarascon",
@@ -2656,18 +4578,39 @@
      "must": true
     },
     {
+     "name": "烤牛排配菜",
+     "nameEn": "Grilled beef steak with sides",
+     "orig": "Gegrilltes Rindersteak Mit Beilagen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "12 周熟成肋眼",
+     "nameEn": "Entrecôte, aged 12 weeks",
+     "orig": "Entrecôte 12 Wochen Gereift",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉拼盘",
+     "nameEn": "Grill platter",
+     "orig": "Grillteller",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "西冷牛排",
      "nameEn": "Rump steak",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：肋眼牛排、炭烤、西冷牛排",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Steak house",
-    "note": "Google reviewers often mention: Entrecôte, Charcoal grill, Rump steak",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2688,14 +4631,39 @@
      "Wait times (7)",
      "chorizo (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=El%20Tarascon%20Clemens-August-Stra%C3%9Fe%202-4%2C%2053115%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=El%20Tarascon%20Clemens-August-Stra%C3%9Fe%202-4%2C%2053115%20Bonn",
+    "quotes": [
+     "The owner advised on the assortment of high-quality steaks and wine to select.",
+     "Superb tasty steak, worth every cent, cooked beautifully, staff polite"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20El%20Tarascon"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "肋眼牛排",
+     "nameEn": "Entrecôte",
+     "must": true
+    },
+    {
+     "name": "炭烤",
+     "nameEn": "Charcoal grill",
+     "must": true
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：肋眼牛排、炭烤、西冷牛排",
+    "Google reviewers often mention: Entrecôte, Charcoal grill, Rump steak"
+   ]
   },
   {
    "id": "shiraz-restaurant",
@@ -2709,18 +4677,46 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "伊朗烤肉串配饭",
+     "nameEn": "Chelo kabab koobideh",
+     "orig": "Chlou Kabab Kubideh",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "石榴核桃炖鸡",
+     "nameEn": "Khoresh fesenjan",
+     "orig": "Khoresch Fessenjan",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "设拉子沙拉",
+     "nameEn": "Shirazi salad",
+     "orig": "Salat Shirazi",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "伊朗茄子泥",
+     "nameEn": "Kashke bademjan",
+     "orig": "Kaschke Bademdjan",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "羊肉串",
      "nameEn": "Lamb skewers",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：羊肉串",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Persian",
-    "note": "Google reviewers often mention: Lamb skewers",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2741,14 +4737,29 @@
      "Fesenjan (2)",
      "Doogh (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Shiraz%20Restaurant%20Friedrichstra%C3%9Fe%2027%2C%2053111%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Shiraz%20Restaurant%20Friedrichstra%C3%9Fe%2027%2C%2053111%20Bonn",
+    "quotes": [
+     "A good place for eating good quality Iranian food with reasonable prices.",
+     "Delicious food, juicy kebabs, nice staff."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Shiraz%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "羊肉串",
+     "nameEn": "Lamb skewers",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：羊肉串",
+    "Google reviewers often mention: Lamb skewers"
+   ]
   },
   {
    "id": "karam-alsham-restaurant",
@@ -2762,6 +4773,34 @@
    "price": "€",
    "dishes": [
     {
+     "name": "炸鹰嘴豆丸拼盘",
+     "nameEn": "Falafel plate",
+     "orig": "Falafel Arabia Teller",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "orig": "Pommes Frites",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸鸡",
+     "nameEn": "Fried Chicken",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "法图什沙拉",
+     "nameEn": "Fattoush",
+     "orig": "Fattouch",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "旋转烤肉 Döner",
      "nameEn": "Doner kebab",
      "must": false
@@ -2772,13 +4811,13 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：旋转烤肉 Döner、压力炸鸡",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Syrian",
-    "note": "Google reviewers often mention: Doner kebab, Broasted chicken",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2799,14 +4838,34 @@
      "attentive boss (2)",
      "portions (10)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Karam%20Alsham%20Restaurant%20Koblenzer%20Str.%2055%2C%2053173%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Karam%20Alsham%20Restaurant%20Koblenzer%20Str.%2055%2C%2053173%20Bonn",
+    "quotes": [
+     "Good food at good prices and service was excellent.",
+     "Very delicious food especially the grilled chicken at reasonable price ."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Karam%20Alsham%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner kebab",
+     "must": false
+    },
+    {
+     "name": "压力炸鸡",
+     "nameEn": "Broasted chicken",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：旋转烤肉 Döner、压力炸鸡",
+    "Google reviewers often mention: Doner kebab, Broasted chicken"
+   ]
   },
   {
    "id": "jessy-s-bonn-halal",
@@ -2820,18 +4879,41 @@
    "price": "€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "帕玛森松露薯条",
+     "nameEn": "Parmesan truffle fries",
+     "orig": "Parmesan-trüffel-pommes",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "亚式鸡肉",
+     "nameEn": "Asian Chicken",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "乌冬面",
+     "nameEn": "Udon",
+     "orig": "Noodles Udon",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝士通心粉",
+     "nameEn": "Mac'n Cheese",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.9 分（285 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Fusion",
-    "note": "Google 4.9 (285 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2859,7 +4941,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Jessy%27s%20Bonn%20%28Halal%29"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（285 条评价）",
+    "Google 4.9 (285 reviews)"
+   ]
   },
   {
    "id": "tacos-mexican-streetfood-foo",
@@ -2881,15 +4974,43 @@
      "name": "塔可",
      "nameEn": "Tacos",
      "must": true
+    },
+    {
+     "name": "素肉塔可",
+     "nameEn": "Soy no-beef taco",
+     "orig": "Nobeef Taco Soja",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "手撕鸡塔可",
+     "nameEn": "Pulled Chicken Taco",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "手撕鸡配西班牙香肠",
+     "nameEn": "Pulled Chicken and Chorizo",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "塔可三连",
+     "nameEn": "Three tacos",
+     "orig": "Drei Tacos",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：墨西哥卷、塔可",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Snack bar",
-    "note": "Google reviewers often mention: Burritos, Tacos",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2910,14 +5031,34 @@
      "fresh ingredients (13)",
      "cilantro (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Tacos%20Mexican%20StreetFood%20%28Foodtruck%29%20Markt%2011%2C%2053113%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Tacos%20Mexican%20StreetFood%20%28Foodtruck%29%20Markt%2011%2C%2053113%20Bonn",
+    "quotes": [
+     "Great tacos and burritos, quick and friendly service.",
+     "Best Street food taco i found in Germany."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Tacos%20Mexican%20StreetFood%20%28Foodtruck%29"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "墨西哥卷",
+     "nameEn": "Burritos",
+     "must": true
+    },
+    {
+     "name": "塔可",
+     "nameEn": "Tacos",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：墨西哥卷、塔可",
+    "Google reviewers often mention: Burritos, Tacos"
+   ]
   },
   {
    "id": "casa-d-olid",
@@ -2931,18 +5072,53 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "热 Tapas 拼盘",
+     "nameEn": "Mixed warm tapas",
+     "orig": "Gemischte Tappas Warm",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "三文鱼",
      "nameEn": "Salmon",
      "must": false
+    },
+    {
+     "name": "吉事果",
+     "nameEn": "Churros",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "墨鱼汁海鲜饭",
+     "nameEn": "Black paella",
+     "orig": "Schwarze Paella",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Tapas 拼盘",
+     "nameEn": "Tapas selection",
+     "orig": "Verschiedene Tapas",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "桑格利亚酒",
+     "nameEn": "Sangria",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：三文鱼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Spanish",
-    "note": "Google reviewers often mention: Salmon",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2963,14 +5139,29 @@
      "stylish decor (2)",
      "salmon (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=CASA%20D%27OLID%20Endenicher%20Str.%20268%2C%2053121%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=CASA%20D%27OLID%20Endenicher%20Str.%20268%2C%2053121%20Bonn",
+    "quotes": [
+     "Cozy atmosphere, delicious food, friendly staff.",
+     "Excellent food and service."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20CASA%20D%27OLID"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：三文鱼",
+    "Google reviewers often mention: Salmon"
+   ]
   },
   {
    "id": "60-seconds-to-napoli-bonn",
@@ -2992,15 +5183,43 @@
      "name": "布拉塔奶酪",
      "nameEn": "Burrata",
      "must": true
+    },
+    {
+     "name": "披萨碗松露意面",
+     "nameEn": "Truffle pasta in a pizza bowl",
+     "orig": "Trufflepasta In A Pizza Bowl",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉布拉塔",
+     "nameEn": "Chicken & Burrata",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "能多益披萨",
+     "nameEn": "Pizza Nutella",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意式烤面包拼盘",
+     "nameEn": "Bruschetta selection",
+     "orig": "Best Of Bruschetta",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：那不勒斯披萨、布拉塔奶酪",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Italian",
-    "note": "Google reviewers often mention: Neapolitan pizza, Burrata",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -3021,14 +5240,34 @@
      "burrata (21)",
      "Truffle pasta in a pizza bowl (10)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=60%20seconds%20to%20napoli%20Bonn%20Kaiserpl.%2011%2C%2053113%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=60%20seconds%20to%20napoli%20Bonn%20Kaiserpl.%2011%2C%2053113%20Bonn",
+    "quotes": [
+     "Great restaurant, really tasty food and brilliant service from Eugene!",
+     "Nice atmosphere, good selection of dishes, wonderful and nice waiters❤️"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%2060%20seconds%20to%20napoli%20Bonn"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": true
+    },
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：那不勒斯披萨、布拉塔奶酪",
+    "Google reviewers often mention: Neapolitan pizza, Burrata"
+   ]
   },
   {
    "id": "tanger-seafood",
@@ -3042,18 +5281,53 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "丹吉尔海鲜",
+     "nameEn": "Tangier seafood",
+     "orig": "Tanger Seafood",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜拼盘",
+     "nameEn": "Fish platter",
+     "orig": "Fischplatte",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "海鲜大餐 Seafood Boil",
      "nameEn": "Seafood boil",
      "must": false
+    },
+    {
+     "name": "烤茄子泥",
+     "nameEn": "Mutabbal",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "塔吉锅炖肉",
+     "nameEn": "Meat tagine",
+     "orig": "Fleisch Tagine",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "热带柠檬水",
+     "nameEn": "Tropical lemonade",
+     "orig": "Tropical Limonade",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：海鲜大餐 Seafood Boil",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Fish",
-    "note": "Google reviewers often mention: Seafood boil",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3074,14 +5348,28 @@
      "fish species (6)",
      "friendly reception (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Tanger%20Seafood%20Hohe%20Str.%2067%2C%2053119%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Tanger%20Seafood%20Hohe%20Str.%2067%2C%2053119%20Bonn",
+    "quotes": [
+     "Best sea-food ever, and staff was so friendly."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Tanger%20Seafood"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "海鲜大餐 Seafood Boil",
+     "nameEn": "Seafood boil",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：海鲜大餐 Seafood Boil",
+    "Google reviewers often mention: Seafood boil"
+   ]
   },
   {
    "id": "roha-caf-restaurant",
@@ -3095,18 +5383,48 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "埃塞俄比亚辣炖鸡",
+     "nameEn": "Doro Wot",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "英杰拉酸饼",
+     "nameEn": "Injera",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "素三角饺",
+     "nameEn": "Vegetarian sambusa",
+     "orig": "Sambusa Vegetarisch",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "面包",
+     "nameEn": "Bread",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "咖啡",
+     "nameEn": "Coffee",
+     "orig": "Kaffee",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.7 分（602 条评价）",
+   "note": null,
    "warn": "只收现金",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Ethiopian",
-    "note": "Google 4.7 (602 reviews)",
+    "note": null,
     "warn": "Cash only",
     "tip": null,
     "michelin": null
@@ -3127,14 +5445,29 @@
      "hand washing at the table (4)",
      "friendly waitress (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Roha%20Caf%C3%A9%20%26%20Restaurant%20Oxfordstra%C3%9Fe%2018%2C%2053111%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Roha%20Caf%C3%A9%20%26%20Restaurant%20Oxfordstra%C3%9Fe%2018%2C%2053111%20Bonn",
+    "quotes": [
+     "I enjoyed the food, service, and atmosphere.",
+     "The fish dish I had was mild and yummy although my family enjoyed beef the best!"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Roha%20Caf%C3%A9%20%26%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（602 条评价）",
+    "Google 4.7 (602 reviews)"
+   ]
   },
   {
    "id": "x-per-tutti",
@@ -3148,14 +5481,14 @@
    "price": "€",
    "dishes": [
     {
-     "name": "罗马披萨 Pinsa",
-     "nameEn": "Pinsa",
-     "must": false
-    },
-    {
      "name": "蛋糕",
      "nameEn": "Cake",
      "must": true
+    },
+    {
+     "name": "罗马披萨 Pinsa",
+     "nameEn": "Pinsa",
+     "must": false
     },
     {
      "name": "抹茶拿铁",
@@ -3166,15 +5499,29 @@
      "name": "卡布奇诺",
      "nameEn": "Cappuccino",
      "must": false
+    },
+    {
+     "name": "拿铁配点心",
+     "nameEn": "Latte with Assorted Pastries",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "开心果奶酪卷",
+     "nameEn": "Pistachio cannoli",
+     "orig": "Pistachio Cannoli with Powdered Su",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：罗马披萨 Pinsa、蛋糕、抹茶拿铁",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Pinsa, Cake, Matcha latte",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null,
@@ -3203,7 +5550,33 @@
     "mentions": [],
     "checked": "2026-12",
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Caf%C3%A9%20Per%20Tutti"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "罗马披萨 Pinsa",
+     "nameEn": "Pinsa",
+     "must": false
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "抹茶拿铁",
+     "nameEn": "Matcha latte",
+     "must": false
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：罗马披萨 Pinsa、蛋糕、抹茶拿铁",
+    "Google reviewers often mention: Pinsa, Cake, Matcha latte"
+   ]
   },
   {
    "id": "lighthouse-caf",
@@ -3227,23 +5600,39 @@
      "must": true
     },
     {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烟熏三文鱼",
+     "nameEn": "Smoked Salmon",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "燕麦奶卡布奇诺",
+     "nameEn": "Oat milk cappuccino",
+     "orig": "Cappuccino Mit Hafermilch",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "卡布奇诺",
      "nameEn": "Cappuccino",
      "must": false
-    },
-    {
-     "name": "Flat White",
-     "nameEn": "Flat white",
-     "must": false
     }
    ],
-   "note": "谷歌评论常提到：肉桂卷、乡村面包、卡布奇诺",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Cinnamon rolls, Country bread, Cappuccino",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3264,14 +5653,44 @@
      "cappuccino (41)",
      "flat white (15)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Lighthouse%20Caf%C3%A9%20Bonngasse%2017%2C%2053111%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Lighthouse%20Caf%C3%A9%20Bonngasse%2017%2C%2053111%20Bonn",
+    "quotes": [
+     "We ate breakfast - tasty and portions in perfect size.",
+     "Very cosy place and great staff and amazing food! 👏"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Lighthouse%20Caf%C3%A9"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon rolls",
+     "must": true
+    },
+    {
+     "name": "乡村面包",
+     "nameEn": "Country bread",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    },
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：肉桂卷、乡村面包、卡布奇诺",
+    "Google reviewers often mention: Cinnamon rolls, Country bread, Cappuccino"
+   ]
   },
   {
    "id": "pie-me-cafe-endenich",
@@ -3295,18 +5714,41 @@
      "must": true
     },
     {
-     "name": "肉桂卷",
-     "nameEn": "Cinnamon roll",
-     "must": false
+     "name": "咖喱鸡肉派",
+     "nameEn": "Chicken Curry Pie",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "手撕猪肉派",
+     "nameEn": "Pulled Pork Pie",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "卡津红薯鹰嘴豆派",
+     "nameEn": "Cajun sweet potato & chickpea pie",
+     "orig": "Cajun Sweet Potato &Chickpea Pie",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "经典牛肉派",
+     "nameEn": "Classic Beef Pie",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：土豆泥、胡萝卜蛋糕、肉桂卷",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Mashed potatoes, Carrot cake, Cinnamon roll",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3327,14 +5769,39 @@
      "savory pies (4)",
      "pie of the week (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Pie%20Me%20Cafe%20Endenich%20Frongasse%2032%2C%2053121%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Pie%20Me%20Cafe%20Endenich%20Frongasse%2032%2C%2053121%20Bonn",
+    "quotes": [
+     "Loved the extensive menu of food and drinks my Service was quick and attentive.",
+     "This is a great place for a small snack/coffee or a full meal for lunch/dinner."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Pie%20Me%20Cafe%20Endenich"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "土豆泥",
+     "nameEn": "Mashed potatoes",
+     "must": true
+    },
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": true
+    },
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon roll",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：土豆泥、胡萝卜蛋糕、肉桂卷",
+    "Google reviewers often mention: Mashed potatoes, Carrot cake, Cinnamon roll"
+   ]
   },
   {
    "id": "kaffeesaurus",
@@ -3358,23 +5825,41 @@
      "must": true
     },
     {
-     "name": "蛋糕",
-     "nameEn": "Cake",
-     "must": false
+     "name": "牛油果吐司",
+     "nameEn": "Avocado Toast",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "馥芮白",
+     "nameEn": "Flat White",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     },
     {
      "name": "布朗尼",
      "nameEn": "Brownie",
-     "must": false
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：香蕉面包、抹茶、蛋糕",
+   "note": null,
    "warn": "比较吵",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Banana bread, Matcha, Cake",
+    "note": null,
     "warn": "Can be loud",
     "tip": null,
     "michelin": null
@@ -3395,14 +5880,44 @@
      "power outlets (12)",
      "brownie (8)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Kaffeesaurus%20Am%20Hauptbahnhof%2010%2C%2053111%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Kaffeesaurus%20Am%20Hauptbahnhof%2010%2C%2053111%20Bonn",
+    "quotes": [
+     "Good food and drinks, nice atmosphere, pity it is a bit loud",
+     "Very nice and cozy place, nice options and super tasty drinks and food options☺️"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Kaffeesaurus"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
+     "must": true
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": false
+    },
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownie",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：香蕉面包、抹茶、蛋糕",
+    "Google reviewers often mention: Banana bread, Matcha, Cake"
+   ]
   },
   {
    "id": "caf-elixier",
@@ -3415,6 +5930,81 @@
    "lng": 7.0898812,
    "price": "€",
    "dishes": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "牛油果泥吐司（素）",
+     "nameEn": "Smashed avocado (vegan)",
+     "orig": "Smashed Avocado WZ Ro Kü Vegan",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "地中海早餐",
+     "nameEn": "Mediterranean breakfast",
+     "orig": "Mediterranes Frühstück",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": false
+    },
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": false
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Breakfast",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 261,
+    "checked": "2026-12",
+    "topics": [
+     "cake (34)",
+     "friendly owners (19)",
+     "outdoor area (4)",
+     "homemade cakes (5)",
+     "cozy cafe (15)",
+     "cozy atmosphere (51)",
+     "matcha (6)",
+     "flammkuchen (3)",
+     "Lotus cheesecake (3)",
+     "cappuccino (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Elixier%20Kaiser-Karl-Ring%2031%2C%2053111%20Bonn",
+    "quotes": [
+     "Friendly staff, tasty food.",
+     "A very cozy coffee place with amazing pastries and sweets."
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Caf%C3%A9%20Elixier"
+   },
+   "dishesTopic": [
     {
      "name": "蛋糕",
      "nameEn": "Cake",
@@ -3436,41 +6026,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：蛋糕、抹茶、火焰薄饼",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Breakfast",
-    "note": "Google reviewers often mention: Cake, Matcha, Flammkuchen",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 5,
-    "count": 261,
-    "checked": "2026-12",
-    "topics": [
-     "cake (34)",
-     "friendly owners (19)",
-     "outdoor area (4)",
-     "homemade cakes (5)",
-     "cozy cafe (15)",
-     "cozy atmosphere (51)",
-     "matcha (6)",
-     "flammkuchen (3)",
-     "Lotus cheesecake (3)",
-     "cappuccino (7)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Elixier%20Kaiser-Karl-Ring%2031%2C%2053111%20Bonn"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Caf%C3%A9%20Elixier"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、抹茶、火焰薄饼",
+    "Google reviewers often mention: Cake, Matcha, Flammkuchen"
+   ]
   },
   {
    "id": "caf-nova-bonn",
@@ -3483,6 +6042,85 @@
    "lng": 7.0980623,
    "price": "€",
    "dishes": [
+    {
+     "name": "班尼迪克蛋",
+     "nameEn": "Eggs benedict",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "小蛋糕",
+     "nameEn": "Tartlets",
+     "orig": "Törtchen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "马卡龙",
+     "nameEn": "Macarons",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "草莓挞",
+     "nameEn": "Strawberry tartlet",
+     "orig": "Erdbeertörtchen",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1096,
+    "checked": "2026-12",
+    "topics": [
+     "eggs benedict (18)",
+     "tiramisu (12)",
+     "outdoor area (10)",
+     "matcha (12)",
+     "bagels (18)",
+     "shakshuka (6)",
+     "friendly waitress (10)",
+     "flammkuchen (5)",
+     "attentive staff (20)",
+     "chai latte (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Nova%20-%20Bonn%20Bottlerpl.%206%2C%2053111%20Bonn",
+    "quotes": [
+     "Trendy, nice vibe place, tasty food, big portions.",
+     "Great coffee, fresh and tasty cakes, excellent service:)"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Caf%C3%A9%20Nova%20-%20Bonn"
+   },
+   "dishesTopic": [
     {
      "name": "班尼迪克蛋",
      "nameEn": "Eggs benedict",
@@ -3509,41 +6147,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：班尼迪克蛋、提拉米苏、抹茶",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Eggs benedict, Tiramisu, Matcha",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 1096,
-    "checked": "2026-12",
-    "topics": [
-     "eggs benedict (18)",
-     "tiramisu (12)",
-     "outdoor area (10)",
-     "matcha (12)",
-     "bagels (18)",
-     "shakshuka (6)",
-     "friendly waitress (10)",
-     "flammkuchen (5)",
-     "attentive staff (20)",
-     "chai latte (6)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Nova%20-%20Bonn%20Bottlerpl.%206%2C%2053111%20Bonn"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Caf%C3%A9%20Nova%20-%20Bonn"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：班尼迪克蛋、提拉米苏、抹茶",
+    "Google reviewers often mention: Eggs benedict, Tiramisu, Matcha"
+   ]
   },
   {
    "id": "c-est-la-vie-bonn",
@@ -3567,23 +6174,39 @@
      "must": true
     },
     {
-     "name": "法式咸派",
-     "nameEn": "Quiche",
-     "must": false
+     "name": "小蛋糕",
+     "nameEn": "Tartlets",
+     "orig": "Törtchen",
+     "must": true,
+     "src": "menu"
     },
     {
      "name": "马卡龙",
      "nameEn": "Macarons",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "草莓挞",
+     "nameEn": "Strawberry tartlet",
+     "orig": "Erdbeertörtchen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "法式咸派",
+     "nameEn": "Quiche",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：可颂、小挞、法式咸派",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Croissants, Tartlets, Quiche",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3604,14 +6227,43 @@
      "freshly squeezed orange juice (4)",
      "sweet pastries (9)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=C%27est%20la%20Vie%20-%20Bonn%20K%C3%B6lnstra%C3%9Fe%20177%2C%2053111%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=C%27est%20la%20Vie%20-%20Bonn%20K%C3%B6lnstra%C3%9Fe%20177%2C%2053111%20Bonn",
+    "quotes": [
+     "Nice French bakery, has a good selection of tarts, amazing croissants."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20C%27est%20la%20Vie%20-%20Bonn"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "小挞",
+     "nameEn": "Tartlets",
+     "must": true
+    },
+    {
+     "name": "法式咸派",
+     "nameEn": "Quiche",
+     "must": false
+    },
+    {
+     "name": "马卡龙",
+     "nameEn": "Macarons",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可颂、小挞、法式咸派",
+    "Google reviewers often mention: Croissants, Tartlets, Quiche"
+   ]
   },
   {
    "id": "sweet-mudi-feinkonditorei",
@@ -3630,6 +6282,13 @@
      "must": true
     },
     {
+     "name": "婚礼蛋糕",
+     "nameEn": "Wedding Cake",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "库纳法甜点",
      "nameEn": "Kunafa",
      "must": false
@@ -3638,15 +6297,29 @@
      "name": "小挞",
      "nameEn": "Tartlets",
      "must": false
+    },
+    {
+     "name": "生日蛋糕",
+     "nameEn": "Birthday Cake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "叙利亚果仁蜜饼",
+     "nameEn": "Syrian Baklava",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：果仁蜜饼、库纳法甜点、小挞",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Pastry shop",
-    "note": "Google reviewers often mention: Baklava, Kunafa, Tartlets",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3667,14 +6340,39 @@
      "wedding cake (4)",
      "caramel cake (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Sweet%20Mudi%20Feinkonditorei%20Moltkestra%C3%9Fe%2040%2C%2053173%20Bonn-Bad%20Godesberg"
+    "url": "https://www.google.com/maps/search/?api=1&query=Sweet%20Mudi%20Feinkonditorei%20Moltkestra%C3%9Fe%2040%2C%2053173%20Bonn-Bad%20Godesberg",
+    "quotes": [
+     "Delicious pastry (huge selection) and coffee, very helpful staff.",
+     "Very nice and comfy place to go and eat very delicious desserts."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Sweet%20Mudi%20Feinkonditorei"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    },
+    {
+     "name": "库纳法甜点",
+     "nameEn": "Kunafa",
+     "must": false
+    },
+    {
+     "name": "小挞",
+     "nameEn": "Tartlets",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：果仁蜜饼、库纳法甜点、小挞",
+    "Google reviewers often mention: Baklava, Kunafa, Tartlets"
+   ]
   },
   {
    "id": "cafbar-macchiato",
@@ -3701,15 +6399,36 @@
      "name": "印度奶茶",
      "nameEn": "Chai latte",
      "must": false
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "粉色超级食物拿铁",
+     "nameEn": "Pink Superfood Latte",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "热柠檬水",
+     "nameEn": "Hot lemon",
+     "orig": "Heiße Zitrone",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：蛋糕、三明治、印度奶茶",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cafe",
-    "note": "Google reviewers often mention: Cake, Sandwiches, Chai latte",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3730,14 +6449,39 @@
      "chai latte (2)",
      "cozy cafe (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9bar%20Macchiato%20Weberstra%C3%9Fe%201%2C%20A%2C%2053113%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9bar%20Macchiato%20Weberstra%C3%9Fe%201%2C%20A%2C%2053113%20Bonn",
+    "quotes": [
+     "Such a lovely place with absolutely divine latte and toast sandwiches!!!",
+     "Cute and small hiden place for having coffee."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Caf%C3%A9bar%20Macchiato"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": true
+    },
+    {
+     "name": "印度奶茶",
+     "nameEn": "Chai latte",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、三明治、印度奶茶",
+    "Google reviewers often mention: Cake, Sandwiches, Chai latte"
+   ]
   },
   {
    "id": "tresor",
@@ -3754,15 +6498,43 @@
      "name": "Kölsch 啤酒",
      "nameEn": "Kölsch",
      "must": false
+    },
+    {
+     "name": "杰克丹尼可乐",
+     "nameEn": "Jack Daniels Cola",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "黑小麦啤酒",
+     "nameEn": "Dark wheat beer",
+     "orig": "Dunkles Weizenbier",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Mühlen 科隆啤酒",
+     "nameEn": "Mühlen Kölsch",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Leffe 啤酒",
+     "nameEn": "Leffe",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：Kölsch 啤酒",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Pub",
-    "note": "Google reviewers often mention: Kölsch",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3783,14 +6555,28 @@
      "song requests (3)",
      "cozy pub (6)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Tresor%20Wolfstra%C3%9Fe%2011%2C%2053111%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Tresor%20Wolfstra%C3%9Fe%2011%2C%2053111%20Bonn",
+    "quotes": [
+     "Good selection of beer even though there are not that many options."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Tresor"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "Kölsch 啤酒",
+     "nameEn": "Kölsch",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Kölsch 啤酒",
+    "Google reviewers often mention: Kölsch"
+   ]
   },
   {
    "id": "flynn-s-inn-whiskey-bar-pub-",
@@ -3807,15 +6593,43 @@
      "name": "苹果酒",
      "nameEn": "Cider",
      "must": true
+    },
+    {
+     "name": "炸鱼薯条",
+     "nameEn": "Fish and Chips",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "双层三明治配薯条",
+     "nameEn": "Special Toast Double Decker & Chips",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "英式肉派配薯条",
+     "nameEn": "Pie & chips",
+     "orig": "Pie Chips",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "健力士黑啤",
+     "nameEn": "Guinness Draught",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：苹果酒",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Irish pub",
-    "note": "Google reviewers often mention: Cider",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3836,14 +6650,28 @@
      "welcoming owner (4)",
      "cozy pub (13)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Flynn%27s%20Inn%20Whiskey%20Bar%20%26%20Pub%20Bonn%20Wolfstra%C3%9Fe%2045%2C%2053111%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Flynn%27s%20Inn%20Whiskey%20Bar%20%26%20Pub%20Bonn%20Wolfstra%C3%9Fe%2045%2C%2053111%20Bonn",
+    "quotes": [
+     "Amazing food, shows all the Irish sports, great beer and sound staff."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Flynn%27s%20Inn%20Whiskey%20Bar%20%26%20Pub%20Bonn"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：苹果酒",
+    "Google reviewers often mention: Cider"
+   ]
   },
   {
    "id": "brix",
@@ -3857,18 +6685,34 @@
    "price": "€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "白葡萄酒",
+     "nameEn": "White Wine",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "阿尔萨斯火焰薄饼",
+     "nameEn": "Tarte Flambée",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "野莓 Lillet 鸡尾酒",
+     "nameEn": "Wildberry Lillet",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.7 分（236 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Wine bar",
-    "note": "Google 4.7 (236 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3889,14 +6733,29 @@
      "competent waitstaff (5)",
      "cozy shop (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Brix%20Maxstra%C3%9Fe%2030%2C%2053111%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Brix%20Maxstra%C3%9Fe%2030%2C%2053111%20Bonn",
+    "quotes": [
+     "Nice place, nice wine, nice staff.",
+     "Great wine bar, totally recommendthe wines with their cheese plate."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Brix"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（236 条评价）",
+    "Google 4.7 (236 reviews)"
+   ]
   },
   {
    "id": "the-fiddlers-bonn",
@@ -3910,18 +6769,46 @@
    "price": "€",
    "dishes": [
     {
+     "name": "健力士黑啤（扎）",
+     "nameEn": "Guinness pitcher",
+     "orig": "Pitcher Guinness",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸鱼薯条配豌豆泥",
+     "nameEn": "Fish & Chips with Mushy Peas",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌经典汉堡",
+     "nameEn": "Classic burger",
+     "orig": "The Fiddlers Classic Burger",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "肋排配薯条",
+     "nameEn": "Spare ribs & chips",
+     "orig": "Spare Rips & Chips",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "素汉堡",
      "nameEn": "Veggie burger",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：素汉堡",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Irish pub",
-    "note": "Google reviewers often mention: Veggie burger",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3942,14 +6829,29 @@
      "goat cheese burger (2)",
      "veggie burger (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=The%20Fiddlers%20Bonn%20Frongasse%209%2C%2053121%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Fiddlers%20Bonn%20Frongasse%209%2C%2053121%20Bonn",
+    "quotes": [
+     "Good choice of beer and food, great service (they all speack English).",
+     "Great vibe, delicious food and good selection of drinks."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20The%20Fiddlers%20Bonn"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "素汉堡",
+     "nameEn": "Veggie burger",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：素汉堡",
+    "Google reviewers often mention: Veggie burger"
+   ]
   },
   {
    "id": "vinothek-weinhandel-neun",
@@ -3971,15 +6873,43 @@
      "name": "寿司",
      "nameEn": "Sushi",
      "must": true
+    },
+    {
+     "name": "橄榄",
+     "nameEn": "Olives",
+     "orig": "Oliven",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "野菜沙拉配大虾",
+     "nameEn": "Wild herb salad with prawns",
+     "orig": "Wildkräutersalat Mit Garnelen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "马天尼",
+     "nameEn": "Martini",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海螯虾",
+     "nameEn": "Scampi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：葡萄酒、寿司",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bar",
-    "note": "Google reviewers often mention: Wines, Sushi",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -4000,14 +6930,34 @@
      "wine experience (3)",
      "cozy evening (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Vinothek%20Weinhandel%20NeuN%20Thomas-Mann-Stra%C3%9Fe%202-4%2C%2053111%20Bonn"
+    "url": "https://www.google.com/maps/search/?api=1&query=Vinothek%20Weinhandel%20NeuN%20Thomas-Mann-Stra%C3%9Fe%202-4%2C%2053111%20Bonn",
+    "quotes": [
+     "Great service, great wine, great food.",
+     "They also gave us a nice wine recommendation."
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E6%81%A9%20Vinothek%20Weinhandel%20NeuN"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wines",
+     "must": true
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：葡萄酒、寿司",
+    "Google reviewers often mention: Wines, Sushi"
+   ]
   }
  ]
 }

@@ -30,7 +30,8 @@ npm run build    # 输出到 dist/
    - `list.sh` 按类别搜 Google Maps 列表（柏林/汉堡/慕尼黑另按街区搜）→ `select.py` 选候选 → `scan.sh` 逐家抓评分/地址/坐标/评论高频词
 3. 手动必收的店写在 `scripts/queries/<city>-extra.json`（可附中英文 note/warn），会额外扫描且不占每城上限
 4. `python3 scripts/build_city.py <city> --report` 生成 `src/data/cities/<city>.json`（中英双语字段）
-5. `python3 scripts/finalize.py`：写回小红书摘要（`scripts/xhs-summaries.json`），重建 `index.json`（含州）和 `src/data/markers.json`（地图/列表/搜索用的精简数据；店铺详情按城市懒加载），并校验（评分 > 4.0、坐标在德国境内、id 唯一、有英文字段、不超上限）
+   - 招牌菜：`scripts/dishes.sh w1 <city>...` 打开每家店的 Google Maps 菜单页，抓"Popular"热门菜和评论摘要 → `out/<city>-dishes.json`（`run_some.sh` 已自动包含这步）
+5. `python3 scripts/finalize.py`：合并招牌菜（每店最多 4 道菜单热门 + 评论高频菜，共 ≤6，★ ≤3；餐厅里饮料排最后、不加星；只留讲到食物的正面评论摘录），写回小红书摘要（`scripts/xhs-summaries.json`），重建 `index.json`（含州）和 `src/data/markers.json`（地图/列表/搜索用的精简数据；店铺详情按城市懒加载），并校验（评分 > 4.0、坐标在德国境内、id 唯一、有英文字段、不超上限）
 6. `npx vite build` + `node scripts/cdp-test.mjs <输出目录>`（需先 `npx vite preview --port 4719`）
 
-规则：谷歌评分必须严格大于 4.0；菜名来自谷歌评论高频词（`scripts/dishes.py` 词典翻译）。
+规则：谷歌评分必须严格大于 4.0；菜名来自 Google Maps 菜单热门菜和评论高频词。菜名翻译：`scripts/dish-tr/*.tsv`（原名⇥中文⇥英文，英文写 `=` 表示同原名，中文写 `-` 表示太笼统不显示），`python3 scripts/dish-tr/merge.py` 合成 `scripts/dish-zh.json`；`python3 scripts/finalize.py --missing` 会把还没翻译的菜名写到 `out/dish-missing.json`。
