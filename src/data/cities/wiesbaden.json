@@ -2550,120 +2550,67 @@
    ]
   },
   {
-   "id": "m-gudn",
-   "name": "Gudn. Restaurant & Weingarten",
+   "id": "nu-va-bowl-and-more",
+   "name": "NU-VA Bowl and More",
    "nameZh": "",
-   "category": "world",
-   "cuisine": "融合菜",
-   "address": "Breite Str. 65, 55124 Gonsenheim",
-   "lat": 50.0038931,
-   "lng": 8.2137252,
-   "price": "€€",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Bahnhofstraße 59, 65185 Wiesbaden",
+   "lat": 50.0744115,
+   "lng": 8.2424824,
+   "price": "€",
    "dishes": [
     {
-     "name": "惊喜套餐",
-     "nameEn": "Surprise menu",
-     "must": true
-    },
-    {
-     "name": "五道菜套餐",
-     "nameEn": "5-course menu",
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
      "must": false
     },
     {
-     "name": "鞑靼生牛肉",
-     "nameEn": "Tartare",
+     "name": "红咖喱",
+     "nameEn": "Red curry",
      "must": false
     },
     {
-     "name": "生蚝",
-     "nameEn": "Oysters",
+     "name": "炒面",
+     "nameEn": "Fried noodles",
      "must": false
-    },
-    {
-     "name": "日式炸鸡泡面",
-     "nameEn": "Karaage instant noodles",
-     "orig": "Karaage Yumyumnudeln",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "牛肉鞑靼",
-     "nameEn": "Beef tartare",
-     "orig": "Beef Tatar",
-     "must": false,
-     "src": "menu"
     }
    ],
-   "note": "米其林推荐",
+   "note": "谷歌评论常提到：越南春卷、红咖喱、炒面",
    "warn": null,
    "tip": null,
-   "michelin": "米其林推荐 2026",
+   "michelin": null,
    "en": {
-    "cuisine": "Fusion",
-    "note": "MICHELIN Selected 2026",
+    "cuisine": "Asian",
+    "note": "Google reviewers often mention: Summer rolls, Red curry, Fried noodles",
     "warn": null,
     "tip": null,
-    "michelin": "MICHELIN Selected 2026"
+    "michelin": null
    },
    "google": {
     "rating": 4.8,
-    "count": 243,
+    "count": 134,
     "checked": "2026-12",
     "topics": [
-     "5-course menu (6)",
-     "surprise menu (10)",
-     "wine pairing (8)",
-     "Brot & Buddha (3)",
-     "sharing concept (4)",
-     "gazpacho (2)",
-     "cozy interior (4)",
-     "tartare (2)",
-     "wine advice (4)",
-     "oysters (2)"
+     "mango curry (5)",
+     "tofu (8)",
+     "summer rolls (4)",
+     "quinoa bowl (2)",
+     "red curry (3)",
+     "rice bowl (2)",
+     "fried noodles (3)",
+     "vegan options (3)",
+     "fresh ingredients (10)",
+     "few seats (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Gudn.%20Restaurant%20%26%20Weingarten%20Breite%20Str.%2065%2C%2055124%20Gonsenheim",
-    "quotes": [
-     "Amazing place with a spectacular menu and great wine.",
-     "Excellent service and exquisite food."
-    ],
-    "quotesZh": [
-     "超棒的地方，菜单惊艳，葡萄酒很棒。",
-     "服务出色，菜精致。"
-    ]
+    "url": "https://www.google.com/maps/search/?api=1&query=NU-VA%20Bowl%20and%20More%20Bahnhofstra%C3%9Fe%2059%2C%2065185%20Wiesbaden"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Gudn.%20Restaurant%20%26%20Weingarten"
-   },
-   "dishesTopic": [
-    {
-     "name": "五道菜套餐",
-     "nameEn": "5-course menu",
-     "must": false
-    },
-    {
-     "name": "惊喜套餐",
-     "nameEn": "Surprise menu",
-     "must": true
-    },
-    {
-     "name": "鞑靼生牛肉",
-     "nameEn": "Tartare",
-     "must": false
-    },
-    {
-     "name": "生蚝",
-     "nameEn": "Oysters",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "米其林推荐，谷歌评论常提到：五道菜套餐、惊喜套餐、鞑靼生牛肉",
-    "MICHELIN Selected 2026. Google reviewers often mention: 5-course menu, Surprise menu, Tartare"
-   ]
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20NU-VA%20Bowl%20and%20More"
+   }
   },
   {
    "id": "m-martino-kitchen",
@@ -4222,6 +4169,59 @@
    ]
   },
   {
+   "id": "schleifmhle-bacchus-griechis",
+   "name": "Schleifmühle Bacchus – Griechisches Restaurant & Eventlocation in Wiesbaden",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "希腊菜",
+   "address": "Aarstraße 35, 65195 Wiesbaden",
+   "lat": 50.0879806,
+   "lng": 8.2206498,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "西冷牛排",
+     "nameEn": "Rump steak",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：西冷牛排",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Greek",
+    "note": "Google reviewers often mention: Rump steak",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1037,
+    "checked": "2026-12",
+    "topics": [
+     "rump steak (6)",
+     "conservatory (9)",
+     "bacchus plate (2)",
+     "fish platter (4)",
+     "wedding reception (9)",
+     "Greek restaurant in Wiesbaden (3)",
+     "mixed appetizer platter (2)",
+     "ouzo on the house (2)",
+     "fish dishes (9)",
+     "Gyros platter (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Schleifm%C3%BChle%20Bacchus%20%E2%80%93%20Griechisches%20Restaurant%20%26%20Eventlocation%20in%20Wiesbaden%20Aarstra%C3%9Fe%2035%2C%2065195%20Wiesbaden"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Schleifm%C3%BChle%20Bacchus%20%E2%80%93%20Griechisches%20Restaurant%20%26%20Eventlocation%20in%20Wiesbaden"
+   }
+  },
+  {
    "id": "seydioglu-baklava-wiesbaden",
    "name": "Seydioglu Baklava Wiesbaden",
    "nameZh": "",
@@ -5504,78 +5504,6 @@
    "noteTopic": [
     "谷歌评论常提到：奶酪面疙瘩、碱水结、自制柠檬水",
     "Google reviewers often mention: Käsespätzle, Pretzel, Homemade lemonade"
-   ]
-  },
-  {
-   "id": "melody-party-box-wiesbaden-a",
-   "name": "Melody Party Box - Wiesbaden (alle Räume Klimatisiert)",
-   "nameZh": "",
-   "category": "bar",
-   "cuisine": "Karaoke bar",
-   "address": "Taunusstraße 27, 65183 Wiesbaden",
-   "lat": 50.087995,
-   "lng": 8.2414813,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "浓缩咖啡马天尼",
-     "nameEn": "Espresso Martini",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Karaoke bar",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.9,
-    "count": 223,
-    "checked": "2026-12",
-    "topics": [
-     "private rooms (5)",
-     "karaoke party room (2)",
-     "music selection (3)",
-     "karaoke singing (5)",
-     "song selection (13)",
-     "birthday party (14)",
-     "flexible room layout (2)",
-     "modern decor (4)",
-     "karaoke machine (3)",
-     "ordering via tablet (3)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Melody%20Party%20Box%20-%20Wiesbaden%20%28alle%20R%C3%A4ume%20Klimatisiert%29%20Taunusstra%C3%9Fe%2027%2C%2065183%20Wiesbaden",
-    "quotes": [
-     "The food is wonderful, the atmosphere is so good."
-    ],
-    "quotesZh": [
-     "菜美好，氛围很好。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A8%81%E6%96%AF%E5%B7%B4%E7%99%BB%20Melody%20Party%20Box%20-%20Wiesbaden%20%28alle%20R%C3%A4ume%20Klimatisiert%29"
-   },
-   "dishesTopic": [
-    {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌 4.9 分（223 条评价）",
-    "Google 4.9 (223 reviews)"
    ]
   },
   {

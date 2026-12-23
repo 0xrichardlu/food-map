@@ -83,10 +83,14 @@ for sid, r in scan.items():
     elif sid not in picked: continue
     elif km((r['lat'], r['lng']), (picked[sid]['lat'], picked[sid]['lng'])) > 0.5: continue  # search hit a different shop
     if r['rating'] <= 4.0 or r.get('closed'): continue
-    if re.search(r'catering|baristakurs|cloud kitchen|museum|health|sports club|hochzeitstorten|maschinen|lieferservice|delikatessen|feinkost|\\bhotel\\b', (r['name'] or '').lower()) or re.search(r'caterer|museum|gym|store|supermarket|grocery|wedding|pool hall|bowling|event venue|night club|entertainment|hotel|school|supplier|^park$|barbecue area|function room|wholesaler|tourism|event management|pottery|theater|theatre', (r.get('kind') or '').lower()):
+    if re.search(r'catering|baristakurs|cloud kitchen|museum|health|sports club|hochzeitstorten|maschinen|party box|karaoke|lieferservice|delikatessen|feinkost|\\bhotel\\b', (r['name'] or '').lower()) or re.search(r'caterer|museum|gym|store|supermarket|grocery|wedding|pool hall|bowling|event venue|night club|entertainment|hotel|school|supplier|^park$|barbecue area|function room|wholesaler|tourism|event management|pottery|theater|theatre|karaoke', (r.get('kind') or '').lower()):
         if sid not in extra: continue
     if km((r['lat'], r['lng']), (lat0, lng0)) > R + (6 if is_m or sid in extra else 0): continue
     plz = re.search(r'\b(\d{5})\b', r.get('address') or '')
+    if is_m and plz and not any(a <= int(plz.group(1)) <= b for a, b in PLZ[city]):  # suburban Michelin pick: keep it in one city only
+        p = int(plz.group(1))
+        if any(any(a <= p <= b for a, b in PLZ[c]) for c in PLZ if c != city): continue  # it belongs to another city on the map
+        if min(CENTERS, key=lambda c: km((r['lat'], r['lng']), CENTERS[c][:2])) != city: continue  # nearer to another city
     if not is_m and not (sid in extra and 'match' not in extra[sid]) and not (plz and any(a <= int(plz.group(1)) <= b for a, b in PLZ[city])): continue  # e.g. Herne/Mülheim shop in a neighbour's search
     level = m['level'] if m else None
     cat = category(r.get('kind'), level, r['name'] or '', picked[sid]['cat'] if sid in picked and not is_m else extra.get(sid, {}).get('cat', 'world'), r.get('topics', []))
