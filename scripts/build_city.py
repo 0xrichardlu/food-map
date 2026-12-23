@@ -83,7 +83,7 @@ for sid, r in scan.items():
     elif sid not in picked: continue
     elif km((r['lat'], r['lng']), (picked[sid]['lat'], picked[sid]['lng'])) > 0.5: continue  # search hit a different shop
     if r['rating'] <= 4.0 or r.get('closed'): continue
-    if re.search(r'catering|baristakurs|cloud kitchen|museum|health|sports club|hochzeitstorten|maschinen|party box|karaoke|opernhaus|kabarett|domino.s pizza|lieferservice|delikatessen|feinkost|\\bhotel\\b', (r['name'] or '').lower()) or re.search(r'caterer|museum|gym|store|supermarket|grocery|wedding|pool hall|bowling|event venue|night club|entertainment|hotel|school|supplier|^park$|barbecue area|function room|wholesaler|tourism|event management|pottery|theater|theatre|karaoke|opera|cabaret|comedy club', (r.get('kind') or '').lower()):
+    if re.search(r'catering|baristakurs|cloud kitchen|museum|health|sports club|hochzeitstorten|maschinen|party box|karaoke|rotes kreuz|drk-|experience world|topgolf|crazy golf|innside by meli|opernhaus|kabarett|domino.s pizza|lieferservice|delikatessen|feinkost|\\bhotel\\b', (r['name'] or '').lower()) or re.search(r'caterer|museum|gym|store|supermarket|grocery|wedding|pool hall|bowling|event venue|night club|entertainment|hotel|school|supplier|^park$|barbecue area|function room|wholesaler|tourism|event management|pottery|theater|theatre|karaoke|opera|cabaret|comedy club', (r.get('kind') or '').lower()):
         if sid not in extra: continue
     if km((r['lat'], r['lng']), (lat0, lng0)) > R + (6 if is_m or sid in extra else 0): continue
     plz = re.search(r'\b(\d{5})\b', r.get('address') or '')
@@ -138,9 +138,10 @@ for sid, r in scan.items():
     })
 
 seen_keys, uniq = set(), []
-for x in sorted(shops, key=lambda x: 0 if x['michelin'] else 1):  # Michelin entry wins
-    key = (norm(x['name'])[:10], round(x['lat'], 3), round(x['lng'], 3))
-    if key in seen_keys or norm(x['name'])[:10] in {k[0] for k in seen_keys if abs(k[1] - round(x['lat'], 3)) < 0.002}: continue
+for x in sorted(shops, key=lambda x: 0 if x['michelin'] else 1 if x['id'] in extra else 2):  # Michelin entry wins, then Xiaohongshu picks
+    nk = norm(re.sub(r'^(restaurant|ristorante|gasthaus|gaststätte|café|cafe|bistro|bar)\s+', '', x['name'].lower()))[:10]  # 'Restaurant X' vs 'Restaurant Y' are different shops
+    key = (nk, round(x['lat'], 3), round(x['lng'], 3))
+    if key in seen_keys or nk in {k[0] for k in seen_keys if abs(k[1] - round(x['lat'], 3)) < 0.002}: continue
     seen_keys.add(key); uniq.append(x)
 shops = uniq
 # keep Michelin stars + Bib; at most 6 "recommended"; cap 40 overall

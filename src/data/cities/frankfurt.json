@@ -1148,6 +1148,134 @@
    ]
   },
   {
+   "id": "x-rauscher",
+   "name": "Apfelweinwirtschaft Frau Rauscher",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Klappergasse 8, 60594 Frankfurt-Süd",
+   "lat": 50.10523,
+   "lng": 8.69151,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.5 分（3,076 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": "Google 4.5 (3,076 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 3076,
+    "checked": "2026-12",
+    "topics": [
+     "live music (5)",
+     "cider tavern (36)",
+     "Mispelchen (26)",
+     "green sauce (78)",
+     "Frankfurter schnitzel (14)",
+     "cider pitcher (18)",
+     "Handkäs (31)",
+     "accordion player (15)",
+     "Frankfurt cuisine (13)",
+     "Hessian cuisine (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Apfelweinwirtschaft%20Frau%20Rauscher%20Klappergasse%208%2C%2060594%20Frankfurt-S%C3%BCd"
+   },
+   "xhs": {
+    "summary": "小红书推荐：萨克森豪森的老牌苹果酒馆，本地人常去，猪肘香肠配本地苹果酒",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F%20Apfelweinwirtschaft%20Frau%20Rauscher"
+   }
+  },
+  {
+   "id": "x-paulaner-dom",
+   "name": "Restaurant Paulaner am Dom",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Domplatz 6, 60311 Frankfurt am Main-Innenstadt I",
+   "lat": 50.110915,
+   "lng": 8.68613,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Schweinshaxe",
+     "must": true
+    },
+    {
+     "name": "香肠",
+     "nameEn": "Sausages",
+     "must": true
+    },
+    {
+     "name": "苹果卷",
+     "nameEn": "Apple strudel",
+     "must": false
+    },
+    {
+     "name": "碱水结",
+     "nameEn": "Pretzels",
+     "must": false
+    },
+    {
+     "name": "烤猪肉",
+     "nameEn": "Roast pork",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：烤猪肘、香肠、苹果卷",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": "Google reviewers often mention: Schweinshaxe, Sausages, Apple strudel",
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.3,
+    "count": 6899,
+    "checked": "2026-12",
+    "topics": [
+     "Schweinshaxe (316)",
+     "Paulaner (32)",
+     "outdoor seating (24)",
+     "sausages (80)",
+     "Bavarian food (29)",
+     "Oktoberfest platter (9)",
+     "apple strudel (17)",
+     "pretzels (11)",
+     "roast pork (9)",
+     "Goulash (12)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Paulaner%20am%20Dom%20Domplatz%206%2C%2060311%20Frankfurt%20am%20Main-Innenstadt%20I"
+   },
+   "xhs": {
+    "summary": "小红书推荐：大教堂旁的巴伐利亚餐馆，脆皮猪肘香肠拼盘，适合第一次来打卡",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F%20Restaurant%20Paulaner%20am%20Dom"
+   }
+  },
+  {
    "id": "m-bornheimer-ratskeller",
    "name": "Bornheimer Ratskeller",
    "nameZh": "",
@@ -1255,116 +1383,6 @@
    "noteTopic": [
     "米其林必比登，谷歌评论常提到：血肠、炸肉排",
     "MICHELIN Bib Gourmand 2026. Google reviewers often mention: Blood sausage, Schnitzel"
-   ]
-  },
-  {
-   "id": "apfelweinwirtschaft-atschel",
-   "name": "Apfelweinwirtschaft Atschel",
-   "nameZh": "",
-   "category": "german",
-   "cuisine": "德国菜",
-   "address": "Wallstraße 7, 60594 Frankfurt-Süd",
-   "lat": 50.1048592,
-   "lng": 8.6888921,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "苹果酒",
-     "nameEn": "Cider",
-     "must": true
-    },
-    {
-     "name": "烤猪肘",
-     "nameEn": "Pork knuckle",
-     "must": true
-    },
-    {
-     "name": "苹果酒 Ebbelwoi",
-     "nameEn": "Apple Wine",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "法兰克福炸肉排配青酱",
-     "nameEn": "Frankfurt schnitzel with green sauce",
-     "orig": "Frankfurter Schnitzel Mit Grüner S",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "欧楂利口酒",
-     "nameEn": "Mispelchen",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "手工奶酪配洋葱 Handkäs",
-     "nameEn": "Handkäs mit Musik",
-     "orig": "Handkäs Mit Musik Brot Und Butter",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": "只收现金",
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "German",
-    "note": null,
-    "warn": "Cash only",
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 4245,
-    "checked": "2026-12",
-    "topics": [
-     "green sauce (141)",
-     "outdoor seating (18)",
-     "cider (61)",
-     "Frankfurt Schnitzel with Green Sauce (37)",
-     "Frankfurt cuisine (25)",
-     "Mispelchen (25)",
-     "pork knuckle (49)",
-     "Handkäs (43)",
-     "cider house (12)",
-     "cash only (13)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Apfelweinwirtschaft%20Atschel%20Wallstra%C3%9Fe%207%2C%2060594%20Frankfurt-S%C3%BCd",
-    "quotes": [
-     "Great staff, great service, great food and drink and well priced.",
-     "Small and cozy, tables with benches, big beers and comfort food."
-    ],
-    "quotesZh": [
-     "店员很棒，服务很棒，吃的喝的很棒，价格合适。",
-     "小而温馨，长椅座位，大杯啤酒，治愈系的菜。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F%20Apfelweinwirtschaft%20Atschel"
-   },
-   "dishesTopic": [
-    {
-     "name": "苹果酒",
-     "nameEn": "Cider",
-     "must": true
-    },
-    {
-     "name": "烤猪肘",
-     "nameEn": "Pork knuckle",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：苹果酒、烤猪肘",
-    "Google reviewers often mention: Cider, Pork knuckle"
    ]
   },
   {
@@ -2252,6 +2270,450 @@
    "noteTopic": [
     "谷歌评论常提到：小笼包、手拉面",
     "Google reviewers often mention: Soup dumplings, Hand-pulled noodles"
+   ]
+  },
+  {
+   "id": "x-selera",
+   "name": "Selera Malaysian Chinese Restaurant",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "Malaysian restaurant",
+   "address": "Münchener Str. 52, 60329 Frankfurt am Main-Innenstadt I",
+   "lat": 50.107136,
+   "lng": 8.6663507,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "点心",
+     "nameEn": "Dim sum",
+     "must": true
+    },
+    {
+     "name": "叉烧",
+     "nameEn": "Char siu",
+     "must": true
+    },
+    {
+     "name": "海南鸡饭配汤",
+     "nameEn": "Hainanese Chicken Rice with Soup",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "咖喱叻沙",
+     "nameEn": "Curry Laksa",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炒河粉",
+     "nameEn": "Fried flat noodles",
+     "orig": "Fried Flat Noodle With",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Malaysian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 1286,
+    "checked": "2026-12",
+    "topics": [
+     "Hainanese Chicken Rice with Soup (77)",
+     "Water spinach (29)",
+     "dim sum (48)",
+     "Cantonese cuisine (24)",
+     "Char siu (13)",
+     "Rice noodle roll (10)",
+     "duck (19)",
+     "curry laksa (9)",
+     "har gow (8)",
+     "homemade ice tea (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Selera%20Malaysian%20Chinese%20Restaurant%20M%C3%BCnchener%20Str.%2052%2C%2060329%20Frankfurt%20am%20Main-Innenstadt%20I",
+    "quotes": [
+     "Friendly staff, delicious food just like home, good service."
+    ],
+    "quotesZh": [
+     "店员友好，菜像家里一样好吃，服务好。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书强推：海南鸡饭和玻璃皮脆皮烤鸭，炒河粉也好吃，分量大",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F%20Selera%20Malaysian%20Chinese%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "点心",
+     "nameEn": "Dim sum",
+     "must": true
+    },
+    {
+     "name": "叉烧",
+     "nameEn": "Char siu",
+     "must": true
+    },
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：点心、叉烧、鸭肉",
+    "Google reviewers often mention: Dim sum, Char siu, Duck"
+   ]
+  },
+  {
+   "id": "x-moumou",
+   "name": "MouMou BBQ House",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "韩式烤肉",
+   "address": "Berner Str. 119, 60437 Frankfurt am Main",
+   "lat": 50.1900955,
+   "lng": 8.6584769,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "must": true
+    },
+    {
+     "name": "羊肉",
+     "nameEn": "Lamb",
+     "must": false
+    },
+    {
+     "name": "海鲜",
+     "nameEn": "Seafood",
+     "must": false
+    },
+    {
+     "name": "泡菜",
+     "nameEn": "Kimchi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "香辣卤凤爪",
+     "nameEn": "Spicy Braised Chicken Feet",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean barbecue",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.3,
+    "count": 117,
+    "checked": "2026-12",
+    "topics": [
+     "Wagyu (8)",
+     "homemade lemonade (2)",
+     "all-you-can-eat (10)",
+     "tofu dessert (2)",
+     "Lamb (2)",
+     "portions (2)",
+     "Fresh meat (4)",
+     "Seafood (2)",
+     "Serves small plates (6)",
+     "social gathering (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=MouMou%20BBQ%20House%20Berner%20Str.%20119%2C%2060437%20Frankfurt%20am%20Main",
+    "quotes": [
+     "We were a group of 4 and ate tons of delicious meat and appetisers.",
+     "Fresh and high-quality meat with lots of varieties."
+    ],
+    "quotesZh": [
+     "我们 4 人吃了一大堆好吃的肉和前菜。",
+     "肉新鲜高品质，种类多。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：烤肉自助，肉和海鲜种类多，午市约 26 欧、晚市约 36 欧",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F%20MouMou%20BBQ%20House"
+   },
+   "dishesTopic": [
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "must": true
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    },
+    {
+     "name": "羊肉",
+     "nameEn": "Lamb",
+     "must": false
+    },
+    {
+     "name": "海鲜",
+     "nameEn": "Seafood",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：和牛、自制柠檬水、羊肉",
+    "Google reviewers often mention: Wagyu, Homemade lemonade, Lamb"
+   ]
+  },
+  {
+   "id": "x-feinschmecker",
+   "name": "Feinschmecker",
+   "nameZh": "好味道",
+   "category": "japanese",
+   "cuisine": "中式点心餐馆",
+   "address": "Allianzpassage Laden 45, An der Hauptwache 7, 60313 Frankfurt am Main",
+   "lat": 50.1142606,
+   "lng": 8.6769499,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "小笼包",
+     "nameEn": "Soup dumplings",
+     "must": true
+    },
+    {
+     "name": "云吞汤",
+     "nameEn": "Wonton soup",
+     "orig": "Wantan Suppe",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "生煎包",
+     "nameEn": "Pan-fried buns",
+     "orig": "生煎包",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蒸猪肉饺",
+     "nameEn": "Steamed Pork Dumplings",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "包子",
+     "nameEn": "Bao",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "中式点心餐馆",
+    "note": null,
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.3,
+    "count": 657,
+    "checked": "2026-12",
+    "topics": [
+     "Soup dumplings (36)",
+     "Youtiao (16)",
+     "Pan-fried pork buns (28)",
+     "cash only (15)",
+     "Tofu pudding (8)",
+     "handmade dumplings (8)",
+     "authentic food (47)",
+     "authentic chinese food (21)",
+     "street food stall (16)",
+     "bao (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Feinschmecker%20Allianzpassage%20Laden%2045%2C%20An%20der%20Hauptwache%207%2C%2060313%20Frankfurt%20am%20Main",
+    "quotes": [
+     "Also has daily varieties of rice + meat/vegetable variations for lunch options",
+     "I particularly like the pork belly and meat ball, really soft and tasty."
+    ],
+    "quotesZh": [
+     "午市还有每日不同的米饭配肉/蔬菜。",
+     "我特别喜欢五花肉和肉丸，软烂好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：港式点心店，常见点心齐全，工作日午市有盒饭",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F%20Feinschmecker"
+   },
+   "dishesTopic": [
+    {
+     "name": "小笼包",
+     "nameEn": "Soup dumplings",
+     "must": true
+    },
+    {
+     "name": "包子",
+     "nameEn": "Bao",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：小笼包、包子",
+    "Google reviewers often mention: Soup dumplings, Bao"
+   ]
+  },
+  {
+   "id": "x-sorihashiya",
+   "name": "Sorihashiya",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "拉面",
+   "address": "Moselstraße 25, 60329 Frankfurt am Main",
+   "lat": 50.1075292,
+   "lng": 8.6670417,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "拉面",
+     "nameEn": "Authentic ramen",
+     "must": true
+    },
+    {
+     "name": "手工面",
+     "nameEn": "Homemade noodles",
+     "must": true
+    },
+    {
+     "name": "泡菜",
+     "nameEn": "Kimchi",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "担担面",
+     "nameEn": "Tantanmen",
+     "orig": "Tan-Tan Men",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "员工餐盖饭",
+     "nameEn": "Makanai don",
+     "orig": "Makanai-Don",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ramen",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1841,
+    "checked": "2026-12",
+    "topics": [
+     "Gyokai Ramen (24)",
+     "Shoyu paitan ramen (7)",
+     "limited seating (4)",
+     "vegan options (64)",
+     "QR code ordering (35)",
+     "authentic ramen (43)",
+     "online ordering (42)",
+     "Umakara ramen (6)",
+     "Seafood ramen (8)",
+     "homemade noodles (14)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sorihashiya%20Moselstra%C3%9Fe%2025%2C%2060329%20Frankfurt%20am%20Main",
+    "quotes": [
+     "Good ramen, good atmosphere, good prices, good service.",
+     "Nice music, very tasty food and an overall very pleasant experience."
+    ],
+    "quotesZh": [
+     "拉面好，氛围好，价格好，服务好。",
+     "音乐好，菜非常好吃，整体体验非常愉快。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：中央火车站旁的日式拉面小店，旨辣拉面加溏心蛋叉烧",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F%20Sorihashiya"
+   },
+   "dishesTopic": [
+    {
+     "name": "拉面",
+     "nameEn": "Authentic ramen",
+     "must": true
+    },
+    {
+     "name": "手工面",
+     "nameEn": "Homemade noodles",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：拉面、手工面",
+    "Google reviewers often mention: Authentic ramen, Homemade noodles"
    ]
   },
   {
@@ -3799,6 +4261,325 @@
    "noteTopic": [
     "谷歌评论常提到：韩式炸鸡、韩式烤肉、自制柠檬水",
     "Google reviewers often mention: Korean fried chicken, Korean BBQ, Homemade lemonade"
+   ]
+  },
+  {
+   "id": "x-shiyue",
+   "name": "Mona & Shiyue Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "中餐",
+   "address": "Am Weingarten 14, 60487 Frankfurt am Main-Innenstadt II",
+   "lat": 50.1229306,
+   "lng": 8.647436,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "整只广式烧鸭",
+     "nameEn": "Whole Cantonese duck",
+     "orig": "Ganze Kantonesische Ente",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "麻婆豆腐",
+     "nameEn": "Mapo tofu",
+     "must": false
+    },
+    {
+     "name": "北京烤鸭",
+     "nameEn": "Peking Duck",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "大煮干丝",
+     "nameEn": "Shredded Tofu Soup",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蜜汁叉烧",
+     "nameEn": "Honey Glazed Barbecued Pork",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chinese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 54,
+    "checked": "2026-12",
+    "topics": [
+     "4-course Peking duck (9)",
+     "mapo tofu (2)",
+     "quiet atmosphere (3)",
+     "passages (2)",
+     "staff (2)",
+     "menu (2)",
+     "food (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mona%20%26%20Shiyue%20Restaurant%20Am%20Weingarten%2014%2C%2060487%20Frankfurt%20am%20Main-Innenstadt%20II",
+    "quotes": [
+     "Exceptional location, very friendly staff and exquisite food."
+    ],
+    "quotesZh": [
+     "位置出众，店员非常友好，菜精致。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：粤菜＋扬州菜，口味清爽；自制凤爪萝卜糕、煲仔饭、大煮干丝",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F%20Mona%20%26%20Shiyue%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "麻婆豆腐",
+     "nameEn": "Mapo tofu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：麻婆豆腐",
+    "Google reviewers often mention: Mapo tofu"
+   ]
+  },
+  {
+   "id": "x-nahar",
+   "name": "NAHAR",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Moroccan restaurant",
+   "address": "Hanauer Landstraße 160a, 60314 Frankfurt am Main",
+   "lat": 50.113122,
+   "lng": 8.7173204,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "鹰嘴豆泥",
+     "nameEn": "Hummus",
+     "must": true
+    },
+    {
+     "name": "海陆塔吉锅",
+     "nameEn": "Surf & turf tagine",
+     "orig": "Surf'n Turf Tajine",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "摩洛哥番茄扁豆汤",
+     "nameEn": "Harira soup",
+     "orig": "Harira Suppe",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "果仁蜜饼提拉米苏",
+     "nameEn": "Baklava Tiramisu",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "摩洛哥薄荷茶",
+     "nameEn": "Moroccan mint tea",
+     "orig": "Moroccan Mint Tea Kanne",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Moroccan",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 474,
+    "checked": "2026-12",
+    "topics": [
+     "tiramisu (15)",
+     "habibi bowl (4)",
+     "Royal Tajine (4)",
+     "hummus (13)",
+     "pitas (10)",
+     "iftar (7)",
+     "dubai chocolate tiramisu (3)",
+     "Moroccan mint tea pot (2)",
+     "vegan options (9)",
+     "cozy interior (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=NAHAR%20Hanauer%20Landstra%C3%9Fe%20160a%2C%2060314%20Frankfurt%20am%20Main",
+    "quotes": [
+     "The food was a mixture of meat and salad with hummus, and it was so tasty."
+    ],
+    "quotesZh": [
+     "菜是肉配沙拉和鹰嘴豆泥，太好吃了。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：摩洛哥餐厅，点了一桌没有踩雷",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F%20NAHAR"
+   },
+   "dishesTopic": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "鹰嘴豆泥",
+     "nameEn": "Hummus",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：提拉米苏、鹰嘴豆泥",
+    "Google reviewers often mention: Tiramisu, Hummus"
+   ]
+  },
+  {
+   "id": "x-mareblu",
+   "name": "Franco's Austernbar Mare Blu",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "海鲜",
+   "address": "Hasengasse 5-7, 60311 Frankfurt am Main",
+   "lat": 50.1125908,
+   "lng": 8.6827663,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "生蚝",
+     "nameEn": "Oysters",
+     "must": true
+    },
+    {
+     "name": "鱼汤",
+     "nameEn": "Fish soup",
+     "must": false
+    },
+    {
+     "name": "金枪鱼",
+     "nameEn": "Tuna",
+     "must": false
+    },
+    {
+     "name": "章鱼配海芦笋",
+     "nameEn": "Octopus with Samphire Sea Asparagus",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "刺身拼盘",
+     "nameEn": "Sashimi Selection",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "白鱼排",
+     "nameEn": "White Fish Filet",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Seafood",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 148,
+    "checked": "2026-12",
+    "topics": [
+     "seafood pasta (9)",
+     "oysters (22)",
+     "limited seating (3)",
+     "pasta calamaretti (3)",
+     "Spaghetti vongole (2)",
+     "Franco's special (2)",
+     "oyster bar (3)",
+     "octopus salad (2)",
+     "fish soup (2)",
+     "tuna (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Franco%27s%20Austernbar%20Mare%20Blu%20Hasengasse%205-7%2C%2060311%20Frankfurt%20am%20Main",
+    "quotes": [
+     "Food wise, love the oysters the most out all the dishes, very refreshing!",
+     "I ordered a portion of the octopus salad and was very glad I did."
+    ],
+    "quotesZh": [
+     "菜里最爱生蚝，非常清爽！",
+     "我点了一份章鱼沙拉，很庆幸点了。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：百年室内市集 Kleinmarkthalle 里的海鲜档，现点现煎海鲜拼盘",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F%20Franco%27s%20Austernbar%20Mare%20Blu"
+   },
+   "dishesTopic": [
+    {
+     "name": "生蚝",
+     "nameEn": "Oysters",
+     "must": true
+    },
+    {
+     "name": "鱼汤",
+     "nameEn": "Fish soup",
+     "must": false
+    },
+    {
+     "name": "金枪鱼",
+     "nameEn": "Tuna",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：生蚝、鱼汤、金枪鱼",
+    "Google reviewers often mention: Oysters, Fish soup, Tuna"
    ]
   },
   {
@@ -5376,6 +6157,132 @@
    ]
   },
   {
+   "id": "x-hoppenworth",
+   "name": "Hoppenworth & Ploch Café Altstadt",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Markt 22, 60311 Frankfurt am Main",
+   "lat": 50.1108663,
+   "lng": 8.6837324,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": true
+    },
+    {
+     "name": "手冲",
+     "nameEn": "Filter Coffee",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "司康",
+     "nameEn": "Scones",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot Cake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可塔朵",
+     "nameEn": "Cortado",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null,
+    "xhsSummary": "Recommended in popular Xiaohongshu notes"
+   },
+   "google": {
+    "rating": 4.3,
+    "count": 1306,
+    "checked": "2026-12",
+    "topics": [
+     "flat white (52)",
+     "outdoor seating (27)",
+     "pain au chocolat (19)",
+     "croissant (39)",
+     "seating (8)",
+     "cake (70)",
+     "pastries (43)",
+     "specialty coffee (14)",
+     "cube croissant (7)",
+     "espresso (23)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Hoppenworth%20%26%20Ploch%20Caf%C3%A9%20Altstadt%20Markt%2022%2C%2060311%20Frankfurt%20am%20Main",
+    "quotes": [
+     "Also works as a breakfast place with homemade buns, croissants, and pastries.",
+     "Great chai, coffee, wine and many vegan cakes."
+    ],
+    "quotesZh": [
+     "也可以吃早餐，有自制小面包、可颂和糕点。",
+     "印度奶茶、咖啡、葡萄酒都很棒，纯素蛋糕多。"
+    ]
+   },
+   "xhs": {
+    "summary": "小红书推荐：老城广场边的精品咖啡馆，咖啡豆不错，隔壁同名面包店也好",
+    "mentions": [],
+    "checked": "2026-12",
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F%20Hoppenworth%20%26%20Ploch%20Caf%C3%A9%20Altstadt"
+   },
+   "dishesTopic": [
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": true
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": false
+    },
+    {
+     "name": "酥皮点心",
+     "nameEn": "Pastries",
+     "must": false
+    },
+    {
+     "name": "精品咖啡",
+     "nameEn": "Specialty coffee",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Flat White、可颂、蛋糕",
+    "Google reviewers often mention: Flat white, Croissant, Cake"
+   ]
+  },
+  {
    "id": "le-petit-caf",
    "name": "Le Petit Café",
    "nameZh": "",
@@ -5683,6 +6590,124 @@
    "noteTopic": [
     "谷歌评论常提到：提拉米苏",
     "Google reviewers often mention: Tiramisu"
+   ]
+  },
+  {
+   "id": "roots-caf",
+   "name": "Roots Café",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡店",
+   "address": "Mainzer Landstraße 105, 60329 Frankfurt am Main",
+   "lat": 50.1085464,
+   "lng": 8.6588709,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
+     "must": true
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "馥芮白",
+     "nameEn": "Flat White",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可塔朵",
+     "nameEn": "Cortado",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "印度奶茶",
+     "nameEn": "Chai latte",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 388,
+    "checked": "2026-12",
+    "topics": [
+     "banana bread (15)",
+     "cake (48)",
+     "chai latte (7)",
+     "homemade cakes (6)",
+     "cozy cafe (8)",
+     "friendly owner (13)",
+     "atmosphere (67)",
+     "welcoming staff (11)",
+     "lemon cake (2)",
+     "hot chocolate (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Roots%20Caf%C3%A9%20Mainzer%20Landstra%C3%9Fe%20105%2C%2060329%20Frankfurt%20am%20Main",
+    "quotes": [
+     "The cappuccino from the freshly roasted beans tastes really good.",
+     "Super fair prices and perfect place for a quick coffee or small brunch!"
+    ],
+    "quotesZh": [
+     "新鲜烘焙豆子做的卡布奇诺真的好喝。",
+     "价格超公道，喝杯快咖啡或吃个小早午餐的完美地方！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E5%85%B0%E5%85%8B%E7%A6%8F%20Roots%20Caf%C3%A9"
+   },
+   "dishesTopic": [
+    {
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
+     "must": true
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": true
+    },
+    {
+     "name": "印度奶茶",
+     "nameEn": "Chai latte",
+     "must": false
+    },
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：香蕉面包、蛋糕、印度奶茶",
+    "Google reviewers often mention: Banana bread, Cake, Chai latte"
    ]
   },
   {
