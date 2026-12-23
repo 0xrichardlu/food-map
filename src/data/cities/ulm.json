@@ -11,6 +11,326 @@
  ],
  "shops": [
   {
+   "id": "m-bi-braud",
+   "name": "bi:braud",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "Kohlgasse 6, 89073 Ulm",
+   "lat": 48.3995699,
+   "lng": 9.9917369,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "素食套餐",
+     "nameEn": "Vegetarian menu",
+     "must": true
+    },
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "红点鲑",
+     "nameEn": "Char",
+     "orig": "Saibling",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "意式小馄饨",
+     "nameEn": "Tortellini",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鹿肉配蘑菇紫苏",
+     "nameEn": "Venison with mushroom & shiso",
+     "orig": "Hirsch Champignon Shiso",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "五道菜套餐",
+     "nameEn": "5-course menu",
+     "must": false
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 431,
+    "checked": "2026-12",
+    "topics": [
+     "petit fours (7)",
+     "vegetarian menu (14)",
+     "tortellini (3)",
+     "wine pairings (3)",
+     "5-course menu (4)",
+     "faux gras (2)",
+     "wine recommendation (7)",
+     "arctic char (6)",
+     "menu with meat (9)",
+     "friendly reception (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=bi%3Abraud%20Kohlgasse%206%2C%2089073%20Ulm",
+    "quotes": [
+     "Very convenient location, great food and a very friendly and attentive service."
+    ],
+    "quotesZh": [
+     "位置非常方便，菜很棒，服务非常友好周到。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E5%B0%94%E5%A7%86%20bi%3Abraud"
+   },
+   "dishesTopic": [
+    {
+     "name": "素食套餐",
+     "nameEn": "Vegetarian menu",
+     "must": true
+    },
+    {
+     "name": "五道菜套餐",
+     "nameEn": "5-course menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：素食套餐、五道菜套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Vegetarian menu, 5-course menu"
+   ]
+  },
+  {
+   "id": "m-seestern",
+   "name": "Restaurant Seestern Ulm",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代法餐",
+   "address": "Hotel LAGO, Friedrichsau 50, 89073 Ulm",
+   "lat": 48.412401,
+   "lng": 10.0131124,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "四道菜套餐",
+     "nameEn": "4-course menu",
+     "must": false
+    }
+   ],
+   "note": "米其林一星，谷歌评论常提到：四道菜套餐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern French",
+    "note": "MICHELIN 1 Star 2026. Google reviewers often mention: 4-course menu",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 48,
+    "checked": "2026-12",
+    "topics": [
+     "4-course menu (6)",
+     "non-alcoholic pairing (6)",
+     "Vegetarian Tuesday (2)",
+     "wine pairing (6)",
+     "masterpieces (2)",
+     "non-alcoholic beverages (11)",
+     "amuse-bouches (2)",
+     "gourmet cuisine (2)",
+     "value (6)",
+     "Valentine's Day (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Seestern%20Ulm%20Hotel%20LAGO%2C%20Friedrichsau%2050%2C%2089073%20Ulm"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E5%B0%94%E5%A7%86%20Restaurant%20Seestern%20Ulm"
+   },
+   "dishesTopic": [
+    {
+     "name": "四道菜套餐",
+     "nameEn": "4-course menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：四道菜套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: 4-course menu"
+   ]
+  },
+  {
+   "id": "m-stephans-stuben-by-marco-l",
+   "name": "Stephans Stuben by Marco Langer",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "创意料理",
+   "address": "Bahnhofstraße 65, 89231 Neu-Ulm",
+   "lat": 48.3968994,
+   "lng": 10.0090427,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "四道菜套餐",
+     "nameEn": "4-course menu",
+     "must": false
+    },
+    {
+     "name": "惊喜套餐",
+     "nameEn": "Surprise menu",
+     "must": false
+    },
+    {
+     "name": "素食套餐",
+     "nameEn": "Vegetarian menu",
+     "must": false
+    }
+   ],
+   "note": "米其林一星，谷歌评论常提到：四道菜套餐、惊喜套餐、素食套餐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Creative",
+    "note": "MICHELIN 1 Star 2026. Google reviewers often mention: 4-course menu, Surprise menu, Vegetarian menu",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 212,
+    "checked": "2026-12",
+    "topics": [
+     "Amuse-bouche (4)",
+     "roast beef with onions (3)",
+     "4-course menu (4)",
+     "surprise menu (4)",
+     "feast for the senses (2)",
+     "vegetarian menu (4)",
+     "feast for the eyes (2)",
+     "amuse-bouche (2)",
+     "wine selection (18)",
+     "sommelier (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Stephans%20Stuben%20by%20Marco%20Langer%20Bahnhofstra%C3%9Fe%2065%2C%2089231%20Neu-Ulm"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E5%B0%94%E5%A7%86%20Stephans%20Stuben%20by%20Marco%20Langer"
+   },
+   "dishesTopic": [
+    {
+     "name": "四道菜套餐",
+     "nameEn": "4-course menu",
+     "must": false
+    },
+    {
+     "name": "惊喜套餐",
+     "nameEn": "Surprise menu",
+     "must": false
+    },
+    {
+     "name": "素食套餐",
+     "nameEn": "Vegetarian menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：四道菜套餐、惊喜套餐、素食套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: 4-course menu, Surprise menu, Vegetarian menu"
+   ]
+  },
+  {
+   "id": "m-edda-brasserie",
+   "name": "Edda Brasserie",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "时令料理",
+   "address": "Platzgasse 26, 89073 Ulm",
+   "lat": 48.4010746,
+   "lng": 9.9912016,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "土豆沙拉",
+     "nameEn": "Potato salad",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐，谷歌评论常提到：土豆沙拉",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Seasonal",
+    "note": "MICHELIN Selected 2026. Google reviewers often mention: Potato salad",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 209,
+    "checked": "2026-12",
+    "topics": [
+     "Wiener Schnitzel with potato salad (8)",
+     "roast beef with onions (7)",
+     "Maultaschen (7)",
+     "potato salad (7)",
+     "mussels and fries (6)",
+     "buffalo tartare (3)",
+     "Wine list (20)",
+     "octopus salad (2)",
+     "dips (6)",
+     "Crémant (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Edda%20Brasserie%20Platzgasse%2026%2C%2089073%20Ulm"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E5%B0%94%E5%A7%86%20Edda%20Brasserie"
+   },
+   "dishesTopic": [
+    {
+     "name": "土豆沙拉",
+     "nameEn": "Potato salad",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：土豆沙拉",
+    "MICHELIN Selected 2026. Google reviewers often mention: Potato salad"
+   ]
+  },
+  {
    "id": "haberfelder-im-ulmer-wirtsha",
    "name": "Haberfelder im Ulmer Wirtshaus",
    "nameZh": "",
@@ -217,6 +537,144 @@
    ]
   },
   {
+   "id": "gaststtte-krone",
+   "name": "Gaststätte Krone",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "德国菜",
+   "address": "Kronengasse 4, 89073 Ulm",
+   "lat": 48.3961404,
+   "lng": 9.9919475,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "奶酪面疙瘩",
+     "nameEn": "Käsespätzle",
+     "must": true
+    },
+    {
+     "name": "意式奶冻",
+     "nameEn": "Panna cotta",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：奶酪面疙瘩、意式奶冻",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "German",
+    "note": "Google reviewers often mention: Käsespätzle, Panna cotta",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 897,
+    "checked": "2026-12",
+    "topics": [
+     "Swabian cuisine (15)",
+     "Maultaschen (14)",
+     "vaulted cellar (8)",
+     "roast beef with onions (15)",
+     "courtyard (11)",
+     "Käsespätzle (14)",
+     "panna cotta (4)",
+     "pikeperch (3)",
+     "cauliflower steak (2)",
+     "pancake soup (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gastst%C3%A4tte%20Krone%20Kronengasse%204%2C%2089073%20Ulm"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E5%B0%94%E5%A7%86%20Gastst%C3%A4tte%20Krone"
+   },
+   "dishesTopic": [
+    {
+     "name": "奶酪面疙瘩",
+     "nameEn": "Käsespätzle",
+     "must": true
+    },
+    {
+     "name": "意式奶冻",
+     "nameEn": "Panna cotta",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：奶酪面疙瘩、意式奶冻",
+    "Google reviewers often mention: Käsespätzle, Panna cotta"
+   ]
+  },
+  {
+   "id": "restaurant-fischerheim-im-do",
+   "name": "Restaurant Fischerheim im Donautal Ulm",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "施瓦本菜",
+   "address": "Am Sandhaken 25, 89079 Ulm",
+   "lat": 48.3665034,
+   "lng": 9.9641359,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤猪肉",
+     "nameEn": "Roast pork",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：烤猪肉",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Swabian",
+    "note": "Google reviewers often mention: Roast pork",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 800,
+    "checked": "2026-12",
+    "topics": [
+     "all-you-can-eat spareribs (10)",
+     "trout (3)",
+     "BBQ huts (2)",
+     "pork cheeks (2)",
+     "location on the Danube (3)",
+     "roast pork (3)",
+     "quiet location (8)",
+     "Berg beer (2)",
+     "generous portions (4)",
+     "Amuse-bouche (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Fischerheim%20im%20Donautal%20Ulm%20Am%20Sandhaken%2025%2C%2089079%20Ulm"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E5%B0%94%E5%A7%86%20Restaurant%20Fischerheim%20im%20Donautal%20Ulm"
+   },
+   "dishesTopic": [
+    {
+     "name": "烤猪肉",
+     "nameEn": "Roast pork",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤猪肉",
+    "Google reviewers often mention: Roast pork"
+   ]
+  },
+  {
    "id": "gaststuben-im-zunfthaus-der-",
    "name": "Gaststuben im Zunfthaus der Schiffleute",
    "nameZh": "",
@@ -314,6 +772,174 @@
    "noteTopic": [
     "谷歌评论常提到：奶酪面疙瘩",
     "Google reviewers often mention: Käsespätzle"
+   ]
+  },
+  {
+   "id": "herrenkeller",
+   "name": "Herrenkeller",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "施瓦本菜",
+   "address": "Herrenkellergasse 4, 89073 Ulm",
+   "lat": 48.400138,
+   "lng": 9.9914361,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "牛脸肉",
+     "nameEn": "Beef cheeks",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：牛脸肉",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Swabian",
+    "note": "Google reviewers often mention: Beef cheeks",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1223,
+    "checked": "2026-12",
+    "topics": [
+     "Swabian tapas (66)",
+     "outdoor area (9)",
+     "beef cheeks (9)",
+     "Lentils with spätzle (9)",
+     "vegan maultaschen (4)",
+     "Krautkrapfen (4)",
+     "Swabian classics (4)",
+     "swabian meat-filled ravioli (2)",
+     "vegan dish (7)",
+     "friendly waitstaff (18)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Herrenkeller%20Herrenkellergasse%204%2C%2089073%20Ulm"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E5%B0%94%E5%A7%86%20Herrenkeller"
+   },
+   "dishesTopic": [
+    {
+     "name": "牛脸肉",
+     "nameEn": "Beef cheeks",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：牛脸肉",
+    "Google reviewers often mention: Beef cheeks"
+   ]
+  },
+  {
+   "id": "barfer-hausbrauerei-ulm",
+   "name": "Barfüßer Hausbrauerei Ulm",
+   "nameZh": "",
+   "category": "german",
+   "cuisine": "餐厅",
+   "address": "Neue Str. 87-89, 89073 Ulm",
+   "lat": 48.3976974,
+   "lng": 9.9938806,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "奶酪面疙瘩",
+     "nameEn": "Käsespätzle",
+     "must": true
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    },
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": false
+    },
+    {
+     "name": "皇帝煎饼",
+     "nameEn": "Kaiserschmarrn",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：烤猪肘、奶酪面疙瘩、炸肉排",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google reviewers often mention: Pork knuckle, Käsespätzle, Schnitzel",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 7390,
+    "checked": "2026-12",
+    "topics": [
+     "pork knuckle (127)",
+     "Käsespätzle (90)",
+     "outdoor area (14)",
+     "schnitzel (74)",
+     "roast beef with onions (35)",
+     "flammkuchen (21)",
+     "Kaiserschmarrn (15)",
+     "Maultaschen (19)",
+     "bread dumpling (18)",
+     "Swabian cuisine (21)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Barf%C3%BC%C3%9Fer%20Hausbrauerei%20Ulm%20Neue%20Str.%2087-89%2C%2089073%20Ulm"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E5%B0%94%E5%A7%86%20Barf%C3%BC%C3%9Fer%20Hausbrauerei%20Ulm"
+   },
+   "dishesTopic": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "奶酪面疙瘩",
+     "nameEn": "Käsespätzle",
+     "must": true
+    },
+    {
+     "name": "炸肉排",
+     "nameEn": "Schnitzel",
+     "must": false
+    },
+    {
+     "name": "火焰薄饼",
+     "nameEn": "Flammkuchen",
+     "must": false
+    },
+    {
+     "name": "皇帝煎饼",
+     "nameEn": "Kaiserschmarrn",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤猪肘、奶酪面疙瘩、炸肉排",
+    "Google reviewers often mention: Pork knuckle, Käsespätzle, Schnitzel"
    ]
   },
   {
@@ -525,6 +1151,70 @@
    ]
   },
   {
+   "id": "cc-sushi-and-bowls-ulm",
+   "name": "CôCô - Sushi and Bowls Ulm",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "Frauenstraße 65, 89073 Ulm",
+   "lat": 48.4019298,
+   "lng": 9.9965132,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：香酥鸭",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": "Google reviewers often mention: Crispy duck",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 482,
+    "checked": "2026-12",
+    "topics": [
+     "homemade lemonades (3)",
+     "Hokkaido Curry Bowl with Duck (2)",
+     "outdoor area (11)",
+     "crispy duck (2)",
+     "elderflower iced tea (2)",
+     "Coziness (2)",
+     "ginger lime (2)",
+     "polite waiter (2)",
+     "deep-fried sushi (2)",
+     "food presentation (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=C%C3%B4C%C3%B4%20-%20Sushi%20and%20Bowls%20Ulm%20Frauenstra%C3%9Fe%2065%2C%2089073%20Ulm"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E5%B0%94%E5%A7%86%20C%C3%B4C%C3%B4%20-%20Sushi%20and%20Bowls%20Ulm"
+   },
+   "dishesTopic": [
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：香酥鸭",
+    "Google reviewers often mention: Crispy duck"
+   ]
+  },
+  {
    "id": "floa-vietnamese-tapas-ulm-as",
    "name": "FLOA - vietnamese tapas Ulm (asiatisches Restaurant)",
    "nameZh": "",
@@ -632,6 +1322,70 @@
    "noteTopic": [
     "谷歌评论常提到：Tapas、五花肉",
     "Google reviewers often mention: Tapas, Pork belly"
+   ]
+  },
+  {
+   "id": "hoi-an-restaurant-ulm",
+   "name": "Hoi An Restaurant Ulm",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "Herdbruckerstraße 20, 89073 Ulm",
+   "lat": 48.3962063,
+   "lng": 9.9950458,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：香酥鸭",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": "Google reviewers often mention: Crispy duck",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 430,
+    "checked": "2026-12",
+    "topics": [
+     "view of the Danube (39)",
+     "Vietnamese lemonade (2)",
+     "crispy duck (2)",
+     "outdoor area (12)",
+     "fried rice with shrimp (2)",
+     "terrace (7)",
+     "crisp vegetables (3)",
+     "Open continuously (2)",
+     "idyllic location (2)",
+     "spontaneous visit (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Hoi%20An%20Restaurant%20Ulm%20Herdbruckerstra%C3%9Fe%2020%2C%2089073%20Ulm"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E5%B0%94%E5%A7%86%20Hoi%20An%20Restaurant%20Ulm"
+   },
+   "dishesTopic": [
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：香酥鸭",
+    "Google reviewers often mention: Crispy duck"
    ]
   },
   {
@@ -750,6 +1504,134 @@
    ]
   },
   {
+   "id": "sakura-sushi-ulm",
+   "name": "Sakura Sushi Ulm",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "Donaustraße 14, 89073 Ulm",
+   "lat": 48.3962758,
+   "lng": 9.9957307,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.6 分（675 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": "Google 4.6 (675 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 675,
+    "checked": "2026-12",
+    "topics": [
+     "sakura platter (2)",
+     "fresh preparation (21)",
+     "classic sushi (4)",
+     "Japanese flair (2)",
+     "welcoming staff (4)",
+     "atmosphere (56)",
+     "special requests (3)",
+     "jasmine tea (2)",
+     "Pickup (5)",
+     "sushi quality (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sakura%20Sushi%20Ulm%20Donaustra%C3%9Fe%2014%2C%2089073%20Ulm"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E5%B0%94%E5%A7%86%20Sakura%20Sushi%20Ulm"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（675 条评价）",
+    "Google 4.6 (675 reviews)"
+   ]
+  },
+  {
+   "id": "kon-ya-sushi",
+   "name": "Kon-Ya Sushi",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "Rosengasse 19, 89073 Ulm",
+   "lat": 48.4010526,
+   "lng": 9.9959467,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 658,
+    "checked": "2026-12",
+    "topics": [
+     "veggie futomaki (2)",
+     "fresh preparation (20)",
+     "authentic sushi (4)",
+     "bento menus (6)",
+     "vegan options (5)",
+     "lovingly presented (3)",
+     "food pickup (2)",
+     "delicious sushi (4)",
+     "friendly staff (112)",
+     "atmosphere (34)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kon-Ya%20Sushi%20Rosengasse%2019%2C%2089073%20Ulm"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E5%B0%94%E5%A7%86%20Kon-Ya%20Sushi"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
    "id": "asia-van-asiatisches-restaur",
    "name": "Showa Izakaya",
    "nameZh": "",
@@ -815,6 +1697,149 @@
    "noteTopic": [
     "谷歌评论常提到：毛豆",
     "Google reviewers often mention: Edamame"
+   ]
+  },
+  {
+   "id": "m-treibgut",
+   "name": "Treibgut Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "现代料理",
+   "address": "Friedrichsau 50, 89073 Ulm",
+   "lat": 48.4123124,
+   "lng": 10.0130132,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "维也纳炸小牛排",
+     "nameEn": "Wiener Schnitzel",
+     "must": false
+    },
+    {
+     "name": "土豆沙拉",
+     "nameEn": "Potato salad",
+     "must": false
+    },
+    {
+     "name": "南瓜汤",
+     "nameEn": "Pumpkin soup",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐，谷歌评论常提到：维也纳炸小牛排、土豆沙拉、南瓜汤",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026. Google reviewers often mention: Wiener Schnitzel, Potato salad, Pumpkin soup",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 180,
+    "checked": "2026-12",
+    "topics": [
+     "lake view (9)",
+     "roast beef with onions (6)",
+     "lakeside terrace (3)",
+     "saddle of venison (2)",
+     "Wiener Schnitzel (3)",
+     "chestnut soup (2)",
+     "potato salad (2)",
+     "cloakroom (2)",
+     "fine dining (2)",
+     "pumpkin soup (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Treibgut%20Restaurant%20Friedrichsau%2050%2C%2089073%20Ulm"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E5%B0%94%E5%A7%86%20Treibgut%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "维也纳炸小牛排",
+     "nameEn": "Wiener Schnitzel",
+     "must": false
+    },
+    {
+     "name": "土豆沙拉",
+     "nameEn": "Potato salad",
+     "must": false
+    },
+    {
+     "name": "南瓜汤",
+     "nameEn": "Pumpkin soup",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：维也纳炸小牛排、土豆沙拉、南瓜汤",
+    "MICHELIN Selected 2026. Google reviewers often mention: Wiener Schnitzel, Potato salad, Pumpkin soup"
+   ]
+  },
+  {
+   "id": "m-ami",
+   "name": "AMI Ulm",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "时令料理",
+   "address": "Klosterhof 41, 89077 Ulm",
+   "lat": 48.3967849,
+   "lng": 9.9545259,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐，谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Seasonal",
+    "note": "MICHELIN Selected 2026. Google reviewers often mention: House specialties (see Google review topics)",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 15,
+    "checked": "2026-12",
+    "topics": [
+     "kitchens (2)",
+     "nice evening (3)",
+     "aisles (2)",
+     "criticism (2)",
+     "menu (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=AMI%20Ulm%20Klosterhof%2041%2C%2089077%20Ulm"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E5%B0%94%E5%A7%86%20AMI%20Ulm"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "MICHELIN Selected 2026. Google reviewers often mention: House specialties (see Google review topics)"
    ]
   },
   {
@@ -928,6 +1953,70 @@
    "noteTopic": [
     "谷歌评论常提到：羊排、红薯条、素汉堡",
     "Google reviewers often mention: Lamb chops, Sweet potato fries, Veggie burger"
+   ]
+  },
+  {
+   "id": "marrakech-argana-restaurant",
+   "name": "Marrakech Argana Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Moroccan restaurant",
+   "address": "Olgastraße 91, 89073 Ulm",
+   "lat": 48.4016897,
+   "lng": 9.989485,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.9 分（1,405 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Moroccan",
+    "note": "Google 4.9 (1,405 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1405,
+    "checked": "2026-12",
+    "topics": [
+     "friendly owner (119)",
+     "aperitif on the house (7)",
+     "friendly boss (27)",
+     "fresh ingredients (57)",
+     "kefta tagine (4)",
+     "tagine with prawns (3)",
+     "cozy restaurant (28)",
+     "authentic food (65)",
+     "friendly host (22)",
+     "espresso on the house (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Marrakech%20Argana%20Restaurant%20Olgastra%C3%9Fe%2091%2C%2089073%20Ulm"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E5%B0%94%E5%A7%86%20Marrakech%20Argana%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（1,405 条评价）",
+    "Google 4.9 (1,405 reviews)"
    ]
   },
   {
@@ -2102,6 +3191,110 @@
    ]
   },
   {
+   "id": "caf-kammerzelt-kaffee-genuss",
+   "name": "Café Kammerzelt - Kaffee & Genuss",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Kohlgasse 4, 89073 Ulm",
+   "lat": 48.3995514,
+   "lng": 9.9915619,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "苹果卷",
+     "nameEn": "Apple strudel",
+     "must": true
+    },
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "must": false
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：卡布奇诺、苹果卷、热巧克力",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": "Google reviewers often mention: Cappuccino, Apple strudel, Hot chocolate",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 596,
+    "checked": "2026-12",
+    "topics": [
+     "view of Ulm Minster (12)",
+     "cappuccino (33)",
+     "cozy cafe (47)",
+     "view of the cathedral (4)",
+     "apple strudel (9)",
+     "Kammerzelt (6)",
+     "hot chocolate (16)",
+     "tiramisu (6)",
+     "croissant (10)",
+     "cake (29)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Kammerzelt%20-%20Kaffee%20%26%20Genuss%20Kohlgasse%204%2C%2089073%20Ulm"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E5%B0%94%E5%A7%86%20Caf%C3%A9%20Kammerzelt%20-%20Kaffee%20%26%20Genuss"
+   },
+   "dishesTopic": [
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "苹果卷",
+     "nameEn": "Apple strudel",
+     "must": true
+    },
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "must": false
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：卡布奇诺、苹果卷、热巧克力",
+    "Google reviewers often mention: Cappuccino, Apple strudel, Hot chocolate"
+   ]
+  },
+  {
    "id": "bckerei-kunath",
    "name": "Bäckerei Kunath",
    "nameZh": "",
@@ -2197,6 +3390,80 @@
    "noteTopic": [
     "谷歌评论常提到：碱水结、小面包、可颂",
     "Google reviewers often mention: Pretzels, Bread rolls, Croissants"
+   ]
+  },
+  {
+   "id": "brotreform",
+   "name": "BrotReform",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "面包房",
+   "address": "Sterngasse 1, 89073 Ulm",
+   "lat": 48.4000717,
+   "lng": 9.9889914,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon rolls",
+     "must": true
+    },
+    {
+     "name": "碱水结",
+     "nameEn": "Pretzels",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：肉桂卷、碱水结",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bakery",
+    "note": "Google reviewers often mention: Cinnamon rolls, Pretzels",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 210,
+    "checked": "2026-12",
+    "topics": [
+     "cinnamon rolls (16)",
+     "wood-fired oven (7)",
+     "rye bread (5)",
+     "raisin bun (3)",
+     "pretzels (5)",
+     "fresh bread (5)",
+     "long-fermented doughs (2)",
+     "Alsatian (2)",
+     "nut bread (3)",
+     "honest bread (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=BrotReform%20Sterngasse%201%2C%2089073%20Ulm"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%8C%E5%B0%94%E5%A7%86%20BrotReform"
+   },
+   "dishesTopic": [
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon rolls",
+     "must": true
+    },
+    {
+     "name": "碱水结",
+     "nameEn": "Pretzels",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：肉桂卷、碱水结",
+    "Google reviewers often mention: Cinnamon rolls, Pretzels"
    ]
   },
   {
