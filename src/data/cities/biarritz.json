@@ -594,6 +594,108 @@
    ]
   },
   {
+   "id": "a-la-bonne-franquette",
+   "name": "A la bonne Franquette",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "Southwest France restaurant",
+   "address": "10 Av. de la Gare, 64200 Biarritz",
+   "lat": 43.4780634,
+   "lng": -1.5566738,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "巧克力慕斯",
+     "nameEn": "Chocolate mousse",
+     "must": true
+    },
+    {
+     "name": "西冷牛排",
+     "nameEn": "Sirloin steak",
+     "orig": "Faux Filet",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巴斯克沙拉",
+     "nameEn": "Basque salad",
+     "orig": "Salade Basque",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸭胸",
+     "nameEn": "Duck breast",
+     "must": false
+    },
+    {
+     "name": "黄油焗蜗牛",
+     "nameEn": "Snails with Butter",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "桑格利亚酒",
+     "nameEn": "Sangria",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Southwest France",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 864,
+    "checked": "2026-12",
+    "topics": [
+     "friendly owners (56)",
+     "chocolate mousse (9)",
+     "warm atmosphere (61)",
+     "duck breast (4)",
+     "Basque burger (4)",
+     "white sangria (3)",
+     "homemade mayonnaise (3)",
+     "daily special (41)",
+     "homemade desserts (17)",
+     "staff friendliness (20)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=A%20la%20bonne%20Franquette%2010%20Av.%20de%20la%20Gare%2C%2064200%20Biarritz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20A%20la%20bonne%20Franquette"
+   },
+   "dishesTopic": [
+    {
+     "name": "巧克力慕斯",
+     "nameEn": "Chocolate mousse",
+     "must": true
+    },
+    {
+     "name": "鸭胸",
+     "nameEn": "Duck breast",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：巧克力慕斯、鸭胸",
+    "Google reviewers often mention: Chocolate mousse, Duck breast"
+   ]
+  },
+  {
    "id": "am-btz-restaurant",
    "name": "AM (BTZ) RESTAURANT",
    "nameZh": "",
@@ -934,67 +1036,97 @@
    ]
   },
   {
-   "id": "haragia",
-   "name": "Haragia",
+   "id": "bistrot-zingu",
+   "name": "Bistrot Zingué",
    "nameZh": "",
    "category": "french",
-   "cuisine": "法国菜",
-   "address": "26 Rue Gambetta, 64200 Biarritz",
-   "lat": 43.4813592,
-   "lng": -1.5631789,
-   "price": "€€€",
+   "cuisine": "小酒馆 Bistro",
+   "address": "5 Av. de la Gare, 64200 Biarritz",
+   "lat": 43.478127,
+   "lng": -1.5571376,
+   "price": "€€",
    "dishes": [
     {
-     "name": "巧克力慕斯",
-     "nameEn": "Chocolate mousse",
-     "must": false
+     "name": "每日鲜鱼",
+     "nameEn": "Fish of the day",
+     "orig": "Poisson Du Jour",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力拿破仑",
+     "nameEn": "Chocolate mille-feuille",
+     "orig": "Milles Feuilles Au Chocolat",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "组合拼盘",
+     "nameEn": "Combination plate",
+     "orig": "Plato Combinado",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "咖啡配小甜点",
+     "nameEn": "Café gourmand",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：巧克力慕斯",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "French",
-    "note": "Google reviewers often mention: Chocolate mousse",
+    "cuisine": "Bistro",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
    },
    "google": {
-    "rating": 4.6,
-    "count": 497,
+    "rating": 4.8,
+    "count": 365,
     "checked": "2026-12",
     "topics": [
-     "Rib of beef (96)",
-     "chorizo (14)",
-     "Galician prime rib (5)",
-     "grilled meat (10)",
-     "veal chop (3)",
-     "côte de bœuf (2)",
-     "choice of rib of beef (2)",
-     "quality meat (8)",
-     "homemade fries (4)",
-     "chocolate mousse (2)"
+     "daily special (19)",
+     "Veal sweetbread (6)",
+     "hearty dishes (17)",
+     "quality dishes (7)",
+     "terrace (9)",
+     "friendly team (13)",
+     "fish and chips (6)",
+     "welcoming staff (14)",
+     "homemade (16)",
+     "homemade jam (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Haragia%2026%20Rue%20Gambetta%2C%2064200%20Biarritz"
+    "url": "https://www.google.com/maps/search/?api=1&query=Bistrot%20Zingu%C3%A9%205%20Av.%20de%20la%20Gare%2C%2064200%20Biarritz"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20Haragia"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20Bistrot%20Zingu%C3%A9"
    },
    "dishesTopic": [
     {
-     "name": "巧克力慕斯",
-     "nameEn": "Chocolate mousse",
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
      "must": false
     }
    ],
    "noteTopic": [
-    "谷歌评论常提到：巧克力慕斯",
-    "Google reviewers often mention: Chocolate mousse"
+    "谷歌 4.8 分（365 条评价）",
+    "Google 4.8 (365 reviews)"
    ]
   },
   {
@@ -1186,6 +1318,200 @@
    ]
   },
   {
+   "id": "gatxi",
+   "name": "GATXI",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "韩餐",
+   "address": "4 Rue Jean Bart, 64200 Biarritz",
+   "lat": 43.48103,
+   "lng": -1.5582271,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "甜点",
+     "nameEn": "Desserts",
+     "must": true
+    },
+    {
+     "name": "抹茶奶油泡芙",
+     "nameEn": "Matcha cream puff",
+     "orig": "Chou À la Crème Matcha",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "韩式生菜包肉",
+     "nameEn": "Ssam",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "小菜",
+     "nameEn": "Banchan",
+     "must": false
+    },
+    {
+     "name": "黑芝麻泡芙",
+     "nameEn": "Black sesame cream puff",
+     "orig": "Black Sesame Cream Puff Dessert",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉套餐",
+     "nameEn": "Beef Set Meal",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 123,
+    "checked": "2026-12",
+    "topics": [
+     "authentic Korean cuisine (5)",
+     "banchan (2)",
+     "desserts (25)",
+     "Gatxi experience (2)",
+     "wine list (9)",
+     "cozy atmosphere (2)",
+     "authentic food (6)",
+     "hearty food (3)",
+     "fresh products (4)",
+     "pleasant staff (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=GATXI%204%20Rue%20Jean%20Bart%2C%2064200%20Biarritz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20GATXI"
+   },
+   "dishesTopic": [
+    {
+     "name": "小菜",
+     "nameEn": "Banchan",
+     "must": false
+    },
+    {
+     "name": "甜点",
+     "nameEn": "Desserts",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：小菜、甜点",
+    "Google reviewers often mention: Banchan, Desserts"
+   ]
+  },
+  {
+   "id": "moris",
+   "name": "MORI’S",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "57 Av. de Verdun, 64200 Biarritz",
+   "lat": 43.4819975,
+   "lng": -1.5534519,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "猪肉鸡蛋拉面",
+     "nameEn": "Pork and egg ramen",
+     "orig": "Ramen Con Huevo Y Cerdo",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力慕斯",
+     "nameEn": "Chocolate mousse",
+     "must": false
+    },
+    {
+     "name": "馄饨",
+     "nameEn": "Wonton",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉拉面",
+     "nameEn": "Chicken ramen",
+     "orig": "Bol de Ramen Au Poulet",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "照烧鸡",
+     "nameEn": "Teriyaki chicken",
+     "orig": "Poulet Teriyaki",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 143,
+    "checked": "2026-12",
+    "topics": [
+     "chocolate mousse (4)",
+     "French-Japanese restaurant (11)",
+     "finesse of the dishes (8)",
+     "chicken karaage (2)",
+     "minimalist menu (4)",
+     "minimalist decor (3)",
+     "vegetarian platter (2)",
+     "fried pork (3)",
+     "refined cuisine (10)",
+     "Japanese finesse (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=MORI%E2%80%99S%2057%20Av.%20de%20Verdun%2C%2064200%20Biarritz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20MORI%E2%80%99S"
+   },
+   "dishesTopic": [
+    {
+     "name": "巧克力慕斯",
+     "nameEn": "Chocolate mousse",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：巧克力慕斯",
+    "Google reviewers often mention: Chocolate mousse"
+   ]
+  },
+  {
    "id": "we-love",
    "name": "WE LOVE",
    "nameZh": "",
@@ -1260,6 +1586,111 @@
    ]
   },
   {
+   "id": "oko-restaurant-cocktails-bar",
+   "name": "OKO - Restaurant & Cocktails Bar",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲融合菜",
+   "address": "5 Rue du Ctre, 64200 Biarritz",
+   "lat": 43.4806042,
+   "lng": -1.5622429,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "韩式炸鸡",
+     "nameEn": "Korean fried chicken",
+     "must": false
+    },
+    {
+     "name": "泰式绿咖喱",
+     "nameEn": "Green curry",
+     "must": false
+    },
+    {
+     "name": "炒饭",
+     "nameEn": "Fried Rice",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鱿鱼",
+     "nameEn": "Squid",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "脏脏印度奶茶鸡尾酒",
+     "nameEn": "Dirty Chai Cocktail",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian fusion",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 417,
+    "checked": "2026-12",
+    "topics": [
+     "DJ set (6)",
+     "Crying tiger (5)",
+     "pleasant setting (15)",
+     "gyoza (11)",
+     "dragon roll (4)",
+     "korean fried chicken (3)",
+     "dishes to share (4)",
+     "refined cuisine (11)",
+     "pleasant staff (14)",
+     "green curry (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=OKO%20-%20Restaurant%20%26%20Cocktails%20Bar%205%20Rue%20du%20Ctre%2C%2064200%20Biarritz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20OKO%20-%20Restaurant%20%26%20Cocktails%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "韩式炸鸡",
+     "nameEn": "Korean fried chicken",
+     "must": false
+    },
+    {
+     "name": "泰式绿咖喱",
+     "nameEn": "Green curry",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：煎饺、韩式炸鸡、泰式绿咖喱",
+    "Google reviewers often mention: Gyoza, Korean fried chicken, Green curry"
+   ]
+  },
+  {
    "id": "apres-demain",
    "name": "APRES DEMAIN",
    "nameZh": "",
@@ -1321,6 +1752,290 @@
    "noteTopic": [
     "谷歌 4.9 分（1,310 条评价）",
     "Google 4.9 (1,310 reviews)"
+   ]
+  },
+  {
+   "id": "restaurant-vegan-le-jardin",
+   "name": "Restaurant Vegan Le Jardin",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "纯素餐厅",
+   "address": "4 Av. Jaulerry, 64200 Biarritz",
+   "lat": 43.4806536,
+   "lng": -1.5600613,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "熔岩巧克力蛋糕",
+     "nameEn": "Chocolate fondant",
+     "orig": "Fondant Au Chocolat",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "面筋",
+     "nameEn": "Seitan",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巴斯克蛋糕",
+     "nameEn": "Basque cake",
+     "orig": "Gâteau Basque",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "纯素焦糖炖蛋",
+     "nameEn": "Vegan crème brûlée",
+     "orig": "Vegan Crème Brûlée Dessert",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Crème brûlée",
+     "must": false
+    },
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad Thai",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vegan",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 590,
+    "checked": "2026-12",
+    "topics": [
+     "crème brûlée (6)",
+     "Chocolate fondant (10)",
+     "pleasant setting (5)",
+     "homemade (16)",
+     "friendly owners (25)",
+     "welcoming managers (9)",
+     "Basque cake (3)",
+     "Pad Thai (6)",
+     "cheesecake (5)",
+     "original dishes (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Vegan%20Le%20Jardin%204%20Av.%20Jaulerry%2C%2064200%20Biarritz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20Restaurant%20Vegan%20Le%20Jardin"
+   },
+   "dishesTopic": [
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Crème brûlée",
+     "must": false
+    },
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad Thai",
+     "must": false
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：焦糖布丁、泰式炒河粉、芝士蛋糕",
+    "Google reviewers often mention: Crème brûlée, Pad Thai, Cheesecake"
+   ]
+  },
+  {
+   "id": "le-cab-biarritz-le-comptoir-",
+   "name": "LE CAB Biarritz - Le comptoir à burger",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "汉堡",
+   "address": "62 Rue Gambetta, 64200 Biarritz",
+   "lat": 43.4794886,
+   "lng": -1.5642848,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "自制薯片",
+     "nameEn": "Homemade crisps",
+     "orig": "Chips Maison À Notre Manière",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "切达芝士薯条",
+     "nameEn": "Cheddar fries",
+     "orig": "Patatas Fritas Con Salsa Cheddar",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "能多益曲奇提拉米苏",
+     "nameEn": "Nutella cookie tiramisu",
+     "orig": "Tiramisu Cookies Nutella",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巴斯克苹果酒",
+     "nameEn": "Basque cider",
+     "orig": "Kupela Cidre Basque",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hamburger",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1946,
+    "checked": "2026-12",
+    "topics": [
+     "house-made chips (125)",
+     "tiramisu (36)",
+     "foie gras burger (15)",
+     "homemade fries (19)",
+     "pleasant staff (77)",
+     "original burgers (13)",
+     "homemade sauces (14)",
+     "local products (37)",
+     "Thai burger (7)",
+     "hearty burgers (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=LE%20CAB%20Biarritz%20-%20Le%20comptoir%20%C3%A0%20burger%2062%20Rue%20Gambetta%2C%2064200%20Biarritz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20LE%20CAB%20Biarritz%20-%20Le%20comptoir%20%C3%A0%20burger"
+   },
+   "dishesTopic": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：提拉米苏",
+    "Google reviewers often mention: Tiramisu"
+   ]
+  },
+  {
+   "id": "xuxu-100-vegan-bio-sans-glut",
+   "name": "XUXU 100% vegan, bio, sans gluten strict et fait maison",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "纯素餐厅",
+   "address": "8 bis Av. de la Reine Nathalie, 64200 Biarritz",
+   "lat": 43.484455,
+   "lng": -1.5485964,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "覆盆子蛋奶挞",
+     "nameEn": "Raspberry Flan",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "扬州炒饭",
+     "nameEn": "Cantonese rice",
+     "orig": "Arroz Cantonés",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "罗勒烤桃芝士蛋糕",
+     "nameEn": "Basil cheesecake with roasted peaches",
+     "orig": "Cheesecake Basilic Peches Roties",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vegan",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 424,
+    "checked": "2026-12",
+    "topics": [
+     "cheesecake (20)",
+     "gluten-free (41)",
+     "friendly atmosphere (29)",
+     "organic products (19)",
+     "seasonal products (22)",
+     "original dishes (14)",
+     "chocolate fondant (3)",
+     "delicious dishes (16)",
+     "food presentation (10)",
+     "local products (15)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=XUXU%20100%25%20vegan%2C%20bio%2C%20sans%20gluten%20strict%20et%20fait%20maison%208%20bis%20Av.%20de%20la%20Reine%20Nathalie%2C%2064200%20Biarritz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20XUXU%20100%25%20vegan%2C%20bio%2C%20sans%20gluten%20strict%20et%20fait%20maison"
+   },
+   "dishesTopic": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：芝士蛋糕",
+    "Google reviewers often mention: Cheesecake"
    ]
   },
   {
@@ -1398,436 +2113,79 @@
    ]
   },
   {
-   "id": "saline-ceviche-bar",
-   "name": "Saline Ceviche Bar",
+   "id": "pizzeria-maysan",
+   "name": "Pizzeria Maysan",
    "nameZh": "",
    "category": "world",
-   "cuisine": "融合菜",
-   "address": "62 Rue Gambetta, 64200 Biarritz",
-   "lat": 43.479554,
-   "lng": -1.564215,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "酸橘汁腌鱼",
-     "nameEn": "Ceviche",
-     "must": true
-    },
-    {
-     "name": "波奇饭",
-     "nameEn": "Poke",
-     "must": true
-    },
-    {
-     "name": "巧克力慕斯",
-     "nameEn": "Chocolate mousse",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：酸橘汁腌鱼、波奇饭、巧克力慕斯",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Fusion",
-    "note": "Google reviewers often mention: Ceviche, Poke, Chocolate mousse",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 1101,
-    "checked": "2026-12",
-    "topics": [
-     "ceviche (110)",
-     "poke (51)",
-     "pleasant setting (10)",
-     "tataki (26)",
-     "chocolate mousse (25)",
-     "cozy atmosphere (4)",
-     "Tahitian ceviche (13)",
-     "Basque ceviche (6)",
-     "raw fish (14)",
-     "Coconut blancmange (6)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Saline%20Ceviche%20Bar%2062%20Rue%20Gambetta%2C%2064200%20Biarritz"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20Saline%20Ceviche%20Bar"
-   },
-   "dishesTopic": [
-    {
-     "name": "酸橘汁腌鱼",
-     "nameEn": "Ceviche",
-     "must": true
-    },
-    {
-     "name": "波奇饭",
-     "nameEn": "Poke",
-     "must": true
-    },
-    {
-     "name": "巧克力慕斯",
-     "nameEn": "Chocolate mousse",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：酸橘汁腌鱼、波奇饭、巧克力慕斯",
-    "Google reviewers often mention: Ceviche, Poke, Chocolate mousse"
-   ]
-  },
-  {
-   "id": "istanbul-kebab-biarritz",
-   "name": "ISTANBUL KEBAB BIARRITZ",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "土耳其菜",
-   "address": "16 Rue des Mésanges, 64200 Biarritz",
-   "lat": 43.4615228,
-   "lng": -1.5398995,
+   "cuisine": "披萨",
+   "address": "4 Rue Bordé d'André, 64200 Biarritz",
+   "lat": 43.472332,
+   "lng": -1.5401874,
    "price": "€",
    "dishes": [
     {
-     "name": "自制面包",
-     "nameEn": "Homemade bread",
-     "must": true
+     "name": "山羊奶酪披萨",
+     "nameEn": "Goat cheese pizza",
+     "orig": "Capra",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "萨拉米布拉塔披萨",
+     "nameEn": "Salami Pizza with Burrata Cheese",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "玛格丽特",
+     "nameEn": "Margarita",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉",
+     "nameEn": "Chicken",
+     "orig": "Pollo",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：自制面包",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Turkish",
-    "note": "Google reviewers often mention: Homemade bread",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 503,
-    "checked": "2026-12",
-    "topics": [
-     "homemade bread (19)",
-     "Kebab wrap (7)",
-     "family atmosphere (12)",
-     "generously filled kebab (3)",
-     "welcoming staff (35)",
-     "homemade kefta (2)",
-     "maxi kebab (2)",
-     "generous kebab (2)",
-     "kebab meat (6)",
-     "homemade dessert (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=ISTANBUL%20KEBAB%20BIARRITZ%2016%20Rue%20des%20M%C3%A9sanges%2C%2064200%20Biarritz"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20ISTANBUL%20KEBAB%20BIARRITZ"
-   },
-   "dishesTopic": [
-    {
-     "name": "自制面包",
-     "nameEn": "Homemade bread",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：自制面包",
-    "Google reviewers often mention: Homemade bread"
-   ]
-  },
-  {
-   "id": "al-mounia",
-   "name": "AL MOUNIA",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "餐厅",
-   "address": "25 All. du Moura, 64200 Biarritz",
-   "lat": 43.4602065,
-   "lng": -1.5432568,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
-    }
-   ],
-   "note": "谷歌 4.9 分（200 条评价）",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": "Google 4.9 (200 reviews)",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.9,
-    "count": 200,
-    "checked": "2026-12",
-    "topics": [
-     "couscous (88)",
-     "royal couscous (12)",
-     "warm atmosphere (5)",
-     "tagine (23)",
-     "generous portions (32)",
-     "Moroccan cuisine (11)",
-     "merguez (6)",
-     "takeout couscous (6)",
-     "gazelle horns (5)",
-     "beef skewers (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=AL%20MOUNIA%2025%20All.%20du%20Moura%2C%2064200%20Biarritz"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20AL%20MOUNIA"
-   },
-   "dishesTopic": [
-    {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌 4.9 分（200 条评价）",
-    "Google 4.9 (200 reviews)"
-   ]
-  },
-  {
-   "id": "the-bayou",
-   "name": "The Bayou",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "美式",
-   "address": "49 Av. Reine Victoria, 64200 Biarritz",
-   "lat": 43.485269,
-   "lng": -1.548101,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "披萨",
-     "nameEn": "Pizza",
-     "must": true
-    }
-   ],
-   "note": "谷歌评论常提到：披萨",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "American",
-    "note": "Google reviewers often mention: Pizza",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 462,
-    "checked": "2026-12",
-    "topics": [
-     "gumbo (14)",
-     "thin crust (5)",
-     "pizza (87)",
-     "CBD pizza (3)",
-     "crispy crust (3)",
-     "Louisiana cuisine (3)",
-     "friendly owners (14)",
-     "chocolate fondant (2)",
-     "homemade desserts (4)",
-     "Cajun sauce (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=The%20Bayou%2049%20Av.%20Reine%20Victoria%2C%2064200%20Biarritz"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20The%20Bayou"
-   },
-   "dishesTopic": [
-    {
-     "name": "披萨",
-     "nameEn": "Pizza",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：披萨",
-    "Google reviewers often mention: Pizza"
-   ]
-  },
-  {
-   "id": "auzoko",
-   "name": "AUZOKO",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "地中海菜",
-   "address": "2 Rue du Helder, 64200 Biarritz",
-   "lat": 43.48159,
-   "lng": -1.5588756,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "哈罗米芝士",
-     "nameEn": "Halloumi",
-     "must": true
-    },
-    {
-     "name": "红薯条",
-     "nameEn": "Sweet potato fries",
-     "must": false
-    },
-    {
-     "name": "巧克力慕斯",
-     "nameEn": "Chocolate mousse",
-     "must": false
-    },
-    {
-     "name": "饭碗",
-     "nameEn": "Bowls",
-     "must": false
-    },
-    {
-     "name": "沙威玛",
-     "nameEn": "Shawarma",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：哈罗米芝士、红薯条、巧克力慕斯",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Mediterranean",
-    "note": "Google reviewers often mention: Halloumi, Sweet potato fries, Chocolate mousse",
+    "cuisine": "Pizza",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
    },
    "google": {
     "rating": 4.8,
-    "count": 254,
+    "count": 552,
     "checked": "2026-12",
     "topics": [
-     "halloumi (13)",
-     "pitas (13)",
-     "halloumi fries (5)",
-     "kofta (5)",
-     "sweet potato fries (3)",
-     "eggplant caviar (2)",
-     "chocolate mousse (2)",
-     "bowls (5)",
-     "shawarma (10)",
-     "fresh dishes (10)"
+     "pleasant staff (30)",
+     "generous pizza (5)",
+     "goat cheese pizza (2)",
+     "4 cheeses (5)",
+     "complimentary coffee (3)",
+     "generously topped pizza (3)",
+     "homemade pasta (2)",
+     "pizza dough (13)",
+     "quality ingredients (27)",
+     "halal (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=AUZOKO%202%20Rue%20du%20Helder%2C%2064200%20Biarritz"
+    "url": "https://www.google.com/maps/search/?api=1&query=Pizzeria%20Maysan%204%20Rue%20Bord%C3%A9%20d%27Andr%C3%A9%2C%2064200%20Biarritz"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20AUZOKO"
-   },
-   "dishesTopic": [
-    {
-     "name": "哈罗米芝士",
-     "nameEn": "Halloumi",
-     "must": true
-    },
-    {
-     "name": "红薯条",
-     "nameEn": "Sweet potato fries",
-     "must": false
-    },
-    {
-     "name": "巧克力慕斯",
-     "nameEn": "Chocolate mousse",
-     "must": false
-    },
-    {
-     "name": "饭碗",
-     "nameEn": "Bowls",
-     "must": false
-    },
-    {
-     "name": "沙威玛",
-     "nameEn": "Shawarma",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：哈罗米芝士、红薯条、巧克力慕斯",
-    "Google reviewers often mention: Halloumi, Sweet potato fries, Chocolate mousse"
-   ]
-  },
-  {
-   "id": "biarritz-bonheur",
-   "name": "Biarritz Bonheur",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "餐厅",
-   "address": "17 Pl. Georges Clemenceau, 64200 Biarritz",
-   "lat": 43.4824116,
-   "lng": -1.5602708,
-   "price": "€€€",
-   "dishes": [
-    {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
-    }
-   ],
-   "note": "谷歌 4.6 分（1,121 条评价）",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": "Google 4.6 (1,121 reviews)",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 1121,
-    "checked": "2026-12",
-    "topics": [
-     "ocean view (47)",
-     "rooftop (85)",
-     "Art Deco decor (24)",
-     "view of the large beach (16)",
-     "aperitif (38)",
-     "magnificent setting (70)",
-     "Rib of beef (12)",
-     "pleasant staff (45)",
-     "view of Biarritz (5)",
-     "view of the lighthouse (3)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Biarritz%20Bonheur%2017%20Pl.%20Georges%20Clemenceau%2C%2064200%20Biarritz"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20Biarritz%20Bonheur"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20Pizzeria%20Maysan"
    },
    "dishesTopic": [
     {
@@ -1837,274 +2195,8 @@
     }
    ],
    "noteTopic": [
-    "谷歌 4.6 分（1,121 条评价）",
-    "Google 4.6 (1,121 reviews)"
-   ]
-  },
-  {
-   "id": "sakae-cuisine-japonaise",
-   "name": "Sakae cuisine japonaise",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "餐厅",
-   "address": "32 Av. Beau Soleil, 64200 Biarritz",
-   "lat": 43.4678385,
-   "lng": -1.5533389,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "大阪烧",
-     "nameEn": "Okonomiyaki",
-     "must": true
-    },
-    {
-     "name": "拉面",
-     "nameEn": "Ramen",
-     "must": true
-    }
-   ],
-   "note": "谷歌评论常提到：大阪烧、拉面",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Okonomiyaki, Ramen",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 348,
-    "checked": "2026-12",
-    "topics": [
-     "okonomiyaki (15)",
-     "gyozas (16)",
-     "pleasant setting (10)",
-     "ramen (30)",
-     "tatami mats (17)",
-     "cozy atmosphere (4)",
-     "Japanese cuisine (39)",
-     "katsudon (4)",
-     "original dishes (13)",
-     "hearty dishes (15)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Sakae%20cuisine%20japonaise%2032%20Av.%20Beau%20Soleil%2C%2064200%20Biarritz"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20Sakae%20cuisine%20japonaise"
-   },
-   "dishesTopic": [
-    {
-     "name": "大阪烧",
-     "nameEn": "Okonomiyaki",
-     "must": true
-    },
-    {
-     "name": "拉面",
-     "nameEn": "Ramen",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：大阪烧、拉面",
-    "Google reviewers often mention: Okonomiyaki, Ramen"
-   ]
-  },
-  {
-   "id": "nahia-restaurant",
-   "name": "Nahia Restaurant",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "餐厅",
-   "address": "10 Rue des Mésanges, 64200 Biarritz",
-   "lat": 43.4619882,
-   "lng": -1.53929,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "鱼",
-     "nameEn": "Fish",
-     "must": true
-    }
-   ],
-   "note": "谷歌评论常提到：鱼",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Fish",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 214,
-    "checked": "2026-12",
-    "topics": [
-     "fish (46)",
-     "fresh fish (10)",
-     "baby squids (5)",
-     "Fish Burger (3)",
-     "Brioche French toast (2)",
-     "langoustines (2)",
-     "red fruit gazpacho (2)",
-     "mussels and fries (2)",
-     "herring with potatoes (2)",
-     "frog legs (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Nahia%20Restaurant%2010%20Rue%20des%20M%C3%A9sanges%2C%2064200%20Biarritz"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20Nahia%20Restaurant"
-   },
-   "dishesTopic": [
-    {
-     "name": "鱼",
-     "nameEn": "Fish",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：鱼",
-    "Google reviewers often mention: Fish"
-   ]
-  },
-  {
-   "id": "ajoupa-restokreyol",
-   "name": "Ajoupa Resto’Kreyol",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "Creole restaurant",
-   "address": "10 Rue des Mésanges, 64200 Biarritz",
-   "lat": 43.4618756,
-   "lng": -1.539289,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "红薯条",
-     "nameEn": "Sweet potato fries",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：红薯条",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Creole",
-    "note": "Google reviewers often mention: Sweet potato fries",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 194,
-    "checked": "2026-12",
-    "topics": [
-     "accras (11)",
-     "bokit (10)",
-     "perfectly balanced spices (3)",
-     "Caribbean cuisine (5)",
-     "colombo chicken (4)",
-     "sweet potato fries (3)",
-     "house planter's punch (2)",
-     "rum (18)",
-     "original cocktails (2)",
-     "rougail (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Ajoupa%20Resto%E2%80%99Kreyol%2010%20Rue%20des%20M%C3%A9sanges%2C%2064200%20Biarritz"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20Ajoupa%20Resto%E2%80%99Kreyol"
-   },
-   "dishesTopic": [
-    {
-     "name": "红薯条",
-     "nameEn": "Sweet potato fries",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：红薯条",
-    "Google reviewers often mention: Sweet potato fries"
-   ]
-  },
-  {
-   "id": "agapii-mou",
-   "name": "Agapii Mou",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "希腊菜",
-   "address": "2 Rue du Helder, 64200 Biarritz",
-   "lat": 43.48159,
-   "lng": -1.5588756,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "紫甘蓝",
-     "nameEn": "Red cabbage",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：紫甘蓝",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Greek",
-    "note": "Google reviewers often mention: Red cabbage",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 173,
-    "checked": "2026-12",
-    "topics": [
-     "pitas (14)",
-     "pork gyros (3)",
-     "orange cake (3)",
-     "lovely staff (7)",
-     "veggie pita (2)",
-     "red cabbage (2)",
-     "fresh products (11)",
-     "well-prepared dishes (2)",
-     "lovely owners (2)",
-     "vegetarian option (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Agapii%20Mou%202%20Rue%20du%20Helder%2C%2064200%20Biarritz"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20Agapii%20Mou"
-   },
-   "dishesTopic": [
-    {
-     "name": "紫甘蓝",
-     "nameEn": "Red cabbage",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：紫甘蓝",
-    "Google reviewers often mention: Red cabbage"
+    "谷歌 4.8 分（552 条评价）",
+    "Google 4.8 (552 reviews)"
    ]
   },
   {
@@ -2209,6 +2301,206 @@
    "noteTopic": [
     "谷歌评论常提到：香蕉面包、Flat White、精品咖啡",
     "Google reviewers often mention: Banana bread, Flat white, Specialty coffee"
+   ]
+  },
+  {
+   "id": "maison-dezamy",
+   "name": "Maison Dezamy",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "冰淇淋店",
+   "address": "11 Rue des Halles, 64200 Biarritz",
+   "lat": 43.481236,
+   "lng": -1.5621405,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "冰淇淋",
+     "nameEn": "Ice Cream",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力水果冰淇淋",
+     "nameEn": "Chocolate and Fruit Gelato Scoops",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "手工意式冰淇淋",
+     "nameEn": "Artisan gelato",
+     "orig": "Assorted Artisanal Gelato Flavors",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "橙花冰淇淋",
+     "nameEn": "Orange blossom ice cream",
+     "orig": "Glace Fleur d'Oranger",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ice cream shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 767,
+    "checked": "2026-12",
+    "topics": [
+     "sorbets (49)",
+     "cremino (10)",
+     "artisanal ice cream (14)",
+     "black sesame ice cream (7)",
+     "Italian meringue (7)",
+     "pistachio (23)",
+     "dark chocolate sorbet (7)",
+     "original perfumes (12)",
+     "generous portions (19)",
+     "tiramisu (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Maison%20Dezamy%2011%20Rue%20des%20Halles%2C%2064200%20Biarritz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20Maison%20Dezamy"
+   },
+   "dishesTopic": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：提拉米苏",
+    "Google reviewers often mention: Tiramisu"
+   ]
+  },
+  {
+   "id": "caracoli",
+   "name": "Caracoli",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "1 Rue de Larralde, 64200 Biarritz",
+   "lat": 43.4817124,
+   "lng": -1.5579173,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "拿铁",
+     "nameEn": "Latte",
+     "must": true
+    },
+    {
+     "name": "格兰诺拉麦片",
+     "nameEn": "Granola",
+     "must": false
+    },
+    {
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
+     "must": false
+    },
+    {
+     "name": "咸味玛芬",
+     "nameEn": "Savoury muffin",
+     "orig": "Muffin Salé",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "抹茶拿铁",
+     "nameEn": "Matcha Latte",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 287,
+    "checked": "2026-12",
+    "topics": [
+     "juice (18)",
+     "chocolate fondant (12)",
+     "matcha (19)",
+     "latte (21)",
+     "granola (16)",
+     "homemade (17)",
+     "almond tree (3)",
+     "savory muffin (3)",
+     "banana bread (3)",
+     "oat milk (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Caracoli%201%20Rue%20de%20Larralde%2C%2064200%20Biarritz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20Caracoli"
+   },
+   "dishesTopic": [
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "拿铁",
+     "nameEn": "Latte",
+     "must": true
+    },
+    {
+     "name": "格兰诺拉麦片",
+     "nameEn": "Granola",
+     "must": false
+    },
+    {
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：抹茶、拿铁、格兰诺拉麦片",
+    "Google reviewers often mention: Matcha, Latte, Granola"
    ]
   },
   {
@@ -2350,6 +2642,182 @@
    ]
   },
   {
+   "id": "monsieur-txokola",
+   "name": "Monsieur Txokola",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "巧克力店",
+   "address": "17 Rue des Halles, 64200 Biarritz",
+   "lat": 43.4810515,
+   "lng": -1.5616193,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "巧克力慕斯",
+     "nameEn": "Chocolate mousse",
+     "must": false
+    },
+    {
+     "name": "奶油蛋白霜球",
+     "nameEn": "Merveilleux",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "杏仁奶热巧克力",
+     "nameEn": "Almond milk hot chocolate",
+     "orig": "Chocolat Au Lait d'amande",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蛋类",
+     "nameEn": "Eggs",
+     "orig": "Les Œufs",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chocolate shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 150,
+    "checked": "2026-12",
+    "topics": [
+     "cocoa sorbet (7)",
+     "almond milk (9)",
+     "chocolate bars (8)",
+     "praline Basque cake (2)",
+     "chocolate mousse (2)",
+     "cocoa juice (2)",
+     "chocolate cakes (2)",
+     "tablets (7)",
+     "plant-based milk (2)",
+     "iced chocolate (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Monsieur%20Txokola%2017%20Rue%20des%20Halles%2C%2064200%20Biarritz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20Monsieur%20Txokola"
+   },
+   "dishesTopic": [
+    {
+     "name": "巧克力慕斯",
+     "nameEn": "Chocolate mousse",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：巧克力慕斯",
+    "Google reviewers often mention: Chocolate mousse"
+   ]
+  },
+  {
+   "id": "bleach-caf-cantine-vin-biarr",
+   "name": "Bleach - café cantine vin à Biarritz",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "餐厅",
+   "address": "49 Av. Maréchal Joffre, 64200 Biarritz",
+   "lat": 43.4750472,
+   "lng": -1.562347,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
+     "must": false
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": false
+    },
+    {
+     "name": "曲奇",
+     "nameEn": "Cookies",
+     "must": false
+    },
+    {
+     "name": "拿铁",
+     "nameEn": "Latte",
+     "orig": "Café Latte",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 111,
+    "checked": "2026-12",
+    "topics": [
+     "banana bread (6)",
+     "quiet location (6)",
+     "welcoming staff (5)",
+     "natural wine (3)",
+     "matcha (2)",
+     "cookies (5)",
+     "local products (4)",
+     "cute cafe (4)",
+     "cozy place (2)",
+     "fresh products (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bleach%20-%20caf%C3%A9%20cantine%20vin%20%C3%A0%20Biarritz%2049%20Av.%20Mar%C3%A9chal%20Joffre%2C%2064200%20Biarritz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20Bleach%20-%20caf%C3%A9%20cantine%20vin%20%C3%A0%20Biarritz"
+   },
+   "dishesTopic": [
+    {
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
+     "must": false
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": false
+    },
+    {
+     "name": "曲奇",
+     "nameEn": "Cookies",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：香蕉面包、抹茶、曲奇",
+    "Google reviewers often mention: Banana bread, Matcha, Cookies"
+   ]
+  },
+  {
    "id": "matchy",
    "name": "Matchy",
    "nameZh": "",
@@ -2411,6 +2879,413 @@
    "noteTopic": [
     "谷歌评论常提到：咖啡",
     "Google reviewers often mention: Coffee"
+   ]
+  },
+  {
+   "id": "jack-the-cockerel-biarritz",
+   "name": "Jack The Cockerel - Biarritz",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "餐厅",
+   "address": "17 Av. Edouard VII, 64200 Biarritz",
+   "lat": 43.4842861,
+   "lng": -1.5579422,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "大曲奇",
+     "nameEn": "Big Cookie",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烟熏牛肉",
+     "nameEn": "Pastrami",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "Spritz",
+     "nameEn": "Spritz",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 2759,
+    "checked": "2026-12",
+    "topics": [
+     "ocean view (180)",
+     "terrace (115)",
+     "beach view (30)",
+     "cocktails (187)",
+     "pleasant staff (116)",
+     "magnificent setting (86)",
+     "view of the Atlantic (5)",
+     "fish and chips (39)",
+     "Big Cookie (33)",
+     "hearty dishes (59)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Jack%20The%20Cockerel%20-%20Biarritz%2017%20Av.%20Edouard%20VII%2C%2064200%20Biarritz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20Jack%20The%20Cockerel%20-%20Biarritz"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒",
+    "Google reviewers often mention: Cocktails"
+   ]
+  },
+  {
+   "id": "l-art-dit-vin",
+   "name": "L'ART DIT VIN",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "葡萄酒吧",
+   "address": "15 Av. de Verdun, 64200 Biarritz",
+   "lat": 43.4818771,
+   "lng": -1.556972,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "热卡芒贝尔",
+     "nameEn": "Warm camembert",
+     "orig": "Camembert Chaud",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "西班牙冷肠",
+     "nameEn": "Cured sausages",
+     "orig": "Embutidos",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "有机葡萄酒",
+     "nameEn": "Organic wine",
+     "orig": "Vin Bio",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鹅肝酱",
+     "nameEn": "Foie gras pâté",
+     "orig": "Paté Au Foie Gras",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Wine bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 370,
+    "checked": "2026-12",
+    "topics": [
+     "camemberts (21)",
+     "bruschettas (35)",
+     "nice atmosphere (3)",
+     "baked camembert (4)",
+     "cured hams (5)",
+     "homemade bruschetta (3)",
+     "wine advice (16)",
+     "tapas (27)",
+     "owner's welcome (2)",
+     "charcuterie (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=L%27ART%20DIT%20VIN%2015%20Av.%20de%20Verdun%2C%2064200%20Biarritz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20L%27ART%20DIT%20VIN"
+   },
+   "dishesTopic": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Tapas",
+    "Google reviewers often mention: Tapas"
+   ]
+  },
+  {
+   "id": "the-artnoa-house-wines-in-bi",
+   "name": "The Artnoa House wines in Biarritz",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "葡萄酒吧",
+   "address": "56 Rue Gambetta, 64200 Biarritz",
+   "lat": 43.4798164,
+   "lng": -1.5640954,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "自然酒",
+     "nameEn": "Natural wine",
+     "must": false
+    },
+    {
+     "name": "鹰嘴豆泥",
+     "nameEn": "Hummus",
+     "orig": "Houmous",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冷肉拼盘",
+     "nameEn": "Assorted charcuterie",
+     "orig": "Charcuteries Diverses",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "伊比利亚冷肉拼盘",
+     "nameEn": "Iberian charcuterie board",
+     "orig": "Ardoise de Charcuteries Ibériques",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烟熏三文鱼",
+     "nameEn": "Smoked salmon",
+     "orig": "Saumon Fumé Casteigt",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Wine bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 313,
+    "checked": "2026-12",
+    "topics": [
+     "wine cellar (6)",
+     "aperitif to go (5)",
+     "cool setting (2)",
+     "tarama (2)",
+     "wine advice (11)",
+     "mixed platter (3)",
+     "delicious platters (2)",
+     "natural wine (2)",
+     "cecina (2)",
+     "cheese board (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Artnoa%20House%20wines%20in%20Biarritz%2056%20Rue%20Gambetta%2C%2064200%20Biarritz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20The%20Artnoa%20House%20wines%20in%20Biarritz"
+   },
+   "dishesTopic": [
+    {
+     "name": "自然酒",
+     "nameEn": "Natural wine",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：自然酒",
+    "Google reviewers often mention: Natural wine"
+   ]
+  },
+  {
+   "id": "olatua-biarritz",
+   "name": "Olatua Biarritz",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Jardins de l'Atalaye, 64200 Biarritz",
+   "lat": 43.4836723,
+   "lng": -1.5675243,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：鸡尾酒、Tapas",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": "Google reviewers often mention: Cocktails, Tapas",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 1206,
+    "checked": "2026-12",
+    "topics": [
+     "ocean view (62)",
+     "view of the Rock of the Virgin (20)",
+     "magnificent view (60)",
+     "rooftop (31)",
+     "sunset (92)",
+     "sea view (27)",
+     "pleasant staff (34)",
+     "cocktails (60)",
+     "view of Biarritz (3)",
+     "tapas (59)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Olatua%20Biarritz%20Jardins%20de%20l%27Atalaye%2C%2064200%20Biarritz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20Olatua%20Biarritz"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒、Tapas",
+    "Google reviewers often mention: Cocktails, Tapas"
+   ]
+  },
+  {
+   "id": "centro-biarritz",
+   "name": "Centro Biarritz",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "5 Rue du Ctre, 64200 Biarritz",
+   "lat": 43.4806042,
+   "lng": -1.5622429,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：鞑靼生牛肉",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": "Google reviewers often mention: Tartare",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 200,
+    "checked": "2026-12",
+    "topics": [
+     "innovative decor (3)",
+     "cool atmosphere (3)",
+     "original cocktails (2)",
+     "chic decor (3)",
+     "exquisite flavors (5)",
+     "top staff (2)",
+     "tartare (3)",
+     "food presentation (2)",
+     "lovely staff (2)",
+     "decor (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Centro%20Biarritz%205%20Rue%20du%20Ctre%2C%2064200%20Biarritz"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%94%E4%BA%9A%E9%87%8C%E8%8C%A8%20Centro%20Biarritz"
+   },
+   "dishesTopic": [
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鞑靼生牛肉",
+    "Google reviewers often mention: Tartare"
    ]
   }
  ]

@@ -960,23 +960,46 @@
      "must": true
     },
     {
+     "name": "卷饼套餐",
+     "nameEn": "Wrap set",
+     "orig": "Menu Wrap",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "帕玛森生牛肉薄片",
+     "nameEn": "Beef carpaccio with parmesan",
+     "orig": "Carpaccio de Boeuf Parmesan",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "欧芹自制薯条",
+     "nameEn": "Homemade parsley fries",
+     "orig": "Frites Maison Persillées",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "覆盆子开心果提拉米苏",
+     "nameEn": "Raspberry pistachio tiramisu",
+     "orig": "Tiramisu Framboise Pistache",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "布拉塔奶酪",
      "nameEn": "Burrata",
      "must": false
-    },
-    {
-     "name": "芝士蛋糕",
-     "nameEn": "Cheesecake",
-     "must": false
     }
    ],
-   "note": "谷歌评论常提到：芝士火腿肉排、布拉塔奶酪、芝士蛋糕",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "French steakhouse",
-    "note": "Google reviewers often mention: Cordon bleu, Burrata, Cheesecake",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1111,15 +1134,43 @@
      "name": "鸭胸",
      "nameEn": "Duck breast",
      "must": true
+    },
+    {
+     "name": "每日主菜",
+     "nameEn": "Dish of the day",
+     "orig": "Plat Du Jour",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸭肉肉汁奶酪薯条",
+     "nameEn": "Duck poutine",
+     "orig": "Poutine de Canard",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "手撕鸭肉汉堡",
+     "nameEn": "Pulled duck burger",
+     "orig": "Burger À L’effiloché de Canard",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "油封鸭腿",
+     "nameEn": "Duck leg confit",
+     "orig": "Cuisse de Canard Confite",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：肉汁奶酪薯条、鸭胸",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "French",
-    "note": "Google reviewers often mention: Poutine, Duck breast",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1177,18 +1228,34 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "脆藕片",
+     "nameEn": "Crispy lotus root",
+     "orig": "Racines de Lotus Croquantes À la S",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "素酸菜米线",
+     "nameEn": "Vegetarian pickled cabbage rice noodles",
+     "orig": "Suan Cai Mi Xian Vegetarien",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "汤饺",
+     "nameEn": "Dumpling soup",
+     "orig": "Raviolis En Soupe",
+     "must": true,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Chinese",
-    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1249,15 +1316,36 @@
      "name": "麻薯",
      "nameEn": "Mochi",
      "must": false
+    },
+    {
+     "name": "牛肉炒面",
+     "nameEn": "Beef fried noodles",
+     "orig": "Nouilles Sautées Au Bœuf",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "咖喱鸡饭",
+     "nameEn": "Chicken curry with rice",
+     "orig": "Poulet Au Curry Et Riz Blanc",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "肉丸",
+     "nameEn": "Meatballs",
+     "orig": "肉丸",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：北京烤鸭、麻薯",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Chinese noodle",
-    "note": "Google reviewers often mention: Peking duck, Mochi",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1517,6 +1605,27 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "冰淇淋麻糬",
+     "nameEn": "Mochi ice cream",
+     "orig": "Mochi Glacé 1 Pièce",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黄萝卜牛油果卷",
+     "nameEn": "Pickled radish avocado roll",
+     "orig": "Printemps Roll Radis Jaune Avocat",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "日式煎饺（6 个）",
+     "nameEn": "Gyoza (6)",
+     "orig": "Gyoza Raviolis Japonais 6 Pcs",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "天妇罗",
      "nameEn": "Tempura",
      "must": false
@@ -1603,10 +1712,24 @@
      "must": true
     },
     {
+     "name": "巧克力华夫",
+     "nameEn": "Chocolate waffle",
+     "orig": "Waffle Chocolate Dream",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "经典华夫",
+     "nameEn": "Classic waffle",
+     "orig": "Waffle Classique",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "鸡肉煎饺",
      "nameEn": "Chicken gyoza",
      "orig": "Gyozas Au Poulet",
-     "must": true,
+     "must": false,
      "src": "menu"
     },
     {
@@ -1694,18 +1817,46 @@
      "must": true
     },
     {
+     "name": "混合烤肉",
+     "nameEn": "Mixed grill",
+     "orig": "Grillades Mixte",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "自制面包",
      "nameEn": "Homemade bread",
      "must": false
+    },
+    {
+     "name": "碎小麦",
+     "nameEn": "Bulgur",
+     "orig": "Boulgour",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝士炸肉排拼盘",
+     "nameEn": "Cordon bleu plate",
+     "orig": "La Merveilleuse Assiette Cordon Bl",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉拼盘",
+     "nameEn": "Chicken platter",
+     "orig": "Plateau Poulet",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：烤肉、自制面包",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Fast food",
-    "note": "Google reviewers often mention: Kebab, Homemade bread",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1832,6 +1983,34 @@
      "must": true
     },
     {
+     "name": "奶酪吐司配薯条",
+     "nameEn": "Cheese tartine with fries",
+     "orig": "Tartine Con Formaggio E Patatine",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "布里奶酪",
+     "nameEn": "Brie",
+     "orig": "Royal Brie",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉配薯条",
+     "nameEn": "With chicken and fries",
+     "orig": "Con Pollo E Patatine",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "配自制薯条",
+     "nameEn": "With homemade fries",
+     "orig": "Avec Frites Maison",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "鸡尾酒",
      "nameEn": "Cocktail",
      "orig": "Le Cocktail",
@@ -1901,15 +2080,36 @@
      "name": "酥皮点心",
      "nameEn": "Pastries",
      "must": true
+    },
+    {
+     "name": "蔬菜酥粒",
+     "nameEn": "Vegetable Crumble",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "土豆",
+     "nameEn": "Potatoes",
+     "orig": "Pommes de Terre",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "黑芝麻拿铁",
+     "nameEn": "Black sesame latte",
+     "orig": "Black Sésame Latte",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：酥皮点心",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Vegetarian",
-    "note": "Google reviewers often mention: Pastries",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2210,6 +2410,20 @@
      "orig": null,
      "must": false,
      "src": "menu"
+    },
+    {
+     "name": "冰沙",
+     "nameEn": "Smoothies",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "腌洋葱沙拉",
+     "nameEn": "Salad with Pickled Onions",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -2282,6 +2496,20 @@
      "nameEn": "Fish of the day",
      "orig": "Poisson Du Jour",
      "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪冷肉拼盘",
+     "nameEn": "Cheese and charcuterie board",
+     "orig": "Planche de Fromages Et Cochonnaill",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "每日主菜",
+     "nameEn": "Dish of the day",
+     "orig": "Plat Du Jour",
+     "must": false,
      "src": "menu"
     },
     {
@@ -2364,6 +2592,27 @@
      "orig": null,
      "must": false,
      "src": "menu"
+    },
+    {
+     "name": "小土豆",
+     "nameEn": "Baby potatoes",
+     "orig": "Assiette de Pommes de Terre Grenai",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "orig": "Les Gyozas",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "黄油焗蜗牛",
+     "nameEn": "Snails in butter",
+     "orig": "Escargots En Croquille Au Beurre d",
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -2438,6 +2687,20 @@
      "name": "法式咸派",
      "nameEn": "Quiche",
      "must": true
+    },
+    {
+     "name": "蔬菜佛卡夏",
+     "nameEn": "Vegetable Focaccia",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "萨拉米酸黄瓜三明治",
+     "nameEn": "Rosette and gherkin sandwich",
+     "orig": "Sandwich Rosette Cornichons",
+     "must": false,
+     "src": "menu"
     },
     {
      "name": "柠檬挞",
@@ -2519,15 +2782,43 @@
      "name": "可颂",
      "nameEn": "Croissants",
      "must": true
+    },
+    {
+     "name": "法式甜点拼盘",
+     "nameEn": "Assorted French Pastries and Cakes",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "orig": "Sandwichs",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "覆盆子蛋糕",
+     "nameEn": "Raspberry cake",
+     "orig": "Framboisier",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "闪电泡芙拼盘",
+     "nameEn": "Assorted Eclairs",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：开心果可颂、可颂",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bakery",
-    "note": "Google reviewers often mention: Pistachio croissant, Croissants",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2585,18 +2876,20 @@
    "price": "€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "野格炸弹",
+     "nameEn": "Jägerbomb",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.9 分（347 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bar",
-    "note": "Google 4.9 (347 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2657,15 +2950,36 @@
      "name": "啤酒品鉴",
      "nameEn": "Beer tasting",
      "must": false
+    },
+    {
+     "name": "辣味风干肠",
+     "nameEn": "Spicy dry sausage",
+     "orig": "Saucisson Sec Au Piment",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "卡美里特三料啤酒",
+     "nameEn": "Tripel Karmeliet",
+     "orig": "Triper Karmeliet",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "种植园潘趣",
+     "nameEn": "Planter's punch",
+     "orig": "Planteur",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：啤酒品鉴、鸡尾酒",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Beer hall",
-    "note": "Google reviewers often mention: Beer tasting, Cocktails",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2730,6 +3044,13 @@
     {
      "name": "香槟",
      "nameEn": "Champagne",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "热三明治",
+     "nameEn": "Croque",
      "orig": null,
      "must": true,
      "src": "menu"
@@ -2811,18 +3132,39 @@
      "must": true
     },
     {
+     "name": "奶酪冷肉拼盘",
+     "nameEn": "Cheese and cold cuts",
+     "orig": "Antipasto Formaggi E Affettato",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "焦糖布丁",
      "nameEn": "Creme brulee",
      "must": false
+    },
+    {
+     "name": "夏布利白葡萄酒",
+     "nameEn": "Chablis",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "兰斯火腿松露热三明治",
+     "nameEn": "Truffled Reims ham croque",
+     "orig": "Croque Au Jambon de Reims Truffé",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：香槟、Tapas、焦糖布丁",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Wine bar",
-    "note": "Google reviewers often mention: Champagne, Tapas, Creme brulee",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2887,6 +3229,13 @@
     {
      "name": "热狗",
      "nameEn": "Hot Dog",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "经典肉汁奶酪薯条",
+     "nameEn": "Classic Poutine",
      "orig": null,
      "must": false,
      "src": "menu"
