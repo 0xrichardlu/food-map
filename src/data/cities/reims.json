@@ -1247,6 +1247,13 @@
      "orig": "Raviolis En Soupe",
      "must": true,
      "src": "menu"
+    },
+    {
+     "name": "有机黑木耳沙拉",
+     "nameEn": "Organic black fungus salad",
+     "orig": "Salade de Champignons Noirs Bio",
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -1733,13 +1740,15 @@
      "src": "menu"
     },
     {
-     "name": "韩式刨冰",
-     "nameEn": "Bingsu",
-     "must": false
+     "name": "鸡肉春卷",
+     "nameEn": "Chicken spring rolls",
+     "orig": "Rouleaux de Printemps Au Poulet",
+     "must": false,
+     "src": "menu"
     },
     {
-     "name": "华夫饼",
-     "nameEn": "Waffles",
+     "name": "韩式刨冰",
+     "nameEn": "Bingsu",
      "must": false
     }
    ],
@@ -2187,6 +2196,13 @@
      "name": "意式烤面包",
      "nameEn": "Bruschetta",
      "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "马苏里拉汉堡",
+     "nameEn": "Mozzarella burger",
+     "orig": "Burger Mozza",
      "must": false,
      "src": "menu"
     }
@@ -2706,6 +2722,13 @@
      "name": "柠檬挞",
      "nameEn": "Lemon Tart",
      "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "西葫芦咸派",
+     "nameEn": "Courgette quiche",
+     "orig": "Quiche Courgette",
      "must": false,
      "src": "menu"
     }
@@ -3237,6 +3260,20 @@
      "name": "经典肉汁奶酪薯条",
      "nameEn": "Classic Poutine",
      "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "加大份肉汁奶酪薯条",
+     "nameEn": "Poutine XL",
+     "orig": "Poutine Gaelic Storm XL",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪冷肉拼盘",
+     "nameEn": "Cheese & charcuterie plate",
+     "orig": "Assiette Fromage Charcuterie",
      "must": false,
      "src": "menu"
     }

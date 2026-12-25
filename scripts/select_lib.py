@@ -70,6 +70,14 @@ _NEW_FR = {
  'dijon': ('第戎', 'Dijon', 47.3220, 5.0415, 3, [(21000, 21000)], 'BFC', 40, ['bourgogne-franche-comte/dijon']),
  'reims': ('兰斯', 'Reims', 49.2583, 4.0317, 3, [(51100, 51100)], 'GES', 40, ['grand-est/reims']),
  'biarritz': ('比亚里茨', 'Biarritz', 43.4832, -1.5586, 3, [(64200, 64200)], 'NAQ', 40, ['nouvelle-aquitaine/biarritz']),
+ 'nantes': ('南特', 'Nantes', 47.2184, -1.5536, 5, [(44000, 44000), (44100, 44100), (44200, 44200), (44300, 44300)], 'PDL', 60, ['pays-de-la-loire/nantes']),
+ 'montpellier': ('蒙彼利埃', 'Montpellier', 43.6108, 3.8767, 5, [(34000, 34000), (34070, 34070), (34080, 34080), (34090, 34090)], 'OCC', 60, ['occitanie/montpellier']),
+ 'rennes': ('雷恩', 'Rennes', 48.1173, -1.6778, 5, [(35000, 35000), (35200, 35200), (35700, 35700)], 'BRE', 60, ['bretagne/rennes']),
+ 'saintmalo': ('圣马洛', 'Saint-Malo', 48.6493, -2.0257, 4, [(35400, 35400)], 'BRE', 40, ['bretagne/saint-malo']),
+ 'tours': ('图尔', 'Tours', 47.3941, 0.6848, 4, [(37000, 37000), (37100, 37100), (37200, 37200)], 'CVL', 40, ['centre-val-de-loire/tours']),
+ 'carcassonne': ('卡尔卡松', 'Carcassonne', 43.2130, 2.3491, 4, [(11000, 11000)], 'OCC', 40, ['occitanie/carcassonne']),
+ 'chamonix': ('霞慕尼', 'Chamonix', 45.9237, 6.8694, 4, [(74400, 74400)], 'ARA', 40, ['auvergne-rhone-alpes/chamonix-mont-blanc']),
+ 'antibes': ('昂蒂布', 'Antibes', 43.5808, 7.1251, 4, [(6160, 6160), (6600, 6600)], 'PACA', 40, ['provence-alpes-cote-dazur/antibes']),
 }
 STATES = {'NW': ('北莱茵-威斯特法伦州', 'North Rhine-Westphalia'), 'BE': ('柏林', 'Berlin'), 'HH': ('汉堡', 'Hamburg'), 'HB': ('不来梅', 'Bremen'),
           'BY': ('巴伐利亚州', 'Bavaria'), 'BW': ('巴登-符腾堡州', 'Baden-Württemberg'), 'HE': ('黑森州', 'Hesse'), 'RP': ('莱茵兰-普法尔茨州', 'Rhineland-Palatinate'),
@@ -77,7 +85,8 @@ STATES = {'NW': ('北莱茵-威斯特法伦州', 'North Rhine-Westphalia'), 'BE'
           'SH': ('石勒苏益格-荷尔斯泰因州', 'Schleswig-Holstein'), 'MV': ('梅克伦堡-前波莫瑞州', 'Mecklenburg-Western Pomerania'), 'BB': ('勃兰登堡州', 'Brandenburg'),
           'IDF': ('法兰西岛', 'Île-de-France'), 'PACA': ('普罗旺斯-阿尔卑斯-蓝色海岸', "Provence-Alpes-Côte d'Azur"), 'MC': ('摩纳哥', 'Monaco'),
           'ARA': ('奥弗涅-罗讷-阿尔卑斯', 'Auvergne-Rhône-Alpes'), 'NAQ': ('新阿基坦', 'Nouvelle-Aquitaine'), 'OCC': ('奥克西塔尼', 'Occitanie'),
-          'GES': ('大东部', 'Grand Est'), 'HDF': ('上法兰西', 'Hauts-de-France'), 'BFC': ('勃艮第-弗朗什-孔泰', 'Bourgogne-Franche-Comté')}
+          'GES': ('大东部', 'Grand Est'), 'HDF': ('上法兰西', 'Hauts-de-France'), 'BFC': ('勃艮第-弗朗什-孔泰', 'Bourgogne-Franche-Comté'),
+          'PDL': ('卢瓦尔河地区', 'Pays de la Loire'), 'BRE': ('布列塔尼', 'Brittany'), 'CVL': ('中央-卢瓦尔河谷', 'Centre-Val de Loire')}
 STATE = {c: 'NW' for c in CENTERS}
 CAP = {c: 60 for c in CENTERS}
 MICHELIN_SLUGS = {}

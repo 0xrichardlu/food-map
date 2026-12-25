@@ -91,7 +91,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from select_lib import STATE, STATES, CAP, COUNTRY
 NRW = ['duesseldorf', 'koeln', 'bonn', 'essen', 'dortmund', 'muenster', 'aachen', 'duisburg', 'bochum', 'wuppertal', 'bielefeld',
        'moenchengladbach', 'gelsenkirchen', 'krefeld', 'oberhausen']
-STATE_ORDER = ['NW', 'BE', 'HH', 'BY', 'BW', 'HE', 'SN', 'NI', 'HB', 'RP', 'ST', 'TH', 'SH', 'MV', 'BB', 'IDF', 'PACA', 'ARA', 'NAQ', 'OCC', 'GES', 'HDF', 'BFC', 'MC']
+STATE_ORDER = ['NW', 'BE', 'HH', 'BY', 'BW', 'HE', 'SN', 'NI', 'HB', 'RP', 'ST', 'TH', 'SH', 'MV', 'BB', 'IDF', 'PACA', 'ARA', 'NAQ', 'OCC', 'GES', 'HDF', 'BFC', 'PDL', 'BRE', 'CVL', 'MC']
 ORDER = NRW + sorted((c for c in STATE if c not in NRW), key=lambda c: (STATE_ORDER.index(STATE[c]), -CAP[c], c))
 markers = {}
 def lite(s):  # only what the map, list and search need
@@ -115,7 +115,7 @@ for cid in ORDER:
         if s['id'] in MENU: merge_dishes(s, MENU[s['id']])
         r = s.get('google', {}).get('rating') or 0
         if r <= 4.0: bad.append((cid, s['id'], 'rating', r))
-        box = (42.5, 51.2, -2.0, 8.5) if COUNTRY.get(cid) == 'FR' else (47.2, 55.1, 5.8, 15.1)
+        box = (42.5, 51.2, -2.2, 8.5) if COUNTRY.get(cid) == 'FR' else (47.2, 55.1, 5.8, 15.1)
         if not (box[0] <= s['lat'] <= box[1] and box[2] <= s['lng'] <= box[3]): bad.append((cid, s['id'], 'coords'))
         if s['id'] in ids: bad.append((cid, s['id'], 'dup id'))
         ids.add(s['id'])

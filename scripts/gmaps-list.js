@@ -29,7 +29,7 @@ if (COUNTRY === "FR") {  // France: French/English terms, local cuisine first
     world: ["Italian restaurant pizza", "burger", "Lebanese restaurant", "Indian restaurant", "seafood restaurant"],
     cafe: ["boulangerie", "pâtisserie", "specialty coffee", "brunch", "glacier"],
     bar: ["cave à vin wine bar", "cocktail bar"],
-    french2: ["bouillon", "crêperie", ({ nice: "socca cuisine niçoise", lyon: "bouchon lyonnais", strasbourg: "winstub alsacienne", colmar: "winstub alsacienne", bordeaux: "bar à vin bordelais", lille: "estaminet", toulouse: "cassoulet", annecy: "fondue savoyarde", dijon: "cuisine bourguignonne", reims: "bar à champagne", biarritz: "pintxos" })[CITY] || "cuisine provençale", "néo-bistrot"],
+    french2: ["bouillon", "crêperie", ({ nice: "socca cuisine niçoise", lyon: "bouchon lyonnais", strasbourg: "winstub alsacienne", colmar: "winstub alsacienne", bordeaux: "bar à vin bordelais", lille: "estaminet", toulouse: "cassoulet", annecy: "fondue savoyarde", dijon: "cuisine bourguignonne", reims: "bar à champagne", biarritz: "pintxos", nantes: "crêperie bretonne galette", rennes: "galette saucisse crêperie", saintmalo: "fruits de mer huîtres", montpellier: "cuisine languedocienne", carcassonne: "cassoulet", tours: "cuisine tourangelle", chamonix: "fondue savoyarde", antibes: "cuisine niçoise" })[CITY] || "cuisine provençale", "néo-bistrot"],
     chinese2: ["Sichuan restaurant", "Chinese noodles", "bubble tea"],
     japanese2: ["izakaya", "udon", "Korean BBQ", "Cambodian Laotian restaurant"],
     world2: ["Moroccan couscous", "Greek restaurant", "Mexican restaurant", "steakhouse", "vegan restaurant", "Spanish tapas", "Italian trattoria", "Middle Eastern restaurant", "Peruvian restaurant", "African restaurant"],
