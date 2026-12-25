@@ -135,5 +135,6 @@ if missing: print('untranslated menu dishes:', len(missing), '(run with --missin
 if qmissing: print('untranslated quotes:', len(qmissing))
 if '--missing' in sys.argv: open(f'{HERE}/out/quote-missing.tsv', 'w').write(''.join(f'{k}\t{v}\n' for k, v in qmissing.items()))
 if '--missing' in sys.argv: json.dump(sorted(missing, key=lambda k: -missing[k]), open(f'{HERE}/out/dish-missing.json', 'w'), ensure_ascii=False, indent=0)
+os.system(f'"{sys.executable}" -I "{HERE}/guides.py"')  # city must-eat guides follow the new shop lists
 print('PROBLEMS', bad) if bad else print('all checks passed')
 sys.exit(1 if bad else 0)

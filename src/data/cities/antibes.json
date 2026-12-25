@@ -12,6 +12,98 @@
  ],
  "shops": [
   {
+   "id": "m-les-pcheurs",
+   "name": "Les Pêcheurs",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "地中海菜",
+   "address": "10 Bd Maréchal Juin, 06160 Antibes",
+   "lat": 43.5610504,
+   "lng": 7.118072,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "烤地中海多宝鱼",
+     "nameEn": "Roast Mediterranean turbot",
+     "orig": "Turbot de Méditerranée Rôti Sur L'",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鱼配鱼子酱",
+     "nameEn": "Fish with Caviar",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "陈年奶酪推车",
+     "nameEn": "Our trolley of aged cheeses",
+     "orig": "Notre Chariot de Fromages Affinés",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "小面包",
+     "nameEn": "Bread Roll",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Mediterranean",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 286,
+    "checked": "2026-12",
+    "topics": [
+     "beach restaurant (16)",
+     "michelin star restaurant (13)",
+     "sea view (5)",
+     "6 course tasting (2)",
+     "pleasant setting (13)",
+     "fisherman's menu (2)",
+     "Chef's suggestions (3)",
+     "refined cuisine (7)",
+     "Product quality (2)",
+     "wine selection (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Les%20P%C3%AAcheurs%2010%20Bd%20Mar%C3%A9chal%20Juin%2C%2006160%20Antibes"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20Les%20P%C3%AAcheurs"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：品鉴套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu"
+   ]
+  },
+  {
    "id": "m-les-terraillers",
    "name": "LES TERRAILLERS",
    "nameZh": "",
@@ -254,6 +346,111 @@
    ]
   },
   {
+   "id": "m-le-figuier-de-saint-esprit",
+   "name": "Le Figuier de Saint-Esprit",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "地方菜",
+   "address": "14 Rue du Saint-Esprit, 06600 Antibes",
+   "lat": 43.58175,
+   "lng": 7.1287525,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "金头鲷酸橘汁腌鱼",
+     "nameEn": "Sea bream ceviche",
+     "orig": "Daurade Royale En Ceviche",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "野草莓",
+     "nameEn": "Wild strawberries",
+     "orig": "Fraises Des Bois",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "当季冰淇淋或雪葩",
+     "nameEn": "Ice creams or sorbets of the moment",
+     "orig": "Glaces Ou Sorbets Du Moment",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Crème brûlée",
+     "must": false
+    },
+    {
+     "name": "多宝鱼",
+     "nameEn": "Turbot",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Regional",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 868,
+    "checked": "2026-12",
+    "topics": [
+     "michelin star restaurant (62)",
+     "chef Morisset (5)",
+     "peaceful setting (4)",
+     "Conversation with the chef (11)",
+     "crème brûlée (4)",
+     "cozy atmosphere (4)",
+     "tasting menu (16)",
+     "turbot (3)",
+     "magnificent setting (5)",
+     "patio (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Le%20Figuier%20de%20Saint-Esprit%2014%20Rue%20du%20Saint-Esprit%2C%2006600%20Antibes"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20Le%20Figuier%20de%20Saint-Esprit"
+   },
+   "dishesTopic": [
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Crème brûlée",
+     "must": false
+    },
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "多宝鱼",
+     "nameEn": "Turbot",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：焦糖布丁、品鉴套餐、多宝鱼",
+    "MICHELIN Selected 2026. Google reviewers often mention: Crème brûlée, Tasting menu, Turbot"
+   ]
+  },
+  {
    "id": "jeanne",
    "name": "Jeanne",
    "nameZh": "",
@@ -389,6 +586,93 @@
    "noteTopic": [
     "谷歌评论常提到：牛里脊、小牛肉",
     "Google reviewers often mention: Beef fillet, Veal"
+   ]
+  },
+  {
+   "id": "entre-2-vins",
+   "name": "Entre 2 Vins",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "餐厅",
+   "address": "2 Rue James Close, 06600 Antibes",
+   "lat": 43.5802603,
+   "lng": 7.1256536,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "冷肉拼盘",
+     "nameEn": "Charcuterie plate",
+     "orig": "Assiette de Charcuterie",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪拼盘",
+     "nameEn": "Cheese Plate",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "面包",
+     "nameEn": "Bread",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鲜虾沙拉",
+     "nameEn": "Shrimp Salad",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 396,
+    "checked": "2026-12",
+    "topics": [
+     "wine selection (80)",
+     "wine recommendations (29)",
+     "wine bar (23)",
+     "stuffed duck neck (2)",
+     "original dishes (8)",
+     "lovely staff (8)",
+     "simple cuisine (4)",
+     "renewed menu (3)",
+     "crumble (2)",
+     "cosy place (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Entre%202%20Vins%202%20Rue%20James%20Close%2C%2006600%20Antibes"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20Entre%202%20Vins"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
    ]
   },
   {
@@ -591,6 +875,116 @@
    "noteTopic": [
     "谷歌评论常提到：烩饭、龙虾",
     "Google reviewers often mention: Risotto, Lobster"
+   ]
+  },
+  {
+   "id": "le-bistrot-de-bacchus",
+   "name": "Le Bistrot de Bacchus",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "餐厅",
+   "address": "15 Cr Masséna, 06600 Antibes",
+   "lat": 43.5804695,
+   "lng": 7.1271944,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "帕尔马火腿布拉塔披萨",
+     "nameEn": "Parma ham & burrata pizza",
+     "orig": "Pizza Parma Burrata",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蛤蜊扁意面",
+     "nameEn": "Linguine with clams",
+     "orig": "Linguine Aux Palourdes",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "法式牛肉鞑靼",
+     "nameEn": "French-style beef tartare",
+     "orig": "Tartare de Boeuf À la Française",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意面",
+     "nameEn": "Pasta",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 622,
+    "checked": "2026-12",
+    "topics": [
+     "tartare (22)",
+     "tiramisu (9)",
+     "Milanese cutlet (7)",
+     "terrace (23)",
+     "hearty dishes (23)",
+     "clams (13)",
+     "beef tagliata (4)",
+     "pasta (42)",
+     "tuna tartare (4)",
+     "pizza (48)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Le%20Bistrot%20de%20Bacchus%2015%20Cr%20Mass%C3%A9na%2C%2006600%20Antibes"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20Le%20Bistrot%20de%20Bacchus"
+   },
+   "dishesTopic": [
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "意面",
+     "nameEn": "Pasta",
+     "must": false
+    },
+    {
+     "name": "披萨",
+     "nameEn": "Pizza",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鞑靼生牛肉、提拉米苏、意面",
+    "Google reviewers often mention: Tartare, Tiramisu, Pasta"
    ]
   },
   {
@@ -937,50 +1331,48 @@
    ]
   },
   {
-   "id": "paradis-thai",
-   "name": "Paradis Thai",
+   "id": "la-cour-des-artistes",
+   "name": "La Cour des Artistes",
    "nameZh": "",
    "category": "japanese",
-   "cuisine": "泰国菜",
-   "address": "24 Av. l'Estérel, 06160 Antibes",
-   "lat": 43.569939,
-   "lng": 7.1081639,
+   "cuisine": "Chophouse restaurant",
+   "address": "33 Cr Masséna, 06600 Antibes",
+   "lat": 43.5811643,
+   "lng": 7.1275157,
    "price": "€€",
    "dishes": [
     {
-     "name": "虾",
-     "nameEn": "Prawns",
-     "orig": "Crevettes",
+     "name": "薯条",
+     "nameEn": "Fries",
+     "must": true
+    },
+    {
+     "name": "压扁汉堡",
+     "nameEn": "Smash Burger",
+     "orig": null,
      "must": true,
      "src": "menu"
     },
     {
-     "name": "北京烤鸭",
-     "nameEn": "Peking duck",
+     "name": "汉堡",
+     "nameEn": "Burgers",
      "must": false
     },
     {
-     "name": "羊肉",
-     "nameEn": "Lamb",
+     "name": "红薯条",
+     "nameEn": "Sweet potato fries",
      "must": false
     },
     {
-     "name": "鸡肉",
-     "nameEn": "Chicken",
-     "orig": null,
+     "name": "凯撒沙拉",
+     "nameEn": "Caesar salad",
+     "orig": "Caesar",
      "must": false,
      "src": "menu"
     },
     {
-     "name": "超新鲜大份沙拉",
-     "nameEn": "Big super-fresh salad",
-     "orig": "Great Salad Super Fresh",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "清酒",
-     "nameEn": "Sake",
+     "name": "牛排片配芝麻菜沙拉",
+     "nameEn": "Sliced Steak with Arugula Salad",
      "orig": null,
      "must": false,
      "src": "menu"
@@ -991,96 +1383,111 @@
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Thai",
+    "cuisine": "Chophouse",
     "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
    },
    "google": {
-    "rating": 4.5,
-    "count": 453,
+    "rating": 4.7,
+    "count": 230,
     "checked": "2026-12",
     "topics": [
-     "Peking duck (3)",
-     "fresh products (12)",
-     "spicy food (5)",
-     "simple and pleasant setting (2)",
-     "hearty dishes (3)",
-     "quality food (6)",
-     "authentic cuisine (3)",
-     "lamb (2)",
-     "friendly owners (2)",
-     "ravioli (4)"
+     "smash burger (7)",
+     "fries (15)",
+     "burgers (49)",
+     "sweet potato fries (6)",
+     "homemade fries (5)",
+     "cocktail bar (4)",
+     "american style burgers (2)",
+     "chicken burger (2)",
+     "charming place (7)",
+     "caesar salad (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Paradis%20Thai%2024%20Av.%20l%27Est%C3%A9rel%2C%2006160%20Antibes"
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Cour%20des%20Artistes%2033%20Cr%20Mass%C3%A9na%2C%2006600%20Antibes"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20Paradis%20Thai"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20La%20Cour%20des%20Artistes"
    },
    "dishesTopic": [
     {
-     "name": "北京烤鸭",
-     "nameEn": "Peking duck",
+     "name": "压扁汉堡",
+     "nameEn": "Smash burger",
      "must": false
     },
     {
-     "name": "羊肉",
-     "nameEn": "Lamb",
+     "name": "薯条",
+     "nameEn": "Fries",
+     "must": true
+    },
+    {
+     "name": "汉堡",
+     "nameEn": "Burgers",
+     "must": false
+    },
+    {
+     "name": "红薯条",
+     "nameEn": "Sweet potato fries",
      "must": false
     }
    ],
    "noteTopic": [
-    "谷歌评论常提到：北京烤鸭、羊肉",
-    "Google reviewers often mention: Peking duck, Lamb"
+    "谷歌评论常提到：压扁汉堡、薯条、汉堡",
+    "Google reviewers often mention: Smash burger, Fries, Burgers"
    ]
   },
   {
-   "id": "pattaya-bay",
-   "name": "Pattaya bay",
+   "id": "sushi-shop-antibes-dugommier",
+   "name": "Sushi Shop Antibes Dugommier",
    "nameZh": "",
    "category": "japanese",
-   "cuisine": "亚洲菜",
-   "address": "Wok, thaï, 3 Av. Dr Fabre, 06160 Antibes",
-   "lat": 43.5704565,
-   "lng": 7.1118407,
-   "price": "€",
+   "cuisine": "寿司",
+   "address": "6 Bd Dugommier, 06600 Antibes",
+   "lat": 43.5812659,
+   "lng": 7.119734,
+   "price": "€€",
    "dishes": [
     {
-     "name": "泰式炒河粉",
-     "nameEn": "Pad thai",
-     "must": true
+     "name": "三文鱼控拼盘",
+     "nameEn": "Salmon lovers' platter",
+     "orig": "Salmon Lovers",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "当季寿司盒",
+     "nameEn": "Sushi box of the moment",
+     "orig": "Sushi Box Du Moment",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "照烧三文鱼波奇碗",
+     "nameEn": "Teriyaki salmon poke bowl",
+     "orig": "Poke Bowl Saumon Teriyaki",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "寿司盒",
+     "nameEn": "Sushi box",
+     "orig": "Une Sushi Box",
+     "must": false,
+     "src": "menu"
     },
     {
      "name": "刺身",
      "nameEn": "Sashimi",
-     "orig": null,
-     "must": false,
-     "src": "menu"
+     "must": false
     },
     {
-     "name": "香煎面包糠三文鱼",
-     "nameEn": "Breaded salmon",
-     "orig": "Saumon Panées",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "鲜虾泰式炒河粉",
-     "nameEn": "Shrimp pad thai",
-     "orig": "Pad Thaï Crevettes",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "芭提雅虾碗",
-     "nameEn": "Pattaya prawn bowl",
-     "orig": "Pattaya Bowl Crevettes",
-     "must": false,
-     "src": "menu"
+     "name": "麻薯",
+     "nameEn": "Mochi",
+     "must": false
     }
    ],
    "note": null,
@@ -1088,7 +1495,7 @@
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Asian",
+    "cuisine": "Sushi",
     "note": null,
     "warn": null,
     "tip": null,
@@ -1096,327 +1503,147 @@
    },
    "google": {
     "rating": 4.5,
-    "count": 270,
+    "count": 2416,
     "checked": "2026-12",
     "topics": [
-     "pad thai (17)",
-     "stromboli (5)",
-     "hearty dishes (20)",
-     "halal (13)",
-     "Lok lak (2)",
-     "wok (9)",
-     "Thai restaurant (12)",
-     "food presentation (3)",
-     "friendly staff (10)",
-     "tofu (2)"
+     "pleasant staff (85)",
+     "sushi quality (30)",
+     "restaurant cleanliness (11)",
+     "sushi presentation (5)",
+     "smiling staff (30)",
+     "fresh products (34)",
+     "pleasant staff (10)",
+     "sashimi (2)",
+     "mochi (2)",
+     "poke bowl (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Pattaya%20bay%20Wok%2C%20tha%C3%AF%2C%203%20Av.%20Dr%20Fabre%2C%2006160%20Antibes"
+    "url": "https://www.google.com/maps/search/?api=1&query=Sushi%20Shop%20Antibes%20Dugommier%206%20Bd%20Dugommier%2C%2006600%20Antibes"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20Pattaya%20bay"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20Sushi%20Shop%20Antibes%20Dugommier"
    },
    "dishesTopic": [
     {
-     "name": "泰式炒河粉",
-     "nameEn": "Pad thai",
-     "must": true
+     "name": "刺身",
+     "nameEn": "Sashimi",
+     "must": false
+    },
+    {
+     "name": "麻薯",
+     "nameEn": "Mochi",
+     "must": false
+    },
+    {
+     "name": "波奇饭",
+     "nameEn": "Poke bowl",
+     "must": false
     }
    ],
    "noteTopic": [
-    "谷歌评论常提到：泰式炒河粉",
-    "Google reviewers often mention: Pad thai"
+    "谷歌评论常提到：刺身、麻薯、波奇饭",
+    "Google reviewers often mention: Sashimi, Mochi, Poke bowl"
    ]
   },
   {
-   "id": "le-bon-matin-antibes",
-   "name": "Le Bon Matin Antibes",
+   "id": "m-nananre",
+   "name": "Restaurant Nananère",
    "nameZh": "",
-   "category": "japanese",
-   "cuisine": "越南菜",
-   "address": "44 Bd Maréchal Foch, 06600 Antibes",
-   "lat": 43.5768048,
-   "lng": 7.1232031,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "泰式炒河粉",
-     "nameEn": "Pad thai",
-     "must": true
-    },
-    {
-     "name": "越南河粉 Pho",
-     "nameEn": "Pho",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "米饭",
-     "nameEn": "Rice",
-     "orig": "Riz",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "鸡肉泰式炒河粉",
-     "nameEn": "Chicken Pad Thai",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "黄咖喱鸡",
-     "nameEn": "Chicken Yellow Curry",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Vietnamese",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.5,
-    "count": 194,
-    "checked": "2026-12",
-    "topics": [
-     "pad thai (9)",
-     "bo bun with spring rolls (2)",
-     "catering chef (5)",
-     "fresh products (18)",
-     "coziness (2)",
-     "outdoor tables (2)",
-     "homemade food (3)",
-     "traditional dishes (2)",
-     "bún bò (5)",
-     "family-owned (3)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Le%20Bon%20Matin%20Antibes%2044%20Bd%20Mar%C3%A9chal%20Foch%2C%2006600%20Antibes"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20Le%20Bon%20Matin%20Antibes"
-   },
-   "dishesTopic": [
-    {
-     "name": "泰式炒河粉",
-     "nameEn": "Pad thai",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：泰式炒河粉",
-    "Google reviewers often mention: Pad thai"
-   ]
-  },
-  {
-   "id": "ramen-tes-sushi-antibes-les-",
-   "name": "Ramen tes Sushi Antibes Les Pins",
-   "nameZh": "",
-   "category": "japanese",
-   "cuisine": "亚洲菜",
-   "address": "55 Av. de Cannes, 06600 Antibes",
-   "lat": 43.5737262,
-   "lng": 7.0900467,
+   "category": "world",
+   "cuisine": "现代料理",
+   "address": "13 Rue Championnet, 06600 Antibes",
+   "lat": 43.581428,
+   "lng": 7.122939,
    "price": "€€",
    "dishes": [
     {
-     "name": "全三文鱼寿司拼盘（56件）",
-     "nameEn": "All-salmon sushi platter (56 pieces)",
-     "orig": "Full Saumon - 56 Pièces",
+     "name": "招牌提拉米苏",
+     "nameEn": "Signature tiramisu",
+     "orig": "Tiramisu Signature",
      "must": true,
      "src": "menu"
     },
     {
-     "name": "泰式炒河粉",
-     "nameEn": "Pad Thai",
+     "name": "惊喜套餐",
+     "nameEn": "Surprise menu",
      "must": false
     },
     {
-     "name": "煎饺",
-     "nameEn": "Gyoza",
-     "must": false
-    },
-    {
-     "name": "三文鱼",
-     "nameEn": "Salmon",
-     "must": false
-    },
-    {
-     "name": "牛肉拉面",
-     "nameEn": "Beef ramen",
-     "orig": "Ramen Boeuf",
+     "name": "烤章鱼配蔬菜",
+     "nameEn": "Grilled octopus with vegetables",
+     "orig": "Grilled Octopus with Vegetable Gar",
      "must": false,
      "src": "menu"
     },
     {
-     "name": "牛肉河粉",
-     "nameEn": "Beef pho",
-     "orig": "Pho Boeuf",
+     "name": "海鲜意面",
+     "nameEn": "Seafood Pasta",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "手撕猪肉",
+     "nameEn": "Pulled Pork",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌鸡尾酒",
+     "nameEn": "Signature cocktails",
+     "orig": "Cocktails Signatures",
      "must": false,
      "src": "menu"
     }
    ],
-   "note": null,
+   "note": "米其林推荐",
    "warn": null,
    "tip": null,
-   "michelin": null,
+   "michelin": "米其林推荐 2026",
    "en": {
-    "cuisine": "Asian",
-    "note": null,
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026",
     "warn": null,
     "tip": null,
-    "michelin": null
+    "michelin": "MICHELIN Selected 2026"
    },
    "google": {
-    "rating": 4.5,
-    "count": 174,
+    "rating": 4.3,
+    "count": 568,
     "checked": "2026-12",
     "topics": [
-     "wok (10)",
-     "Pad Thai (7)",
-     "generous portions (8)",
-     "gyoza (2)",
-     "smiling staff (17)",
-     "dog friendly (2)",
-     "friendly staff (5)",
-     "terrace (3)",
-     "friendly chef (2)",
-     "salmon (5)"
+     "terrace (37)",
+     "hearty dishes (23)",
+     "outdoor seating (5)",
+     "pleasant setting (12)",
+     "Michelin (11)",
+     "fresh products (25)",
+     "surprise menu (6)",
+     "fish of the day (3)",
+     "truffle croque monsieur (2)",
+     "rum baba (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Ramen%20tes%20Sushi%20Antibes%20Les%20Pins%2055%20Av.%20de%20Cannes%2C%2006600%20Antibes"
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Nanan%C3%A8re%2013%20Rue%20Championnet%2C%2006600%20Antibes"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20Ramen%20tes%20Sushi%20Antibes%20Les%20Pins"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20Restaurant%20Nanan%C3%A8re"
    },
    "dishesTopic": [
     {
-     "name": "泰式炒河粉",
-     "nameEn": "Pad Thai",
-     "must": false
-    },
-    {
-     "name": "煎饺",
-     "nameEn": "Gyoza",
-     "must": false
-    },
-    {
-     "name": "三文鱼",
-     "nameEn": "Salmon",
+     "name": "惊喜套餐",
+     "nameEn": "Surprise menu",
      "must": false
     }
    ],
    "noteTopic": [
-    "谷歌评论常提到：泰式炒河粉、煎饺、三文鱼",
-    "Google reviewers often mention: Pad Thai, Gyoza, Salmon"
-   ]
-  },
-  {
-   "id": "hong-yun",
-   "name": "Hong Yun",
-   "nameZh": "",
-   "category": "japanese",
-   "cuisine": "亚洲菜",
-   "address": "4 Av. Tournelli, 06600 Antibes",
-   "lat": 43.582931,
-   "lng": 7.120614,
-   "price": "€€€",
-   "dishes": [
-    {
-     "name": "越南炸春卷",
-     "nameEn": "Vietnamese fried spring rolls",
-     "orig": "Nems",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "越南牛肉米粉",
-     "nameEn": "Bo bun",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "北京烤鸭",
-     "nameEn": "Peking duck",
-     "must": false
-    },
-    {
-     "name": "东京汤（越式汤）",
-     "nameEn": "Tonkin soup",
-     "orig": "Tonking Soup",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "鸡肉蔬菜炒面",
-     "nameEn": "Noodles with Chicken and Vegetables",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Asian",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.4,
-    "count": 522,
-    "checked": "2026-12",
-    "topics": [
-     "bo bun (13)",
-     "Deviled beef (5)",
-     "happy hour (6)",
-     "terrace (14)",
-     "Cantonese fried rice (2)",
-     "pleasant setting (7)",
-     "Peking duck (2)",
-     "fried spring rolls (15)",
-     "caramel pork (2)",
-     "generous (9)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Hong%20Yun%204%20Av.%20Tournelli%2C%2006600%20Antibes"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20Hong%20Yun"
-   },
-   "dishesTopic": [
-    {
-     "name": "北京烤鸭",
-     "nameEn": "Peking duck",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：北京烤鸭",
-    "Google reviewers often mention: Peking duck"
+    "米其林推荐，谷歌评论常提到：惊喜套餐",
+    "MICHELIN Selected 2026. Google reviewers often mention: Surprise menu"
    ]
   },
   {
@@ -1909,6 +2136,108 @@
    ]
   },
   {
+   "id": "6t9-tacos",
+   "name": "6t9 tacos",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "快餐",
+   "address": "2 Chem. des Frères Garbero, 06600 Antibes",
+   "lat": 43.5997931,
+   "lng": 7.1225324,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "must": true
+    },
+    {
+     "name": "烤肉 Kebab",
+     "nameEn": "Kebab",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉",
+     "nameEn": "Kebab",
+     "must": false
+    },
+    {
+     "name": "炸鸡柳",
+     "nameEn": "Chicken tenders",
+     "orig": "Tenders",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝士汉堡",
+     "nameEn": "Cheeseburger",
+     "orig": "Cheese Burger",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸鱿鱼圈（4个）",
+     "nameEn": "Calamari rings (4)",
+     "orig": "Calamar Rings x4",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Fast food",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1155,
+    "checked": "2026-12",
+    "topics": [
+     "Lyon-style tacos (6)",
+     "generous portions (8)",
+     "welcoming staff (8)",
+     "kebab (5)",
+     "terrace (2)",
+     "raw vegetables (2)",
+     "sublime taste (2)",
+     "value for money (9)",
+     "homemade (3)",
+     "fries (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=6t9%20tacos%202%20Chem.%20des%20Fr%C3%A8res%20Garbero%2C%2006600%20Antibes"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%206t9%20tacos"
+   },
+   "dishesTopic": [
+    {
+     "name": "烤肉",
+     "nameEn": "Kebab",
+     "must": false
+    },
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤肉、薯条",
+    "Google reviewers often mention: Kebab, Fries"
+   ]
+  },
+  {
    "id": "le-gourmet-karam",
    "name": "Le Gourmet KARAM",
    "nameZh": "",
@@ -2017,96 +2346,49 @@
    ]
   },
   {
-   "id": "la-trattoria",
-   "name": "La Trattoria",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "意大利菜",
-   "address": "21 Av. Pasteur avenue 06600, 06600 Antibes",
-   "lat": 43.5821672,
-   "lng": 7.1214271,
-   "price": "€€€",
-   "dishes": [
-    {
-     "name": "章鱼",
-     "nameEn": "Octopus",
-     "must": true
-    }
-   ],
-   "note": "谷歌评论常提到：章鱼",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Italian",
-    "note": "Google reviewers often mention: Octopus",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 622,
-    "checked": "2026-12",
-    "topics": [
-     "octopus (42)",
-     "grilled octopus (12)",
-     "pleasant setting (3)",
-     "côte de bœuf (10)",
-     "seafood pasta (12)",
-     "lamb shoulder (5)",
-     "Rib of beef (4)",
-     "hearty dishes (17)",
-     "beef medallion (2)",
-     "camembert (9)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=La%20Trattoria%2021%20Av.%20Pasteur%20avenue%2006600%2C%2006600%20Antibes"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20La%20Trattoria"
-   },
-   "dishesTopic": [
-    {
-     "name": "章鱼",
-     "nameEn": "Octopus",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：章鱼",
-    "Google reviewers often mention: Octopus"
-   ]
-  },
-  {
-   "id": "imic-x-6",
-   "name": "IMIC x 6",
+   "id": "mochi-coffee",
+   "name": "MOCHI COFFEE",
    "nameZh": "",
    "category": "cafe",
-   "cuisine": "茶馆",
-   "address": "6 Rue Fourmillière, 06600 Antibes",
-   "lat": 43.5804199,
-   "lng": 7.1226605,
-   "price": "€",
+   "cuisine": "法式甜点",
+   "address": "10 Rue Ste Marguerite, 06160 Antibes",
+   "lat": 43.5719225,
+   "lng": 7.1027254,
+   "price": "€€",
    "dishes": [
     {
-     "name": "越南法棍 Bánh mì",
-     "nameEn": "Banh mi",
+     "name": "抹茶",
+     "nameEn": "Matcha",
      "must": true
     },
     {
-     "name": "抹茶珍珠",
-     "nameEn": "Matcha Tapioca",
-     "orig": null,
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "手工麻糬",
+     "nameEn": "Handmade mochi",
+     "orig": "Mochis Artisanaux",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "珍珠奶茶",
+     "nameEn": "Bubble tea",
+     "must": false
+    },
+    {
+     "name": "日式芝士蛋糕",
+     "nameEn": "Japanese cheesecake",
+     "orig": "Japanese Cheese Cake",
      "must": false,
      "src": "menu"
     },
     {
-     "name": "越南风味塔可",
-     "nameEn": "Vietnamese tacos",
-     "orig": "Tacos Vietnamien",
+     "name": "什锦麻糬礼盒",
+     "nameEn": "Assorted Mochi Gift Box",
+     "orig": null,
      "must": false,
      "src": "menu"
     }
@@ -2116,7 +2398,109 @@
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Tea house",
+    "cuisine": "Patisserie",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 393,
+    "checked": "2026-12",
+    "topics": [
+     "mochis (141)",
+     "onigiri (20)",
+     "matcha (24)",
+     "daifuku mochi (8)",
+     "artisanal mochis (10)",
+     "cheesecake (24)",
+     "Japanese cheesecake (6)",
+     "bentos (7)",
+     "bubble tea (8)",
+     "lovely staff (16)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=MOCHI%20COFFEE%2010%20Rue%20Ste%20Marguerite%2C%2006160%20Antibes"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20MOCHI%20COFFEE"
+   },
+   "dishesTopic": [
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "珍珠奶茶",
+     "nameEn": "Bubble tea",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：抹茶、芝士蛋糕、珍珠奶茶",
+    "Google reviewers often mention: Matcha, Cheesecake, Bubble tea"
+   ]
+  },
+  {
+   "id": "cha-both",
+   "name": "Cha Bothé",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "早午餐",
+   "address": "19 Av. Pasteur, 06600 Antibes",
+   "lat": 43.5820998,
+   "lng": 7.1214736,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "曲奇",
+     "nameEn": "Cookies",
+     "must": true
+    },
+    {
+     "name": "布里欧修法式吐司",
+     "nameEn": "Brioche French toast",
+     "orig": "Brioche Perdue",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛油果开放三明治",
+     "nameEn": "Avocado toast",
+     "orig": "Tartine Avocat",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "北欧风贝果",
+     "nameEn": "Nordic Bagel",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝麻贝果配煎蛋",
+     "nameEn": "Sesame Bagel with Fried Egg",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Brunch",
     "note": null,
     "warn": null,
     "tip": null,
@@ -2124,83 +2508,198 @@
    },
    "google": {
     "rating": 4.8,
-    "count": 231,
+    "count": 967,
     "checked": "2026-12",
     "topics": [
-     "banh mi (38)",
-     "vietnamese food (35)",
-     "vietnamese taco (5)",
-     "friendly owner (21)",
-     "vietnamese street food (9)",
-     "Grilled rice paper (3)",
-     "vegan option (4)",
-     "crusty bread (2)",
-     "colorful decor (2)",
-     "authentic food (6)"
+     "brioche (47)",
+     "warm atmosphere (96)",
+     "lovely staff (59)",
+     "tartines (18)",
+     "pleasant setting (31)",
+     "cookies (35)",
+     "brioche French toast (58)",
+     "cozy place (32)",
+     "fresh products (35)",
+     "morning bun (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=IMIC%20x%206%206%20Rue%20Fourmilli%C3%A8re%2C%2006600%20Antibes"
+    "url": "https://www.google.com/maps/search/?api=1&query=Cha%20Both%C3%A9%2019%20Av.%20Pasteur%2C%2006600%20Antibes"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20IMIC%20x%206"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20Cha%20Both%C3%A9"
    },
    "dishesTopic": [
     {
-     "name": "越南法棍 Bánh mì",
-     "nameEn": "Banh mi",
+     "name": "曲奇",
+     "nameEn": "Cookies",
      "must": true
     }
    ],
    "noteTopic": [
-    "谷歌评论常提到：越南法棍 Bánh mì",
-    "Google reviewers often mention: Banh mi"
+    "谷歌评论常提到：曲奇",
+    "Google reviewers often mention: Cookies"
    ]
   },
   {
-   "id": "the-nomad-corner-antibes",
-   "name": "THE NOMAD CORNER Antibes",
+   "id": "petit-monsieur",
+   "name": "Petit Monsieur",
    "nameZh": "",
    "category": "cafe",
-   "cuisine": "餐厅",
-   "address": "9 Trav. Lacan, 06600 Antibes",
-   "lat": 43.58179,
-   "lng": 7.1235092,
+   "cuisine": "咖啡店",
+   "address": "25 Rue de Fersen, 06600 Antibes",
+   "lat": 43.5803396,
+   "lng": 7.1249806,
    "price": "€",
    "dishes": [
     {
-     "name": "牛油果吐司",
-     "nameEn": "Avocado toast",
-     "must": false
+     "name": "精品咖啡",
+     "nameEn": "Specialty coffee",
+     "must": true
     },
     {
-     "name": "胡萝卜蛋糕",
-     "nameEn": "Carrot cake",
-     "must": false
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
     },
     {
-     "name": "巴西莓碗",
-     "nameEn": "Acai bowl",
-     "must": false
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": "Capucchino",
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "藜麦碗",
-     "nameEn": "Quinoa Bowl",
+     "name": "香蕉面包",
+     "nameEn": "Banana Bread",
      "orig": null,
      "must": false,
      "src": "menu"
     },
     {
-     "name": "夏日吐司",
-     "nameEn": "Summer Toast",
-     "orig": null,
+     "name": "曲奇",
+     "nameEn": "Cookies",
+     "must": false
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 365,
+    "checked": "2026-12",
+    "topics": [
+     "specialty coffee (11)",
+     "matcha (35)",
+     "cookies (33)",
+     "banana bread (9)",
+     "friendly owner (22)",
+     "espresso (8)",
+     "chocolate chip cookie (3)",
+     "croissant (5)",
+     "dirty chai (2)",
+     "espresso tonic (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Petit%20Monsieur%2025%20Rue%20de%20Fersen%2C%2006600%20Antibes"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20Petit%20Monsieur"
+   },
+   "dishesTopic": [
+    {
+     "name": "精品咖啡",
+     "nameEn": "Specialty coffee",
+     "must": true
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "曲奇",
+     "nameEn": "Cookies",
+     "must": false
+    },
+    {
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
+     "must": false
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：精品咖啡、抹茶、曲奇",
+    "Google reviewers often mention: Specialty coffee, Matcha, Cookies"
+   ]
+  },
+  {
+   "id": "gelato-republic",
+   "name": "Gelato Republic",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "冰淇淋店",
+   "address": "4 Rue de la République, 06600 Antibes",
+   "lat": 43.5805011,
+   "lng": 7.1226335,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "里约冰淇淋圣诞木柴蛋糕",
+     "nameEn": "Rio ice-cream yule log",
+     "orig": "Bûche Glacée Rio",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "大溪地冰淇淋圣诞木柴蛋糕",
+     "nameEn": "Tahiti ice-cream yule log",
+     "orig": "Bûche Glacée Tahiti",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    },
+    {
+     "name": "自制冰淇淋",
+     "nameEn": "Homemade ice cream",
+     "must": false
+    },
+    {
+     "name": "开心果意式冰淇淋",
+     "nameEn": "Pistachio gelato",
+     "orig": "Pistachio Gelato in Paper Cup",
      "must": false,
      "src": "menu"
     },
     {
-     "name": "三文鱼吐司",
-     "nameEn": "Salmon Toast",
+     "name": "香草意式冰淇淋甜筒",
+     "nameEn": "Vanilla Bean Gelato Cone",
      "orig": null,
      "must": false,
      "src": "menu"
@@ -2211,7 +2710,193 @@
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Restaurant",
+    "cuisine": "Ice cream shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 353,
+    "checked": "2026-12",
+    "topics": [
+     "sorbets (28)",
+     "pistachio (35)",
+     "dark chocolate gelato (9)",
+     "artisanal ice cream (11)",
+     "tiramisu (6)",
+     "salted caramel gelato (4)",
+     "raspberry (8)",
+     "homemade ice cream (6)",
+     "vanilla flavor (7)",
+     "original perfumes (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gelato%20Republic%204%20Rue%20de%20la%20R%C3%A9publique%2C%2006600%20Antibes"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20Gelato%20Republic"
+   },
+   "dishesTopic": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    },
+    {
+     "name": "自制冰淇淋",
+     "nameEn": "Homemade ice cream",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：提拉米苏、自制冰淇淋",
+    "Google reviewers often mention: Tiramisu, Homemade ice cream"
+   ]
+  },
+  {
+   "id": "la-torref-de-fersen",
+   "name": "La Torref De Fersen",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡烘焙",
+   "address": "10 Rue Lacan, 06600 Antibes",
+   "lat": 43.5815873,
+   "lng": 7.124289,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "精品咖啡",
+     "nameEn": "Specialty coffee",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：精品咖啡、卡布奇诺、热巧克力",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee roastery",
+    "note": "Google reviewers often mention: Specialty coffee, Cappuccino, Hot chocolate",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 429,
+    "checked": "2026-12",
+    "topics": [
+     "in-house bean roasting (6)",
+     "roasting their own beans (3)",
+     "specialty coffee (20)",
+     "Ethiopian coffee (2)",
+     "third wave coffee (2)",
+     "cappuccino (18)",
+     "la marzocco leva (2)",
+     "coffee tasting (3)",
+     "hot chocolate (5)",
+     "latte art (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Torref%20De%20Fersen%2010%20Rue%20Lacan%2C%2006600%20Antibes"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20La%20Torref%20De%20Fersen"
+   },
+   "dishesTopic": [
+    {
+     "name": "精品咖啡",
+     "nameEn": "Specialty coffee",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：精品咖啡、卡布奇诺、热巧克力",
+    "Google reviewers often mention: Specialty coffee, Cappuccino, Hot chocolate"
+   ]
+  },
+  {
+   "id": "nomads-coffee",
+   "name": "NOMADS coffee",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡店",
+   "address": "3 Rue Sade, 06600 Antibes",
+   "lat": 43.5808805,
+   "lng": 7.1271802,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": true
+    },
+    {
+     "name": "精品咖啡",
+     "nameEn": "Specialty coffee",
+     "must": true
+    },
+    {
+     "name": "馥芮白",
+     "nameEn": "Flat White",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "orig": "Chocolat Chaud",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cakes",
+     "orig": "Gâteaux",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可塔朵",
+     "nameEn": "Cortado",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
     "note": null,
     "warn": null,
     "tip": null,
@@ -2219,48 +2904,150 @@
    },
    "google": {
     "rating": 4.7,
-    "count": 154,
+    "count": 892,
     "checked": "2026-12",
     "topics": [
-     "tartines (6)",
-     "avocado toast (4)",
-     "carrot cake (4)",
-     "acai bowl (3)",
-     "fresh juice (3)",
-     "tasteful decor (5)",
-     "adorable staff (5)",
-     "generous portion (2)",
-     "fresh products (7)",
-     "gluten-free (2)"
+     "carrot cake (19)",
+     "specialty coffee (30)",
+     "outdoor seating (12)",
+     "cappuccino (53)",
+     "cakes (40)",
+     "espresso (30)",
+     "friendly staff (149)",
+     "iced cappuccino (6)",
+     "cold brew (10)",
+     "V60 (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=THE%20NOMAD%20CORNER%20Antibes%209%20Trav.%20Lacan%2C%2006600%20Antibes"
+    "url": "https://www.google.com/maps/search/?api=1&query=NOMADS%20coffee%203%20Rue%20Sade%2C%2006600%20Antibes"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20THE%20NOMAD%20CORNER%20Antibes"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20NOMADS%20coffee"
    },
    "dishesTopic": [
     {
-     "name": "牛油果吐司",
-     "nameEn": "Avocado toast",
-     "must": false
-    },
-    {
      "name": "胡萝卜蛋糕",
      "nameEn": "Carrot cake",
+     "must": true
+    },
+    {
+     "name": "精品咖啡",
+     "nameEn": "Specialty coffee",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
      "must": false
     },
     {
-     "name": "巴西莓碗",
-     "nameEn": "Acai bowl",
+     "name": "蛋糕",
+     "nameEn": "Cakes",
+     "must": false
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
      "must": false
     }
    ],
    "noteTopic": [
-    "谷歌评论常提到：牛油果吐司、胡萝卜蛋糕、巴西莓碗",
-    "Google reviewers often mention: Avocado toast, Carrot cake, Acai bowl"
+    "谷歌评论常提到：胡萝卜蛋糕、精品咖啡、卡布奇诺",
+    "Google reviewers often mention: Carrot cake, Specialty coffee, Cappuccino"
+   ]
+  },
+  {
+   "id": "ptisserie-maison-montaron",
+   "name": "Pâtisserie Maison Montaron",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "法式甜点",
+   "address": "1 Av. des Frères Olivier, 06600 Antibes",
+   "lat": 43.579501,
+   "lng": 7.1201652,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    },
+    {
+     "name": "当季脆皮泡芙",
+     "nameEn": "Seasonal craquelin choux",
+     "orig": "Craquelin de Saison",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "什锦奶油泡芙",
+     "nameEn": "Assorted Cream Puffs",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "坚果果干巧克力片",
+     "nameEn": "Mendiants",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "柠檬或大理石磅蛋糕",
+     "nameEn": "Lemon or marble cake",
+     "orig": "Cake Citron Ou Marbré",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Patisserie",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 267,
+    "checked": "2026-12",
+    "topics": [
+     "cream puffs (79)",
+     "flan (11)",
+     "Paris-Brest (28)",
+     "crackers (21)",
+     "lemon verbena (5)",
+     "craquelin (4)",
+     "creamy flan (3)",
+     "tiramisu (4)",
+     "all-chocolate craquelin (2)",
+     "choux pastry assortment (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=P%C3%A2tisserie%20Maison%20Montaron%201%20Av.%20des%20Fr%C3%A8res%20Olivier%2C%2006600%20Antibes"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20P%C3%A2tisserie%20Maison%20Montaron"
+   },
+   "dishesTopic": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：提拉米苏",
+    "Google reviewers often mention: Tiramisu"
    ]
   },
   {
@@ -2348,6 +3135,402 @@
    "noteTopic": [
     "谷歌 4.6 分（3,168 条评价）",
     "Google 4.6 (3,168 reviews)"
+   ]
+  },
+  {
+   "id": "les-vins-de-la-lune-cave-vin",
+   "name": "Les Vins de la Lune - Cave à vins",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "Wine cellar",
+   "address": "25 Rue de Fersen, 06600 Antibes",
+   "lat": 43.5803396,
+   "lng": 7.1249806,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.9 分（179 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Wine cellar",
+    "note": "Google 4.9 (179 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 179,
+    "checked": "2026-12",
+    "topics": [
+     "wine bar (31)",
+     "wine tasting (27)",
+     "outdoor seating (3)",
+     "charcuterie (14)",
+     "knowledgeable owners (7)",
+     "cozy place (13)",
+     "wine discovery (7)",
+     "French wines (3)",
+     "local wines (7)",
+     "foreign wines (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Les%20Vins%20de%20la%20Lune%20-%20Cave%20%C3%A0%20vins%2025%20Rue%20de%20Fersen%2C%2006600%20Antibes"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20Les%20Vins%20de%20la%20Lune%20-%20Cave%20%C3%A0%20vins"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（179 条评价）",
+    "Google 4.9 (179 reviews)"
+   ]
+  },
+  {
+   "id": "cave-flacons-divins-antibes",
+   "name": "Cave Flacons Divins - Antibes",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "Wine cellar",
+   "address": "6 Rue du Dr Rostan, 06600 Antibes",
+   "lat": 43.5814835,
+   "lng": 7.1248492,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "香槟",
+     "nameEn": "Champagne",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：香槟",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Wine cellar",
+    "note": "Google reviewers often mention: Champagne",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 146,
+    "checked": "2026-12",
+    "topics": [
+     "nice bottles (15)",
+     "sommelier (18)",
+     "wine tasting (37)",
+     "Wine pairing (5)",
+     "champagne (10)",
+     "in-home tasting (2)",
+     "lovely wine cellar (3)",
+     "taste experience (2)",
+     "Customer attentiveness (2)",
+     "divine wines (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cave%20Flacons%20Divins%20-%20Antibes%206%20Rue%20du%20Dr%20Rostan%2C%2006600%20Antibes"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20Cave%20Flacons%20Divins%20-%20Antibes"
+   },
+   "dishesTopic": [
+    {
+     "name": "香槟",
+     "nameEn": "Champagne",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：香槟",
+    "Google reviewers often mention: Champagne"
+   ]
+  },
+  {
+   "id": "kruz-antibes-bar-jeux-billar",
+   "name": "KRUZ Antibes – Bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "18 Rue des Casemates, 06600 Antibes",
+   "lat": 43.582619,
+   "lng": 7.12699,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.8 分（150 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": "Google 4.8 (150 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 150,
+    "checked": "2026-12",
+    "topics": [
+     "board games (23)",
+     "karaoke (29)",
+     "petanque (13)",
+     "billiards (17)",
+     "welcoming staff (7)",
+     "board game bar (12)",
+     "darts (15)",
+     "game advice (8)",
+     "game room (3)",
+     "generous platters (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=KRUZ%20Antibes%20%E2%80%93%20Bar%2018%20Rue%20des%20Casemates%2C%2006600%20Antibes"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20KRUZ%20Antibes%20%E2%80%93%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（150 条评价）",
+    "Google 4.8 (150 reviews)"
+   ]
+  },
+  {
+   "id": "pam-pam",
+   "name": "Pam Pam",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "137 Bd du Président Wilson, 06160 Antibes",
+   "lat": 43.5679804,
+   "lng": 7.1129212,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "冰淇淋",
+     "nameEn": "Ice cream",
+     "must": true
+    },
+    {
+     "name": "芭菲",
+     "nameEn": "Parfait",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鲜芒果雪葩杯",
+     "nameEn": "Fresh mango sorbet cup",
+     "orig": "Coupe Sorbet Mangue Fraîche",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "无酒精鸡尾酒",
+     "nameEn": "Mocktail",
+     "orig": "Cocktail Sans Alcool",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冰淇淋杯",
+     "nameEn": "Ice cream sundae",
+     "orig": "Coupe de Glace",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 3419,
+    "checked": "2026-12",
+    "topics": [
+     "accras (103)",
+     "cocktails (566)",
+     "live music (14)",
+     "Brazilian show (47)",
+     "dancers (84)",
+     "original setting (3)",
+     "popcorn (57)",
+     "happy hour (4)",
+     "ice cream (202)",
+     "ice cream sundaes (20)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Pam%20Pam%20137%20Bd%20du%20Pr%C3%A9sident%20Wilson%2C%2006160%20Antibes"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20Pam%20Pam"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "冰淇淋",
+     "nameEn": "Ice cream",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒、冰淇淋",
+    "Google reviewers often mention: Cocktails, Ice cream"
+   ]
+  },
+  {
+   "id": "yk",
+   "name": "YÚKØ",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "9 Bd d'Aguillon, 06600 Antibes",
+   "lat": 43.5831403,
+   "lng": 7.1237903,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    },
+    {
+     "name": "招牌鸡尾酒",
+     "nameEn": "Signature cocktail",
+     "orig": "Cocktail Signature",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芒果莫吉托",
+     "nameEn": "Mango Mojito",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡尾酒和分享菜",
+     "nameEn": "Cocktails and sharing plates",
+     "orig": "Cocktails Et Plats À Partager",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "浓缩咖啡马天尼",
+     "nameEn": "Espresso Martini",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 208,
+    "checked": "2026-12",
+    "topics": [
+     "original cocktails (5)",
+     "tapas (28)",
+     "pleasant servers (7)",
+     "sophisticated cocktails (2)",
+     "beef tataki (2)",
+     "creative cocktails (3)",
+     "trendy decor (2)",
+     "billiards (6)",
+     "child-friendly welcome (2)",
+     "gyoza (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Y%C3%9AK%C3%98%209%20Bd%20d%27Aguillon%2C%2006600%20Antibes"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%82%E8%92%82%E5%B8%83%20Y%C3%9AK%C3%98"
+   },
+   "dishesTopic": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Tapas、煎饺",
+    "Google reviewers often mention: Tapas, Gyoza"
    ]
   }
  ]

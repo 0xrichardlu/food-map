@@ -375,46 +375,133 @@
    ]
   },
   {
-   "id": "la-petite-plume",
-   "name": "La petite plume",
+   "id": "crperie-bilien",
+   "name": "Crêperie Bilien",
    "nameZh": "",
    "category": "french",
-   "cuisine": "中餐",
-   "address": "81 Rue du Pas-Notre-Dame, 37100 Tours",
-   "lat": 47.4106936,
-   "lng": 0.6957904,
+   "cuisine": "可丽饼",
+   "address": "64 Rue Colbert, 37000 Tours",
+   "lat": 47.3959198,
+   "lng": 0.68976,
    "price": "€€",
    "dishes": [
     {
-     "name": "北京烤鸭",
-     "nameEn": "Peking duck",
-     "must": false
+     "name": "山羊奶酪菠菜杏仁荞麦饼",
+     "nameEn": "Goat cheese, spinach & almond galette",
+     "orig": "Galette Chèvre Épinards Amandes Ef",
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "春卷",
-     "nameEn": "Spring Rolls",
+     "name": "香肠卷",
+     "nameEn": "Sausage Roll",
      "orig": null,
      "must": false,
      "src": "menu"
     },
     {
-     "name": "自制包子",
-     "nameEn": "Homemade baozi",
-     "orig": "Bao ZI Maison",
+     "name": "黑血肠",
+     "nameEn": "Black pudding",
+     "orig": "La Boudin Noir",
      "must": false,
      "src": "menu"
     },
     {
-     "name": "烤鸭饭",
-     "nameEn": "Roast duck bowl",
-     "orig": "Bol de Canard Laqué",
+     "name": "内脏肠荞麦饼",
+     "nameEn": "Andouille galette",
+     "orig": "Galette A L Andouille",
      "must": false,
      "src": "menu"
     },
     {
-     "name": "焦糖猪肉",
-     "nameEn": "Caramel pork",
-     "orig": "Porc Au Caramel",
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Creperie",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 627,
+    "checked": "2026-12",
+    "topics": [
+     "cider (52)",
+     "blood sausage crepe (6)",
+     "salted butter caramel (7)",
+     "crepe presentation (6)",
+     "galettes (102)",
+     "generously filled crêpes (8)",
+     "original crepes (5)",
+     "gourmet crêpes (5)",
+     "evening chocolate crepe (3)",
+     "salmon galettes (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cr%C3%AAperie%20Bilien%2064%20Rue%20Colbert%2C%2037000%20Tours"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20Cr%C3%AAperie%20Bilien"
+   },
+   "dishesTopic": [
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：苹果酒",
+    "Google reviewers often mention: Cider"
+   ]
+  },
+  {
+   "id": "restaurant-le-turon",
+   "name": "Restaurant Le Turon",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "Modern French restaurant",
+   "address": "94 Rue Colbert, 37000 Tours",
+   "lat": 47.3961063,
+   "lng": 0.6914445,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "珍珠鸡羊肚菌酥皮肉派",
+     "nameEn": "Guinea fowl & morel pâté en croûte",
+     "orig": "Pâté En Croûte de Pintade Et Moril",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "腌三文鱼",
+     "nameEn": "Gravlax salmon",
+     "orig": "Saumon Gravlax",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "法国良种牛里脊",
+     "nameEn": "French-breed beef fillet",
+     "orig": "Filet de Boeuf de Race Française",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "熟成奶酪精选",
+     "nameEn": "Aged cheese selection",
+     "orig": "Sélection de Fromages Affinés",
      "must": false,
      "src": "menu"
     }
@@ -424,7 +511,174 @@
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Mandarin",
+    "cuisine": "Modern French",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 2087,
+    "checked": "2026-12",
+    "topics": [
+     "amuse-bouche (27)",
+     "vaulted cellar (8)",
+     "cozy atmosphere (5)",
+     "Pithiviers (7)",
+     "lamb shoulder (6)",
+     "pleasant setting (34)",
+     "Salmon gravlax (12)",
+     "rum baba (6)",
+     "caramel temptation (5)",
+     "Tuna Tataki (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Le%20Turon%2094%20Rue%20Colbert%2C%2037000%20Tours"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20Restaurant%20Le%20Turon"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "obistro",
+   "name": "OBist’Ro",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "法国菜",
+   "address": "9 Rue Gambetta, 37000 Tours",
+   "lat": 47.3921098,
+   "lng": 0.6870109,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "果仁泡芙配糖渍柠檬",
+     "nameEn": "Praline choux with candied lemon",
+     "orig": "Choux Pralinés Et Confit de Citrons",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛奶米布丁",
+     "nameEn": "Rice pudding",
+     "orig": "Riz Au Lait",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力橙子歌剧院蛋糕",
+     "nameEn": "Chocolate-orange opéra cake",
+     "orig": "Opéra Chocolat Orange",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "开心果草莓泡芙",
+     "nameEn": "Pistachio & strawberry choux",
+     "orig": "Choux Crème Pistache Et Fraises",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "French",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 352,
+    "checked": "2026-12",
+    "topics": [
+     "profiteroles (10)",
+     "pork ribs (6)",
+     "cozy atmosphere (3)",
+     "wine advice (13)",
+     "pleasant setting (3)",
+     "smiling waitress (3)",
+     "wine list (26)",
+     "short menu (6)",
+     "refinement of dishes (2)",
+     "bistronomic cuisine (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=OBist%E2%80%99Ro%209%20Rue%20Gambetta%2C%2037000%20Tours"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20OBist%E2%80%99Ro"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "l-atelier-artisan-crpier-tou",
+   "name": "L'Atelier Artisan Crêpier - Tours",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "可丽饼",
+   "address": "31 Pl. Gaston Paillhou, 37000 Tours",
+   "lat": 47.390896,
+   "lng": 0.6810555,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "巧克力可丽饼",
+     "nameEn": "Chocolate crêpe",
+     "orig": "Crêpe Au Chocolat Sur Assiette",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "可丽饼配热巧克力",
+     "nameEn": "Crêpes and hot chocolate",
+     "orig": "Crêpes Et Chocolat Chaud",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "orig": "Cidre",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Creperie",
     "note": null,
     "warn": null,
     "tip": null,
@@ -432,80 +686,75 @@
    },
    "google": {
     "rating": 4.8,
-    "count": 361,
+    "count": 565,
     "checked": "2026-12",
     "topics": [
-     "coconut balls (6)",
-     "Cantonese fried rice (5)",
-     "simple setting (3)",
-     "Peking duck (3)",
-     "Takeout (21)",
-     "pleasant setting (3)",
-     "homemade dishes (9)",
-     "Beef with black mushrooms (2)",
-     "shrimp fritters (2)",
-     "bo bun (2)"
+     "galettes (127)",
+     "pleasant waiter (15)",
+     "pleasant setting (13)",
+     "generously filled galettes (7)",
+     "generous crepes (4)",
+     "galette Henri (2)",
+     "pleasant staff (32)",
+     "crispy galettes (2)",
+     "cider cocktails (2)",
+     "homemade crepes (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=La%20petite%20plume%2081%20Rue%20du%20Pas-Notre-Dame%2C%2037100%20Tours"
+    "url": "https://www.google.com/maps/search/?api=1&query=L%27Atelier%20Artisan%20Cr%C3%AApier%20-%20Tours%2031%20Pl.%20Gaston%20Paillhou%2C%2037000%20Tours"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20La%20petite%20plume"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20L%27Atelier%20Artisan%20Cr%C3%AApier%20-%20Tours"
    },
    "dishesTopic": [
     {
-     "name": "北京烤鸭",
-     "nameEn": "Peking duck",
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
      "must": false
     }
    ],
    "noteTopic": [
-    "谷歌评论常提到：北京烤鸭",
-    "Google reviewers often mention: Peking duck"
+    "谷歌 4.8 分（565 条评价）",
+    "Google 4.8 (565 reviews)"
    ]
   },
   {
-   "id": "crpe-touch-tours",
-   "name": "Crêpe Touch Tours",
+   "id": "le-triptyque",
+   "name": "Le Triptyque",
    "nameZh": "",
    "category": "french",
    "cuisine": "餐厅",
-   "address": "31 Rue de Bordeaux, 37000 Tours",
-   "lat": 47.3896176,
-   "lng": 0.6919777,
-   "price": "€",
+   "address": "84 Rue du Commerce, 37000 Tours",
+   "lat": 47.3948165,
+   "lng": 0.6834966,
+   "price": "€€",
    "dishes": [
     {
-     "name": "华夫饼",
-     "nameEn": "Waffles",
-     "must": true
-    },
-    {
-     "name": "榛子能多益可颂华夫",
-     "nameEn": "Praline Nutella croffle",
-     "orig": "Croffle Praliné Nutella",
+     "name": "图尔风味拼盘",
+     "nameEn": "Touraine sharing board",
+     "orig": "Planche Tourangelle",
      "must": true,
      "src": "menu"
     },
     {
-     "name": "拉克莱特华夫饼",
-     "nameEn": "Raclette waffle",
-     "orig": "Gaufre Raclette",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "三文鱼早午餐吐司",
-     "nameEn": "Salmon brunch with toast",
-     "orig": "Salmon Brunch & Toasts",
+     "name": "奶酪拼盘",
+     "nameEn": "Cheese board",
+     "orig": "Planche Fromagère",
      "must": false,
      "src": "menu"
     },
     {
-     "name": "巴塞罗那可丽饼",
-     "nameEn": "Crêpe Barcelona",
+     "name": "拉克莱特拼盘",
+     "nameEn": "Raclette board",
+     "orig": "Planche Raclette",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "咖啡配小甜点",
+     "nameEn": "Café gourmand",
      "orig": null,
      "must": false,
      "src": "menu"
@@ -523,39 +772,308 @@
     "michelin": null
    },
    "google": {
-    "rating": 4.6,
-    "count": 1604,
+    "rating": 4.8,
+    "count": 523,
     "checked": "2026-12",
     "topics": [
-     "crepes (227)",
-     "waffles (130)",
-     "magnificent setting (3)",
-     "galettes (44)",
-     "savory crepes (24)",
-     "pleasant staff (92)",
-     "smiling servers (22)",
-     "generous portions (23)",
-     "sweet crepes (18)",
-     "decor (102)"
+     "tartines (40)",
+     "charcuterie (30)",
+     "wine bar (17)",
+     "wine advice (29)",
+     "raclette (7)",
+     "wine cellar (7)",
+     "pleasant staff (25)",
+     "rillettes (5)",
+     "homemade desserts (5)",
+     "Touraine salad (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Cr%C3%AApe%20Touch%20Tours%2031%20Rue%20de%20Bordeaux%2C%2037000%20Tours"
+    "url": "https://www.google.com/maps/search/?api=1&query=Le%20Triptyque%2084%20Rue%20du%20Commerce%2C%2037000%20Tours"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20Cr%C3%AApe%20Touch%20Tours"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20Le%20Triptyque"
    },
    "dishesTopic": [
     {
-     "name": "华夫饼",
-     "nameEn": "Waffles",
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（523 条评价）",
+    "Google 4.8 (523 reviews)"
+   ]
+  },
+  {
+   "id": "la-table-ronde",
+   "name": "La Table Ronde",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "法国菜",
+   "address": "126 Rue Colbert, 37000 Tours",
+   "lat": 47.3962519,
+   "lng": 0.6925791,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鹅肝",
+     "nameEn": "Foie Gras",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪",
+     "nameEn": "Cheese",
+     "orig": "Fromage",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鹅肝配芒果酱",
+     "nameEn": "Foie gras with mango coulis",
+     "orig": "Foie Gras- Coulis de Mangue Et Chu",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "花椰菜泥",
+     "nameEn": "Mashed Cauliflower",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "French",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 518,
+    "checked": "2026-12",
+    "topics": [
+     "Foie Gras - Mango Coulis and Chutney (12)",
+     "attentive waitress (11)",
+     "rock music (3)",
+     "chef's explanations (4)",
+     "Mont d'Or (2)",
+     "pleasant setting (5)",
+     "cheese board (3)",
+     "original dishes (13)",
+     "starter, main course, and dessert set menu (3)",
+     "intimate setting (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Table%20Ronde%20126%20Rue%20Colbert%2C%2037000%20Tours"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20La%20Table%20Ronde"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（518 条评价）",
+    "Google 4.8 (518 reviews)"
+   ]
+  },
+  {
+   "id": "la-maison-des-halles",
+   "name": "La Maison des Halles",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "法国菜",
+   "address": "19 Pl. des Halles, 37000 Tours",
+   "lat": 47.3920762,
+   "lng": 0.6798048,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "肋眼牛排配贝亚恩酱",
+     "nameEn": "Entrecôte with béarnaise",
+     "orig": "Nice Entrecôte MDH Béarnaise Sauce",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蜂蜜甜点",
+     "nameEn": "Honey dessert",
+     "orig": "Le Miel",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "柠檬蛋白霜挞",
+     "nameEn": "Lemon meringue",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "布里欧修法式吐司",
+     "nameEn": "Brioche French toast",
+     "orig": "Brioche Façon Pain Perdu",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "French",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1119,
+    "checked": "2026-12",
+    "topics": [
+     "pâté en croûte (7)",
+     "sommelier (34)",
+     "cozy atmosphere (7)",
+     "Veal sweetbread (16)",
+     "Rib of beef (12)",
+     "lemon tart (8)",
+     "Brioche French toast (6)",
+     "refined dishes (13)",
+     "salmon tataki (2)",
+     "original menu (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Maison%20des%20Halles%2019%20Pl.%20des%20Halles%2C%2037000%20Tours"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20La%20Maison%20des%20Halles"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（1,119 条评价）",
+    "Google 4.7 (1,119 reviews)"
+   ]
+  },
+  {
+   "id": "chez-madie",
+   "name": "CHEZ MADIE",
+   "nameZh": "",
+   "category": "french",
+   "cuisine": "Modern French restaurant",
+   "address": "37 Rue Briçonnet, 37000 Tours",
+   "lat": 47.3944776,
+   "lng": 0.6813514,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": true
+    },
+    {
+     "name": "松露奶酪薯条",
+     "nameEn": "Fries with Cheese and Truffle",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "火腿芝士热三明治",
+     "nameEn": "Croque monsieur",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "咖啡配小甜点",
+     "nameEn": "Café gourmand",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Modern French",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1071,
+    "checked": "2026-12",
+    "topics": [
+     "tapas (252)",
+     "truffle croque (20)",
+     "pleasant setting (16)",
+     "burrata (13)",
+     "Homemade fries (8)",
+     "tapas to share (7)",
+     "original tapas (5)",
+     "pizza sushi (6)",
+     "beef tataki (3)",
+     "tapas quality (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=CHEZ%20MADIE%2037%20Rue%20Bri%C3%A7onnet%2C%2037000%20Tours"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20CHEZ%20MADIE"
+   },
+   "dishesTopic": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
      "must": true
     }
    ],
    "noteTopic": [
-    "谷歌评论常提到：华夫饼",
-    "Google reviewers often mention: Waffles"
+    "谷歌评论常提到：Tapas、布拉塔奶酪",
+    "Google reviewers often mention: Tapas, Burrata"
    ]
   },
   {
@@ -1321,6 +1839,101 @@
    ]
   },
   {
+   "id": "izakaya",
+   "name": "Izakaya",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "居酒屋",
+   "address": "8 Rue Édouard Vaillant, 37000 Tours",
+   "lat": 47.3901022,
+   "lng": 0.6945391,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "味噌汤",
+     "nameEn": "Miso soup",
+     "orig": "E1 Soupe Miso",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼牛油果卷",
+     "nameEn": "Salmon & avocado roll",
+     "orig": "Ca1 Saumon Et Avocat",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "散寿司",
+     "nameEn": "Chirashi",
+     "must": false
+    },
+    {
+     "name": "卷心菜沙拉",
+     "nameEn": "Coleslaw",
+     "must": false
+    },
+    {
+     "name": "居酒屋炸物",
+     "nameEn": "Izakaya crunchy bites",
+     "orig": "si3 Crunchy D'Izakaya",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Izakaya",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 533,
+    "checked": "2026-12",
+    "topics": [
+     "maki rolls (22)",
+     "mochis (9)",
+     "cozy atmosphere (3)",
+     "chirashi (6)",
+     "pleasant setting (5)",
+     "ramen burger (7)",
+     "generous portions (16)",
+     "yakitori (4)",
+     "coleslaw (6)",
+     "gyozas (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Izakaya%208%20Rue%20%C3%89douard%20Vaillant%2C%2037000%20Tours"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20Izakaya"
+   },
+   "dishesTopic": [
+    {
+     "name": "散寿司",
+     "nameEn": "Chirashi",
+     "must": false
+    },
+    {
+     "name": "卷心菜沙拉",
+     "nameEn": "Coleslaw",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：散寿司、卷心菜沙拉",
+    "Google reviewers often mention: Chirashi, Coleslaw"
+   ]
+  },
+  {
    "id": "makeda",
    "name": "Makeda",
    "nameZh": "",
@@ -1510,6 +2123,98 @@
    ]
   },
   {
+   "id": "mister-wrap-s",
+   "name": "Mister Wrap's",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "墨西哥菜",
+   "address": "4 Rue des 3 Ecritoires, 37000 Tours",
+   "lat": 47.3927979,
+   "lng": 0.6803268,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "墨西哥奶酪饼",
+     "nameEn": "Quesadillas",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "墨西哥卷",
+     "nameEn": "Burrito",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "手撕牛肉",
+     "nameEn": "Pulled beef",
+     "must": false
+    },
+    {
+     "name": "烤墨西哥奶酪饼",
+     "nameEn": "Grilled Quesadilla",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "米饭配豆子",
+     "nameEn": "Rice and beans",
+     "orig": "Riz Et Haricots",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mexican",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 579,
+    "checked": "2026-12",
+    "topics": [
+     "Hot Ones challenge (13)",
+     "hot sauces (12)",
+     "friendly chef (9)",
+     "chili tasting (2)",
+     "generously filled quesadillas (2)",
+     "pulled beef (3)",
+     "generous portions (28)",
+     "fresh products (16)",
+     "wrap quality (2)",
+     "generous portions (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mister%20Wrap%27s%204%20Rue%20des%203%20Ecritoires%2C%2037000%20Tours"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20Mister%20Wrap%27s"
+   },
+   "dishesTopic": [
+    {
+     "name": "手撕牛肉",
+     "nameEn": "Pulled beef",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：手撕牛肉",
+    "Google reviewers often mention: Pulled beef"
+   ]
+  },
+  {
    "id": "pb-poulet-brais-tours",
    "name": "PB Poulet Braisé Tours",
    "nameZh": "",
@@ -1599,6 +2304,84 @@
    "noteTopic": [
     "谷歌评论常提到：红薯条",
     "Google reviewers often mention: Sweet potato fries"
+   ]
+  },
+  {
+   "id": "chamas-tacos-tours",
+   "name": "Chamas Tacos Tours",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "快餐",
+   "address": "7 Rue Néricault Destouches, 37000 Tours",
+   "lat": 47.392852,
+   "lng": 0.6869787,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "单肉法式塔可",
+     "nameEn": "French tacos, one meat",
+     "orig": "Tacos 1 Viande",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "焗烤法式塔可套餐",
+     "nameEn": "Gratinéed tacos menu",
+     "orig": "Menu Tacos Gratiné",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "珍珠奶茶",
+     "nameEn": "Bubble tea",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Fast food",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 928,
+    "checked": "2026-12",
+    "topics": [
+     "welcoming staff (15)",
+     "well-filled tacos (2)",
+     "generous (5)",
+     "free candies (2)",
+     "gratinéed (3)",
+     "bubble tea (2)",
+     "helpful chef (2)",
+     "cheddar sauce (2)",
+     "lollipop (2)",
+     "late opening (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Chamas%20Tacos%20Tours%207%20Rue%20N%C3%A9ricault%20Destouches%2C%2037000%20Tours"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20Chamas%20Tacos%20Tours"
+   },
+   "dishesTopic": [
+    {
+     "name": "珍珠奶茶",
+     "nameEn": "Bubble tea",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：珍珠奶茶",
+    "Google reviewers often mention: Bubble tea"
    ]
   },
   {
@@ -1770,263 +2553,56 @@
    ]
   },
   {
-   "id": "burgouzz",
-   "name": "Burgouzz",
+   "id": "epicure-social-club",
+   "name": "Epicure Social Club",
    "nameZh": "",
-   "category": "world",
-   "cuisine": "汉堡",
-   "address": "25 Pl. du Grand Marché, 37000 Tours",
-   "lat": 47.3936349,
-   "lng": 0.6803579,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "牛排",
-     "nameEn": "Steak",
-     "must": true
-    },
-    {
-     "name": "洋葱圈",
-     "nameEn": "Onion Rings",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "前菜拼盘",
-     "nameEn": "Starter platter",
-     "orig": "Starter Pack",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "芝士通心粉",
-     "nameEn": "Mac and Cheese",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "单层培根汉堡",
-     "nameEn": "Single bacon burger",
-     "orig": "Single Bacon",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Hamburger",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 2739,
-    "checked": "2026-12",
-    "topics": [
-     "friendly waiter (5)",
-     "warm welcome (2)",
-     "value for money (2)",
-     "Walouz restaurant (2)",
-     "tchiki brrrr (3)",
-     "decor (6)",
-     "spin the wheel (2)",
-     "steak (9)",
-     "atmosphere (5)",
-     "coach (5)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Burgouzz%2025%20Pl.%20du%20Grand%20March%C3%A9%2C%2037000%20Tours"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20Burgouzz"
-   },
-   "dishesTopic": [
-    {
-     "name": "牛排",
-     "nameEn": "Steak",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：牛排",
-    "Google reviewers often mention: Steak"
-   ]
-  },
-  {
-   "id": "la-bekaa",
-   "name": "La Bekaa",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "黎巴嫩菜",
-   "address": "80 Rue Colbert, 37000 Tours",
-   "lat": 47.3960287,
-   "lng": 0.690729,
+   "category": "cafe",
+   "cuisine": "Fitness center",
+   "address": "17 Rue Franklin Roosevelt, 37000 Tours",
+   "lat": 47.3787916,
+   "lng": 0.6781408,
    "price": "€€",
    "dishes": [
     {
-     "name": "中东拼盘 Mezze",
-     "nameEn": "Mezze",
-     "must": true
-    },
-    {
-     "name": "冷前菜拼盘",
-     "nameEn": "Cold mezze",
-     "orig": "Mezze Des Plats Froids",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "果仁蜜饼",
-     "nameEn": "Baklava",
-     "orig": "Baklavas",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "素食拼盘",
-     "nameEn": "Vegetarian plate",
-     "orig": "Assiette Végétarienne",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "黎巴嫩冷盘拼盘",
-     "nameEn": "Lebanese mezze platter",
-     "orig": "Assortiment de Mezzés Libanais Var",
-     "must": false,
-     "src": "menu"
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
     }
    ],
-   "note": null,
+   "note": "谷歌 5 分（304 条评价）",
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Lebanese",
-    "note": null,
+    "cuisine": "Fitness center",
+    "note": "Google 5 (304 reviews)",
     "warn": null,
     "tip": null,
     "michelin": null
    },
    "google": {
-    "rating": 4.7,
-    "count": 1409,
+    "rating": 5,
+    "count": 304,
     "checked": "2026-12",
     "topics": [
-     "smiling servers (22)",
-     "pleasant staff (72)",
-     "Lebanese music (6)",
-     "Bekaa set menu (5)",
-     "outdoor seating (4)",
-     "Bekaa menu (3)",
-     "pleasant setting (8)",
-     "mezze (39)",
-     "warm decor (7)",
-     "eggplant caviar (2)"
+     "varied classes (8)",
+     "lovely coaches (11)",
+     "motivating coaches (8)",
+     "group classes (10)",
+     "cross training (3)",
+     "welcoming staff (8)",
+     "blind test (4)",
+     "dynamic coaches (2)",
+     "Rugby night (3)",
+     "personalized follow-up (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=La%20Bekaa%2080%20Rue%20Colbert%2C%2037000%20Tours"
+    "url": "https://www.google.com/maps/search/?api=1&query=Epicure%20Social%20Club%2017%20Rue%20Franklin%20Roosevelt%2C%2037000%20Tours"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20La%20Bekaa"
-   },
-   "dishesTopic": [
-    {
-     "name": "中东拼盘 Mezze",
-     "nameEn": "Mezze",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：中东拼盘 Mezze",
-    "Google reviewers often mention: Mezze"
-   ]
-  },
-  {
-   "id": "karamara",
-   "name": "Karamara",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "埃塞俄比亚菜",
-   "address": "151 Rue Colbert, 37000 Tours",
-   "lat": 47.3962423,
-   "lng": 0.693217,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "埃塞俄比亚辣炖鸡",
-     "nameEn": "Doro Wot",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "荞麦饼",
-     "nameEn": "Galettes",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "埃塞俄比亚荤食拼盘",
-     "nameEn": "Ye feseg (Ethiopian meat platter)",
-     "orig": "Ye Feseg",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "埃塞俄比亚咖啡",
-     "nameEn": "Ethiopian coffee",
-     "orig": "Café Éthiopien",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Ethiopian",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 696,
-    "checked": "2026-12",
-    "topics": [
-     "Ethiopian specialties (12)",
-     "galettes (10)",
-     "cozy atmosphere (7)",
-     "eating with hands (21)",
-     "Ye Feseg (3)",
-     "smiling waitress (5)",
-     "samosas (3)",
-     "traditional dish (10)",
-     "Ethiopian decor (2)",
-     "tasting plate (5)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Karamara%20151%20Rue%20Colbert%2C%2037000%20Tours"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20Karamara"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20Epicure%20Social%20Club"
    },
    "dishesTopic": [
     {
@@ -2036,723 +2612,8 @@
     }
    ],
    "noteTopic": [
-    "谷歌 4.7 分（696 条评价）",
-    "Google 4.7 (696 reviews)"
-   ]
-  },
-  {
-   "id": "it-italian-trattoria-tours-l",
-   "name": "IT - Italian Trattoria Tours L'Heure Tranquille",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "意大利菜",
-   "address": "59 Av. Marcel Mérieux, 37200 Tours",
-   "lat": 47.3660083,
-   "lng": 0.6787205,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "布拉塔奶酪",
-     "nameEn": "Burrata",
-     "must": true
-    },
-    {
-     "name": "王后披萨（火腿蘑菇）",
-     "nameEn": "Pizza Regina (ham & mushroom)",
-     "orig": "Pizza Regina",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "新鲜布拉塔披萨",
-     "nameEn": "Fresh burrata pizza",
-     "orig": "Pizza À la Burrata Fraîche",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "意式前菜",
-     "nameEn": "Antipasti",
-     "orig": "L’antipasti",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Italian",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 7258,
-    "checked": "2026-12",
-    "topics": [
-     "pleasant staff (167)",
-     "pasta carbonara (22)",
-     "original concept (15)",
-     "noisy room (7)",
-     "burrata (9)",
-     "thin crust (8)",
-     "4 cheese pizza (5)",
-     "fresh products (38)",
-     "pizza dough (13)",
-     "pizza toppings (7)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=IT%20-%20Italian%20Trattoria%20Tours%20L%27Heure%20Tranquille%2059%20Av.%20Marcel%20M%C3%A9rieux%2C%2037200%20Tours"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20IT%20-%20Italian%20Trattoria%20Tours%20L%27Heure%20Tranquille"
-   },
-   "dishesTopic": [
-    {
-     "name": "布拉塔奶酪",
-     "nameEn": "Burrata",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：布拉塔奶酪",
-    "Google reviewers often mention: Burrata"
-   ]
-  },
-  {
-   "id": "african-street-food",
-   "name": "African Street Food",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "非洲菜",
-   "address": "23 Rue de la Monnaie, 37000 Tours",
-   "lat": 47.3943053,
-   "lng": 0.6821438,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "炸大蕉",
-     "nameEn": "Alloco (fried plantain)",
-     "orig": "Allocos",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "提拉米苏",
-     "nameEn": "Tiramisu",
-     "must": false
-    },
-    {
-     "name": "红薯条",
-     "nameEn": "Sweet potato fries",
-     "must": false
-    },
-    {
-     "name": "脆皮鸡",
-     "nameEn": "Crispy chicken",
-     "must": false
-    },
-    {
-     "name": "炸鸡",
-     "nameEn": "Fried Chicken",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "富图配棕榈果酱牛肉",
-     "nameEn": "Foutou with palm nut beef sauce",
-     "orig": "Foutou Sauce Graine Au Boeuf Revis",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "African",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 457,
-    "checked": "2026-12",
-    "topics": [
-     "foutou (27)",
-     "hibiscus tea (21)",
-     "mafé (42)",
-     "Foutou with palm nut sauce (10)",
-     "fried plantains (14)",
-     "tiramisu (5)",
-     "sauce tasting (6)",
-     "sweet potato fries (4)",
-     "crispy chicken (4)",
-     "yassa (4)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=African%20Street%20Food%2023%20Rue%20de%20la%20Monnaie%2C%2037000%20Tours"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20African%20Street%20Food"
-   },
-   "dishesTopic": [
-    {
-     "name": "提拉米苏",
-     "nameEn": "Tiramisu",
-     "must": false
-    },
-    {
-     "name": "红薯条",
-     "nameEn": "Sweet potato fries",
-     "must": false
-    },
-    {
-     "name": "脆皮鸡",
-     "nameEn": "Crispy chicken",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：提拉米苏、红薯条、脆皮鸡",
-    "Google reviewers often mention: Tiramisu, Sweet potato fries, Crispy chicken"
-   ]
-  },
-  {
-   "id": "mao",
-   "name": "MAO",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "餐厅",
-   "address": "3 Av. de Grammont, 37000 Tours",
-   "lat": 47.3883667,
-   "lng": 0.6892354,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "春卷",
-     "nameEn": "Spring rolls",
-     "must": true
-    },
-    {
-     "name": "新鲜水果拼盘",
-     "nameEn": "Fresh fruit platter",
-     "orig": "Pon la Maï Plateau de Fruits Frais",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "牛肉越南凉拌米粉",
-     "nameEn": "Beef bo bun",
-     "orig": "Bo Bun Boeuf",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "柬式炒牛肉",
-     "nameEn": "Lok lak",
-     "orig": "Loc Lac",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "打抛猪里脊",
-     "nameEn": "Pad kra pao pork tenderloin",
-     "orig": "Pat Ka PAO Mou – Filet Mignon",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "泰式炒河粉",
-     "nameEn": "Pad thai",
-     "must": false
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.5,
-    "count": 1206,
-    "checked": "2026-12",
-    "topics": [
-     "Thai cuisine (61)",
-     "pleasant staff (32)",
-     "pleasant setting (10)",
-     "spring rolls (17)",
-     "pad thai (7)",
-     "hearty dishes (17)",
-     "refined cuisine (20)",
-     "Asian cuisine (33)",
-     "quality food (26)",
-     "food presentation (12)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=MAO%203%20Av.%20de%20Grammont%2C%2037000%20Tours"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20MAO"
-   },
-   "dishesTopic": [
-    {
-     "name": "春卷",
-     "nameEn": "Spring rolls",
-     "must": true
-    },
-    {
-     "name": "泰式炒河粉",
-     "nameEn": "Pad thai",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：春卷、泰式炒河粉",
-    "Google reviewers often mention: Spring rolls, Pad thai"
-   ]
-  },
-  {
-   "id": "l-atlas",
-   "name": "L'Atlas",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "Moroccan restaurant",
-   "address": "Rue Grecourt, 37000 Tours",
-   "lat": 47.3870524,
-   "lng": 0.6934489,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "鸡肉塔吉锅",
-     "nameEn": "Chicken tagine",
-     "orig": "Tajine Poulet",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "羊肉烤肉古斯古斯",
-     "nameEn": "Lamb & kebab couscous",
-     "orig": "Couscous Agneaux Et Kebab",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Moroccan",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 204,
-    "checked": "2026-12",
-    "topics": [
-     "warm atmosphere (15)",
-     "homemade pastries (2)",
-     "Taste of Morocco (2)",
-     "charming hosts (2)",
-     "oriental flavors (2)",
-     "food quality (5)",
-     "authentic cuisine (3)",
-     "Moroccan setting (2)",
-     "royal couscous (4)",
-     "privacy (3)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=L%27Atlas%20Rue%20Grecourt%2C%2037000%20Tours"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20L%27Atlas"
-   },
-   "dishesTopic": [
-    {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌 4.6 分（204 条评价）",
-    "Google 4.6 (204 reviews)"
-   ]
-  },
-  {
-   "id": "le-bombay",
-   "name": "Le Bombay",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "快餐",
-   "address": "56 Rue du Grand Marché, 37000 Tours",
-   "lat": 47.39419,
-   "lng": 0.6795008,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "印度烤饼",
-     "nameEn": "Naan",
-     "must": true
-    },
-    {
-     "name": "芝士烤饼",
-     "nameEn": "Cheese naan",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：印度烤饼、芝士烤饼",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Fast food",
-    "note": "Google reviewers often mention: Naan, Cheese naan",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.5,
-    "count": 400,
-    "checked": "2026-12",
-    "topics": [
-     "homemade fries (19)",
-     "Indian restaurant (28)",
-     "naan (20)",
-     "complimentary tea (8)",
-     "kofta (6)",
-     "Chicken tikka (4)",
-     "vegetarian dish (14)",
-     "homemade mayonnaise (3)",
-     "pleasant staff (18)",
-     "Cheese naan (3)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Le%20Bombay%2056%20Rue%20du%20Grand%20March%C3%A9%2C%2037000%20Tours"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20Le%20Bombay"
-   },
-   "dishesTopic": [
-    {
-     "name": "印度烤饼",
-     "nameEn": "Naan",
-     "must": true
-    },
-    {
-     "name": "芝士烤饼",
-     "nameEn": "Cheese naan",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：印度烤饼、芝士烤饼",
-    "Google reviewers often mention: Naan, Cheese naan"
-   ]
-  },
-  {
-   "id": "home-chick",
-   "name": "Home Chick",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "非洲菜",
-   "address": "30 Rue Michelet, 37000 Tours",
-   "lat": 47.3884692,
-   "lng": 0.691571,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
-    }
-   ],
-   "note": "谷歌 4.6 分（167 条评价）",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "African",
-    "note": "Google 4.6 (167 reviews)",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 167,
-    "checked": "2026-12",
-    "topics": [
-     "yassa (8)",
-     "mafé (11)",
-     "warm atmosphere (9)",
-     "Chicken mafé (3)",
-     "chicken with alloco (2)",
-     "hibiscus tea (4)",
-     "generous portions (14)",
-     "pleasant staff (9)",
-     "plantains (2)",
-     "well-organized menu (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Home%20Chick%2030%20Rue%20Michelet%2C%2037000%20Tours"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20Home%20Chick"
-   },
-   "dishesTopic": [
-    {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌 4.6 分（167 条评价）",
-    "Google 4.6 (167 reviews)"
-   ]
-  },
-  {
-   "id": "nachos-mexican-good-food",
-   "name": "NACHOS - MEXICAN GOOD FOOD",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "墨西哥菜",
-   "address": "Centre commercial Heure Tranquille, 59 Av. Marcel Mérieux, 37200 Tours",
-   "lat": 47.3663601,
-   "lng": 0.6782879,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
-    }
-   ],
-   "note": "谷歌 4.5 分（343 条评价）",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Mexican",
-    "note": "Google 4.5 (343 reviews)",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.5,
-    "count": 343,
-    "checked": "2026-12",
-    "topics": [
-     "homemade guacamole (9)",
-     "pleasant staff (28)",
-     "homemade iced tea (3)",
-     "student menu (7)",
-     "friendly staff (14)",
-     "fresh products (21)",
-     "sauce tasting (2)",
-     "Mexican beer (2)",
-     "friendly employees (7)",
-     "hearty dishes (5)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=NACHOS%20-%20MEXICAN%20GOOD%20FOOD%20Centre%20commercial%20Heure%20Tranquille%2C%2059%20Av.%20Marcel%20M%C3%A9rieux%2C%2037200%20Tours"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20NACHOS%20-%20MEXICAN%20GOOD%20FOOD"
-   },
-   "dishesTopic": [
-    {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌 4.5 分（343 条评价）",
-    "Google 4.5 (343 reviews)"
-   ]
-  },
-  {
-   "id": "la-chope",
-   "name": "La Chope",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "海鲜",
-   "address": "25 Bis Av. de Grammont, 37000 Tours",
-   "lat": 47.38667,
-   "lng": 0.689971,
-   "price": "€€€",
-   "dishes": [
-    {
-     "name": "巧克力慕斯",
-     "nameEn": "Chocolate mousse",
-     "must": true
-    },
-    {
-     "name": "鹅肝",
-     "nameEn": "Foie gras",
-     "must": true
-    },
-    {
-     "name": "鸭胸",
-     "nameEn": "Duck breast",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：巧克力慕斯、鹅肝、鸭胸",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Seafood",
-    "note": "Google reviewers often mention: Chocolate mousse, Foie gras, Duck breast",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.4,
-    "count": 955,
-    "checked": "2026-12",
-    "topics": [
-     "seafood platter (27)",
-     "rum baba (10)",
-     "pleasant setting (3)",
-     "chocolate mousse (13)",
-     "foie gras (8)",
-     "duck breast (4)",
-     "profiteroles (2)",
-     "refined cuisine (19)",
-     "pleasant staff (18)",
-     "brasserie (31)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=La%20Chope%2025%20Bis%20Av.%20de%20Grammont%2C%2037000%20Tours"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20La%20Chope"
-   },
-   "dishesTopic": [
-    {
-     "name": "巧克力慕斯",
-     "nameEn": "Chocolate mousse",
-     "must": true
-    },
-    {
-     "name": "鹅肝",
-     "nameEn": "Foie gras",
-     "must": true
-    },
-    {
-     "name": "鸭胸",
-     "nameEn": "Duck breast",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：巧克力慕斯、鹅肝、鸭胸",
-    "Google reviewers often mention: Chocolate mousse, Foie gras, Duck breast"
-   ]
-  },
-  {
-   "id": "le-rif-restaurant-spcialits-",
-   "name": "Le Rif, Restaurant spécialités Marocaines",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "Moroccan restaurant",
-   "address": "12 Av. André Maginot, 37100 Tours",
-   "lat": 47.409527,
-   "lng": 0.681734,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "酥皮点心",
-     "nameEn": "Pastries",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：酥皮点心",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Moroccan",
-    "note": "Google reviewers often mention: Pastries",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.4,
-    "count": 231,
-    "checked": "2026-12",
-    "topics": [
-     "takeout couscous (8)",
-     "friendly waitress (6)",
-     "tagine (13)",
-     "halal (2)",
-     "delicacy (2)",
-     "generous portions (15)",
-     "pastries (5)",
-     "Product quality (3)",
-     "tasty meat (2)",
-     "friendly owner (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Le%20Rif%2C%20Restaurant%20sp%C3%A9cialit%C3%A9s%20Marocaines%2012%20Av.%20Andr%C3%A9%20Maginot%2C%2037100%20Tours"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20Le%20Rif%2C%20Restaurant%20sp%C3%A9cialit%C3%A9s%20Marocaines"
-   },
-   "dishesTopic": [
-    {
-     "name": "酥皮点心",
-     "nameEn": "Pastries",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：酥皮点心",
-    "Google reviewers often mention: Pastries"
+    "谷歌 5 分（304 条评价）",
+    "Google 5 (304 reviews)"
    ]
   },
   {
@@ -2817,6 +2678,98 @@
    "noteTopic": [
     "谷歌评论常提到：曲奇",
     "Google reviewers often mention: Cookies"
+   ]
+  },
+  {
+   "id": "doud-patisserie",
+   "name": "Doud Patisserie",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "法式甜点",
+   "address": "19 bis Rue des Bordiers, 37100 Tours",
+   "lat": 47.4105252,
+   "lng": 0.6806233,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "婚礼蛋糕",
+     "nameEn": "Wedding Cake",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力红果甜点",
+     "nameEn": "Chocolate & red fruits",
+     "orig": "Chocolat Et Fruits Rouges",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黑森林蛋糕",
+     "nameEn": "Black Forest cake",
+     "must": false
+    },
+    {
+     "name": "全巧克力蛋糕",
+     "nameEn": "All-chocolate cake",
+     "orig": "Tout Chocolat",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "果仁脆蛋糕",
+     "nameEn": "Praline crunch cake",
+     "orig": "Croustillant Praliné",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Patisserie",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 260,
+    "checked": "2026-12",
+    "topics": [
+     "wedding cake (22)",
+     "number cake (30)",
+     "layer cake (7)",
+     "baptism cake (6)",
+     "taste of the cake (27)",
+     "Rocher cake (4)",
+     "Petit fours (8)",
+     "birthday cake (36)",
+     "Black Forest cake (4)",
+     "magnificent cakes (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Doud%20Patisserie%2019%20bis%20Rue%20des%20Bordiers%2C%2037100%20Tours"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20Doud%20Patisserie"
+   },
+   "dishesTopic": [
+    {
+     "name": "黑森林蛋糕",
+     "nameEn": "Black Forest cake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：黑森林蛋糕",
+    "Google reviewers often mention: Black Forest cake"
    ]
   },
   {
@@ -3015,6 +2968,578 @@
    "noteTopic": [
     "谷歌评论常提到：酥皮点心、胡萝卜蛋糕、班尼迪克蛋",
     "Google reviewers often mention: Pastries, Carrot cake, Eggs benedict"
+   ]
+  },
+  {
+   "id": "noah-ptisserie-vgtale",
+   "name": "Noah Pâtisserie végétale",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "法式甜点",
+   "address": "62 Rue Colbert, 37000 Tours",
+   "lat": 47.395952,
+   "lng": 0.6896643,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": true
+    },
+    {
+     "name": "黑森林蛋糕",
+     "nameEn": "Black Forest cake",
+     "must": true
+    },
+    {
+     "name": "法式咸派",
+     "nameEn": "Quiche",
+     "must": false
+    },
+    {
+     "name": "歌剧院蛋糕",
+     "nameEn": "Opéra cake",
+     "orig": "Opéra",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Patisserie",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 240,
+    "checked": "2026-12",
+    "topics": [
+     "plant-based pastry (32)",
+     "carrot cake (24)",
+     "warm atmosphere (3)",
+     "plant (34)",
+     "vegan food (53)",
+     "lactose-free (9)",
+     "Black Forest cake (11)",
+     "quiche (12)",
+     "chocolate flan (4)",
+     "opera (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Noah%20P%C3%A2tisserie%20v%C3%A9g%C3%A9tale%2062%20Rue%20Colbert%2C%2037000%20Tours"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20Noah%20P%C3%A2tisserie%20v%C3%A9g%C3%A9tale"
+   },
+   "dishesTopic": [
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": true
+    },
+    {
+     "name": "黑森林蛋糕",
+     "nameEn": "Black Forest cake",
+     "must": true
+    },
+    {
+     "name": "法式咸派",
+     "nameEn": "Quiche",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：胡萝卜蛋糕、黑森林蛋糕、法式咸派",
+    "Google reviewers often mention: Carrot cake, Black Forest cake, Quiche"
+   ]
+  },
+  {
+   "id": "l-atelier-grgory-rault",
+   "name": "L'atelier - Grégory Réault",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "法式甜点",
+   "address": "142 Av. André Maginot, 37100 Tours",
+   "lat": 47.417205,
+   "lng": 0.6905071,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "手工甜点拼盘",
+     "nameEn": "Assorted artisan pastries",
+     "orig": "Assortiment de Pâtisseries Artisan",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Patisserie",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 152,
+    "checked": "2026-12",
+    "topics": [
+     "lemon tart (11)",
+     "Paris-Brest (9)",
+     "sweet treats (15)",
+     "chocolate croissants (4)",
+     "pastry class (5)",
+     "Fraisier cake (4)",
+     "entremets (3)",
+     "individual pastries (3)",
+     "lemon bergamot tart (8)",
+     "pastry quality (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=L%27atelier%20-%20Gr%C3%A9gory%20R%C3%A9ault%20142%20Av.%20Andr%C3%A9%20Maginot%2C%2037100%20Tours"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20L%27atelier%20-%20Gr%C3%A9gory%20R%C3%A9ault"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 5 分（152 条评价）",
+    "Google 5 (152 reviews)"
+   ]
+  },
+  {
+   "id": "le-punch-tours",
+   "name": "Le Punch Tours",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "39 Rue du Dr Bretonneau, 37000 Tours",
+   "lat": 47.394484,
+   "lng": 0.6802647,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "朗姆酒",
+     "nameEn": "Rum",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：鸡尾酒、朗姆酒",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": "Google reviewers often mention: Cocktails, Rum",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 228,
+    "checked": "2026-12",
+    "topics": [
+     "punches (6)",
+     "cocktails (17)",
+     "welcoming staff (4)",
+     "darts (2)",
+     "playlist (2)",
+     "decor (5)",
+     "Great night guaranteed (2)",
+     "rum (2)",
+     "friendly place (2)",
+     "evening with friends (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Le%20Punch%20Tours%2039%20Rue%20du%20Dr%20Bretonneau%2C%2037000%20Tours"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20Le%20Punch%20Tours"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "朗姆酒",
+     "nameEn": "Rum",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒、朗姆酒",
+    "Google reviewers often mention: Cocktails, Rum"
+   ]
+  },
+  {
+   "id": "le-croque-bedaine",
+   "name": "Le Croque Bedaine",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "啤酒馆",
+   "address": "153 Rue Colbert, 37000 Tours",
+   "lat": 47.3962493,
+   "lng": 0.6932828,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    },
+    {
+     "name": "自酿啤酒",
+     "nameEn": "House-brewed beer",
+     "must": false
+    },
+    {
+     "name": "冰淇淋配鲜奶油",
+     "nameEn": "Ice cream with Chantilly",
+     "orig": "Glace Chantilly",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自制薯条",
+     "nameEn": "Homemade fries",
+     "orig": "De Succulentes Frites Maison",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "羊莴苣沙拉",
+     "nameEn": "Lamb's lettuce salad",
+     "orig": "Salade de Mâche",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "火腿奶酪三明治配自制薯条",
+     "nameEn": "Croque-monsieur with homemade fries",
+     "orig": "Croque-monsieur Et Frites Maison",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Beer hall",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 281,
+    "checked": "2026-12",
+    "topics": [
+     "croque monsieurs (69)",
+     "homemade fries (18)",
+     "homemade croque-monsieur (7)",
+     "croque bedaine (5)",
+     "brioche (5)",
+     "homemade mayonnaise (4)",
+     "24h of Le Mans decor (2)",
+     "homemade bread (3)",
+     "house-brewed beer (2)",
+     "croque madame (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Le%20Croque%20Bedaine%20153%20Rue%20Colbert%2C%2037000%20Tours"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20Le%20Croque%20Bedaine"
+   },
+   "dishesTopic": [
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    },
+    {
+     "name": "自酿啤酒",
+     "nameEn": "House-brewed beer",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：自制面包、自酿啤酒",
+    "Google reviewers often mention: Homemade bread, House-brewed beer"
+   ]
+  },
+  {
+   "id": "oxford-pub",
+   "name": "Oxford Pub",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "38 Rue Jules Charpentier, 37000 Tours",
+   "lat": 47.3903961,
+   "lng": 0.6794599,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "精酿啤酒",
+     "nameEn": "Craft beer",
+     "orig": "Fantastisk Øl",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 365,
+    "checked": "2026-12",
+    "topics": [
+     "board games (7)",
+     "original cocktails (3)",
+     "piano (6)",
+     "lovely staff (6)",
+     "darts (3)",
+     "concerts (5)",
+     "local beers (2)",
+     "small bar (2)",
+     "playlist (2)",
+     "cozy spot (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Oxford%20Pub%2038%20Rue%20Jules%20Charpentier%2C%2037000%20Tours"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20Oxford%20Pub"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（365 条评价）",
+    "Google 4.8 (365 reviews)"
+   ]
+  },
+  {
+   "id": "maskwood",
+   "name": "MaskWood",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "5 Rue des 3 Ecritoires, 37000 Tours",
+   "lat": 47.3929481,
+   "lng": 0.6802894,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "无酒精鸡尾酒",
+     "nameEn": "Non-alcoholic cocktails",
+     "must": false
+    },
+    {
+     "name": "薄荷朱利普",
+     "nameEn": "Mint Julep",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪拼盘",
+     "nameEn": "Cheese platter",
+     "orig": "Plateau Fromage",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 240,
+    "checked": "2026-12",
+    "topics": [
+     "original cocktails (20)",
+     "cocktail class (7)",
+     "karaoke night (5)",
+     "quality cocktails (11)",
+     "tiki bar (3)",
+     "cocktail presentation (3)",
+     "Menu regularly updated (3)",
+     "non-alcoholic cocktails (4)",
+     "cozy decor (3)",
+     "delicious cocktails (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=MaskWood%205%20Rue%20des%203%20Ecritoires%2C%2037000%20Tours"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20MaskWood"
+   },
+   "dishesTopic": [
+    {
+     "name": "无酒精鸡尾酒",
+     "nameEn": "Non-alcoholic cocktails",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：无酒精鸡尾酒",
+    "Google reviewers often mention: Non-alcoholic cocktails"
+   ]
+  },
+  {
+   "id": "au-temps-des-rois",
+   "name": "Au Temps des Rois",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "3 Pl. Plumereau, 37000 Tours",
+   "lat": 47.3946796,
+   "lng": 0.681864,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "must": false
+    },
+    {
+     "name": "Spritz",
+     "nameEn": "Spritz",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冰咖啡",
+     "nameEn": "Iced coffee",
+     "orig": "Café Frappé",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 1871,
+    "checked": "2026-12",
+    "topics": [
+     "terrace (34)",
+     "mulled wine (2)",
+     "hot chocolate (6)",
+     "Bar de Plume (2)",
+     "cocktails (21)",
+     "Place Plumereau (4)",
+     "smiling staff (8)",
+     "sunny terrace (4)",
+     "unpleasant female owner (3)",
+     "Chouffe (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Au%20Temps%20des%20Rois%203%20Pl.%20Plumereau%2C%2037000%20Tours"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BE%E5%B0%94%20Au%20Temps%20des%20Rois"
+   },
+   "dishesTopic": [
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "must": false
+    },
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：热巧克力、鸡尾酒",
+    "Google reviewers often mention: Hot chocolate, Cocktails"
    ]
   }
  ]

@@ -58,6 +58,16 @@ for (const [name,w,h,mobile] of [['desk',1440,900,false],['mob',390,844,true]]) 
   await ev(`document.getElementById('lang').click()`); await sleep(500);
   console.log(name,'FR EN:',JSON.stringify(await ev(fr)));
   await ev(`document.getElementById('lang').click()`); await sleep(300);
+  // city must-eat guide: #lyon, tap quenelle, list filters, tap again clears
+  await cmd('Page.navigate',{url:'http://localhost:4719/?m='+name+'g#lyon'}); await sleep(3000);
+  if (mobile) await ev(`document.getElementById('listToggle').click()`);
+  const g=`({shown:!document.getElementById('guide').hidden,chips:[...document.querySelectorAll('.gchip')].map(c=>c.textContent.trim()).join(' / '),scope:document.getElementById('scope').textContent,items:document.querySelectorAll('#list .item').length})`;
+  console.log(name,'guide lyon:',JSON.stringify(await ev(g)));
+  await ev(`[...document.querySelectorAll('.gchip')].find(c=>c.textContent.includes('Quenelle')).click()`); await sleep(1200);
+  console.log(name,'guide quenelle:',JSON.stringify(await ev(g)), await ev(`[...document.querySelectorAll('#list .item b')].map(b=>b.textContent).join(' | ')`));
+  await shot(`${name}-guide.png`);
+  await ev(`document.querySelector('.gclear').click()`); await sleep(500);
+  console.log(name,'guide cleared:',JSON.stringify(await ev(g)));
   await ev(`document.querySelector('#ctry [data-c=DE]').click()`); await sleep(1500);
   console.log(name,'back to DE:',JSON.stringify(await ev(fr)), await ev('location.hash'));
 }

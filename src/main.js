@@ -21,6 +21,7 @@ const UI = {
     inView: (n, m) => `视野内 ${n} 家 · 全${C().abbr} ${m} 家`, results: (n) => `全${C().abbr}搜索结果 ${n} 家`, none: '没有符合条件的店', noneHere: '这片区域还没有收录，缩小地图看看',
     reviews: (n) => `${n} 条评价`, checked: (d) => `${d} 查询`, xhsEmpty: '点下方按钮看最新笔记', gmaps: '谷歌地图', xhs: '小红书', nav: '导航', close: '关闭',
     credits: (c, n, min, st) => `${C().zh} ${st} 个${C().unitZh} ${c} 座城市 · 共 ${n} 家（只收谷歌评分高于 ${min} 的店）<br>评分为查询时快照，菜品来自谷歌评论高频词、米其林指南与网络口碑，出发前请在地图上确认营业时间。`,
+    guideTitle: '🍴 本地必吃', guideHint: '点一道菜，地图上只显示做这道菜的店', guideCount: (n) => `${n} 家`,
     lang: 'EN', htmlLang: 'zh',
   },
   en: {
@@ -28,6 +29,7 @@ const UI = {
     inView: (n, m) => `${n} in view · ${m} in ${C().en}`, results: (n) => `${n} results across ${C().en}`, none: 'No matching places', noneHere: 'Nothing listed here yet — zoom out',
     reviews: (n) => `${n} reviews`, checked: (d) => `checked ${d}`, xhsEmpty: 'Tap below for the latest notes', gmaps: 'Google Maps', xhs: 'Xiaohongshu', nav: 'Directions', close: 'Close',
     credits: (c, n, min, st) => `${c} ${c === 1 ? "city" : "cities"} in ${st} ${C().unitEn} · ${n} places (only Google rating above ${min})<br>Ratings are snapshots; dishes come from Google review topics, the MICHELIN Guide and online reviews. Check opening hours before you go.`,
+    guideTitle: '🍴 Must-eat here', guideHint: 'Tap a dish to see only the places that serve it', guideCount: (n) => `${n} ${n === 1 ? 'place' : 'places'}`,
     lang: '中文', htmlLang: 'en',
   },
 };
@@ -72,7 +74,7 @@ let SHOPS = [];
 const catsHere = () => new Set(SHOPS.map((s) => s.category));
 const byUid = new Map(ALL.map((s) => [s.uid, s]));
 
-const state = { cats: new Set(Object.keys(CATS)), q: '', high: false, active: null };
+const state = { cats: new Set(Object.keys(CATS)), q: '', high: false, active: null, guide: null };
 
 // ---- map ----
 const map = L.map('map', { zoomControl: false, tap: true, worldCopyJump: true, minZoom: 5 });
@@ -114,14 +116,43 @@ for (const s of ALL) {
 const stars = (r) => `<span class="rating">★ ${r.toFixed(1)}</span>`;
 const title = (s, sep = ' ') => (s.nameZh && !EN() ? `${s.nameZh}${sep}${s.name}` : s.name);
 
+const hayOf = (s) => (s._hay ??= [s.name, s.nameZh, s.cuisine, s.en?.cuisine, s.michelin, s.cityName, s.cityNameEn, CATS[s.category].zh, CATS[s.category].en, s.address, s.note, s.en?.note, ...s.dishes.flatMap((d) => [d.name, d.nameEn, d.orig])].join(' ').toLowerCase());
+const guideHit = (s, g) => s.cityId === g.city && g.ids.has(s.id);
 function matches(s) {
+  if (state.guide) return guideHit(s, state.guide);
   if (!state.cats.has(s.category)) return false;
   if (state.high && !(s.google?.rating >= 4.6)) return false;
-  if (state.q) {
-    const hay = [s.name, s.nameZh, s.cuisine, s.en?.cuisine, s.michelin, s.cityName, s.cityNameEn, CATS[s.category].zh, CATS[s.category].en, s.address, s.note, s.en?.note, ...s.dishes.flatMap((d) => [d.name, d.nameEn, d.orig])].join(' ').toLowerCase();
-    if (!hay.includes(state.q)) return false;
-  }
+  if (state.q && !hayOf(s).includes(state.q)) return false;
   return true;
+}
+
+// ---- city must-eat guide (src/data/guides.json, written by scripts/guides.py) ----
+let GUIDES = null;
+import('./data/guides.json').then((m) => { GUIDES = m.default; renderGuide(); });
+function renderGuide() {
+  const el = $('#guide');
+  const id = $('#city').value;
+  const g = GUIDES?.[id];
+  if (!g) { el.hidden = true; el.innerHTML = ''; return; }
+  const shops = cities.find((c) => c.id === id)?.shops || [];
+  el.hidden = false;
+  el.innerHTML = `<div class="guide-head"><b>${T().guideTitle}</b> <span>${esc(g.intro[EN() ? 1 : 0])}</span></div><div class="guide-chips">${g.eat
+    .map((d, i) => {
+      const n = shops.filter((s) => guideHit(s, { city: id, ids: new Set(d.ids) })).length;
+      const on = state.guide?.city === id && state.guide.i === i;
+      return `<button class="gchip${on ? ' on' : ''}${n ? '' : ' none'}" data-g="${i}" title="${esc(d.desc[EN() ? 1 : 0])}"${n ? '' : ' aria-disabled="true"'}>${d.icon} ${esc(EN() ? d.en : d.zh)}${n ? ` <em>${n}</em>` : ''}</button>`;
+    })
+    .join('')}</div><p class="guide-desc">${state.guide?.city === id ? esc(g.eat[state.guide.i].desc[EN() ? 1 : 0]) : T().guideHint}</p>`;
+}
+function setGuide(i) {
+  const id = $('#city').value;
+  const d = GUIDES?.[id]?.eat[i];
+  if (!d || (state.guide?.city === id && state.guide.i === i)) state.guide = null;
+  else state.guide = { city: id, i, ids: new Set(d.ids), label: `${d.icon} ${EN() ? d.en : d.zh}` };
+  closeCard();
+  render();
+  const hit = SHOPS.filter(matches);
+  if (state.guide && hit.length) map.flyToBounds(L.latLngBounds(hit.map((s) => [s.lat, s.lng])), { ...fitPad(), maxZoom: 15, duration: 0.6 });
 }
 
 function renderChips() {
@@ -139,10 +170,11 @@ function renderMarkers() {
 function renderList() {
   const hit = SHOPS.filter(matches);
   const bounds = map.getBounds();
-  const searching = !!state.q;
+  const searching = !!state.q || !!state.guide;
   const shown = (searching ? hit : hit.filter((s) => bounds.contains([s.lat, s.lng]))).sort((a, b) => (b.google?.rating ?? 0) - (a.google?.rating ?? 0));
   $('#count').textContent = shown.length;
-  $('#scope').textContent = searching ? T().results(shown.length) : T().inView(shown.length, hit.length);
+  if (state.guide) $('#scope').innerHTML = `${esc(state.guide.label)} · ${T().guideCount(shown.length)} <button class="gclear" aria-label="${T().close}">×</button>`;
+  else $('#scope').textContent = state.q ? T().results(shown.length) : T().inView(shown.length, hit.length);
   $('#list').innerHTML =
     shown
       .slice(0, LIST_LIMIT)
@@ -161,6 +193,7 @@ function renderList() {
 }
 
 function render() {
+  renderGuide();
   renderChips();
   renderMarkers();
   renderList();
@@ -236,6 +269,7 @@ function setPanel(open) {
 
 const fitPad = () => (isMobile() ? { padding: [30, 30], paddingTopLeft: [20, 110] } : { paddingTopLeft: [400, 100], paddingBottomRight: [40, 40] });
 function showCity(id, { animate = true } = {}) {
+  if (state.guide && state.guide.city !== id) { state.guide = null; render(); } else renderGuide();
   const shops = id === 'all' ? SHOPS : cities.find((c) => c.id === id)?.shops || SHOPS;
   const b = L.latLngBounds(shops.map((s) => [s.lat, s.lng]));
   if (animate) map.flyToBounds(b, { ...fitPad(), duration: 0.8 });
@@ -255,6 +289,8 @@ $('#chips').addEventListener('click', (e) => {
   else state.cats.add(k);
   render();
 });
+$('#guide').addEventListener('click', (e) => { const b = e.target.closest('[data-g]'); if (b && !b.classList.contains('none')) setGuide(+b.dataset.g); });
+$('#scope').addEventListener('click', (e) => { if (e.target.closest('.gclear')) setGuide(-1); });
 $('#q').addEventListener('input', (e) => { state.q = e.target.value.trim().toLowerCase(); render(); });
 $('#mustOnly').addEventListener('change', (e) => { state.high = e.target.checked; render(); });
 $('#list').addEventListener('click', (e) => { const li = e.target.closest('[data-id]'); if (li) openCard(li.dataset.id); });
@@ -301,6 +337,7 @@ function setCountry(k) {
   country = COUNTRIES[k] ? k : 'DE';
   SHOPS = CC().flatMap((c) => c.shops);
   state.cats = new Set(Object.keys(CATS));
+  state.guide = null;
   localStorage.setItem('country', country);
 }
 $('#ctry').addEventListener('click', (e) => {

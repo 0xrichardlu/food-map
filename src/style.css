@@ -111,3 +111,13 @@ html,body{margin:0;height:100%;overflow:hidden;background:var(--paper)}
 .brand .ctry{display:flex;margin-left:6px;border:1px solid rgba(233,180,76,.6);border-radius:8px;overflow:hidden}
 .brand .ctry button{white-space:nowrap;background:transparent;border:0;color:var(--gold);font:inherit;font-size:12px;font-weight:700;padding:3px 8px;cursor:pointer}
 .brand .ctry button.on{background:var(--gold);color:var(--dark)}
+.guide{padding:10px 14px 2px;border-bottom:1px solid rgba(0,0,0,.06)}
+.guide-head{font-size:13px;line-height:1.4}.guide-head b{color:var(--dark,#1f2a2e)}.guide-head span{color:var(--muted)}
+.guide-chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}
+.gchip{border:1px solid #e3d6bf;background:#fffaf1;border-radius:14px;padding:3px 10px;font:inherit;font-size:12.5px;cursor:pointer;color:#3b3226}
+.gchip em{font-style:normal;font-weight:800;color:#b4232a;margin-left:2px}
+.gchip.on{background:#b4232a;border-color:#b4232a;color:#fff}.gchip.on em{color:#fff}
+.gchip.none{opacity:.45;cursor:default}
+.guide-desc{margin:6px 0 4px;font-size:12px;color:var(--muted);line-height:1.45}
+.gclear{border:0;background:#eee;border-radius:50%;width:20px;height:20px;line-height:18px;font-size:14px;cursor:pointer;margin-left:4px;padding:0}
+@media (max-width:720px){.guide-chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.gchip{white-space:nowrap}}
