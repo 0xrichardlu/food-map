@@ -108,7 +108,8 @@ html,body{margin:0;height:100%;overflow:hidden;background:var(--paper)}
 .brand .lang{margin-left:4px;background:transparent;border:1px solid rgba(233,180,76,.6);color:var(--gold);border-radius:8px;padding:3px 8px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
 .brand .lang:hover{background:rgba(233,180,76,.15)}
 .quotes .orig{display:block;margin-top:3px;font-style:normal;font-size:12px;color:#8a7f70}
-.brand .ctry{display:flex;margin-left:6px;border:1px solid rgba(233,180,76,.6);border-radius:8px;overflow:hidden}
+.brand .ctry{margin-left:6px;border:1px solid rgba(233,180,76,.6);border-radius:8px;background:transparent;color:var(--gold);font:inherit;font-size:12px;font-weight:700;padding:3px 4px;cursor:pointer;max-width:110px}
+.brand .ctry option{color:#222}
 .brand .ctry button{white-space:nowrap;background:transparent;border:0;color:var(--gold);font:inherit;font-size:12px;font-weight:700;padding:3px 8px;cursor:pointer}
 .brand .ctry button.on{background:var(--gold);color:var(--dark)}
 .guide{padding:10px 14px 2px;border-bottom:1px solid rgba(0,0,0,.06)}

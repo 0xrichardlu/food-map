@@ -97,3 +97,67 @@ COUNTRY = {c: 'DE' for c in CENTERS}
 for _id, (_zh, _en, _lat, _lng, _r, _plz, _st, _cap, _slugs) in _NEW_FR.items():
     CENTERS[_id] = (_lat, _lng, _r); CITY_NAMES[_id] = (_zh, _en); PLZ[_id] = _plz
     STATE[_id] = _st; CAP[_id] = _cap; MICHELIN_SLUGS[_id] = _slugs; COUNTRY[_id] = 'FR'
+
+# ---- more countries (same tuple format; postcode ranges use that country's digit count, see POSTCODE_DIGITS) ----
+_NEW_MORE = {
+ 'IT': {
+  'roma': ('罗马', 'Rome', 41.8986, 12.4769, 7, [(118, 199)], 'LAZ', 150, ['lazio/roma']),
+  'milano': ('米兰', 'Milan', 45.4642, 9.1900, 6, [(20121, 20162)], 'LOM', 100, ['lombardia/milano']),
+  'firenze': ('佛罗伦萨', 'Florence', 43.7696, 11.2558, 5, [(50121, 50145)], 'TOS', 80, ['toscana/firenze']),
+  'venezia': ('威尼斯', 'Venice', 45.4380, 12.3358, 5, [(30121, 30176)], 'VEN', 60, ['veneto/venezia']),
+  'napoli': ('那不勒斯', 'Naples', 40.8518, 14.2681, 5, [(80121, 80147)], 'CAM', 60, ['campania/napoli']),
+  'bologna': ('博洛尼亚', 'Bologna', 44.4949, 11.3426, 5, [(40121, 40141)], 'EMR', 60, ['emilia-romagna/bologna']),
+  'torino': ('都灵', 'Turin', 45.0703, 7.6869, 5, [(10121, 10156)], 'PIE', 50, ['piemonte/torino']),
+  'verona': ('维罗纳', 'Verona', 45.4384, 10.9916, 4, [(37121, 37142)], 'VEN', 40, ['veneto/verona']),
+  'palermo': ('巴勒莫', 'Palermo', 38.1157, 13.3615, 5, [(90121, 90151)], 'SIC', 40, ['sicilia/palermo']),
+ },
+ 'ES': {
+  'madrid': ('马德里', 'Madrid', 40.4168, -3.7038, 7, [(28001, 28055)], 'MAD', 150, ['comunidad-de-madrid/madrid']),
+  'barcelona': ('巴塞罗那', 'Barcelona', 41.3874, 2.1686, 6, [(8001, 8042)], 'CAT', 150, ['catalunya/barcelona']),
+  'sevilla': ('塞维利亚', 'Seville', 37.3891, -5.9845, 5, [(41001, 41020)], 'AND', 60, ['andalucia/sevilla']),
+  'valencia': ('瓦伦西亚', 'Valencia', 39.4699, -0.3763, 5, [(46001, 46026)], 'VAL', 60, ['comunidad-valenciana/valencia']),
+  'sansebastian': ('圣塞巴斯蒂安', 'San Sebastián', 43.3183, -1.9812, 4, [(20001, 20018)], 'PV', 60, ['pais-vasco/es-donostia-san-sebastian']),
+  'bilbao': ('毕尔巴鄂', 'Bilbao', 43.2630, -2.9350, 4, [(48001, 48015)], 'PV', 40, ['pais-vasco/bilbao']),
+  'malaga': ('马拉加', 'Málaga', 36.7213, -4.4214, 5, [(29001, 29018)], 'AND', 40, ['andalucia/malaga']),
+  'granada': ('格拉纳达', 'Granada', 37.1773, -3.5986, 4, [(18001, 18015)], 'AND', 40, ['andalucia/granada']),
+ },
+ 'NL': {
+  'amsterdam': ('阿姆斯特丹', 'Amsterdam', 52.3676, 4.9041, 6, [(1011, 1109)], 'NHO', 100, ['noord-holland/amsterdam']),
+  'rotterdam': ('鹿特丹', 'Rotterdam', 51.9244, 4.4777, 6, [(3011, 3089)], 'ZHO', 50, ['zuid-holland/rotterdam']),
+  'utrecht': ('乌得勒支', 'Utrecht', 52.0907, 5.1214, 4, [(3511, 3585)], 'UTR', 40, ['utrecht/utrecht']),
+  'denhaag': ('海牙', 'The Hague', 52.0705, 4.3007, 5, [(2491, 2599)], 'ZHO', 40, ['zuid-holland/den-haag']),
+ },
+ 'BE': {
+  'bruxelles': ('布鲁塞尔', 'Brussels', 50.8503, 4.3517, 5, [(1000, 1210)], 'BRU', 80, ['bruxelles-capitale/bruxelles']),
+  'antwerpen': ('安特卫普', 'Antwerp', 51.2194, 4.4025, 5, [(2000, 2060), (2140, 2140), (2600, 2600)], 'VLG', 50, ['antwerpen/be-antwerpen']),
+  'gent': ('根特', 'Ghent', 51.0543, 3.7174, 4, [(9000, 9052)], 'VLG', 40, ['oost-vlaanderen/gent']),
+  'brugge': ('布鲁日', 'Bruges', 51.2093, 3.2247, 4, [(8000, 8200)], 'VLG', 40, ['west-vlaanderen/brugge']),
+ },
+ 'CH': {
+  'zuerich': ('苏黎世', 'Zürich', 47.3769, 8.5417, 5, [(8001, 8064)], 'ZRH', 60, ['zurich-region/zurich']),
+  'geneve': ('日内瓦', 'Geneva', 46.2044, 6.1432, 4, [(1201, 1209)], 'GE', 50, ['geneve-region/geneve']),
+  'basel': ('巴塞尔', 'Basel', 47.5596, 7.5886, 4, [(4001, 4059)], 'BS', 40, ['basel-stadt/basel']),
+  'luzern': ('卢塞恩', 'Lucerne', 47.0502, 8.3093, 4, [(6002, 6015)], 'LU', 40, ['luzern-region/luzern']),
+  'bern': ('伯尔尼', 'Bern', 46.9480, 7.4474, 4, [(3001, 3027)], 'BRN', 40, ['bern-region/bern']),
+ },
+ 'AT': {
+  'wien': ('维也纳', 'Vienna', 48.2082, 16.3738, 7, [(1010, 1230)], 'WIE', 100, ['vienna/wien']),
+  'salzburg': ('萨尔茨堡', 'Salzburg', 47.8095, 13.0550, 4, [(5020, 5026)], 'SBG', 50, ['salzburg-region/salzburg']),
+  'innsbruck': ('因斯布鲁克', 'Innsbruck', 47.2692, 11.4041, 4, [(6020, 6080)], 'TIR', 40, ['tirol/innsbruck']),
+  'graz': ('格拉茨', 'Graz', 47.0707, 15.4395, 4, [(8010, 8055)], 'STM', 40, ['steiermark/graz']),
+ },
+}
+STATES.update({
+ 'LAZ': ('拉齐奥', 'Lazio'), 'LOM': ('伦巴第', 'Lombardy'), 'TOS': ('托斯卡纳', 'Tuscany'), 'VEN': ('威尼托', 'Veneto'), 'CAM': ('坎帕尼亚', 'Campania'),
+ 'EMR': ('艾米利亚-罗马涅', 'Emilia-Romagna'), 'PIE': ('皮埃蒙特', 'Piedmont'), 'SIC': ('西西里', 'Sicily'),
+ 'MAD': ('马德里自治区', 'Community of Madrid'), 'CAT': ('加泰罗尼亚', 'Catalonia'), 'AND': ('安达卢西亚', 'Andalusia'), 'VAL': ('瓦伦西亚自治区', 'Valencian Community'), 'PV': ('巴斯克', 'Basque Country'),
+ 'NHO': ('北荷兰省', 'North Holland'), 'ZHO': ('南荷兰省', 'South Holland'), 'UTR': ('乌得勒支省', 'Utrecht'),
+ 'BRU': ('布鲁塞尔首都大区', 'Brussels-Capital'), 'VLG': ('佛兰德', 'Flanders'),
+ 'ZRH': ('苏黎世州', 'Canton of Zürich'), 'GE': ('日内瓦州', 'Canton of Geneva'), 'BS': ('巴塞尔城市州', 'Basel-Stadt'), 'LU': ('卢塞恩州', 'Canton of Lucerne'), 'BRN': ('伯尔尼州', 'Canton of Bern'),
+ 'WIE': ('维也纳', 'Vienna'), 'SBG': ('萨尔茨堡州', 'Salzburg'), 'TIR': ('蒂罗尔州', 'Tyrol'), 'STM': ('施蒂利亚州', 'Styria'),
+})
+for _c, _blk in _NEW_MORE.items():
+    for _id, (_zh, _en, _lat, _lng, _r, _plz, _st, _cap, _slugs) in _blk.items():
+        CENTERS[_id] = (_lat, _lng, _r); CITY_NAMES[_id] = (_zh, _en); PLZ[_id] = _plz
+        STATE[_id] = _st; CAP[_id] = _cap; MICHELIN_SLUGS[_id] = _slugs; COUNTRY[_id] = _c
+POSTCODE_DIGITS = {'DE': 5, 'FR': 5, 'IT': 5, 'ES': 5, 'NL': 4, 'BE': 4, 'CH': 4, 'AT': 4}

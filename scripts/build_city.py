@@ -4,8 +4,27 @@ Inputs: scripts/out/<city>.json (gmaps-scan), scripts/out/<city>-pick.json (sele
 Rules: Google rating must be > 4.0, not closed, inside the city radius, Michelin names must match.
 """
 import json, math, re, sys, urllib.parse
-from select_lib import CENTERS, CITY_NAMES, PLZ, CAP, STATE, COUNTRY  # noqa
-FR = COUNTRY.get(sys.argv[1]) == 'FR'
+from select_lib import CENTERS, CITY_NAMES, PLZ, CAP, STATE, COUNTRY, POSTCODE_DIGITS  # noqa
+CTRY = COUNTRY.get(sys.argv[1], 'DE')
+FR = CTRY == 'FR'
+NEWC = CTRY not in ('DE', 'FR')  # countries with a single 'local' cuisine category
+PCRE = re.compile(r'\b(\d{%d})\b' % POSTCODE_DIGITS[CTRY])
+SAME = [c for c in PLZ if COUNTRY.get(c, 'DE') == CTRY]  # 4-digit postcodes overlap across countries (Wien 1010 / Bruxelles 1000)
+# local cuisine per new country: Google 'kind' words, shop-name regex, review-topic regex
+LOCAL = {
+ 'IT': (['italian', 'pizza', 'trattoria', 'osteria', 'roman', 'tuscan', 'venetian', 'neapolitan', 'sicilian', 'piedmontese', 'emilian', 'lombard', 'ligurian', 'apulian', 'sardinian', 'calabrian', 'pasta shop', 'piadineria', 'focacceria'],
+        r'trattoria|osteria|ristorante|pizz|enoteca|taverna|hostaria|antica|da [a-z]', r'carbonara|cacio e pepe|amatriciana|gricia|risotto|ossobuco|lasagn|tortellini|tagliatelle|ragù|ragu|pizza|arancin|cannol|panelle|cicchett|bigoli|sarde|vitello tonnato|agnolotti|bistecca|ribollita|pappardelle|lampredotto|carciof|supplì|suppli|porchetta|cotoletta|mozzarella|burrata|pasta'),
+ 'ES': (['spanish', 'tapas', 'basque', 'catalan', 'andalusian', 'galician', 'asturian', 'valencian', 'paella', 'pintxo', 'castilian', 'canarian', 'cider bar', 'bodega'],
+        r'taberna|tasca|bodega|meson|mesón|casa |bar [a-z]|cervecer|marisquer|asador|pintxo|freiduria|freiduría|arrocer', r'paella|tapas|jamón|jamon|croqueta|patatas bravas|tortilla|pintxo|pulpo|gambas|churro|salmorejo|gazpacho|cochinillo|bocadillo|calamares|txuleta|chuleta|bacalao|pimientos|fideuà|fideua|arroz|vermut|sangria|sangría|cava'),
+ 'NL': (['dutch', 'brown cafe', 'eetcafe', 'pancake', 'herring', 'gastropub', 'beer hall', 'brewpub'],
+        r'eetcaf[eé]|bruin caf|pannenkoek|haring|proeflokaal|brouwerij|\bcaf[eé] [a-z]', r'bitterbal|stroopwafel|herring|haring|pancake|poffertje|kroket|croquette|stamppot|appeltaart|apple pie|dutch|kibbeling|frites|patat|rijsttafel'),
+ 'BE': (['belgian', 'brasserie', 'french', 'bistro', 'friterie', 'fry shop', 'beer hall', 'brewpub', 'flemish', 'gastropub', 'waffle', 'chocolate'],
+        r'brasserie|estaminet|frit|frituur|bistro|taverne|staminee|brouwerij|\bchez\b|wafel|gaufre', r'moules|mussel|frites|fries|waffle|gaufre|wafel|carbonnade|stoofvlees|stew|waterzooi|vol-au-vent|stoemp|croquette|shrimp|chocolate|praline|beer|tripel|lambic|gueuze|kriek|speculoos|chicon|endive'),
+ 'CH': (['swiss', 'fondue', 'raclette', 'german', 'austrian', 'french', 'bistro', 'brasserie', 'beer hall', 'brewpub', 'tavern', 'gastropub'],
+        r'zunfthaus|wirtschaft|gasthaus|gasthof|beiz|stübli|stubli|brasserie|café du|cafe du|bistrot|\bchez\b|kronenhalle|zeughauskeller|walliser|chalet', r'fondue|raclette|rösti|rosti|röschti|geschnetzelt|zürcher|zurich-style|älplermagronen|malakoff|filets de perche|perch|cordon bleu|schnitzel|bratwurst|cervelat|chocolate|wine|veal|leberli|capuns|pizokel'),
+ 'AT': (['austrian', 'german', 'viennese', 'tyrolean', 'styrian', 'beisl', 'heuriger', 'wine tavern', 'coffee house', 'tavern', 'beer hall', 'brewpub', 'gastropub', 'schnitzel'],
+        r'beisl|heurig|gasthaus|gasthof|wirtshaus|stüberl|stuberl|kaffeehaus|caf[eé] [a-z]|bräu|brau|keller|figlm|plachutta|weinhaus', r'schnitzel|tafelspitz|goulash|gulasch|apfelstrudel|strudel|sachertorte|kaiserschmarrn|knödel|dumpling|backhendl|wiener|käsespätzle|kasnocken|kaspressknödel|tiroler|beef broth|melange|pumpkin seed|kürbis|zwiebelrostbraten|boiled beef'),
+}
 from dishes import TRANS, WARN, KIND, WARN_EN, KIND_EN, LEVEL_EN, DRINK
 
 ROOT = '/Users/richard/Projects/food-map'
@@ -44,6 +63,19 @@ NAME_RULES = (
 GENERIC = ('restaurant', 'snack bar', 'buffet restaurant', 'takeout restaurant', 'fast food restaurant', 'family restaurant', 'meal delivery', 'caterer', '')
 
 def category(*a, **k):
+    if NEWC:
+        kind, mlevel, name = (a + ('', None, ''))[:3]
+        kw, nrx, trx = LOCAL[CTRY]
+        if mlevel and any(x in mlevel for x in ('一星', '二星', '三星')): return 'fine'
+        c = _category(*a, **k)
+        kl, nl = (kind or '').lower(), (name or '').lower()
+        if any(w in kl for w in kw): return 'local'
+        if kl not in GENERIC and c not in ('german', 'french'): return c  # Google says it's another cuisine / a café / a bar
+        foreign = re.search(r'indian|indiano|corean|korea|cines|chinese|giappon|japan|sushi|ramen|thai|viet|argentin|mexic|messic|peru|vegan|burger|kebab|libanes|lebanes|greek|grec|turk|sichuan|wok|poke|hindu|nepal|afric|etiop|ethiop|brazil|cuban|syri|persian|asia', nl)
+        if re.search(nrx, nl) and not foreign: return 'local'
+        if c in ('german', 'french'): return 'local' if CTRY in ('CH', 'AT', 'BE') else 'world'
+        if c == 'world' and kl in GENERIC and re.search(trx, ' '.join(k.get('topics') or (a[4] if len(a) > 4 else ())).lower()): return 'local'
+        return c
     c = _category(*a, **k)
     if FR and c == 'german': return 'bar' if re.search(r'brew|beer|pub', (a[0] or '').lower()) else 'world'
     if not FR and c == 'french': return 'world'
@@ -63,7 +95,7 @@ def _category(kind, mlevel, name='', fallback='world', topics=()):
     if re.search(r'cake|coffee|cappuccino|croissant|waffle|ice cream|breakfast|brunch', t): return 'cafe'
     if re.search(r'momo|dumpling|noodle|kimchi|sushi|curry', t): return 'japanese' if not re.search(r'curry|tikka|naan', t) else 'world'
     if fallback == 'bar' and re.search(r'cocktail|wine|whisk|gin|beer', t): return 'bar'
-    return fallback if fallback in ('german', 'french', 'cafe', 'bar') else 'world'
+    return fallback if fallback in ('german', 'french', 'local', 'cafe', 'bar') else 'world'
 
 def price(s, mmeta):
     if mmeta:
@@ -96,11 +128,11 @@ for sid, r in scan.items():
     if re.search(r'catering|baristakurs|cloud kitchen|museum|health|sports club|hochzeitstorten|maschinen|party box|karaoke|escape|rotes kreuz|drk-|experience world|topgolf|crazy golf|innside by meli|opernhaus|kabarett|domino.s pizza|lieferservice|delikatessen|feinkost|\\bhotel\\b|ophtalmo|clinique|m[ée]dical|novotel|\\bibis\\b', (r['name'] or '').lower()) or re.search(r'caterer|museum|gym|store|supermarket|grocery|wedding|pool hall|bowling|event venue|night club|entertainment|hotel|school|supplier|^park$|barbecue area|function room|wholesaler|tourism|event management|pottery|theater|theatre|karaoke|opera|cabaret|comedy club', (r.get('kind') or '').lower()):
         if sid not in extra: continue
     if km((r['lat'], r['lng']), (lat0, lng0)) > R + (6 if is_m or sid in extra else 0): continue
-    plz = re.search(r'\b(\d{5})\b', r.get('address') or '')
+    plz = PCRE.search(r.get('address') or '')
     if is_m and plz and not any(a <= int(plz.group(1)) <= b for a, b in PLZ[city]):  # suburban Michelin pick: keep it in one city only
         p = int(plz.group(1))
-        if any(any(a <= p <= b for a, b in PLZ[c]) for c in PLZ if c != city): continue  # it belongs to another city on the map
-        if min(CENTERS, key=lambda c: km((r['lat'], r['lng']), CENTERS[c][:2])) != city: continue  # nearer to another city
+        if any(any(a <= p <= b for a, b in PLZ[c]) for c in SAME if c != city): continue  # it belongs to another city on the map
+        if min(SAME, key=lambda c: km((r['lat'], r['lng']), CENTERS[c][:2])) != city: continue  # nearer to another city
     if not is_m and not (sid in extra and 'match' not in extra[sid]) and not (plz and any(a <= int(plz.group(1)) <= b for a, b in PLZ[city])): continue  # e.g. Herne/Mülheim shop in a neighbour's search
     level = m['level'] if m else None
     cat = category(r.get('kind'), level, r['name'] or '', picked[sid]['cat'] if sid in picked and not is_m else extra.get(sid, {}).get('cat', 'world'), r.get('topics', []))
@@ -111,7 +143,7 @@ for sid, r in scan.items():
     seen = set(); dishes = []
     for zh, n, en in food:
         if zh in seen or zh is None: continue
-        if cat not in ('bar', 'german', 'french') and zh in DRINK: continue
+        if cat not in ('bar', 'german', 'french', 'local') and zh in DRINK: continue
         seen.add(zh); dishes.append({'name': zh, 'nameEn': en[:1].upper() + en[1:], 'must': len(dishes) < 2 and n >= 8})
     dishes = dishes[:5]
     warns, warnsEn = [], []
@@ -169,7 +201,7 @@ rest = sorted([s for s in shops if not s['michelin']], key=sc, reverse=True)
 slots = CAP[city] - len(star) - len(rec)
 bycat = {}
 for x in rest: bycat.setdefault(x['category'], []).append(x)
-order = (['french', 'cafe', 'world', 'japanese', 'chinese', 'bar', 'fine'] if FR else ['german', 'japanese', 'world', 'chinese', 'cafe', 'bar', 'fine'])
+order = (['french', 'cafe', 'world', 'japanese', 'chinese', 'bar', 'fine'] if FR else ['local', 'local', 'cafe', 'world', 'local', 'japanese', 'bar', 'chinese', 'fine'] if NEWC else ['german', 'japanese', 'world', 'chinese', 'cafe', 'bar', 'fine'])
 chosen = []
 while len(chosen) < slots and any(bycat.values()):
     for c in order:
@@ -180,7 +212,7 @@ for x in must:  # hand-written notes for user-requested shops
     if e.get('note'): x['note'] = e['note']; x['en']['note'] = e.get('noteEn', x['en']['note'])
     if e.get('warn'): x['warn'] = e['warn']; x['en']['warn'] = e.get('warnEn')
     if e.get('xhs'): x['xhs']['summary'] = e['xhs']; x['xhs']['checked'] = '2026-12'; x['en']['xhsSummary'] = 'Recommended in popular Xiaohongshu notes'
-final.sort(key=lambda s: ['fine', 'french', 'german', 'chinese', 'japanese', 'world', 'cafe', 'bar'].index(s['category']))
+final.sort(key=lambda s: ['fine', 'local', 'french', 'german', 'chinese', 'japanese', 'world', 'cafe', 'bar'].index(s['category']))
 data = {'id': city, 'name': CITY_NAMES[city][0], 'nameEn': CITY_NAMES[city][1], 'state': STATE[city], 'country': COUNTRY.get(city, 'DE'), 'updated': '2026-12-22', 'minRating': 4.0,
         'sources': ['Google Maps', 'MICHELIN Guide 2026'], 'shops': final}
 if city == 'duesseldorf':

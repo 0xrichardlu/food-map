@@ -10,6 +10,7 @@ const CATS = {
   chinese: { zh: '中餐', en: 'Chinese', color: '#a4243b', icon: '🥟' },
   french: { zh: '法餐 · 小酒馆', en: 'French · Bistro', color: '#1f4e9a', icon: '🥖' },
   german: { zh: '德国菜 · 啤酒屋', en: 'German · Brewhouse', color: '#9a6a1f', icon: '🍺' },
+  local: { zh: '本地菜', en: 'Local', color: '#1f6e5a', icon: '🍴' }, // label set per country in setCountry()
   world: { zh: '西餐 · 各国', en: 'Western · World', color: '#2f6690', icon: '🍝' },
   fine: { zh: '米其林星级', en: 'Michelin-starred', color: '#7a5c1e', icon: '🍽️' },
   cafe: { zh: '咖啡 · 甜点', en: 'Café · Dessert', color: '#3f7d5c', icon: '☕' },
@@ -36,7 +37,16 @@ const UI = {
 const COUNTRIES = {
   DE: { zh: '德国', en: 'Germany', abbr: '德', unitZh: '州', unitEn: 'German states', short: 'DE' },
   FR: { zh: '法国', en: 'France', abbr: '法', unitZh: '地区', unitEn: 'regions', short: 'FR' },
+  IT: { zh: '意大利', en: 'Italy', abbr: '意', unitZh: '大区', unitEn: 'regions', short: 'IT', local: { zh: '意餐 · 小馆', en: 'Italian · Trattoria', color: '#2e7d4f', icon: '🍝' } },
+  ES: { zh: '西班牙', en: 'Spain', abbr: '西', unitZh: '自治区', unitEn: 'regions', short: 'ES', local: { zh: '西班牙菜 · 小吃', en: 'Spanish · Tapas', color: '#c0392b', icon: '🥘' } },
+  NL: { zh: '荷兰', en: 'Netherlands', abbr: '荷', unitZh: '省', unitEn: 'provinces', short: 'NL', local: { zh: '荷兰菜 · 小馆', en: 'Dutch · Eetcafé', color: '#d35400', icon: '🧀' } },
+  BE: { zh: '比利时', en: 'Belgium', abbr: '比', unitZh: '大区', unitEn: 'regions', short: 'BE', local: { zh: '比利时菜 · 啤酒', en: 'Belgian · Beer', color: '#8e6c1a', icon: '🍟' } },
+  CH: { zh: '瑞士', en: 'Switzerland', abbr: '瑞', unitZh: '州', unitEn: 'cantons', short: 'CH', local: { zh: '瑞士菜 · 奶酪火锅', en: 'Swiss · Fondue', color: '#b03a2e', icon: '🫕' } },
+  AT: { zh: '奥地利', en: 'Austria', abbr: '奥', unitZh: '州', unitEn: 'states', short: 'AT', local: { zh: '奥地利菜 · 小酒馆', en: 'Austrian · Beisl', color: '#9a6a1f', icon: '🥨' } },
 };
+const FLAG = { DE: '🇩🇪', FR: '🇫🇷', IT: '🇮🇹', ES: '🇪🇸', NL: '🇳🇱', BE: '🇧🇪', CH: '🇨🇭', AT: '🇦🇹' };
+// only countries that have data appear in the switcher
+const HAS = new Set(cityIndex.map((c) => c.country || 'DE'));
 let country = 'DE';
 const C = () => COUNTRIES[country];
 let lang = localStorage.getItem('lang') || (new URLSearchParams(location.search).get('lang')) || (navigator.language?.startsWith('zh') ? 'zh' : 'en');
@@ -309,7 +319,7 @@ function applyLang() {
   document.documentElement.lang = t.htmlLang;
   document.title = lang === 'en' ? `${C().en} Food Map` : `${C().zh}美食地图 · ${C().en} Food Map`;
   $('#brandTitle').textContent = t.title();
-  $('#ctry').innerHTML = Object.entries(COUNTRIES).map(([k, v]) => `<button data-c="${k}" class="${k === country ? 'on' : ''}" aria-pressed="${k === country}">${EN() ? v.short : v.zh}</button>`).join('');
+  $('#ctry').innerHTML = Object.entries(COUNTRIES).filter(([k]) => HAS.has(k)).map(([k, v]) => `<option value="${k}"${k === country ? ' selected' : ''}>${FLAG[k]} ${EN() ? v.en : v.zh}</option>`).join('');
   $('#listLabel').textContent = t.list;
   $('#q').placeholder = t.search;
   $('#highLabel').textContent = t.high;
@@ -334,16 +344,17 @@ $('#lang').addEventListener('click', () => {
 });
 
 function setCountry(k) {
-  country = COUNTRIES[k] ? k : 'DE';
+  country = COUNTRIES[k] && HAS.has(k) ? k : 'DE';
+  Object.assign(CATS.local, C().local || {});
+  for (const s of ALL) delete s._hay; // category labels are part of the search text
   SHOPS = CC().flatMap((c) => c.shops);
   state.cats = new Set(Object.keys(CATS));
   state.guide = null;
   localStorage.setItem('country', country);
 }
-$('#ctry').addEventListener('click', (e) => {
-  const b = e.target.closest('[data-c]');
-  if (!b || b.dataset.c === country) return;
-  setCountry(b.dataset.c);
+$('#ctry').addEventListener('change', (e) => {
+  if (e.target.value === country) return;
+  setCountry(e.target.value);
   closeCard();
   $('#city').value = 'all';
   applyLang();

@@ -91,7 +91,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from select_lib import STATE, STATES, CAP, COUNTRY
 NRW = ['duesseldorf', 'koeln', 'bonn', 'essen', 'dortmund', 'muenster', 'aachen', 'duisburg', 'bochum', 'wuppertal', 'bielefeld',
        'moenchengladbach', 'gelsenkirchen', 'krefeld', 'oberhausen']
-STATE_ORDER = ['NW', 'BE', 'HH', 'BY', 'BW', 'HE', 'SN', 'NI', 'HB', 'RP', 'ST', 'TH', 'SH', 'MV', 'BB', 'IDF', 'PACA', 'ARA', 'NAQ', 'OCC', 'GES', 'HDF', 'BFC', 'PDL', 'BRE', 'CVL', 'MC']
+STATE_ORDER = ['NW', 'BE', 'HH', 'BY', 'BW', 'HE', 'SN', 'NI', 'HB', 'RP', 'ST', 'TH', 'SH', 'MV', 'BB', 'IDF', 'PACA', 'ARA', 'NAQ', 'OCC', 'GES', 'HDF', 'BFC', 'PDL', 'BRE', 'CVL', 'MC',
+              'LAZ', 'LOM', 'TOS', 'VEN', 'CAM', 'EMR', 'PIE', 'SIC', 'MAD', 'CAT', 'AND', 'VAL', 'PV', 'NHO', 'ZHO', 'UTR', 'BRU', 'VLG', 'ZRH', 'GE', 'BS', 'LU', 'BRN', 'WIE', 'SBG', 'TIR', 'STM']
 ORDER = NRW + sorted((c for c in STATE if c not in NRW), key=lambda c: (STATE_ORDER.index(STATE[c]), -CAP[c], c))
 markers = {}
 def lite(s):  # only what the map, list and search need
@@ -101,6 +102,8 @@ def lite(s):  # only what the map, list and search need
             'en': {'cuisine': s.get('en', {}).get('cuisine'), 'michelin': s.get('en', {}).get('michelin')},
             'dishes': [{'name': d['name'], 'nameEn': d.get('nameEn'), 'orig': d.get('orig'), 'must': d.get('must', False)} for d in s.get('dishes', [])]}
 idx, bad = [], []
+BOX = {'DE': (47.2, 55.1, 5.8, 15.1), 'FR': (42.5, 51.2, -2.2, 8.5), 'IT': (36.5, 47.1, 6.6, 18.6), 'ES': (35.9, 43.8, -9.4, 3.4),
+       'NL': (50.7, 53.6, 3.3, 7.3), 'BE': (49.5, 51.6, 2.5, 6.5), 'CH': (45.8, 47.9, 5.9, 10.5), 'AT': (46.3, 49.1, 9.5, 17.2)}
 for cid in ORDER:
     p = f'{ROOT}/{cid}.json'
     if not os.path.exists(p): continue
@@ -115,7 +118,7 @@ for cid in ORDER:
         if s['id'] in MENU: merge_dishes(s, MENU[s['id']])
         r = s.get('google', {}).get('rating') or 0
         if r <= 4.0: bad.append((cid, s['id'], 'rating', r))
-        box = (42.5, 51.2, -2.2, 8.5) if COUNTRY.get(cid) == 'FR' else (47.2, 55.1, 5.8, 15.1)
+        box = BOX[COUNTRY.get(cid, 'DE')]
         if not (box[0] <= s['lat'] <= box[1] and box[2] <= s['lng'] <= box[3]): bad.append((cid, s['id'], 'coords'))
         if s['id'] in ids: bad.append((cid, s['id'], 'dup id'))
         ids.add(s['id'])

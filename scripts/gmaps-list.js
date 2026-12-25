@@ -37,15 +37,60 @@ if (COUNTRY === "FR") {  // France: French/English terms, local cuisine first
     bar2: ["rooftop bar", "speakeasy", "craft beer bar"],
   });
 }
+// other countries: one 'local' category (local cuisine first), English queries with local words
+const SHARED = {
+  chinese: ["Chinese restaurant", "Hot Pot", "Dim Sum"],
+  japanese: ["Japanese restaurant ramen sushi", "Korean restaurant", "Vietnamese restaurant", "Thai restaurant"],
+  chinese2: ["Sichuan restaurant", "Chinese noodles", "bubble tea"],
+  japanese2: ["izakaya", "udon", "Korean BBQ", "Indonesian Malaysian restaurant"],
+  bar2: ["rooftop bar", "speakeasy", "craft beer bar"],
+};
+const MORE = {
+  IT: { local: ["trattoria", "osteria", "pizzeria", "traditional Italian restaurant"], local2: ["enoteca wine bar", "pasta fresca", "street food", "aperitivo"],
+        world: ["burger", "Japanese fusion", "Middle Eastern restaurant", "Indian restaurant", "seafood restaurant"], world2: ["steakhouse", "vegan restaurant", "Mexican restaurant", "Greek restaurant", "Peruvian restaurant", "African restaurant"],
+        cafe: ["bar caffè espresso", "pasticceria", "gelateria", "specialty coffee", "brunch"], cafe2: ["cornetto colazione", "cioccolateria", "panificio forno"], bar: ["cocktail bar", "wine bar"] },
+  ES: { local: ["tapas bar", "traditional Spanish restaurant", "taberna", "paella restaurant"], local2: ["marisquería seafood", "vermut bar", "asador grill", "churrería"],
+        world: ["Italian restaurant pizza", "burger", "Lebanese restaurant", "Indian restaurant", "Japanese fusion"], world2: ["Mexican restaurant", "Peruvian restaurant", "vegan restaurant", "Argentinian steakhouse", "Greek restaurant", "Moroccan restaurant"],
+        cafe: ["specialty coffee", "pastelería", "brunch", "heladería"], cafe2: ["panadería", "chocolatería churros", "breakfast café"], bar: ["cocktail bar", "wine bar"] },
+  NL: { local: ["Dutch restaurant", "eetcafé", "brown café", "pancake restaurant"], local2: ["herring stand", "proeflokaal", "Indonesian rijsttafel", "bistro"],
+        world: ["Italian restaurant pizza", "burger", "Middle Eastern restaurant", "Indian restaurant", "Surinamese restaurant"], world2: ["steakhouse", "vegan restaurant", "Mexican restaurant", "Turkish restaurant", "Ethiopian restaurant", "French restaurant"],
+        cafe: ["specialty coffee", "bakery", "brunch", "apple pie café"], cafe2: ["ice cream", "stroopwafel", "patisserie"], bar: ["cocktail bar", "wine bar", "craft beer bar"] },
+  BE: { local: ["Belgian restaurant", "brasserie", "friterie frituur", "estaminet"], local2: ["moules frites", "waffles", "Belgian beer café", "chocolatier"],
+        world: ["Italian restaurant pizza", "burger", "Lebanese restaurant", "Indian restaurant", "Congolese African restaurant"], world2: ["steakhouse", "vegan restaurant", "Turkish restaurant", "Greek restaurant", "Moroccan restaurant", "seafood restaurant"],
+        cafe: ["specialty coffee", "bakery", "brunch", "patisserie"], cafe2: ["ice cream", "tea room", "speculoos"], bar: ["cocktail bar", "wine bar"] },
+  CH: { local: ["Swiss restaurant", "fondue restaurant", "traditional restaurant", "brasserie"], local2: ["raclette", "Zunfthaus Beiz", "rösti", "bistro"],
+        world: ["Italian restaurant pizza", "burger", "Lebanese restaurant", "Indian restaurant", "seafood restaurant"], world2: ["steakhouse", "vegetarian restaurant", "Turkish restaurant", "Mexican restaurant", "Greek restaurant", "Spanish tapas"],
+        cafe: ["specialty coffee", "bakery confiserie", "brunch", "chocolate shop"], cafe2: ["ice cream", "tea room", "patisserie"], bar: ["cocktail bar", "wine bar"] },
+  AT: { local: ["Austrian restaurant", "Beisl Gasthaus", "Wiener Schnitzel", "traditional coffee house"], local2: ["Heuriger wine tavern", "Tafelspitz", "Würstelstand", "Konditorei"],
+        world: ["Italian restaurant pizza", "burger", "Middle Eastern restaurant", "Indian restaurant", "Balkan restaurant"], world2: ["steakhouse", "vegan restaurant", "Turkish restaurant", "Mexican restaurant", "Greek restaurant", "seafood restaurant"],
+        cafe: ["specialty coffee", "bakery", "brunch", "ice cream"], cafe2: ["patisserie", "breakfast café", "chocolate"], bar: ["cocktail bar", "wine bar", "craft beer bar"] },
+}[COUNTRY];
+const LOCAL2 = {  // one city-specific local dish search, like french2
+  roma: "carbonara cacio e pepe", milano: "risotto alla milanese cotoletta", firenze: "bistecca fiorentina lampredotto", venezia: "bacaro cicchetti", napoli: "pizza napoletana",
+  bologna: "tortellini tagliatelle ragù", torino: "agnolotti vitello tonnato", verona: "risotto amarone", palermo: "arancine street food",
+  madrid: "cocido bocadillo calamares", barcelona: "vermut bodega", sevilla: "tapas sevillanas", valencia: "paella valenciana", sansebastian: "pintxos", bilbao: "pintxos", malaga: "espetos pescaíto frito", granada: "free tapas",
+  amsterdam: "bitterballen", rotterdam: "Markthal food", utrecht: "Dutch pancakes", denhaag: "herring Scheveningen",
+  bruxelles: "stoemp carbonnade", antwerpen: "frituur bolleke", gent: "waterzooi", brugge: "Flemish stew",
+  zuerich: "Zürcher Geschnetzeltes", geneve: "filets de perche", basel: "Basler Mehlsuppe", luzern: "Chügelipastete", bern: "Berner Platte",
+  wien: "Tafelspitz Schnitzel", salzburg: "Salzburger Nockerl", innsbruck: "Tiroler Gröstl Knödel", graz: "Backhendl Kürbiskernöl",
+};
+if (MORE) {
+  for (const k of Object.keys(CATS)) delete CATS[k];
+  Object.assign(CATS, SHARED, MORE);
+  if (LOCAL2[CITY]) CATS.local2.push(LOCAL2[CITY]);
+}
 // big cities: extra district-scoped searches so results aren't all from the centre
 const DISTRICTS = {
   berlin: ["Kreuzberg", "Neukölln", "Prenzlauer Berg", "Friedrichshain", "Mitte", "Charlottenburg", "Schöneberg", "Wedding"],
   hamburg: ["Schanzenviertel", "St. Pauli", "Ottensen", "Eimsbüttel", "St. Georg", "HafenCity", "Winterhude"],
   paris: ["Le Marais", "Saint-Germain-des-Prés", "Montmartre", "Belleville", "Bastille", "Canal Saint-Martin", "Batignolles", "Quartier Latin", "Chinatown 13e", "SoPi Pigalle", "Oberkampf"],
   lyon: ["Vieux Lyon", "Croix-Rousse", "Presqu'île", "Part-Dieu"],
+  roma: ["Trastevere", "Monti", "Testaccio", "Prati", "Centro Storico"], milano: ["Brera", "Navigli", "Isola", "Porta Venezia"],
+  madrid: ["Malasaña", "La Latina", "Chueca", "Salamanca", "Lavapiés"], barcelona: ["El Born", "Gràcia", "Eixample", "Poble Sec", "Barceloneta"],
+  amsterdam: ["Jordaan", "De Pijp", "Oost", "Centrum"], wien: ["Innere Stadt", "Neubau", "Leopoldstadt", "Wieden"],
   muenchen: ["Maxvorstadt", "Glockenbachviertel", "Schwabing", "Haidhausen", "Westend", "Altstadt", "Neuhausen"],
 }[CITY] || [];
-for (const d of DISTRICTS) { if (CATS.french2) CATS.french2.push(`bistrot ${d}`); CATS.world2.push(`Restaurant ${d}`); CATS.cafe2.push(`Café ${d}`); CATS.bar2.push(`Bar ${d}`); }
+for (const d of DISTRICTS) { if (CATS.french2) CATS.french2.push(`bistrot ${d}`); if (CATS.local2) CATS.local2.push(`restaurant ${d}`); CATS.world2.push(`Restaurant ${d}`); CATS.cafe2.push(`Café ${d}`); CATS.bar2.push(`Bar ${d}`); }
 const NAME = "food map __WORKER__";
 const entry = (await listTaskSpaces()).find((s) => s.name === NAME);
 const task = entry ? (entry.ownership === "user" ? await claimTaskSpace(NAME) : await useTaskSpace(NAME)) : await createTaskSpace(NAME);

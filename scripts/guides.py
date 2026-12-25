@@ -140,6 +140,116 @@ D = {
  'barbajuan': ('摩纳哥炸饺 Barbajuan', 'Barbajuan', '🥟', '摩纳哥国菜：瑞士甜菜和乳清奶酪炸饺子。', "Monaco's fried chard-and-ricotta pastries.", ['barbajuan', '炸饺']),
  'riviera_fish': ('地中海鲜鱼', 'Mediterranean fish', '🐟', '当天捕的鲈鱼、鲷鱼炭烤，淋橄榄油。', 'Catch of the day, grilled with olive oil.', ['loup', 'daurade', 'sea bass', 'bream', 'poisson', 'fish', '鱼', 'seafood', '海鲜']),
  'mountain_charcut': ('山区腌肉与奶酪', 'Alpine charcuterie & cheese', '🧀', '博福尔奶酪、萨瓦风干肠和山区火腿拼盘。', 'Beaufort cheese, Savoy sausages and mountain ham.', ['beaufort', 'tomme', 'diot', 'charcuterie', '奶酪', 'cheese', 'fromage']),
+ # ---- Italy ----
+ 'carbonara': ('罗马四大意面', 'Roman pastas', '🍝', '培根蛋黄 carbonara、黑胡椒奶酪 cacio e pepe、番茄培根 amatriciana 和 gricia。', 'Carbonara, cacio e pepe, amatriciana and gricia.', ['carbonara', 'cacio e pepe', 'amatriciana', 'gricia', '培根蛋', '黑胡椒奶酪']),
+ 'suppli': ('炸饭团 Supplì', 'Supplì', '🍙', '罗马的番茄饭团裹马苏里拉炸，拉丝。', 'Fried tomato-rice balls with molten mozzarella.', ['supplì', 'suppli', '炸饭团']),
+ 'carciofi': ('罗马洋蓟', 'Roman artichokes', '🌼', '犹太区油炸洋蓟或香草焖洋蓟，春季最好。', 'Fried Jewish-style or braised Roman-style.', ['carciof', 'artichoke', '洋蓟']),
+ 'pizzaromana': ('罗马薄底披萨与方块披萨', 'Roman pizza', '🍕', '薄脆罗马披萨和按重量卖的方块披萨 pizza al taglio。', 'Crisp thin pizza and pizza al taglio by weight.', ['pizza', '披萨', 'pizzeria']),
+ 'gelato': ('意式冰淇淋 Gelato', 'Gelato', '🍨', '找颜色自然、装在金属桶里的手工店。', 'Look for natural colours in covered metal tubs.', ['gelato', 'gelateria', '冰淇淋', 'ice cream']),
+ 'espresso': ('站着喝的意式浓缩', 'Espresso at the bar', '☕', '意大利人在吧台站着一口喝完，配可颂 cornetto。', 'Drunk standing at the bar with a cornetto.', ['espresso', 'cornetto', 'cappuccino', '浓缩咖啡', 'caffè', 'bar caffè']),
+ 'tiramisu': ('提拉米苏', 'Tiramisù', '🍰', '咖啡浸手指饼和马斯卡彭，起源于威尼托。', 'Coffee-soaked savoiardi and mascarpone.', ['tiramis', '提拉米苏']),
+ 'risottomilanese': ('米兰藏红花烩饭', 'Risotto alla milanese', '🍚', '藏红花金黄烩饭，常配炖牛膝 ossobuco。', 'Saffron risotto, often with ossobuco.', ['risotto', '烩饭', 'ossobuco', '牛膝']),
+ 'cotoletta': ('米兰炸小牛排 Cotoletta', 'Cotoletta', '🍖', '带骨小牛排裹面包屑黄油煎，"象耳朵"。', 'Bone-in breaded veal fried in butter.', ['cotoletta', 'milanese', '炸小牛排', '米兰式']),
+ 'aperitivo': ('开胃酒时光 Aperitivo', 'Aperitivo', '🍹', '傍晚一杯 Spritz 或 Negroni，附带小食。', 'An evening Spritz or Negroni with snacks.', ['spritz', 'negroni', 'aperitivo', 'aperol', 'campari', '开胃酒']),
+ 'panettone': ('潘娜托尼', 'Panettone', '🍞', '米兰圣诞果干面包，好的甜点店全年都做。', "Milan's tall fruit bread.", ['panettone', '潘娜托尼']),
+ 'bistecca': ('佛罗伦萨大牛排', 'Bistecca alla fiorentina', '🥩', '厚切 T 骨牛排炭烤，按公斤计价，三分熟。', 'Thick T-bone grilled rare, priced by the kilo.', ['bistecca', 'fiorentina', 't-bone', 'florentine steak', '佛罗伦萨牛排', '大牛排']),
+ 'lampredotto': ('牛肚包 Lampredotto', 'Lampredotto', '🥪', '佛罗伦萨街头小吃：炖牛肚夹面包配青酱。', 'Florentine tripe sandwich with green sauce.', ['lampredotto', 'trippa', 'tripe', '牛肚']),
+ 'ribollita': ('托斯卡纳面包汤', 'Ribollita', '🥣', '黑甘蓝豆子面包汤，托斯卡纳农家菜。', 'Bread, bean and kale soup.', ['ribollita', 'pappa al pomodoro', '面包汤']),
+ 'pappardelle': ('野猪肉宽面', 'Pappardelle al cinghiale', '🍝', '托斯卡纳宽面配野猪肉酱。', 'Wide ribbons with wild boar ragù.', ['pappardelle', 'cinghiale', 'wild boar', '野猪', '宽面']),
+ 'chianti': ('基安蒂红酒', 'Chianti', '🍷', '托斯卡纳红酒，配牛排和冷肉。', 'Tuscan red with steak and salumi.', ['chianti', 'brunello', 'wine', '葡萄酒', 'vino', 'enoteca']),
+ 'cicchetti': ('威尼斯小吃 Cicchetti', 'Cicchetti', '🍢', '在小酒馆 bacaro 站着吃小面包片，配一杯 ombra 白酒。', 'Bar snacks in a bacaro with a glass of wine.', ['cicchett', 'bacaro', 'baccalà mantecato', 'baccala', '小吃']),
+ 'sarde': ('糖醋沙丁鱼 Sarde in saor', 'Sarde in saor', '🐟', '洋葱醋渍沙丁鱼，加葡萄干松子。', 'Sweet-sour sardines with onions, raisins and pine nuts.', ['sarde', 'saor', 'sardine', '沙丁鱼']),
+ 'nero': ('墨鱼汁意面', 'Squid-ink pasta', '🦑', '威尼斯黑色墨鱼汁意面或烩饭。', 'Black squid-ink pasta or risotto.', ['nero di seppia', 'squid ink', '墨鱼汁', 'seppia', 'cuttlefish']),
+ 'pizzanapoletana': ('那不勒斯披萨', 'Neapolitan pizza', '🍕', '软边起泡的玛格丽特，60 秒柴火烤，披萨的发源地。', 'Puffy-crusted margherita in 60 seconds — where pizza was born.', ['pizza', 'margherita', 'marinara', '披萨', 'pizzeria']),
+ 'pizzafritta': ('炸披萨', 'Pizza fritta', '🥟', '油炸的折叠披萨，那不勒斯街头小吃。', 'Deep-fried folded pizza.', ['pizza fritta', 'fried pizza', '炸披萨', 'frittatina', 'montanara']),
+ 'sfogliatella': ('贝壳酥 Sfogliatella', 'Sfogliatella', '🥐', '层层酥脆的贝壳形酥皮，里面是乳清奶酪。', 'Shell-shaped flaky pastry with ricotta.', ['sfogliatell', '贝壳酥']),
+ 'baba': ('朗姆巴巴', 'Babà', '🧁', '浸透朗姆酒的蘑菇形蛋糕。', 'Rum-soaked mushroom-shaped cake.', ['babà', 'baba', '巴巴']),
+ 'spaghettivongole': ('蛤蜊意面', 'Spaghetti alle vongole', '🍝', '那不勒斯海边的白酒蒜香蛤蜊意面。', 'Clams, garlic and white wine.', ['vongole', 'clam', '蛤蜊', 'frutti di mare', 'seafood pasta']),
+ 'tortellini': ('博洛尼亚饺子 Tortellini', 'Tortellini', '🥟', '肉馅小饺子，传统泡在清汤里吃。', 'Tiny meat-filled pasta, traditionally in broth.', ['tortellini', 'tortelloni', '饺子', '小饺子']),
+ 'ragu': ('博洛尼亚肉酱宽面', 'Tagliatelle al ragù', '🍝', '真正的博洛尼亚肉酱配鸡蛋宽面，不是意粉。', 'Real Bolognese ragù on egg tagliatelle.', ['ragù', 'ragu', 'bolognese', '肉酱', 'tagliatelle']),
+ 'mortadella': ('摩德代拉香肠', 'Mortadella', '🥓', '博洛尼亚的开心果大香肠，切薄片配佛卡夏。', 'Pistachio-studded sausage, sliced thin.', ['mortadella', '摩德代拉', 'salumi', 'tagliere', '冷肉']),
+ 'lasagne': ('千层面', 'Lasagne verdi', '🍝', '博洛尼亚的菠菜千层面配肉酱和白酱。', 'Spinach lasagne with ragù and béchamel.', ['lasagn', '千层面']),
+ 'agnolotti': ('皮埃蒙特小方饺', 'Agnolotti del plin', '🥟', '捏出来的小肉饺，配黄油鼠尾草或烤肉汁。', 'Pinched meat ravioli with butter and sage.', ['agnolotti', 'plin', '小方饺', 'ravioli']),
+ 'vitellotonnato': ('金枪鱼酱小牛肉', 'Vitello tonnato', '🥩', '冷切小牛肉淋金枪鱼蛋黄酱。', 'Cold veal with tuna mayonnaise.', ['vitello tonnato', 'tonnato', '金枪鱼酱']),
+ 'bicerin': ('Bicerin 咖啡', 'Bicerin', '☕', '都灵特产：浓缩咖啡、热巧克力和奶油分层。', 'Layered espresso, chocolate and cream.', ['bicerin', 'gianduj', 'chocolate', '巧克力', 'cioccolat']),
+ 'barolo': ('巴罗洛红酒', 'Barolo', '🍷', '皮埃蒙特的"酒中之王"，配松露和炖牛肉。', 'The king of Piedmont reds.', ['barolo', 'barbaresco', 'nebbiolo', 'wine', '葡萄酒', 'vino']),
+ 'amarone': ('阿玛罗尼红酒烩饭', 'Amarone risotto', '🍷', '维罗纳风干葡萄酿的阿玛罗尼，也用来做烩饭。', "Verona's Amarone, in the glass or in risotto.", ['amarone', 'risotto', '烩饭', 'valpolicella']),
+ 'pandoro': ('维罗纳黄金面包 Pandoro', 'Pandoro', '⭐', '星形黄油蛋糕，撒满糖粉。', 'Star-shaped butter cake under icing sugar.', ['pandoro', 'bigoli', '黄金面包']),
+ 'arancine': ('西西里炸饭团 Arancine', 'Arancine', '🍙', '巴勒莫的圆形炸饭团，肉酱或黄油火腿馅。', 'Fried rice balls with ragù or ham and butter.', ['arancin', '炸饭团', '饭团']),
+ 'cannoli': ('西西里奶酪卷 Cannoli', 'Cannoli', '🥐', '脆壳现场填乳清奶酪。', 'Crisp shells filled with ricotta to order.', ['cannol', '奶酪卷']),
+ 'panelle': ('鹰嘴豆炸饼 Panelle', 'Panelle', '🥪', '鹰嘴豆炸饼夹面包，巴勒莫街头小吃。', 'Chickpea fritters in a bun.', ['panelle', 'pane e panelle', 'sfincione', 'street food', '街头']),
+ 'pastasarde': ('沙丁鱼茴香意面', 'Pasta con le sarde', '🐟', '沙丁鱼、野茴香、葡萄干松子的西西里意面。', 'Sardines, wild fennel, raisins and pine nuts.', ['con le sarde', 'sarde', 'sardine', '沙丁鱼', 'norma']),
+ 'granita': ('西西里冰沙 Granita', 'Granita', '🍧', '杏仁或咖啡冰沙配奶油布里欧修，西西里早餐。', 'Almond or coffee granita with brioche.', ['granita', '冰沙', 'brioche']),
+ # ---- Spain ----
+ 'jamon': ('伊比利亚火腿', 'Jamón ibérico', '🥓', '橡果喂养的伊比利亚黑猪火腿，手切薄片。', 'Acorn-fed Iberian ham, hand-sliced.', ['jamón', 'jamon', 'ibérico', 'iberico', '火腿', 'ham']),
+ 'croquetas': ('炸丸子 Croquetas', 'Croquetas', '🧆', '奶油白酱炸丸子，火腿或鳕鱼馅。', 'Creamy béchamel croquettes with ham or cod.', ['croqueta', 'croquette', '炸丸子', '可乐饼']),
+ 'bravas': ('辣酱土豆 Patatas bravas', 'Patatas bravas', '🥔', '炸土豆配辣番茄酱和蒜泥蛋黄酱。', 'Fried potatoes with spicy sauce and aioli.', ['bravas', '辣酱土豆', '土豆']),
+ 'tortilla': ('西班牙土豆蛋饼', 'Tortilla española', '🍳', '土豆洋葱厚蛋饼，好的要中间溏心。', 'Thick potato omelette, runny in the middle.', ['tortilla', '土豆蛋饼', '蛋饼', 'omelette']),
+ 'calamares': ('炸鱿鱼圈三明治', 'Bocadillo de calamares', '🥪', '马德里马约尔广场一带的炸鱿鱼面包。', "Madrid's fried-squid sandwich.", ['calamar', 'squid', '鱿鱼']),
+ 'cocido': ('马德里炖菜 Cocido', 'Cocido madrileño', '🍲', '鹰嘴豆、肉和蔬菜分三道上的炖锅，冬天吃。', 'Chickpea and meat stew served in courses.', ['cocido', '炖菜', 'callos', '牛肚']),
+ 'churros': ('吉事果配热巧克力', 'Churros con chocolate', '🍫', '油条一样的吉事果蘸浓稠热巧克力。', 'Fried dough dipped in thick hot chocolate.', ['churro', 'porra', '吉事果', 'chocolate con']),
+ 'vermut': ('苦艾酒 Vermut', 'Vermut', '🍸', '周末中午喝一杯桶装苦艾酒配橄榄薯片。', 'A tap vermouth with olives at weekend noon.', ['vermut', 'vermouth', '苦艾酒']),
+ 'paella': ('瓦伦西亚海鲜饭', 'Paella', '🥘', '瓦伦西亚正宗是鸡兔肉和豆子，锅底要有焦饭 socarrat。', 'The original has chicken, rabbit and beans; look for socarrat.', ['paella', '海鲜饭', 'arroz', '西班牙饭']),
+ 'fideua': ('海鲜面饭 Fideuà', 'Fideuà', '🍜', '用短面条代替米做的海鲜锅。', 'Paella made with short noodles.', ['fideuà', 'fideua', 'arroz negro', '墨鱼饭']),
+ 'horchata': ('油莎豆奶 Horchata', 'Horchata', '🥛', '瓦伦西亚冰镇油莎豆奶，配长条面包 fartons。', 'Iced tiger-nut milk with fartons.', ['horchata', 'orxata', 'fartons', '油莎豆']),
+ 'pantomaca': ('番茄面包 Pa amb tomàquet', 'Pa amb tomàquet', '🍅', '烤面包抹番茄、橄榄油和盐，加泰罗尼亚每餐都有。', 'Toast rubbed with tomato and olive oil.', ['pan con tomate', 'pa amb', 'tomato bread', '番茄面包']),
+ 'cremacatalana': ('加泰罗尼亚焦糖奶冻', 'Crema catalana', '🍮', '表面烤焦糖的柠檬肉桂奶冻。', 'Lemon-cinnamon custard with burnt sugar.', ['crema catalana', '焦糖奶冻', 'catalana']),
+ 'bombas': ('炸土豆弹 Bomba', 'Bomba', '💣', '巴塞罗那海边的肉馅土豆炸球。', 'Meat-filled potato bomb from Barceloneta.', ['bomba', '土豆弹']),
+ 'seafood_es': ('海鲜与烤章鱼', 'Seafood & pulpo', '🐙', '加利西亚烤章鱼、蒜香虾和当日海鲜。', 'Galician octopus, garlic prawns and fresh catch.', ['pulpo', 'octopus', 'gambas', 'prawn', '章鱼', '虾', 'marisco', 'seafood', '海鲜']),
+ 'salmorejo': ('冷番茄汤 Salmorejo', 'Salmorejo', '🍅', '安达卢西亚的浓稠冷番茄面包汤，比西班牙凉菜汤更浓。', 'Thick chilled tomato-bread soup.', ['salmorejo', 'gazpacho', '冷汤', '凉菜汤']),
+ 'pescaito': ('炸小鱼 Pescaíto frito', 'Pescaíto frito', '🐟', '安达卢西亚炸小鱼拼盘，马拉加海边配啤酒。', 'Andalusian fried small fish.', ['pescaíto', 'pescaito', 'fried fish', 'boquerones', 'adobo', '炸鱼', 'chopitos']),
+ 'espetos': ('炭烤沙丁鱼串 Espetos', 'Espetos', '🔥', '马拉加海滩上插在船里炭烤的沙丁鱼串。', 'Sardines skewered and grilled on the beach.', ['espeto', 'sardine', '沙丁鱼']),
+ 'rabo': ('炖牛尾 Rabo de toro', 'Rabo de toro', '🐂', '科尔多瓦和塞维利亚的红酒炖牛尾。', 'Oxtail braised in red wine.', ['rabo', 'oxtail', '牛尾']),
+ 'freetapas': ('免费小吃', 'Free tapas', '🍻', '格拉纳达点一杯酒就送一份小吃。', 'Order a drink in Granada and a tapa comes free.', ['tapas', 'tapa', '小吃']),
+ 'pintxos_es': ('巴斯克小吃 Pintxos', 'Pintxos', '🍢', '老城吧台一字排开的小吃，一家一两样，配 txakoli 白酒。', 'Bar-top bites, one or two per bar, with txakoli.', ['pintxo', 'pinxto', 'tapas', 'gilda', '小吃', 'txakoli']),
+ 'txuleta': ('巴斯克大牛排 Txuleta', 'Txuleta', '🥩', '老牛肋排炭烤，外焦里红。', 'Aged rib steak, charred outside and rare inside.', ['txuleta', 'chuleta', 'chuletón', 'chuleton', 'steak', '牛排']),
+ 'cheesecake_ss': ('巴斯克烧焦芝士蛋糕', 'Basque cheesecake', '🍰', 'La Viña 发明的表面烤焦、中间流心的芝士蛋糕。', 'Burnt-top, molten-centre cheesecake.', ['cheesecake', 'tarta de queso', '芝士蛋糕', '巴斯克蛋糕']),
+ 'bacalao': ('蒜油鳕鱼 Bacalao al pil-pil', 'Bacalao al pil-pil', '🐟', '巴斯克咸鳕鱼在蒜油里慢摇乳化。', 'Salt cod in emulsified garlic oil.', ['bacalao', 'pil-pil', 'pil pil', 'cod', '鳕鱼']),
+ # ---- Netherlands / Belgium ----
+ 'bitterballen': ('炸肉丸 Bitterballen', 'Bitterballen', '🟤', '酒馆标配：炸肉酱小球蘸芥末配啤酒。', 'Fried ragout balls with mustard and beer.', ['bitterbal', 'kroket', 'croquette', '炸肉丸', '可乐饼']),
+ 'herring': ('生鲱鱼 Haring', 'Hollandse nieuwe', '🐟', '配洋葱和酸黄瓜，拎着尾巴一口吃，6 月新鲜鲱鱼最好。', 'Raw herring with onions, best in June.', ['haring', 'herring', '鲱鱼', 'kibbeling']),
+ 'pannenkoek': ('荷兰松饼 Pannenkoek', 'Dutch pancakes', '🥞', '大薄饼甜咸都有，小的叫 poffertjes。', 'Large thin pancakes; poffertjes are the mini ones.', ['pannenkoek', 'pancake', 'poffertje', '松饼', '薄饼']),
+ 'appeltaart': ('荷兰苹果派', 'Appeltaart', '🥧', '厚厚的苹果派配一大团鲜奶油，Winkel 43 最出名。', 'Deep apple pie with whipped cream.', ['appeltaart', 'apple pie', 'apple tart', '苹果派']),
+ 'stroopwafel': ('焦糖华夫 Stroopwafel', 'Stroopwafel', '🧇', '两片薄华夫夹焦糖，现烤的最好。', 'Thin waffles glued with caramel syrup, best warm.', ['stroopwafel', '焦糖华夫']),
+ 'rijsttafel': ('印尼米饭桌 Rijsttafel', 'Rijsttafel', '🍛', '殖民历史留下的印尼十几小碟配米饭。', 'Dozens of small Indonesian dishes with rice.', ['rijsttafel', 'indonesian', 'rendang', 'sate', 'satay', '印尼']),
+ 'brownbar': ('棕色咖啡馆', 'Brown café', '🍺', '烟熏发黄的老酒馆，喝一杯 Heineken 之外的本地啤酒。', 'Old wood-panelled pubs for a local beer.', ['bruin', 'brown café', 'brown cafe', 'eetcafé', 'eetcafe', 'proeflokaal', 'beer', '啤酒']),
+ 'moules_be': ('青口薯条', 'Moules-frites', '🦪', '一大锅白酒青口配薯条，比利时国菜。', "Belgium's national dish.", ['moules', 'mussel', '青口', '贻贝']),
+ 'frites': ('比利时薯条', 'Belgian fries', '🍟', '牛油炸两次，纸筒装，配蛋黄酱。', 'Twice-fried in beef fat, with mayonnaise.', ['frites', 'fries', 'frituur', 'friterie', 'frit', '薯条']),
+ 'gaufre': ('比利时华夫饼', 'Belgian waffles', '🧇', '列日华夫有珍珠糖、布鲁塞尔华夫方而轻。', 'Sugary Liège or light rectangular Brussels waffles.', ['gaufre', 'waffle', 'wafel', '华夫']),
+ 'carbonnade_be': ('啤酒炖牛肉 Stoofvlees', 'Carbonnade / stoofvlees', '🍲', '佛兰德啤酒炖牛肉配薯条。', 'Beef stewed in Flemish beer, with fries.', ['carbonnade', 'carbonade', 'stoofvlees', 'stew', '炖牛肉']),
+ 'belgianbeer': ('比利时啤酒', 'Belgian beer', '🍺', '修道院三料、兰比克和樱桃啤酒，每种配专用杯。', 'Trappist tripels, lambics and krieks, each in its own glass.', ['beer', 'tripel', 'lambic', 'gueuze', 'kriek', 'trappist', 'bier', 'bière', '啤酒']),
+ 'chocolate_be': ('比利时巧克力', 'Belgian chocolate', '🍫', '果仁夹心巧克力 praline 的发源地。', 'Birthplace of the filled praline.', ['chocolat', 'chocolate', 'praline', '巧克力']),
+ 'waterzooi': ('根特奶油炖鸡 Waterzooi', 'Waterzooi', '🍲', '根特的奶油蔬菜炖鸡或炖鱼。', "Ghent's creamy chicken or fish stew.", ['waterzooi', '炖鸡', 'stew']),
+ 'stoemp': ('蔬菜土豆泥 Stoemp', 'Stoemp', '🥔', '布鲁塞尔土豆泥拌蔬菜，配香肠。', 'Mash mixed with vegetables, with sausage.', ['stoemp', 'mash', '土豆泥']),
+ 'shrimpcroquette': ('北海灰虾可乐饼', 'Shrimp croquettes', '🦐', '北海灰虾奶油可乐饼，配炸欧芹和柠檬。', 'Grey-shrimp croquettes with fried parsley.', ['shrimp croquette', 'garnaalkroket', 'croquettes de crevettes', 'grey shrimp', '虾可乐饼']),
+ # ---- Switzerland / Austria ----
+ 'fondue_ch': ('瑞士奶酪火锅', 'Swiss fondue', '🫕', '格吕耶尔和瓦什寒奶酪 moitié-moitié，面包叉着蘸。', 'Gruyère and Vacherin moitié-moitié.', ['fondue', '奶酪火锅']),
+ 'raclette_ch': ('瓦莱烤奶酪 Raclette', 'Raclette', '🧀', '半轮奶酪烤化刮到土豆上，配酸黄瓜。', 'Melted cheese scraped over potatoes.', ['raclette', '烤奶酪', '拉克莱特']),
+ 'roesti': ('瑞士薯饼 Rösti', 'Rösti', '🥔', '土豆丝煎成金黄薯饼，配煎蛋或小牛肉。', 'Golden potato cake, with egg or veal.', ['rösti', 'rosti', 'röschti', '薯饼']),
+ 'geschnetzeltes': ('苏黎世奶油小牛肉', 'Zürcher Geschnetzeltes', '🥩', '小牛肉片奶油蘑菇汁配薯饼。', 'Sliced veal in cream sauce with rösti.', ['geschnetzelt', 'zürcher', 'zurich-style', 'zurich style', '小牛肉', 'veal']),
+ 'perch': ('湖鲈鱼柳', 'Filets de perche', '🐟', '日内瓦湖鲈鱼柳黄油煎，配薯条。', 'Lake perch fillets in butter, with fries.', ['perche', 'perch', '鲈鱼', 'egli']),
+ 'chocolate_ch': ('瑞士巧克力', 'Swiss chocolate', '🍫', '老牌巧克力店的松露巧克力和热巧克力。', 'Truffles and hot chocolate from old chocolatiers.', ['chocolat', 'chocolate', 'schokolade', 'sprüngli', 'truffe', '巧克力']),
+ 'luxemburgerli': ('小马卡龙 Luxemburgerli', 'Luxemburgerli', '🧁', 'Sprüngli 的迷你马卡龙，苏黎世伴手礼。', "Sprüngli's mini macarons.", ['luxemburgerli', 'macaron', '马卡龙', 'sprüngli']),
+ 'bratwurst_ch': ('圣加仑烤肠和 Cervelat', 'Swiss sausages', '🌭', '瑞士国民香肠 Cervelat 和白色烤肠。', 'Cervelat and white veal bratwurst.', ['bratwurst', 'cervelat', 'wurst', '香肠', '烤肠']),
+ 'mehlsuppe': ('巴塞尔面粉汤', 'Basler Mehlsuppe', '🥣', '狂欢节凌晨喝的烤面粉洋葱汤。', 'Roasted-flour soup of the Basel carnival.', ['mehlsuppe', 'basler', '面粉汤']),
+ 'chuegelipastete': ('卢塞恩酥皮肉馅 Chügelipastete', 'Chügelipastete', '🥧', '酥皮盒里装小牛肉丸奶油酱。', 'Puff-pastry shell filled with veal in cream.', ['pastete', 'vol-au-vent', 'chügeli', '酥皮']),
+ 'bernerplatte': ('伯尔尼大拼盘', 'Berner Platte', '🍖', '各种熏肉香肠配酸菜和豆子。', 'Smoked meats and sausages with sauerkraut and beans.', ['berner platte', 'berner', 'sauerkraut', '酸菜', '拼盘']),
+ 'wienerschnitzel': ('维也纳炸小牛排', 'Wiener Schnitzel', '🍖', '小牛肉拍薄裹粉炸到起泡，配土豆沙拉和越橘酱。', 'Veal pounded thin and fried until it ripples.', ['schnitzel', '炸小牛排', '炸肉排', 'wiener']),
+ 'tafelspitz': ('清炖牛肉 Tafelspitz', 'Tafelspitz', '🍲', '铜锅端上的清炖牛肉，先喝汤，配苹果辣根酱。', 'Boiled beef in its broth with apple-horseradish.', ['tafelspitz', 'boiled beef', '清炖牛肉', '炖牛肉', 'plachutta']),
+ 'sachertorte': ('萨赫蛋糕', 'Sachertorte', '🍫', '杏子酱夹心的巧克力蛋糕，配无糖奶油。', 'Chocolate cake with apricot jam and whipped cream.', ['sacher', '萨赫', 'chocolate cake', 'torte', '巧克力蛋糕']),
+ 'strudel': ('苹果卷 Apfelstrudel', 'Apfelstrudel', '🥧', '薄如纸的酥皮卷苹果和葡萄干，热的配香草酱。', 'Paper-thin pastry rolled around apples.', ['strudel', '苹果卷', '果馅卷']),
+ 'kaiserschmarrn': ('皇帝松饼 Kaiserschmarrn', 'Kaiserschmarrn', '🥞', '撕碎的焦糖松饼配李子酱。', 'Shredded caramelised pancake with plum compote.', ['kaiserschmarr', '皇帝松饼', 'schmarrn']),
+ 'melange': ('维也纳咖啡馆 Melange', 'Viennese coffee house', '☕', '在老咖啡馆点一杯米朗琪，坐一下午。', 'Order a Melange and linger for hours.', ['melange', 'kaffeehaus', 'coffee house', 'café central', 'einspänner', '咖啡馆']),
+ 'heuriger': ('新酒酒馆 Heuriger', 'Heuriger', '🍷', '维也纳近郊葡萄农自家酒馆，喝新酒吃冷肉。', 'Vintners\' taverns serving new wine and cold cuts.', ['heurig', 'wine tavern', 'grüner veltliner', 'veltliner', 'wein', 'wine', '葡萄酒']),
+ 'wuerstel': ('香肠摊 Würstelstand', 'Würstelstand', '🌭', '深夜香肠摊的奶酪肠 Käsekrainer。', 'Late-night sausage stands; try the Käsekrainer.', ['käsekrainer', 'kasekrainer', 'würstel', 'wurst', 'sausage', '香肠']),
+ 'goulash_at': ('维也纳炖牛肉 Gulasch', 'Fiakergulasch', '🍲', '红椒粉炖牛肉配面包丸子。', 'Paprika beef stew with bread dumplings.', ['gulasch', 'goulash', '炖牛肉']),
+ 'nockerl': ('萨尔茨堡舒芙蕾', 'Salzburger Nockerl', '⛰️', '三座山峰造型的蛋白舒芙蕾。', 'Three-peaked meringue soufflé.', ['nockerl', '舒芙蕾', 'soufflé']),
+ 'mozartkugel': ('莫扎特巧克力球', 'Mozartkugel', '🍬', '开心果杏仁糖芯的巧克力球，Fürst 是原创。', 'Pistachio-marzipan chocolate ball.', ['mozartkugel', 'mozart', 'fürst', '巧克力球']),
+ 'knoedel': ('蒂罗尔丸子', 'Tyrolean Knödel', '🥟', '培根面包丸子 Speckknödel，泡汤或配沙拉。', 'Bacon-bread dumplings in broth or with salad.', ['knödel', 'knodel', 'dumpling', '丸子', 'gröstl', 'groestl']),
+ 'kaesespaetzle_at': ('奶酪面疙瘩', 'Kässpätzle', '🧀', '阿尔卑斯山的奶酪面疙瘩配炸洋葱。', 'Alpine cheese spätzle with crispy onions.', ['spätzle', 'spatzle', 'kässpätzle', 'kasnock', '面疙瘩']),
+ 'speck': ('蒂罗尔烟熏火腿 Speck', 'Tiroler Speck', '🥓', '风干烟熏火腿，配面包和山区奶酪。', 'Smoked cured ham with mountain cheese.', ['speck', '火腿', 'brettljause', 'jause']),
+ 'backhendl': ('施蒂利亚炸鸡 Backhendl', 'Backhendl', '🍗', '裹面包屑炸鸡配南瓜籽油沙拉。', 'Breaded fried chicken with pumpkin-seed oil salad.', ['backhendl', 'fried chicken', '炸鸡']),
+ 'kuerbiskernoel': ('南瓜籽油', 'Pumpkin-seed oil', '🎃', '施蒂利亚墨绿色南瓜籽油，淋沙拉和冰淇淋。', 'Dark-green Styrian oil, on salad and even ice cream.', ['kürbis', 'kurbis', 'pumpkin', '南瓜籽']),
 }
 G = {}
 
@@ -202,6 +312,46 @@ city('nantes', '卢瓦尔河口：荞麦饼、白黄油酱鱼、密斯卡岱和�
 city('rennes', '布列塔尼首府：荞麦饼、苹果酒和香肠荞麦卷。', 'Brittany: galettes, cider and galette-saucisse.', ['crepe', 'galettesaucisse', 'cider', 'kouignamann', 'oysters'])
 city('saintmalo', '海盗城：生蚝海鲜、荞麦饼和黄油焦糖酥。', 'Corsair city of oysters, galettes and kouign-amann.', ['oysters', 'crepe', 'cider', 'kouignamann', 'moulesfrites'])
 city('tours', '卢瓦尔河谷城堡区：熟肉酱、葡萄酒和翻转苹果挞。', 'Château country: rillettes, Loire wine and tarte Tatin.', ['rillettes', 'loirewine', 'tartetatin', 'crepe', 'steakfrites'])
+
+
+# Italy
+city('roma', '永恒之城：四大意面、炸饭团、洋蓟和冰淇淋。', 'Carbonara and its cousins, supplì, artichokes and gelato.', ['carbonara', 'suppli', 'carciofi', 'pizzaromana', 'gelato', 'espresso'])
+city('milano', '时尚之都：藏红花烩饭、炸小牛排和开胃酒。', 'Saffron risotto, cotoletta and aperitivo.', ['risottomilanese', 'cotoletta', 'aperitivo', 'panettone', 'espresso', 'gelato'])
+city('firenze', '托斯卡纳：大牛排、牛肚包、面包汤和基安蒂。', 'Bistecca, lampredotto, ribollita and Chianti.', ['bistecca', 'lampredotto', 'ribollita', 'pappardelle', 'chianti', 'gelato'])
+city('venezia', '水城：小酒馆小吃、糖醋沙丁鱼、墨鱼汁和提拉米苏。', 'Cicchetti, sarde in saor, squid ink and tiramisù.', ['cicchetti', 'sarde', 'nero', 'tiramisu', 'aperitivo', 'gelato'])
+city('napoli', '披萨的故乡：那不勒斯披萨、炸披萨、贝壳酥和朗姆巴巴。', 'Birthplace of pizza; sfogliatella and babà.', ['pizzanapoletana', 'pizzafritta', 'sfogliatella', 'baba', 'spaghettivongole', 'espresso'])
+city('bologna', '"胖子城"：饺子、肉酱宽面、摩德代拉和千层面。', 'La Grassa: tortellini, ragù, mortadella and lasagne.', ['tortellini', 'ragu', 'mortadella', 'lasagne', 'gelato', 'aperitivo'])
+city('torino', '都灵：小方饺、金枪鱼酱小牛肉、Bicerin 和巴罗洛。', 'Agnolotti, vitello tonnato, bicerin and Barolo.', ['agnolotti', 'vitellotonnato', 'bicerin', 'barolo', 'aperitivo', 'gelato'])
+city('verona', '罗密欧与朱丽叶的城市：阿玛罗尼烩饭和黄金面包。', 'Amarone risotto and pandoro.', ['amarone', 'pandoro', 'tiramisu', 'aperitivo', 'gelato'])
+city('palermo', '西西里街头小吃之都：炸饭团、奶酪卷、鹰嘴豆饼和冰沙。', 'Arancine, cannoli, panelle and granita.', ['arancine', 'cannoli', 'panelle', 'pastasarde', 'granita', 'gelato'])
+# Spain
+city('madrid', '首都的小吃酒吧：火腿、炸丸子、鱿鱼面包、炖菜和吉事果。', 'Jamón, croquetas, calamari rolls, cocido and churros.', ['jamon', 'croquetas', 'bravas', 'calamares', 'cocido', 'churros', 'vermut'])
+city('barcelona', '加泰罗尼亚：番茄面包、海鲜饭、土豆弹、苦艾酒和焦糖奶冻。', 'Pa amb tomàquet, seafood rice, bombas, vermut and crema catalana.', ['pantomaca', 'paella', 'bombas', 'vermut', 'seafood_es', 'cremacatalana', 'croquetas'])
+city('sevilla', '安达卢西亚：冷番茄汤、火腿、炖牛尾和炸小鱼。', 'Salmorejo, jamón, oxtail and fried fish.', ['salmorejo', 'jamon', 'rabo', 'pescaito', 'tortilla', 'croquetas'])
+city('valencia', '海鲜饭的故乡：瓦伦西亚饭、面饭和油莎豆奶。', 'Home of paella, fideuà and horchata.', ['paella', 'fideua', 'horchata', 'seafood_es', 'bravas', 'croquetas'])
+city('sansebastian', '米其林密度最高的城市之一：小吃、大牛排、烧焦芝士蛋糕。', 'Pintxos, txuleta and burnt cheesecake.', ['pintxos_es', 'txuleta', 'cheesecake_ss', 'bacalao', 'seafood_es'])
+city('bilbao', '巴斯克：小吃、蒜油鳕鱼和大牛排。', 'Basque pintxos, bacalao al pil-pil and txuleta.', ['pintxos_es', 'bacalao', 'txuleta', 'cheesecake_ss', 'croquetas'])
+city('malaga', '太阳海岸：炭烤沙丁鱼串、炸小鱼和冷番茄汤。', 'Espetos, pescaíto frito and salmorejo.', ['espetos', 'pescaito', 'salmorejo', 'seafood_es', 'churros'])
+city('granada', '阿尔罕布拉宫脚下：点酒送小吃、冷汤和炖牛尾。', 'Free tapas, cold soups and oxtail.', ['freetapas', 'salmorejo', 'rabo', 'jamon', 'churros'])
+# Netherlands
+city('amsterdam', '运河城：炸肉丸、生鲱鱼、苹果派、印尼米饭桌和棕色咖啡馆。', 'Bitterballen, herring, apple pie, rijsttafel and brown cafés.', ['bitterballen', 'herring', 'appeltaart', 'pannenkoek', 'rijsttafel', 'brownbar'])
+city('rotterdam denhaag utrecht', '荷兰城市：炸肉丸、鲱鱼、松饼和焦糖华夫。', 'Bitterballen, herring, pancakes and stroopwafels.', ['bitterballen', 'herring', 'pannenkoek', 'stroopwafel', 'appeltaart', 'rijsttafel'])
+# Belgium
+city('bruxelles', '欧洲之都：青口薯条、华夫饼、巧克力和啤酒。', 'Moules-frites, waffles, chocolate and beer.', ['moules_be', 'frites', 'gaufre', 'chocolate_be', 'belgianbeer', 'stoemp', 'shrimpcroquette'])
+city('antwerpen', '钻石城：薯条、啤酒炖牛肉、青口和比利时啤酒。', 'Fries, stoofvlees, mussels and beer.', ['frites', 'carbonnade_be', 'moules_be', 'belgianbeer', 'chocolate_be', 'gaufre'])
+city('gent', '根特：奶油炖鸡、啤酒炖牛肉和啤酒。', 'Waterzooi, stoofvlees and beer.', ['waterzooi', 'carbonnade_be', 'frites', 'belgianbeer', 'moules_be', 'gaufre'])
+city('brugge', '中世纪水城：啤酒炖牛肉、青口、巧克力和华夫饼。', 'Flemish stew, mussels, chocolate and waffles.', ['carbonnade_be', 'moules_be', 'frites', 'chocolate_be', 'gaufre', 'belgianbeer'])
+# Switzerland
+city('zuerich', '苏黎世：奶油小牛肉、薯饼、奶酪火锅和巧克力。', 'Geschnetzeltes, rösti, fondue and chocolate.', ['geschnetzeltes', 'roesti', 'fondue_ch', 'chocolate_ch', 'luxemburgerli', 'bratwurst_ch'])
+city('geneve', '日内瓦湖畔：湖鲈鱼柳、奶酪火锅和巧克力。', 'Lake perch, fondue and chocolate.', ['perch', 'fondue_ch', 'raclette_ch', 'chocolate_ch', 'roesti'])
+city('basel', '巴塞尔：面粉汤、奶酪火锅和薯饼。', 'Mehlsuppe, fondue and rösti.', ['mehlsuppe', 'fondue_ch', 'roesti', 'chocolate_ch', 'bratwurst_ch'])
+city('luzern', '卢塞恩：酥皮肉馅、奶酪火锅和湖鱼。', 'Chügelipastete, fondue and lake fish.', ['chuegelipastete', 'fondue_ch', 'roesti', 'perch', 'chocolate_ch'])
+city('bern', '伯尔尼：伯尔尼大拼盘、薯饼和奶酪火锅。', 'Berner Platte, rösti and fondue.', ['bernerplatte', 'roesti', 'fondue_ch', 'raclette_ch', 'chocolate_ch'])
+# Austria
+city('wien', '咖啡馆之城：维也纳炸小牛排、清炖牛肉、萨赫蛋糕、苹果卷和新酒酒馆。', 'Schnitzel, Tafelspitz, Sachertorte, strudel and Heurigen.', ['wienerschnitzel', 'tafelspitz', 'sachertorte', 'strudel', 'melange', 'heuriger', 'wuerstel'])
+city('salzburg', '莫扎特故乡：萨尔茨堡舒芙蕾、莫扎特球、炸小牛排和啤酒。', 'Nockerl, Mozartkugeln, schnitzel and beer.', ['nockerl', 'mozartkugel', 'wienerschnitzel', 'kaiserschmarrn', 'strudel'])
+city('innsbruck', '阿尔卑斯山城：蒂罗尔丸子、奶酪面疙瘩、烟熏火腿和皇帝松饼。', 'Knödel, Kässpätzle, Speck and Kaiserschmarrn.', ['knoedel', 'kaesespaetzle_at', 'speck', 'kaiserschmarrn', 'wienerschnitzel'])
+city('graz', '施蒂利亚：炸鸡、南瓜籽油、炸小牛排和葡萄酒。', 'Backhendl, pumpkin-seed oil, schnitzel and wine.', ['backhendl', 'kuerbiskernoel', 'wienerschnitzel', 'heuriger', 'strudel'])
 
 
 def hay(s):

@@ -148,3 +148,17 @@ KIND.update({'indian muslim restaurant': '印度清真菜', 'south indian restau
  'uzbeki restaurant': '乌兹别克菜', 'açaí shop': '巴西莓碗 Açaí', 'chicken restaurant': '炸鸡 · 烤鸡', 'venezuelan restaurant': '委内瑞拉菜'})
 KIND.update({'fine dining': '精致料理', 'franconian restaurant': '法兰克地区菜', 'tapas': '西班牙 Tapas', 'baden restaurant': '巴登菜', 'hong kong style fast food restaurant': '港式快餐', 'distillery': '酿酒坊 · 酒吧', 'live music venue': '现场音乐酒吧', 'falafel': '中东 Falafel'})
 KIND_EN.update({v: k.title() for k, v in KIND.items() if v not in KIND_EN and not any(ch in k for ch in 'äöüß')})
+# more countries (IT/ES/NL/BE/CH/AT)
+KIND.update({'roman restaurant': '罗马菜', 'tuscan restaurant': '托斯卡纳菜', 'venetian restaurant': '威尼斯菜', 'basque restaurant': '巴斯克菜', 'catalan restaurant': '加泰罗尼亚菜',
+ 'andalusian restaurant': '安达卢西亚菜', 'dutch restaurant': '荷兰菜', 'belgian restaurant': '比利时菜', 'swiss restaurant': '瑞士菜', 'pancake restaurant': '荷兰松饼',
+ 'fondue restaurant': '奶酪火锅', 'gelato shop': '意式冰淇淋', 'paella restaurant': '海鲜饭', 'galician restaurant': '加利西亚菜', 'piedmontese restaurant': '皮埃蒙特菜',
+ 'emilian restaurant': '艾米利亚菜', 'lombard restaurant': '伦巴第菜', 'surinamese restaurant': '苏里南菜', 'haute french restaurant': '高级法餐', 'heuriger': '新酒酒馆 Heuriger',
+ 'coffee house': '咖啡馆', 'wine cellar': '酒窖', 'fish & chips restaurant': '炸鱼薯条', 'chophouse restaurant': '牛排馆', 'oyster bar restaurant': '生蚝吧',
+ 'raclette restaurant': '烤奶酪 Raclette', 'tyrolean restaurant': '蒂罗尔菜', 'viennese restaurant': '维也纳菜', 'styrian restaurant': '施蒂利亚菜', 'enoteca': '意式酒馆 Enoteca',
+ 'trattoria': '意式小馆 Trattoria', 'osteria': '意式小馆 Osteria', 'delicatessen': '熟食店', 'ligurian restaurant': '利古里亚菜', 'sardinian restaurant': '撒丁岛菜',
+ 'apulian restaurant': '普利亚菜', 'calabrian restaurant': '卡拉布里亚菜', 'asturian restaurant': '阿斯图里亚斯菜', 'valencian restaurant': '瓦伦西亚菜', 'castilian restaurant': '卡斯蒂利亚菜',
+ 'canarian restaurant': '加那利菜', 'flemish restaurant': '佛兰德菜', 'friterie': '薯条店', 'fry shop': '薯条店', 'brown cafe': '荷兰棕色咖啡馆', 'eetcafe': '荷兰小馆 Eetcafé',
+ 'herring stand': '鲱鱼摊', 'piadineria': '意式卷饼 Piadina', 'focacceria': '佛卡夏', 'pasta shop': '手工意面', 'churreria': '吉事果', 'cider bar': '苹果酒吧', 'bodega': '小酒馆 Bodega',
+ 'pintxo bar': '巴斯克小吃 Pintxos', 'beisl': '维也纳小馆 Beisl', 'wine tavern': '葡萄酒馆', 'konditorei': '甜点店', 'neapolitan pizza restaurant': '那不勒斯披萨',
+ 'emilia-romagna restaurant': '艾米利亚菜', 'sicilian pastry shop': '西西里甜点', 'arepa restaurant': '委内瑞拉玉米饼'})
+KIND_EN.update({v: k.title() for k, v in KIND.items() if v not in KIND_EN and not any(ch in k for ch in 'äöüß')})

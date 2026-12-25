@@ -46,7 +46,7 @@ for (const [name,w,h,mobile] of [['desk',1440,900,false],['mob',390,844,true]]) 
   console.log(name,'bar only:',JSON.stringify(await ev(counts)));
   // France: #paris switches the country, search croissant, open a card, EN, then back to Germany
   await cmd('Page.navigate',{url:'http://localhost:4719/?m='+name+'fr#paris'}); await sleep(3000);
-  const fr=`({title:document.getElementById('brandTitle').textContent,doc:document.title,on:document.querySelector('#ctry .on')?.textContent,city:document.getElementById('city').value,opts:document.getElementById('city').options.length,chips:[...document.querySelectorAll('.chip')].map(c=>c.dataset.cat).join(','),credits:document.getElementById('credits').textContent.slice(0,40),...${counts}})`;
+  const fr=`({title:document.getElementById('brandTitle').textContent,doc:document.title,on:document.getElementById('ctry').selectedOptions[0]?.textContent,city:document.getElementById('city').value,opts:document.getElementById('city').options.length,chips:[...document.querySelectorAll('.chip')].map(c=>c.dataset.cat).join(','),credits:document.getElementById('credits').textContent.slice(0,40),...${counts}})`;
   console.log(name,'FR #paris:',JSON.stringify(await ev(fr)));
   await shot(`${name}-paris.png`);
   if (mobile) await ev(`document.getElementById('listToggle').click()`);
@@ -58,6 +58,10 @@ for (const [name,w,h,mobile] of [['desk',1440,900,false],['mob',390,844,true]]) 
   await ev(`document.getElementById('lang').click()`); await sleep(500);
   console.log(name,'FR EN:',JSON.stringify(await ev(fr)));
   await ev(`document.getElementById('lang').click()`); await sleep(300);
+  // more countries: #roma switches to Italy; local category chip + guide
+  await cmd('Page.navigate',{url:'http://localhost:4719/?m='+name+'it#roma'}); await sleep(3000);
+  console.log(name,'IT #roma:',JSON.stringify(await ev(fr)), await ev(`[...document.querySelectorAll('.gchip')].map(c=>c.textContent.trim()).join(' / ')`), await ev(`document.querySelector('[data-cat=local]')?.textContent`));
+  await shot(`${name}-roma.png`);
   // city must-eat guide: #lyon, tap quenelle, list filters, tap again clears
   await cmd('Page.navigate',{url:'http://localhost:4719/?m='+name+'g#lyon'}); await sleep(3000);
   if (mobile) await ev(`document.getElementById('listToggle').click()`);
@@ -68,7 +72,7 @@ for (const [name,w,h,mobile] of [['desk',1440,900,false],['mob',390,844,true]]) 
   await shot(`${name}-guide.png`);
   await ev(`document.querySelector('.gclear').click()`); await sleep(500);
   console.log(name,'guide cleared:',JSON.stringify(await ev(g)));
-  await ev(`document.querySelector('#ctry [data-c=DE]').click()`); await sleep(1500);
+  await ev(`{const c=document.getElementById('ctry'); c.value='DE'; c.dispatchEvent(new Event('change'))}`); await sleep(1500);
   console.log(name,'back to DE:',JSON.stringify(await ev(fr)), await ev('location.hash'));
 }
 console.log('errors:',errors);
