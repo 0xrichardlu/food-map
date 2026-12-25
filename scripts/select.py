@@ -57,8 +57,8 @@ import os
 EX = f'{ROOT}/queries/{city}-extra.json'  # user-requested shops: always scanned and kept
 if os.path.exists(EX):
     for sid, e in json.load(open(EX)).items(): Q[sid] = e['query']
-json.dump(Q, open(f'{ROOT}/queries/{city}.json', 'w'), ensure_ascii=False, indent=1)
-json.dump({'pick': out, 'michelin': mich}, open(f'{ROOT}/out/{city}-pick.json', 'w'), ensure_ascii=False, indent=1)
+json.dump(Q, open(f'{ROOT}/queries/{city}.json', 'w', errors='replace'), ensure_ascii=False, indent=1)
+json.dump({'pick': out, 'michelin': mich}, open(f'{ROOT}/out/{city}-pick.json', 'w', errors='replace'), ensure_ascii=False, indent=1)
 for cat, items in out.items():
     print(cat, len(items), ' | '.join(f"{x['name']} {x['rating']}({x['count']})" for x in items))
 print('michelin', len(mich), 'total queries', len(Q))

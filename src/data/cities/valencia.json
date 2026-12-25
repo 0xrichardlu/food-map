@@ -26,15 +26,43 @@
      "name": "品鉴套餐",
      "nameEn": "Tasting menu",
      "must": true
+    },
+    {
+     "name": "蓝蟹麻薯配腌海茴香",
+     "nameEn": "Blue crab mochi with pickled samphire",
+     "orig": "Blue Crab Mochi and Pickled Sea Fe",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鲜虾",
+     "nameEn": "Fresh prawns",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鹅肝自由古巴",
+     "nameEn": "Foie Cuba libre",
+     "orig": "Cuba Libre de Foie",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "德尼亚红虾",
+     "nameEn": "Dénia red prawn",
+     "orig": "Gamba Roja de Denia",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林二星，谷歌评论常提到：品鉴套餐",
+   "note": "米其林二星",
    "warn": null,
    "tip": null,
    "michelin": "米其林二星 2026",
    "en": {
     "cuisine": "Creative",
-    "note": "MICHELIN 2 Stars 2026. Google reviewers often mention: Tasting menu",
+    "note": "MICHELIN 2 Stars 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN 2 Stars 2026"
@@ -61,8 +89,8 @@
      "Great restaurant, great wine (Spanish and French orientation), great service!!!!"
     ],
     "quotesZh": [
-     null,
-     null
+     "构思周到的品鉴菜单，精选本地食材。",
+     "很棒的餐厅，葡萄酒好（偏西班牙和法国），服务好！"
     ]
    },
    "xhs": {
@@ -100,18 +128,46 @@
      "must": true
     },
     {
+     "name": "鳗鱼配荷兰酱",
+     "nameEn": "Eel with hollandaise",
+     "orig": "Eel and Eel Hollandaise Sauce",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "瓦伦西亚生蚝配牛油果芝麻",
+     "nameEn": "Valencian oyster, avocado and sesame",
+     "orig": "Valencian Oyster Avocado Sesame And",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "长鳍金枪鱼",
+     "nameEn": "Bonito tuna",
+     "orig": "Bonito",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Caramel flan",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "小甜点",
      "nameEn": "Petit four",
      "must": false
     }
    ],
-   "note": "米其林二星，谷歌评论常提到：品鉴套餐、小甜点",
+   "note": "米其林二星",
    "warn": null,
    "tip": null,
    "michelin": "米其林二星 2026",
    "en": {
     "cuisine": "Creative",
-    "note": "MICHELIN 2 Stars 2026. Google reviewers often mention: Tasting menu, Petit four",
+    "note": "MICHELIN 2 Stars 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN 2 Stars 2026"
@@ -138,8 +194,8 @@
      "Wonderful atmosphere, perfect food, very friendly staff, congratulations!"
     ],
     "quotesZh": [
-     null,
-     null
+     "店惊艳，菜用心有味道，服务无可挑剔。",
+     "氛围很好，菜完美，员工很友好，恭喜！"
     ]
    },
    "xhs": {
@@ -189,8 +245,22 @@
      "src": "menu"
     },
     {
+     "name": "曲霉墨鱼配鱼子酱",
+     "nameEn": "Cuttlefish koji with caviar",
+     "orig": "Cuttlefish Koji and Crystal Caviar",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "蘑菇",
      "nameEn": "Mushrooms",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "腌菜",
+     "nameEn": "Pickled vegetables",
      "orig": null,
      "must": false,
      "src": "menu"
@@ -236,8 +306,8 @@
      "The quality of the dishes and the service are consistently excellent."
     ],
     "quotesZh": [
-     null,
-     null
+     "主厨很风趣，吃这顿饭很放松。",
+     "菜品和服务质量一直都很出色。"
     ]
    },
    "xhs": {
@@ -273,6 +343,34 @@
      "name": "品鉴套餐",
      "nameEn": "Tasting menu",
      "must": true
+    },
+    {
+     "name": "素食套餐",
+     "nameEn": "Vegetarian menu",
+     "orig": "El Llauro Ovo Lácteo - Vegetariano",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烟熏鳗鱼甜甜圈",
+     "nameEn": "Smoked eel berliner",
+     "orig": "Smoked Eel Berline",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "红鲻鱼配茴香奶油饺",
+     "nameEn": "Red mullet with fennel cream and ravioli",
+     "orig": "Red Mullet Fennel Cream and Ravioli",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼菊苣菠菜",
+     "nameEn": "Salmon, endive and spinach",
+     "orig": "Salmon Endive and Spinach",
+     "must": false,
+     "src": "menu"
     },
     {
      "name": "葡萄酒",
@@ -314,7 +412,7 @@
      "Divine experience - staff, food, creativity, atmosphere 👌"
     ],
     "quotesZh": [
-     null
+     "美妙的体验：员工、菜、创意、氛围。"
     ]
    },
    "xhs": {
@@ -355,15 +453,43 @@
      "name": "鱿鱼",
      "nameEn": "Squid",
      "must": true
+    },
+    {
+     "name": "奶酪配蜂蜜",
+     "nameEn": "Cheese with honey",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "脆面包配橄榄油",
+     "nameEn": "Crusty bread with olive oil",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鱿鱼高汤蒜姜",
+     "nameEn": "Squid with dashi, garlic and ginger",
+     "orig": "Calamar Dashi Ajo Y Jengibre",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蜂蜜奶酪冰淇淋甜点",
+     "nameEn": "Honey, cheese and ice cream dessert",
+     "orig": "Postre de Miel Queso Y Helado",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林一星，谷歌评论常提到：品鉴套餐、鱿鱼",
+   "note": "米其林一星",
    "warn": null,
    "tip": null,
    "michelin": "米其林一星 2026",
    "en": {
     "cuisine": "Modern cuisine",
-    "note": "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu, Squid",
+    "note": "MICHELIN 1 Star 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN 1 Star 2026"
@@ -390,8 +516,8 @@
      "We will also not forget the shrimp with the spicy corn sauce."
     ],
     "quotesZh": [
-     null,
-     null
+     "14 道菜的套餐，氛围很棒，服务完美！",
+     "辣玉米酱虾也让人难忘。"
     ]
    },
    "xhs": {
@@ -432,15 +558,43 @@
      "name": "品鉴套餐",
      "nameEn": "Tasting menu",
      "must": true
+    },
+    {
+     "name": "黄油手撕面包",
+     "nameEn": "Pull-apart bread with butter",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "腌甜菜",
+     "nameEn": "Pickled beets",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Argentine empanada",
+     "orig": "Empanada Argentina",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力甜点",
+     "nameEn": "Chocolate dessert",
+     "orig": "Postre Chocolate",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林一星，谷歌评论常提到：品鉴套餐",
+   "note": "米其林一星",
    "warn": null,
    "tip": null,
    "michelin": "米其林一星 2026",
    "en": {
     "cuisine": "Modern cuisine",
-    "note": "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu",
+    "note": "MICHELIN 1 Star 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN 1 Star 2026"
@@ -467,8 +621,8 @@
      "A small, cozy restaurant with refined dishes."
     ],
     "quotesZh": [
-     null,
-     null
+     "菜、酒、服务和氛围都很棒，整体体验极好。",
+     "小而温馨的餐厅，菜很精致。"
     ]
    },
    "xhs": {
@@ -516,6 +670,27 @@
      "orig": null,
      "must": false,
      "src": "menu"
+    },
+    {
+     "name": "鲷鱼手卷",
+     "nameEn": "Sea bream temaki",
+     "orig": "Temaki de Besugo",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鳗鱼",
+     "nameEn": "Eel",
+     "orig": "Anguila",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海胆龙虾烧",
+     "nameEn": "Lobster onigara-yaki with sea urchin",
+     "orig": "Onigarayaki de Bogavante Con Erizo",
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": "米其林一星",
@@ -550,7 +725,7 @@
      "Amazing experience, phenomenal food and service."
     ],
     "quotesZh": [
-     null
+     "体验惊艳，菜和服务都很棒。"
     ]
    },
    "xhs": {
@@ -591,15 +766,43 @@
      "name": "品鉴套餐",
      "nameEn": "Tasting menu",
      "must": true
+    },
+    {
+     "name": "红魔虾配辣根冻",
+     "nameEn": "Carabinero with horseradish jelly",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "精品青口前菜",
+     "nameEn": "Gourmet mussel antipasto",
+     "orig": "Antipasto Di Cozze Gourmet",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蔬菜浓汤",
+     "nameEn": "Vegetable velouté",
+     "orig": "Vellutata Con Verdure E",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鲈鱼配洋蓟",
+     "nameEn": "Sea bass with artichoke",
+     "orig": "Lubina Con Alcachofa",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林一星，谷歌评论常提到：品鉴套餐",
+   "note": "米其林一星",
    "warn": null,
    "tip": null,
    "michelin": "米其林一星 2026",
    "en": {
     "cuisine": "Modern cuisine",
-    "note": "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu",
+    "note": "MICHELIN 1 Star 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN 1 Star 2026"
@@ -626,8 +829,8 @@
      "Half of main dishes were flavorless, half just very very salty."
     ],
     "quotesZh": [
-     null,
-     null
+     "以菜品和配酒质量来说价格很合理。",
+     "一半主菜没味道，一半又咸得要命。"
     ]
    },
    "xhs": {
@@ -646,6 +849,326 @@
    "noteTopic": [
     "米其林一星，谷歌评论常提到：品鉴套餐",
     "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu"
+   ]
+  },
+  {
+   "id": "m-la-oficina-de-carito-y-ger",
+   "name": "LA OFICINA DE CARITO Y GERMÁN",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "现代料理",
+   "address": "C. del Duque de Calabria, 16, Ensanche, 46005 València, Valencia, Spain",
+   "lat": 39.462389,
+   "lng": -0.3661576,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "炭烤鱼套餐",
+     "nameEn": "Grilled fish menu",
+     "orig": "Menú Pescado A la Brasa",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金色牛",
+     "nameEn": "Rubia beef",
+     "orig": "Ternera Rubia",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "西班牙法式吐司",
+     "nameEn": "Torrija",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鱿鱼",
+     "nameEn": "Squid",
+     "orig": "Calamar",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林必比登",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林必比登 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Bib Gourmand 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Bib Gourmand 2026"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 1413,
+    "checked": "2026-12",
+    "topics": [
+     "tasting menu (22)",
+     "bone marrow (13)",
+     "cremaet (11)",
+     "onion tart (7)",
+     "aged fish (8)",
+     "torrija (7)",
+     "squid (7)",
+     "elaborate dishes (10)",
+     "picanha (3)",
+     "grilled fish (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=LA%20OFICINA%20DE%20CARITO%20Y%20GERM%C3%81N%20C.%20del%20Duque%20de%20Calabria%2C%2016%2C%20Ensanche%2C%2046005%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
+    "quotes": [
+     "Highly recommend the seafood tasting menu for 45 Euro.",
+     "Absolutely beautiful space, service is 10/10 and food is incredible."
+    ],
+    "quotesZh": [
+     "强推 45 欧的海鲜品鉴菜单。",
+     "空间很美，服务满分，菜惊艳。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20LA%20OFICINA%20DE%20CARITO%20Y%20GERM%C3%81N"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "鱿鱼",
+     "nameEn": "Squid",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林必比登，谷歌评论常提到：品鉴套餐、鱿鱼",
+    "MICHELIN Bib Gourmand 2026. Google reviewers often mention: Tasting menu, Squid"
+   ]
+  },
+  {
+   "id": "m-mala-hierba",
+   "name": "Mala Hierba",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "Grill",
+   "address": "Carrer de Vicent Sancho Tello, 11, El Pla del Real, 46021 València, Valencia, Spain",
+   "lat": 39.4699597,
+   "lng": -0.3569753,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "辣味土豆",
+     "nameEn": "Patatas bravas",
+     "must": true
+    },
+    {
+     "name": "茄子",
+     "nameEn": "Eggplant",
+     "must": true
+    },
+    {
+     "name": "Mala Hierba 牛肉三明治",
+     "nameEn": "Pepito Mala Hierba",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛奶配饼干",
+     "nameEn": "Milk and cookies",
+     "orig": "Leche Con Galletas",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自制俄式土豆沙拉",
+     "nameEn": "Homemade Russian salad",
+     "orig": "Ensaladilla Rusa Casera",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "大块带骨牛排",
+     "nameEn": "Chuletón",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林必比登",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林必比登 2026",
+   "en": {
+    "cuisine": "Grill",
+    "note": "MICHELIN Bib Gourmand 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Bib Gourmand 2026"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 2874,
+    "checked": "2026-12",
+    "topics": [
+     "artichokes (46)",
+     "patatas bravas (36)",
+     "Russian salad (25)",
+     "cuttlefish (16)",
+     "oxtail ravioli (13)",
+     "terrace (42)",
+     "torrija (14)",
+     "eggplant (46)",
+     "pepito (8)",
+     "croquettes (12)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mala%20Hierba%20Carrer%20de%20Vicent%20Sancho%20Tello%2C%2011%2C%20El%20Pla%20del%20Real%2C%2046021%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
+    "quotes": [
+     "Excellent service and quality of food, wide variety at a reasonable price.",
+     "Special bravas potato, grilled salmon and almond tartlet for dessert."
+    ],
+    "quotesZh": [
+     "服务和菜品质出色，选择多价格合理。",
+     "特制辣酱土豆、烤三文鱼和杏仁小挞甜点。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20Mala%20Hierba"
+   },
+   "dishesTopic": [
+    {
+     "name": "辣味土豆",
+     "nameEn": "Patatas bravas",
+     "must": true
+    },
+    {
+     "name": "茄子",
+     "nameEn": "Eggplant",
+     "must": true
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林必比登，谷歌评论常提到：辣味土豆、茄子、可乐饼",
+    "MICHELIN Bib Gourmand 2026. Google reviewers often mention: Patatas bravas, Eggplant, Croquettes"
+   ]
+  },
+  {
+   "id": "m-mengem",
+   "name": "Mengem",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "现代料理",
+   "address": "Carrer dels Columbretes, 19, Poblats Marítims, 46011 València, Valencia, Spain",
+   "lat": 39.4682764,
+   "lng": -0.3302644,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "黑松露",
+     "nameEn": "Black truffle",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力甜点",
+     "nameEn": "Chocolate Dessert",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛里脊",
+     "nameEn": "Beef sirloin",
+     "orig": "Solomillo de Vaca",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "吉事果",
+     "nameEn": "Churros",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 415,
+    "checked": "2026-12",
+    "topics": [
+     "refined cuisine (18)",
+     "truffles (2)",
+     "trio combo meal (6)",
+     "tasting menu (34)",
+     "duck with cherries (2)",
+     "inventive food (12)",
+     "own vegetable garden (2)",
+     "local products (12)",
+     "zucchini blossom (5)",
+     "original dishes (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mengem%20Carrer%20dels%20Columbretes%2C%2019%2C%20Poblats%20Mar%C3%ADtims%2C%2046011%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
+    "quotes": [
+     "Superb food & wine, excellent staff and lovely ambience.",
+     "We particularly enjoyed the tomato, fish and duck courses."
+    ],
+    "quotesZh": [
+     "菜和酒一流，员工出色，环境可爱。",
+     "特别喜欢番茄、鱼和鸭这几道。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20Mengem"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：品鉴套餐",
+    "MICHELIN Selected 2026. Google reviewers often mention: Tasting menu"
    ]
   },
   {
@@ -674,6 +1197,27 @@
      "nameEn": "Choripán",
      "orig": "Choripan",
      "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "阿根廷炸馅饼",
+     "nameEn": "Fried Argentine empanada",
+     "orig": "Empanada Argentina Frita",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛奶焦糖可丽饼配冰淇淋",
+     "nameEn": "Dulce de leche crêpe with ice cream",
+     "orig": "Dulce de Leche Crepe With Ice Cream",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "阿根廷香肠",
+     "nameEn": "Chorizo criollo",
+     "orig": null,
+     "must": false,
      "src": "menu"
     }
    ],
@@ -730,6 +1274,125 @@
    ]
   },
   {
+   "id": "grillo-grill-steakhouse-vale",
+   "name": "Grillo Grill - Steakhouse Valencia",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "Grill",
+   "address": "Carrer de Salamanca, 7, L'Eixample, 46005 València, Spain",
+   "lat": 39.4675431,
+   "lng": -0.3650522,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "肋眼牛排",
+     "nameEn": "Entrecôte",
+     "must": false
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    },
+    {
+     "name": "牛排",
+     "nameEn": "Steak",
+     "must": false
+    },
+    {
+     "name": "烤章鱼",
+     "nameEn": "Grilled Octopus",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Grill",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1886,
+    "checked": "2026-12",
+    "topics": [
+     "croquettes (101)",
+     "Tuna tataki (12)",
+     "outdoor seating (5)",
+     "tasting menu (68)",
+     "entrecôte (5)",
+     "cuts of meat (30)",
+     "cheesecake (16)",
+     "Grilled Tomino Cheese (7)",
+     "steak (69)",
+     "meat doneness (11)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Grillo%20Grill%20-%20Steakhouse%20Valencia%20Carrer%20de%20Salamanca%2C%207%2C%20L%27Eixample%2C%2046005%20Val%C3%A8ncia%2C%20Spain",
+    "quotes": [
+     "Service, quality of food and a staff - everything is perfect!",
+     "Delightful selection of meats and home made dishes."
+    ],
+    "quotesZh": [
+     "服务、菜品质和员工，一切都完美！",
+     "肉和自制菜选择丰富，很棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20Grillo%20Grill%20-%20Steakhouse%20Valencia"
+   },
+   "dishesTopic": [
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    },
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "肋眼牛排",
+     "nameEn": "Entrecôte",
+     "must": false
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    },
+    {
+     "name": "牛排",
+     "nameEn": "Steak",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可乐饼、品鉴套餐、肋眼牛排",
+    "Google reviewers often mention: Croquettes, Tasting menu, Entrecôte"
+   ]
+  },
+  {
    "id": "bar-los-picapiedra",
    "name": "Bar Los Picapiedra",
    "nameZh": "",
@@ -741,18 +1404,41 @@
    "price": "€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "素汉堡",
+     "nameEn": "Veggie burgers",
+     "orig": "Burgers Veggie",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "山羊奶酪沙拉碗",
+     "nameEn": "Goat cheese salad bowl",
+     "orig": "Goat Cheese and Salad Bowl",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "奶油酥",
+     "nameEn": "Pastry with cream",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冰啤酒",
+     "nameEn": "Chilled beer",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.8 分（5,830 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Tapas",
-    "note": "Google 4.8 (5,830 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -778,7 +1464,7 @@
      "Amazing food, service, drinks, and a great atmosphere in a cute restaurant!"
     ],
     "quotesZh": [
-     null
+     "菜、服务、饮品都很棒，可爱的餐厅氛围好！"
     ]
    },
    "xhs": {
@@ -800,6 +1486,64 @@
    ]
   },
   {
+   "id": "taberna-alkzar",
+   "name": "TABERNA ALKÁZAR",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "地中海菜",
+   "address": "Carrer de Mossèn Femades, 9, Ciutat Vella, 46002 València, Valencia, Spain",
+   "lat": 39.4689037,
+   "lng": -0.3744603,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "西班牙海鲜饭",
+     "nameEn": "Paella",
+     "must": true
+    },
+    {
+     "name": "多宝鱼",
+     "nameEn": "Turbot",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：西班牙海鲜饭、多宝鱼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mediterranean",
+    "note": "Google reviewers often mention: Paella, Turbot",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 3593,
+    "checked": "2026-12",
+    "topics": [
+     "cachopo (52)",
+     "arroz del senyoret (15)",
+     "paella (285)",
+     "lobster salad (16)",
+     "Wi-Fi (22)",
+     "garlic shrimp (16)",
+     "cuttlefish (14)",
+     "Russian salad (11)",
+     "turbot (6)",
+     "ham croquettes (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=TABERNA%20ALK%C3%81ZAR%20Carrer%20de%20Moss%C3%A8n%20Femades%2C%209%2C%20Ciutat%20Vella%2C%2046002%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20TABERNA%20ALK%C3%81ZAR"
+   }
+  },
+  {
    "id": "pan-y-vino-focaccia-wine-bar",
    "name": "Pan y Vino Focaccia Wine Bar Valencia",
    "nameZh": "",
@@ -816,6 +1560,13 @@
      "must": true
     },
     {
+     "name": "肉丸",
+     "nameEn": "Meatballs",
+     "orig": "Albóndigas",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "冷肉拼盘",
      "nameEn": "Charcuterie board",
      "orig": "Tabla de Embutidos",
@@ -823,13 +1574,22 @@
      "src": "menu"
     },
     {
-     "name": "金枪鱼酱小牛肉",
-     "nameEn": "Vitello tonnato",
-     "must": false
+     "name": "笔尖面",
+     "nameEn": "Pennette",
+     "orig": "Pennette Pasta",
+     "must": false,
+     "src": "menu"
     },
     {
-     "name": "千层面",
-     "nameEn": "Lasagna",
+     "name": "奶酪拼盘",
+     "nameEn": "Cheese plate",
+     "orig": "Plato de Quesos",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼酱小牛肉",
+     "nameEn": "Vitello tonnato",
      "must": false
     }
    ],
@@ -866,8 +1626,8 @@
      "The owners are Italian and take great pride in their food and their customers."
     ],
     "quotesZh": [
-     null,
-     null
+     "葡萄酒鸡尾酒选择多，每道菜都像家里一样用心。",
+     "店主是意大利人，对菜和客人都很用心。"
     ]
    },
    "xhs": {
@@ -927,6 +1687,13 @@
      "src": "menu"
     },
     {
+     "name": "牛排切片配蔬菜",
+     "nameEn": "Sliced steak with vegetables",
+     "orig": "Sliced Steak with Side Vegetables",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "西班牙冷汤",
      "nameEn": "Gazpacho",
      "orig": null,
@@ -934,14 +1701,11 @@
      "src": "menu"
     },
     {
-     "name": "提拉米苏",
-     "nameEn": "Tiramisu",
-     "must": false
-    },
-    {
-     "name": "可乐饼",
-     "nameEn": "Croquettes",
-     "must": false
+     "name": "什锦海鲜饭",
+     "nameEn": "Mixed paella",
+     "orig": "Paella Mixta",
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -977,8 +1741,8 @@
      "Just poorly cooked rice with beans and a little bit of meat."
     ],
     "quotesZh": [
-     null,
-     null
+     "脆猪肉、鸡柳、虾、面包，当然还有辣酱土豆。",
+     "只是煮得很差的豆子饭加一点点肉。"
     ]
    },
    "xhs": {
@@ -1036,6 +1800,27 @@
      "orig": "Albondigas",
      "must": true,
      "src": "menu"
+    },
+    {
+     "name": "肉丸",
+     "nameEn": "Meatballs",
+     "orig": "Le Polpette",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "加泰罗尼亚香肠",
+     "nameEn": "Butifarra",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "帕德龙小青椒",
+     "nameEn": "Padrón peppers",
+     "orig": "Pimiento del Padron",
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -1071,8 +1856,8 @@
      "Great service and great selection of tasty tapas"
     ],
     "quotesZh": [
-     null,
-     null
+     "安静的小吃店，菜出色，老板员工很友好。",
+     "服务好，小吃选择多又好吃。"
     ]
    },
    "xhs": {
@@ -1113,15 +1898,43 @@
      "name": "吉事果",
      "nameEn": "Churros",
      "must": true
+    },
+    {
+     "name": "马拉开波馅饼",
+     "nameEn": "Maracucha empanada",
+     "orig": "Empanada Maracucha",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "委内瑞拉国菜馅饼",
+     "nameEn": "Pabellón empanada",
+     "orig": "Empanada de Pabellón",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸奶酪玉米饼",
+     "nameEn": "Arepa with fried cheese",
+     "orig": "Arepa Rellena de Queso Frito",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "委内瑞拉奶酪条（3根）",
+     "nameEn": "Tequeños (3)",
+     "orig": "3 Tequeños",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：阿根廷馅饼、吉事果",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Fast food",
-    "note": "Google reviewers often mention: Empanadas, Churros",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1148,8 +1961,8 @@
      "Very tasty food and super kind service"
     ],
     "quotesZh": [
-     null,
-     null
+     "最好的自制吉事果，阿姨很热情。",
+     "菜很好吃，服务超亲切。"
     ]
    },
    "xhs": {
@@ -1176,6 +1989,242 @@
    ]
   },
   {
+   "id": "marisquera-la-caleta-valenci",
+   "name": "Marisquería La Caleta Valencia",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "海鲜",
+   "address": "C/ l'Horta Nord, 3, Benicalap, 46015 València, Valencia, Spain",
+   "lat": 39.4942532,
+   "lng": -0.4006898,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    },
+    {
+     "name": "龙虾",
+     "nameEn": "Lobster",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：可乐饼、龙虾、煎饺",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Seafood",
+    "note": "Google reviewers often mention: Croquettes, Lobster, Gyoza",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1213,
+    "checked": "2026-12",
+    "topics": [
+     "croquettes (50)",
+     "seafood platter (39)",
+     "lobster (50)",
+     "gyoza (19)",
+     "tuna tartare (17)",
+     "fideuá (20)",
+     "variegated scallops (18)",
+     "razor clams (10)",
+     "lobster rice (9)",
+     "creamy lobster rice (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Marisquer%C3%ADa%20La%20Caleta%20Valencia%20C/%20l%27Horta%20Nord%2C%203%2C%20Benicalap%2C%2046015%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20Marisquer%C3%ADa%20La%20Caleta%20Valencia"
+   }
+  },
+  {
+   "id": "bendita-birra",
+   "name": "Bendita Birra",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐吧",
+   "address": "Carrer de la Llosa de Ranes, 1, Algirós, 46021 València, Valencia, Spain",
+   "lat": 39.4733295,
+   "lng": -0.3505397,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "汉堡",
+     "nameEn": "Burgers",
+     "must": true
+    },
+    {
+     "name": "玉米片",
+     "nameEn": "Nachos",
+     "must": true
+    },
+    {
+     "name": "辣汉堡",
+     "nameEn": "Chilli burger",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "尤卡坦慢烤猪肉",
+     "nameEn": "Cochinita pibil",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "素食纯素",
+     "nameEn": "Vegetarian / vegan",
+     "orig": "Vegetariano Vegano",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "尤卡坦猪肉风味汉堡",
+     "nameEn": "Cochinita-style burger",
+     "orig": "Cochinita Style Burger",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar & grill",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1100,
+    "checked": "2026-12",
+    "topics": [
+     "variety of beers (78)",
+     "craft beers (58)",
+     "live music (5)",
+     "vegan burger (11)",
+     "burgers (117)",
+     "nachos (94)",
+     "Cochinita pibil (12)",
+     "IPA (8)",
+     "soccer matches (2)",
+     "pulled pork burger (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bendita%20Birra%20Carrer%20de%20la%20Llosa%20de%20Ranes%2C%201%2C%20Algir%C3%B3s%2C%2046021%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
+    "quotes": [
+     "Great selection of beers, fantastic food and best service.",
+     "Great beer selection, super friendly staff and wonderful ambience."
+    ],
+    "quotesZh": [
+     "啤酒选择多，菜很棒，服务最好。",
+     "啤酒选择多，员工超友好，环境很好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20Bendita%20Birra"
+   },
+   "dishesTopic": [
+    {
+     "name": "汉堡",
+     "nameEn": "Burgers",
+     "must": true
+    },
+    {
+     "name": "玉米片",
+     "nameEn": "Nachos",
+     "must": true
+    },
+    {
+     "name": "IPA 精酿",
+     "nameEn": "IPA",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：汉堡、玉米片、IPA 精酿",
+    "Google reviewers often mention: Burgers, Nachos, IPA"
+   ]
+  },
+  {
+   "id": "marisquera-civera",
+   "name": "Marisquería Civera",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "海鲜",
+   "address": "Carrer de Mossèn Femades, 10, Ciutat Vella, 46002 València, Valencia, Spain",
+   "lat": 39.4687944,
+   "lng": -0.3744028,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "西班牙海鲜饭",
+     "nameEn": "Paella",
+     "must": true
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：西班牙海鲜饭、章鱼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Seafood",
+    "note": "Google reviewers often mention: Paella, Octopus",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 4853,
+    "checked": "2026-12",
+    "topics": [
+     "paella (410)",
+     "seafood paella (47)",
+     "arroz del senyoret (10)",
+     "mistela (9)",
+     "razor clams (18)",
+     "octopus (33)",
+     "langoustines (8)",
+     "octopus tentacle (8)",
+     "seafood platter (18)",
+     "salpicón (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Marisquer%C3%ADa%20Civera%20Carrer%20de%20Moss%C3%A8n%20Femades%2C%2010%2C%20Ciutat%20Vella%2C%2046002%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20Marisquer%C3%ADa%20Civera"
+   }
+  },
+  {
    "id": "mevino-taberna-de-vinos-natu",
    "name": "MEVINO Taberna de vinos naturales",
    "nameZh": "",
@@ -1187,18 +2236,41 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "戈贡佐拉",
+     "nameEn": "Gorgonzola",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "马斯卡彭芝士蛋糕",
+     "nameEn": "Mascarpone cheesecake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冷切",
+     "nameEn": "Cold cuts",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "瓦伦西亚葡萄酒",
+     "nameEn": "Valencian wine",
+     "orig": "Vino Valenciano",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.8 分（490 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Tavern",
-    "note": "Google 4.8 (490 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1225,8 +2297,8 @@
      "He served us a lovely selection of cheese and meat with perfect wine pairings."
     ],
     "quotesZh": [
-     null,
-     null
+     "氛围好，葡萄酒、前菜和菜的选择都好。",
+     "他给我们上了很棒的奶酪肉拼盘，配酒完美。"
     ]
    },
    "xhs": {
@@ -1288,6 +2360,13 @@
      "orig": null,
      "must": false,
      "src": "menu"
+    },
+    {
+     "name": "月兔",
+     "nameEn": "Moon rabbit",
+     "orig": "月兔",
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -1322,7 +2401,7 @@
      "Very tasty food, nice price and awesome service!"
     ],
     "quotesZh": [
-     null
+     "菜很好吃，价格好，服务很棒！"
     ]
    },
    "xhs": {
@@ -1373,6 +2452,27 @@
      "name": "握寿司",
      "nameEn": "Nigiri",
      "must": true
+    },
+    {
+     "name": "鲜金枪鱼塔塔",
+     "nameEn": "Fresh tuna tartare",
+     "orig": "Tartar De Atún Fresco",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "卷与里卷",
+     "nameEn": "Maki and uramaki",
+     "orig": "MAKI Y Uramaki",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "红鲻鱼握寿司",
+     "nameEn": "Red mullet nigiri",
+     "orig": "Nigiri de Salmonete",
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": "米其林推荐",
@@ -1408,8 +2508,8 @@
      "We loved the lunch menu, great food and service, worth the long weeks of wait!"
     ],
     "quotesZh": [
-     null,
-     null
+     "吃了品鉴菜单，每道都好吃，鱼很新鲜。",
+     "很喜欢午餐套餐，菜和服务都很棒，等了几周也值。"
     ]
    },
    "xhs": {
@@ -1452,18 +2552,46 @@
      "must": true
     },
     {
+     "name": "寿司汉堡",
+     "nameEn": "Sushi burger",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "草莓奶油舒芙蕾松饼",
+     "nameEn": "Strawberry soufflé pancakes",
+     "orig": "Strawberry Cream Soufflé Pancakes",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼寿司卷",
+     "nameEn": "Salmon sushi roll",
+     "orig": "Roll de Sushi Con Salmón",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "辣酱天妇罗寿司",
+     "nameEn": "Tempura sushi with spicy sauce",
+     "orig": "Sushi Tempura Con Salsa Picante",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "乌冬面",
      "nameEn": "Udon",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：寿司卷、乌冬面",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Asian fusion",
-    "note": "Google reviewers often mention: Sushi rolls, Udon",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1490,8 +2618,8 @@
      "Super tasty food, amazing service and great atmosphere."
     ],
     "quotesZh": [
-     null,
-     null
+     "寿司卷漂亮，米饭和馅料比例好。",
+     "菜超好吃，服务很棒，氛围好。"
     ]
    },
    "xhs": {
@@ -1539,28 +2667,41 @@
      "must": true
     },
     {
-     "name": "麻薯",
-     "nameEn": "Mochi",
-     "must": false
+     "name": "照烧咖喱",
+     "nameEn": "Teriyaki curry",
+     "orig": null,
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "章鱼烧",
-     "nameEn": "Takoyaki",
-     "must": false
+     "name": "照烧鸡味噌拉面",
+     "nameEn": "Teriyaki chicken miso ramen",
+     "orig": "Teriyaki de Pollo Miso Ramen",
+     "must": false,
+     "src": "menu"
     },
     {
-     "name": "泡菜",
-     "nameEn": "Kimchi",
-     "must": false
+     "name": "巧克力铜锣烧",
+     "nameEn": "Chocolate dorayaki",
+     "orig": "Dorayaki de Chocolate",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "费列罗麻薯",
+     "nameEn": "Ferrero mochi",
+     "orig": "Mochi de Ferrero",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：煎饺、拉面、麻薯",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Japanese",
-    "note": "Google reviewers often mention: Gyoza, Ramen, Mochi",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1587,8 +2728,8 @@
      "Nice place/atmosphere; friendly staff and yummy food, we enjoyed."
     ],
     "quotesZh": [
-     null,
-     null
+     "吃了拉面、照烧鸡饭、煎饺、味噌汤和海藻沙拉。",
+     "店和氛围好，员工友好，菜好吃，很享受。"
     ]
    },
    "xhs": {
@@ -1658,6 +2799,20 @@
      "src": "menu"
     },
     {
+     "name": "蘑菇",
+     "nameEn": "Mushrooms",
+     "orig": "Setas",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "米饭",
+     "nameEn": "Rice",
+     "orig": "Arroz",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "火锅配小菜",
      "nameEn": "Hot pot with sides",
      "orig": "Hot Pot with Side Dishes",
@@ -1698,8 +2853,8 @@
      "Tasty food, great buffet options and lovely staff!"
     ],
     "quotesZh": [
-     null,
-     null
+     "体验很棒，菜超级好吃，氛围温馨，服务好！",
+     "菜好吃，自助选择多，员工可爱！"
     ]
    },
    "xhs": {
@@ -1752,6 +2907,20 @@
      "orig": null,
      "must": true,
      "src": "menu"
+    },
+    {
+     "name": "鳗鱼卷",
+     "nameEn": "Eel roll",
+     "orig": "Anguila Roll",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "和牛炒面",
+     "nameEn": "Wagyu yakisoba",
+     "orig": "Yakisoba De Ternera Wangyu",
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -1787,8 +2956,8 @@
      "We ordered chicken karage as a starter (very delicious and crispy)."
     ],
     "quotesZh": [
-     null,
-     null
+     "日料选择惊艳，服务超友好。",
+     "前菜点了日式炸鸡（很好吃很酥脆）。"
     ]
    },
    "xhs": {
@@ -1836,23 +3005,39 @@
      "must": true
     },
     {
+     "name": "炸猪排咖喱蛋包饭",
+     "nameEn": "Omurice curry with tonkatsu",
+     "orig": "Omurice Curry Con Tonkatsu",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "五花肉生菜包",
+     "nameEn": "Pork belly ssam",
+     "orig": "Ssam de Panceta",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛丼",
+     "nameEn": "Gyudon",
+     "orig": "Gyūdon",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "杂菜",
      "nameEn": "Japchae",
      "must": false
-    },
-    {
-     "name": "泡菜",
-     "nameEn": "Kimchi",
-     "must": false
     }
    ],
-   "note": "谷歌评论常提到：辣炒年糕、石锅拌饭、杂菜",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Asian",
-    "note": "Google reviewers often mention: Tteokbokki, Bibimbap, Japchae",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1879,8 +3064,8 @@
      "Mix of Japanese, Korean and chinese dishes."
     ],
     "quotesZh": [
-     null,
-     null
+     "服务和氛围好，店很好，菜真的好吃。",
+     "日、韩、中菜混合。"
     ]
    },
    "xhs": {
@@ -1945,19 +3130,25 @@
      "src": "menu"
     },
     {
-     "name": "握寿司",
-     "nameEn": "Nigiri",
-     "must": false
+     "name": "鸭肉包",
+     "nameEn": "Duck bao",
+     "orig": "Baos de Pato",
+     "must": false,
+     "src": "menu"
     },
     {
-     "name": "鞑靼生牛肉",
-     "nameEn": "Steak tartare",
-     "must": false
+     "name": "日式甜点",
+     "nameEn": "Japanese dessert",
+     "orig": "Postre Japón",
+     "must": false,
+     "src": "menu"
     },
     {
-     "name": "煎饺",
-     "nameEn": "Gyoza",
-     "must": false
+     "name": "肉煎饺",
+     "nameEn": "Meat gyoza",
+     "orig": "Gyozas de Carne",
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -1993,8 +3184,8 @@
      "Really beautifully designed place with care to ingredients and sushi tradition."
     ],
     "quotesZh": [
-     null,
-     null
+     "菜超好吃，员工很专业很好。",
+     "设计很美的店，用心对待食材和寿司传统。"
     ]
    },
    "xhs": {
@@ -2057,10 +3248,31 @@
      "must": true
     },
     {
+     "name": "辣炒猪肉",
+     "nameEn": "Jeyuk bokkeum",
+     "orig": "Jaeyuk Bokkeum",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "饺子",
      "nameEn": "Dumplings",
      "orig": null,
-     "must": true,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "绿茶甜点",
+     "nameEn": "Green tea dessert",
+     "orig": "Postre Té Verde",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "韩式饺子",
+     "nameEn": "Mandu",
+     "orig": "mandu 만두",
+     "must": false,
      "src": "menu"
     }
    ],
@@ -2097,8 +3309,8 @@
      "Cosy place with awesome food, service and reasonable price!"
     ],
     "quotesZh": [
-     null,
-     null
+     "点了五花肉、蔬菜面和猪肉饺子。",
+     "温馨的店，菜、服务都很棒，价格合理！"
     ]
    },
    "xhs": {
@@ -2229,92 +3441,6 @@
    ]
   },
   {
-   "id": "saigon-delice-restaurant",
-   "name": "Saigon Delice Restaurant",
-   "nameZh": "",
-   "category": "japanese",
-   "cuisine": "越南菜",
-   "address": "C. de Gregori Mayans, 5, L'Eixample, 46005 València, Valencia, Spain",
-   "lat": 39.465001,
-   "lng": -0.3716385,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "泰式绿咖喱",
-     "nameEn": "Green curry",
-     "must": true
-    },
-    {
-     "name": "越南牛肉粉",
-     "nameEn": "Pho Bo",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "点心",
-     "nameEn": "Dim Sum",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Vietnamese",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 827,
-    "checked": "2026-12",
-    "topics": [
-     "Pho Bo soup (35)",
-     "bo bun (6)",
-     "explanation of the dishes (28)",
-     "Curry prawns (8)",
-     "nems (10)",
-     "caramelized pork (5)",
-     "Vietnamese rolls (5)",
-     "sticky rice (8)",
-     "green curry (8)",
-     "pork dim sum (3)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Saigon%20Delice%20Restaurant%20C.%20de%20Gregori%20Mayans%2C%205%2C%20L%27Eixample%2C%2046005%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
-    "quotes": [
-     "My husband enjoyed his chicken curry and enjoyed my pho bo.",
-     "Really tasty, authentic Vietnamese food, nice service."
-    ],
-    "quotesZh": [
-     null,
-     null
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20Saigon%20Delice%20Restaurant"
-   },
-   "dishesTopic": [
-    {
-     "name": "泰式绿咖喱",
-     "nameEn": "Green curry",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：泰式绿咖喱",
-    "Google reviewers often mention: Green curry"
-   ]
-  },
-  {
    "id": "m-memoria-gustativa",
    "name": "Memoria Gustativa",
    "nameZh": "",
@@ -2329,15 +3455,43 @@
      "name": "品鉴套餐",
      "nameEn": "Tasting menu",
      "must": true
+    },
+    {
+     "name": "土豆鸡蛋洋葱",
+     "nameEn": "Potato, egg and onion",
+     "orig": "Papa Huevo Y Cebolla",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "青口",
+     "nameEn": "Mussels",
+     "orig": "Mejillones",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "南瓜巧克力",
+     "nameEn": "Pumpkin chocolate",
+     "orig": "Calabaza Chocolate",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炖羊肉配蔬菜泥",
+     "nameEn": "Braised lamb with vegetable purée",
+     "orig": "Braised Lamb with Vegetable Puree",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林必比登，谷歌评论常提到：品鉴套餐",
+   "note": "米其林必比登",
    "warn": null,
    "tip": null,
    "michelin": "米其林必比登 2026",
    "en": {
     "cuisine": "Modern cuisine",
-    "note": "MICHELIN Bib Gourmand 2026. Google reviewers often mention: Tasting menu",
+    "note": "MICHELIN Bib Gourmand 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN Bib Gourmand 2026"
@@ -2364,8 +3518,8 @@
      "All the staffs are friendly and professional, explaining every dishes."
     ],
     "quotesZh": [
-     null,
-     null
+     "服务、菜、食材、摆盘、概念和价格都很棒。",
+     "员工都友好专业，每道菜都会讲解。"
     ]
    },
    "xhs": {
@@ -2384,184 +3538,6 @@
    "noteTopic": [
     "米其林必比登，谷歌评论常提到：品鉴套餐",
     "MICHELIN Bib Gourmand 2026. Google reviewers often mention: Tasting menu"
-   ]
-  },
-  {
-   "id": "m-mala-hierba",
-   "name": "Mala Hierba",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "Grill",
-   "address": "Carrer de Vicent Sancho Tello, 11, El Pla del Real, 46021 València, Valencia, Spain",
-   "lat": 39.4699597,
-   "lng": -0.3569753,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "辣味土豆",
-     "nameEn": "Patatas bravas",
-     "must": true
-    },
-    {
-     "name": "茄子",
-     "nameEn": "Eggplant",
-     "must": true
-    },
-    {
-     "name": "可乐饼",
-     "nameEn": "Croquettes",
-     "must": false
-    }
-   ],
-   "note": "米其林必比登，谷歌评论常提到：辣味土豆、茄子、可乐饼",
-   "warn": null,
-   "tip": null,
-   "michelin": "米其林必比登 2026",
-   "en": {
-    "cuisine": "Grill",
-    "note": "MICHELIN Bib Gourmand 2026. Google reviewers often mention: Patatas bravas, Eggplant, Croquettes",
-    "warn": null,
-    "tip": null,
-    "michelin": "MICHELIN Bib Gourmand 2026"
-   },
-   "google": {
-    "rating": 4.5,
-    "count": 2874,
-    "checked": "2026-12",
-    "topics": [
-     "artichokes (46)",
-     "patatas bravas (36)",
-     "Russian salad (25)",
-     "cuttlefish (16)",
-     "oxtail ravioli (13)",
-     "terrace (42)",
-     "torrija (14)",
-     "eggplant (46)",
-     "pepito (8)",
-     "croquettes (12)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Mala%20Hierba%20Carrer%20de%20Vicent%20Sancho%20Tello%2C%2011%2C%20El%20Pla%20del%20Real%2C%2046021%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
-    "quotes": [
-     "Excellent service and quality of food, wide variety at a reasonable price.",
-     "Special bravas potato, grilled salmon and almond tartlet for dessert."
-    ],
-    "quotesZh": [
-     null,
-     null
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20Mala%20Hierba"
-   },
-   "dishesTopic": [
-    {
-     "name": "辣味土豆",
-     "nameEn": "Patatas bravas",
-     "must": true
-    },
-    {
-     "name": "茄子",
-     "nameEn": "Eggplant",
-     "must": true
-    },
-    {
-     "name": "可乐饼",
-     "nameEn": "Croquettes",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "米其林必比登，谷歌评论常提到：辣味土豆、茄子、可乐饼",
-    "MICHELIN Bib Gourmand 2026. Google reviewers often mention: Patatas bravas, Eggplant, Croquettes"
-   ]
-  },
-  {
-   "id": "m-mengem",
-   "name": "Mengem",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "现代料理",
-   "address": "Carrer dels Columbretes, 19, Poblats Marítims, 46011 València, Valencia, Spain",
-   "lat": 39.4682764,
-   "lng": -0.3302644,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "品鉴套餐",
-     "nameEn": "Tasting menu",
-     "must": true
-    },
-    {
-     "name": "巧克力甜点",
-     "nameEn": "Chocolate Dessert",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "吉事果",
-     "nameEn": "Churros",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    }
-   ],
-   "note": "米其林推荐",
-   "warn": null,
-   "tip": null,
-   "michelin": "米其林推荐 2026",
-   "en": {
-    "cuisine": "Modern cuisine",
-    "note": "MICHELIN Selected 2026",
-    "warn": null,
-    "tip": null,
-    "michelin": "MICHELIN Selected 2026"
-   },
-   "google": {
-    "rating": 4.9,
-    "count": 415,
-    "checked": "2026-12",
-    "topics": [
-     "refined cuisine (18)",
-     "truffles (2)",
-     "trio combo meal (6)",
-     "tasting menu (34)",
-     "duck with cherries (2)",
-     "inventive food (12)",
-     "own vegetable garden (2)",
-     "local products (12)",
-     "zucchini blossom (5)",
-     "original dishes (6)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Mengem%20Carrer%20dels%20Columbretes%2C%2019%2C%20Poblats%20Mar%C3%ADtims%2C%2046011%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
-    "quotes": [
-     "Superb food & wine, excellent staff and lovely ambience.",
-     "We particularly enjoyed the tomato, fish and duck courses."
-    ],
-    "quotesZh": [
-     null,
-     null
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20Mengem"
-   },
-   "dishesTopic": [
-    {
-     "name": "品鉴套餐",
-     "nameEn": "Tasting menu",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "米其林推荐，谷歌评论常提到：品鉴套餐",
-    "MICHELIN Selected 2026. Google reviewers often mention: Tasting menu"
    ]
   },
   {
@@ -2584,15 +3560,43 @@
      "name": "多宝鱼",
      "nameEn": "Turbot",
      "must": true
+    },
+    {
+     "name": "鞑靼牛排小面包",
+     "nameEn": "Steak tartare montadito",
+     "orig": "Montadito de Steak Tartar",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "Valdi 排骨",
+     "nameEn": "Chuleta Valdi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "红魔虾塔塔",
+     "nameEn": "Carabinero tartare",
+     "orig": "Tartar de Carabinero",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "朗姆咖啡布里欧修",
+     "nameEn": "Cremaet brioche",
+     "orig": "Brioche de Cremaet",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林推荐，谷歌评论常提到：鞑靼生牛肉、多宝鱼",
+   "note": "米其林推荐",
    "warn": null,
    "tip": null,
    "michelin": "米其林推荐 2026",
    "en": {
     "cuisine": "Restaurant",
-    "note": "MICHELIN Selected 2026. Google reviewers often mention: Steak tartare, Turbot",
+    "note": "MICHELIN Selected 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN Selected 2026"
@@ -2619,8 +3623,8 @@
      "Very nice service, amazing tasty good and loved the ambiance of the place also."
     ],
     "quotesZh": [
-     null,
-     null
+     "菜很棒，牛排和多宝鱼烤得恰到好处！",
+     "服务很好，菜超好吃，也很喜欢店里的氛围。"
     ]
    },
    "xhs": {
@@ -2666,15 +3670,43 @@
      "name": "三文鱼",
      "nameEn": "Salmon",
      "must": true
+    },
+    {
+     "name": "腌鸭肉塔塔",
+     "nameEn": "Cured duck tartare",
+     "orig": "Cured Duck Steak Tartare",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黑三文鱼",
+     "nameEn": "Black salmon",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "苹果炸丸子配柚子冰淇淋",
+     "nameEn": "Apple croquette with yuzu ice cream",
+     "orig": "Apple Croquette and Yuzu Ice Cream",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "柑橘草莓汤",
+     "nameEn": "Strawberry soup with citrus",
+     "orig": "Lively Strawberry Soup with Citrus",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林推荐，谷歌评论常提到：品鉴套餐、三文鱼",
+   "note": "米其林推荐",
    "warn": null,
    "tip": null,
    "michelin": "米其林推荐 2026",
    "en": {
     "cuisine": "Fusion",
-    "note": "MICHELIN Selected 2026. Google reviewers often mention: Tasting menu, Salmon",
+    "note": "MICHELIN Selected 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN Selected 2026"
@@ -2700,7 +3732,7 @@
      "Very artistic approach on the food , service and atmosphere you cannot fault."
     ],
     "quotesZh": [
-     null
+     "菜品很有艺术感，服务和氛围无可挑剔。"
     ]
    },
    "xhs": {
@@ -2738,6 +3770,34 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "尼泊尔咖喱",
+     "nameEn": "Nepali curry",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "双人混合品鉴",
+     "nameEn": "Mixed tasting for 2",
+     "orig": "Degustación Mixta Para 2 Personas",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力咖喱角",
+     "nameEn": "Chocolate samosa",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "白沙瓦馕",
+     "nameEn": "Peshwari naan",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "羊腿",
      "nameEn": "Lamb shank",
      "must": false
@@ -2746,20 +3806,15 @@
      "name": "尼泊尔饺子 Momo",
      "nameEn": "Momos",
      "must": false
-    },
-    {
-     "name": "Tikka Masala 咖喱",
-     "nameEn": "Tikka masala",
-     "must": false
     }
    ],
-   "note": "谷歌评论常提到：羊腿、尼泊尔饺子 Momo、Tikka Masala 咖喱",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Indian",
-    "note": "Google reviewers often mention: Lamb shank, Momos, Tikka masala",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2786,8 +3841,8 @@
      "I ordered the vindaloo as I love spicy food and I ate the whole thing."
     ],
     "quotesZh": [
-     null,
-     null
+     "菜一直都好，分量足，服务很亲切。",
+     "我爱吃辣点了文达卢咖喱，全吃光了。"
     ]
    },
    "xhs": {
@@ -2833,15 +3888,43 @@
      "name": "黄油鸡",
      "nameEn": "Butter chicken",
      "must": true
+    },
+    {
+     "name": "鸡肉提卡串",
+     "nameEn": "Chicken tikka shashlik",
+     "orig": "Pollo Tikka Shashlik",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "加德满都特色香饭",
+     "nameEn": "Kathmandu special biryani",
+     "orig": "Kathmandu Especial Biryani",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "尼泊尔咖喱鸡",
+     "nameEn": "Nepali chicken curry",
+     "orig": "Nepali Curry Pollo",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "帕提亚咖喱",
+     "nameEn": "Pathia",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：黄油鸡",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Indian",
-    "note": "Google reviewers often mention: Butter chicken",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2868,8 +3951,8 @@
      "Beautiful decor, charming staff, scrumptious food, elegantly served"
     ],
     "quotesZh": [
-     null,
-     null
+     "环境放松，服务亲切，菜品质好。",
+     "装修漂亮，员工可爱，菜美味，上菜优雅。"
     ]
    },
    "xhs": {
@@ -2902,18 +3985,34 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "希腊冻酸奶配配料",
+     "nameEn": "Greek frozen yogurt with toppings",
+     "orig": "Greek Frozen Yogurt with Topping",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "开心果酱冻酸奶",
+     "nameEn": "Frozen yogurt with pistachio sauce",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力酸奶",
+     "nameEn": "Yogurt with chocolate",
+     "orig": "Yogur Con Chocolate",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.9 分（4,584 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Frozen yogurt shop",
-    "note": "Google 4.9 (4,584 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2940,8 +4039,8 @@
      "Amazing vibes good food good service"
     ],
     "quotesZh": [
-     null,
-     null
+     "希腊冻酸奶好吃，配料选择多。",
+     "氛围很棒，菜好，服务好。"
     ]
    },
    "xhs": {
@@ -2984,18 +4083,29 @@
      "must": true
     },
     {
+     "name": "意式牛肉三明治",
+     "nameEn": "Italian beef",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "果仁蜜饼",
      "nameEn": "Baklava",
-     "must": false
+     "orig": "Bakalava",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉沙威玛",
+     "nameEn": "Beef shawarma",
+     "orig": "Shawarma de Ternera",
+     "must": false,
+     "src": "menu"
     },
     {
      "name": "鹰嘴豆泥",
      "nameEn": "Hummus",
-     "must": false
-    },
-    {
-     "name": "小牛肉",
-     "nameEn": "Veal",
      "must": false
     }
    ],
@@ -3032,8 +4142,8 @@
      "Very kind and attentive staff, the shawarma are yummy and crispy, must try"
     ],
     "quotesZh": [
-     null,
-     null
+     "菜很好吃，老板很好，还送了我一块果仁蜜饼。",
+     "员工很亲切周到，沙威玛好吃又酥脆，必试。"
     ]
    },
    "xhs": {
@@ -3089,6 +4199,27 @@
      "name": "提拉米苏",
      "nameEn": "Tiramisu",
      "must": true
+    },
+    {
+     "name": "炸小食",
+     "nameEn": "Fritteline",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸布拉塔",
+     "nameEn": "Fried burrata",
+     "orig": "Burrata Fritta la Única Y Original",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "风干牛肉披萨",
+     "nameEn": "Bresaola pizza",
+     "orig": "Pizza Bresaola",
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -3124,8 +4255,8 @@
      "Quality of food and service is unbeatable."
     ],
     "quotesZh": [
-     null,
-     null
+     "古朴温馨的小店，意大利菜好吃。",
+     "菜品和服务质量无可匹敌。"
     ]
    },
    "xhs": {
@@ -3144,125 +4275,6 @@
    "noteTopic": [
     "谷歌评论常提到：提拉米苏",
     "Google reviewers often mention: Tiramisu"
-   ]
-  },
-  {
-   "id": "grillo-grill-steakhouse-vale",
-   "name": "Grillo Grill - Steakhouse Valencia",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "Grill",
-   "address": "Carrer de Salamanca, 7, L'Eixample, 46005 València, Spain",
-   "lat": 39.4675431,
-   "lng": -0.3650522,
-   "price": "€€€",
-   "dishes": [
-    {
-     "name": "品鉴套餐",
-     "nameEn": "Tasting menu",
-     "must": true
-    },
-    {
-     "name": "肋眼牛排",
-     "nameEn": "Entrecôte",
-     "must": false
-    },
-    {
-     "name": "芝士蛋糕",
-     "nameEn": "Cheesecake",
-     "must": false
-    },
-    {
-     "name": "牛排",
-     "nameEn": "Steak",
-     "must": false
-    },
-    {
-     "name": "烤章鱼",
-     "nameEn": "Grilled Octopus",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "可乐饼",
-     "nameEn": "Croquettes",
-     "must": false
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Grill",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.9,
-    "count": 1886,
-    "checked": "2026-12",
-    "topics": [
-     "croquettes (101)",
-     "Tuna tataki (12)",
-     "outdoor seating (5)",
-     "tasting menu (68)",
-     "entrecôte (5)",
-     "cuts of meat (30)",
-     "cheesecake (16)",
-     "Grilled Tomino Cheese (7)",
-     "steak (69)",
-     "meat doneness (11)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Grillo%20Grill%20-%20Steakhouse%20Valencia%20Carrer%20de%20Salamanca%2C%207%2C%20L%27Eixample%2C%2046005%20Val%C3%A8ncia%2C%20Spain",
-    "quotes": [
-     "Service, quality of food and a staff - everything is perfect!",
-     "Delightful selection of meats and home made dishes."
-    ],
-    "quotesZh": [
-     null,
-     null
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20Grillo%20Grill%20-%20Steakhouse%20Valencia"
-   },
-   "dishesTopic": [
-    {
-     "name": "可乐饼",
-     "nameEn": "Croquettes",
-     "must": true
-    },
-    {
-     "name": "品鉴套餐",
-     "nameEn": "Tasting menu",
-     "must": true
-    },
-    {
-     "name": "肋眼牛排",
-     "nameEn": "Entrecôte",
-     "must": false
-    },
-    {
-     "name": "芝士蛋糕",
-     "nameEn": "Cheesecake",
-     "must": false
-    },
-    {
-     "name": "牛排",
-     "nameEn": "Steak",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：可乐饼、品鉴套餐、肋眼牛排",
-    "Google reviewers often mention: Croquettes, Tasting menu, Entrecôte"
    ]
   },
   {
@@ -3285,15 +4297,43 @@
      "name": "前菜拼盘",
      "nameEn": "Antipasti",
      "must": true
+    },
+    {
+     "name": "自制提拉米苏",
+     "nameEn": "Homemade tiramisu",
+     "orig": "Tiramisú Casero",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "培根卡邦尼意面",
+     "nameEn": "Spaghetti carbonara with pancetta",
+     "orig": "Espaguetis Carbonara Con Panceta",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "布拉塔沙拉",
+     "nameEn": "Burrata salad",
+     "orig": "Ensalada de Burrata",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "造型巧克力甜点",
+     "nameEn": "Shaped chocolate dessert",
+     "orig": "Postre de Chocolate Con Forma de C",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：卡邦尼意面、前菜拼盘",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Italian",
-    "note": "Google reviewers often mention: Carbonara, Antipasti",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3320,8 +4360,8 @@
      "Great food, lovely waitress :) would come back to a place like this"
     ],
     "quotesZh": [
-     null,
-     null
+     "菜好吃，氛围好，餐厅温馨，服务很亲切。",
+     "菜很好，女服务员可爱，会再来。"
     ]
    },
    "xhs": {
@@ -3364,14 +4404,32 @@
      "must": true
     },
     {
-     "name": "品鉴套餐",
-     "nameEn": "Tasting menu",
-     "must": false
+     "name": "黄辣椒软饭配牛里脊",
+     "nameEn": "Ají amarillo rice with beef loin",
+     "orig": "Meloso de Ají Amarillo Con Lomo Sa",
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "包子",
-     "nameEn": "Bao",
-     "must": false
+     "name": "酸橘汁腌鱼塔可配鱼子酱",
+     "nameEn": "Ceviche tacos with caviar",
+     "orig": "Tacos de Ceviche Con Caviar",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力蛋糕",
+     "nameEn": "Chocolate cake",
+     "orig": "Torta de Chocolate",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼秘鲁生鱼片",
+     "nameEn": "Tuna tiradito",
+     "orig": "Tiradito de Atún",
+     "must": false,
+     "src": "menu"
     },
     {
      "name": "可乐饼",
@@ -3379,13 +4437,13 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：握寿司、可乐饼、品鉴套餐",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Peruvian",
-    "note": "Google reviewers often mention: Nigiri, Croquettes, Tasting menu",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3408,12 +4466,12 @@
     ],
     "url": "https://www.google.com/maps/search/?api=1&query=Amancaes%20Carrer%20del%20Comte%20d%27Altea%2C%2039%2C%20L%27Eixample%2C%2046005%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
     "quotes": [
-     "We ordered the Amancaes tasting menu, a variety of peruvian dishes.",
-     "We loved the food, service, wonderful lady, atmosphere."
+     "We loved the food, service, wonderful lady, atmosphere.",
+     "We ordered the Amancaes tasting menu, a variety of peruvian dishes."
     ],
     "quotesZh": [
-     null,
-     null
+     "菜、服务、可爱的阿姨和氛围都很喜欢。",
+     "点了 Amancaes 品鉴菜单，有各种秘鲁菜。"
     ]
    },
    "xhs": {
@@ -3464,15 +4522,43 @@
      "name": "热狗",
      "nameEn": "Hot dog",
      "must": true
+    },
+    {
+     "name": "培根芝士汉堡配薯条",
+     "nameEn": "Cheeseburger with Bacon and Fries",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "安格斯汉堡",
+     "nameEn": "Angus burger",
+     "orig": "Hamburguesa Angus",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "汉堡配薯条",
+     "nameEn": "Burger with Fries",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝士汉堡配调味土豆",
+     "nameEn": "Cheeseburger with seasoned potatoes",
+     "orig": "Cheeseburger with Seasoned Potato",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：热狗",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Hamburger",
-    "note": "Google reviewers often mention: Hot dog",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3499,8 +4585,8 @@
      "Small, basic place, with very tasty hamburgers and french fries!"
     ],
     "quotesZh": [
-     null,
-     null
+     "菜美味，吃过最好吃的汉堡，员工很友好。",
+     "小而简单的店，汉堡和薯条很好吃！"
     ]
    },
    "xhs": {
@@ -3519,95 +4605,6 @@
    "noteTopic": [
     "谷歌评论常提到：热狗",
     "Google reviewers often mention: Hot dog"
-   ]
-  },
-  {
-   "id": "el-porteo",
-   "name": "El Porteño",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "阿根廷菜",
-   "address": "Carrer d'en Llop, 4, Bajo Derecha, Ciutat Vella, 46002 València, Valencia, Spain",
-   "lat": 39.4707829,
-   "lng": -0.3774405,
-   "price": "€€€",
-   "dishes": [
-    {
-     "name": "品鉴套餐",
-     "nameEn": "Tasting menu",
-     "must": true
-    },
-    {
-     "name": "肋眼牛排",
-     "nameEn": "Entrecote",
-     "must": true
-    },
-    {
-     "name": "烤牛排配烤土豆",
-     "nameEn": "Grilled Steak with Roasted Potatoes",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Argentinian",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 17430,
-    "checked": "2026-12",
-    "topics": [
-     "tasting menu (492)",
-     "Lucila (106)",
-     "entrecote (126)",
-     "provolone (95)",
-     "Argentine barbecue (54)",
-     "chorizo criollo (51)",
-     "skirt steak (120)",
-     "mixed grill (108)",
-     "sangria (59)",
-     "sweetbreads (82)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=El%20Porte%C3%B1o%20Carrer%20d%27en%20Llop%2C%204%2C%20Bajo%20Derecha%2C%20Ciutat%20Vella%2C%2046002%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
-    "quotes": [
-     "The menu and staff carefully advised on allergies, food quickly prepared.",
-     "Beautiful cooked steaks, great atmosphere and amazing service."
-    ],
-    "quotesZh": [
-     null,
-     null
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20El%20Porte%C3%B1o"
-   },
-   "dishesTopic": [
-    {
-     "name": "品鉴套餐",
-     "nameEn": "Tasting menu",
-     "must": true
-    },
-    {
-     "name": "肋眼牛排",
-     "nameEn": "Entrecote",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：品鉴套餐、肋眼牛排",
-    "Google reviewers often mention: Tasting menu, Entrecote"
    ]
   },
   {
@@ -3632,10 +4629,24 @@
      "must": true
     },
     {
+     "name": "燕麦奶卡布奇诺",
+     "nameEn": "Cappuccino with oat milk",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蛋酱吐司",
+     "nameEn": "Egg pâté toast",
+     "orig": "Egg Pate Toast",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "姜黄拿铁",
      "nameEn": "Golden Latte",
      "orig": null,
-     "must": true,
+     "must": false,
      "src": "menu"
     }
    ],
@@ -3672,8 +4683,8 @@
      "Delicious food and drinks, the nicest service and immaculate vibes."
     ],
     "quotesZh": [
-     null,
-     null
+     "超级宠物友好，人好，菜和咖啡好吃。",
+     "吃喝都好，服务最好，氛围完美。"
     ]
    },
    "xhs": {
@@ -3721,9 +4732,30 @@
      "must": true
     },
     {
+     "name": "吐司",
+     "nameEn": "Toasts",
+     "orig": "Tostadas",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "印度奶茶",
      "nameEn": "Chai latte",
      "must": false
+    },
+    {
+     "name": "豆蔻拿铁",
+     "nameEn": "Cardamom latte",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "压制三明治",
+     "nameEn": "Pressed sandwich",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -3759,8 +4791,8 @@
      "Lovely place to sit and relax with pastry and a cup of coffee."
     ],
     "quotesZh": [
-     null,
-     null
+     "一切完美，菜好，啤酒冰，员工友好。",
+     "坐下来配杯咖啡吃块点心放松的好地方。"
     ]
    },
    "xhs": {
@@ -3811,6 +4843,27 @@
      "name": "抹茶",
      "nameEn": "Matcha",
      "must": true
+    },
+    {
+     "name": "中杯巴西莓冰淇淋",
+     "nameEn": "Açaí ice cream (medium)",
+     "orig": "Helado de Açai Mediano",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "冻酸奶配料",
+     "nameEn": "Frozen yogurt toppings",
+     "orig": "Toppings for Frozen Yogurt",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "水果冻酸奶",
+     "nameEn": "Frozen yogurt with fruit",
+     "orig": "Frozen Yogurt with Fruit Toppings",
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -3846,8 +4899,8 @@
      "The quality, the toppings, the flavor, the service are remarkably better."
     ],
     "quotesZh": [
-     null,
-     null
+     "分量大价格好，希腊酸奶超顺滑好吃！",
+     "品质、配料、味道和服务都明显更好。"
     ]
    },
    "xhs": {
@@ -3895,6 +4948,20 @@
      "must": true
     },
     {
+     "name": "牛油果鸡蛋吐司",
+     "nameEn": "Avocado Egg Toast",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "拉花拿铁",
+     "nameEn": "Latte with latte art",
+     "orig": "Latte Con Arte Latte",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "精品咖啡",
      "nameEn": "Specialty coffee",
      "must": false
@@ -3902,11 +4969,6 @@
     {
      "name": "阿根廷馅饼",
      "nameEn": "Empanadas",
-     "must": false
-    },
-    {
-     "name": "胡萝卜蛋糕",
-     "nameEn": "Carrot cake",
      "must": false
     }
    ],
@@ -3939,12 +5001,12 @@
     ],
     "url": "https://www.google.com/maps/search/?api=1&query=Raices%20-%20Caf%C3%A9%20de%20especialidad%20C/%20d%27Eduard%20Bosc%C3%A0%2C%2024%2C%20El%20Pla%20del%20Real%2C%2046023%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
     "quotes": [
-     "Amazing Coffee, very tasty banana bread, carrot cake, cinnamon buns.",
-     "Pleasant place for a good quality coffee and some yummy sweets break ☕🥮"
+     "Pleasant place for a good quality coffee and some yummy sweets break ☕🥮",
+     "Amazing Coffee, very tasty banana bread, carrot cake, cinnamon buns."
     ],
     "quotesZh": [
-     null,
-     null
+     "喝杯好咖啡、吃点甜点歇脚的好地方。",
+     "咖啡很棒，香蕉面包、胡萝卜蛋糕和肉桂卷很好吃。"
     ]
    },
    "xhs": {
@@ -4007,6 +5069,20 @@
      "must": true
     },
     {
+     "name": "甜咸马卡龙",
+     "nameEn": "Sweet and savoury macarons",
+     "orig": "Macarons Dulces Y Salados",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力椰子马卡龙",
+     "nameEn": "Chocolate coconut macaron",
+     "orig": "Macarón de Choco Coco",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "冰淇淋",
      "nameEn": "Ice cream",
      "must": false
@@ -4017,13 +5093,13 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：马卡龙、珍珠奶茶、冰淇淋",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Pastry shop",
-    "note": "Google reviewers often mention: Macarons, Bubble tea, Ice cream",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -4101,23 +5177,41 @@
      "must": true
     },
     {
-     "name": "可颂",
-     "nameEn": "Croissants",
-     "must": false
+     "name": "牛奶咖啡",
+     "nameEn": "Café con leche",
+     "orig": null,
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "贝果",
-     "nameEn": "Bagels",
-     "must": false
+     "name": "巧克力咖啡蛋糕",
+     "nameEn": "Chocolate and coffee cake",
+     "orig": "Tarta de Choco Y Café",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffle",
+     "orig": "Gofre Guapo",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "柠檬派",
+     "nameEn": "Lemon Pie",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：挞、阿根廷馅饼、可颂",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Brunch",
-    "note": "Google reviewers often mention: Tarts, Empanadas, Croissants",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -4144,8 +5238,8 @@
      "Best place in the neighbourhood for breakfast, brunch or coffee/cake!"
     ],
     "quotesZh": [
-     null,
-     null
+     "吃喝都好，氛围温馨，员工友好。",
+     "附近吃早餐、早午餐或咖啡蛋糕最好的地方！"
     ]
    },
    "xhs": {
@@ -4193,18 +5287,41 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "吉事果配油莎豆奶",
+     "nameEn": "Churros with horchata",
+     "orig": "Churros Horchata",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "两杯冰沙",
+     "nameEn": "Two smoothies",
+     "orig": "Due Smoothies",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "大可颂",
+     "nameEn": "Large croissant",
+     "orig": "Croissant Grande",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "一升外带冰淇淋",
+     "nameEn": "Litre of ice cream to go",
+     "orig": "Litro de Helado Para Llevar",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.8 分（1,209 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Ice cream shop",
-    "note": "Google 4.8 (1,209 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -4230,7 +5347,7 @@
      "Woderful place: excelent place, clean, tasty products and nice owner."
     ],
     "quotesZh": [
-     null
+     "很棒的店：干净，产品好吃，老板很好。"
     ]
    },
    "xhs": {
@@ -4263,18 +5380,41 @@
    "price": "€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "炖肉丸",
+     "nameEn": "Stewed meatballs",
+     "orig": "Polpette In Umido",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "西班牙法式吐司",
+     "nameEn": "Torrija",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼薄片",
+     "nameEn": "Tuna carpaccio",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "土豆蛋饼",
+     "nameEn": "Potato tortilla",
+     "orig": "Tortilla de Patatas",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.9 分（313 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Tavern",
-    "note": "Google 4.9 (313 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -4300,7 +5440,7 @@
      "I love this place, the food was great and the staff are even better!"
     ],
     "quotesZh": [
-     null
+     "很喜欢，菜很好，员工更好！"
     ]
    },
    "xhs": {
@@ -4338,6 +5478,13 @@
      "must": true
     },
     {
+     "name": "牛奶咖啡",
+     "nameEn": "Café con leche",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "Flat White",
      "nameEn": "Flat white",
      "must": false
@@ -4356,13 +5503,6 @@
      "name": "胡萝卜蛋糕",
      "nameEn": "Carrot cake",
      "must": false
-    },
-    {
-     "name": "冰拿铁",
-     "nameEn": "Iced Latte",
-     "orig": null,
-     "must": false,
-     "src": "menu"
     }
    ],
    "note": null,
@@ -4398,8 +5538,8 @@
      "Felt as it was made the morning of crispy, not to dry and good flavour."
     ],
     "quotesZh": [
-     null,
-     null
+     "很棒的小咖啡馆，咖啡好，甜点好吃，员工友好。",
+     "感觉是早上现做的，酥脆不干，味道好。"
     ]
    },
    "xhs": {
@@ -4441,202 +5581,6 @@
    ]
   },
   {
-   "id": "horno-san-antonio-mercado-ce",
-   "name": "Horno San Antonio - Mercado Central de Valencia",
-   "nameZh": "",
-   "category": "cafe",
-   "cuisine": "蛋糕店",
-   "address": "Pl. de la Ciutat de Bruges, Ciutat Vella, 46001 València, Valencia, Spain",
-   "lat": 39.473308,
-   "lng": -0.379496,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "可颂",
-     "nameEn": "Croissant",
-     "must": true
-    },
-    {
-     "name": "可乐饼",
-     "nameEn": "Croquettes",
-     "must": true
-    },
-    {
-     "name": "马卡龙",
-     "nameEn": "Macarons",
-     "must": false
-    },
-    {
-     "name": "阿根廷馅饼",
-     "nameEn": "Empanadas",
-     "must": false
-    },
-    {
-     "name": "千层面",
-     "nameEn": "Lasagna",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "抹茶拿铁",
-     "nameEn": "Matcha Latte",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Cake shop",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 861,
-    "checked": "2026-12",
-    "topics": [
-     "croissant (35)",
-     "horchata (16)",
-     "croquettes (9)",
-     "savory pastries (13)",
-     "macarons (3)",
-     "panettone (4)",
-     "staff friendliness (21)",
-     "Agua de Valencia (6)",
-     "empanadas (9)",
-     "pistachio cheesecake (3)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Horno%20San%20Antonio%20-%20Mercado%20Central%20de%20Valencia%20Pl.%20de%20la%20Ciutat%20de%20Bruges%2C%20Ciutat%20Vella%2C%2046001%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
-    "quotes": [
-     "Good coffee, friendly staff and very tasty food (both sweet and savory)."
-    ],
-    "quotesZh": [
-     null
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20Horno%20San%20Antonio%20-%20Mercado%20Central%20de%20Valencia"
-   },
-   "dishesTopic": [
-    {
-     "name": "可颂",
-     "nameEn": "Croissant",
-     "must": true
-    },
-    {
-     "name": "可乐饼",
-     "nameEn": "Croquettes",
-     "must": true
-    },
-    {
-     "name": "马卡龙",
-     "nameEn": "Macarons",
-     "must": false
-    },
-    {
-     "name": "阿根廷馅饼",
-     "nameEn": "Empanadas",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：可颂、可乐饼、马卡龙",
-    "Google reviewers often mention: Croissant, Croquettes, Macarons"
-   ]
-  },
-  {
-   "id": "m-la-oficina-de-carito-y-ger",
-   "name": "LA OFICINA DE CARITO Y GERMÁN",
-   "nameZh": "",
-   "category": "bar",
-   "cuisine": "现代料理",
-   "address": "C. del Duque de Calabria, 16, Ensanche, 46005 València, Valencia, Spain",
-   "lat": 39.462389,
-   "lng": -0.3661576,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "品鉴套餐",
-     "nameEn": "Tasting menu",
-     "must": true
-    },
-    {
-     "name": "鱿鱼",
-     "nameEn": "Squid",
-     "must": false
-    }
-   ],
-   "note": "米其林必比登，谷歌评论常提到：品鉴套餐、鱿鱼",
-   "warn": null,
-   "tip": null,
-   "michelin": "米其林必比登 2026",
-   "en": {
-    "cuisine": "Modern cuisine",
-    "note": "MICHELIN Bib Gourmand 2026. Google reviewers often mention: Tasting menu, Squid",
-    "warn": null,
-    "tip": null,
-    "michelin": "MICHELIN Bib Gourmand 2026"
-   },
-   "google": {
-    "rating": 4.5,
-    "count": 1413,
-    "checked": "2026-12",
-    "topics": [
-     "tasting menu (22)",
-     "bone marrow (13)",
-     "cremaet (11)",
-     "onion tart (7)",
-     "aged fish (8)",
-     "torrija (7)",
-     "squid (7)",
-     "elaborate dishes (10)",
-     "picanha (3)",
-     "grilled fish (5)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=LA%20OFICINA%20DE%20CARITO%20Y%20GERM%C3%81N%20C.%20del%20Duque%20de%20Calabria%2C%2016%2C%20Ensanche%2C%2046005%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
-    "quotes": [
-     "Highly recommend the seafood tasting menu for 45 Euro.",
-     "Absolutely beautiful space, service is 10/10 and food is incredible."
-    ],
-    "quotesZh": [
-     null,
-     null
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20LA%20OFICINA%20DE%20CARITO%20Y%20GERM%C3%81N"
-   },
-   "dishesTopic": [
-    {
-     "name": "品鉴套餐",
-     "nameEn": "Tasting menu",
-     "must": true
-    },
-    {
-     "name": "鱿鱼",
-     "nameEn": "Squid",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "米其林必比登，谷歌评论常提到：品鉴套餐、鱿鱼",
-    "MICHELIN Bib Gourmand 2026. Google reviewers often mention: Tasting menu, Squid"
-   ]
-  },
-  {
    "id": "the-jungle",
    "name": "The Jungle",
    "nameZh": "",
@@ -4651,6 +5595,13 @@
      "name": "鸡尾酒",
      "nameEn": "Cocktails",
      "must": true
+    },
+    {
+     "name": "冰冻草莓代基里",
+     "nameEn": "Frozen strawberry daiquiri",
+     "orig": null,
+     "must": true,
+     "src": "menu"
     },
     {
      "name": "血腥玛丽",
@@ -4707,8 +5658,8 @@
      "Great decor, lovely staff, tasty drinks, bit quiet on a Thursday"
     ],
     "quotesZh": [
-     null,
-     null
+     "鸡尾酒很棒，服务超友好专业，氛围放松！",
+     "装修好，员工可爱，饮品好喝，周四有点冷清。"
     ]
    },
    "xhs": {
@@ -4751,6 +5702,13 @@
      "must": true
     },
     {
+     "name": "蘑菇塔可",
+     "nameEn": "Mushroom tacos",
+     "orig": "Tacos de Setas",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "葡萄酒",
      "nameEn": "Wines",
      "must": false
@@ -4759,15 +5717,22 @@
      "name": "可乐饼",
      "nameEn": "Croquettes",
      "must": false
+    },
+    {
+     "name": "蒜香虾",
+     "nameEn": "Garlic prawns",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：Tapas、辣味土豆、葡萄酒",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Tapas, Patatas bravas, Wines",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -4794,8 +5759,8 @@
      "Loved this place, yummy food and a really cool vibe."
     ],
     "quotesZh": [
-     null,
-     null
+     "可爱的店，服务友好，葡萄酒好，城里最好的小吃。",
+     "很喜欢，菜好吃，氛围很酷。"
     ]
    },
    "xhs": {
@@ -4842,6 +5807,13 @@
    "lng": -0.365464,
    "price": "€",
    "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "orig": "Cócteles",
+     "must": true,
+     "src": "menu"
+    },
     {
      "name": "莫吉托",
      "nameEn": "Mojito",
@@ -4891,7 +5863,13 @@
      "variety of cocktails (4)",
      "cute bartender (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=La%2073%20Cocktail%20Bar%20Valencia%20Carrer%20Serrano%20Morales%2C%202%2C%20L%27Eixample%2C%2046004%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain"
+    "url": "https://www.google.com/maps/search/?api=1&query=La%2073%20Cocktail%20Bar%20Valencia%20Carrer%20Serrano%20Morales%2C%202%2C%20L%27Eixample%2C%2046004%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
+    "quotes": [
+     "Really nice place to have some good cocktails and the owners are sooo friendly!"
+    ],
+    "quotesZh": [
+     null
+    ]
    },
    "xhs": {
     "summary": null,
@@ -4926,15 +5904,29 @@
      "name": "莫吉托",
      "nameEn": "Mojito",
      "must": false
+    },
+    {
+     "name": "手工鸡尾酒",
+     "nameEn": "Craft cocktails",
+     "orig": "Variedad de Cócteles Artesanales",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡尾酒配开胃小吃",
+     "nameEn": "Cocktails with snacks",
+     "orig": "Cócteles Servidos Con Aperitivos",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：莫吉托",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cocktail bar",
-    "note": "Google reviewers often mention: Mojito",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -4976,105 +5968,6 @@
    ]
   },
   {
-   "id": "bendita-birra",
-   "name": "Bendita Birra",
-   "nameZh": "",
-   "category": "bar",
-   "cuisine": "餐吧",
-   "address": "Carrer de la Llosa de Ranes, 1, Algirós, 46021 València, Valencia, Spain",
-   "lat": 39.4733295,
-   "lng": -0.3505397,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "汉堡",
-     "nameEn": "Burgers",
-     "must": true
-    },
-    {
-     "name": "玉米片",
-     "nameEn": "Nachos",
-     "must": true
-    },
-    {
-     "name": "尤卡坦慢烤猪肉",
-     "nameEn": "Cochinita pibil",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "IPA 精酿",
-     "nameEn": "IPA",
-     "must": false
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Bar & grill",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 1100,
-    "checked": "2026-12",
-    "topics": [
-     "variety of beers (78)",
-     "craft beers (58)",
-     "live music (5)",
-     "vegan burger (11)",
-     "burgers (117)",
-     "nachos (94)",
-     "Cochinita pibil (12)",
-     "IPA (8)",
-     "soccer matches (2)",
-     "pulled pork burger (4)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Bendita%20Birra%20Carrer%20de%20la%20Llosa%20de%20Ranes%2C%201%2C%20Algir%C3%B3s%2C%2046021%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
-    "quotes": [
-     "Great selection of beers, fantastic food and best service.",
-     "Great beer selection, super friendly staff and wonderful ambience."
-    ],
-    "quotesZh": [
-     null,
-     null
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20Bendita%20Birra"
-   },
-   "dishesTopic": [
-    {
-     "name": "汉堡",
-     "nameEn": "Burgers",
-     "must": true
-    },
-    {
-     "name": "玉米片",
-     "nameEn": "Nachos",
-     "must": true
-    },
-    {
-     "name": "IPA 精酿",
-     "nameEn": "IPA",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：汉堡、玉米片、IPA 精酿",
-    "Google reviewers often mention: Burgers, Nachos, IPA"
-   ]
-  },
-  {
    "id": "botanista-bar",
    "name": "Botanista Bar",
    "nameZh": "",
@@ -5089,15 +5982,43 @@
      "name": "梅斯卡尔",
      "nameEn": "Mezcal",
      "must": true
+    },
+    {
+     "name": "植物装饰手工鸡尾酒",
+     "nameEn": "Craft cocktails with botanical garnish",
+     "orig": "Craft Cocktails with Botanical Gar",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "手工鸡尾酒",
+     "nameEn": "Craft cocktails",
+     "orig": "Variedad de Cócteles Artesanales",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "高球鸡尾酒",
+     "nameEn": "Highball",
+     "orig": "Highball Cocktail",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "精酿鸡尾酒",
+     "nameEn": "Craft Cocktail",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：梅斯卡尔",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cocktail bar",
-    "note": "Google reviewers often mention: Mezcal",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -5154,6 +6075,20 @@
      "nameEn": "Whisky Sour",
      "orig": null,
      "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "柠檬玛格丽特",
+     "nameEn": "Lemon margarita",
+     "orig": "Margarita de Limón",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "House lemonade",
+     "orig": null,
+     "must": false,
      "src": "menu"
     },
     {
@@ -5232,6 +6167,20 @@
      "nameEn": "Whisky Sour",
      "orig": null,
      "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "清酒酸酒",
+     "nameEn": "Sake sour",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "姜黄代基里",
+     "nameEn": "Turmeric daiquiri",
+     "orig": "Cúrcuma Daiquiri",
+     "must": false,
      "src": "menu"
     }
    ],

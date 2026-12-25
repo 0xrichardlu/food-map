@@ -12,6 +12,119 @@
  ],
  "shops": [
   {
+   "id": "malasaa-triana",
+   "name": "Malasaña Triana",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐吧",
+   "address": "C. Trabajo, 4, 41010 Sevilla, Spain",
+   "lat": 37.380157,
+   "lng": -6.0036136,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": true
+    },
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "牛肋布里欧修",
+     "nameEn": "Short rib brioche",
+     "orig": "Brioche de Costilla",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "红魔虾炸丸子",
+     "nameEn": "Carabinero croquetas",
+     "orig": "Croquetas de Carabineros",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "特制酱辣酱土豆",
+     "nameEn": "Patatas bravas with special sauce",
+     "orig": "Patatas Bravas Con Salsa Especial",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸭肉煎饺",
+     "nameEn": "Duck gyoza",
+     "orig": "Gyozas de Pato",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar & grill",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 8517,
+    "checked": "2026-12",
+    "topics": [
+     "brioche (601)",
+     "Parmentier (102)",
+     "tartare (259)",
+     "pistachio cake (152)",
+     "risotto (300)",
+     "bluefin tuna (133)",
+     "tuna tartare (83)",
+     "gyoza (88)",
+     "steak tartare (80)",
+     "tuna toast (69)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Malasa%C3%B1a%20Triana%20C.%20Trabajo%2C%204%2C%2041010%20Sevilla%2C%20Spain",
+    "quotes": [
+     "Unbelievably tasty food, perfect people, fast service, nice atmosphere."
+    ],
+    "quotesZh": [
+     "菜好吃得不可思议，人很好，上菜快，氛围好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20Malasa%C3%B1a%20Triana"
+   },
+   "dishesTopic": [
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": true
+    },
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鞑靼生牛肉、烩饭、煎饺",
+    "Google reviewers often mention: Tartare, Risotto, Gyoza"
+   ]
+  },
+  {
    "id": "nuevo-mundo-restaurante",
    "name": "Nuevo Mundo Restaurante",
    "nameZh": "",
@@ -26,15 +139,43 @@
      "name": "Tapas",
      "nameEn": "Tapas",
      "must": true
+    },
+    {
+     "name": "洋蓟花",
+     "nameEn": "Artichoke flower",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蓝鳍金枪鱼丁",
+     "nameEn": "Diced bluefin tuna",
+     "orig": "Dados de Atún Rojo",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼炙烤配面包",
+     "nameEn": "Tuna tataki with bread",
+     "orig": "Tataki de Atún Con Pan",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "法式吐司布里欧修配冰淇淋",
+     "nameEn": "Torrija brioche with ice cream",
+     "orig": "Brioche de Torrija Con Helado de P",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：Tapas",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Tapas",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -60,7 +201,7 @@
      "Food, service and atmosphere were great; extremely happy with our experience."
     ],
     "quotesZh": [
-     null
+     "菜、服务和氛围都很棒，体验非常满意。"
     ]
    },
    "xhs": {
@@ -110,6 +251,20 @@
      "src": "menu"
     },
     {
+     "name": "桑格利亚配小吃",
+     "nameEn": "Sangria with tapas",
+     "orig": "Red Wine Sangria with Tapas",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜饭配柠檬",
+     "nameEn": "Seafood paella with lemon",
+     "orig": "Seafood Paella with Lemon Wedges",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "加泰罗尼亚焦糖布丁",
      "nameEn": "Crema Catalana",
      "orig": null,
@@ -150,8 +305,8 @@
      "I ordered the tuna tartar and the beef steak and enjoyed it!"
     ],
     "quotesZh": [
-     null,
-     null
+     "氛围很棒：菜、灯光、音乐、服务都好。",
+     "点了金枪鱼塔塔和牛排，很享受！"
     ]
    },
    "xhs": {
@@ -189,18 +344,41 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "阿斯图里亚斯炸肉排配薯条",
+     "nameEn": "Cachopo with fries",
+     "orig": "Cachopo Con Patatas Fritas",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜肉类混合饭",
+     "nameEn": "Paella with seafood and meat",
+     "orig": "Paella Mit Meeresfrüchten Und Flei",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛臀尖",
+     "nameEn": "Picanha",
+     "orig": "Picaña",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "阿斯图里亚斯白豆炖",
+     "nameEn": "Fabada asturiana",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.8 分（3,590 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Asturian",
-    "note": "Google 4.8 (3,590 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -227,8 +405,8 @@
      "We ordered the spicy chorizo as a starter and the fish croquettes."
     ],
     "quotesZh": [
-     null,
-     null
+     "Lidia 的服务一流，酒和菜也很棒！",
+     "前菜点了辣香肠和鱼肉炸丸子。"
     ]
    },
    "xhs": {
@@ -261,18 +439,39 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "整条烤鱼配薯条",
+     "nameEn": "Whole grilled fish with fries",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "核桃葡萄干沙拉",
+     "nameEn": "Salad with Walnuts and Raisins",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤猪肉配薯条",
+     "nameEn": "Grilled Pork with Chips",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "可乐饼",
      "nameEn": "Croquettes",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：可乐饼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Croquettes",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -299,8 +498,8 @@
      "The staff was kind and friendly, the atmosphere comfy and the food tasted great."
     ],
     "quotesZh": [
-     null,
-     null
+     "价格很好，服务好，分量足，肉质好。",
+     "员工亲切友好，氛围舒适，菜很好吃。"
     ]
    },
    "xhs": {
@@ -357,9 +556,18 @@
      "src": "menu"
     },
     {
-     "name": "鸡尾酒",
-     "nameEn": "Cocktails",
-     "must": false
+     "name": "烟熏沙丁鱼吐司",
+     "nameEn": "Smoked sardine toasts",
+     "orig": "Smoked Sardines Toasts",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "2 号生蚝",
+     "nameEn": "Oysters no. 2",
+     "orig": "Oysters No 2",
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -391,12 +599,12 @@
     ],
     "url": "https://www.google.com/maps/search/?api=1&query=Vuela%20Tapas%20%26%20Cocktail%20C.%20Tom%C3%A1s%20de%20Ibarra%2C%2020%2C%20Casco%20Antiguo%2C%2041001%20Sevilla%2C%20Spain",
     "quotes": [
-     "Intimate ambiance, tasty food, friendly and profesional staff, GREAT cocktails.",
-     "An unassuming place serving delicious tapas, entrees, and regional wines."
+     "An unassuming place serving delicious tapas, entrees, and regional wines.",
+     "Intimate ambiance, tasty food, friendly and profesional staff, GREAT cocktails."
     ],
     "quotesZh": [
-     null,
-     null
+     "不起眼的小店，小吃、主菜和本地葡萄酒都很好吃。",
+     "氛围私密，菜好吃，员工友好专业，鸡尾酒超棒。"
     ]
    },
    "xhs": {
@@ -439,6 +647,34 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "有机蛋配伊比利亚火腿",
+     "nameEn": "Organic huevos rotos with Iberian ham",
+     "orig": "Huevos Ecológicos Rotos E Ibéricos",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "安达卢斯风味鸡",
+     "nameEn": "Andalusí chicken",
+     "orig": "Pollo Andalusí",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "公平贸易巧克力蛋糕",
+     "nameEn": "Fair-trade chocolate cake",
+     "orig": "Tarta de Chocolate de Comercio Jus",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "Dolores 土豆沙拉",
+     "nameEn": "Dolores ensaladilla",
+     "orig": "Ensaladilla de la Dolores",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "辣味土豆",
      "nameEn": "Patatas bravas",
      "must": false
@@ -449,13 +685,13 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：葡萄酒、辣味土豆",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Wines, Patatas bravas",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -482,8 +718,8 @@
      "Very flavorful, original recipes made with fresh and top quality ingredients."
     ],
     "quotesZh": [
-     null,
-     null
+     "服务员讲解了菜品，确保我们吃得满意！",
+     "很有味道，食谱有创意，食材新鲜顶级。"
     ]
    },
    "xhs": {
@@ -507,6 +743,116 @@
    "noteTopic": [
     "谷歌评论常提到：葡萄酒、辣味土豆",
     "Google reviewers often mention: Wines, Patatas bravas"
+   ]
+  },
+  {
+   "id": "tarann-restaurante",
+   "name": "Tarannà Restaurante",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "地中海菜",
+   "address": "C. Escuelas Pías, 18, Casco Antiguo, 41003 Sevilla, Spain",
+   "lat": 37.3935193,
+   "lng": -5.98538,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "金枪鱼",
+     "nameEn": "Tuna",
+     "must": true
+    },
+    {
+     "name": "尤卡坦风味辣酱土豆",
+     "nameEn": "Pibil bravas",
+     "orig": "Bravas Pibil Tarannà",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炭烤加利西亚章鱼串",
+     "nameEn": "Grilled Galician octopus skewer",
+     "orig": "Brocheta de Pulpo Gallego A la Bra",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌奶酪拼盘",
+     "nameEn": "House cheese board",
+     "orig": "Tabla de Quesos El Raza",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "加那利皱皮土豆配辣酱",
+     "nameEn": "Papas arrugadas with mojo picón",
+     "orig": "Patatas Arrugás Con Mojo Picón",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mediterranean",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1064,
+    "checked": "2026-12",
+    "topics": [
+     "Braised pork cheek (26)",
+     "cannelloni (23)",
+     "Pablo's service (18)",
+     "brioche (15)",
+     "ravioli (39)",
+     "tuna (38)",
+     "tuna tartare (14)",
+     "salmorejo (9)",
+     "octopus salad (9)",
+     "croquettes (28)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Tarann%C3%A0%20Restaurante%20C.%20Escuelas%20P%C3%ADas%2C%2018%2C%20Casco%20Antiguo%2C%2041003%20Sevilla%2C%20Spain",
+    "quotes": [
+     "Phenomenal atmosphere, service and quality of food!",
+     "Taranna is a very nice place with patient service and tasty food."
+    ],
+    "quotesZh": [
+     "氛围、服务和菜品质都惊艳！",
+     "Tarannà 很好，服务耐心，菜好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20Tarann%C3%A0%20Restaurante"
+   },
+   "dishesTopic": [
+    {
+     "name": "金枪鱼",
+     "nameEn": "Tuna",
+     "must": true
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：金枪鱼、可乐饼",
+    "Google reviewers often mention: Tuna, Croquettes"
    ]
   },
   {
@@ -540,14 +886,18 @@
      "src": "menu"
     },
     {
-     "name": "烤牛肉 Bulgogi",
-     "nameEn": "Bulgogi",
-     "must": false
+     "name": "辣海鲜炸丸子",
+     "nameEn": "Spicy seafood croquetas",
+     "orig": "Croquetas de Marisco Picante",
+     "must": false,
+     "src": "menu"
     },
     {
-     "name": "炸鸡",
-     "nameEn": "Fried chicken",
-     "must": false
+     "name": "甜辣炸鸡",
+     "nameEn": "Fried chicken with sweet chilli sauce",
+     "orig": "Pollo Frito Con Salsa Dulce Y Pica",
+     "must": false,
+     "src": "menu"
     },
     {
      "name": "可乐饼",
@@ -587,7 +937,7 @@
      "Service was fantastic and the food and drinks came quickly."
     ],
     "quotesZh": [
-     null
+     "服务很棒，吃喝都上得很快。"
     ]
    },
    "xhs": {
@@ -650,18 +1000,32 @@
      "must": false
     },
     {
+     "name": "金枪鱼布里欧修",
+     "nameEn": "Almadraba tuna brioche",
+     "orig": "Brioche de Almadraba",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼配红猪油土豆泥",
+     "nameEn": "Octopus with manteca colorá parmentier",
+     "orig": "Pulpo Con Parmentier de Manteca Co",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "鸡尾酒",
      "nameEn": "Cocktails",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：布朗尼、法式吐司、鸡尾酒",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Andalusian",
-    "note": "Google reviewers often mention: Brownie, French toast, Cocktails",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -687,7 +1051,7 @@
      "Great service, great atmosphere, great food."
     ],
     "quotesZh": [
-     null
+     "服务好，氛围好，菜好。"
     ]
    },
    "xhs": {
@@ -735,18 +1099,46 @@
      "must": true
     },
     {
+     "name": "芝士焗茄子",
+     "nameEn": "Baked aubergine with cheese",
+     "orig": "Baked Aubergine with Melted Cheese",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "肉片小面包配橄榄",
+     "nameEn": "Meat montaditos with olives",
+     "orig": "Montaditos de Carne Con Aceitunas",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "科尔多瓦炸肉卷",
+     "nameEn": "Flamenquín",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "帕德龙小青椒",
+     "nameEn": "Pimientos de Padrón",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "可乐饼",
      "nameEn": "Croquettes",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：鞑靼生牛肉、可乐饼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Tapas bar",
-    "note": "Google reviewers often mention: Steak tartare, Croquettes",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -773,8 +1165,8 @@
      "Delicious food, I would recommend cheese board as sooo tasty."
     ],
     "quotesZh": [
-     null,
-     null
+     "菜很好，上菜快，氛围无与伦比。",
+     "菜好吃，推荐奶酪拼盘，超好吃。"
     ]
    },
    "xhs": {
@@ -817,6 +1209,27 @@
      "orig": null,
      "must": true,
      "src": "menu"
+    },
+    {
+     "name": "单一麦芽威士忌",
+     "nameEn": "Single whisky",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炖肉布里欧修",
+     "nameEn": "Pringá brioche",
+     "orig": "Brioche de Pringá",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "手撕猪肉",
+     "nameEn": "Pulled pork",
+     "orig": "Porc Effiloché",
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -852,8 +1265,8 @@
      "Great value for money, creative dishes and a really cool vibe."
     ],
     "quotesZh": [
-     null,
-     null
+     "菜很棒，氛围温馨，员工非常友好可爱！",
+     "性价比高，菜有创意，氛围很酷。"
     ]
    },
    "xhs": {
@@ -886,18 +1299,46 @@
    "price": "€",
    "dishes": [
     {
+     "name": "什锦炸物",
+     "nameEn": "Mixed fry",
+     "orig": "Frito Variado",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "小虾鳕鱼煎饼",
+     "nameEn": "Shrimp and cod fritters",
+     "orig": "Tortitas de Camarones Y Bacalao Y",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸凤尾鱼、鱼籽、墨鱼和鳕鱼",
+     "nameEn": "Fried anchovies, roe, cuttlefish and cod",
+     "orig": "Boquerones Huevas Chocos Bacalao A",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸鳕鱼",
+     "nameEn": "Fried cod",
+     "orig": "Bacalao Frito",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "可乐饼",
      "nameEn": "Croquettes",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：可乐饼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Croquettes",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -924,8 +1365,8 @@
      "No messing about, just quality food served quickly with no fuss."
     ],
     "quotesZh": [
-     null,
-     null
+     "鱼新鲜炸得好，员工超友好。",
+     "不搞花样，好吃的菜快速上桌。"
     ]
    },
    "xhs": {
@@ -947,6 +1388,83 @@
    ]
   },
   {
+   "id": "sr-cangrejo-restaurante-en-s",
+   "name": "Sr. Cangrejo",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "海鲜",
+   "address": "C. Alfonso XII, 13, Casco Antiguo, 41001 Sevilla, Spain",
+   "lat": 37.3927944,
+   "lng": -5.9975343,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "玉米黑粉菌",
+     "nameEn": "Huitlacoche",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Seafood",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 888,
+    "checked": "2026-12",
+    "topics": [
+     "tasting menu (40)",
+     "wine pairing (44)",
+     "Chickpeas with seafood (33)",
+     "sommelier (38)",
+     "rice pudding (24)",
+     "winery (14)",
+     "Rubberlip grunt (5)",
+     "Russian salad (7)",
+     "original dishes (17)",
+     "small shrimps (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sr.%20Cangrejo%20C.%20Alfonso%20XII%2C%2013%2C%20Casco%20Antiguo%2C%2041001%20Sevilla%2C%20Spain",
+    "quotes": [
+     "It’s a really friendly, unique place with excellent ambience, food and wine."
+    ],
+    "quotesZh": [
+     null
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20Sr.%20Cangrejo"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：品鉴套餐",
+    "Google reviewers often mention: Tasting menu"
+   ]
+  },
+  {
    "id": "la-sede",
    "name": "La Sede",
    "nameZh": "",
@@ -962,6 +1480,27 @@
      "nameEn": "Pork Belly",
      "orig": null,
      "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蓝鳍金枪鱼塔塔",
+     "nameEn": "Bluefin tuna tartare",
+     "orig": "Tartar de Atún Rojo",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "阿根廷烤奶酪",
+     "nameEn": "Provoleta porteña",
+     "orig": "Provoleta Portena",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "加的斯猪五花",
+     "nameEn": "Chicharrón de Cádiz",
+     "orig": null,
+     "must": false,
      "src": "menu"
     }
    ],
@@ -998,8 +1537,8 @@
      "Nice tapas lunch with good variety of food and friendly service."
     ],
     "quotesZh": [
-     null,
-     null
+     "小吃很棒，员工很周到，葡萄酒好喝价格实惠。",
+     "小吃午餐不错，菜式多，服务友好。"
     ]
    },
    "xhs": {
@@ -1037,18 +1576,46 @@
      "must": true
     },
     {
+     "name": "Matacandela 土豆沙拉",
+     "nameEn": "Matacandela ensaladilla",
+     "orig": "Ensaladilla Matacandela",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "菠菜炖鹰嘴豆",
+     "nameEn": "Spinach with chickpeas",
+     "orig": "Espinacas Con Garbanzos",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸鸡",
+     "nameEn": "Fried chicken",
+     "orig": "Pollo Frito",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "科尔多瓦番茄冷汤",
+     "nameEn": "Salmorejo",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "可乐饼",
      "nameEn": "Croquettes",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：Tapas、可乐饼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bistro",
-    "note": "Google reviewers often mention: Tapas, Croquettes",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1095,6 +1662,104 @@
    ]
   },
   {
+   "id": "kukuchurro-catedral",
+   "name": "Kukuchurro Catedral",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "吉事果",
+   "address": "C. Alemanes, 7, Casco Antiguo, 41004 Sevilla, Spain",
+   "lat": 37.386779,
+   "lng": -5.993744,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "must": true
+    },
+    {
+     "name": "Kuku 吉事果",
+     "nameEn": "Kukuchurro",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "4 人套餐",
+     "nameEn": "Combos for 4",
+     "orig": "Combos Para 4",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Kuku 虎",
+     "nameEn": "Kukutigre",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "拿铁",
+     "nameEn": "Latte",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Churreria",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 525,
+    "checked": "2026-12",
+    "topics": [
+     "Yeray (16)",
+     "friendly staff (2)",
+     "dipping sauce (3)",
+     "fresh churros (2)",
+     "cleanliness (2)",
+     "location (2)",
+     "hot chocolate (10)",
+     "Friendliness (5)",
+     "cinnamon (4)",
+     "subject (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kukuchurro%20Catedral%20C.%20Alemanes%2C%207%2C%20Casco%20Antiguo%2C%2041004%20Sevilla%2C%20Spain",
+    "quotes": [
+     "Great service, friendly guys, super crispy, tasty delicious Churros!"
+    ],
+    "quotesZh": [
+     "服务好，小伙子们友好，吉事果超酥脆好吃！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20Kukuchurro%20Catedral"
+   },
+   "dishesTopic": [
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：热巧克力",
+    "Google reviewers often mention: Hot chocolate"
+   ]
+  },
+  {
    "id": "yuan-laosi-hot-pot-restauran",
    "name": "Yuan Laosi Hot Pot Restaurant",
    "nameZh": "",
@@ -1119,15 +1784,36 @@
      "name": "手工面",
      "nameEn": "Homemade noodles",
      "must": false
+    },
+    {
+     "name": "番茄汤",
+     "nameEn": "Tomato soup",
+     "orig": "Sopa de Tomate",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉",
+     "nameEn": "Beef",
+     "orig": "Ternera",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸鸡排",
+     "nameEn": "Breaded chicken breast",
+     "orig": "Pechuga de Pollo Empanada",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：火锅、煎饺、手工面",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Chinese",
-    "note": "Google reviewers often mention: Hotpot, Gyoza, Homemade noodles",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1154,8 +1840,8 @@
      "Great hotpot place, prices are reasonable and staff are friendly."
     ],
     "quotesZh": [
-     null,
-     null
+     "点了三味火锅：微辣、番茄和菌菇。",
+     "很好的火锅店，价格合理，员工友好。"
     ]
    },
    "xhs": {
@@ -1206,15 +1892,43 @@
      "name": "辣炒年糕",
      "nameEn": "Tteokbokki",
      "must": true
+    },
+    {
+     "name": "拉面与盖饭套餐",
+     "nameEn": "Ramen and rice bowl meals",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "石锅拌饭与韩式热狗",
+     "nameEn": "Bibimbap and Korean corn dog",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "方便面",
+     "nameEn": "Instant noodles",
+     "orig": "Instant Noodle",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉",
+     "nameEn": "Chicken",
+     "orig": "De Pollo",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：石锅拌饭、辣炒年糕",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Self service",
-    "note": "Google reviewers often mention: Bibimbap, Tteokbokki",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1241,8 +1955,8 @@
      "The menu was extremely limited, with no Korean tofu soup or miso soup available."
     ],
     "quotesZh": [
-     null,
-     null
+     "韩国菜很好吃，还有无麸质选择！",
+     "菜单很有限，没有韩式豆腐汤或味噌汤。"
     ]
    },
    "xhs": {
@@ -1290,21 +2004,30 @@
      "must": true
     },
     {
+     "name": "蒸牛肉包",
+     "nameEn": "Steamed beef bao",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "米粉",
+     "nameEn": "Rice noodles",
+     "orig": "Fideos de Arroz",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "肉菜炒面",
+     "nameEn": "Noodles with meat and vegetables",
+     "orig": "Fideos Con Carne Y Vegetales",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "抹茶提拉米苏",
      "nameEn": "Matcha tiramisu",
      "must": false
-    },
-    {
-     "name": "汤面",
-     "nameEn": "Noodle soup",
-     "must": false
-    },
-    {
-     "name": "麻薯",
-     "nameEn": "Mochi",
-     "orig": null,
-     "must": false,
-     "src": "menu"
     }
    ],
    "note": null,
@@ -1340,8 +2063,8 @@
      "The meal is very tasty and the people are very kind and nice."
     ],
     "quotesZh": [
-     null,
-     null
+     "菜很棒，汤和面味道浓郁又清爽。",
+     "菜很好吃，人很亲切。"
     ]
    },
    "xhs": {
@@ -1394,10 +2117,31 @@
      "must": true
     },
     {
+     "name": "午餐套餐（寿司拉面）",
+     "nameEn": "Lunch menu (sushi & ramen)",
+     "orig": "Menú Mediodía - Lsan Sushi Ramen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸭肉煎饺",
+     "nameEn": "Duck gyoza",
+     "orig": "Gyoza De Pato",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "章鱼小丸子",
      "nameEn": "Takoyaki",
      "orig": null,
-     "must": true,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸭肉包",
+     "nameEn": "Duck bao",
+     "orig": "Pan Bao de Pato",
+     "must": false,
      "src": "menu"
     }
    ],
@@ -1434,8 +2178,8 @@
      "Great food, great prices and even better service."
     ],
     "quotesZh": [
-     null,
-     null
+     "面和寿司很好吃，拉面以价格来说一般。",
+     "菜好，价格好，服务更好。"
     ]
    },
    "xhs": {
@@ -1478,28 +2222,41 @@
      "must": true
     },
     {
-     "name": "章鱼烧",
-     "nameEn": "Takoyaki",
-     "must": false
+     "name": "熟成牛肉煎饺",
+     "nameEn": "Aged beef gyoza",
+     "orig": "Gyozas de Vaca Madurada",
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "乌冬面",
-     "nameEn": "Udon",
-     "must": false
+     "name": "走地鸡炒面",
+     "nameEn": "Free-range chicken yakisoba",
+     "orig": "Corral Chicken Yakisoba",
+     "must": false,
+     "src": "menu"
     },
     {
-     "name": "天妇罗",
-     "nameEn": "Tempura",
-     "must": false
+     "name": "蔬菜鲜虾天妇罗",
+     "nameEn": "Vegetable and prawn tempura",
+     "orig": "Tempura de Verduras Con Langostinos",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "味噌拉面",
+     "nameEn": "Miso ramen",
+     "orig": "Miso Ramen D",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：煎饺、拉面、章鱼烧",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Asian",
-    "note": "Google reviewers often mention: Gyoza, Ramen, Takoyaki",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1526,8 +2283,8 @@
      "Lovely food, great prices and outstanding service by Axel."
     ],
     "quotesZh": [
-     null,
-     null
+     "鸡肉泰式炒河粉和咖喱饭很好吃。",
+     "菜好，价格好，Axel 的服务出众。"
     ]
    },
    "xhs": {
@@ -1585,16 +2342,32 @@
      "must": true
     },
     {
-     "name": "拉面",
-     "nameEn": "Ramen",
+     "name": "黄油鱼塔可",
+     "nameEn": "Butterfish taco",
+     "orig": "Butter Fish Taco",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼面",
+     "nameEn": "Octopus noodles",
      "orig": null,
      "must": true,
      "src": "menu"
     },
     {
-     "name": "鹅肝",
-     "nameEn": "Foie gras",
-     "must": false
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力甜点",
+     "nameEn": "Chocolate dessert",
+     "orig": "Dessert with Chocolate",
+     "must": false,
+     "src": "menu"
     },
     {
      "name": "可乐饼",
@@ -1634,7 +2407,7 @@
      "Butterfish Tacos and Tuna Trio for starters were so tasty, such umami."
     ],
     "quotesZh": [
-     null
+     "黄油鱼塔可和金枪鱼三吃前菜很好吃，鲜味十足。"
     ]
    },
    "xhs": {
@@ -1682,10 +2455,31 @@
      "must": true
     },
     {
+     "name": "胡萝卜茴香汁",
+     "nameEn": "Carrot and fennel juice",
+     "orig": "Carrot and Fenchel Juice with Salat",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "椰子白巧克力开心果",
+     "nameEn": "Coconut, white chocolate and pistachio",
+     "orig": "Coconut White Chocolate and Pistac",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "生蚝",
      "nameEn": "Oyster",
      "orig": null,
-     "must": true,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "伊比利亚锅巴饭配鲷鱼",
+     "nameEn": "Iberian socarrat rice with snapper",
+     "orig": null,
+     "must": false,
      "src": "menu"
     },
     {
@@ -1728,7 +2522,7 @@
      "Very accomodating of food intolerances and the food is tasty for the price."
     ],
     "quotesZh": [
-     null
+     "很照顾食物不耐受，以价格来说菜好吃。"
     ]
    },
    "xhs": {
@@ -1764,15 +2558,43 @@
      "name": "品鉴套餐",
      "nameEn": "Tasting menu",
      "must": true
+    },
+    {
+     "name": "大虾配猪油渣",
+     "nameEn": "Prawns with crackling",
+     "orig": "Langostinos Con Chicharrones",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蒜香兔肉小面包",
+     "nameEn": "Garlic rabbit montadito",
+     "orig": "Montadito de Conejo Al Ajillo",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "伊比利亚乳猪配茴香",
+     "nameEn": "Iberian suckling pig with fennel",
+     "orig": "Cochinillo Ibérico Con Hinojo Y Na",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸭肉与小麦炖",
+     "nameEn": "Duck with wheat stew",
+     "orig": "Pato Y Su Guiso de Trigo",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "米其林推荐，谷歌评论常提到：品鉴套餐",
+   "note": "米其林推荐",
    "warn": null,
    "tip": null,
    "michelin": "米其林推荐 2026",
    "en": {
     "cuisine": "Modern cuisine",
-    "note": "MICHELIN Selected 2026. Google reviewers often mention: Tasting menu",
+    "note": "MICHELIN Selected 2026",
     "warn": null,
     "tip": null,
     "michelin": "MICHELIN Selected 2026"
@@ -1799,8 +2621,8 @@
      "Sooooo soooo tasty , not heavy flavours and very good stuff !!!"
     ],
     "quotesZh": [
-     null,
-     null
+     "菜、服务、环境，样样都很棒。",
+     "超级好吃，味道不重，很棒！"
     ]
    },
    "xhs": {
@@ -1848,6 +2670,27 @@
      "orig": null,
      "must": true,
      "src": "menu"
+    },
+    {
+     "name": "蛋黄布丁",
+     "nameEn": "Egg yolk pudding",
+     "orig": "Egg York Pudding",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "铜皮鹅肝",
+     "nameEn": "Foie in copper wrap",
+     "orig": "Foie Envoltura de Cobre",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛尾饼干",
+     "nameEn": "Oxtail cookie",
+     "orig": "Galleta de Cola de Toro",
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": "米其林推荐",
@@ -1882,7 +2725,7 @@
      "Food, ambience and service were high quality at surprisingly reasonable prices!"
     ],
     "quotesZh": [
-     null
+     "菜、环境和服务都高品质，价格却出奇合理！"
     ]
    },
    "xhs": {
@@ -2011,6 +2854,27 @@
      "src": "menu"
     },
     {
+     "name": "自制提拉米苏",
+     "nameEn": "Homemade tiramisu",
+     "orig": "Tiramisú Casero",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "猪颊肉卡邦尼",
+     "nameEn": "Carbonara with guanciale",
+     "orig": "Pasta Carbonara Con Guanciale",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "融化波萝伏洛奶酪配面包",
+     "nameEn": "Melted provolone with artisan bread",
+     "orig": "Provolone Fundido Con Pan Artesanal",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "纯素披萨",
      "nameEn": "Vegan pizza",
      "must": false
@@ -2048,7 +2912,7 @@
      "Absolutely fantastic food and service!"
     ],
     "quotesZh": [
-     null
+     "菜和服务都非常棒！"
     ]
    },
    "xhs": {
@@ -2086,6 +2950,27 @@
      "orig": null,
      "must": true,
      "src": "menu"
+    },
+    {
+     "name": "每日馅饼",
+     "nameEn": "Empanada of the day",
+     "orig": "Empanada Eventual",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "威士忌牛里脊",
+     "nameEn": "Sirloin in whisky sauce",
+     "orig": "Solomillo Al Whisky",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉",
+     "nameEn": "Beef",
+     "orig": "Ternera",
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -2121,8 +3006,8 @@
      "Delicious empanadas in an excellent location, fair prices, kind service."
     ],
     "quotesZh": [
-     null,
-     null
+     "外带很好吃，出餐快。",
+     "馅饼好吃，位置极好，价格公道，服务亲切。"
     ]
    },
    "xhs": {
@@ -2155,18 +3040,41 @@
    "price": "€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "猪颈肉馅饼",
+     "nameEn": "Bondiola empanada",
+     "orig": "Empanada Bondiola",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼",
+     "nameEn": "Tuna",
+     "orig": "Atún",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "阿根廷巧克力饼干蛋糕",
+     "nameEn": "Chocotorta",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "辣肉",
+     "nameEn": "Spicy meat",
+     "orig": "Carne Picante",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 5 分（554 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Argentinian",
-    "note": "Google 5 (554 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2193,8 +3101,8 @@
      "I had spinach and cheese and spicy beef, can totally recommend it."
     ],
     "quotesZh": [
-     null,
-     null
+     "味道好，食材优质，服务很好。",
+     "吃了菠菜奶酪和辣牛肉，完全推荐。"
     ]
    },
    "xhs": {
@@ -2237,18 +3145,41 @@
      "must": true
     },
     {
-     "name": "开心果冰淇淋",
-     "nameEn": "Pistachio ice cream",
-     "must": false
+     "name": "巴尔蒂羊肉",
+     "nameEn": "Lamb balti",
+     "orig": "The Balti Cordero",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "坦都里拼盘前菜",
+     "nameEn": "Tandoori mixed starters",
+     "orig": "Tandoori Mix Starters Para Compart",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "科尔马咖喱鸡",
+     "nameEn": "Chicken korma",
+     "orig": "Pollo Korma",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "肉咖喱角",
+     "nameEn": "Meat samosa",
+     "orig": "Samosa de Carne",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：咖喱鸡 Tikka Masala、菠菜奶酪、开心果冰淇淋",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Indian",
-    "note": "Google reviewers often mention: Chicken tikka masala, Palak paneer, Pistachio ice cream",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2275,8 +3206,8 @@
      "Great price/portion/quality overall and friendly staff."
     ],
     "quotesZh": [
-     null,
-     null
+     "菜超好吃，服务人员超友好。",
+     "价格、分量、品质整体都很好，员工友好。"
     ]
    },
    "xhs": {
@@ -2329,19 +3260,25 @@
      "must": true
     },
     {
-     "name": "肋眼牛排",
-     "nameEn": "Entrecôte",
-     "must": false
+     "name": "生酮卷",
+     "nameEn": "Keto roll",
+     "orig": null,
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "章鱼",
-     "nameEn": "Octopus",
-     "must": false
+     "name": "骨髓配鞑靼牛肉",
+     "nameEn": "Beef tartare on bone marrow",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     },
     {
-     "name": "三文鱼",
-     "nameEn": "Salmon",
-     "must": false
+     "name": "布拉塔酿番茄",
+     "nameEn": "Stuffed tomato with burrata",
+     "orig": "Stuffed Tomato with Burrata Cheese",
+     "must": false,
+     "src": "menu"
     },
     {
      "name": "桑格利亚酒",
@@ -2384,8 +3321,8 @@
      "Amazing food, great service, comfortable environment, with good price!"
     ],
     "quotesZh": [
-     null,
-     null
+     "荤素选择都多，员工友好。",
+     "菜很棒，服务好，环境舒适，价格好！"
     ]
    },
    "xhs": {
@@ -2438,18 +3375,41 @@
    "price": "€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "双人炸肉排套餐",
+     "nameEn": "Milanesa combo for 2",
+     "orig": "Combo Milanesas Para 2",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "辣酱土豆",
+     "nameEn": "Bravas",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Caramel custard",
+     "orig": "Caramel Custard Pudding Dessert",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Cruzcampo 啤酒",
+     "nameEn": "Cruzcampo beer",
+     "orig": "Cerveza Cruz Campo",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 5 分（471 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Hamburger",
-    "note": "Google 5 (471 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2475,7 +3435,7 @@
      "Highly recommend for the food, the service and general quirky local atmosphere."
     ],
     "quotesZh": [
-     null
+     "强烈推荐这里的菜、服务和有趣的本地氛围。"
     ]
    },
    "xhs": {
@@ -2508,10 +3468,31 @@
    "price": "€€",
    "dishes": [
     {
+     "name": "鹰嘴豆泥配皮塔饼",
+     "nameEn": "Hummus and pita",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "贝鲁特奶酪甜糕",
+     "nameEn": "Knefeh",
+     "orig": "Knefeh Beirutina",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "茄子主菜",
+     "nameEn": "Aubergine main",
+     "orig": "Eggplant Main",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "红椒核桃酱",
      "nameEn": "Muhammara",
      "orig": null,
-     "must": true,
+     "must": false,
      "src": "menu"
     },
     {
@@ -2558,8 +3539,8 @@
      "Very nice restaurant with a cosy atmosphere and delicious food and coffee!"
     ],
     "quotesZh": [
-     null,
-     null
+     "菜好吃员工友好，后面的小户外区很可爱。",
+     "很好的餐厅，氛围温馨，菜和咖啡好吃！"
     ]
    },
    "xhs": {
@@ -2602,6 +3583,13 @@
      "must": true
     },
     {
+     "name": "混合酸橘汁腌海鲜",
+     "nameEn": "Mixed ceviche",
+     "orig": "Ceviche Mixto",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "Pisco Sour",
      "nameEn": "Pisco Sour",
      "orig": null,
@@ -2612,7 +3600,14 @@
      "name": "虎奶（腌鱼汁）",
      "nameEn": "Leche de tigre",
      "orig": null,
-     "must": true,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Fish ceviche",
+     "orig": "Ceviche de Pescado",
+     "must": false,
      "src": "menu"
     }
    ],
@@ -2649,8 +3644,8 @@
      "Feels like a place for locals, with energy and food made to be enjoyed."
     ],
     "quotesZh": [
-     null,
-     null
+     "秘鲁鱼饭很扎实，葡萄酒好喝，服务好。",
+     "像本地人常去的地方，有活力，菜让人享受。"
     ]
    },
    "xhs": {
@@ -2672,88 +3667,6 @@
    ]
   },
   {
-   "id": "tarann-restaurante",
-   "name": "Tarannà Restaurante",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "地中海菜",
-   "address": "C. Escuelas Pías, 18, Casco Antiguo, 41003 Sevilla, Spain",
-   "lat": 37.3935193,
-   "lng": -5.98538,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "金枪鱼",
-     "nameEn": "Tuna",
-     "must": true
-    },
-    {
-     "name": "可乐饼",
-     "nameEn": "Croquettes",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：金枪鱼、可乐饼",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Mediterranean",
-    "note": "Google reviewers often mention: Tuna, Croquettes",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 1064,
-    "checked": "2026-12",
-    "topics": [
-     "Braised pork cheek (26)",
-     "cannelloni (23)",
-     "Pablo's service (18)",
-     "brioche (15)",
-     "ravioli (39)",
-     "tuna (38)",
-     "tuna tartare (14)",
-     "salmorejo (9)",
-     "octopus salad (9)",
-     "croquettes (28)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Tarann%C3%A0%20Restaurante%20C.%20Escuelas%20P%C3%ADas%2C%2018%2C%20Casco%20Antiguo%2C%2041003%20Sevilla%2C%20Spain",
-    "quotes": [
-     "Phenomenal atmosphere, service and quality of food!",
-     "Taranna is a very nice place with patient service and tasty food."
-    ],
-    "quotesZh": [
-     null,
-     null
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20Tarann%C3%A0%20Restaurante"
-   },
-   "dishesTopic": [
-    {
-     "name": "金枪鱼",
-     "nameEn": "Tuna",
-     "must": true
-    },
-    {
-     "name": "可乐饼",
-     "nameEn": "Croquettes",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：金枪鱼、可乐饼",
-    "Google reviewers often mention: Tuna, Croquettes"
-   ]
-  },
-  {
    "id": "restaurante-marroqu-la-alcob",
    "name": "Restaurante Marroquí La Alcoba",
    "nameZh": "",
@@ -2770,18 +3683,39 @@
      "must": true
     },
     {
+     "name": "鸡肉酥饼",
+     "nameEn": "Chicken pastilla",
+     "orig": "Pastela de Pollo",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "主厨炸丸子",
+     "nameEn": "Chef's croquetas",
+     "orig": "Croquetas de la Chef",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "经典古斯古斯",
+     "nameEn": "Classic couscous",
+     "orig": "Cous-cous Clásico",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "可乐饼",
      "nameEn": "Croquettes",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：可乐饼、鹰嘴豆泥",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Moroccan",
-    "note": "Google reviewers often mention: Croquettes, Hummus",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2808,8 +3742,8 @@
      "Delicious food, friendly service and quality time."
     ],
     "quotesZh": [
-     null,
-     null
+     "菜很棒，人很棒，老板会说西语、阿语、英语和法语。",
+     "菜好吃，服务友好，度过美好时光。"
     ]
    },
    "xhs": {
@@ -2847,18 +3781,41 @@
    "price": "€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "黎巴嫩烤鸡串",
+     "nameEn": "Shish taouk",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "什锦中东小菜",
+     "nameEn": "Mezze selection",
+     "orig": "Surtido Mezza",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黎巴嫩烤羊饭",
+     "nameEn": "Ouzi",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉香饭",
+     "nameEn": "Chicken biryani",
+     "orig": "Beriany de Pollo",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.7 分（9,365 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Arab",
-    "note": "Google 4.7 (9,365 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2885,8 +3842,8 @@
      "Delicious food, good prices, good service and friendly warm people."
     ],
     "quotesZh": [
-     null,
-     null
+     "菜很饱很好吃，员工友好，氛围好，价格好。",
+     "菜好吃，价格好，服务好，人热情友好。"
     ]
    },
    "xhs": {
@@ -2919,18 +3876,41 @@
    "price": "€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "巧克力夏洛特",
+     "nameEn": "Chocolate charlotte",
+     "orig": "Carlota de Chocolate",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "青柠夏洛特",
+     "nameEn": "Lime charlotte",
+     "orig": "Carlota Lima Limón",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芒果玛格丽特（扎）",
+     "nameEn": "Mango margarita jug",
+     "orig": "Jarra Margarita de Mango",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "科罗娜啤酒 355ml",
+     "nameEn": "Corona beer 355 ml",
+     "orig": "Cerveza Corona 355ml",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.7 分（4,482 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Mexican",
-    "note": "Google 4.7 (4,482 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2957,8 +3937,8 @@
      "Delicious food, good vibe, nice people & good service"
     ],
     "quotesZh": [
-     null,
-     null
+     "菜很好吃，点了塔可、卷饼、墨西哥卷和玉米片。",
+     "菜好吃，氛围好，人好，服务好。"
     ]
    },
    "xhs": {
@@ -2994,15 +3974,43 @@
      "name": "金枪鱼酱小牛肉",
      "nameEn": "Vitello tonnato",
      "must": true
+    },
+    {
+     "name": "牛裙排烤肉拼盘",
+     "nameEn": "Skirt and flank steak grill",
+     "orig": "Parrillada de Entraña Y Vacío",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力酱提拉米苏",
+     "nameEn": "Tiramisu with chocolate sauce",
+     "orig": "Tiramisú Con Salsa de Chocolate",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芝士蛋糕配酱",
+     "nameEn": "Cheesecake with sauce",
+     "orig": "Tarta de Queso Con Salsa",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤小牛胸腺",
+     "nameEn": "Roast veal sweetbreads",
+     "orig": "Mollejas de Tenera Asadas",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：金枪鱼酱小牛肉",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Argentinian",
-    "note": "Google reviewers often mention: Vitello tonnato",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3029,8 +4037,8 @@
      "The staff is very friendly, food is nice, price is reasonable"
     ],
     "quotesZh": [
-     null,
-     null
+     "想吃很好吃的肉就去 Atahualpa！",
+     "员工很友好，菜不错，价格合理。"
     ]
    },
    "xhs": {
@@ -3049,78 +4057,6 @@
    "noteTopic": [
     "谷歌评论常提到：金枪鱼酱小牛肉",
     "Google reviewers often mention: Vitello tonnato"
-   ]
-  },
-  {
-   "id": "restaurante-la-sal-los-remed",
-   "name": "Restaurante La Salá (Los Remedios)",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "秘鲁菜",
-   "address": "C. José Velázquez Sánchez, Local 9, 41011 Sevilla, Spain",
-   "lat": 37.3753025,
-   "lng": -6.0036683,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "Tapas",
-     "nameEn": "Tapas",
-     "must": true
-    }
-   ],
-   "note": "谷歌评论常提到：Tapas",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Peruvian",
-    "note": "Google reviewers often mention: Tapas",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 2468,
-    "checked": "2026-12",
-    "topics": [
-     "tapas (150)",
-     "tequeños (21)",
-     "cassava (34)",
-     "tacu tacu (19)",
-     "ají de gallina (22)",
-     "beach ceviche (9)",
-     "pork rinds (11)",
-     "arroz chaufa (22)",
-     "anticuchos (21)",
-     "tiger's milk (16)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Restaurante%20La%20Sal%C3%A1%20%28Los%20Remedios%29%20C.%20Jos%C3%A9%20Vel%C3%A1zquez%20S%C3%A1nchez%2C%20Local%209%2C%2041011%20Sevilla%2C%20Spain",
-    "quotes": [
-     "Great, tasty food, fantastic service and good price.",
-     "Other dishes with beef and the pasta we ordered was enjoyed by our kids."
-    ],
-    "quotesZh": [
-     null,
-     null
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20Restaurante%20La%20Sal%C3%A1%20%28Los%20Remedios%29"
-   },
-   "dishesTopic": [
-    {
-     "name": "Tapas",
-     "nameEn": "Tapas",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：Tapas",
-    "Google reviewers often mention: Tapas"
    ]
   },
   {
@@ -3223,16 +4159,18 @@
      "src": "menu"
     },
     {
-     "name": "可塔朵",
-     "nameEn": "Cortado",
+     "name": "冰咖啡与拉花拿铁",
+     "nameEn": "Iced coffee and latte art",
      "orig": null,
      "must": false,
      "src": "menu"
     },
     {
-     "name": "香蕉面包",
-     "nameEn": "Banana bread",
-     "must": false
+     "name": "可塔朵",
+     "nameEn": "Cortado",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -3268,8 +4206,8 @@
      "High quality coffee, cheap prices, very friendly staff."
     ],
     "quotesZh": [
-     null,
-     null
+     "可爱的咖啡店，饮品好，饼干好吃，服务友好。",
+     "咖啡品质高，价格便宜，员工很友好。"
     ]
    },
    "xhs": {
@@ -3330,6 +4268,20 @@
      "name": "酸种面包",
      "nameEn": "Sourdough bread",
      "must": true
+    },
+    {
+     "name": "三王节面包圈",
+     "nameEn": "Roscón de reyes",
+     "orig": "Rosco de Reyes",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "纸杯浓缩",
+     "nameEn": "Espresso to go",
+     "orig": "Café Espresso En Vaso Desechable",
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -3365,8 +4317,8 @@
      "Tasty food and sweets!"
     ],
     "quotesZh": [
-     null,
-     null
+     "用天然食材做的烘焙点心很好吃，强烈推荐。",
+     "菜和甜点都好吃！"
     ]
    },
    "xhs": {
@@ -3421,16 +4373,23 @@
      "src": "menu"
     },
     {
-     "name": "贝果",
-     "nameEn": "Bagel",
-     "must": false
-    },
-    {
-     "name": "馥芮白",
-     "nameEn": "Flat White",
+     "name": "冰浓缩",
+     "nameEn": "Freddo espresso",
      "orig": null,
      "must": false,
      "src": "menu"
+    },
+    {
+     "name": "冰卡布奇诺",
+     "nameEn": "Freddo cappuccino",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "贝果",
+     "nameEn": "Bagel",
+     "must": false
     }
    ],
    "note": null,
@@ -3466,8 +4425,8 @@
      "We paid almost 23€ for the salad, hummus, one pita bread, and one beer."
     ],
     "quotesZh": [
-     null,
-     null
+     "咖啡和菜都很好吃，服务很亲切。",
+     "沙拉、鹰嘴豆泥、一个皮塔饼和一杯啤酒花了近 23 欧。"
     ]
    },
    "xhs": {
@@ -3520,28 +4479,41 @@
      "must": true
     },
     {
-     "name": "法式吐司",
-     "nameEn": "French toast",
-     "must": false
+     "name": "花园吐司",
+     "nameEn": "Garden toast",
+     "orig": "The Garden Toast",
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "贝果",
-     "nameEn": "Bagel",
-     "must": false
+     "name": "墨西哥辣椒鸡肉三明治",
+     "nameEn": "Chipotle chicken sandwich",
+     "orig": "Don Chipotle Chicken Sandwich",
+     "must": false,
+     "src": "menu"
     },
     {
-     "name": "松饼",
-     "nameEn": "Pancakes",
-     "must": false
+     "name": "橙汁 250ml",
+     "nameEn": "Orange juice 250 ml",
+     "orig": "Zumo de Naranja 250 Ml",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉法士达",
+     "nameEn": "Chicken fajitas",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：班尼迪克蛋、番茄炖蛋 Shakshuka、法式吐司",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Eggs benedict, Shakshuka, French toast",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3564,12 +4536,10 @@
     ],
     "url": "https://www.google.com/maps/search/?api=1&query=MOKAMBO%20C.%20P%C3%A9rez%20Gald%C3%B3s%2C%2024%2C%20Casco%20Antiguo%2C%2041004%20Sevilla%2C%20Spain",
     "quotes": [
-     "Eggs, black burgers, pancakes, waffles, falafel, empanadas…",
      "Super friendly staff, great atmosphere, tasty food, good value for money"
     ],
     "quotesZh": [
-     null,
-     null
+     "员工超友好，氛围好，菜好吃，性价比高。"
     ]
    },
    "xhs": {
@@ -3637,6 +4607,27 @@
      "orig": null,
      "must": true,
      "src": "menu"
+    },
+    {
+     "name": "首尔拿铁",
+     "nameEn": "Seoul latte",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烟熏三文鱼牛油果吐司",
+     "nameEn": "Smoked Salmon and Avocado Toast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "花生奶油拿铁",
+     "nameEn": "Peanut cream latte",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -3672,8 +4663,8 @@
      "The nicest people work here and the coffee & food is amazing!!"
     ],
     "quotesZh": [
-     null,
-     null
+     "小咖啡店，有贝果、松饼、华夫饼和吐司。",
+     "这里的人最好，咖啡和吃的都很棒！"
     ]
    },
    "xhs": {
@@ -3719,6 +4710,27 @@
      "name": "胡萝卜蛋糕",
      "nameEn": "Carrot cake",
      "must": true
+    },
+    {
+     "name": "柠檬派",
+     "nameEn": "Lemon Pie",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "红丝绒蛋糕",
+     "nameEn": "Red velvet cake",
+     "orig": "Tarta Red Velvet",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "圣马可蛋糕",
+     "nameEn": "Tarta San Marcos",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -3753,7 +4765,7 @@
      "Money well spent, thank you for the kind service and great food."
     ],
     "quotesZh": [
-     null
+     "钱花得值，感谢亲切的服务和美味的菜。"
     ]
    },
    "xhs": {
@@ -3806,6 +4818,27 @@
      "orig": null,
      "must": true,
      "src": "menu"
+    },
+    {
+     "name": "秘鲁风味卷",
+     "nameEn": "Acevichado maki",
+     "orig": "Makis Acevichado",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "配脆玉米",
+     "nameEn": "With crispy corn",
+     "orig": "Con Mais Croccante",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "味噌蛋糕",
+     "nameEn": "Batamiso",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -3841,8 +4874,8 @@
      "A delicious fusion of Japanese and Peruvian food combined with great service!"
     ],
     "quotesZh": [
-     null,
-     null
+     "疯狂波奇碗、鸡肉煎饺、酸橘汁腌鱼，还有皮斯科酸。",
+     "日秘融合菜好吃，服务也很好！"
     ]
    },
    "xhs": {
@@ -3885,9 +4918,30 @@
      "must": true
     },
     {
+     "name": "现炸吉事果配热巧克力",
+     "nameEn": "Churros with hot chocolate",
+     "orig": "Fresh Churros with Hot Chocolate",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "巧克力",
      "nameEn": "Chocolate",
      "orig": "Chocolat",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "火腿软面包",
+     "nameEn": "Mollete with ham",
+     "orig": "Mollete Con Jamón",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "orig": "熱巧克力",
      "must": false,
      "src": "menu"
     }
@@ -3925,8 +4979,8 @@
      "They also made the chocolate for us with almond milk so we could eat everything!"
     ],
     "quotesZh": [
-     null,
-     null
+     "吉事果好，咖啡好，服务出色。",
+     "还用杏仁奶给我们做了巧克力，让我们样样都能吃！"
     ]
    },
    "xhs": {
@@ -3966,10 +5020,24 @@
      "src": "menu"
     },
     {
+     "name": "蘑菇碗",
+     "nameEn": "Mushroom bowl",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸豆丸子佛陀碗",
+     "nameEn": "Falafel Buddha bowl",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "冰沙",
      "nameEn": "Smoothies",
      "orig": null,
-     "must": true,
+     "must": false,
      "src": "menu"
     }
    ],
@@ -4006,8 +5074,8 @@
      "100% vegan restaurant with tasty dishes for a breakfast, a lunch or a brunch."
     ],
     "quotesZh": [
-     null,
-     null
+     "很棒的早餐小店，早餐碗和冰沙很棒。",
+     "100% 纯素餐厅，早餐、午餐、早午餐都好吃。"
     ]
    },
    "xhs": {
@@ -4050,28 +5118,41 @@
      "must": true
     },
     {
-     "name": "挞",
-     "nameEn": "Tarts",
-     "must": false
+     "name": "柠檬水",
+     "nameEn": "Lemonade",
+     "orig": "Limonada",
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "胡萝卜蛋糕",
-     "nameEn": "Carrot cake",
-     "must": false
+     "name": "巧克力可丽饼",
+     "nameEn": "Chocolate crêpe",
+     "orig": "Crepe de Chocolate",
+     "must": false,
+     "src": "menu"
     },
     {
-     "name": "华夫饼",
-     "nameEn": "Waffles",
-     "must": false
+     "name": "蜂蜜吐司",
+     "nameEn": "Honey toast",
+     "orig": "Tostada de Miel",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼吐司",
+     "nameEn": "Salmon toast",
+     "orig": "Tosta de Salmón",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：可颂、开心果可颂、挞",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Brunch",
-    "note": "Google reviewers often mention: Croissants, Pistachio croissant, Tarts",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -4097,7 +5178,7 @@
      "Food of great quality and tasty, staff super friendly and cozy environment"
     ],
     "quotesZh": [
-     null
+     "菜品质好又好吃，员工超友好，环境温馨。"
     ]
    },
    "xhs": {
@@ -4160,28 +5241,41 @@
      "must": true
     },
     {
-     "name": "Tapas",
-     "nameEn": "Tapas",
-     "must": false
+     "name": "伊比利亚猪肉饭",
+     "nameEn": "Iberian pork paella",
+     "orig": "Arroz Ibérico En Paella",
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "章鱼",
-     "nameEn": "Octopus",
-     "must": false
+     "name": "炭烤章鱼腿",
+     "nameEn": "Braised octopus leg",
+     "orig": "Pata de Pulpo Braseada",
+     "must": false,
+     "src": "menu"
     },
     {
-     "name": "芝士蛋糕",
-     "nameEn": "Cheesecake",
-     "must": false
+     "name": "烤伊比利亚猪肩",
+     "nameEn": "Grilled presa ibérica",
+     "orig": "Presa Ibérica A la Parrilla",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "油封鸭烩饭",
+     "nameEn": "Confit duck risotto",
+     "orig": "Risotto de Pato Confitado",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：西班牙海鲜饭、辣味土豆、Tapas",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Paella, Patatas bravas, Tapas",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -4208,8 +5302,8 @@
      "Food is very good (I ordered a pasta and a tuna salad with potatoes)."
     ],
     "quotesZh": [
-     null,
-     null
+     "菜惊艳，氛围好，Felix 和其他员工服务很好。",
+     "菜很好（点了意面和金枪鱼土豆沙拉）。"
     ]
    },
    "xhs": {
@@ -4272,18 +5366,41 @@
      "must": true
     },
     {
-     "name": "芝士蛋糕",
-     "nameEn": "Cheesecake",
-     "must": false
+     "name": "传统阿斯图里亚斯炸肉排",
+     "nameEn": "Traditional cachopo",
+     "orig": "Cachopo Tradicional",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "石板牛里脊",
+     "nameEn": "Sirloin on hot stone",
+     "orig": "Solomillo A la Piedra",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "阿斯图里亚斯白豆炖（小份）",
+     "nameEn": "Fabada asturiana (tapa)",
+     "orig": "Fabada Asturiana Formato Tapa",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼土豆沙拉",
+     "nameEn": "Octopus ensaladilla",
+     "orig": "Ensaladilla de Pulpo",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：Tapas、可乐饼、芝士蛋糕",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Tapas, Croquettes, Cheesecake",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -4310,8 +5427,8 @@
      "Very good tasty dishes, the tuna salad and the fried cod were excellent."
     ],
     "quotesZh": [
-     null,
-     null
+     "可以吃各种小吃，以价格来说味道不错。",
+     "菜很好吃，金枪鱼沙拉和炸鳕鱼很出色。"
     ]
    },
    "xhs": {
@@ -4343,173 +5460,6 @@
    ]
   },
   {
-   "id": "kukuchurro-catedral",
-   "name": "Kukuchurro Catedral",
-   "nameZh": "",
-   "category": "cafe",
-   "cuisine": "吉事果",
-   "address": "C. Alemanes, 7, Casco Antiguo, 41004 Sevilla, Spain",
-   "lat": 37.386779,
-   "lng": -5.993744,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "热巧克力",
-     "nameEn": "Hot chocolate",
-     "must": true
-    },
-    {
-     "name": "拿铁",
-     "nameEn": "Latte",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Churreria",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 525,
-    "checked": "2026-12",
-    "topics": [
-     "Yeray (16)",
-     "friendly staff (2)",
-     "dipping sauce (3)",
-     "fresh churros (2)",
-     "cleanliness (2)",
-     "location (2)",
-     "hot chocolate (10)",
-     "Friendliness (5)",
-     "cinnamon (4)",
-     "subject (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Kukuchurro%20Catedral%20C.%20Alemanes%2C%207%2C%20Casco%20Antiguo%2C%2041004%20Sevilla%2C%20Spain",
-    "quotes": [
-     "Great service, friendly guys, super crispy, tasty delicious Churros!"
-    ],
-    "quotesZh": [
-     null
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20Kukuchurro%20Catedral"
-   },
-   "dishesTopic": [
-    {
-     "name": "热巧克力",
-     "nameEn": "Hot chocolate",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：热巧克力",
-    "Google reviewers often mention: Hot chocolate"
-   ]
-  },
-  {
-   "id": "malasaa-triana",
-   "name": "Malasaña Triana",
-   "nameZh": "",
-   "category": "bar",
-   "cuisine": "餐吧",
-   "address": "C. Trabajo, 4, 41010 Sevilla, Spain",
-   "lat": 37.380157,
-   "lng": -6.0036136,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "鞑靼生牛肉",
-     "nameEn": "Tartare",
-     "must": true
-    },
-    {
-     "name": "烩饭",
-     "nameEn": "Risotto",
-     "must": true
-    },
-    {
-     "name": "煎饺",
-     "nameEn": "Gyoza",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：鞑靼生牛肉、烩饭、煎饺",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Bar & grill",
-    "note": "Google reviewers often mention: Tartare, Risotto, Gyoza",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 8517,
-    "checked": "2026-12",
-    "topics": [
-     "brioche (601)",
-     "Parmentier (102)",
-     "tartare (259)",
-     "pistachio cake (152)",
-     "risotto (300)",
-     "bluefin tuna (133)",
-     "tuna tartare (83)",
-     "gyoza (88)",
-     "steak tartare (80)",
-     "tuna toast (69)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Malasa%C3%B1a%20Triana%20C.%20Trabajo%2C%204%2C%2041010%20Sevilla%2C%20Spain",
-    "quotes": [
-     "Unbelievably tasty food, perfect people, fast service, nice atmosphere."
-    ],
-    "quotesZh": [
-     null
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20Malasa%C3%B1a%20Triana"
-   },
-   "dishesTopic": [
-    {
-     "name": "鞑靼生牛肉",
-     "nameEn": "Tartare",
-     "must": true
-    },
-    {
-     "name": "烩饭",
-     "nameEn": "Risotto",
-     "must": true
-    },
-    {
-     "name": "煎饺",
-     "nameEn": "Gyoza",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：鞑靼生牛肉、烩饭、煎饺",
-    "Google reviewers often mention: Tartare, Risotto, Gyoza"
-   ]
-  },
-  {
    "id": "flor-de-sal-vinos-y-catas-wi",
    "name": "Flor De Sal Vinos Y Catas Wine Bar",
    "nameZh": "",
@@ -4524,15 +5474,36 @@
      "name": "葡萄酒",
      "nameEn": "Wines",
      "must": true
+    },
+    {
+     "name": "10 种奶酪",
+     "nameEn": "10 cheeses",
+     "orig": "10 Quesos",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "卡瓦起泡酒",
+     "nameEn": "Cava",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "香槟",
+     "nameEn": "Champagne",
+     "orig": "Champán",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：葡萄酒",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bar",
-    "note": "Google reviewers often mention: Wines",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -4559,8 +5530,8 @@
      "Lovely atmosphere and great tasting experience of wine and cheese."
     ],
     "quotesZh": [
-     null,
-     null
+     "很喜欢这里 33 款酒的品鉴，安排得很好。",
+     "氛围好，葡萄酒奶酪品鉴体验很棒。"
     ]
    },
    "xhs": {
@@ -4717,7 +5688,7 @@
      "It is a great service Tasty cocktails Very nice atmosphere"
     ],
     "quotesZh": [
-     null
+     "服务很好，鸡尾酒好喝，氛围很好。"
     ]
    },
    "xhs": {
@@ -4750,6 +5721,13 @@
    "price": "€",
    "dishes": [
     {
+     "name": "手工鸡尾酒",
+     "nameEn": "Craft cocktails",
+     "orig": "Two Craft Cocktails with Garnishes",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "血腥玛丽",
      "nameEn": "Bloody Mary",
      "orig": null,
@@ -4760,6 +5738,20 @@
      "name": "浓缩咖啡马天尼",
      "nameEn": "Espresso martini",
      "must": false
+    },
+    {
+     "name": "莫斯卡托",
+     "nameEn": "Moscato",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "南瓜特调",
+     "nameEn": "Pumpkin Up",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -4831,18 +5823,41 @@
      "must": true
     },
     {
-     "name": "可乐饼",
-     "nameEn": "Croquettes",
-     "must": false
+     "name": "墨鱼汁海鲜意面",
+     "nameEn": "Squid-ink spaghetti with seafood",
+     "orig": "Squid Ink Spaghetti with Seafood",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "西班牙土豆蛋饼",
+     "nameEn": "Spanish potato omelette",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酥皮牛尾",
+     "nameEn": "Oxtail in crispy filo",
+     "orig": "Ox Tail in Crispy Philo Pastri",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蒜葱油",
+     "nameEn": "Garlic onion oil",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：Tapas、辣味土豆、可乐饼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Tapas, Patatas bravas, Croquettes",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -4869,8 +5884,8 @@
      "Great food, the waiter was super friendly and gave us a great experience!"
     ],
     "quotesZh": [
-     null,
-     null
+     "简单家常的菜很好吃，服务很亲切。",
+     "菜好，服务员超友好，体验很棒！"
     ]
    },
    "xhs": {
@@ -4913,18 +5928,41 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "章鱼塔",
+     "nameEn": "Octopus timbale",
+     "orig": "Timbal de Pulpo",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "吐司",
+     "nameEn": "Toasts",
+     "orig": "Tostas",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鳗鱼吐司",
+     "nameEn": "Eel toast",
+     "orig": "Tosta de Anguila",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "法式吐司配百利冰淇淋",
+     "nameEn": "Torrija with Baileys ice cream",
+     "orig": "Torrija Con Helado de Baileys",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.8 分（579 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Wine bar",
-    "note": "Google 4.8 (579 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -4951,8 +5989,8 @@
      "Wine was perfect, cosy atmosphere and very kind and attentive staff."
     ],
     "quotesZh": [
-     null,
-     null
+     "可爱的小吃店，菜好，葡萄酒很好，服务好。",
+     "酒完美，氛围温馨，员工很亲切周到。"
     ]
    },
    "xhs": {
@@ -4993,15 +6031,43 @@
      "name": "Tapas",
      "nameEn": "Tapas",
      "must": true
+    },
+    {
+     "name": "户外红酒",
+     "nameEn": "Glass of red wine",
+     "orig": "Glass of Red Wine Outdoors",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "科尔多瓦啤酒吐司",
+     "nameEn": "Guadalquibeer toast",
+     "orig": "Guadalquibeer Córdoba - Tostada",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤彩椒鱼吐司",
+     "nameEn": "Roasted pepper toast",
+     "orig": "Tosta de Pimientos Asados Con Melv",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "脆五花塔可",
+     "nameEn": "Torrezno tacos",
+     "orig": "Tacos de Torrezno Con Salsa de Bou",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：自然酒、Tapas",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Wine bar",
-    "note": "Google reviewers often mention: Natural wine, Tapas",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -5027,7 +6093,7 @@
      "Very good tasty cheese, chunks, wines and nice place."
     ],
     "quotesZh": [
-     null
+     "奶酪、肉块和葡萄酒都很好，店也不错。"
     ]
    },
    "xhs": {
@@ -5075,9 +6141,30 @@
      "must": true
     },
     {
+     "name": "双倍蜂蜜酒",
+     "nameEn": "Valhalla double mead",
+     "orig": "Hidromiel Valhalla Doble Miel",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "热玉米片",
+     "nameEn": "Hot nachos",
+     "orig": "Nachos Calientes",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "精酿啤酒",
      "nameEn": "Craft beer",
      "orig": "Cerveza Artesanal",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "英式啤酒",
+     "nameEn": "English beer",
+     "orig": "Cerveza Inglesa",
      "must": false,
      "src": "menu"
     }
@@ -5114,7 +6201,7 @@
      "Excellent staff, great beer, great people around, very friendly atmosphere."
     ],
     "quotesZh": [
-     null
+     "员工出色，啤酒很棒，周围人很好，氛围很友好。"
     ]
    },
    "xhs": {
