@@ -10,6 +10,8 @@ const task = !entry ? await createTaskSpace(NAME) : entry.ownership === "user" ?
 const page = task.page("p1");
 const km = (a, b, c, d) => 6371 * Math.hypot((a - c) * Math.PI / 180, (b - d) * Math.PI / 180 * Math.cos(a * Math.PI / 180));
 let all = [];
+for (let attempt = 0; attempt < 3; attempt++) {
+if (attempt) { console.log("no distinctions in", all.length, "cards, retry", attempt); all = []; await new Promise((r) => setTimeout(r, 20000)); }
 for (const slug of SLUGS) {
   for (let p = 1; p <= 12; p++) {
     await page.goto(`https://guide.michelin.com/de/de/${slug}/restaurants${p > 1 ? "/page/" + p : ""}`, { timeout: 30000 }).catch(() => {});
@@ -28,6 +30,8 @@ for (const slug of SLUGS) {
     if (!more) break;
   }
   if (all.length) break;
+}
+if (!all.length || all.some((x) => x.dist)) break;
 }
 const seen = new Set();
 const out = all.filter((x) => x.name && !seen.has(x.name) && seen.add(x.name) && km(x.lat, x.lng, CENTER[0], CENTER[1]) <= CENTER[2] + 2)
