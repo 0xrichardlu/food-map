@@ -61,6 +61,8 @@ for (const [name,w,h,mobile] of [['desk',1440,900,false],['mob',390,844,true]]) 
   // more countries: #roma switches to Italy; local category chip + guide
   await cmd('Page.navigate',{url:'http://localhost:4719/?m='+name+'it#roma'}); await sleep(3000);
   console.log(name,'IT #roma:',JSON.stringify(await ev(fr)), await ev(`[...document.querySelectorAll('.gchip')].map(c=>c.textContent.trim()).join(' / ')`), await ev(`document.querySelector('[data-cat=local]')?.textContent`));
+  await cmd('Page.navigate',{url:'http://localhost:4719/?m='+name+'es#madrid'}); await sleep(3000);
+  console.log(name,'ES #madrid:',JSON.stringify(await ev(fr)), await ev(`[...document.querySelectorAll('.gchip')].map(c=>c.textContent.trim()).join(' / ')`));
   await shot(`${name}-roma.png`);
   // city must-eat guide: #lyon, tap quenelle, list filters, tap again clears
   await cmd('Page.navigate',{url:'http://localhost:4719/?m='+name+'g#lyon'}); await sleep(3000);
