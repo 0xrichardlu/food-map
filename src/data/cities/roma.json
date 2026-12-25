@@ -12,6 +12,536 @@
  ],
  "shops": [
   {
+   "id": "m-acquolina-nuova-cucina-med",
+   "name": "ACQUOLINA",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "创意料理",
+   "address": "Via del Vantaggio, 14, 00186 Roma RM, Italy",
+   "lat": 41.9087683,
+   "lng": 12.4755721,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "开胃小点",
+     "nameEn": "Amuse-bouche",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜",
+     "nameEn": "Seafood",
+     "must": false
+    },
+    {
+     "name": "金枪鱼",
+     "nameEn": "Tuna",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "草莓甜点",
+     "nameEn": "Strawberry dessert",
+     "orig": "Strawberry",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "红虾",
+     "nameEn": "Red prawn",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林二星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林二星 2026",
+   "en": {
+    "cuisine": "Creative",
+    "note": "MICHELIN 2 Stars 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 2 Stars 2026"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 398,
+    "checked": "2026-12",
+    "topics": [
+     "two Michelin stars (33)",
+     "tasting menu (20)",
+     "elegant atmosphere (7)",
+     "Anabasis Katabasis menu (3)",
+     "seafood (7)",
+     "wine pairing (14)",
+     "Periplo menu (3)",
+     "sublime experience (3)",
+     "trained staff (4)",
+     "refined food (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=ACQUOLINA%20Via%20del%20Vantaggio%2C%2014%2C%2000186%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "Great ambience with music, impeccable service and creative and delicious food.",
+     "Our personal favourite was the cheese-filled pasta with crispy eel."
+    ],
+    "quotesZh": [
+     "氛围好有音乐，服务无可挑剔，菜有创意又好吃。",
+     "我们最爱奶酪馅意面配脆鳗鱼。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20ACQUOLINA"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "海鲜",
+     "nameEn": "Seafood",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林二星，谷歌评论常提到：品鉴套餐、海鲜",
+    "MICHELIN 2 Stars 2026. Google reviewers often mention: Tasting menu, Seafood"
+   ]
+  },
+  {
+   "id": "m-la-terrazza",
+   "name": "La Terrazza",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "Via Ludovisi, 49, 00187 Roma RM, Italy",
+   "lat": 41.9064761,
+   "lng": 12.486033,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "墨鱼白萝卜配烟熏鱼子酱",
+     "nameEn": "Cuttlefish, white turnip and smoked caviar",
+     "orig": "Seppia Rapa Bianca E Caviale Affum",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "醋香海草烩饭",
+     "nameEn": "Risotto with vinegar and sea herbs",
+     "orig": "Risotto Aceto Erbe Marine E Cannoc",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鳕鱼花椰菜配鱼子",
+     "nameEn": "Cod, cauliflower and bottarga",
+     "orig": "Merluzzo Cavolfiore E Bottarga",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "侍酒师配酒推荐",
+     "nameEn": "Our sommelier's pairing suggestions",
+     "orig": "Proposte Del Nostro Sommelier In A",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 538,
+    "checked": "2026-12",
+    "topics": [
+     "cacio e pepe (9)",
+     "view of Rome (10)",
+     "michelin star (39)",
+     "aperitif (7)",
+     "spectacular view (4)",
+     "Tiramisu (11)",
+     "amuse bouche (3)",
+     "terrace (9)",
+     "birthday cake (2)",
+     "sublime cuisine (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Terrazza%20Via%20Ludovisi%2C%2049%2C%2000187%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "Tasty food, very kind staff and an amazing view over Rome."
+    ],
+    "quotesZh": [
+     "菜好吃，员工很亲切，能俯瞰罗马美景。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20La%20Terrazza"
+   },
+   "dishesTopic": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：提拉米苏",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tiramisu"
+   ]
+  },
+  {
+   "id": "m-aroma",
+   "name": "Aroma",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "Via Labicana, 125, 00184 Roma RM, Italy",
+   "lat": 41.8901781,
+   "lng": 12.4955196,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "罗马芝士蛋糕",
+     "nameEn": "Rome cheesecake",
+     "orig": "Beautifully Looking Rome Cheesecake",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "甜点挞",
+     "nameEn": "Dessert tarts",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "青苹果爆炸",
+     "nameEn": "Green apple explosion",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力舒芙蕾",
+     "nameEn": "Chocolate soufflé",
+     "orig": "Chocolate Souffle'with Our Sauce",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.1,
+    "count": 1658,
+    "checked": "2026-12",
+    "topics": [
+     "view of the colosseum (289)",
+     "tasting menu (81)",
+     "wine pairing (56)",
+     "sunset view (6)",
+     "fine dining (183)",
+     "breathtaking view (8)",
+     "sommelier (43)",
+     "risotto (31)",
+     "wagyu (5)",
+     "carbonara (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Aroma%20Via%20Labicana%2C%20125%2C%2000184%20Roma%20RM%2C%20Italy"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Aroma"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "must": false
+    },
+    {
+     "name": "卡邦尼意面",
+     "nameEn": "Carbonara",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：品鉴套餐、烩饭、和牛",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu, Risotto, Wagyu"
+   ]
+  },
+  {
+   "id": "m-ineo",
+   "name": "INEO Restaurant",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "国际料理",
+   "address": "P.za della Repùbblica, 46, 00184 Roma RM, Italy",
+   "lat": 41.9019457,
+   "lng": 12.49618,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "青苹果",
+     "nameEn": "Green apple",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "帕玛森奶酪",
+     "nameEn": "Parmigiano Reggiano",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "椰子冰",
+     "nameEn": "Coconut ice",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "红色水果",
+     "nameEn": "Red fruit",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "International",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 108,
+    "checked": "2026-12",
+    "topics": [
+     "amuse bouche (6)",
+     "michelin stars (21)",
+     "bread cart (6)",
+     "tasting menu (16)",
+     "Chef Heros De Agostinis (2)",
+     "wine pairings (8)",
+     "cheese cart (2)",
+     "artistry of the dishes (3)",
+     "extremely elegant venue (5)",
+     "meeting with the chef (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=INEO%20Restaurant%20P.za%20della%20Rep%C3%B9bblica%2C%2046%2C%2000184%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "Impeccable service, nice romantic atmosphere and very tasty menu.",
+     "Staff were amazing, food sensational and generally a totally awesome experience."
+    ],
+    "quotesZh": [
+     "服务无可挑剔，氛围浪漫，菜单很好吃。",
+     "员工很棒，菜惊艳，整体体验超赞。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20INEO%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：品鉴套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu"
+   ]
+  },
+  {
+   "id": "m-enoteca-la-torre",
+   "name": "Enoteca La Torre",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "Lungotevere delle Armi, 23, 00195 Roma RM, Italy",
+   "lat": 41.9163856,
+   "lng": 12.4690027,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "精致法式甜点盘",
+     "nameEn": "Refined French-style dessert plate",
+     "orig": "精緻 法式 風味 甜點 盤",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "开胃小点",
+     "nameEn": "Amuse-bouche",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "小甜点",
+     "nameEn": "Petit four",
+     "must": false
+    },
+    {
+     "name": "冰镇芹菜罗勒冻",
+     "nameEn": "Chilled celery and basil gel",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林二星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林二星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 2 Stars 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 2 Stars 2026"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 372,
+    "checked": "2026-12",
+    "topics": [
+     "michelin star restaurant (24)",
+     "8 course tasting menu (4)",
+     "smoked butter (3)",
+     "petit four (2)",
+     "risotto (11)",
+     "rum baba (2)",
+     "Chef Domenico Stile (2)",
+     "sommelier (9)",
+     "Pairings (2)",
+     "chef's creations (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Enoteca%20La%20Torre%20Lungotevere%20delle%20Armi%2C%2023%2C%2000195%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "Food, service and atmosphere all amazing and left feeling so full!",
+     "We ordered the tasting menu and loved all of our dishes."
+    ],
+    "quotesZh": [
+     "菜、服务和氛围都很棒，吃得很饱！",
+     "点了品鉴菜单，每道菜都很喜欢。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Enoteca%20La%20Torre"
+   },
+   "dishesTopic": [
+    {
+     "name": "小甜点",
+     "nameEn": "Petit four",
+     "must": false
+    },
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林二星，谷歌评论常提到：小甜点、烩饭",
+    "MICHELIN 2 Stars 2026. Google reviewers often mention: Petit four, Risotto"
+   ]
+  },
+  {
    "id": "m-orma-roma",
    "name": "Orma",
    "nameZh": "",
@@ -2232,6 +2762,114 @@
    ]
   },
   {
+   "id": "m-dogma",
+   "name": "DOGMA Ristorante",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "海鲜",
+   "address": "Piazza Zama, 34, 00183 Roma RM, Italy",
+   "lat": 41.8760866,
+   "lng": 12.5093224,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "品鉴菜单",
+     "nameEn": "Tasting menu",
+     "orig": "Tasting Menudo",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "多宝鱼颊配乳清奶酪",
+     "nameEn": "Turbot cheek with ricotta and cabbage",
+     "orig": "Guanciale Di Rombo Ricotta E Cavol",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "栗子鳌虾细面",
+     "nameEn": "Tagliolini with chestnuts and scampi",
+     "orig": "Tagliolini Alle Castagne E Scampi",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炭烤提拉米苏",
+     "nameEn": "Grilled tiramisù",
+     "orig": "Tiramisù Alla Brace",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Seafood",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 580,
+    "checked": "2026-12",
+    "topics": [
+     "tasting menu (75)",
+     "wine list (156)",
+     "dim lighting (4)",
+     "sommelier (24)",
+     "michelin star potential (13)",
+     "Food presentation (17)",
+     "smoked foods (40)",
+     "Embers (89)",
+     "trained staff (23)",
+     "Homemade bread (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=DOGMA%20Ristorante%20Piazza%20Zama%2C%2034%2C%2000183%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "Alessandra guided us in picking wines and drinks that paired well with the food."
+    ],
+    "quotesZh": [
+     "Alessandra 帮我们挑了和菜很搭的酒和饮品。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20DOGMA%20Ristorante"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：品鉴套餐、自制面包",
+    "MICHELIN Selected 2026. Google reviewers often mention: Tasting menu, Homemade bread"
+   ]
+  },
+  {
    "id": "m-poldo-e-gianna-osteria",
    "name": "Poldo e Gianna Osteria",
    "nameZh": "",
@@ -2331,101 +2969,6 @@
    "noteTopic": [
     "米其林推荐，谷歌 4.6 分（4,065 条评价）",
     "MICHELIN Selected 2026. Google 4.6 (4,065 reviews)"
-   ]
-  },
-  {
-   "id": "m-colline-emiliane",
-   "name": "Colline Emiliane",
-   "nameZh": "",
-   "category": "local",
-   "cuisine": "意大利菜",
-   "address": "Via degli Avignonesi, 22, 00187 Roma RM, Italy",
-   "lat": 41.9029515,
-   "lng": 12.4873707,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "艾米利亚前菜拼盘",
-     "nameEn": "Emilian antipasto",
-     "orig": "Antipasto Colline Emiliane",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "提拉米苏",
-     "nameEn": "Tiramisu",
-     "orig": "Tiramisù",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "沙巴雍慕斯",
-     "nameEn": "Zabaglione mousse",
-     "orig": "Mousse Di Zabaione",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "威尼斯洋葱炒肝配土豆泥",
-     "nameEn": "Venetian liver with mash",
-     "orig": "Fegato Alla Veneta Con Purea",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": "米其林推荐",
-   "warn": null,
-   "tip": null,
-   "michelin": "米其林推荐 2026",
-   "en": {
-    "cuisine": "Italian",
-    "note": "MICHELIN Selected 2026",
-    "warn": null,
-    "tip": null,
-    "michelin": "MICHELIN Selected 2026"
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 1802,
-    "checked": "2026-12",
-    "topics": [
-     "tortellini in broth (34)",
-     "michelin star (46)",
-     "Emilian cuisine (60)",
-     "pumpkin ravioli (22)",
-     "traditional Emilian cuisine (13)",
-     "truffle gnocchi (7)",
-     "Roast ham (8)",
-     "Lemon Meringue Pie (4)",
-     "Fresh Pasta (26)",
-     "Zabaione Mousse (3)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Colline%20Emiliane%20Via%20degli%20Avignonesi%2C%2022%2C%2000187%20Roma%20RM%2C%20Italy",
-    "quotes": [
-     "Excellent dinner, hearty service, amazing pasta and main dishes.",
-     "Handmade pasta and delicious sauces with great selection of wine."
-    ],
-    "quotesZh": [
-     "晚餐出色，服务热情，意面和主菜都很棒。",
-     "手工意面，酱汁美味，葡萄酒选择丰富。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Colline%20Emiliane"
-   },
-   "dishesTopic": [
-    {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "米其林推荐，谷歌 4.6 分（1,802 条评价）",
-    "MICHELIN Selected 2026. Google 4.6 (1,802 reviews)"
    ]
   },
   {
@@ -3255,6 +3798,108 @@
    "noteTopic": [
     "谷歌评论常提到：羊排、卡邦尼意面",
     "Google reviewers often mention: Lamb chops, Carbonara"
+   ]
+  },
+  {
+   "id": "ristorante-caff-martini",
+   "name": "Ristorante Caffè Martini",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "意大利菜",
+   "address": "P.za del Colosseo, 3, 00184 Roma RM, Italy",
+   "lat": 41.889791,
+   "lng": 12.4941466,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "龙虾意面",
+     "nameEn": "Spaghetti with lobster",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "法式吐司",
+     "nameEn": "French Toast",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "orig": "Tiramisu Aca",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "罗马奶油面包",
+     "nameEn": "Maritozzo",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 15818,
+    "checked": "2026-12",
+    "topics": [
+     "view of the colosseum, mentioned in 2,387 reviews",
+     "Corina (236)",
+     "soya (146)",
+     "outdoor seating (60)",
+     "Speaks Spanish (72)",
+     "Aperol (36)",
+     "wine recommendations (56)",
+     "Giorgi (26)",
+     "cacio e pepe (15)",
+     "sweet staff (71)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ristorante%20Caff%C3%A8%20Martini%20P.za%20del%20Colosseo%2C%203%2C%2000184%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "The great service by waitress Julia, nice atmosphere, very tasty food.",
+     "We had pizza, bacon cheese burger, & pasta & meatballs."
+    ],
+    "quotesZh": [
+     "服务员 Julia 服务好，氛围好，菜很好吃。",
+     "吃了披萨、培根芝士汉堡和肉丸意面。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Ristorante%20Caff%C3%A8%20Martini"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（15,818 条评价）",
+    "Google 4.8 (15,818 reviews)"
    ]
   },
   {
@@ -4872,6 +5517,199 @@
    ]
   },
   {
+   "id": "thegusto-cucina-con-enoteca",
+   "name": "TheGusto Cucina con Enoteca",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "意大利菜",
+   "address": "Viale Giulio Cesare, 103, 00192 Roma RM, Italy",
+   "lat": 41.9096863,
+   "lng": 12.4599917,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "番茄腌猪脸肉意面",
+     "nameEn": "Amatriciana",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼土豆",
+     "nameEn": "Octopus & potatoes",
+     "orig": "Polpo & Patate",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "松露牛排",
+     "nameEn": "Steak with truffle",
+     "orig": "Bistecca Al Tartufo",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "浓缩咖啡提拉米苏",
+     "nameEn": "Espresso tiramisù",
+     "orig": "Tiramisù Espresso",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 2033,
+    "checked": "2026-12",
+    "topics": [
+     "traditional Roman dishes (30)",
+     "Amatriciana (38)",
+     "truffle carbonara (6)",
+     "cacio e pepe (35)",
+     "pistachio cheesecake (8)",
+     "gricia (11)",
+     "deconstructed cannolo (6)",
+     "Proximity to the Vatican (7)",
+     "beef cheek (5)",
+     "wild boar pappardelle (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=TheGusto%20Cucina%20con%20Enoteca%20Viale%20Giulio%20Cesare%2C%20103%2C%2000192%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "Beautiful small family owned restaurant with great food and great service 😁👌🏻"
+    ],
+    "quotesZh": [
+     "漂亮的家庭小餐厅，菜好服务好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20TheGusto%20Cucina%20con%20Enoteca"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（2,033 条评价）",
+    "Google 4.8 (2,033 reviews)"
+   ]
+  },
+  {
+   "id": "il-tarallo",
+   "name": "Il Tarallo",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "罗马菜",
+   "address": "Vicolo della Scala, 3, 00153 Roma RM, Italy",
+   "lat": 41.890763,
+   "lng": 12.4678975,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": true
+    },
+    {
+     "name": "黑胡椒奶酪意面",
+     "nameEn": "Cacio E Pepe",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "西兰花凤尾鱼猫耳面",
+     "nameEn": "Orecchiette with broccoli and anchovies",
+     "orig": "Orecchiette Con Broccoli Alici E P",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炒青口",
+     "nameEn": "Sautéed mussels",
+     "orig": "Saute' Di Cozze",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "罗马猪颊肉粗管面 Gricia",
+     "nameEn": "Bombolotti alla gricia",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Roman",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1333,
+    "checked": "2026-12",
+    "topics": [
+     "orecchiette (9)",
+     "saltimbocca (20)",
+     "outdoor seating (13)",
+     "Trastevere (10)",
+     "mussels (8)",
+     "grilled lamb chops (5)",
+     "caprese (7)",
+     "spinach and ricotta ravioli (3)",
+     "shrimp pasta (4)",
+     "pleasant terrace (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Il%20Tarallo%20Vicolo%20della%20Scala%2C%203%2C%2000153%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "My partner's favourite meal was the octopus, mussels, and beans in spicy tomato.",
+     "Wonderful food, friendly staff, and wide selection of wine."
+    ],
+    "quotesZh": [
+     "伴侣最爱辣番茄烩章鱼、青口和豆子。",
+     "菜很棒，员工友好，葡萄酒选择多。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Il%20Tarallo"
+   },
+   "dishesTopic": [
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：青口贝",
+    "Google reviewers often mention: Mussels"
+   ]
+  },
+  {
    "id": "sesamo-trastevere",
    "name": "Sesamo Trastevere",
    "nameZh": "",
@@ -5624,6 +6462,346 @@
    ]
   },
   {
+   "id": "iari-the-vino",
+   "name": "Iari The Vino",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "Via Frangipane, 27, 00184 Roma RM, Italy",
+   "lat": 41.8929667,
+   "lng": 12.489398,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "卡邦尼意面",
+     "nameEn": "Carbonara",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "烤牛排配蘸酱",
+     "nameEn": "Grilled steak with dipping sauce",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "自制提拉米苏",
+     "nameEn": "Homemade tiramisu",
+     "orig": "Tiramisu Maison",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "千层面",
+     "nameEn": "Lasagna",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "阿佩罗气泡酒",
+     "nameEn": "Aperol Spritz",
+     "orig": "Aperol Spritz with Orange Slice",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 12239,
+    "checked": "2026-12",
+    "topics": [
+     "carbonara (758)",
+     "tiramisu (504)",
+     "outdoor seating (54)",
+     "lasagna (268)",
+     "amatriciana (109)",
+     "cacio e pepe (112)",
+     "pasta (401)",
+     "seafood pasta (40)",
+     "limoncello (39)",
+     "pizza (511)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Iari%20The%20Vino%20Via%20Frangipane%2C%2027%2C%2000184%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "Very tasty food (home cooked), great service and atmosphere.",
+     "I ordered seafood pasta , shrimp in pesto sauce , lasagne for main course..."
+    ],
+    "quotesZh": [
+     "菜很好吃（家常），服务和氛围很好。",
+     "主菜点了海鲜意面、青酱虾和千层面。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Iari%20The%20Vino"
+   },
+   "dishesTopic": [
+    {
+     "name": "卡邦尼意面",
+     "nameEn": "Carbonara",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "千层面",
+     "nameEn": "Lasagna",
+     "must": false
+    },
+    {
+     "name": "意面",
+     "nameEn": "Pasta",
+     "must": false
+    },
+    {
+     "name": "披萨",
+     "nameEn": "Pizza",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：卡邦尼意面、提拉米苏、千层面",
+    "Google reviewers often mention: Carbonara, Tiramisu, Lasagna"
+   ]
+  },
+  {
+   "id": "ristorante-pizzeria-la-sagre",
+   "name": "Ristorante Pizzeria La Sagrestia",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "Via del Seminario, 89, 00186 Roma RM, Italy",
+   "lat": 41.8989944,
+   "lng": 12.4775152,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "卡邦尼意面",
+     "nameEn": "Carbonara",
+     "must": true
+    },
+    {
+     "name": "披萨",
+     "nameEn": "Pizza",
+     "must": true
+    },
+    {
+     "name": "罗马炸饭团 Supplì",
+     "nameEn": "Supplì",
+     "orig": "Suppli",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "肉丸意面",
+     "nameEn": "Spaghetti with meatballs",
+     "orig": "Spaghetti Alle Polpette",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "卡普里沙拉",
+     "nameEn": "Insalata Caprese",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "犹太式炸洋蓟",
+     "nameEn": "Carciofo alla giudia (fried artichoke)",
+     "orig": "Carciofo Alla Giudia",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 7903,
+    "checked": "2026-12",
+    "topics": [
+     "carbonara (208)",
+     "Tiramisu for Dessert (84)",
+     "pizza (679)",
+     "lasagna (80)",
+     "Seafood risotto (38)",
+     "cacio e pepe (37)",
+     "gluten free pizza (31)",
+     "welcoming staff (142)",
+     "amadeo (40)",
+     "Seafood pasta (27)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ristorante%20Pizzeria%20La%20Sagrestia%20Via%20del%20Seminario%2C%2089%2C%2000186%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "Great place with delicious food, staff and service (shout out to Meemo 👌🏻).",
+     "Friendly waiters (Marco), tasty food (good flavours and chewy pasta!)."
+    ],
+    "quotesZh": [
+     "菜、员工和服务都很好（点名 Meemo）。",
+     "服务员 Marco 友好，菜好吃，意面有嚼劲！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Ristorante%20Pizzeria%20La%20Sagrestia"
+   },
+   "dishesTopic": [
+    {
+     "name": "卡邦尼意面",
+     "nameEn": "Carbonara",
+     "must": true
+    },
+    {
+     "name": "披萨",
+     "nameEn": "Pizza",
+     "must": true
+    },
+    {
+     "name": "千层面",
+     "nameEn": "Lasagna",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：卡邦尼意面、披萨、千层面",
+    "Google reviewers often mention: Carbonara, Pizza, Lasagna"
+   ]
+  },
+  {
+   "id": "ce-stamo-a-pens",
+   "name": "Ce Stamo a Pensà",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "罗马菜",
+   "address": "Via Leonina, 81, 00184 Roma RM, Italy",
+   "lat": 41.8946693,
+   "lng": 12.4914575,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": true
+    },
+    {
+     "name": "肉丸",
+     "nameEn": "Meatballs",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "经典",
+     "nameEn": "Classic",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "番茄腌猪脸肉意面",
+     "nameEn": "Amatriciana",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "薄荷开心果芝士胡椒粗面",
+     "nameEn": "Tonnarelli cacio e pepe with mint and pistachio",
+     "orig": "Tonnarelli Cacio Pepe Menta Pistac",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Roman",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 7247,
+    "checked": "2026-12",
+    "topics": [
+     "fried pizza (465)",
+     "arancini (94)",
+     "pasta alla zozzona (32)",
+     "eggplant parmigiana (33)",
+     "montanare (100)",
+     "chicken cutlet (16)",
+     "street food (70)",
+     "small space (50)",
+     "sandwiches (58)",
+     "free dessert (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ce%20Stamo%20a%20Pens%C3%A0%20Via%20Leonina%2C%2081%2C%2000184%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "Tasty fried pizza, scratch made pasta, and excellent service.",
+     "We love it, grate price, quality, size of dishes, and amazing people!"
+    ],
+    "quotesZh": [
+     "炸披萨好吃，现做意面，服务出色。",
+     "很喜欢，价格、品质、分量都好，人超棒！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Ce%20Stamo%20a%20Pens%C3%A0"
+   },
+   "dishesTopic": [
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：三明治",
+    "Google reviewers often mention: Sandwiches"
+   ]
+  },
+  {
    "id": "osteria-bacco",
    "name": "Osteria Bacco",
    "nameZh": "",
@@ -5722,15 +6900,43 @@
      "name": "布拉塔奶酪",
      "nameEn": "Burrata",
      "must": true
+    },
+    {
+     "name": "罗马炖牛尾",
+     "nameEn": "Roman oxtail stew",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "配松露酱",
+     "nameEn": "With truffle sauce",
+     "orig": "And Truffle Sauce",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "罗马式洋蓟",
+     "nameEn": "Roman-style artichoke",
+     "orig": "Artichoke Roman Style",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "杯装提拉米苏",
+     "nameEn": "Tiramisu in a glass",
+     "orig": "Tiramisu Im Glas Serviert",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：布拉塔奶酪",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Roman",
-    "note": "Google reviewers often mention: Burrata",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -5751,14 +6957,33 @@
      "burrata (8)",
      "Giovanni (9)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Trattoria%20Pizzeria%20Il%20Girasole%20Via%20del%20Boschetto%2C%2028%2C%2000184%20Roma%20RM%2C%20Italy"
+    "url": "https://www.google.com/maps/search/?api=1&query=Trattoria%20Pizzeria%20Il%20Girasole%20Via%20del%20Boschetto%2C%2028%2C%2000184%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "Live music (piano), fab service, food was delicious, my favourite meal in Rome.",
+     "Nice restaurant, I ordered a pizza with sausages and mushrooms."
+    ],
+    "quotesZh": [
+     "有钢琴现场演奏，服务好，菜好吃，在罗马最爱的一顿。",
+     "餐厅不错，点了香肠蘑菇披萨。"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Trattoria%20Pizzeria%20Il%20Girasole"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：布拉塔奶酪",
+    "Google reviewers often mention: Burrata"
+   ]
   },
   {
    "id": "pane-pane-vino-ar-vino",
@@ -5771,6 +6996,80 @@
    "lng": 12.4786972,
    "price": "€",
    "dishes": [
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": true
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤乳猪三明治",
+     "nameEn": "Porchetta panino",
+     "orig": "Panino Porchetta",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "千层面",
+     "nameEn": "Lasagna",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Spritz",
+     "nameEn": "Spritz",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Fast food",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 815,
+    "checked": "2026-12",
+    "topics": [
+     "porchetta (54)",
+     "focaccia (38)",
+     "spritz (23)",
+     "carbonara (30)",
+     "lasagna (13)",
+     "friendly owner (29)",
+     "fresh ingredients (28)",
+     "Roman pizza (5)",
+     "stuffed pizza (4)",
+     "Italian food (17)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Pane%20pane%20vino%20ar%20vino%20Via%20del%20Ges%C3%B9%2C%2084%2C%2000186%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "Small restaurant with very tasty food and afordable prices."
+    ],
+    "quotesZh": [
+     "小餐厅，菜很好吃，价格实惠。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Pane%20pane%20vino%20ar%20vino"
+   },
+   "dishesTopic": [
     {
      "name": "佛卡夏",
      "nameEn": "Focaccia",
@@ -5792,41 +7091,10 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：佛卡夏、Spritz、卡邦尼意面",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Fast food",
-    "note": "Google reviewers often mention: Focaccia, Spritz, Carbonara",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 815,
-    "checked": "2026-12",
-    "topics": [
-     "porchetta (54)",
-     "focaccia (38)",
-     "spritz (23)",
-     "carbonara (30)",
-     "lasagna (13)",
-     "friendly owner (29)",
-     "fresh ingredients (28)",
-     "Roman pizza (5)",
-     "stuffed pizza (4)",
-     "Italian food (17)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Pane%20pane%20vino%20ar%20vino%20Via%20del%20Ges%C3%B9%2C%2084%2C%2000186%20Roma%20RM%2C%20Italy"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Pane%20pane%20vino%20ar%20vino"
-   }
+   "noteTopic": [
+    "谷歌评论常提到：佛卡夏、Spritz、卡邦尼意面",
+    "Google reviewers often mention: Focaccia, Spritz, Carbonara"
+   ]
   },
   {
    "id": "taverna-dei-migliori",
@@ -5850,23 +7118,41 @@
      "must": true
     },
     {
-     "name": "卡邦尼意面",
-     "nameEn": "Carbonara",
-     "must": false
+     "name": "提拉米苏",
+     "nameEn": "Tiramisù",
+     "orig": "★ Tiramisù",
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "佛卡夏",
-     "nameEn": "Focaccia",
-     "must": false
+     "name": "加泰罗尼亚焦糖布丁",
+     "nameEn": "Crema Catalana",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "白四奶酪披萨",
+     "nameEn": "Quattro formaggi bianca",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "罗马火腿小牛肉卷",
+     "nameEn": "Saltimbocca alla romana",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：意式奶冻、土豆团子 Gnocchi、卡邦尼意面",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Italian",
-    "note": "Google reviewers often mention: Panna cotta, Gnocchi, Carbonara",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -5887,14 +7173,48 @@
      "carbonara (187)",
      "focaccia (9)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Taverna%20dei%20migliori%20Viale%20Manzoni%2C%20107%2C%2000185%20Roma%20RM%2C%20Italy"
+    "url": "https://www.google.com/maps/search/?api=1&query=Taverna%20dei%20migliori%20Viale%20Manzoni%2C%20107%2C%2000185%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "Great variety of dishes, I ordered pasta, pizza, salad and tiramisu.",
+     "Nice place, nice food, big portions, service was nice too, prices very good."
+    ],
+    "quotesZh": [
+     "菜式多，点了意面、披萨、沙拉和提拉米苏。",
+     "店好菜好，分量大，服务好，价格很好。"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Taverna%20dei%20migliori"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "意式奶冻",
+     "nameEn": "Panna cotta",
+     "must": true
+    },
+    {
+     "name": "土豆团子 Gnocchi",
+     "nameEn": "Gnocchi",
+     "must": true
+    },
+    {
+     "name": "卡邦尼意面",
+     "nameEn": "Carbonara",
+     "must": false
+    },
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：意式奶冻、土豆团子 Gnocchi、卡邦尼意面",
+    "Google reviewers often mention: Panna cotta, Gnocchi, Carbonara"
+   ]
   },
   {
    "id": "alle-fratte-di-trastevere",
@@ -6022,110 +7342,6 @@
    ]
   },
   {
-   "id": "klass-restaurant",
-   "name": "Klass Restaurant",
-   "nameZh": "",
-   "category": "local",
-   "cuisine": "餐厅",
-   "address": "Via in Arcione, 89, 00187 Roma RM, Italy",
-   "lat": 41.9017557,
-   "lng": 12.4854453,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "卡邦尼意面",
-     "nameEn": "Carbonara",
-     "must": true
-    },
-    {
-     "name": "提拉米苏",
-     "nameEn": "Tiramisu",
-     "must": true
-    },
-    {
-     "name": "千层面",
-     "nameEn": "Lasagna",
-     "must": false
-    },
-    {
-     "name": "烩饭",
-     "nameEn": "Risotto",
-     "must": false
-    },
-    {
-     "name": "披萨",
-     "nameEn": "Pizza",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：卡邦尼意面、提拉米苏、千层面",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Carbonara, Tiramisu, Lasagna",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 5109,
-    "checked": "2026-12",
-    "topics": [
-     "carbonara (183)",
-     "Ottaviano (41)",
-     "happy hour (53)",
-     "tiramisu (56)",
-     "lasagna (93)",
-     "outdoor seating (16)",
-     "risotto (105)",
-     "bruschetta (53)",
-     "friendly staff (176)",
-     "pizza (301)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Klass%20Restaurant%20Via%20in%20Arcione%2C%2089%2C%2000187%20Roma%20RM%2C%20Italy"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Klass%20Restaurant"
-   },
-   "dishesTopic": [
-    {
-     "name": "卡邦尼意面",
-     "nameEn": "Carbonara",
-     "must": true
-    },
-    {
-     "name": "提拉米苏",
-     "nameEn": "Tiramisu",
-     "must": true
-    },
-    {
-     "name": "千层面",
-     "nameEn": "Lasagna",
-     "must": false
-    },
-    {
-     "name": "烩饭",
-     "nameEn": "Risotto",
-     "must": false
-    },
-    {
-     "name": "披萨",
-     "nameEn": "Pizza",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：卡邦尼意面、提拉米苏、千层面",
-    "Google reviewers often mention: Carbonara, Tiramisu, Lasagna"
-   ]
-  },
-  {
    "id": "trattoria-della-stampa",
    "name": "Trattoria Della Stampa",
    "nameZh": "",
@@ -6188,937 +7404,6 @@
     "谷歌评论常提到：千层面",
     "Google reviewers often mention: Lasagna"
    ]
-  },
-  {
-   "id": "nerone",
-   "name": "Nerone",
-   "nameZh": "",
-   "category": "local",
-   "cuisine": "餐厅",
-   "address": "Via del Viminale, 7A, 00184 Roma RM, Italy",
-   "lat": 41.9010851,
-   "lng": 12.4968924,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "卡邦尼意面",
-     "nameEn": "Carbonara",
-     "must": true
-    },
-    {
-     "name": "意式奶冻",
-     "nameEn": "Panna cotta",
-     "must": true
-    },
-    {
-     "name": "提拉米苏",
-     "nameEn": "Tiramisu",
-     "must": false
-    },
-    {
-     "name": "千层面",
-     "nameEn": "Lasagna",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：卡邦尼意面、意式奶冻、提拉米苏",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Carbonara, Panna cotta, Tiramisu",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 4958,
-    "checked": "2026-12",
-    "topics": [
-     "carbonara (322)",
-     "limoncello (177)",
-     "outdoor seating (16)",
-     "panna cotta (133)",
-     "tiramisu (106)",
-     "live music (10)",
-     "Aglio e olio (72)",
-     "lasagna (118)",
-     "cacio e pepe (38)",
-     "pistachio tiramisu (35)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Nerone%20Via%20del%20Viminale%2C%207A%2C%2000184%20Roma%20RM%2C%20Italy"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Nerone"
-   },
-   "dishesTopic": [
-    {
-     "name": "卡邦尼意面",
-     "nameEn": "Carbonara",
-     "must": true
-    },
-    {
-     "name": "意式奶冻",
-     "nameEn": "Panna cotta",
-     "must": true
-    },
-    {
-     "name": "提拉米苏",
-     "nameEn": "Tiramisu",
-     "must": false
-    },
-    {
-     "name": "千层面",
-     "nameEn": "Lasagna",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：卡邦尼意面、意式奶冻、提拉米苏",
-    "Google reviewers often mention: Carbonara, Panna cotta, Tiramisu"
-   ]
-  },
-  {
-   "id": "rosemary-terra-e-sapori",
-   "name": "Rosemary terra e sapori",
-   "nameZh": "",
-   "category": "local",
-   "cuisine": "意大利菜",
-   "address": "V. Modena, 15, 00184 Roma RM, Italy",
-   "lat": 41.9019653,
-   "lng": 12.4940087,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "可颂",
-     "nameEn": "Croissant",
-     "must": true
-    },
-    {
-     "name": "松饼",
-     "nameEn": "Pancakes",
-     "must": true
-    }
-   ],
-   "note": "谷歌评论常提到：可颂、松饼",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Italian",
-    "note": "Google reviewers often mention: Croissant, Pancakes",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 3681,
-    "checked": "2026-12",
-    "topics": [
-     "onion jam (45)",
-     "omelette (138)",
-     "outdoor seating (8)",
-     "vegan options (86)",
-     "croissant (58)",
-     "pancakes (120)",
-     "gluten free options (49)",
-     "vegan cake (6)",
-     "homemade jam (6)",
-     "amatriciana (6)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Rosemary%20terra%20e%20sapori%20V.%20Modena%2C%2015%2C%2000184%20Roma%20RM%2C%20Italy"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Rosemary%20terra%20e%20sapori"
-   }
-  },
-  {
-   "id": "osteria-sant-uffizio-vatican",
-   "name": "Osteria Sant'Uffizio Vaticano",
-   "nameZh": "",
-   "category": "local",
-   "cuisine": "罗马菜",
-   "address": "Via delle Fornaci, 5, 00165 Roma RM, Italy",
-   "lat": 41.8998461,
-   "lng": 12.4565731,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "罗马披萨 Pinsa",
-     "nameEn": "Pinsa",
-     "must": true
-    }
-   ],
-   "note": "谷歌评论常提到：罗马披萨 Pinsa",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Roman",
-    "note": "Google reviewers often mention: Pinsa",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 744,
-    "checked": "2026-12",
-    "topics": [
-     "limoncello (13)",
-     "pinsa (14)",
-     "clean environment (40)",
-     "Jewish-style artichokes (9)",
-     "Proximity to the Vatican (8)",
-     "prosciutto pizza (2)",
-     "broccoli lasagna (2)",
-     "tongs (3)",
-     "supplì (14)",
-     "maritozzo (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Osteria%20Sant%27Uffizio%20Vaticano%20Via%20delle%20Fornaci%2C%205%2C%2000165%20Roma%20RM%2C%20Italy"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Osteria%20Sant%27Uffizio%20Vaticano"
-   },
-   "dishesTopic": [
-    {
-     "name": "罗马披萨 Pinsa",
-     "nameEn": "Pinsa",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：罗马披萨 Pinsa",
-    "Google reviewers often mention: Pinsa"
-   ]
-  },
-  {
-   "id": "masto-a-testaccio-i-roma",
-   "name": "MASTO a Testaccio I Roma",
-   "nameZh": "",
-   "category": "local",
-   "cuisine": "罗马菜",
-   "address": "Testaccio, Via Galvani, 39, 00153 Roma RM, Italy",
-   "lat": 41.8780751,
-   "lng": 12.4772719,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "巧克力舒芙蕾",
-     "nameEn": "Chocolate Souffle",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "冷肉奶酪拼盘",
-     "nameEn": "Cured meat & cheese board",
-     "orig": "Tagliere Di Salumi E Formaggi",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "布拉塔奶酪",
-     "nameEn": "Burrata",
-     "must": false
-    },
-    {
-     "name": "经典可可提拉米苏",
-     "nameEn": "Classic tiramisù",
-     "orig": "Tiramisu Classique Au Cacao",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "红葡萄酒",
-     "nameEn": "Red Wine",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Roman",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 2139,
-    "checked": "2026-12",
-    "topics": [
-     "gnocchi carbonara (24)",
-     "momo (23)",
-     "outdoor seating (13)",
-     "wine bar (30)",
-     "artichoke lasagna (12)",
-     "braised beef (13)",
-     "wine recommendation (27)",
-     "parmigiana (10)",
-     "burrata (6)",
-     "chocolate tasting (4)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=MASTO%20a%20Testaccio%20I%20Roma%20Testaccio%2C%20Via%20Galvani%2C%2039%2C%2000153%20Roma%20RM%2C%20Italy",
-    "quotes": [
-     "Great food , wine and enjoyed the company and service ."
-    ],
-    "quotesZh": [
-     "菜和酒都很好，服务也让人愉快。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20MASTO%20a%20Testaccio%20I%20Roma"
-   },
-   "dishesTopic": [
-    {
-     "name": "布拉塔奶酪",
-     "nameEn": "Burrata",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：布拉塔奶酪",
-    "Google reviewers often mention: Burrata"
-   ]
-  },
-  {
-   "id": "ristorante-anima-mia",
-   "name": "Ristorante Anima Mia",
-   "nameZh": "",
-   "category": "local",
-   "cuisine": "餐厅",
-   "address": "Via di Santa Maria dell'Anima, 56, 00186 Roma RM, Italy",
-   "lat": 41.8990015,
-   "lng": 12.4722005,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "提拉米苏",
-     "nameEn": "Tiramisu",
-     "must": true
-    },
-    {
-     "name": "卡邦尼意面",
-     "nameEn": "Carbonara",
-     "must": true
-    },
-    {
-     "name": "千层面",
-     "nameEn": "Lasagna",
-     "must": false
-    },
-    {
-     "name": "焦糖布丁",
-     "nameEn": "Crème brûlée",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：提拉米苏、卡邦尼意面、千层面",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Tiramisu, Carbonara, Lasagna",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 589,
-    "checked": "2026-12",
-    "topics": [
-     "tiramisu (23)",
-     "carbonara (20)",
-     "outdoor seating (4)",
-     "cacio e pepe (8)",
-     "lasagna (12)",
-     "Seafood pasta (6)",
-     "bruschetta (8)",
-     "crème brûlée (4)",
-     "Roman cuisine (11)",
-     "friendly staff (15)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Ristorante%20Anima%20Mia%20Via%20di%20Santa%20Maria%20dell%27Anima%2C%2056%2C%2000186%20Roma%20RM%2C%20Italy"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Ristorante%20Anima%20Mia"
-   }
-  },
-  {
-   "id": "ristorante-quinoa-roma",
-   "name": "Ristorante Quinoa Roma",
-   "nameZh": "",
-   "category": "local",
-   "cuisine": "餐厅",
-   "address": "Via Giuseppe Avezzana, 35, 00195 Roma RM, Italy",
-   "lat": 41.9157595,
-   "lng": 12.4667751,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "泰式炒河粉",
-     "nameEn": "Pad thai",
-     "must": true
-    }
-   ],
-   "note": "谷歌评论常提到：泰式炒河粉",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Pad thai",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.9,
-    "count": 256,
-    "checked": "2026-12",
-    "topics": [
-     "pad thai (23)",
-     "gluten-free (51)",
-     "soft music (3)",
-     "Ideal for celiacs (22)",
-     "vegan options (25)",
-     "outdoor seating (3)",
-     "chicken curry (7)",
-     "friendly staff (33)",
-     "background music (11)",
-     "Vietnamese spring rolls (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Ristorante%20Quinoa%20Roma%20Via%20Giuseppe%20Avezzana%2C%2035%2C%2000195%20Roma%20RM%2C%20Italy"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Ristorante%20Quinoa%20Roma"
-   },
-   "dishesTopic": [
-    {
-     "name": "泰式炒河粉",
-     "nameEn": "Pad thai",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：泰式炒河粉",
-    "Google reviewers often mention: Pad thai"
-   ]
-  },
-  {
-   "id": "alla-rampa",
-   "name": "Alla Rampa",
-   "nameZh": "",
-   "category": "local",
-   "cuisine": "罗马菜",
-   "address": "Piazza Mignanelli, 18, 00187 Roma RM, Italy",
-   "lat": 41.9053261,
-   "lng": 12.4834001,
-   "price": "€€€",
-   "dishes": [
-    {
-     "name": "烩饭",
-     "nameEn": "Risotto",
-     "must": true
-    }
-   ],
-   "note": "谷歌评论常提到：烩饭",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Roman",
-    "note": "Google reviewers often mention: Risotto",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 14715,
-    "checked": "2026-12",
-    "topics": [
-     "Michelangelo (784)",
-     "proximity to Piazza di Spagna (28)",
-     "outdoor seating (33)",
-     "tourist trap (73)",
-     "Roman-style artichokes (20)",
-     "profiteroles (11)",
-     "Michele (16)",
-     "wine recommendations (13)",
-     "risotto (17)",
-     "central location (25)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Alla%20Rampa%20Piazza%20Mignanelli%2C%2018%2C%2000187%20Roma%20RM%2C%20Italy"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Alla%20Rampa"
-   }
-  },
-  {
-   "id": "origano-campo-de-fiori",
-   "name": "Origano Campo De' Fiori",
-   "nameZh": "",
-   "category": "local",
-   "cuisine": "餐厅",
-   "address": "Largo dei Chiavari, 84, 00186 Roma RM, Italy",
-   "lat": 41.8962888,
-   "lng": 12.4739083,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "卡邦尼意面",
-     "nameEn": "Carbonara",
-     "must": true
-    },
-    {
-     "name": "纯素披萨",
-     "nameEn": "Vegan pizza",
-     "must": true
-    },
-    {
-     "name": "那不勒斯披萨",
-     "nameEn": "Neapolitan pizza",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：卡邦尼意面、纯素披萨、那不勒斯披萨",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Carbonara, Vegan pizza, Neapolitan pizza",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 4155,
-    "checked": "2026-12",
-    "topics": [
-     "vegan options, mentioned in 1,198 reviews",
-     "carbonara (276)",
-     "outdoor seating (24)",
-     "vegan pizza (83)",
-     "cacio e pepe (67)",
-     "Neapolitan pizza (51)",
-     "Ⓥ Vegan Tiramisu (64)",
-     "Amatriciana (55)",
-     "vegan lasagna (48)",
-     "friendly staff (190)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Origano%20Campo%20De%27%20Fiori%20Largo%20dei%20Chiavari%2C%2084%2C%2000186%20Roma%20RM%2C%20Italy"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Origano%20Campo%20De%27%20Fiori"
-   },
-   "dishesTopic": [
-    {
-     "name": "卡邦尼意面",
-     "nameEn": "Carbonara",
-     "must": true
-    },
-    {
-     "name": "纯素披萨",
-     "nameEn": "Vegan pizza",
-     "must": true
-    },
-    {
-     "name": "那不勒斯披萨",
-     "nameEn": "Neapolitan pizza",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：卡邦尼意面、纯素披萨、那不勒斯披萨",
-    "Google reviewers often mention: Carbonara, Vegan pizza, Neapolitan pizza"
-   ]
-  },
-  {
-   "id": "dalessandro-in-trevi",
-   "name": "D’alessandro in Trevi",
-   "nameZh": "",
-   "category": "local",
-   "cuisine": "罗马菜",
-   "address": "Via in Arcione, 85, 00187 Roma RM, Italy",
-   "lat": 41.9017683,
-   "lng": 12.4854875,
-   "price": "€€€",
-   "dishes": [
-    {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
-    }
-   ],
-   "note": "谷歌 4.6 分（3,757 条评价）",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Roman",
-    "note": "Google 4.6 (3,757 reviews)",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 3757,
-    "checked": "2026-12",
-    "topics": [
-     "T-bone steak (21)",
-     "Roman pizza (20)",
-     "Alessandro (4)",
-     "friendly owner (27)",
-     "Aperol (4)",
-     "Florentine steak (13)",
-     "supplì (18)",
-     "Meat quality (6)",
-     "roasted potatoes (5)",
-     "tagliata (5)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=D%E2%80%99alessandro%20in%20Trevi%20Via%20in%20Arcione%2C%2085%2C%2000187%20Roma%20RM%2C%20Italy"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20D%E2%80%99alessandro%20in%20Trevi"
-   },
-   "dishesTopic": [
-    {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌 4.6 分（3,757 条评价）",
-    "Google 4.6 (3,757 reviews)"
-   ]
-  },
-  {
-   "id": "vii-coorte",
-   "name": "VII Coorte",
-   "nameZh": "",
-   "category": "local",
-   "cuisine": "餐厅",
-   "address": "P.za Sidney Sonnino, 29, 00153 Roma RM, Italy",
-   "lat": 41.8888955,
-   "lng": 12.4743525,
-   "price": "€€€",
-   "dishes": [
-    {
-     "name": "章鱼",
-     "nameEn": "Octopus",
-     "must": true
-    }
-   ],
-   "note": "谷歌评论常提到：章鱼",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Octopus",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 1682,
-    "checked": "2026-12",
-    "topics": [
-     "terrace (224)",
-     "Sicilian cannolo (43)",
-     "outdoor terrace (12)",
-     "Sicilian cuisine (83)",
-     "octopus (51)",
-     "ravioli (25)",
-     "wine list (71)",
-     "Seafood Amatriciana (12)",
-     "Porchetta-Style Tuna (9)",
-     "fresh fish (23)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=VII%20Coorte%20P.za%20Sidney%20Sonnino%2C%2029%2C%2000153%20Roma%20RM%2C%20Italy"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20VII%20Coorte"
-   }
-  },
-  {
-   "id": "interno-92",
-   "name": "Interno 92",
-   "nameZh": "",
-   "category": "local",
-   "cuisine": "罗马菜",
-   "address": "Borgo Vittorio, 92, 00193 Roma RM, Italy",
-   "lat": 41.9043241,
-   "lng": 12.4606412,
-   "price": "€€€",
-   "dishes": [
-    {
-     "name": "鞑靼生牛肉",
-     "nameEn": "Tartare",
-     "must": true
-    },
-    {
-     "name": "生牛肉片",
-     "nameEn": "Carpaccio",
-     "must": true
-    },
-    {
-     "name": "西西里奶酪卷",
-     "nameEn": "Cannoli",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：鞑靼生牛肉、生牛肉片、西西里奶酪卷",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Roman",
-    "note": "Google reviewers often mention: Tartare, Carpaccio, Cannoli",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 1606,
-    "checked": "2026-12",
-    "topics": [
-     "T-bone steak (37)",
-     "tartare (24)",
-     "Spaghetti alla Gricia (38)",
-     "carpaccio (28)",
-     "Proximity to the Vatican (13)",
-     "Florentine steak (6)",
-     "cannoli (6)",
-     "hazelnut tiramisu (4)",
-     "tiramisu presentation (3)",
-     "Meat quality (12)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Interno%2092%20Borgo%20Vittorio%2C%2092%2C%2000193%20Roma%20RM%2C%20Italy"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Interno%2092"
-   },
-   "dishesTopic": [
-    {
-     "name": "鞑靼生牛肉",
-     "nameEn": "Tartare",
-     "must": true
-    },
-    {
-     "name": "生牛肉片",
-     "nameEn": "Carpaccio",
-     "must": true
-    },
-    {
-     "name": "西西里奶酪卷",
-     "nameEn": "Cannoli",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：鞑靼生牛肉、生牛肉片、西西里奶酪卷",
-    "Google reviewers often mention: Tartare, Carpaccio, Cannoli"
-   ]
-  },
-  {
-   "id": "sbracio",
-   "name": "Sbracio",
-   "nameZh": "",
-   "category": "local",
-   "cuisine": "意大利菜",
-   "address": "Via Enrico Fermi, 142, 00146 Roma RM, Italy",
-   "lat": 41.8648575,
-   "lng": 12.4737001,
-   "price": "€€€€",
-   "dishes": [
-    {
-     "name": "煎饺",
-     "nameEn": "Gyoza",
-     "must": true
-    },
-    {
-     "name": "鞑靼生牛肉",
-     "nameEn": "Tartare",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：煎饺、鞑靼生牛肉",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Italian",
-    "note": "Google reviewers often mention: Gyoza, Tartare",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 575,
-    "checked": "2026-12",
-    "topics": [
-     "picanha (15)",
-     "supplì (17)",
-     "escarole (3)",
-     "rib steak (8)",
-     "gyoza (9)",
-     "picanha carpaccio (6)",
-     "Embers (60)",
-     "Meat quality (14)",
-     "Black Angus rib steak (3)",
-     "tartare (4)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Sbracio%20Via%20Enrico%20Fermi%2C%20142%2C%2000146%20Roma%20RM%2C%20Italy"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Sbracio"
-   },
-   "dishesTopic": [
-    {
-     "name": "煎饺",
-     "nameEn": "Gyoza",
-     "must": true
-    },
-    {
-     "name": "鞑靼生牛肉",
-     "nameEn": "Tartare",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：煎饺、鞑靼生牛肉",
-    "Google reviewers often mention: Gyoza, Tartare"
-   ]
-  },
-  {
-   "id": "osteria-da-fortunata-pantheo",
-   "name": "Il Bacaro",
-   "nameZh": "",
-   "category": "local",
-   "cuisine": "餐厅",
-   "address": "Via degli Spagnoli, 27, 00186 Roma RM, Italy",
-   "lat": 41.9009798,
-   "lng": 12.4753541,
-   "price": "€€€",
-   "dishes": [
-    {
-     "name": "提拉米苏",
-     "nameEn": "Tiramisu",
-     "must": true
-    },
-    {
-     "name": "葡萄酒",
-     "nameEn": "Wine",
-     "must": true
-    },
-    {
-     "name": "土豆团子 Gnocchi",
-     "nameEn": "Gnocchi",
-     "must": false
-    },
-    {
-     "name": "鞑靼生牛肉",
-     "nameEn": "Tartare",
-     "must": false
-    },
-    {
-     "name": "生牛肉片",
-     "nameEn": "Carpaccio",
-     "must": false
-    }
-   ],
-   "note": "谷歌评论常提到：提拉米苏、葡萄酒、土豆团子 Gnocchi",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Tiramisu, Wine, Gnocchi",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.4,
-    "count": 1066,
-    "checked": "2026-12",
-    "topics": [
-     "Truffle Carbonara (19)",
-     "tiramisu (16)",
-     "outdoor seating (10)",
-     "wine (152)",
-     "gnocchi (14)",
-     "Roman cuisine (17)",
-     "tartare (5)",
-     "carpaccio (4)",
-     "wine pairing (6)",
-     "friendly staff (20)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Il%20Bacaro%20Via%20degli%20Spagnoli%2C%2027%2C%2000186%20Roma%20RM%2C%20Italy"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Il%20Bacaro"
-   }
   },
   {
    "id": "m-green-t",
@@ -8438,314 +8723,6 @@
    "noteTopic": [
     "谷歌评论常提到：麻薯",
     "Google reviewers often mention: Mochi"
-   ]
-  },
-  {
-   "id": "ristorante-old-chengdu-risto",
-   "name": "Ristorante Old Chengdu - ristorante cinese Sichuan",
-   "nameZh": "",
-   "category": "chinese",
-   "cuisine": "中餐",
-   "address": "Via Otranto, 3, 00192 Roma RM, Italy",
-   "lat": 41.9094005,
-   "lng": 12.4569689,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "麻婆豆腐",
-     "nameEn": "Mapo tofu",
-     "must": true
-    },
-    {
-     "name": "回锅肉",
-     "nameEn": "Twice-cooked pork",
-     "must": true
-    },
-    {
-     "name": "四川麻辣豆腐面",
-     "nameEn": "Spicy Sichuan Tofu and Noodles",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "四川烤鱼",
-     "nameEn": "Sichuan Grilled Fish",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "口水鸡",
-     "nameEn": "Mouthwatering chicken",
-     "orig": "口水鸡",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "大盘鸡",
-     "nameEn": "Big Plate Chicken",
-     "must": false
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Chinese",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.5,
-    "count": 1494,
-    "checked": "2026-12",
-    "topics": [
-     "Sichuan cuisine (114)",
-     "Mouthwatering Chicken (37)",
-     "Cold noodles with shredded chicken (26)",
-     "Maoxiewang (16)",
-     "Pork intestines (16)",
-     "Mapo tofu (13)",
-     "Twice-cooked pork (10)",
-     "Hot and Sour Noodles (9)",
-     "Big Plate Chicken (7)",
-     "Dry Pot Bullfrog (6)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Ristorante%20Old%20Chengdu%20-%20ristorante%20cinese%20Sichuan%20Via%20Otranto%2C%203%2C%2000192%20Roma%20RM%2C%20Italy",
-    "quotes": [
-     "The twice-cooked pork was so dry, and tasted worse than overcooked bacon.",
-     "A solid variety of dishes from noodles, soups, dumplings and even sushi."
-    ],
-    "quotesZh": [
-     "回锅肉太干，比煎过头的培根还难吃。",
-     "面、汤、饺子甚至寿司，选择很丰富。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Ristorante%20Old%20Chengdu%20-%20ristorante%20cinese%20Sichuan"
-   },
-   "dishesTopic": [
-    {
-     "name": "麻婆豆腐",
-     "nameEn": "Mapo tofu",
-     "must": true
-    },
-    {
-     "name": "回锅肉",
-     "nameEn": "Twice-cooked pork",
-     "must": true
-    },
-    {
-     "name": "大盘鸡",
-     "nameEn": "Big Plate Chicken",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：麻婆豆腐、回锅肉、大盘鸡",
-    "Google reviewers often mention: Mapo tofu, Twice-cooked pork, Big Plate Chicken"
-   ]
-  },
-  {
-   "id": "de-zhuang-hot-pot",
-   "name": "De Zhuang hot pot",
-   "nameZh": "",
-   "category": "chinese",
-   "cuisine": "火锅",
-   "address": "Via di S. Vito, 15, 00185 Roma RM, Italy",
-   "lat": 41.8956721,
-   "lng": 12.5017776,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "手工面",
-     "nameEn": "Handmade noodles",
-     "must": false
-    },
-    {
-     "name": "面条",
-     "nameEn": "Noodles",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "麻辣牛肉汤",
-     "nameEn": "Spicy Beef Broth",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "麻辣火锅",
-     "nameEn": "Spicy hot pot",
-     "orig": "Hot Pot Chilli",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "羊肉",
-     "nameEn": "Lamb",
-     "orig": "Carne Di Agnello",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Hot pot",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.5,
-    "count": 631,
-    "checked": "2026-12",
-    "topics": [
-     "broths (66)",
-     "friendly staff (71)",
-     "authentic hotpot (5)",
-     "ossobuco broth (4)",
-     "handmade noodles (5)",
-     "spicy broth (6)",
-     "Sichuan cuisine (5)",
-     "mushroom broth (2)",
-     "sauce bar (2)",
-     "cozy place (8)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=De%20Zhuang%20hot%20pot%20Via%20di%20S.%20Vito%2C%2015%2C%2000185%20Roma%20RM%2C%20Italy",
-    "quotes": [
-     "Wonderful atmosphere, lovely service and high-quality food :)",
-     "Also the meat portion was pretty small for the price."
-    ],
-    "quotesZh": [
-     "氛围很好，服务亲切，菜品质量高 :)",
-     "而且以这个价格，肉的分量偏少。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20De%20Zhuang%20hot%20pot"
-   },
-   "dishesTopic": [
-    {
-     "name": "手工面",
-     "nameEn": "Handmade noodles",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：手工面",
-    "Google reviewers often mention: Handmade noodles"
-   ]
-  },
-  {
-   "id": "hotpot-shudaxia",
-   "name": "HotPot Shudaxia",
-   "nameZh": "",
-   "category": "chinese",
-   "cuisine": "火锅",
-   "address": "Via Ostiense, 81c, 00154 Roma RM, Italy",
-   "lat": 41.871476,
-   "lng": 12.4802613,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "火锅",
-     "nameEn": "Hot Pot",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "面条",
-     "nameEn": "Noodles",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "招牌火锅汤底",
-     "nameEn": "House hot pot broth",
-     "orig": "Dragon Hot Pot Soup Base",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "慕斯蛋糕",
-     "nameEn": "Mousse cake",
-     "orig": "Mousse Cake Dessert",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Hot pot",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.4,
-    "count": 248,
-    "checked": "2026-12",
-    "topics": [
-     "all-you-can-eat option (9)",
-     "hot pot option (4)",
-     "broth (35)",
-     "friendly staff (26)",
-     "chicken and mushroom broth (3)",
-     "generous portions (5)",
-     "spicy broth (3)",
-     "ravioli (7)",
-     "custom sauce (2)",
-     "very well-kept (3)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=HotPot%20Shudaxia%20Via%20Ostiense%2C%2081c%2C%2000154%20Roma%20RM%2C%20Italy",
-    "quotes": [
-     "Spacious restaurant with a great food and a nice authentic atmosphere.",
-     "Overwhelmingly good experience, delicious food and a value that is hard to beat!"
-    ],
-    "quotesZh": [
-     "餐厅宽敞，菜好吃，氛围地道。",
-     "体验好得惊人，菜好吃，性价比难以超越！"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20HotPot%20Shudaxia"
-   },
-   "dishesTopic": [
-    {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌 4.4 分（248 条评价）",
-    "Google 4.4 (248 reviews)"
    ]
   },
   {
@@ -10073,419 +10050,6 @@
    "noteTopic": [
     "谷歌评论常提到：炸鸡、韩式海鲜辣汤面",
     "Google reviewers often mention: Fried chicken, Jjamppong"
-   ]
-  },
-  {
-   "id": "starbaps",
-   "name": "StarBaps",
-   "nameZh": "",
-   "category": "japanese",
-   "cuisine": "韩餐",
-   "address": "Via di S. Maria Maggiore, 116, 00184 Roma RM, Italy",
-   "lat": 41.8973787,
-   "lng": 12.4956008,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "辣炒年糕",
-     "nameEn": "Tteokbokki",
-     "must": true
-    },
-    {
-     "name": "石锅拌饭",
-     "nameEn": "Bibimbap",
-     "must": true
-    },
-    {
-     "name": "炒年糕",
-     "nameEn": "Tteokbokki",
-     "orig": "tok pokki 떡볶이",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "烤牛肉饭盒",
-     "nameEn": "Bulgogi box",
-     "orig": "bulgogi 불고기 box",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "乌冬面",
-     "nameEn": "Udon",
-     "must": false
-    },
-    {
-     "name": "韩式水冷面",
-     "nameEn": "Mul-naengmyeon cold noodles",
-     "orig": "Mull Nengmon Water Noodle",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Korean",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 1474,
-    "checked": "2026-12",
-    "topics": [
-     "Tteokbokki (280)",
-     "Bibimbap (210)",
-     "Udon (67)",
-     "Bulgogi set meal (36)",
-     "Mul-naengmyeon (28)",
-     "fried ravioli (7)",
-     "Friendly owner (109)",
-     "vegetarian bibimbap (5)",
-     "Cold noodles (32)",
-     "Italian food (36)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=StarBaps%20Via%20di%20S.%20Maria%20Maggiore%2C%20116%2C%2000184%20Roma%20RM%2C%20Italy",
-    "quotes": [
-     "Good service, cozy small place and delicious korean food😋",
-     "The portion was filling, the sauce was great, and everything tasted balanced."
-    ],
-    "quotesZh": [
-     "服务好，小店温馨，韩国菜好吃😋",
-     "分量够饱，酱汁很棒，味道平衡。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20StarBaps"
-   },
-   "dishesTopic": [
-    {
-     "name": "辣炒年糕",
-     "nameEn": "Tteokbokki",
-     "must": true
-    },
-    {
-     "name": "石锅拌饭",
-     "nameEn": "Bibimbap",
-     "must": true
-    },
-    {
-     "name": "乌冬面",
-     "nameEn": "Udon",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：辣炒年糕、石锅拌饭、乌冬面",
-    "Google reviewers often mention: Tteokbokki, Bibimbap, Udon"
-   ]
-  },
-  {
-   "id": "komi-ramen-izakaya",
-   "name": "Komi Ramen&izakaya",
-   "nameZh": "",
-   "category": "japanese",
-   "cuisine": "拉面",
-   "address": "Via Tiburtina, 565, 00157 Roma RM, Italy",
-   "lat": 41.908886,
-   "lng": 12.5437427,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "泡菜",
-     "nameEn": "Kimchi",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "海鲜拉面",
-     "nameEn": "Seafood ramen",
-     "orig": "Kaisen Ramen",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "刈包",
-     "nameEn": "Bao",
-     "orig": "Bao Bao",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "鸣门卷拉面",
-     "nameEn": "Naruto ramen",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "章鱼烧",
-     "nameEn": "Takoyaki",
-     "must": false
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Ramen",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 1319,
-    "checked": "2026-12",
-    "topics": [
-     "Naruto ramen (21)",
-     "gluten-free options (12)",
-     "ravioli (88)",
-     "friendly staff (103)",
-     "anime theme (8)",
-     "mixed ravioli (5)",
-     "cozy place (23)",
-     "dango (5)",
-     "takoyaki (6)",
-     "Grilled Ravioli (4)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Komi%20Ramen%26izakaya%20Via%20Tiburtina%2C%20565%2C%2000157%20Roma%20RM%2C%20Italy",
-    "quotes": [
-     "The menu offers a nice variety, and the price-to-quality ratio is excellent.",
-     "The best place to eat Japanese food in Roma."
-    ],
-    "quotesZh": [
-     "菜单选择丰富，性价比很高。",
-     "罗马吃日料最好的地方。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Komi%20Ramen%26izakaya"
-   },
-   "dishesTopic": [
-    {
-     "name": "章鱼烧",
-     "nameEn": "Takoyaki",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：章鱼烧",
-    "Google reviewers often mention: Takoyaki"
-   ]
-  },
-  {
-   "id": "ph-vit-vietnamese-restaurant",
-   "name": "Phở Việt - Vietnamese Restaurant",
-   "nameZh": "",
-   "category": "japanese",
-   "cuisine": "越南菜",
-   "address": "Via Daniele Manin, 59, 00185 Roma RM, Italy",
-   "lat": 41.899101,
-   "lng": 12.4992339,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "鸡肉虾咖喱饭",
-     "nameEn": "Chicken & prawn curry rice",
-     "orig": "Cơm Cà Ri Gà Tôm",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "顺化牛肉粉",
-     "nameEn": "Bún bò Huế",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "鸡肉鲜虾春卷",
-     "nameEn": "Prawn & chicken summer rolls",
-     "orig": "Gỏi Cuốn Tôm Gà",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "甜酱牛肉饭",
-     "nameEn": "Sweet beef rice",
-     "orig": "Cơm Bò Ngọt",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "越南冰茶",
-     "nameEn": "Vietnamese iced tea",
-     "orig": "Trà Đá",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Vietnamese",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 1091,
-    "checked": "2026-12",
-    "topics": [
-     "Bun cha (36)",
-     "QR code ordering (29)",
-     "authentic pho (5)",
-     "Pho Bo Tai (4)",
-     "Bun bo Hue (15)",
-     "Spicy rice noodles (4)",
-     "Lychee rose tea (3)",
-     "Rice noodle taste (3)",
-     "pho broth (14)",
-     "Iced tea (4)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Ph%E1%BB%9F%20Vi%E1%BB%87t%20-%20Vietnamese%20Restaurant%20Via%20Daniele%20Manin%2C%2059%2C%2000185%20Roma%20RM%2C%20Italy",
-    "quotes": [
-     "Great tasty food and drinks, nice atmosphere, and good service.",
-     "Portion is a bit small, soup is too oily, beef ball not well made/cooked."
-    ],
-    "quotesZh": [
-     "菜和饮品好吃，氛围好，服务好。",
-     "分量小，汤太油，牛肉丸做得不好。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Ph%E1%BB%9F%20Vi%E1%BB%87t%20-%20Vietnamese%20Restaurant"
-   },
-   "dishesTopic": [
-    {
-     "name": "冰茶",
-     "nameEn": "Iced tea",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：冰茶",
-    "Google reviewers often mention: Iced tea"
-   ]
-  },
-  {
-   "id": "ram-sushi-naturale-italiano",
-   "name": "Ramè Sushi Naturale Italiano",
-   "nameZh": "",
-   "category": "japanese",
-   "cuisine": "寿司",
-   "address": "Via Folco Portinari, 33, 00151 Roma RM, Italy",
-   "lat": 41.8686091,
-   "lng": 12.4492242,
-   "price": "€€€",
-   "dishes": [
-    {
-     "name": "品鉴套餐",
-     "nameEn": "Tasting menu",
-     "must": true
-    },
-    {
-     "name": "三文鱼握寿司配腰果",
-     "nameEn": "Salmon nigiri with cashews",
-     "orig": "Nigiri Di Salmone Con Anacardi Tos",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "招牌里卷",
-     "nameEn": "House uramaki",
-     "orig": "Uramaki Sessantotto",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "三文鱼刺身",
-     "nameEn": "Salmon sashimi",
-     "orig": "Sashimi Salmone",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "招牌散寿司",
-     "nameEn": "House chirashi",
-     "orig": "Chirashi Dodici",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Sushi",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 394,
-    "checked": "2026-12",
-    "topics": [
-     "uramaki (12)",
-     "super fresh fish (14)",
-     "cozy atmosphere (22)",
-     "gluten-free (26)",
-     "nigiri tasting (5)",
-     "gluten-free ramen (5)",
-     "gluten-free sushi (5)",
-     "tasting menu (12)",
-     "gluten-free gyoza (2)",
-     "Onigiri (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Ram%C3%A8%20Sushi%20Naturale%20Italiano%20Via%20Folco%20Portinari%2C%2033%2C%2000151%20Roma%20RM%2C%20Italy",
-    "quotes": [
-     "When art meets food, best sushi and fusion I ever tasted"
-    ],
-    "quotesZh": [
-     "艺术与美食的结合，吃过最好的寿司和融合菜。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Ram%C3%A8%20Sushi%20Naturale%20Italiano"
-   },
-   "dishesTopic": [
-    {
-     "name": "品鉴套餐",
-     "nameEn": "Tasting menu",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：品鉴套餐",
-    "Google reviewers often mention: Tasting menu"
    ]
   },
   {
@@ -11885,6 +11449,117 @@
    ]
   },
   {
+   "id": "carre-monti",
+   "name": "Carre monti",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "小酒馆 Bistro",
+   "address": "Via Giovanni Lanza, 132, 00184 Roma RM, Italy",
+   "lat": 41.894947,
+   "lng": 12.4983329,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "法式咸派",
+     "nameEn": "Quiche",
+     "must": true
+    },
+    {
+     "name": "酥皮点心",
+     "nameEn": "Pastry",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "咖啡配糕点可颂",
+     "nameEn": "Coffee with pastries and croissants",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bistro",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 927,
+    "checked": "2026-12",
+    "topics": [
+     "croissants (67)",
+     "Aperitivo (24)",
+     "quiche (10)",
+     "Aperol Spritz with Ice (13)",
+     "pastries (22)",
+     "focaccia (5)",
+     "pain au chocolat (3)",
+     "panini (4)",
+     "italian coffee (2)",
+     "sandwiches (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Carre%20monti%20Via%20Giovanni%20Lanza%2C%20132%2C%2000184%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "Really nice vibe, authentic design, tasty pastry and coffee & decent prices",
+     "Friendly service, very good croissants and pastries for breakfast."
+    ],
+    "quotesZh": [
+     "氛围好，装修地道，糕点咖啡好吃，价格合理。",
+     "服务友好，早餐的可颂和糕点很好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Carre%20monti"
+   },
+   "dishesTopic": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "法式咸派",
+     "nameEn": "Quiche",
+     "must": true
+    },
+    {
+     "name": "酥皮点心",
+     "nameEn": "Pastries",
+     "must": false
+    },
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": false
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可颂、法式咸派、酥皮点心",
+    "Google reviewers often mention: Croissants, Quiche, Pastries"
+   ]
+  },
+  {
    "id": "vrindaa-restaurant-and-food-",
    "name": "Vrindaa Restaurant and Food Studio",
    "nameZh": "",
@@ -12202,159 +11877,44 @@
    ]
   },
   {
-   "id": "impact-prime",
-   "name": "Impact Prime",
+   "id": "gelateria-artigianale-sweet-",
+   "name": "Gelateria Artigianale Sweet Life - Artisan Family Tradition since 1920\"",
    "nameZh": "",
-   "category": "world",
-   "cuisine": "牛排馆",
-   "address": "Viale Maresciallo Pilsudski, 86, 00197 Roma RM, Italy",
-   "lat": 41.9285259,
-   "lng": 12.478384,
+   "category": "cafe",
+   "cuisine": "冰淇淋店",
+   "address": "Corso Vittorio Emanuele II, 270, 00186 Roma RM, Italy",
+   "lat": 41.8980694,
+   "lng": 12.468233,
    "price": "€€",
    "dishes": [
     {
-     "name": "三明治",
-     "nameEn": "Sandwiches",
+     "name": "西西里奶酪卷",
+     "nameEn": "Cannoli",
      "must": true
     },
     {
-     "name": "压扁汉堡",
-     "nameEn": "Smash Burger",
+     "name": "马卡龙",
+     "nameEn": "Macarons",
      "must": true
     },
     {
-     "name": "招牌玉米片",
-     "nameEn": "House nachos",
-     "orig": "Impact Nachos",
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "orig": null,
      "must": true,
      "src": "menu"
     },
     {
-     "name": "意式切片牛排",
-     "nameEn": "Tagliata",
-     "orig": "Tagliata 3d",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "萨赫蛋糕",
-     "nameEn": "Sachertorte",
-     "orig": "Sacher",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "手撕猪肉",
-     "nameEn": "Pulled pork",
-     "must": false
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Steak house",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 3863,
-    "checked": "2026-12",
-    "topics": [
-     "vegan options (202)",
-     "Tagliata 3D (64)",
-     "dim lighting (7)",
-     "plant-based meat (44)",
-     "tagliata (232)",
-     "sandwiches (150)",
-     "friendly staff (386)",
-     "Smash Burger (22)",
-     "pulled pork (10)",
-     "proximity to the auditorium (11)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Impact%20Prime%20Viale%20Maresciallo%20Pilsudski%2C%2086%2C%2000197%20Roma%20RM%2C%20Italy",
-    "quotes": [
-     "Good place for vegan food and they also have gluten free options available",
-     "Ordered cheesy redefine burger and tasty basket"
-    ],
-    "quotesZh": [
-     "适合吃纯素，也有无麸质选项。",
-     "点了芝士汉堡和小吃篮。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Impact%20Prime"
-   },
-   "dishesTopic": [
-    {
-     "name": "三明治",
-     "nameEn": "Sandwiches",
-     "must": true
-    },
-    {
-     "name": "压扁汉堡",
-     "nameEn": "Smash Burger",
-     "must": true
-    },
-    {
-     "name": "手撕猪肉",
-     "nameEn": "Pulled pork",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：三明治、压扁汉堡、手撕猪肉",
-    "Google reviewers often mention: Sandwiches, Smash Burger, Pulled pork"
-   ]
-  },
-  {
-   "id": "shawarma-royal",
-   "name": "Shawarma Royal",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "叙利亚菜",
-   "address": "Via Tiburtina, 578, 00159 Roma RM, Italy",
-   "lat": 41.9084637,
-   "lng": 12.5436317,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "烤肉",
-     "nameEn": "Kebab",
-     "must": true
-    },
-    {
-     "name": "小牛肉沙威玛卷饼",
-     "nameEn": "Veal shawarma piadina",
-     "orig": "Piadina Shawarma Medio Di Vitello",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "沙威玛拼盘",
-     "nameEn": "Shawarma Plate",
+     "name": "手工冰淇淋",
+     "nameEn": "Artisanal gelato",
      "orig": null,
      "must": false,
      "src": "menu"
     },
     {
-     "name": "皇家沙威玛",
-     "nameEn": "Shawarma Royal",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "中份烤肉",
-     "nameEn": "Medium kebab",
-     "orig": "Kebab Medio",
+     "name": "冰淇淋",
+     "nameEn": "Ice cream",
+     "orig": "Glaces",
      "must": false,
      "src": "menu"
     }
@@ -12364,417 +11924,59 @@
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Syrian",
+    "cuisine": "Ice cream shop",
     "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
    },
    "google": {
-    "rating": 4.8,
-    "count": 716,
+    "rating": 4.9,
+    "count": 4933,
     "checked": "2026-12",
     "topics": [
-     "piadina (26)",
-     "kebab (158)",
-     "clean environment (4)",
-     "spit roast (5)",
-     "Chicken curry with rice (3)",
-     "friendly staff (60)",
-     "artisanal kebab (3)",
-     "homemade falafel (3)",
-     "quality meat (16)",
-     "Syrian hot food counter (2)"
+     "gelato, mentioned in 1,008 reviews",
+     "cannoli (90)",
+     "dark chocolate gelato (63)",
+     "free samples (50)",
+     "macarons (33)",
+     "pistachio gelato (35)",
+     "artisanal ice cream (24)",
+     "creamy gelato (19)",
+     "kind staff (170)",
+     "crepes (61)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Shawarma%20Royal%20Via%20Tiburtina%2C%20578%2C%2000159%20Roma%20RM%2C%20Italy",
+    "url": "https://www.google.com/maps/search/?api=1&query=Gelateria%20Artigianale%20Sweet%20Life%20-%20Artisan%20Family%20Tradition%20since%201920%22%20Corso%20Vittorio%20Emanuele%20II%2C%20270%2C%2000186%20Roma%20RM%2C%20Italy",
     "quotes": [
-     "Food is delicious, high quality service, and the atmosphere is quite cozy.",
-     "Friendly english speaking staff, fresh ingredients and delicious food"
+     "Perfect ice cream, very kind owner, gave us some tasting, perfect place!",
+     "Great service wonderful selection of tasty gelato, friendly owner."
     ],
     "quotesZh": [
-     "菜好吃，服务品质高，氛围很温馨。",
-     "员工友好会说英语，食材新鲜，菜好吃。"
+     "冰淇淋完美，老板很亲切还让试吃，完美！",
+     "服务好，冰淇淋口味多又好吃，老板友好。"
     ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Shawarma%20Royal"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Gelateria%20Artigianale%20Sweet%20Life%20-%20Artisan%20Family%20Tradition%20since%201920%22"
    },
    "dishesTopic": [
     {
-     "name": "烤肉",
-     "nameEn": "Kebab",
+     "name": "西西里奶酪卷",
+     "nameEn": "Cannoli",
+     "must": true
+    },
+    {
+     "name": "马卡龙",
+     "nameEn": "Macarons",
      "must": true
     }
    ],
    "noteTopic": [
-    "谷歌评论常提到：烤肉",
-    "Google reviewers often mention: Kebab"
-   ]
-  },
-  {
-   "id": "vox-populi",
-   "name": "Vox Populi",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "三明治店",
-   "address": "Via degli Equi, 59/61, 00185 Roma RM, Italy",
-   "lat": 41.8958865,
-   "lng": 12.5137519,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "野味冷肉拼盘",
-     "nameEn": "Game charcuterie board",
-     "orig": "Tagliere Selvaggio",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "自制面包",
-     "nameEn": "Homemade bread",
-     "must": false
-    },
-    {
-     "name": "奶酪",
-     "nameEn": "Cheeses",
-     "orig": "Formaggi",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "番茄烤面包",
-     "nameEn": "Bruschetta",
-     "orig": "Bruschette",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "茄子彩椒",
-     "nameEn": "Aubergine and peppers",
-     "orig": "Melanzane E Peperoni",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Sandwich shop",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 645,
-    "checked": "2026-12",
-    "topics": [
-     "paninis (42)",
-     "porchetta (13)",
-     "bruschetta (11)",
-     "beers (25)",
-     "gluten free bread (6)",
-     "vegetarian options (23)",
-     "friendly owners (14)",
-     "coppiette (3)",
-     "Homemade bread (3)",
-     "gourmet paninis (4)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Vox%20Populi%20Via%20degli%20Equi%2C%2059/61%2C%2000185%20Roma%20RM%2C%20Italy",
-    "quotes": [
-     "Nothing fancy, just very cool place with so good staff and 10/10 food."
-    ],
-    "quotesZh": [
-     "不花哨，就是很酷的店，员工好，菜满分。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Vox%20Populi"
-   },
-   "dishesTopic": [
-    {
-     "name": "自制面包",
-     "nameEn": "Homemade bread",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：自制面包",
-    "Google reviewers often mention: Homemade bread"
-   ]
-  },
-  {
-   "id": "el-tiburon-navona",
-   "name": "El Tiburon Navona",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "墨西哥菜",
-   "address": "Largo della Sapienza, 1, 00186 Roma RM, Italy",
-   "lat": 41.8977212,
-   "lng": 12.474206,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "吉事果",
-     "nameEn": "Churros",
-     "must": true
-    },
-    {
-     "name": "墨西哥卷",
-     "nameEn": "Burrito",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "牛油果酱配玉米片",
-     "nameEn": "Guacamole and Chips",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "墨西哥手撕猪肉",
-     "nameEn": "Carnitas",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "玉米片牛油果酱配玛格丽特",
-     "nameEn": "Nachos, guacamole & margarita",
-     "orig": "Nachos Guacamole E Margarita",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "米切拉达啤酒鸡尾酒",
-     "nameEn": "Michelada",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Mexican",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 1665,
-    "checked": "2026-12",
-    "topics": [
-     "cochinita pibil (20)",
-     "break from italian food (64)",
-     "green enchiladas (10)",
-     "tlayuda (7)",
-     "quesabirrias (9)",
-     "tacos al pastor (12)",
-     "chorizo sopes (5)",
-     "pescado a la talla (7)",
-     "carnitas tacos (9)",
-     "churros (15)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=El%20Tiburon%20Navona%20Largo%20della%20Sapienza%2C%201%2C%2000186%20Roma%20RM%2C%20Italy",
-    "quotes": [
-     "There is a variety of options- quesadillas, tacos, burritos, or burrito bowls.",
-     "The food was good, small portions for the price , the staff were very nice."
-    ],
-    "quotesZh": [
-     "有多种选择：墨西哥奶酪饼、塔可、卷饼和卷饼碗。",
-     "菜不错，就是以价格来说分量小，员工很亲切。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20El%20Tiburon%20Navona"
-   },
-   "dishesTopic": [
-    {
-     "name": "吉事果",
-     "nameEn": "Churros",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：吉事果",
-    "Google reviewers often mention: Churros"
-   ]
-  },
-  {
-   "id": "namaste-india-roma",
-   "name": "Namaste India Roma",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "印度菜",
-   "address": "Via Raimondo Montecuccoli, 8, 00176 Roma RM, Italy",
-   "lat": 41.8917504,
-   "lng": 12.5273489,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "咖喱角",
-     "nameEn": "Samosa",
-     "must": true
-    },
-    {
-     "name": "黄油鸡",
-     "nameEn": "Butter chicken",
-     "must": true
-    }
-   ],
-   "note": "谷歌评论常提到：咖喱角、黄油鸡",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Indian",
-    "note": "Google reviewers often mention: Samosa, Butter chicken",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 548,
-    "checked": "2026-12",
-    "topics": [
-     "well-kept venue (43)",
-     "very kind owner (14)",
-     "samosa (13)",
-     "dal makhni (4)",
-     "baingan bharta (2)",
-     "authentic flavors (12)",
-     "cleanliness of the venue (3)",
-     "food in rome (7)",
-     "gulab jamun (2)",
-     "butter chicken (12)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Namaste%20India%20Roma%20Via%20Raimondo%20Montecuccoli%2C%208%2C%2000176%20Roma%20RM%2C%20Italy"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Namaste%20India%20Roma"
-   }
-  },
-  {
-   "id": "pico-s-pigneto",
-   "name": "Pico's Pigneto",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "墨西哥菜",
-   "address": "Via del Pigneto, 156, 00176 Roma RM, Italy",
-   "lat": 41.8864794,
-   "lng": 12.5357573,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "吉事果",
-     "nameEn": "Churros",
-     "must": true
-    },
-    {
-     "name": "招牌满料玉米片",
-     "nameEn": "House nachos supreme",
-     "orig": "Pico's Nachos Supreme",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "吉事果配牛奶焦糖",
-     "nameEn": "Churros with dulce de leche",
-     "orig": "Churros Con Dulce de Leche",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "招牌墨西哥炖肉奶酪饼",
-     "nameEn": "House quesabirria",
-     "orig": "Pico's Special Quesa-Birria",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "牧师烤肉奶酪饼",
-     "nameEn": "Al pastor quesadilla",
-     "orig": "Quesadilla Pastor",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Mexican",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 512,
-    "checked": "2026-12",
-    "topics": [
-     "mariachi (11)",
-     "mezcal cocktail (5)",
-     "Live music (10)",
-     "churros (13)",
-     "churros with chocolate (3)",
-     "cozy place (17)",
-     "sweet corn cake (2)",
-     "friendly staff (45)",
-     "sangria (2)",
-     "colorful venue (8)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Pico%27s%20Pigneto%20Via%20del%20Pigneto%2C%20156%2C%2000176%20Roma%20RM%2C%20Italy",
-    "quotes": [
-     "Good food, very kind service, so lovely decorations;)",
-     "Very tasty tacos and amazing cocktails"
-    ],
-    "quotesZh": [
-     "菜好，服务很亲切，装饰很可爱;)",
-     "塔可很好吃，鸡尾酒很棒。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Pico%27s%20Pigneto"
-   },
-   "dishesTopic": [
-    {
-     "name": "吉事果",
-     "nameEn": "Churros",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：吉事果",
-    "Google reviewers often mention: Churros"
+    "谷歌评论常提到：西西里奶酪卷、马卡龙",
+    "Google reviewers often mention: Cannoli, Macarons"
    ]
   },
   {
@@ -13009,6 +12211,847 @@
    ]
   },
   {
+   "id": "gelateria-s-m-maggiore",
+   "name": "Gelateria S.M.Maggiore",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "冰淇淋店",
+   "address": "Via Cavour, 93a/95, 00184 Roma RM, Italy",
+   "lat": 41.8971856,
+   "lng": 12.4955714,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "开心果与黑巧克力",
+     "nameEn": "Pistachio and dark chocolate",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力软糖布朗尼",
+     "nameEn": "Chocolate fudge brownie",
+     "orig": "Hotel Chocolate Fudge Brownie",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冰淇淋夹布里欧修",
+     "nameEn": "Gelato in a brioche",
+     "orig": "Gelato with Brioche",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "开心果香草巧克力冰淇淋",
+     "nameEn": "Pistachio, vanilla and chocolate gelato",
+     "orig": "Gelato Pistachio Vanilla Chocolate",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ice cream shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 3285,
+    "checked": "2026-12",
+    "topics": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gelateria%20S.M.Maggiore%20Via%20Cavour%2C%2093a/95%2C%2000184%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "Enjoyed absolutely tasty Gelatos.There are small place to sit inside store.",
+     "Great selection of gelato, friendly staff and delicious crepes."
+    ],
+    "quotesZh": [
+     "冰淇淋超好吃，店里有少量座位。",
+     "冰淇淋选择多，员工友好，可丽饼好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Gelateria%20S.M.Maggiore"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（3,285 条评价）",
+    "Google 4.8 (3,285 reviews)"
+   ]
+  },
+  {
+   "id": "bono-bottega-nostrana-street",
+   "name": "Bono Bottega Nostrana- Street Food",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "三明治店",
+   "address": "Via di Porta Cavalleggeri, 109/111, 00165 Roma RM, Italy",
+   "lat": 41.89947,
+   "lng": 12.4537144,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：提拉米苏、卡布奇诺",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sandwich shop",
+    "note": "Google reviewers often mention: Tiramisu, Cappuccino",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 2626,
+    "checked": "2026-12",
+    "topics": [
+     "paninis (227)",
+     "view of St. Peter's Basilica (82)",
+     "tiramisu (23)",
+     "cappuccino (10)",
+     "view of the basilica (5)",
+     "variety of snacks (39)",
+     "spritz (9)",
+     "Roman pizza (6)",
+     "view of the Vatican (5)",
+     "watermelon spritz (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bono%20Bottega%20Nostrana-%20Street%20Food%20Via%20di%20Porta%20Cavalleggeri%2C%20109/111%2C%2000165%20Roma%20RM%2C%20Italy"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Bono%20Bottega%20Nostrana-%20Street%20Food"
+   },
+   "dishesTopic": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：提拉米苏、卡布奇诺",
+    "Google reviewers often mention: Tiramisu, Cappuccino"
+   ]
+  },
+  {
+   "id": "caff-67",
+   "name": "Caffè 67",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Via della Luce, 67, 00153 Roma RM, Italy",
+   "lat": 41.8889038,
+   "lng": 12.4754685,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": true
+    },
+    {
+     "name": "咖啡",
+     "nameEn": "Coffee",
+     "orig": "Caffe",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "Spritz",
+     "nameEn": "Spritz",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "must": false
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 767,
+    "checked": "2026-12",
+    "topics": [
+     "panini (73)",
+     "cappuccino (97)",
+     "cornetto (18)",
+     "croissant (25)",
+     "friendly owners (27)",
+     "espresso (16)",
+     "sandwiches (28)",
+     "pastries (28)",
+     "small café (18)",
+     "authentic cafe (11)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Caff%C3%A8%2067%20Via%20della%20Luce%2C%2067%2C%2000153%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "Great coffee and pastries with normal prices, and friendly staff.",
+     "Nice place to eat focaccias, cheese and other finger food."
+    ],
+    "quotesZh": [
+     "咖啡糕点很好，价格正常，员工友好。",
+     "吃佛卡夏、奶酪和小食的好地方。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Caff%C3%A8%2067"
+   },
+   "dishesTopic": [
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": true
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "must": false
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": false
+    },
+    {
+     "name": "酥皮点心",
+     "nameEn": "Pastries",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：卡布奇诺、可颂、意式浓缩",
+    "Google reviewers often mention: Cappuccino, Croissant, Espresso"
+   ]
+  },
+  {
+   "id": "myo-la-gelateria",
+   "name": "MYO - LA GELATERIA",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "冰淇淋店",
+   "address": "Campo de' Fiori, 51, 00186 Roma RM, Italy",
+   "lat": 41.8954855,
+   "lng": 12.4727157,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "焦糖提拉米苏",
+     "nameEn": "Caramel tiramisù",
+     "orig": "Tiramisù Caramello",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "4 个甜筒加 4 片威化",
+     "nameEn": "4 cones and 4 wafers",
+     "orig": "4 Coni E 4 Cialdine",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "可丽饼",
+     "nameEn": "Crêpes",
+     "orig": "Crepes",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酥皮点心",
+     "nameEn": "Pastries",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ice cream shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1674,
+    "checked": "2026-12",
+    "topics": [
+     "pistachio gelato (72)",
+     "tiramisu (53)",
+     "vegan options (78)",
+     "artisanal ice cream (19)",
+     "chocolate gelato (16)",
+     "Bronte pistachio (13)",
+     "stracciatella gelato (10)",
+     "friendly staff (316)",
+     "gluten free (34)",
+     "friendly staff (83)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=MYO%20-%20LA%20GELATERIA%20Campo%20de%27%20Fiori%2C%2051%2C%2000186%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "Very kind and lovely staff, very tasty flavours with great vegan options!"
+    ],
+    "quotesZh": [
+     "员工亲切可爱，味道很好，有很棒的素食选择！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20MYO%20-%20LA%20GELATERIA"
+   },
+   "dishesTopic": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：提拉米苏",
+    "Google reviewers often mention: Tiramisu"
+   ]
+  },
+  {
+   "id": "bar-amore-di-zucca-fabio",
+   "name": "Bar Amore di Zucca Fabio",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Via dei Banchi Nuovi, 41, 00186 Roma RM, Italy",
+   "lat": 41.8993279,
+   "lng": 12.4678631,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "酥皮点心",
+     "nameEn": "Pastries",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": true
+    },
+    {
+     "name": "可颂配咖啡",
+     "nameEn": "Croissant & coffee",
+     "orig": "Croissant & Café",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": false
+    },
+    {
+     "name": "火腿奶酪烤三明治",
+     "nameEn": "Toasted Ham and Cheese Sandwich",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1246,
+    "checked": "2026-12",
+    "topics": [
+     "cornetti (41)",
+     "outdoor seating (6)",
+     "panini (53)",
+     "tramezzini (15)",
+     "pastries (92)",
+     "croissant (22)",
+     "friendly staff (211)",
+     "tourist-friendly (47)",
+     "sandwiches (31)",
+     "freshly squeezed orange juice (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bar%20Amore%20di%20Zucca%20Fabio%20Via%20dei%20Banchi%20Nuovi%2C%2041%2C%2000186%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "Very kind staff, really good prices, good coffee, pastries and sandwiches!",
+     "This is a quaint little Italian coffee shop with cute, personal decor."
+    ],
+    "quotesZh": [
+     "员工亲切，价格很好，咖啡、糕点和三明治都不错！",
+     "古朴的意式小咖啡店，装修可爱有个性。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Bar%20Amore%20di%20Zucca%20Fabio"
+   },
+   "dishesTopic": [
+    {
+     "name": "酥皮点心",
+     "nameEn": "Pastries",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": true
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：酥皮点心、可颂、三明治",
+    "Google reviewers often mention: Pastries, Croissant, Sandwiches"
+   ]
+  },
+  {
+   "id": "cappuccino-bar",
+   "name": "Cappuccino Bar",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "意式咖啡吧",
+   "address": "Via Arenula, 50, 00186 Roma RM, Italy",
+   "lat": 41.8922066,
+   "lng": 12.474896,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": true
+    },
+    {
+     "name": "熏牛肉贝果",
+     "nameEn": "Pastrami bagel",
+     "orig": "Bagel Pastrami",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "熏牛肉三角三明治",
+     "nameEn": "Pastrami tramezzino",
+     "orig": "Tramezzino Pastrami",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "熏牛肉配菊苣",
+     "nameEn": "Pastrami with chicory",
+     "orig": "Pastrami Cicoria",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "风干牛肉芝麻菜帕玛森",
+     "nameEn": "Bresaola, rocket and Parmesan",
+     "orig": "Bresaola Rigamonti Rughetta E Parm",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Espresso bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1232,
+    "checked": "2026-12",
+    "topics": [
+     "pastrami (493)",
+     "maritozzo (11)",
+     "outdoor seating (8)",
+     "focaccia (36)",
+     "pastrami pizza (30)",
+     "bottarga (8)",
+     "white pizza with pastrami (7)",
+     "croissant (22)",
+     "pizza scrocchiarella (10)",
+     "homemade mayonnaise (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cappuccino%20Bar%20Via%20Arenula%2C%2050%2C%2000186%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "We ordered a toasted Pastrami, cheese & pickle sandwich, croissant and coffee.",
+     "The best delicious food at good budget, friendly staff, nice happy place to eat."
+    ],
+    "quotesZh": [
+     "点了烤熏牛肉芝士酸黄瓜三明治、可颂和咖啡。",
+     "好吃又实惠，员工友好，吃饭开心的地方。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Cappuccino%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：佛卡夏、可颂",
+    "Google reviewers often mention: Focaccia, Croissant"
+   ]
+  },
+  {
+   "id": "mus-caffe",
+   "name": "Mus Caffe",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Via Marianna Dionigi, 32, 00193 Roma RM, Italy",
+   "lat": 41.9058332,
+   "lng": 12.4718813,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "开心果可颂",
+     "nameEn": "Pistachio croissant",
+     "must": true
+    },
+    {
+     "name": "开心果夹心可颂",
+     "nameEn": "Pistachio-filled croissant",
+     "orig": "Cruasán Relleno De Pistacho",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "煎蛋卷",
+     "nameEn": "Omelette",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": false
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 538,
+    "checked": "2026-12",
+    "topics": [
+     "croissants (121)",
+     "pistachio croissant (58)",
+     "focaccia (29)",
+     "cappuccino (53)",
+     "omelette (17)",
+     "friendly staff (107)",
+     "panini (7)",
+     "freshly baked pastries (3)",
+     "crepes (7)",
+     "fresh squeezed orange juice (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mus%20Caffe%20Via%20Marianna%20Dionigi%2C%2032%2C%2000193%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "Delicious croissant and chocolate pastry, great cappuccino, and very kind staff.",
+     "Great place for breakfast and lunch, food is tasty and worth the price ☺️"
+    ],
+    "quotesZh": [
+     "可颂和巧克力酥好吃，卡布奇诺很棒，员工亲切。",
+     "吃早餐和午餐的好地方，菜好吃，物有所值。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Mus%20Caffe"
+   },
+   "dishesTopic": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "开心果可颂",
+     "nameEn": "Pistachio croissant",
+     "must": true
+    },
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": false
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可颂、开心果可颂、佛卡夏",
+    "Google reviewers often mention: Croissants, Pistachio croissant, Focaccia"
+   ]
+  },
+  {
+   "id": "trecaff-via-dei-due-macelli",
+   "name": "Trecaffè - Via dei due Macelli",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Via dei Due Macelli, 107, 00187 Roma RM, Italy",
+   "lat": 41.9033508,
+   "lng": 12.485107,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "开心果可颂",
+     "nameEn": "Pistachio croissant",
+     "must": true
+    },
+    {
+     "name": "芝士汉堡",
+     "nameEn": "Cheeseburger",
+     "orig": "Cheese Burger",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "开胃套餐：3 个咸奶油面包",
+     "nameEn": "Aperitivo: 3 savoury maritozzi",
+     "orig": "Formula Aperitivo 3 Maritozzi Sala",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Spritz",
+     "nameEn": "Spritz",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "中杯精品卡布奇诺",
+     "nameEn": "Premium cappuccino (medium)",
+     "orig": "Cappuccino Premium Medio",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 10435,
+    "checked": "2026-12",
+    "topics": [
+     "maritozzo (183)",
+     "croissants (245)",
+     "outdoor seating (17)",
+     "pistachio croissant (132)",
+     "avocado toast (131)",
+     "quick seating (9)",
+     "panini (84)",
+     "tiramisu (51)",
+     "kind staff (166)",
+     "sandwiches (147)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Trecaff%C3%A8%20-%20Via%20dei%20due%20Macelli%20Via%20dei%20Due%20Macelli%2C%20107%2C%2000187%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "Great food, great prices, seated quickly, service is great",
+     "We ordered the standard cold platter with a variety of chicken dishes."
+    ],
+    "quotesZh": [
+     "菜好，价格好，入座快，服务好。",
+     "点了标准冷盘，有多种鸡肉菜。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Trecaff%C3%A8%20-%20Via%20dei%20due%20Macelli"
+   },
+   "dishesTopic": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "开心果可颂",
+     "nameEn": "Pistachio croissant",
+     "must": true
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado toast",
+     "must": false
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可颂、开心果可颂、牛油果吐司",
+    "Google reviewers often mention: Croissants, Pistachio croissant, Avocado toast"
+   ]
+  },
+  {
    "id": "habibi-tunisian-cuisine-expe",
    "name": "Habibi Tunisian Cuisine Experience",
    "nameZh": "",
@@ -13232,6 +13275,329 @@
    ]
   },
   {
+   "id": "parenti",
+   "name": "Parenti",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "甜点店",
+   "address": "Via Ottaviano, 33, 00192 Roma RM, Italy",
+   "lat": 41.9072254,
+   "lng": 12.4577304,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "西西里奶酪卷",
+     "nameEn": "Cannoli",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "什锦水果挞",
+     "nameEn": "Assorted fruit tarts",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "奶油夹心面包",
+     "nameEn": "Maritozzo with cream",
+     "orig": "Maritozzo Con Panna",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巴伐利亚奶冻",
+     "nameEn": "Bavarese",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "栗子蒙布朗",
+     "nameEn": "Mont Blanc",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pastry shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1326,
+    "checked": "2026-12",
+    "topics": [
+     "maritozzo (248)",
+     "cannoli (52)",
+     "sfogliatelle (17)",
+     "bavarian creams (25)",
+     "croissants (48)",
+     "historic pastry shop (17)",
+     "cappuccino (36)",
+     "maritozzo with whipped cream (30)",
+     "friendly staff (61)",
+     "rice pudding (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Parenti%20Via%20Ottaviano%2C%2033%2C%2000192%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "Great pastries, coffee, service and prices!"
+    ],
+    "quotesZh": [
+     "糕点、咖啡、服务和价格都很棒！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Parenti"
+   },
+   "dishesTopic": [
+    {
+     "name": "西西里奶酪卷",
+     "nameEn": "Cannoli",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西西里奶酪卷、可颂、卡布奇诺",
+    "Google reviewers often mention: Cannoli, Croissants, Cappuccino"
+   ]
+  },
+  {
+   "id": "charlotte-pasticceria",
+   "name": "Charlotte Pasticceria",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "甜点店",
+   "address": "Via Vercelli, 12, 00182 Roma RM, Italy",
+   "lat": 41.8816997,
+   "lng": 12.5164774,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "马卡龙",
+     "nameEn": "Macarons",
+     "must": true
+    },
+    {
+     "name": "甜点",
+     "nameEn": "Desserts",
+     "must": true
+    },
+    {
+     "name": "迷你糕点与蛋糕",
+     "nameEn": "Mignon pastries and cakes",
+     "orig": "Pasticceria Mignon E Torte",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "栗子蒙布朗",
+     "nameEn": "Mont Blanc",
+     "orig": "Mon Blanc",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "覆盆子甜点",
+     "nameEn": "Raspberry dessert",
+     "orig": "Dolce Ai Lamponi",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "小甜点",
+     "nameEn": "Little sweet",
+     "orig": "Dolcetto",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pastry shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1220,
+    "checked": "2026-12",
+    "topics": [
+     "macarons (76)",
+     "single portions (31)",
+     "outdoor seating (5)",
+     "French pastry shop (14)",
+     "friendly staff (72)",
+     "modern pastry shop (17)",
+     "Snickers (7)",
+     "desserts (170)",
+     "artisanal pastry shop (4)",
+     "trained staff (16)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Charlotte%20Pasticceria%20Via%20Vercelli%2C%2012%2C%2000182%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "5 stars for the excellent quality of delicious cakes and 1 star for the service.",
+     "Great selection of cakes and mono portion (sesame one is my favourite!"
+    ],
+    "quotesZh": [
+     "蛋糕品质 5 星，服务只有 1 星。",
+     "蛋糕和单人份甜点选择多（最爱芝麻那款）！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Charlotte%20Pasticceria"
+   },
+   "dishesTopic": [
+    {
+     "name": "马卡龙",
+     "nameEn": "Macarons",
+     "must": true
+    },
+    {
+     "name": "甜点",
+     "nameEn": "Desserts",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：马卡龙、甜点",
+    "Google reviewers often mention: Macarons, Desserts"
+   ]
+  },
+  {
+   "id": "bar-palomba",
+   "name": "Bar Palomba",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Via Vespasiano, 52, 00192 Roma RM, Italy",
+   "lat": 41.9084091,
+   "lng": 12.456684,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "酥皮点心",
+     "nameEn": "Pastries",
+     "must": true
+    },
+    {
+     "name": "下酒小食",
+     "nameEn": "Bar snacks",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "咖啡",
+     "nameEn": "Coffee",
+     "orig": "Coffe",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "橄榄",
+     "nameEn": "Olives",
+     "orig": "Oliven",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "拿铁",
+     "nameEn": "Caffè latte",
+     "orig": "Caffe Latte",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 8533,
+    "checked": "2026-12",
+    "topics": [
+     "Aperol (162)",
+     "limoncello spritz (24)",
+     "outdoor seating (27)",
+     "fresh orange juice (86)",
+     "proximity to the Vatican (97)",
+     "Aperitivo (105)",
+     "panini (112)",
+     "kind staff (279)",
+     "pastries (225)",
+     "free snacks (84)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bar%20Palomba%20Via%20Vespasiano%2C%2052%2C%2000192%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "Great service, nice people and they give loads of food with your beer order.",
+     "Fantastic place, ordered few drinks and got a lot of small tasty compliments :)"
+    ],
+    "quotesZh": [
+     "服务好，人好，点啤酒还送很多小吃。",
+     "很棒的地方，点几杯酒就送了好多好吃的小食。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Bar%20Palomba"
+   },
+   "dishesTopic": [
+    {
+     "name": "酥皮点心",
+     "nameEn": "Pastries",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：酥皮点心",
+    "Google reviewers often mention: Pastries"
+   ]
+  },
+  {
    "id": "cabaret-voltaire-roma",
    "name": "Cabaret Voltaire Roma",
    "nameZh": "",
@@ -13398,6 +13764,106 @@
    "noteTopic": [
     "谷歌 4.9 分（970 条评价）",
     "Google 4.9 (970 reviews)"
+   ]
+  },
+  {
+   "id": "domus-vini",
+   "name": "Domus Vini",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "葡萄酒吧",
+   "address": "V. Genova, 19, 00184 Roma RM, Italy",
+   "lat": 41.8992485,
+   "lng": 12.4920576,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "巴西下酒菜",
+     "nameEn": "Tira gosto (Brazilian bar snacks)",
+     "orig": "Tira Gosto",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "Spritz",
+     "nameEn": "Spritz",
+     "must": false
+    },
+    {
+     "name": "红葡萄酒",
+     "nameEn": "Red Wine",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "橙酒",
+     "nameEn": "Orange Wine",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "前菜拼盘",
+     "nameEn": "Appetizer Platter",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Wine bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 628,
+    "checked": "2026-12",
+    "topics": [
+     "Italian wines (14)",
+     "limoncello (6)",
+     "friendly owner (51)",
+     "mortadella (5)",
+     "complimentary snacks (10)",
+     "pecorino (3)",
+     "local wine bar (6)",
+     "spritz (3)",
+     "prosecco (3)",
+     "wine recommendations (14)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Domus%20Vini%20V.%20Genova%2C%2019%2C%2000184%20Roma%20RM%2C%20Italy",
+    "quotes": [
+     "Amazing attention and service, tasty snacks, and really good drinks & cocktails.",
+     "Lovely little place, amazing selection of wine and friendly staff."
+    ],
+    "quotesZh": [
+     "照顾周到，小吃好吃，酒和鸡尾酒都很好。",
+     "可爱的小店，葡萄酒选择很棒，员工友好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Domus%20Vini"
+   },
+   "dishesTopic": [
+    {
+     "name": "Spritz",
+     "nameEn": "Spritz",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Spritz",
+    "Google reviewers often mention: Spritz"
    ]
   },
   {
@@ -13763,6 +14229,150 @@
    ]
   },
   {
+   "id": "drop",
+   "name": "Drop",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "Via Cavour, 183, 00184 Roma RM, Italy",
+   "lat": 41.8957813,
+   "lng": 12.4942187,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "手撕猪肉三明治",
+     "nameEn": "Pulled Pork Sandwich",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "一口杯",
+     "nameEn": "Shot",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "卡沙夏",
+     "nameEn": "Cachaça",
+     "orig": "Cachaca",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 567,
+    "checked": "2026-12",
+    "topics": [
+     "speakeasy (17)",
+     "unique cocktails (15)",
+     "live music (16)",
+     "sophisticated cocktails (4)",
+     "underground bar (2)",
+     "membership fee (4)",
+     "cocktail quality (4)",
+     "cocktail club (3)",
+     "creative décor (2)",
+     "friendly staff (11)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Drop%20Via%20Cavour%2C%20183%2C%2000184%20Roma%20RM%2C%20Italy"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Drop"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（567 条评价）",
+    "Google 4.8 (567 reviews)"
+   ]
+  },
+  {
+   "id": "lonely-avenue-premium-spirit",
+   "name": "Lonely Avenue - Premium Spirits Cocktail Bar in Rome",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "Via Luca della Robbia, 18, 00153 Roma RM, Italy",
+   "lat": 41.8786738,
+   "lng": 12.4780352,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "浓缩咖啡马天尼",
+     "nameEn": "Espresso martini",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：浓缩咖啡马天尼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": "Google reviewers often mention: Espresso martini",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 236,
+    "checked": "2026-12",
+    "topics": [
+     "knowledgeable bartender (16)",
+     "custom drinks (40)",
+     "intimate venue (9)",
+     "cozy interior (2)",
+     "modern cocktails (2)",
+     "cocktail quality (5)",
+     "beautifully curated (2)",
+     "espresso martini (2)",
+     "Rare drinks (2)",
+     "attention to detail (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Lonely%20Avenue%20-%20Premium%20Spirits%20Cocktail%20Bar%20in%20Rome%20Via%20Luca%20della%20Robbia%2C%2018%2C%2000153%20Roma%20RM%2C%20Italy"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Lonely%20Avenue%20-%20Premium%20Spirits%20Cocktail%20Bar%20in%20Rome"
+   },
+   "dishesTopic": [
+    {
+     "name": "浓缩咖啡马天尼",
+     "nameEn": "Espresso martini",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：浓缩咖啡马天尼",
+    "Google reviewers often mention: Espresso martini"
+   ]
+  },
+  {
    "id": "enoteca-cuverie",
    "name": "Enoteca CUVERIE",
    "nameZh": "",
@@ -13873,41 +14483,39 @@
    ]
   },
   {
-   "id": "the-apartment-cocktail-loung",
-   "name": "The Apartment Cocktail Lounge Rooftop Bar Roma",
+   "id": "jerry-thomas-bar-room",
+   "name": "Jerry Thomas Bar Room",
    "nameZh": "",
    "category": "bar",
-   "cuisine": "鸡尾酒吧",
-   "address": "Via dei Marrucini, 1a, 00185 Roma RM, Italy",
-   "lat": 41.9000474,
-   "lng": 12.513815,
-   "price": "€",
+   "cuisine": "酒吧",
+   "address": "Via del Moro, 10, 00153 Roma RM, Italy",
+   "lat": 41.8909599,
+   "lng": 12.4705308,
+   "price": "€€",
    "dishes": [
     {
-     "name": "Spritz",
-     "nameEn": "Spritz",
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "脏马天尼",
+     "nameEn": "Dirty martini",
      "orig": null,
      "must": true,
      "src": "menu"
     },
     {
-     "name": "芝士蛋糕",
-     "nameEn": "Cheesecake",
-     "orig": "Cheescake",
+     "name": "新加坡司令",
+     "nameEn": "Singapore Sling",
+     "orig": null,
      "must": false,
      "src": "menu"
     },
     {
-     "name": "提拉米苏",
-     "nameEn": "Tiramisù",
-     "orig": "Tiramisú",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "青口意面",
-     "nameEn": "Spaghetti with mussels",
-     "orig": "Spaghetti Con Cozze",
+     "name": "萨泽拉克",
+     "nameEn": "Sazerac",
+     "orig": null,
      "must": false,
      "src": "menu"
     }
@@ -13917,83 +14525,95 @@
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Cocktail bar",
+    "cuisine": "Bar",
     "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
    },
    "google": {
-    "rating": 4.6,
-    "count": 5205,
+    "rating": 4.8,
+    "count": 419,
     "checked": "2026-12",
     "topics": [
-     "aperitif dinner (130)",
-     "DJ set (54)",
-     "Live music (6)",
-     "graduation party (160)",
-     "Graduations (289)",
-     "background music (5)",
-     "friendly staff (195)",
-     "cozy place (71)",
-     "helpful staff (102)",
-     "DJ Domino (5)"
+     "cocktails (146)",
+     "orient express theme (14)",
+     "speakeasy (12)",
+     "bloody mary (8)",
+     "custom cocktails (8)",
+     "hidden bar (8)",
+     "cocktail selection (8)",
+     "champagne martini (4)",
+     "classy cocktails (5)",
+     "banana daiquiri (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=The%20Apartment%20Cocktail%20Lounge%20Rooftop%20Bar%20Roma%20Via%20dei%20Marrucini%2C%201a%2C%2000185%20Roma%20RM%2C%20Italy",
+    "url": "https://www.google.com/maps/search/?api=1&query=Jerry%20Thomas%20Bar%20Room%20Via%20del%20Moro%2C%2010%2C%2000153%20Roma%20RM%2C%20Italy",
     "quotes": [
-     "Nice place, nice staff, very good drinks and food"
+     "Place with a very cool vibe, fantastic cocktails, and amazing service.",
+     "Great atmosphere, awesome staff, and even better drinks / food!"
     ],
     "quotesZh": [
-     "店好，员工好，饮品和菜都很好。"
+     "氛围很酷，鸡尾酒很棒，服务一流。",
+     "氛围好，员工很棒，吃喝更好！"
     ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20The%20Apartment%20Cocktail%20Lounge%20Rooftop%20Bar%20Roma"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Jerry%20Thomas%20Bar%20Room"
    },
    "dishesTopic": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
     }
    ],
    "noteTopic": [
-    "谷歌 4.6 分（5,205 条评价）",
-    "Google 4.6 (5,205 reviews)"
+    "谷歌评论常提到：鸡尾酒",
+    "Google reviewers often mention: Cocktails"
    ]
   },
   {
-   "id": "santa-cocktail-club-roma",
-   "name": "Santa Cocktail Club - Roma",
+   "id": "vinaietto-old-winery",
+   "name": "Vinaietto - Old Winery",
    "nameZh": "",
    "category": "bar",
-   "cuisine": "鸡尾酒吧",
-   "address": "Corso Vittorio Emanuele II, 110, 00186 Roma RM, Italy",
-   "lat": 41.8961247,
-   "lng": 12.4756564,
-   "price": "€€€",
+   "cuisine": "葡萄酒吧",
+   "address": "Via del Monte della Farina, 38, 00186 Roma RM, Italy",
+   "lat": 41.8945977,
+   "lng": 12.4749146,
+   "price": "€",
    "dishes": [
     {
-     "name": "阿佩罗橙光",
-     "nameEn": "Aperol spritz",
-     "orig": "Aperol",
-     "must": true,
-     "src": "menu"
+     "name": "起泡酒",
+     "nameEn": "Sparkling wine",
+     "must": false
     },
     {
-     "name": "招牌鸡尾酒",
-     "nameEn": "House cocktails",
-     "orig": "Tikito & Dr Punch",
+     "name": "自然酒",
+     "nameEn": "Natural wine",
+     "must": false
+    },
+    {
+     "name": "冰镇白葡萄酒",
+     "nameEn": "Glass of chilled white wine",
+     "orig": null,
      "must": false,
      "src": "menu"
     },
     {
-     "name": "帕洛玛鸡尾酒",
-     "nameEn": "Paloma",
-     "orig": "Paloma 2 0",
+     "name": "红葡萄酒",
+     "nameEn": "Red wine",
+     "orig": "Vino Tinto",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "瓦尔多比亚德内普罗塞克",
+     "nameEn": "Prosecco Valdobbiadene",
+     "orig": null,
      "must": false,
      "src": "menu"
     }
@@ -14003,7 +14623,7 @@
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Cocktail bar",
+    "cuisine": "Wine bar",
     "note": null,
     "warn": null,
     "tip": null,
@@ -14011,82 +14631,92 @@
    },
    "google": {
     "rating": 4.7,
-    "count": 545,
+    "count": 788,
     "checked": "2026-12",
     "topics": [
-     "view (64)",
-     "sunset view (23)",
-     "rooftop (34)",
-     "sophisticated cocktails (13)",
-     "view of Rome (7)",
-     "terrace (21)",
-     "breathtaking view (15)",
-     "sunset aperitif (2)",
-     "finger food (13)",
-     "aperitif with a view (2)"
+     "Aperitivo (12)",
+     "Italian wines (7)",
+     "outdoor seating (5)",
+     "historic wine bar (3)",
+     "Sparkling wine (2)",
+     "local hangout (5)",
+     "home-style (2)",
+     "natural wine (2)",
+     "have a drink outside (3)",
+     "wine tasting (7)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Santa%20Cocktail%20Club%20-%20Roma%20Corso%20Vittorio%20Emanuele%20II%2C%20110%2C%2000186%20Roma%20RM%2C%20Italy",
+    "url": "https://www.google.com/maps/search/?api=1&query=Vinaietto%20-%20Old%20Winery%20Via%20del%20Monte%20della%20Farina%2C%2038%2C%2000186%20Roma%20RM%2C%20Italy",
     "quotes": [
-     "The food was nothing special and portions too small for the price we paid."
+     "A perfect place for the genuine Italian experience of a glass of wine"
     ],
     "quotesZh": [
-     "菜没什么特别，以价格来说分量太小。"
+     "体验地道意大利式喝杯葡萄酒的完美地方。"
     ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Santa%20Cocktail%20Club%20-%20Roma"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Vinaietto%20-%20Old%20Winery"
    },
    "dishesTopic": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
+     "name": "起泡酒",
+     "nameEn": "Sparkling wine",
+     "must": false
+    },
+    {
+     "name": "自然酒",
+     "nameEn": "Natural wine",
      "must": false
     }
    ],
    "noteTopic": [
-    "谷歌 4.7 分（545 条评价）",
-    "Google 4.7 (545 reviews)"
+    "谷歌评论常提到：起泡酒、自然酒",
+    "Google reviewers often mention: Sparkling wine, Natural wine"
    ]
   },
   {
-   "id": "mama-xita-bbq",
-   "name": "MAMA XITA BBQ",
+   "id": "nas-cocktails-co",
+   "name": "Naïs cocktails & co.",
    "nameZh": "",
    "category": "bar",
-   "cuisine": "烧烤",
-   "address": "Via Emanuele Filiberto, 27, 00185 Roma RM, Italy",
-   "lat": 41.8926921,
-   "lng": 12.5053543,
-   "price": "€€",
+   "cuisine": "鸡尾酒吧",
+   "address": "Via Clementina, 9, 00184 Roma RM, Italy",
+   "lat": 41.8958928,
+   "lng": 12.4928023,
+   "price": "€",
    "dishes": [
     {
-     "name": "炭火烤肉配菜",
-     "nameEn": "Charcoal-grilled meats with sides",
-     "orig": "炭火烤肉与配菜",
-     "must": true,
-     "src": "menu"
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": false
     },
     {
-     "name": "牛肉拌饭",
-     "nameEn": "Beef Bibimbap",
+     "name": "古典鸡尾酒",
+     "nameEn": "Old Fashioned",
      "orig": null,
      "must": false,
      "src": "menu"
     },
     {
-     "name": "肥牛",
-     "nameEn": "Fatty beef slices",
-     "orig": "肥牛",
+     "name": "梅斯卡尔酸酒",
+     "nameEn": "Mezcal sour",
+     "orig": null,
      "must": false,
      "src": "menu"
     },
     {
-     "name": "生牛肉片",
-     "nameEn": "Raw sliced beef",
-     "orig": "Tagliata Di Manzo Cruda",
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "orig": "Two Cocktails Served",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "柠檬皮冰镇鸡尾酒",
+     "nameEn": "Chilled cocktails with lemon zest",
+     "orig": null,
      "must": false,
      "src": "menu"
     }
@@ -14096,52 +14726,52 @@
    "tip": null,
    "michelin": null,
    "en": {
-    "cuisine": "Barbecue",
+    "cuisine": "Cocktail bar",
     "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
    },
    "google": {
-    "rating": 4.9,
-    "count": 137,
+    "rating": 4.8,
+    "count": 360,
     "checked": "2026-12",
     "topics": [
-     "spicy (4)",
-     "appetizers (2)",
-     "atmosphere (10)",
-     "embers (3)",
-     "I'll be back (5)",
-     "raw materials (2)",
-     "applause (2)",
-     "table (8)",
-     "wish (2)",
-     "marinated (3)"
+     "whiskey sour (6)",
+     "inventive drinks (12)",
+     "vintage decor (4)",
+     "popcorn (8)",
+     "cozy bar (6)",
+     "focaccia (2)",
+     "quiet evening (3)",
+     "original drinks (2)",
+     "cozy place (10)",
+     "balanced drinks (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=MAMA%20XITA%20BBQ%20Via%20Emanuele%20Filiberto%2C%2027%2C%2000185%20Roma%20RM%2C%20Italy",
+    "url": "https://www.google.com/maps/search/?api=1&query=Na%C3%AFs%20cocktails%20%26%20co.%20Via%20Clementina%2C%209%2C%2000184%20Roma%20RM%2C%20Italy",
     "quotes": [
-     "Amazing experience with great people working there and tasty food!!"
+     "Excellent cocktails, friendly owner and staff, and really cool ambiance."
     ],
     "quotesZh": [
-     "体验很棒，员工很好，菜好吃！！"
+     null
     ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20MAMA%20XITA%20BBQ"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%97%E9%A9%AC%20Na%C3%AFs%20cocktails%20%26%20co."
    },
    "dishesTopic": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
      "must": false
     }
    ],
    "noteTopic": [
-    "谷歌 4.9 分（137 条评价）",
-    "Google 4.9 (137 reviews)"
+    "谷歌评论常提到：佛卡夏",
+    "Google reviewers often mention: Focaccia"
    ]
   }
  ]
