@@ -12,6 +12,319 @@
  ],
  "shops": [
   {
+   "id": "m-caabota",
+   "name": "Cañabota",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "海鲜",
+   "address": "C/ José Gestoso, C. Orfila, 19 (esquina, 41003 Sevilla, Spain",
+   "lat": 37.3935699,
+   "lng": -5.99357,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "鱼子酱",
+     "nameEn": "Caviar",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting Menu",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "竹蛏",
+     "nameEn": "Razor Clams",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蒜香清汤鲜蛤蜊",
+     "nameEn": "Fresh clams in garlic broth",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "虾",
+     "nameEn": "Shrimp",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Seafood",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 2225,
+    "checked": "2026-12",
+    "topics": [
+     "wine pairing (62)",
+     "watching the chefs (4)",
+     "Michelin star (60)",
+     "Assorted Fish and Seafood (17)",
+     "open kitchen (34)",
+     "scarlet prawn (8)",
+     "caviar (16)",
+     "tapas (24)",
+     "cockles (8)",
+     "shrimp tartare (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ca%C3%B1abota%20C/%20Jos%C3%A9%20Gestoso%2C%20C.%20Orfila%2C%2019%20%28esquina%2C%2041003%20Sevilla%2C%20Spain",
+    "quotes": [
+     "Brilliant food, tremendous service, and tasty wine!!",
+     "We truly enjoyed the quality of the dishes and the overall dining experience."
+    ],
+    "quotesZh": [
+     "菜极好，服务一流，葡萄酒好喝！",
+     "我们非常喜欢菜品质量和整体用餐体验。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20Ca%C3%B1abota"
+   },
+   "dishesTopic": [
+    {
+     "name": "鱼子酱",
+     "nameEn": "Caviar",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：鱼子酱、Tapas",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Caviar, Tapas"
+   ]
+  },
+  {
+   "id": "m-abantal",
+   "name": "Abantal",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "创意料理",
+   "address": "C. Alcalde José de la Bandera, 7, y 9, 41003 Sevilla, Spain",
+   "lat": 37.3879127,
+   "lng": -5.9836813,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "胡萝卜茴香汁",
+     "nameEn": "Carrot and fennel juice",
+     "orig": "Carrot and Fenchel Juice with Salat",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "椰子白巧克力开心果",
+     "nameEn": "Coconut, white chocolate and pistachio",
+     "orig": "Coconut White Chocolate and Pistac",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "生蚝",
+     "nameEn": "Oyster",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "伊比利亚锅巴饭配鲷鱼",
+     "nameEn": "Iberian socarrat rice with snapper",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wine",
+     "orig": "Vino",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Creative",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1410,
+    "checked": "2026-12",
+    "topics": [
+     "tasting menu (174)",
+     "suckling pig (9)",
+     "wine pairing (127)",
+     "Michelin star (63)",
+     "Andalusian cuisine (17)",
+     "scarlet prawn (9)",
+     "oyster (13)",
+     "chef's table (10)",
+     "petit fours (4)",
+     "food presentation (18)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Abantal%20C.%20Alcalde%20Jos%C3%A9%20de%20la%20Bandera%2C%207%2C%20y%209%2C%2041003%20Sevilla%2C%20Spain",
+    "quotes": [
+     "Very accomodating of food intolerances and the food is tasty for the price."
+    ],
+    "quotesZh": [
+     "很照顾食物不耐受，以价格来说菜好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20Abantal"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：品鉴套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu"
+   ]
+  },
+  {
+   "id": "m-balbuena-y-huertas",
+   "name": "Balbuena y Huertas",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "现代料理",
+   "address": "C. San Jacinto, 89, 41010 Sevilla, Spain",
+   "lat": 37.3812372,
+   "lng": -6.0084826,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "金枪鱼脸颊肉",
+     "nameEn": "Tuna cheek",
+     "orig": "Carrillera de Atún",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "生蚝配西班牙冷汤球",
+     "nameEn": "Oyster with gazpacho sphere",
+     "orig": "Ostra Con Esfera de Gazpacho Y Sal",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "龙虾土豆沙拉",
+     "nameEn": "Lobster ensaladilla",
+     "orig": "Ensaladilla de Bogavante",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蒜香大虾",
+     "nameEn": "Garlic prawns",
+     "orig": "Langostinos Al Ajillo",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林必比登",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林必比登 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Bib Gourmand 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Bib Gourmand 2026"
+   },
+   "google": {
+    "rating": 4.1,
+    "count": 542,
+    "checked": "2026-12",
+    "topics": [
+     "tasting menu (82)",
+     "wine pairing (29)",
+     "live music (4)",
+     "tuna cheek (10)",
+     "rooftop terrace (2)",
+     "Balbuena tasting menu (7)",
+     "creamy mushroom rice (6)",
+     "Triana Pura set menu (4)",
+     "Michelin Guide mention (30)",
+     "quail (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Balbuena%20y%20Huertas%20C.%20San%20Jacinto%2C%2089%2C%2041010%20Sevilla%2C%20Spain",
+    "quotes": [
+     "The menu offers a wide variety of foods."
+    ],
+    "quotesZh": [
+     "菜单种类很丰富。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20Balbuena%20y%20Huertas"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林必比登，谷歌评论常提到：品鉴套餐",
+    "MICHELIN Bib Gourmand 2026. Google reviewers often mention: Tasting menu"
+   ]
+  },
+  {
    "id": "malasaa-triana",
    "name": "Malasaña Triana",
    "nameZh": "",
@@ -456,6 +769,13 @@
      "name": "烤猪肉配薯条",
      "nameEn": "Grilled Pork with Chips",
      "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛排薯条配酱汁",
+     "nameEn": "Steak frites with sauce",
+     "orig": "Steak Et Frites Avec Sauce",
      "must": false,
      "src": "menu"
     },
@@ -1404,10 +1724,31 @@
      "must": true
     },
     {
+     "name": "生蚝配菠萝酱",
+     "nameEn": "Oyster with pineapple relish",
+     "orig": "Oyster with Pinaple Relish",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "玉米黑粉菌",
      "nameEn": "Huitlacoche",
      "orig": null,
      "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "orig": "Vieiras",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "是拉差辣酱乳清奶酪",
+     "nameEn": "Ricotta sriracha",
+     "orig": "Ricota Siracha",
+     "must": false,
      "src": "menu"
     }
    ],
@@ -1443,7 +1784,7 @@
      "It’s a really friendly, unique place with excellent ambience, food and wine."
     ],
     "quotesZh": [
-     null
+     "非常友好、独特的地方，氛围、菜和葡萄酒都很出色。"
     ]
    },
    "xhs": {
@@ -2375,16 +2716,16 @@
      "must": false
     }
    ],
-   "note": "米其林推荐",
+   "note": "米其林必比登",
    "warn": null,
    "tip": null,
-   "michelin": "米其林推荐 2026",
+   "michelin": "米其林必比登 2026",
    "en": {
     "cuisine": "Modern cuisine",
-    "note": "MICHELIN Selected 2026",
+    "note": "MICHELIN Bib Gourmand 2026",
     "warn": null,
     "tip": null,
-    "michelin": "MICHELIN Selected 2026"
+    "michelin": "MICHELIN Bib Gourmand 2026"
    },
    "google": {
     "rating": 4.8,
@@ -2434,20 +2775,20 @@
     }
    ],
    "noteTopic": [
-    "米其林推荐，谷歌评论常提到：可乐饼、鞑靼生牛肉、鹅肝",
-    "MICHELIN Selected 2026. Google reviewers often mention: Croquettes, Steak tartare, Foie gras"
+    "米其林必比登，谷歌评论常提到：可乐饼、鞑靼生牛肉、鹅肝",
+    "MICHELIN Bib Gourmand 2026. Google reviewers often mention: Croquettes, Steak tartare, Foie gras"
    ]
   },
   {
-   "id": "m-abantal",
-   "name": "Abantal",
+   "id": "m-az-zait",
+   "name": "Az-Zait restaurante",
    "nameZh": "",
    "category": "world",
-   "cuisine": "创意料理",
-   "address": "C. Alcalde José de la Bandera, 7, y 9, 41003 Sevilla, Spain",
-   "lat": 37.3879127,
-   "lng": -5.9836813,
-   "price": "€€€€",
+   "cuisine": "现代料理",
+   "address": "Pl. S. Lorenzo, 1, Casco Antiguo, 41002 Sevilla, Spain",
+   "lat": 37.396846,
+   "lng": -5.9964439,
+   "price": "€€",
    "dishes": [
     {
      "name": "品鉴套餐",
@@ -2455,92 +2796,95 @@
      "must": true
     },
     {
-     "name": "胡萝卜茴香汁",
-     "nameEn": "Carrot and fennel juice",
-     "orig": "Carrot and Fenchel Juice with Salat",
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "奶酪",
+     "nameEn": "Cheese Course",
+     "orig": null,
      "must": true,
      "src": "menu"
     },
     {
-     "name": "椰子白巧克力开心果",
-     "nameEn": "Coconut, white chocolate and pistachio",
-     "orig": "Coconut White Chocolate and Pistac",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "生蚝",
-     "nameEn": "Oyster",
-     "orig": null,
+     "name": "蛋黄布丁",
+     "nameEn": "Egg yolk pudding",
+     "orig": "Egg York Pudding",
      "must": false,
      "src": "menu"
     },
     {
-     "name": "伊比利亚锅巴饭配鲷鱼",
-     "nameEn": "Iberian socarrat rice with snapper",
-     "orig": null,
+     "name": "铜皮鹅肝",
+     "nameEn": "Foie in copper wrap",
+     "orig": "Foie Envoltura de Cobre",
      "must": false,
      "src": "menu"
     },
     {
-     "name": "葡萄酒",
-     "nameEn": "Wine",
-     "orig": "Vino",
+     "name": "牛尾饼干",
+     "nameEn": "Oxtail cookie",
+     "orig": "Galleta de Cola de Toro",
      "must": false,
      "src": "menu"
     }
    ],
-   "note": "米其林推荐",
+   "note": "米其林必比登",
    "warn": null,
    "tip": null,
-   "michelin": "米其林推荐 2026",
+   "michelin": "米其林必比登 2026",
    "en": {
-    "cuisine": "Creative",
-    "note": "MICHELIN Selected 2026",
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Bib Gourmand 2026",
     "warn": null,
     "tip": null,
-    "michelin": "MICHELIN Selected 2026"
+    "michelin": "MICHELIN Bib Gourmand 2026"
    },
    "google": {
     "rating": 4.6,
-    "count": 1410,
+    "count": 1046,
     "checked": "2026-12",
     "topics": [
-     "tasting menu (174)",
-     "suckling pig (9)",
-     "wine pairing (127)",
-     "Michelin star (63)",
-     "Andalusian cuisine (17)",
-     "scarlet prawn (9)",
-     "oyster (13)",
-     "chef's table (10)",
-     "petit fours (4)",
-     "food presentation (18)"
+     "ajoblanco (25)",
+     "tasting menu (148)",
+     "oxtail cookie (17)",
+     "suckling pig (15)",
+     "bull's tail (18)",
+     "cold almond soup (10)",
+     "tapas (29)",
+     "food presentation (43)",
+     "8-course menu (27)",
+     "cod (10)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Abantal%20C.%20Alcalde%20Jos%C3%A9%20de%20la%20Bandera%2C%207%2C%20y%209%2C%2041003%20Sevilla%2C%20Spain",
+    "url": "https://www.google.com/maps/search/?api=1&query=Az-Zait%20restaurante%20Pl.%20S.%20Lorenzo%2C%201%2C%20Casco%20Antiguo%2C%2041002%20Sevilla%2C%20Spain",
     "quotes": [
-     "Very accomodating of food intolerances and the food is tasty for the price."
+     "Food, ambience and service were high quality at surprisingly reasonable prices!"
     ],
     "quotesZh": [
-     "很照顾食物不耐受，以价格来说菜好吃。"
+     "菜、环境和服务都高品质，价格却出奇合理！"
     ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20Abantal"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20Az-Zait%20restaurante"
    },
    "dishesTopic": [
     {
      "name": "品鉴套餐",
      "nameEn": "Tasting menu",
      "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
     }
    ],
    "noteTopic": [
-    "米其林推荐，谷歌评论常提到：品鉴套餐",
-    "MICHELIN Selected 2026. Google reviewers often mention: Tasting menu"
+    "米其林必比登，谷歌评论常提到：品鉴套餐、Tapas",
+    "MICHELIN Bib Gourmand 2026. Google reviewers often mention: Tasting menu, Tapas"
    ]
   },
   {
@@ -2644,15 +2988,15 @@
    ]
   },
   {
-   "id": "m-az-zait",
-   "name": "Az-Zait restaurante",
+   "id": "m-leart",
+   "name": "Leartá",
    "nameZh": "",
    "category": "world",
    "cuisine": "现代料理",
-   "address": "Pl. S. Lorenzo, 1, Casco Antiguo, 41002 Sevilla, Spain",
-   "lat": 37.396846,
-   "lng": -5.9964439,
-   "price": "€€",
+   "address": "C. Padre Tarín, 6, Casco Antiguo, 41002 Sevilla, Spain",
+   "lat": 37.3951324,
+   "lng": -5.9963108,
+   "price": "€€€",
    "dishes": [
     {
      "name": "品鉴套餐",
@@ -2660,35 +3004,35 @@
      "must": true
     },
     {
-     "name": "Tapas",
-     "nameEn": "Tapas",
-     "must": true
-    },
-    {
-     "name": "奶酪",
-     "nameEn": "Cheese Course",
+     "name": "橙花大虾",
+     "nameEn": "Gamba Azahar",
      "orig": null,
      "must": true,
      "src": "menu"
     },
     {
-     "name": "蛋黄布丁",
-     "nameEn": "Egg yolk pudding",
-     "orig": "Egg York Pudding",
+     "name": "焦糖冰淇淋甜点",
+     "nameEn": "Caramel ice cream dessert",
+     "orig": "Dessert Glacé Au Caramel",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "手冲",
+     "nameEn": "Filter coffee",
+     "must": false
+    },
+    {
+     "name": "卷心菜",
+     "nameEn": "Cabbage",
+     "orig": null,
      "must": false,
      "src": "menu"
     },
     {
-     "name": "铜皮鹅肝",
-     "nameEn": "Foie in copper wrap",
-     "orig": "Foie Envoltura de Cobre",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "牛尾饼干",
-     "nameEn": "Oxtail cookie",
-     "orig": "Galleta de Cola de Toro",
+     "name": "小鱿鱼",
+     "nameEn": "Baby Squid",
+     "orig": null,
      "must": false,
      "src": "menu"
     }
@@ -2706,33 +3050,27 @@
    },
    "google": {
     "rating": 4.6,
-    "count": 1046,
+    "count": 363,
     "checked": "2026-12",
     "topics": [
-     "ajoblanco (25)",
-     "tasting menu (148)",
-     "oxtail cookie (17)",
-     "suckling pig (15)",
-     "bull's tail (18)",
-     "cold almond soup (10)",
-     "tapas (29)",
-     "food presentation (43)",
-     "8-course menu (27)",
-     "cod (10)"
+     "tasting menu (39)",
+     "Andalusian cuisine (4)",
+     "wine recommendation (6)",
+     "open kitchen (7)",
+     "explanation of the dishes (6)",
+     "original food (7)",
+     "filter coffee (2)",
+     "chef's choice (2)",
+     "innovative food (8)",
+     "wine pairing (12)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Az-Zait%20restaurante%20Pl.%20S.%20Lorenzo%2C%201%2C%20Casco%20Antiguo%2C%2041002%20Sevilla%2C%20Spain",
-    "quotes": [
-     "Food, ambience and service were high quality at surprisingly reasonable prices!"
-    ],
-    "quotesZh": [
-     "菜、环境和服务都高品质，价格却出奇合理！"
-    ]
+    "url": "https://www.google.com/maps/search/?api=1&query=Leart%C3%A1%20C.%20Padre%20Tar%C3%ADn%2C%206%2C%20Casco%20Antiguo%2C%2041002%20Sevilla%2C%20Spain"
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20Az-Zait%20restaurante"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20Leart%C3%A1"
    },
    "dishesTopic": [
     {
@@ -2741,14 +3079,130 @@
      "must": true
     },
     {
-     "name": "Tapas",
-     "nameEn": "Tapas",
-     "must": true
+     "name": "手冲",
+     "nameEn": "Filter coffee",
+     "must": false
     }
    ],
    "noteTopic": [
-    "米其林推荐，谷歌评论常提到：品鉴套餐、Tapas",
-    "MICHELIN Selected 2026. Google reviewers often mention: Tasting menu, Tapas"
+    "米其林推荐，谷歌评论常提到：品鉴套餐、手冲",
+    "MICHELIN Selected 2026. Google reviewers often mention: Tasting menu, Filter coffee"
+   ]
+  },
+  {
+   "id": "m-chicarreros",
+   "name": "Restaurante Chicarreros",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Fine Dining",
+   "address": "C. Chicarreros, 7, Casco Antiguo, 41004 Sevilla, Spain",
+   "lat": 37.3887932,
+   "lng": -5.9938895,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "鞑靼牛排",
+     "nameEn": "Steak tartare",
+     "orig": "Steak Tartar",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海螯虾",
+     "nameEn": "Langoustine",
+     "must": false
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    },
+    {
+     "name": "鸭胸",
+     "nameEn": "Duck breast",
+     "must": false
+    },
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "orig": "Cócteles",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Fine Dining",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 355,
+    "checked": "2026-12",
+    "topics": [
+     "langoustine (6)",
+     "Russian salad (5)",
+     "ceviche (6)",
+     "duck breast (3)",
+     "tasteful decor (6)",
+     "steak tartare (2)",
+     "croquettes (2)",
+     "sea bass (4)",
+     "cocktails (53)",
+     "winery (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Chicarreros%20C.%20Chicarreros%2C%207%2C%20Casco%20Antiguo%2C%2041004%20Sevilla%2C%20Spain",
+    "quotes": [
+     "Lovely place with very friendly staff and delicious desserts and cocktails.",
+     "Great restaurant, fantastic food and the service is on a different level."
+    ],
+    "quotesZh": [
+     "可爱的店，员工很友好，甜点和鸡尾酒都好吃。",
+     "很棒的餐厅，菜出色，服务更是高一个档次。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20Restaurante%20Chicarreros"
+   },
+   "dishesTopic": [
+    {
+     "name": "海螯虾",
+     "nameEn": "Langoustine",
+     "must": false
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    },
+    {
+     "name": "鸭胸",
+     "nameEn": "Duck breast",
+     "must": false
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Steak tartare",
+     "must": false
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：海螯虾、酸橘汁腌鱼、鸭胸",
+    "MICHELIN Selected 2026. Google reviewers often mention: Langoustine, Ceviche, Duck breast"
    ]
   },
   {
@@ -3567,6 +4021,70 @@
    ]
   },
   {
+   "id": "takool-centro-restaurante-me",
+   "name": "TaKool Centro-Restaurante Mexicano Sevilla",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "墨西哥菜",
+   "address": "C. Campana, 2, Casco Antiguo, 41002 Sevilla, Spain",
+   "lat": 37.3928413,
+   "lng": -5.9950513,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mexican",
+    "note": "Google reviewers often mention: House specialties (see Google review topics)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1541,
+    "checked": "2026-12",
+    "topics": [
+     "quesabirria (29)",
+     "super nachos (11)",
+     "staff friendliness (51)",
+     "michelada (11)",
+     "birria tacos with cheese (2)",
+     "mixed tacos (6)",
+     "authentic flavors (7)",
+     "cocktails (25)",
+     "vegetarian options (11)",
+     "gluten free options (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=TaKool%20Centro-Restaurante%20Mexicano%20Sevilla%20C.%20Campana%2C%202%2C%20Casco%20Antiguo%2C%2041002%20Sevilla%2C%20Spain"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20TaKool%20Centro-Restaurante%20Mexicano%20Sevilla"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
    "id": "el-cevichano",
    "name": "El Cevichano",
    "nameZh": "",
@@ -3667,396 +4185,231 @@
    ]
   },
   {
-   "id": "restaurante-marroqu-la-alcob",
-   "name": "Restaurante Marroquí La Alcoba",
+   "id": "m-lalola-de-javi-abascal",
+   "name": "Lalola de Javi Abascal",
    "nameZh": "",
-   "category": "world",
-   "cuisine": "Moroccan restaurant",
-   "address": "C/ de Sta. Clara, 65, Casco Antiguo, 41002 Sevilla, Spain",
-   "lat": 37.4010675,
-   "lng": -5.9963486,
+   "category": "cafe",
+   "cuisine": "传统料理",
+   "address": "C. Marco Sancho, 1, Casco Antiguo, 41003 Sevilla, Spain",
+   "lat": 37.397214,
+   "lng": -5.9919457,
    "price": "€€",
    "dishes": [
     {
-     "name": "鹰嘴豆泥",
-     "nameEn": "Hummus",
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
      "must": true
     },
     {
-     "name": "鸡肉酥饼",
-     "nameEn": "Chicken pastilla",
-     "orig": "Pastela de Pollo",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "主厨炸丸子",
-     "nameEn": "Chef's croquetas",
-     "orig": "Croquetas de la Chef",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "经典古斯古斯",
-     "nameEn": "Classic couscous",
-     "orig": "Cous-cous Clásico",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "可乐饼",
-     "nameEn": "Croquettes",
-     "must": false
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Moroccan",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 994,
-    "checked": "2026-12",
-    "topics": [
-     "croquettes (65)",
-     "pastilla (69)",
-     "Moorish skewer (21)",
-     "anchovies (16)",
-     "Tajín croquettes (14)",
-     "hummus (31)",
-     "Chicken pastilla (52)",
-     "Tocino de cielo (8)",
-     "anchovy tagine (8)",
-     "lamb with quince (5)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Marroqu%C3%AD%20La%20Alcoba%20C/%20de%20Sta.%20Clara%2C%2065%2C%20Casco%20Antiguo%2C%2041002%20Sevilla%2C%20Spain",
-    "quotes": [
-     "Amazing food, Amazing people, owner speaks Spanish, Arabic, English and French.",
-     "Delicious food, friendly service and quality time."
-    ],
-    "quotesZh": [
-     "菜很棒，人很棒，老板会说西语、阿语、英语和法语。",
-     "菜好吃，服务友好，度过美好时光。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20Restaurante%20Marroqu%C3%AD%20La%20Alcoba"
-   },
-   "dishesTopic": [
-    {
-     "name": "可乐饼",
-     "nameEn": "Croquettes",
-     "must": true
-    },
-    {
-     "name": "鹰嘴豆泥",
-     "nameEn": "Hummus",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：可乐饼、鹰嘴豆泥",
-    "Google reviewers often mention: Croquettes, Hummus"
-   ]
-  },
-  {
-   "id": "al-wadi",
-   "name": "Al Wadi",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "阿拉伯菜",
-   "address": "C. Jimios, 25-32, Casco Antiguo, 41001 Sevilla, Spain",
-   "lat": 37.3867696,
-   "lng": -5.9949021,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "黎巴嫩烤鸡串",
-     "nameEn": "Shish taouk",
+     "name": "面包",
+     "nameEn": "Bread",
      "orig": null,
      "must": true,
      "src": "menu"
     },
     {
-     "name": "什锦中东小菜",
-     "nameEn": "Mezze selection",
-     "orig": "Surtido Mezza",
+     "name": "蓝纹奶酪芝士蛋糕",
+     "nameEn": "Blue cheese cheesecake",
+     "orig": "Tarta de Queso Azul",
      "must": true,
      "src": "menu"
     },
     {
-     "name": "黎巴嫩烤羊饭",
-     "nameEn": "Ouzi",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "鸡肉香饭",
-     "nameEn": "Chicken biryani",
-     "orig": "Beriany de Pollo",
+     "name": "煎蛋土豆沙拉",
+     "nameEn": "Ensaladilla with fried egg",
+     "orig": "Ensaladilla Con Huevo Frito",
      "must": false,
      "src": "menu"
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisù",
+     "orig": "Tiramisú",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
     }
    ],
-   "note": null,
+   "note": "米其林必比登",
    "warn": null,
    "tip": null,
-   "michelin": null,
+   "michelin": "米其林必比登 2026",
    "en": {
-    "cuisine": "Arab",
-    "note": null,
+    "cuisine": "Traditional",
+    "note": "MICHELIN Bib Gourmand 2026",
     "warn": null,
     "tip": null,
-    "michelin": null
+    "michelin": "MICHELIN Bib Gourmand 2026"
    },
    "google": {
-    "rating": 4.7,
-    "count": 9365,
+    "rating": 4.5,
+    "count": 1698,
     "checked": "2026-12",
     "topics": [
-     "tajine (98)",
-     "couscous (136)",
-     "Shish taouk (60)",
-     "halal food (194)",
-     "baba ghanouj (33)",
-     "welcoming staff (213)",
-     "Kunafe (26)",
-     "portions (263)",
-     "Meat Fatteh (24)",
-     "Lamb kabsa (23)"
+     "Iberian pork shoulder (131)",
+     "tasting menu (207)",
+     "wine pairing (37)",
+     "Russian salad (38)",
+     "blue cheese cheesecake (14)",
+     "feather (9)",
+     "dam (9)",
+     "gyoza (7)",
+     "cod fritters (6)",
+     "elaborate food (20)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Al%20Wadi%20C.%20Jimios%2C%2025-32%2C%20Casco%20Antiguo%2C%2041001%20Sevilla%2C%20Spain",
+    "url": "https://www.google.com/maps/search/?api=1&query=Lalola%20de%20Javi%20Abascal%20C.%20Marco%20Sancho%2C%201%2C%20Casco%20Antiguo%2C%2041003%20Sevilla%2C%20Spain",
     "quotes": [
-     "Food was so filling and tasty, friendly staff, nice atmosphere and good price.",
-     "Delicious food, good prices, good service and friendly warm people."
+     "Warm toasted bread to soak up the remaining sauce yum!",
+     "Profesional and handful staff, beautiful interior and impecable food experience."
     ],
     "quotesZh": [
-     "菜很饱很好吃，员工友好，氛围好，价格好。",
-     "菜好吃，价格好，服务好，人热情友好。"
+     "温热的烤面包用来蘸剩下的酱汁，好吃！",
+     "员工专业热心，室内装修漂亮，菜品体验无可挑剔。"
     ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20Al%20Wadi"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20Lalola%20de%20Javi%20Abascal"
    },
    "dishesTopic": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
      "must": false
     }
    ],
    "noteTopic": [
-    "谷歌 4.7 分（9,365 条评价）",
-    "Google 4.7 (9,365 reviews)"
+    "米其林必比登，谷歌评论常提到：品鉴套餐、煎饺",
+    "MICHELIN Bib Gourmand 2026. Google reviewers often mention: Tasting menu, Gyoza"
    ]
   },
   {
-   "id": "takool-restaurante-mexicano-",
-   "name": "TaKool - Restaurante Mexicano Sevilla",
+   "id": "m-el-disparate",
+   "name": "El Disparate",
    "nameZh": "",
-   "category": "world",
-   "cuisine": "墨西哥菜",
-   "address": "P.º de las Delicias, 5, Casco Antiguo, 41001 Sevilla, Spain",
-   "lat": 37.3818211,
-   "lng": -5.9953059,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "巧克力夏洛特",
-     "nameEn": "Chocolate charlotte",
-     "orig": "Carlota de Chocolate",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "青柠夏洛特",
-     "nameEn": "Lime charlotte",
-     "orig": "Carlota Lima Limón",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "芒果玛格丽特（扎）",
-     "nameEn": "Mango margarita jug",
-     "orig": "Jarra Margarita de Mango",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "科罗娜啤酒 355ml",
-     "nameEn": "Corona beer 355 ml",
-     "orig": "Cerveza Corona 355ml",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Mexican",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 4482,
-    "checked": "2026-12",
-    "topics": [
-     "cochinita pibil (44)",
-     "quesabirrias (28)",
-     "staff friendliness (111)",
-     "strawberry tamale (8)",
-     "tacos al pastor (15)",
-     "habanero sauce (8)",
-     "taco mix (9)",
-     "super nachos (7)",
-     "margaritas (68)",
-     "quesadillas (86)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=TaKool%20-%20Restaurante%20Mexicano%20Sevilla%20P.%C2%BA%20de%20las%20Delicias%2C%205%2C%20Casco%20Antiguo%2C%2041001%20Sevilla%2C%20Spain",
-    "quotes": [
-     "The food was yummy 😋 we had tacos, burrito, wrap, and taco chips",
-     "Delicious food, good vibe, nice people & good service"
-    ],
-    "quotesZh": [
-     "菜很好吃，点了塔可、卷饼、墨西哥卷和玉米片。",
-     "菜好吃，氛围好，人好，服务好。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20TaKool%20-%20Restaurante%20Mexicano%20Sevilla"
-   },
-   "dishesTopic": [
-    {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌 4.7 分（4,482 条评价）",
-    "Google 4.7 (4,482 reviews)"
-   ]
-  },
-  {
-   "id": "atahualpa",
-   "name": "Atahualpa",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "阿根廷菜",
-   "address": "C. Salado, 9, 41010 Sevilla, Spain",
-   "lat": 37.3789583,
-   "lng": -6.0009944,
+   "category": "cafe",
+   "cuisine": "现代料理",
+   "address": "Alameda de Hércules, 11, Casco Antiguo, 41002 Sevilla, Spain",
+   "lat": 37.3984321,
+   "lng": -5.9942701,
    "price": "€€",
    "dishes": [
     {
-     "name": "金枪鱼酱小牛肉",
-     "nameEn": "Vitello tonnato",
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
      "must": true
     },
     {
-     "name": "牛裙排烤肉拼盘",
-     "nameEn": "Skirt and flank steak grill",
-     "orig": "Parrillada de Entraña Y Vacío",
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    },
+    {
+     "name": "樱桃冷汤配腌金枪鱼和樱桃",
+     "nameEn": "Cherry soup with mojama",
+     "orig": "Cherry Soup with Mojama and Picotas",
      "must": true,
      "src": "menu"
     },
     {
-     "name": "巧克力酱提拉米苏",
-     "nameEn": "Tiramisu with chocolate sauce",
-     "orig": "Tiramisú Con Salsa de Chocolate",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "芝士蛋糕配酱",
-     "nameEn": "Cheesecake with sauce",
-     "orig": "Tarta de Queso Con Salsa",
+     "name": "肉和火腿可乐饼",
+     "nameEn": "Meat and ham croquettes",
+     "orig": null,
      "must": false,
      "src": "menu"
     },
     {
-     "name": "烤小牛胸腺",
-     "nameEn": "Roast veal sweetbreads",
-     "orig": "Mollejas de Tenera Asadas",
+     "name": "油封鳕鱼配炒蛋",
+     "nameEn": "Confit cod with scrambled eggs",
+     "orig": "Confit Cod with Scrambled",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "朝鲜蓟薄片",
+     "nameEn": "Artichoke carpaccio",
+     "orig": "Carpaccio de Alcachofas",
      "must": false,
      "src": "menu"
     }
    ],
-   "note": null,
+   "note": "米其林推荐",
    "warn": null,
    "tip": null,
-   "michelin": null,
+   "michelin": "米其林推荐 2026",
    "en": {
-    "cuisine": "Argentinian",
-    "note": null,
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026",
     "warn": null,
     "tip": null,
-    "michelin": null
+    "michelin": "MICHELIN Selected 2026"
    },
    "google": {
-    "rating": 4.8,
-    "count": 769,
+    "rating": 4.5,
+    "count": 1853,
     "checked": "2026-12",
     "topics": [
-     "Tiramisu with Chocolate Sauce (17)",
-     "skirt steak (34)",
-     "cozy atmosphere (30)",
-     "sweetbreads (30)",
-     "Cheesecake with Sauce (14)",
-     "vitello tonnato (8)",
-     "provoleta (12)",
-     "chorizo criollo (5)",
-     "Argentine grill (9)",
-     "Argentine steakhouse (8)"
+     "artichoke carpaccio (74)",
+     "sunny-side up eggs (51)",
+     "cheesecake (25)",
+     "cherry gazpacho (3)",
+     "croquettes (15)",
+     "terrace (40)",
+     "wine list (33)",
+     "risotto (17)",
+     "scallop (10)",
+     "tapas (19)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Atahualpa%20C.%20Salado%2C%209%2C%2041010%20Sevilla%2C%20Spain",
+    "url": "https://www.google.com/maps/search/?api=1&query=El%20Disparate%20Alameda%20de%20H%C3%A9rcules%2C%2011%2C%20Casco%20Antiguo%2C%2041002%20Sevilla%2C%20Spain",
     "quotes": [
-     "If you want to try very tasty meat Atahualpa is the place you have to go!",
-     "The staff is very friendly, food is nice, price is reasonable"
+     "I ordered a calamari with vegetables and a Thai sauce."
     ],
     "quotesZh": [
-     "想吃很好吃的肉就去 Atahualpa！",
-     "员工很友好，菜不错，价格合理。"
+     "我点了泰式酱汁鱿鱼配蔬菜。"
     ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20Atahualpa"
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20El%20Disparate"
    },
    "dishesTopic": [
     {
-     "name": "金枪鱼酱小牛肉",
-     "nameEn": "Vitello tonnato",
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
      "must": true
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    },
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": false
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": false
     }
    ],
    "noteTopic": [
-    "谷歌评论常提到：金枪鱼酱小牛肉",
-    "Google reviewers often mention: Vitello tonnato"
+    "米其林推荐，谷歌评论常提到：芝士蛋糕、可乐饼、烩饭",
+    "MICHELIN Selected 2026. Google reviewers often mention: Cheesecake, Croquettes, Risotto"
    ]
   },
   {
@@ -5097,369 +5450,6 @@
    ]
   },
   {
-   "id": "la-crme-de-la-crme-brunch-br",
-   "name": "La Crème de la Crème",
-   "nameZh": "",
-   "category": "cafe",
-   "cuisine": "早午餐",
-   "address": "Las Setas, C. Regina, 1, Loc 1, Casco Antiguo, 41003 Sevilla, Spain",
-   "lat": 37.3942895,
-   "lng": -5.9918011,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "可颂",
-     "nameEn": "Croissants",
-     "must": true
-    },
-    {
-     "name": "开心果可颂",
-     "nameEn": "Pistachio croissant",
-     "must": true
-    },
-    {
-     "name": "柠檬水",
-     "nameEn": "Lemonade",
-     "orig": "Limonada",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "巧克力可丽饼",
-     "nameEn": "Chocolate crêpe",
-     "orig": "Crepe de Chocolate",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "蜂蜜吐司",
-     "nameEn": "Honey toast",
-     "orig": "Tostada de Miel",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "三文鱼吐司",
-     "nameEn": "Salmon toast",
-     "orig": "Tosta de Salmón",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Brunch",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 7049,
-    "checked": "2026-12",
-    "topics": [
-     "crepes (465)",
-     "croissants (249)",
-     "views of Las Setas (6)",
-     "galettes (67)",
-     "pistachio croissant (45)",
-     "tarts (135)",
-     "carrot cake (21)",
-     "staff friendliness (86)",
-     "milkshakes (37)",
-     "waffles (35)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=La%20Cr%C3%A8me%20de%20la%20Cr%C3%A8me%20Las%20Setas%2C%20C.%20Regina%2C%201%2C%20Loc%201%2C%20Casco%20Antiguo%2C%2041003%20Sevilla%2C%20Spain",
-    "quotes": [
-     "Food of great quality and tasty, staff super friendly and cozy environment"
-    ],
-    "quotesZh": [
-     "菜品质好又好吃，员工超友好，环境温馨。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20La%20Cr%C3%A8me%20de%20la%20Cr%C3%A8me"
-   },
-   "dishesTopic": [
-    {
-     "name": "可颂",
-     "nameEn": "Croissants",
-     "must": true
-    },
-    {
-     "name": "开心果可颂",
-     "nameEn": "Pistachio croissant",
-     "must": true
-    },
-    {
-     "name": "挞",
-     "nameEn": "Tarts",
-     "must": false
-    },
-    {
-     "name": "胡萝卜蛋糕",
-     "nameEn": "Carrot cake",
-     "must": false
-    },
-    {
-     "name": "华夫饼",
-     "nameEn": "Waffles",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：可颂、开心果可颂、挞",
-    "Google reviewers often mention: Croissants, Pistachio croissant, Tarts"
-   ]
-  },
-  {
-   "id": "morante",
-   "name": "Morante",
-   "nameZh": "",
-   "category": "cafe",
-   "cuisine": "餐厅",
-   "address": "C. Santo Tomás, 7, Casco Antiguo, 41004 Sevilla, Spain",
-   "lat": 37.3842449,
-   "lng": -5.9929823,
-   "price": "€€€",
-   "dishes": [
-    {
-     "name": "西班牙海鲜饭",
-     "nameEn": "Paella",
-     "must": true
-    },
-    {
-     "name": "辣味土豆",
-     "nameEn": "Patatas bravas",
-     "must": true
-    },
-    {
-     "name": "伊比利亚猪肉饭",
-     "nameEn": "Iberian pork paella",
-     "orig": "Arroz Ibérico En Paella",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "炭烤章鱼腿",
-     "nameEn": "Braised octopus leg",
-     "orig": "Pata de Pulpo Braseada",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "烤伊比利亚猪肩",
-     "nameEn": "Grilled presa ibérica",
-     "orig": "Presa Ibérica A la Parrilla",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "油封鸭烩饭",
-     "nameEn": "Confit duck risotto",
-     "orig": "Risotto de Pato Confitado",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 6747,
-    "checked": "2026-12",
-    "topics": [
-     "paella (412)",
-     "oxtail (81)",
-     "patatas bravas (67)",
-     "duck croquettes (54)",
-     "tapas (95)",
-     "duck risotto (26)",
-     "staff friendliness (119)",
-     "octopus (40)",
-     "seafood paella (16)",
-     "cheesecake (22)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Morante%20C.%20Santo%20Tom%C3%A1s%2C%207%2C%20Casco%20Antiguo%2C%2041004%20Sevilla%2C%20Spain",
-    "quotes": [
-     "Stunning dishes, nice atmosphere, great service from Felix and rest of the staff",
-     "Food is very good (I ordered a pasta and a tuna salad with potatoes)."
-    ],
-    "quotesZh": [
-     "菜惊艳，氛围好，Felix 和其他员工服务很好。",
-     "菜很好（点了意面和金枪鱼土豆沙拉）。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20Morante"
-   },
-   "dishesTopic": [
-    {
-     "name": "西班牙海鲜饭",
-     "nameEn": "Paella",
-     "must": true
-    },
-    {
-     "name": "辣味土豆",
-     "nameEn": "Patatas bravas",
-     "must": true
-    },
-    {
-     "name": "Tapas",
-     "nameEn": "Tapas",
-     "must": false
-    },
-    {
-     "name": "章鱼",
-     "nameEn": "Octopus",
-     "must": false
-    },
-    {
-     "name": "芝士蛋糕",
-     "nameEn": "Cheesecake",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：西班牙海鲜饭、辣味土豆、Tapas",
-    "Google reviewers often mention: Paella, Patatas bravas, Tapas"
-   ]
-  },
-  {
-   "id": "el-sella",
-   "name": "El Sella",
-   "nameZh": "",
-   "category": "cafe",
-   "cuisine": "餐厅",
-   "address": "C. Pureza, 4, 41010 Sevilla, Spain",
-   "lat": 37.3848115,
-   "lng": -6.0027412,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "Tapas",
-     "nameEn": "Tapas",
-     "must": true
-    },
-    {
-     "name": "可乐饼",
-     "nameEn": "Croquettes",
-     "must": true
-    },
-    {
-     "name": "传统阿斯图里亚斯炸肉排",
-     "nameEn": "Traditional cachopo",
-     "orig": "Cachopo Tradicional",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "石板牛里脊",
-     "nameEn": "Sirloin on hot stone",
-     "orig": "Solomillo A la Piedra",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "阿斯图里亚斯白豆炖（小份）",
-     "nameEn": "Fabada asturiana (tapa)",
-     "orig": "Fabada Asturiana Formato Tapa",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "章鱼土豆沙拉",
-     "nameEn": "Octopus ensaladilla",
-     "orig": "Ensaladilla de Pulpo",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 5906,
-    "checked": "2026-12",
-    "topics": [
-     "cachopo (414)",
-     "Fabada (164)",
-     "Asturian food (248)",
-     "torrija (66)",
-     "octopus salad (49)",
-     "tapas (160)",
-     "chorizo in cider (41)",
-     "croquettes (55)",
-     "cod au gratin (27)",
-     "cheesecake (40)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=El%20Sella%20C.%20Pureza%2C%204%2C%2041010%20Sevilla%2C%20Spain",
-    "quotes": [
-     "You can eat a variety of tapas and the food tastes good for the price.",
-     "Very good tasty dishes, the tuna salad and the fried cod were excellent."
-    ],
-    "quotesZh": [
-     "可以吃各种小吃，以价格来说味道不错。",
-     "菜很好吃，金枪鱼沙拉和炸鳕鱼很出色。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E7%BB%B4%E5%88%A9%E4%BA%9A%20El%20Sella"
-   },
-   "dishesTopic": [
-    {
-     "name": "Tapas",
-     "nameEn": "Tapas",
-     "must": true
-    },
-    {
-     "name": "可乐饼",
-     "nameEn": "Croquettes",
-     "must": true
-    },
-    {
-     "name": "芝士蛋糕",
-     "nameEn": "Cheesecake",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：Tapas、可乐饼、芝士蛋糕",
-    "Google reviewers often mention: Tapas, Croquettes, Cheesecake"
-   ]
-  },
-  {
    "id": "flor-de-sal-vinos-y-catas-wi",
    "name": "Flor De Sal Vinos Y Catas Wine Bar",
    "nameZh": "",
@@ -5493,6 +5483,13 @@
      "name": "香槟",
      "nameEn": "Champagne",
      "orig": "Champán",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烟熏拼盘",
+     "nameEn": "Assorted smoked fish",
+     "orig": "Surtido de Ahumados",
      "must": false,
      "src": "menu"
     }

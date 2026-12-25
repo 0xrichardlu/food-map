@@ -1,0 +1,4213 @@
+{
+ "id": "granada",
+ "name": "格拉纳达",
+ "nameEn": "Granada",
+ "state": "AND",
+ "country": "ES",
+ "updated": "2026-12-22",
+ "minRating": 4.0,
+ "sources": [
+  "Google Maps",
+  "MICHELIN Guide 2026"
+ ],
+ "shops": [
+  {
+   "id": "m-faral",
+   "name": "Faralá Restaurante",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "Cta. de Gomérez, 11, Centro, 18009 Granada, Spain",
+   "lat": 37.1763975,
+   "lng": -3.5952595,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": true
+    },
+    {
+     "name": "咸味酱汁",
+     "nameEn": "-",
+     "orig": "Savory Sauce",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "白身鱼配鱼子酱",
+     "nameEn": "White Fish with Caviar",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "奶油慕斯",
+     "nameEn": "Cream Mousse",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "香煎鱼配香草酱",
+     "nameEn": "Seared Fish with Herb Sauce",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 883,
+    "checked": "2026-12",
+    "topics": [
+     "flamenco show (43)",
+     "tasting menu (121)",
+     "Michelin star (27)",
+     "Alborán menu (7)",
+     "falafel (9)",
+     "food presentation (34)",
+     "poularde (5)",
+     "wine pairing (52)",
+     "turbot (5)",
+     "Alhambra (19)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Faral%C3%A1%20Restaurante%20Cta.%20de%20Gom%C3%A9rez%2C%2011%2C%20Centro%2C%2018009%20Granada%2C%20Spain",
+    "quotes": [
+     "Great dinner with 10 small bites menu and wine arrangement.",
+     "Great food, lovely atmosphere and excellent service."
+    ],
+    "quotesZh": [
+     "很棒的晚餐，10 道小份菜单加配酒。",
+     "菜很棒，氛围宜人，服务出色。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Faral%C3%A1%20Restaurante"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": true
+    },
+    {
+     "name": "多宝鱼",
+     "nameEn": "Turbot",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：品鉴套餐、炸鹰嘴豆丸 Falafel、多宝鱼",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu, Falafel, Turbot"
+   ]
+  },
+  {
+   "id": "m-atelier-casa-de-comidas",
+   "name": "Atelier Casa de Comidas",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "现代料理",
+   "address": "C. Sos del Rey Católico, 7, Loc 3, Genil, 18006 Granada, Spain",
+   "lat": 37.1663144,
+   "lng": -3.5960245,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "芜菁塔丁配蔬菜酱汁",
+     "nameEn": "Turnip tatin with vegetable demi-glace",
+     "orig": "Tufted Turnip Tatin Vegetable Demi",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛油",
+     "nameEn": "Beef lard",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛尾可颂",
+     "nameEn": "Oxtail croissant",
+     "orig": "Croissant de Rabo de Toro",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot Cake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1669,
+    "checked": "2026-12",
+    "topics": [
+     "tasting menu (314)",
+     "wine pairing (73)",
+     "bar seating (6)",
+     "sommelier (56)",
+     "Michelin star (26)",
+     "food presentation (55)",
+     "rice pudding (12)",
+     "elaborate dishes (30)",
+     "oxtail croissant (6)",
+     "winery (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Atelier%20Casa%20de%20Comidas%20C.%20Sos%20del%20Rey%20Cat%C3%B3lico%2C%207%2C%20Loc%203%2C%20Genil%2C%2018006%20Granada%2C%20Spain",
+    "quotes": [
+     "A small restaurant with friendly service and great food!",
+     "Beautiful, tasty dishes, interesting ingredients and flavor combinations."
+    ],
+    "quotesZh": [
+     "小餐馆，服务友好，菜很棒！",
+     "菜品漂亮美味，食材和风味搭配很有意思。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Atelier%20Casa%20de%20Comidas"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：品鉴套餐",
+    "MICHELIN Selected 2026. Google reviewers often mention: Tasting menu"
+   ]
+  },
+  {
+   "id": "perromedio",
+   "name": "Perromedio",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "安达卢西亚菜",
+   "address": "C. Navas, 29, Centro, 18009 Granada, Spain",
+   "lat": 37.1738489,
+   "lng": -3.5986689,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "烤猪肉配烤甜椒",
+     "nameEn": "Grilled pork with roasted peppers",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "伊比利亚火腿奶酪拼盘",
+     "nameEn": "Iberian ham and cheese board",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸墨鱼",
+     "nameEn": "Fried cuttlefish",
+     "orig": "Choco Frito Whit One",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "西班牙可乐饼拼盘",
+     "nameEn": "Spanish croquette platter",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Andalusian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 9858,
+    "checked": "2026-12",
+    "topics": [
+     "oxtail (57)",
+     "burrata salad (47)",
+     "outdoor seating (12)",
+     "cheesecake (604)",
+     "Chef Esther (35)",
+     "pork tenderloin (34)",
+     "pork knuckle (31)",
+     "Tuna Tartare (36)",
+     "patatas bravas (91)",
+     "tomato timbale (14)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Perromedio%20C.%20Navas%2C%2029%2C%20Centro%2C%2018009%20Granada%2C%20Spain",
+    "quotes": [
+     "Delicious food and wine, lovely atmosphere, friendly staff and good prices!",
+     "The salads are good and good selection of beef, pork and fish dishes."
+    ],
+    "quotesZh": [
+     "菜和葡萄酒都很好，氛围宜人，员工友好，价格好！",
+     "沙拉不错，牛肉、猪肉和鱼类菜品选择也不错。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Perromedio"
+   },
+   "dishesTopic": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "辣味土豆",
+     "nameEn": "Patatas bravas",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：芝士蛋糕、烤猪肘、辣味土豆",
+    "Google reviewers often mention: Cheesecake, Pork knuckle, Patatas bravas"
+   ]
+  },
+  {
+   "id": "perromedio-taberna",
+   "name": "Perromedio Taberna",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "C. Marqués de Gerona, 17, Centro, 18001 Granada, Spain",
+   "lat": 37.1756628,
+   "lng": -3.6008311,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": false
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": false
+    },
+    {
+     "name": "辣味土豆",
+     "nameEn": "Patatas bravas",
+     "must": false
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：芝士蛋糕、可乐饼、Tapas",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google reviewers often mention: Cheesecake, Croquettes, Tapas",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 8815,
+    "checked": "2026-12",
+    "topics": [
+     "burrata salad (142)",
+     "sangria (241)",
+     "cheesecake (189)",
+     "salmorejo (65)",
+     "croquettes (84)",
+     "flamenquín (50)",
+     "Iberian ham (39)",
+     "tapas (145)",
+     "sandwiches (189)",
+     "patatas bravas (33)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Perromedio%20Taberna%20C.%20Marqu%C3%A9s%20de%20Gerona%2C%2017%2C%20Centro%2C%2018001%20Granada%2C%20Spain"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Perromedio%20Taberna"
+   },
+   "dishesTopic": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": false
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": false
+    },
+    {
+     "name": "辣味土豆",
+     "nameEn": "Patatas bravas",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：芝士蛋糕、可乐饼、Tapas",
+    "Google reviewers often mention: Cheesecake, Croquettes, Tapas"
+   ]
+  },
+  {
+   "id": "el-orejas-cocinalenta",
+   "name": "El Orejas Cocinalenta",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "C. Arco de las Orejas, 1, Centro, 18001 Granada, Spain",
+   "lat": 37.1745857,
+   "lng": -3.5999173,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": true
+    },
+    {
+     "name": "鹅肝",
+     "nameEn": "Foie gras",
+     "must": true
+    },
+    {
+     "name": "炭烤扇贝配水手酱",
+     "nameEn": "Josper-grilled scallop with marinera sauce",
+     "orig": "Vieira Al Josper Con Salsa Marinera",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "皱皮土豆配辣莫霍酱",
+     "nameEn": "Wrinkled potatoes with mojo picón",
+     "orig": "Papas Arrugás Con Mojo Picón",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "加利西亚牛肉鞑靼",
+     "nameEn": "Galician beef steak tartare",
+     "orig": "Steak Tartar de Vaca Gallega",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "红酒炖牛脸颊肉",
+     "nameEn": "Beef cheek in red wine",
+     "orig": "Carrillera de Vaca Al Vino Tinto",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 3555,
+    "checked": "2026-12",
+    "topics": [
+     "oxtail (74)",
+     "chorizo croquettes (35)",
+     "outdoor seating (5)",
+     "Ibérico steak (36)",
+     "Grilled green onions (37)",
+     "Galician Blond beef (7)",
+     "tuna ribs (18)",
+     "burrata (17)",
+     "staff friendliness (64)",
+     "foie gras (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=El%20Orejas%20Cocinalenta%20C.%20Arco%20de%20las%20Orejas%2C%201%2C%20Centro%2C%2018001%20Granada%2C%20Spain",
+    "quotes": [
+     "The meat is excellent quality and so are the salads - the wine choice is great"
+    ],
+    "quotesZh": [
+     "肉质极好，沙拉也是——葡萄酒选择很棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20El%20Orejas%20Cocinalenta"
+   },
+   "dishesTopic": [
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": true
+    },
+    {
+     "name": "鹅肝",
+     "nameEn": "Foie gras",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：布拉塔奶酪、鹅肝",
+    "Google reviewers often mention: Burrata, Foie gras"
+   ]
+  },
+  {
+   "id": "el-rincn-de-julio",
+   "name": "El Rincón de Julio",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐吧",
+   "address": "C. Navas, 27, Loc bajo centro, Centro, 18009 Granada, Spain",
+   "lat": 37.1737173,
+   "lng": -3.5984221,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "摩尔式烤鸡串",
+     "nameEn": "Moorish chicken skewers",
+     "orig": "Pollo Moruno Moorish Chicken",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "凉拌番茄",
+     "nameEn": "Seasoned tomato",
+     "orig": "Tomate Aliñado Seasoned Tomato",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "西班牙土豆饼",
+     "nameEn": "Spanish omelette",
+     "orig": "Tortilla de Patatas Spanish Omelet",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "醋腌鳀鱼",
+     "nameEn": "Anchovies in vinegar",
+     "orig": "Boquerones En Vinagre Anchovies In",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar & grill",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 5816,
+    "checked": "2026-12",
+    "topics": [
+     "oxtail (859)",
+     "pork knuckle (536)",
+     "croquettes (612)",
+     "Ratatouille (91)",
+     "octopus (383)",
+     "Galician-style octopus (84)",
+     "Alpujarra-style dish (35)",
+     "Octopus (139)",
+     "Barbate tuna (61)",
+     "cocido croquettes (57)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=El%20Rinc%C3%B3n%20de%20Julio%20C.%20Navas%2C%2027%2C%20Loc%20bajo%20centro%2C%20Centro%2C%2018009%20Granada%2C%20Spain",
+    "quotes": [
+     "Very yummy food, homely vibes and great service from the staff members!",
+     "🍽FOOD - we ordered oxtail octopus beer and crispy fish and chicken."
+    ],
+    "quotesZh": [
+     "菜非常好吃，有家的感觉，员工服务很好！",
+     "🍽 我们点了牛尾、章鱼、啤酒、炸鱼和鸡肉。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20El%20Rinc%C3%B3n%20de%20Julio"
+   },
+   "dishesTopic": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤猪肘、可乐饼、章鱼",
+    "Google reviewers often mention: Pork knuckle, Croquettes, Octopus"
+   ]
+  },
+  {
+   "id": "palos-de-churrera-by-ursula",
+   "name": "Palos de Churrera by Ursula",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "吉事果",
+   "address": "Calle. Arabial, 132, Ronda, 18003 Granada, Spain",
+   "lat": 37.1811706,
+   "lng": -3.613847,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "一份吉事果",
+     "nameEn": "Portion of churros",
+     "orig": "Racion Churros",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "番茄吐司",
+     "nameEn": "Tomato toast",
+     "orig": "Tostada de Tomate",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado toast",
+     "must": false
+    },
+    {
+     "name": "吉事果配咖啡",
+     "nameEn": "Churros with coffee",
+     "orig": "Churros Con Café",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Churreria",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 540,
+    "checked": "2026-12",
+    "topics": [
+     "churros with chocolate (29)",
+     "cozy atmosphere (38)",
+     "crispy churros (9)",
+     "avocado toast (4)",
+     "freshly made churros (4)",
+     "Ursula's friendliness (2)",
+     "cozy place (13)",
+     "thick chocolate (3)",
+     "churro quality (2)",
+     "friendly owners (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Palos%20de%20Churrera%20by%20Ursula%20Calle.%20Arabial%2C%20132%2C%20Ronda%2C%2018003%20Granada%2C%20Spain",
+    "quotes": [
+     "Tasty churros for a very good Price and friendly service 😋",
+     "Awesome coffee, tostados and churros - perfect for breakfast!"
+    ],
+    "quotesZh": [
+     "吉事果好吃，价格非常好，服务友好 😋",
+     "咖啡、吐司和吉事果都很棒——早餐完美之选！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Palos%20de%20Churrera%20by%20Ursula"
+   },
+   "dishesTopic": [
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado toast",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：牛油果吐司",
+    "Google reviewers often mention: Avocado toast"
+   ]
+  },
+  {
+   "id": "ap",
+   "name": "Apö",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "Carvery",
+   "address": "Pl. de San Lázaro, 15, Loc 2, Beiro, 18012 Granada, Spain",
+   "lat": 37.1862003,
+   "lng": -3.6057641,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    },
+    {
+     "name": "巴斯克牛排（五分熟）",
+     "nameEn": "Basque steak, medium rare",
+     "orig": "Basque Steak Medium Rare",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "orig": "Tarta de Queso",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "百香果奶油",
+     "nameEn": "Passion fruit cream",
+     "orig": "Crema de Maracuya",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉可乐饼",
+     "nameEn": "Beef croquettes",
+     "orig": "Croquetas de Buey",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Carvery",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1578,
+    "checked": "2026-12",
+    "topics": [
+     "arepas (48)",
+     "beef croquettes (29)",
+     "passion fruit cream (20)",
+     "tequeños (20)",
+     "Rubia Gallega (11)",
+     "ceviche (11)",
+     "picanha (10)",
+     "meat quality (39)",
+     "explanation of the meats (12)",
+     "aged meats (14)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ap%C3%B6%20Pl.%20de%20San%20L%C3%A1zaro%2C%2015%2C%20Loc%202%2C%20Beiro%2C%2018012%20Granada%2C%20Spain",
+    "quotes": [
+     "As a group of four people we had steak, chicken, seafood and vegetables.",
+     "The restaurant, the quality of food and the service are 6 stars."
+    ],
+    "quotesZh": [
+     "我们四个人吃了牛排、鸡肉、海鲜和蔬菜。",
+     "餐厅、菜品质量和服务都是六星水准。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Ap%C3%B6"
+   },
+   "dishesTopic": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：酸橘汁腌鱼",
+    "Google reviewers often mention: Ceviche"
+   ]
+  },
+  {
+   "id": "el-fogn-de-galicia",
+   "name": "El Fogón de Galicia",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "C. Navas, 29, Centro, 18009 Granada, Spain",
+   "lat": 37.1737795,
+   "lng": -3.5985491,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "西班牙海鲜饭",
+     "nameEn": "Paella",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "牛排切片配薯条",
+     "nameEn": "Sliced steak with fries",
+     "orig": "Sliced Steak with French Fries",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "加利西亚章鱼",
+     "nameEn": "Pulpo A la Gallega",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜饭",
+     "nameEn": "Seafood paella",
+     "orig": "Paella de Marisco",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 7664,
+    "checked": "2026-12",
+    "topics": [
+     "Galician-style octopus (236)",
+     "paella (659)",
+     "tapas (699)",
+     "sangria (51)",
+     "generous portions (67)",
+     "croquettes (26)",
+     "staff friendliness (88)",
+     "patatas bravas (11)",
+     "entrecôte (14)",
+     "Galician soup (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=El%20Fog%C3%B3n%20de%20Galicia%20C.%20Navas%2C%2029%2C%20Centro%2C%2018009%20Granada%2C%20Spain",
+    "quotes": [
+     "Galician style octopus Grilled iberian pork steak Beer White wine Tapas",
+     "The food was amazing meat and Fish and the staff was super friendly."
+    ],
+    "quotesZh": [
+     "加利西亚章鱼、烤伊比利亚猪排、啤酒、白葡萄酒和小吃。",
+     "菜很棒，肉和鱼都好，员工超级友好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20El%20Fog%C3%B3n%20de%20Galicia"
+   },
+   "dishesTopic": [
+    {
+     "name": "西班牙海鲜饭",
+     "nameEn": "Paella",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    },
+    {
+     "name": "辣味土豆",
+     "nameEn": "Patatas bravas",
+     "must": false
+    },
+    {
+     "name": "肋眼牛排",
+     "nameEn": "Entrecôte",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西班牙海鲜饭、Tapas、可乐饼",
+    "Google reviewers often mention: Paella, Tapas, Croquettes"
+   ]
+  },
+  {
+   "id": "bongo",
+   "name": "Bongo",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "地中海菜",
+   "address": "Pl. Isabel la Católica, 2, Centro, 18009 Granada, Spain",
+   "lat": 37.1756992,
+   "lng": -3.5968054,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "千层面",
+     "nameEn": "Lasagna",
+     "must": true
+    },
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炙烤牛油果",
+     "nameEn": "Grilled avocado",
+     "orig": "Aguacate Braseado",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "天妇罗大虾刈包",
+     "nameEn": "Tempura prawn bao",
+     "orig": "Pan Bao de Langostinos En Tempura",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "orig": "Tarta de Queso",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mediterranean",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 6586,
+    "checked": "2026-12",
+    "topics": [
+     "gyoza (73)",
+     "mock risotto (54)",
+     "background music (10)",
+     "brioche (57)",
+     "bao bun (41)",
+     "lasagna (84)",
+     "grilled avocado (26)",
+     "carbonara croquettes (17)",
+     "duck wok (16)",
+     "steak tartare brioche (16)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bongo%20Pl.%20Isabel%20la%20Cat%C3%B3lica%2C%202%2C%20Centro%2C%2018009%20Granada%2C%20Spain",
+    "quotes": [
+     "Great food and service, slightly loud environment in the basement.",
+     "The main entrees - the fish was delish, an explosion flavors!"
+    ],
+    "quotesZh": [
+     "菜和服务都很棒，地下室环境稍微有点吵。",
+     "主菜中的鱼太好吃了，味道爆炸！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Bongo"
+   },
+   "dishesTopic": [
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "千层面",
+     "nameEn": "Lasagna",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：煎饺、千层面",
+    "Google reviewers often mention: Gyoza, Lasagna"
+   ]
+  },
+  {
+   "id": "taberna-bolavento",
+   "name": "Taberna Bolavento",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "Tavern",
+   "address": "Pl. del Campillo Bajo, 11, Centro, 18009 Granada, Spain",
+   "lat": 37.171462,
+   "lng": -3.5973727,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "牛尾布里欧修",
+     "nameEn": "Oxtail brioche",
+     "orig": "Brioche de Rabo de Toro",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "脆猪五花",
+     "nameEn": "Torreznos",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "orig": "Tarta de Queso",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "自制苦艾酒",
+     "nameEn": "House vermouth",
+     "orig": "Vermut de la Casa",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Tavern",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 2752,
+    "checked": "2026-12",
+    "topics": [
+     "oxtail (43)",
+     "brioche (35)",
+     "flamenquín (18)",
+     "burrata with cecina (10)",
+     "ham croquettes (15)",
+     "red tuna toast (6)",
+     "cheeks (8)",
+     "alpujarra-style broken eggs (5)",
+     "gambas al pil pil (5)",
+     "cod fritters (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Taberna%20Bolavento%20Pl.%20del%20Campillo%20Bajo%2C%2011%2C%20Centro%2C%2018009%20Granada%2C%20Spain",
+    "quotes": [
+     "Great service from Carlos, nice food and a good atmosphere"
+    ],
+    "quotesZh": [
+     "Carlos 服务很好，菜不错，氛围好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Taberna%20Bolavento"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（2,752 条评价）",
+    "Google 4.7 (2,752 reviews)"
+   ]
+  },
+  {
+   "id": "puerto-lombardo",
+   "name": "Puerto Lombardo",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "海鲜",
+   "address": "Av. de Barcelona, 18, Zaidín, 18006 Granada, Spain",
+   "lat": 37.1611932,
+   "lng": -3.6017755,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "铁板竹蛏",
+     "nameEn": "Grilled razor clams",
+     "orig": "Navajas A la Plancha",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": false
+    },
+    {
+     "name": "蒜汁蒸蛤蜊",
+     "nameEn": "Steamed clams in garlic sauce",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "生菜块",
+     "nameEn": "Lettuce wedges",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "啤酒炸鱼",
+     "nameEn": "Beer-battered fried fish",
+     "orig": "Fritura de Pescado Con Cerveza",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Seafood",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 291,
+    "checked": "2026-12",
+    "topics": [
+     "razor clams (11)",
+     "fried fish (28)",
+     "pleasant atmosphere (37)",
+     "tapas (17)",
+     "lemon tart (8)",
+     "fried little shrimp (3)",
+     "homemade desserts (6)",
+     "pleasant terrace (2)",
+     "octopus (6)",
+     "Raúl's service (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Puerto%20Lombardo%20Av.%20de%20Barcelona%2C%2018%2C%20Zaid%C3%ADn%2C%2018006%20Granada%2C%20Spain",
+    "quotes": [
+     "And their desserts are also homemade like lemon cake and cheesecake!"
+    ],
+    "quotesZh": [
+     "甜点也是自制的，比如柠檬蛋糕和芝士蛋糕！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Puerto%20Lombardo"
+   },
+   "dishesTopic": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Tapas、章鱼",
+    "Google reviewers often mention: Tapas, Octopus"
+   ]
+  },
+  {
+   "id": "la-morocha-granada",
+   "name": "La Morocha granada",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "Tapas",
+   "address": "C. Postigo de Zárate, Centro, 18001 Granada, Spain",
+   "lat": 37.1778587,
+   "lng": -3.6010143,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "must": true
+    },
+    {
+     "name": "西冷牛排配土豆番茄",
+     "nameEn": "Entrecôte with potatoes and tomatoes",
+     "orig": "Entrecot Con Patatas Y Tomates",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "土豆炒蛋",
+     "nameEn": "Papas revueltas",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "小馅饺",
+     "nameEn": "Empanadillas",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownie",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Tapas bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 707,
+    "checked": "2026-12",
+    "topics": [
+     "empanadas (45)",
+     "skirt steak (33)",
+     "cachopo (14)",
+     "vegetarian tapas (4)",
+     "choripán (3)",
+     "cream of sweet potato (3)",
+     "profiteroles (2)",
+     "provolone (2)",
+     "homemade cheesecake (2)",
+     "Alhambra beer (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Morocha%20granada%20C.%20Postigo%20de%20Z%C3%A1rate%2C%20Centro%2C%2018001%20Granada%2C%20Spain",
+    "quotes": [
+     "Great food, great service"
+    ],
+    "quotesZh": [
+     "菜很棒，服务很好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20La%20Morocha%20granada"
+   },
+   "dishesTopic": [
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：阿根廷馅饼",
+    "Google reviewers often mention: Empanadas"
+   ]
+  },
+  {
+   "id": "apu-inti-restobar-cocina-per",
+   "name": "APU INTI - RESTOBAR COCINA PERUANA",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐吧",
+   "address": "Av. de América, 54, Genil, 18008 Granada, Spain",
+   "lat": 37.1599232,
+   "lng": -3.5930256,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "穷人风味汉堡配薯条",
+     "nameEn": "Burger a lo pobre with fries",
+     "orig": "Hamburguesa A Lo Pobre Con Patatas",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "猪肉串",
+     "nameEn": "Pork skewers",
+     "orig": "Ración de Pinchos de Cerdo",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "秘鲁鸡肉土豆塔",
+     "nameEn": "Chicken causa",
+     "orig": "Causa de Pollo",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "秘鲁金枪鱼土豆塔",
+     "nameEn": "Tuna causa",
+     "orig": "Causa de Atún",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar & grill",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 666,
+    "checked": "2026-12",
+    "topics": [
+     "ceviche (109)",
+     "Peruvian food (139)",
+     "lomo saltado (35)",
+     "anticuchos (29)",
+     "causa (30)",
+     "Huancaina (12)",
+     "arroz chaufa (14)",
+     "chicha morada (7)",
+     "tapas (58)",
+     "tiger's milk (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=APU%20INTI%20-%20RESTOBAR%20COCINA%20PERUANA%20Av.%20de%20Am%C3%A9rica%2C%2054%2C%20Genil%2C%2018008%20Granada%2C%20Spain",
+    "quotes": [
+     "Very delicious ceviche and nice service",
+     "Nice place to have a few beers and to enjoy some tapas."
+    ],
+    "quotesZh": [
+     "酸橘汁腌鱼很好吃，服务不错。",
+     "喝几杯啤酒、吃点小吃的好地方。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20APU%20INTI%20-%20RESTOBAR%20COCINA%20PERUANA"
+   },
+   "dishesTopic": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：酸橘汁腌鱼、Tapas",
+    "Google reviewers often mention: Ceviche, Tapas"
+   ]
+  },
+  {
+   "id": "entrebrasas",
+   "name": "EntreBrasas",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐吧",
+   "address": "C. Navas, 27, Loc bajo izquierda, Centro, 18009 Granada, Spain",
+   "lat": 37.1737395,
+   "lng": -3.59846,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "炭烤和牛横膈膜",
+     "nameEn": "Grilled wagyu skirt steak",
+     "orig": "Entraña de Wagyu A la Brasa",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炭烤肉",
+     "nameEn": "Grilled meat",
+     "orig": "Carne A la Brasa",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "布拉塔沙拉",
+     "nameEn": "Burrata salad",
+     "orig": "Ensalada de Burrata",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar & grill",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 4850,
+    "checked": "2026-12",
+    "topics": [
+     "Rubia Gallega (53)",
+     "tapas (434)",
+     "broken eggs (80)",
+     "Burrata Salad (63)",
+     "Free tapas (37)",
+     "picanha (32)",
+     "meat tapas (29)",
+     "Iberico pluma (23)",
+     "croquettes (45)",
+     "oxtail croquettes (21)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=EntreBrasas%20C.%20Navas%2C%2027%2C%20Loc%20bajo%20izquierda%2C%20Centro%2C%2018009%20Granada%2C%20Spain"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20EntreBrasas"
+   },
+   "dishesTopic": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Tapas、可乐饼",
+    "Google reviewers often mention: Tapas, Croquettes"
+   ]
+  },
+  {
+   "id": "rincn-de-rodri",
+   "name": "Rincón de Rodri",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "Calle del, C. Músico Vicente Zarzo, 3, Ronda, 18002 Granada, Spain",
+   "lat": 37.1724472,
+   "lng": -3.605402,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "海鲜",
+     "nameEn": "Seafood",
+     "must": true
+    },
+    {
+     "name": "炸鱿鱼须",
+     "nameEn": "Squid tentacles",
+     "orig": "Rejos",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "铁板竹蛏",
+     "nameEn": "Grilled razor clams",
+     "orig": "Navajas A la Plancha",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鲜美小竹蛤",
+     "nameEn": "Coquinas (wedge clams)",
+     "orig": "Coquinas Buenísimas",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "小份海鲜饭",
+     "nameEn": "Seafood paella tapa",
+     "orig": "Tapa de Paella de Marisco",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 3290,
+    "checked": "2026-12",
+    "topics": [
+     "tapas (775)",
+     "seafood (224)",
+     "fresh fish (80)",
+     "wedge clams (19)",
+     "generous tapas (18)",
+     "portions (97)",
+     "bluefin tuna (13)",
+     "cod (16)",
+     "shrimp (17)",
+     "tapas bar (11)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Rinc%C3%B3n%20de%20Rodri%20Calle%20del%2C%20C.%20M%C3%BAsico%20Vicente%20Zarzo%2C%203%2C%20Ronda%2C%2018002%20Granada%2C%20Spain",
+    "quotes": [
+     "Really tasty food, great service and very good prices!",
+     "Food and drinks and atmosphere is all great, the place is such a vibe!"
+    ],
+    "quotesZh": [
+     "菜真的好吃，服务很棒，价格非常好！",
+     "菜、饮品和氛围都很棒，这地方太有感觉了！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Rinc%C3%B3n%20de%20Rodri"
+   },
+   "dishesTopic": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "海鲜",
+     "nameEn": "Seafood",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Tapas、海鲜",
+    "Google reviewers often mention: Tapas, Seafood"
+   ]
+  },
+  {
+   "id": "hot-pot-granada-da-long-yi",
+   "name": "Hot Pot Granada Da Long Yi",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "火锅",
+   "address": "Cam. de Ronda, 135, Ronda, 18003 Granada, Spain",
+   "lat": 37.1796509,
+   "lng": -3.6117465,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "什锦肉火锅",
+     "nameEn": "Hot pot with assorted meats",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "生肉",
+     "nameEn": "Raw meat",
+     "orig": "Carne Cruda",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hot pot",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 893,
+    "checked": "2026-12",
+    "topics": [
+     "menu for two (26)",
+     "free desserts (9)",
+     "broths (18)",
+     "custom sauces (3)",
+     "lychees (2)",
+     "Soup base (2)",
+     "staff service (11)",
+     "orders via tablet (2)",
+     "amount of food (15)",
+     "cozy place (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Hot%20Pot%20Granada%20Da%20Long%20Yi%20Cam.%20de%20Ronda%2C%20135%2C%20Ronda%2C%2018003%20Granada%2C%20Spain",
+    "quotes": [
+     "Delicious food, friendly staff, good Chinese restaurant!",
+     "Big portion， good service"
+    ],
+    "quotesZh": [
+     "菜好吃，员工友好，不错的中餐馆！",
+     "分量大，服务好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Hot%20Pot%20Granada%20Da%20Long%20Yi"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（893 条评价）",
+    "Google 4.9 (893 reviews)"
+   ]
+  },
+  {
+   "id": "restaurante-amistad-hotpot-g",
+   "name": "Restaurante Amistad Hotpot Granada  中餐馆火锅",
+   "nameZh": "麻辣友情",
+   "category": "chinese",
+   "cuisine": "中餐",
+   "address": "C. Duquesa, 3, Centro, 18001 Granada, Spain",
+   "lat": 37.1766918,
+   "lng": -3.6018713,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "火锅",
+     "nameEn": "Hot pot",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "蔬菜肉类火锅",
+     "nameEn": "Vegetable and meat hot pot",
+     "orig": "Hot Pot Verduras Y Carne",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "水煮肉片",
+     "nameEn": "Sichuan boiled pork",
+     "orig": "麻辣水煮肉片",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "水煮牛肉",
+     "nameEn": "Sichuan poached beef",
+     "orig": "水煮牛肉",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "麻婆豆腐",
+     "nameEn": "Mapo tofu",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chinese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 882,
+    "checked": "2026-12",
+    "topics": [
+     "hot pot (135)",
+     "broths (58)",
+     "gyoza (13)",
+     "tomato broth (14)",
+     "mushroom broth (10)",
+     "spicy broth (9)",
+     "Mapo tofu (5)",
+     "ramen (17)",
+     "fried ice cream (6)",
+     "iberico pork (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Amistad%20Hotpot%20Granada%20%20%E4%B8%AD%E9%A4%90%E9%A6%86%E7%81%AB%E9%94%85%20C.%20Duquesa%2C%203%2C%20Centro%2C%2018001%20Granada%2C%20Spain",
+    "quotes": [
+     "Food was delicious, service was outstanding, atmosphere was unmatched.",
+     "The menu did not mention that a Tofu dish still included meat!"
+    ],
+    "quotesZh": [
+     "菜很美味，服务出色，氛围无与伦比。",
+     "菜单上没写豆腐菜里还有肉！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Restaurante%20Amistad%20Hotpot%20Granada%20%20%E4%B8%AD%E9%A4%90%E9%A6%86%E7%81%AB%E9%94%85"
+   },
+   "dishesTopic": [
+    {
+     "name": "火锅",
+     "nameEn": "Hot pot",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "麻婆豆腐",
+     "nameEn": "Mapo tofu",
+     "must": false
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：火锅、煎饺、麻婆豆腐",
+    "Google reviewers often mention: Hot pot, Gyoza, Mapo tofu"
+   ]
+  },
+  {
+   "id": "m-yama",
+   "name": "YAMA Sushi",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "C. Elvira, 113, Albaicín, 18010 Granada, Spain",
+   "lat": 37.1816935,
+   "lng": -3.5992192,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "鹅肝",
+     "nameEn": "Foie gras",
+     "must": true
+    },
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "炙烤扇贝握寿司",
+     "nameEn": "Seared scallop nigiri",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "新鲜扇贝握寿司",
+     "nameEn": "Fresh scallop nigiri",
+     "orig": "Nigiri de Vieira Fresca",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Japanese",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 437,
+    "checked": "2026-12",
+    "topics": [
+     "Tuna Gunkan (6)",
+     "foie gras (16)",
+     "quiet atmosphere (40)",
+     "minimalist decor (9)",
+     "tuna belly (6)",
+     "tasting menu (19)",
+     "eel sushi (6)",
+     "scallop nigiri (5)",
+     "gyoza (7)",
+     "wagyu (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=YAMA%20Sushi%20C.%20Elvira%2C%20113%2C%20Albaic%C3%ADn%2C%2018010%20Granada%2C%20Spain",
+    "quotes": [
+     "Outstanding sushi and great service within a cozy atmosphere",
+     "I loved the interior, food and overall experience of dining here."
+    ],
+    "quotesZh": [
+     "寿司出色，服务很好，氛围温馨。",
+     "很喜欢这里的装修、菜和整体用餐体验。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20YAMA%20Sushi"
+   },
+   "dishesTopic": [
+    {
+     "name": "鹅肝",
+     "nameEn": "Foie gras",
+     "must": true
+    },
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    },
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：鹅肝、品鉴套餐、煎饺",
+    "MICHELIN Selected 2026. Google reviewers often mention: Foie gras, Tasting menu, Gyoza"
+   ]
+  },
+  {
+   "id": "restaurante-kito",
+   "name": "Restaurante KIĀTO",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "C. Gral. Narváez, Nº8, Centro, 18002 Granada, Spain",
+   "lat": 37.1722353,
+   "lng": -3.603994,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "什锦刺身",
+     "nameEn": "Assorted sashimi",
+     "orig": "Sashimi Variado",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鳗鱼握寿司",
+     "nameEn": "Eel nigiri",
+     "orig": "Nigiri de Anguila",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "日式麻糬",
+     "nameEn": "Japanese mochi",
+     "orig": "Mochi Japonés",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "清酒",
+     "nameEn": "Sake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1394,
+    "checked": "2026-12",
+    "topics": [
+     "omakase experience (122)",
+     "eel nigiri (9)",
+     "mochis (16)",
+     "dining experience (56)",
+     "explanation of the dishes (51)",
+     "cheesecake (16)",
+     "homemade soy sauce (7)",
+     "fish quality (11)",
+     "exquisite service (18)",
+     "intimate place (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurante%20KI%C4%80TO%20C.%20Gral.%20Narv%C3%A1ez%2C%20N%C2%BA8%2C%20Centro%2C%2018002%20Granada%2C%20Spain",
+    "quotes": [
+     "Great experience, top quality food and great service, we love everything"
+    ],
+    "quotesZh": [
+     "体验很棒，菜品一流，服务很好，我们样样都喜欢。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Restaurante%20KI%C4%80TO"
+   },
+   "dishesTopic": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：芝士蛋糕",
+    "Google reviewers often mention: Cheesecake"
+   ]
+  },
+  {
+   "id": "kurama-sushi-poke",
+   "name": "Kurama Sushi & Poke",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "餐厅",
+   "address": "C. Pintor Zuloaga, 7, Ronda, 18005 Granada, Spain",
+   "lat": 37.16953,
+   "lng": -3.60228,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "波奇饭",
+     "nameEn": "Poke",
+     "must": true
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "大阪烧",
+     "nameEn": "Okonomiyaki",
+     "must": false
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": false
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 478,
+    "checked": "2026-12",
+    "topics": [
+     "uramaki (15)",
+     "poke (29)",
+     "cozy atmosphere (67)",
+     "sushi (74)",
+     "gyoza (18)",
+     "Japanese food (81)",
+     "okonomiyaki (9)",
+     "Katsudon (6)",
+     "cozy place (35)",
+     "ramen (15)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kurama%20Sushi%20%26%20Poke%20C.%20Pintor%20Zuloaga%2C%207%2C%20Ronda%2C%2018005%20Granada%2C%20Spain",
+    "quotes": [
+     "Stellar food quality, service and atmosphere.",
+     "A wonderful small neighborhood restaurant with incredibly fresh and tasty food."
+    ],
+    "quotesZh": [
+     "菜品质量、服务和氛围都是顶级。",
+     "很棒的街坊小馆，食材新鲜得惊人，非常好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Kurama%20Sushi%20%26%20Poke"
+   },
+   "dishesTopic": [
+    {
+     "name": "波奇饭",
+     "nameEn": "Poke",
+     "must": true
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    },
+    {
+     "name": "大阪烧",
+     "nameEn": "Okonomiyaki",
+     "must": false
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：波奇饭、寿司、煎饺",
+    "Google reviewers often mention: Poke, Sushi, Gyoza"
+   ]
+  },
+  {
+   "id": "kansai",
+   "name": "Kansai",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "C. Acera del Darro, 7, Centro, 18005 Granada, Spain",
+   "lat": 37.1713035,
+   "lng": -3.5982633,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "握寿司",
+     "nameEn": "Nigiri",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "迷你春卷",
+     "nameEn": "Mini spring rolls",
+     "orig": "Mini Rollo de Primavera",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "生菜裙带菜沙拉",
+     "nameEn": "Lettuce and wakame salad",
+     "orig": "Ensalada de Lechuga Y Wakame",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "什锦煎饺（6 个）",
+     "nameEn": "Assorted gyoza (6 pcs)",
+     "orig": "Gyozas Variadas 6 Unidades",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "虾寿司煎饺（5 个）",
+     "nameEn": "Ebi gyoza (5 pcs)",
+     "orig": "Ebi Sushi Gyoza 5 Uds",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 808,
+    "checked": "2026-12",
+    "topics": [
+     "menu of the day (29)",
+     "mini rolls (8)",
+     "Three Delicacies Fried Rice (9)",
+     "nigiri (13)",
+     "gyoza (8)",
+     "yakisoba (7)",
+     "teriyaki chicken (8)",
+     "beef ramen (3)",
+     "Japanese-style fried chicken (2)",
+     "staff friendliness (20)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kansai%20C.%20Acera%20del%20Darro%2C%207%2C%20Centro%2C%2018005%20Granada%2C%20Spain",
+    "quotes": [
+     "Wonderful place to have udon, ramen, fried rice and noodles and Japanese food.",
+     "Excellent service, very fresh and good quality food 😁."
+    ],
+    "quotesZh": [
+     "吃乌冬、拉面、炒饭、炒面和日料的好地方。",
+     "服务出色，食材很新鲜，品质好 😁。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Kansai"
+   },
+   "dishesTopic": [
+    {
+     "name": "握寿司",
+     "nameEn": "Nigiri",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：握寿司、煎饺",
+    "Google reviewers often mention: Nigiri, Gyoza"
+   ]
+  },
+  {
+   "id": "el-nido-fusion-food",
+   "name": "EL NIDO FUSION FOOD",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "餐厅",
+   "address": "EL NIDO FUSION FOOD, Av. de Dílar, 8, Zaidín, 18006 Granada, Spain",
+   "lat": 37.1621702,
+   "lng": -3.5992372,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "菲式猪肉蒜饭",
+     "nameEn": "Pork silog",
+     "orig": "Pork Silog Cerdo",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼炙烤",
+     "nameEn": "Tuna tataki",
+     "orig": "Tataki de Atún",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "菲式牛肉蒜饭",
+     "nameEn": "Beef silog",
+     "orig": "Beef Silog Ternera",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "大虾煎饺（6 个）",
+     "nameEn": "Prawn gyoza (6 pcs)",
+     "orig": "Gyozas de Langostino 6 Pzs",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 355,
+    "checked": "2026-12",
+    "topics": [
+     "Filipino food (28)",
+     "ramen (21)",
+     "cozy atmosphere (24)",
+     "sushi (25)",
+     "gyoza (8)",
+     "poke (9)",
+     "Filipino noodles (4)",
+     "mango mochis (3)",
+     "yakisoba (3)",
+     "generous portions (11)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=EL%20NIDO%20FUSION%20FOOD%20EL%20NIDO%20FUSION%20FOOD%2C%20Av.%20de%20D%C3%ADlar%2C%208%2C%20Zaid%C3%ADn%2C%2018006%20Granada%2C%20Spain",
+    "quotes": [
+     "We ordered the shrimp udon, the chicken bao and the rainbow sushi roll.",
+     "We had pork lumpia, chicken fried rice, shrimp pancit, and pork silog."
+    ],
+    "quotesZh": [
+     "我们点了鲜虾乌冬、鸡肉刈包和彩虹寿司卷。",
+     null
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20EL%20NIDO%20FUSION%20FOOD"
+   },
+   "dishesTopic": [
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    },
+    {
+     "name": "波奇饭",
+     "nameEn": "Poke",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：拉面、寿司、煎饺",
+    "Google reviewers often mention: Ramen, Sushi, Gyoza"
+   ]
+  },
+  {
+   "id": "m-albidaya",
+   "name": "Albidaya Restaurante",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "市场料理",
+   "address": "C. Horno de Haza, 25, Centro, 18002 Granada, Spain",
+   "lat": 37.1769378,
+   "lng": -3.604597,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "风干火腿",
+     "nameEn": "Cured ham",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "香煎金枪鱼配烤土豆",
+     "nameEn": "Seared Tuna with Roasted Potatoes",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "格拉纳达风味橙子鳕鱼沙拉",
+     "nameEn": "Our take on Granada remojón",
+     "orig": "Nuestra Versión del Remojón Granad",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Albidaya 烤肉",
+     "nameEn": "Albidaya kebab",
+     "orig": "Kebab Albidaya",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林必比登",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林必比登 2026",
+   "en": {
+    "cuisine": "Market cuisine",
+    "note": "MICHELIN Bib Gourmand 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Bib Gourmand 2026"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 294,
+    "checked": "2026-12",
+    "topics": [
+     "wine pairing (73)",
+     "tasting menu (52)",
+     "gastronomy (25)",
+     "sommelier (11)",
+     "Andalusian cuisine (5)",
+     "wine list (13)",
+     "sherry pairing (2)",
+     "discovery in Granada (2)",
+     "weekly menu (16)",
+     "wines (16)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Albidaya%20Restaurante%20C.%20Horno%20de%20Haza%2C%2025%2C%20Centro%2C%2018002%20Granada%2C%20Spain",
+    "quotes": [
+     "This was a great tasting menu with only a chef and server on.",
+     "The food and service was impeccable and the atmosphere was very welcoming."
+    ],
+    "quotesZh": [
+     "很棒的品鉴菜单，只有一位主厨和一位服务员。",
+     "菜和服务无可挑剔，氛围非常亲切。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Albidaya%20Restaurante"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林必比登，谷歌评论常提到：品鉴套餐",
+    "MICHELIN Bib Gourmand 2026. Google reviewers often mention: Tasting menu"
+   ]
+  },
+  {
+   "id": "m-cala",
+   "name": "Restaurante Cala",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "现代料理",
+   "address": "C. José Luis Pérez Pujadas, 2, Ronda, 18006 Granada, Spain",
+   "lat": 37.1605071,
+   "lng": -3.6077244,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "竹蛏",
+     "nameEn": "Razor clams",
+     "orig": "Razor Clam",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "甜虾薄片",
+     "nameEn": "Shrimp carpaccio",
+     "orig": "Carpaccio de Quisquilla",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鰤鱼",
+     "nameEn": "Amberjack",
+     "orig": "Pez Limón",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "orig": "Pato",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 592,
+    "checked": "2026-12",
+    "topics": [
+     "tasting menu (83)",
+     "Chef Samuel (6)",
+     "autumn menu (7)",
+     "food presentation (24)",
+     "exquisite service (16)",
+     "blue cheese cheesecake (3)",
+     "wine recommendation (11)",
+     "elaborate dishes (11)",
+     "ceviche (4)",
+     "Beef Wellington (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Cala%20C.%20Jos%C3%A9%20Luis%20P%C3%A9rez%20Pujadas%2C%202%2C%20Ronda%2C%2018006%20Granada%2C%20Spain",
+    "quotes": [
+     "Great experience, the food was very good and the service was impeccable.",
+     "Inventive dishes with very high quality ingredients."
+    ],
+    "quotesZh": [
+     "体验很棒，菜很好吃，服务无可挑剔。",
+     "菜品富有创意，食材品质很高。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Restaurante%20Cala"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：品鉴套餐、酸橘汁腌鱼",
+    "MICHELIN Selected 2026. Google reviewers often mention: Tasting menu, Ceviche"
+   ]
+  },
+  {
+   "id": "m-asador-de-la-reina",
+   "name": "Restaurante Asador de la Reina",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "传统料理",
+   "address": "C. Laurel de la Reina, 15, 18140 La Zubia, Granada, Spain",
+   "lat": 37.1245761,
+   "lng": -3.5860064,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "炭烤战斧牛排",
+     "nameEn": "Grilled beef chop",
+     "orig": "Chuletón de Ternera A la Brasa",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "orig": "Tarta de Queso",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "煎小羊肉",
+     "nameEn": "Cochifrito (fried lamb)",
+     "orig": "Cochifrito",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Traditional",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 997,
+    "checked": "2026-12",
+    "topics": [
+     "suckling pig (36)",
+     "suckling lamb (17)",
+     "croquettes (24)",
+     "winery (17)",
+     "pastilla (13)",
+     "tiramisu (9)",
+     "mushrooms with Cabrales sauce (7)",
+     "artichokes (10)",
+     "oxtail (7)",
+     "dry-aged beef rib steak (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Asador%20de%20la%20Reina%20C.%20Laurel%20de%20la%20Reina%2C%2015%2C%2018140%20La%20Zubia%2C%20Granada%2C%20Spain",
+    "quotes": [
+     "The value is fair for the quality, flavour and service you will get.",
+     "Outstanding local food at reasonable prices in a decent atmosphere"
+    ],
+    "quotesZh": [
+     "就品质、风味和服务而言，价格很公道。",
+     "本地菜出色，价格合理，氛围不错。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Restaurante%20Asador%20de%20la%20Reina"
+   },
+   "dishesTopic": [
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：可乐饼、提拉米苏",
+    "MICHELIN Selected 2026. Google reviewers often mention: Croquettes, Tiramisu"
+   ]
+  },
+  {
+   "id": "la-telefnica",
+   "name": "La Telefónica",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "餐厅",
+   "address": "C. Salamanca, 19, Centro, 18001 Granada, Spain",
+   "lat": 37.1745953,
+   "lng": -3.599724,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    },
+    {
+     "name": "炖猪脸颊肉",
+     "nameEn": "Braised pork cheeks",
+     "orig": "Carrilleras de Cerdo Estofadas",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "生菜心配伊比利亚火腿",
+     "nameEn": "Lettuce hearts with Iberian ham",
+     "orig": "Cogollos de Lechuga Con Jamón Ibér",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "粉番茄布拉塔沙拉",
+     "nameEn": "Pink tomato salad with burrata",
+     "orig": "Ensalada de Tomate Rosa Con Burrata",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼鞑靼",
+     "nameEn": "Salmon tartare",
+     "orig": "Tartar de Salmón",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 13323,
+    "checked": "2026-12",
+    "topics": [
+     "Pork ribs, mentioned in 1,323 reviews",
+     "Fried eggplant (612)",
+     "outdoor seating (28)",
+     "octopus (217)",
+     "Cod dishes (141)",
+     "flamenquín (89)",
+     "Honey cod (79)",
+     "Korean menu (186)",
+     "croquettes (93)",
+     "artichokes (98)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Telef%C3%B3nica%20C.%20Salamanca%2C%2019%2C%20Centro%2C%2018001%20Granada%2C%20Spain",
+    "quotes": [
+     "Food was absolutely delicious especially tomato salad, Cod fish and Pork ribs."
+    ],
+    "quotesZh": [
+     "菜非常好吃，尤其是番茄沙拉、鳕鱼和猪肋排。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20La%20Telef%C3%B3nica"
+   },
+   "dishesTopic": [
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：章鱼、可乐饼",
+    "Google reviewers often mention: Octopus, Croquettes"
+   ]
+  },
+  {
+   "id": "castillo-de-aleppo",
+   "name": "Castillo de Aleppo",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "叙利亚菜",
+   "address": "C. Elvira, 60, Albaicín, 18010 Granada, Spain",
+   "lat": 37.1788573,
+   "lng": -3.5983361,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    },
+    {
+     "name": "扁豆汤",
+     "nameEn": "Lentil soup",
+     "must": true
+    },
+    {
+     "name": "炸丸子配沙拉",
+     "nameEn": "Falafel with salad",
+     "orig": "Falafel with Salade",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "塔布勒沙拉",
+     "nameEn": "Tabbouleh",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "摩洛哥鸡肉酥饼",
+     "nameEn": "Pastilla",
+     "orig": "Pastela",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "茶",
+     "nameEn": "Tea",
+     "orig": "Té",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Syrian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 6202,
+    "checked": "2026-12",
+    "topics": [
+     "pastilla (74)",
+     "baklava (98)",
+     "Mutabal (41)",
+     "staff friendliness (138)",
+     "kibbeh (96)",
+     "mint lemonade (28)",
+     "cozy place (124)",
+     "lentil soup (31)",
+     "combo plate (30)",
+     "tabouleh (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Castillo%20de%20Aleppo%20C.%20Elvira%2C%2060%2C%20Albaic%C3%ADn%2C%2018010%20Granada%2C%20Spain",
+    "quotes": [
+     "Ordered lentil soup, shish tawouk and meat stuffed bread with hummus.",
+     "Great prices, tasty food, amazing service and really lovely ambience."
+    ],
+    "quotesZh": [
+     "点了扁豆汤、烤鸡串和肉馅饼配鹰嘴豆泥。",
+     "价格好，菜好吃，服务惊艳，氛围很宜人。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Castillo%20de%20Aleppo"
+   },
+   "dishesTopic": [
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    },
+    {
+     "name": "扁豆汤",
+     "nameEn": "Lentil soup",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：果仁蜜饼、扁豆汤",
+    "Google reviewers often mention: Baklava, Lentil soup"
+   ]
+  },
+  {
+   "id": "smash-me-burger",
+   "name": "SMASH ME! Burger",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "汉堡",
+   "address": "C. Pintor López Mezquita, 6, Ronda, 18002 Granada, Spain",
+   "lat": 37.1770481,
+   "lng": -3.6076667,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "波浪薯条",
+     "nameEn": "Zigzag fries",
+     "orig": "Zig Zag Fries",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "Emmy 汉堡",
+     "nameEn": "Emmy burger",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "松露压扁汉堡",
+     "nameEn": "Trufoni smash burger",
+     "orig": "Trufoni Smash Me",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "霹雳辣压扁汉堡",
+     "nameEn": "Piri-piri smash burger",
+     "orig": "Piripiri Smash Me",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hamburger",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 832,
+    "checked": "2026-12",
+    "topics": [
+     "Smash Burgers with Onions (70)",
+     "tipsy (21)",
+     "free sweets (6)",
+     "staff friendliness (24)",
+     "2-for-1 offer (7)",
+     "peri-peri burger (3)",
+     "juicy burgers (4)",
+     "brioche bread (3)",
+     "crinkle-cut fries (2)",
+     "mango burger (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=SMASH%20ME%21%20Burger%20C.%20Pintor%20L%C3%B3pez%20Mezquita%2C%206%2C%20Ronda%2C%2018002%20Granada%2C%20Spain"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20SMASH%20ME%21%20Burger"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 5 分（832 条评价）",
+    "Google 5 (832 reviews)"
+   ]
+  },
+  {
+   "id": "ni-mihita-burgers-dry-aged-g",
+   "name": "Ni Mihita",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "汉堡",
+   "address": "Calle Dr. Jaime García Royo, 8, Beiro, 18014 Granada, Spain",
+   "lat": 37.1841687,
+   "lng": -3.6083154,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "压扁汉堡",
+     "nameEn": "Smash burger",
+     "must": true
+    },
+    {
+     "name": "洋葱汉堡配薯条",
+     "nameEn": "Burger with onions and fries",
+     "orig": "Hamburguesa Con Cebolla Y Papas",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉牛油果酱玉米片",
+     "nameEn": "Nachos with meat and guacamole",
+     "orig": "Nachos Con Carne Y Guacamole",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "本月特色汉堡",
+     "nameEn": "Burger of the month",
+     "orig": "Hamburguesa del Mes",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "手撕牛肉薯条",
+     "nameEn": "Fries with shredded beef",
+     "orig": "Papas Fritas Con Carne Desmechada",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hamburger",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 2036,
+    "checked": "2026-12",
+    "topics": [
+     "croquettes (49)",
+     "smash burger (26)",
+     "background music (6)",
+     "cheesecake (21)",
+     "Dulce Cabrona (10)",
+     "tortilla chips (7)",
+     "Burger of the month (11)",
+     "gluten-free options (19)",
+     "staff friendliness (35)",
+     "meat quality (19)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ni%20Mihita%20Calle%20Dr.%20Jaime%20Garc%C3%ADa%20Royo%2C%208%2C%20Beiro%2C%2018014%20Granada%2C%20Spain",
+    "quotes": [
+     "The daily menu includes burger, drink, fries and dessert."
+    ],
+    "quotesZh": [
+     "每日套餐包括汉堡、饮料、薯条和甜点。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Ni%20Mihita"
+   },
+   "dishesTopic": [
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    },
+    {
+     "name": "压扁汉堡",
+     "nameEn": "Smash burger",
+     "must": true
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可乐饼、压扁汉堡、芝士蛋糕",
+    "Google reviewers often mention: Croquettes, Smash burger, Cheesecake"
+   ]
+  },
+  {
+   "id": "ambar-cuisine-d-orient",
+   "name": "AMBAR Cuisine d'Orient",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "阿拉伯菜",
+   "address": "C. Colcha, 7, Centro, 18009 Granada, Spain",
+   "lat": 37.1760236,
+   "lng": -3.5965389,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "果仁蜜饼 Baklava",
+     "nameEn": "Baklava",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "辣味土豆",
+     "nameEn": "Spicy Potatoes",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "塔布勒沙拉",
+     "nameEn": "Tabbouleh",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "羊肉串",
+     "nameEn": "Lamb skewers",
+     "must": false
+    },
+    {
+     "name": "突尼斯茶",
+     "nameEn": "Tunisian Tea",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Arab",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1398,
+    "checked": "2026-12",
+    "topics": [
+     "syrian restaurant (34)",
+     "tasting menu (38)",
+     "Fattoush (9)",
+     "beef kabsa (8)",
+     "arayes (7)",
+     "chicken couscous (7)",
+     "lamb skewers (6)",
+     "hummus (40)",
+     "shish taouk (4)",
+     "generous portions (22)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=AMBAR%20Cuisine%20d%27Orient%20C.%20Colcha%2C%207%2C%20Centro%2C%2018009%20Granada%2C%20Spain",
+    "quotes": [
+     "Highly recommend the tasting menu, lamb, and Turkish coffee!",
+     "Small place, with few tables, apparently family led and good food."
+    ],
+    "quotesZh": [
+     "强烈推荐品鉴菜单、羊肉和土耳其咖啡！",
+     "小店，桌子不多，看起来是家庭经营，菜好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20AMBAR%20Cuisine%20d%27Orient"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "羊肉串",
+     "nameEn": "Lamb skewers",
+     "must": false
+    },
+    {
+     "name": "鹰嘴豆泥",
+     "nameEn": "Hummus",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：品鉴套餐、羊肉串、鹰嘴豆泥",
+    "Google reviewers often mention: Tasting menu, Lamb skewers, Hummus"
+   ]
+  },
+  {
+   "id": "cafetera-severino-caf",
+   "name": "Cafetería Severino Café",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "意式咖啡吧",
+   "address": "Calle San Juan de Dios, 7, Centro, 18002 Granada, Spain",
+   "lat": 37.1796978,
+   "lng": -3.603227,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownie",
+     "must": true
+    },
+    {
+     "name": "拉花卡布奇诺",
+     "nameEn": "Cappuccino with latte art",
+     "orig": "Cappuccino Avec Latte Art",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "阿根廷咖啡",
+     "nameEn": "Argentine coffee",
+     "orig": "Café Argentino",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "开心果芝士蛋糕",
+     "nameEn": "Pistachio cheesecake",
+     "orig": "Cheesecake de Pistacho",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha tea",
+     "orig": "Te Matcha",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Espresso bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 936,
+    "checked": "2026-12",
+    "topics": [
+     "alfajor (29)",
+     "homemade sponge cakes (41)",
+     "cozy atmosphere (71)",
+     "banana cake (20)",
+     "dulce de leche (15)",
+     "cornstarch alfajores (15)",
+     "Italian coffee (10)",
+     "vegan options (17)",
+     "gluten-free options (14)",
+     "brownie (11)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cafeter%C3%ADa%20Severino%20Caf%C3%A9%20Calle%20San%20Juan%20de%20Dios%2C%207%2C%20Centro%2C%2018002%20Granada%2C%20Spain",
+    "quotes": [
+     "They had a really yummy looking gluten free brownie as well.",
+     "Amazzzzzzzing place great service, coffee, and bakeary"
+    ],
+    "quotesZh": [
+     "还有一款看起来很好吃的无麸质布朗尼。",
+     "超——棒的店，服务、咖啡和烘焙都好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Cafeter%C3%ADa%20Severino%20Caf%C3%A9"
+   },
+   "dishesTopic": [
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownie",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：布朗尼",
+    "Google reviewers often mention: Brownie"
+   ]
+  },
+  {
+   "id": "dcs-gastro-cafe",
+   "name": "DCS GASTRO CAFE",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "意式咖啡吧",
+   "address": "C. Gran Capitán, 13, Centro, 18002 Granada, Spain",
+   "lat": 37.1780983,
+   "lng": -3.6040724,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛奶咖啡",
+     "nameEn": "Café con leche",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "酸种面包",
+     "nameEn": "Sourdough bread",
+     "must": false
+    },
+    {
+     "name": "三文鱼牛油果吐司",
+     "nameEn": "Toast with salmon and avocado cream",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼班尼迪克蛋吐司",
+     "nameEn": "Toast with eggs Benedict and salmon",
+     "orig": "Toast with Egg Benedict and Salmon",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Espresso bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1402,
+    "checked": "2026-12",
+    "topics": [
+     "gluten-free bread (16)",
+     "tostadas (155)",
+     "molletes (14)",
+     "terrace (28)",
+     "organic coffee (8)",
+     "crepes (27)",
+     "tapas (24)",
+     "milkshakes (14)",
+     "sourdough bread (5)",
+     "vegan options (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=DCS%20GASTRO%20CAFE%20C.%20Gran%20Capit%C3%A1n%2C%2013%2C%20Centro%2C%2018002%20Granada%2C%20Spain",
+    "quotes": [
+     "Excellent food, excellent service, great prices, highly recommend."
+    ],
+    "quotesZh": [
+     "菜出色，服务出色，价格好，强烈推荐。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20DCS%20GASTRO%20CAFE"
+   },
+   "dishesTopic": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "酸种面包",
+     "nameEn": "Sourdough bread",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Tapas、酸种面包",
+    "Google reviewers often mention: Tapas, Sourdough bread"
+   ]
+  },
+  {
+   "id": "cafetera-agustn",
+   "name": "Cafetería Agustín",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Calle Trinidad, 2, Centro, 18001 Granada, Spain",
+   "lat": 37.1765428,
+   "lng": -3.6014004,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "吉事果",
+     "nameEn": "Churros",
+     "must": true
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": true
+    },
+    {
+     "name": "番茄酱",
+     "nameEn": "-",
+     "orig": "番茄酱",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "火腿三明治",
+     "nameEn": "Ham sandwich",
+     "orig": "Bocadillo de Jamón",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "吉事果配巧克力",
+     "nameEn": "Churros with chocolate",
+     "orig": "Churros Con Chocolate",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自制糕点",
+     "nameEn": "Homemade pastries",
+     "orig": "Bollería Casera",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1208,
+    "checked": "2026-12",
+    "topics": [
+     "churros (46)",
+     "cash only (33)",
+     "churros with chocolate (18)",
+     "sandwiches (80)",
+     "pan con tomate (11)",
+     "tostadas (64)",
+     "pleasant staff (30)",
+     "bar (78)",
+     "Pastries (24)",
+     "traditional café (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cafeter%C3%ADa%20Agust%C3%ADn%20Calle%20Trinidad%2C%202%2C%20Centro%2C%2018001%20Granada%2C%20Spain",
+    "quotes": [
+     "Waiters are so nice and food really delicious for the price !"
+    ],
+    "quotesZh": [
+     "服务员很好，这个价钱菜真的很好吃！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Cafeter%C3%ADa%20Agust%C3%ADn"
+   },
+   "dishesTopic": [
+    {
+     "name": "吉事果",
+     "nameEn": "Churros",
+     "must": true
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": true
+    },
+    {
+     "name": "酥皮点心",
+     "nameEn": "Pastries",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：吉事果、三明治、酥皮点心",
+    "Google reviewers often mention: Churros, Sandwiches, Pastries"
+   ]
+  },
+  {
+   "id": "cafetera-d-sano",
+   "name": "Cafetería d'Sano",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡店",
+   "address": "C. San Jerónimo, 24, Derecha, Centro, 18001 Granada, Spain",
+   "lat": 37.1779482,
+   "lng": -3.6008364,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": true
+    },
+    {
+     "name": "松饼",
+     "nameEn": "Pancakes",
+     "must": true
+    },
+    {
+     "name": "果汁",
+     "nameEn": "Juice",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "茶",
+     "nameEn": "Tea",
+     "orig": "Te",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 7711,
+    "checked": "2026-12",
+    "topics": [
+     "QR code ordering (128)",
+     "tostadas (212)",
+     "croissant (76)",
+     "crepes (204)",
+     "pancakes (138)",
+     "cozy place (158)",
+     "staff friendliness (110)",
+     "milkshakes (50)",
+     "yogurt bowl (21)",
+     "waffles (37)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cafeter%C3%ADa%20d%27Sano%20C.%20San%20Jer%C3%B3nimo%2C%2024%2C%20Derecha%2C%20Centro%2C%2018001%20Granada%2C%20Spain",
+    "quotes": [
+     "Awesome coffee, pancakes with berries and eggs with spinach and cheese!",
+     "Very nice place, tasty food, vegetarian options and very kind service by Osa!"
+    ],
+    "quotesZh": [
+     "咖啡、莓果松饼和菠菜奶酪蛋都很棒！",
+     "很好的店，菜好吃，有素食选择，Osa 服务很亲切！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Cafeter%C3%ADa%20d%27Sano"
+   },
+   "dishesTopic": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": true
+    },
+    {
+     "name": "松饼",
+     "nameEn": "Pancakes",
+     "must": true
+    },
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可颂、松饼、华夫饼",
+    "Google reviewers often mention: Croissant, Pancakes, Waffles"
+   ]
+  },
+  {
+   "id": "artesanos-de-granada-san-jer",
+   "name": "Artesanos de Granada San Jerónimo",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "意式咖啡吧",
+   "address": "C. San Jerónimo, 24, izquierda, Centro, 18001 Granada, Spain",
+   "lat": 37.1780915,
+   "lng": -3.6008481,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "吉事果",
+     "nameEn": "Churros",
+     "must": true
+    },
+    {
+     "name": "松饼",
+     "nameEn": "Pancakes",
+     "must": true
+    },
+    {
+     "name": "肉桂蛋白霜",
+     "nameEn": "Cinnamon meringue",
+     "orig": "Merengue de Canela",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "冰抹茶",
+     "nameEn": "Iced matcha",
+     "orig": "Té Matcha Frío",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "橙子蛋糕",
+     "nameEn": "Orange sponge cake",
+     "orig": "Bizcocho de Naranja",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "火鸡布拉塔开心果佛卡夏",
+     "nameEn": "Focaccia with turkey, burrata and pistachio",
+     "orig": "Focaccia Pavo Burrata Y Pistacho",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Espresso bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 3096,
+    "checked": "2026-12",
+    "topics": [
+     "pionono (51)",
+     "churros (41)",
+     "gluten-free options (15)",
+     "staff friendliness (40)",
+     "pancakes (37)",
+     "ube (17)",
+     "pastries (64)",
+     "tostadas (50)",
+     "fresh orange juice (3)",
+     "covered terrace (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Artesanos%20de%20Granada%20San%20Jer%C3%B3nimo%20C.%20San%20Jer%C3%B3nimo%2C%2024%2C%20izquierda%2C%20Centro%2C%2018001%20Granada%2C%20Spain",
+    "quotes": [
+     "Very nice place with tasty food and wide variety of coffee.",
+     "Very kind staff and delicious food at good prices!"
+    ],
+    "quotesZh": [
+     "很好的店，菜好吃，咖啡种类很多。",
+     "员工很亲切，菜美味，价格好！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Artesanos%20de%20Granada%20San%20Jer%C3%B3nimo"
+   },
+   "dishesTopic": [
+    {
+     "name": "吉事果",
+     "nameEn": "Churros",
+     "must": true
+    },
+    {
+     "name": "松饼",
+     "nameEn": "Pancakes",
+     "must": true
+    },
+    {
+     "name": "酥皮点心",
+     "nameEn": "Pastries",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：吉事果、松饼、酥皮点心",
+    "Google reviewers often mention: Churros, Pancakes, Pastries"
+   ]
+  },
+  {
+   "id": "la-guaracha-cocktail-club",
+   "name": "La Guaracha cocktail club",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "C. San Matías, 14, Centro, 18009 Granada, Spain",
+   "lat": 37.173525,
+   "lng": -3.5968037,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "椰林飘香",
+     "nameEn": "Piña colada",
+     "orig": "Cocktail de Piña Colada",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 1062,
+    "checked": "2026-12",
+    "topics": [
+     "coconut-pineapple drink (8)",
+     "Latin music (15)",
+     "free shots (5)",
+     "pleasant staff (19)",
+     "upbeat music (10)",
+     "Fresh Mule (5)",
+     "varied music (7)",
+     "original cocktails (5)",
+     "music for dancing (4)",
+     "decor (50)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Guaracha%20cocktail%20club%20C.%20San%20Mat%C3%ADas%2C%2014%2C%20Centro%2C%2018009%20Granada%2C%20Spain"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20La%20Guaracha%20cocktail%20club"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 5 分（1,062 条评价）",
+    "Google 5 (1,062 reviews)"
+   ]
+  },
+  {
+   "id": "hanalei-cocktail-bar",
+   "name": "Hanalei Cocktail Bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "C. Piedra Santa, 22, Centro, 18009 Granada, Spain",
+   "lat": 37.1738871,
+   "lng": -3.5979983,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "长岛冰茶",
+     "nameEn": "Long Island Ice Tea",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "莫斯科骡子",
+     "nameEn": "Moscow Mule",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "止痛药鸡尾酒",
+     "nameEn": "Painkiller cocktail",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "螺丝起子",
+     "nameEn": "Gimlet",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1271,
+    "checked": "2026-12",
+    "topics": [
+     "popcorn (115)",
+     "fire show (26)",
+     "Latin music (3)",
+     "custom cocktails (22)",
+     "cocktail presentation (18)",
+     "background music (3)",
+     "tiki bar (13)",
+     "spiced popcorn (9)",
+     "Zombie cocktail (8)",
+     "mojitos (11)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Hanalei%20Cocktail%20Bar%20C.%20Piedra%20Santa%2C%2022%2C%20Centro%2C%2018009%20Granada%2C%20Spain"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20Hanalei%20Cocktail%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（1,271 条评价）",
+    "Google 4.8 (1,271 reviews)"
+   ]
+  },
+  {
+   "id": "3-onzas-cocktail-bar",
+   "name": "3 onzas Cocktail Bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "Calle Laurel de San Matías, 2, Bajo, Centro, 18009 Granada, Spain",
+   "lat": 37.1742894,
+   "lng": -3.5973471,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "浓缩咖啡马天尼",
+     "nameEn": "Espresso martini",
+     "must": false
+    },
+    {
+     "name": "创意鸡尾酒",
+     "nameEn": "Craft cocktails",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "“健身”金汤力",
+     "nameEn": "Gym Tonic",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "玛格丽特",
+     "nameEn": "Margarita",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "亚历山大与尼格罗尼",
+     "nameEn": "Alexander and Negroni",
+     "orig": "Alexander Y Negroni",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 406,
+    "checked": "2026-12",
+    "topics": [
+     "custom cocktails (17)",
+     "original cocktails (13)",
+     "pleasant music (3)",
+     "Abel's finger (6)",
+     "cocktail presentation (9)",
+     "personalized service (16)",
+     "cocktail quality (4)",
+     "non-alcoholic options (7)",
+     "cozy place (17)",
+     "espresso martini (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=3%20onzas%20Cocktail%20Bar%20Calle%20Laurel%20de%20San%20Mat%C3%ADas%2C%202%2C%20Bajo%2C%20Centro%2C%2018009%20Granada%2C%20Spain",
+    "quotes": [
+     "Cool vibe, good menu and friendly staff."
+    ],
+    "quotesZh": [
+     "氛围酷，菜单好，员工友好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%203%20onzas%20Cocktail%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "浓缩咖啡马天尼",
+     "nameEn": "Espresso martini",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：浓缩咖啡马天尼",
+    "Google reviewers often mention: Espresso martini"
+   ]
+  },
+  {
+   "id": "noir-craft-cocktail-bar",
+   "name": "NOIR Craft Cocktail Bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "C. San Jerónimo, 22, Centro, 18001 Granada, Spain",
+   "lat": 37.1779033,
+   "lng": -3.6006979,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "创意调酒",
+     "nameEn": "Signature cocktails",
+     "orig": "Cócteles de Autor",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "手调鸡尾酒",
+     "nameEn": "Crafted cocktails",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "精酿鸡尾酒",
+     "nameEn": "Craft Cocktail",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "柑橘鸡尾酒",
+     "nameEn": "Citrus cocktail",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 397,
+    "checked": "2026-12",
+    "topics": [
+     "decor (22)",
+     "original cocktails (6)",
+     "live music (11)",
+     "craft cocktails (4)",
+     "custom cocktails (4)",
+     "crossfire cocktail (2)",
+     "popcorn (8)",
+     "bloody mary (5)",
+     "friendly service (4)",
+     "beautifully crafted drinks (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=NOIR%20Craft%20Cocktail%20Bar%20C.%20San%20Jer%C3%B3nimo%2C%2022%2C%20Centro%2C%2018001%20Granada%2C%20Spain"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%A0%BC%E6%8B%89%E7%BA%B3%E8%BE%BE%20NOIR%20Craft%20Cocktail%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（397 条评价）",
+    "Google 4.9 (397 reviews)"
+   ]
+  }
+ ]
+}

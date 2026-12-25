@@ -225,6 +225,104 @@
    ]
   },
   {
+   "id": "m-bruno-oteiza",
+   "name": "Bruno Oteiza",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "Usandizaga Kalea, 17, 20002 Donostia / San Sebastián, Gipuzkoa, Spain",
+   "lat": 43.3239203,
+   "lng": -1.9771243,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": false
+    },
+    {
+     "name": "精选海鲜",
+     "nameEn": "Gourmet seafood",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "奶油酱龙虾尾",
+     "nameEn": "Lobster tail with cream sauce",
+     "orig": "Lobster Tail with Creamy Sauce",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝士吐司",
+     "nameEn": "Cheesy Toast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "面包、橄榄油与黄油",
+     "nameEn": "Bread, olive oil and butter",
+     "orig": "Bread Olive Oil and Butter",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 5,
+    "count": 38,
+    "checked": "2026-12",
+    "topics": [
+     "tasting menu (2)",
+     "Chef Bruno and his team (2)",
+     "seasonal cooking (2)",
+     "creative food (3)",
+     "Product quality (3)",
+     "Flavors of Mexico (2)",
+     "hospitality (3)",
+     "combinations (2)",
+     "cozy atmosphere (2)",
+     "culinary journey (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bruno%20Oteiza%20Usandizaga%20Kalea%2C%2017%2C%2020002%20Donostia%20/%20San%20Sebasti%C3%A1n%2C%20Gipuzkoa%2C%20Spain",
+    "quotes": [
+     "Great food, service and atmosphere!"
+    ],
+    "quotesZh": [
+     "菜、服务和氛围都很棒！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%A1%9E%E5%B7%B4%E6%96%AF%E8%92%82%E5%AE%89%20Bruno%20Oteiza"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：品鉴套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu"
+   ]
+  },
+  {
    "id": "m-ibai-by-paulo-airaudo",
    "name": "IBAI by Paulo Airaudo",
    "nameZh": "",
@@ -371,6 +469,13 @@
      "name": "鱿鱼",
      "nameEn": "Squid",
      "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "脆炸螃蟹",
+     "nameEn": "Crispy crab",
+     "orig": "Cangrejo Crujiente",
      "must": false,
      "src": "menu"
     },
@@ -974,6 +1079,13 @@
      "src": "menu"
     },
     {
+     "name": "凤尾鱼串小吃（pintxos）",
+     "nameEn": "Anchovy pintxos",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "巴斯克白葡萄酒 Txakoli",
      "nameEn": "Txakoli",
      "orig": null,
@@ -1405,6 +1517,13 @@
      "src": "menu"
     },
     {
+     "name": "猪肋排烤肉",
+     "nameEn": "Pork rib kebab",
+     "orig": "Kebab de Costilla de Cerdo",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "红酒酱小牛脸",
      "nameEn": "Veal cheeks in red wine sauce",
      "orig": "Veai Cheeks with Red Vint Sauce",
@@ -1503,6 +1622,13 @@
      "orig": "Pinchos",
      "must": true,
      "src": "menu"
+    },
+    {
+     "name": "鹅肝松露饭",
+     "nameEn": "Truffle rice with foie gras",
+     "orig": "Arroz Trufado Con Foie",
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -1571,28 +1697,41 @@
      "must": true
     },
     {
+     "name": "布里欧面包",
+     "nameEn": "Brioche",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "Gavilla 小吃",
+     "nameEn": "Gavilla",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "小馅饺",
+     "nameEn": "Empanadillas",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "辣味土豆",
-     "nameEn": "Patatas bravas",
-     "must": false
-    },
-    {
-     "name": "可乐饼",
-     "nameEn": "Croquettes",
-     "must": false
-    },
-    {
-     "name": "布拉塔奶酪",
-     "nameEn": "Burrata",
-     "must": false
+     "nameEn": "Patatas Bravas",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：阿根廷馅饼、鹅肝、辣味土豆",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bar & grill",
-    "note": "Google reviewers often mention: Empanadas, Foie gras, Patatas bravas",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1613,14 +1752,53 @@
      "burrata (3)",
      "sheaf (9)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Gabarron%20Easo%20Kalea%2C%207%2C%2020006%20Donostia%20/%20San%20Sebasti%C3%A1n%2C%20Gipuzkoa%2C%20Spain"
+    "url": "https://www.google.com/maps/search/?api=1&query=Gabarron%20Easo%20Kalea%2C%207%2C%2020006%20Donostia%20/%20San%20Sebasti%C3%A1n%2C%20Gipuzkoa%2C%20Spain",
+    "quotes": [
+     "​The Food & Drinks ​Beef Empanadas: A total standout.",
+     "Friendly service, delicious pinxos and staff that knows their vermouth."
+    ],
+    "quotesZh": [
+     "菜和饮品：牛肉馅饼绝对是亮点。",
+     "服务友好，小吃串美味，员工很懂苦艾酒。"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%A1%9E%E5%B7%B4%E6%96%AF%E8%92%82%E5%AE%89%20Gabarron"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "must": true
+    },
+    {
+     "name": "鹅肝",
+     "nameEn": "Foie gras",
+     "must": true
+    },
+    {
+     "name": "辣味土豆",
+     "nameEn": "Patatas bravas",
+     "must": false
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    },
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：阿根廷馅饼、鹅肝、辣味土豆",
+    "Google reviewers often mention: Empanadas, Foie gras, Patatas bravas"
+   ]
   },
   {
    "id": "zmare",
@@ -1747,15 +1925,36 @@
      "name": "鞑靼生牛肉",
      "nameEn": "Steak tartare",
      "must": true
+    },
+    {
+     "name": "牛肉鞑靼配烤酸面包",
+     "nameEn": "Beef Tartare with Toasted Sourdough",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "凤尾鱼",
+     "nameEn": "Anchovies",
+     "orig": "mmmmmmm Anchovies",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "血腥玛丽",
+     "nameEn": "Bloody Mary",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：鞑靼生牛肉",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bar & grill",
-    "note": "Google reviewers often mention: Steak tartare",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1776,14 +1975,33 @@
      "tuna belly (3)",
      "pintxos (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Geralds%20Bar%20Iparragirre%20K.%2C%2013%2C%2020001%20Donostia%20/%20San%20Sebasti%C3%A1n%2C%20Gipuzkoa%2C%20Spain"
+    "url": "https://www.google.com/maps/search/?api=1&query=Geralds%20Bar%20Iparragirre%20K.%2C%2013%2C%2020001%20Donostia%20/%20San%20Sebasti%C3%A1n%2C%20Gipuzkoa%2C%20Spain",
+    "quotes": [
+     "Good vibe, service, music, food, wine",
+     "Menu featured variety of meats, fish, and vegetables."
+    ],
+    "quotesZh": [
+     "氛围、服务、音乐、菜、葡萄酒都好。",
+     "菜单有各种肉、鱼和蔬菜。"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%A1%9E%E5%B7%B4%E6%96%AF%E8%92%82%E5%AE%89%20Geralds%20Bar"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Steak tartare",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鞑靼生牛肉",
+    "Google reviewers often mention: Steak tartare"
+   ]
   },
   {
    "id": "terracity",
@@ -1807,18 +2025,41 @@
      "must": true
     },
     {
-     "name": "鸡尾酒",
-     "nameEn": "Cocktails",
-     "must": false
+     "name": "招牌玉米片",
+     "nameEn": "Nachos Terracity",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜鸡肉饭",
+     "nameEn": "Seafood and chicken paella",
+     "orig": "Paella de Marisco Y Pollo",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "圣塞巴斯蒂安沙拉",
+     "nameEn": "Donostiarra salad",
+     "orig": "Ensalada Donostiarra",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "培根蛋黄披萨",
+     "nameEn": "Carbonara pizza",
+     "orig": "Pizza Carbonara",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：西班牙海鲜饭、汉堡、鸡尾酒",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Mediterranean",
-    "note": "Google reviewers often mention: Paella, Burgers, Cocktails",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1839,14 +2080,43 @@
      "San Sebastián-style salad (5)",
      "cocktails (57)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Terracity%20Garbera%20Bidea%2C%201%2C%2020017%20Donostia%20/%20San%20Sebasti%C3%A1n%2C%20Gipuzkoa%2C%20Spain"
+    "url": "https://www.google.com/maps/search/?api=1&query=Terracity%20Garbera%20Bidea%2C%201%2C%2020017%20Donostia%20/%20San%20Sebasti%C3%A1n%2C%20Gipuzkoa%2C%20Spain",
+    "quotes": [
+     "I really enjoyed their fish and chips, lovely place and nice service!!",
+     "Fresh tasty food and fast service !"
+    ],
+    "quotesZh": [
+     "很喜欢他们的炸鱼薯条，店好，服务好！",
+     "菜新鲜好吃，上菜快！"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%A1%9E%E5%B7%B4%E6%96%AF%E8%92%82%E5%AE%89%20Terracity"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "西班牙海鲜饭",
+     "nameEn": "Paella",
+     "must": true
+    },
+    {
+     "name": "汉堡",
+     "nameEn": "Burgers",
+     "must": true
+    },
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西班牙海鲜饭、汉堡、鸡尾酒",
+    "Google reviewers often mention: Paella, Burgers, Cocktails"
+   ]
   },
   {
    "id": "bernardo-etxea-jatetxea",
@@ -1865,18 +2135,46 @@
      "must": true
     },
     {
+     "name": "柠檬鲜蛤蜊",
+     "nameEn": "Fresh clams with lemon",
+     "orig": "Fresh Clams with Lemon Clovisses N",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "熔岩蛋糕",
+     "nameEn": "Lava cake",
+     "orig": "Lava Cake Or",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海扇贝",
+     "nameEn": "Queen scallops",
+     "orig": "Zamburiñas",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炭烤海鲜拼盘",
+     "nameEn": "Grilled seafood platter",
+     "orig": "Parrillada de Marisco",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "鹅肝",
      "nameEn": "Foie gras",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：多宝鱼、鹅肝",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Seafood",
-    "note": "Google reviewers often mention: Turbot, Foie gras",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1897,14 +2195,36 @@
      "foie gras (6)",
      "seafood platter (12)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Bernardo%20Etxea%20Jatetxea%20Triunfo%20Kalea%2C%203%2C%2020007%20Donostia%20/%20San%20Sebasti%C3%A1n%2C%20Gipuzkoa%2C%20Spain"
+    "url": "https://www.google.com/maps/search/?api=1&query=Bernardo%20Etxea%20Jatetxea%20Triunfo%20Kalea%2C%203%2C%2020007%20Donostia%20/%20San%20Sebasti%C3%A1n%2C%20Gipuzkoa%2C%20Spain",
+    "quotes": [
+     "A good fish and seafood restaurant with not so great quality/price ratio."
+    ],
+    "quotesZh": [
+     "不错的鱼和海鲜餐厅，但性价比不太高。"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%A1%9E%E5%B7%B4%E6%96%AF%E8%92%82%E5%AE%89%20Bernardo%20Etxea%20Jatetxea"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "多宝鱼",
+     "nameEn": "Turbot",
+     "must": true
+    },
+    {
+     "name": "鹅肝",
+     "nameEn": "Foie gras",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：多宝鱼、鹅肝",
+    "Google reviewers often mention: Turbot, Foie gras"
+   ]
   },
   {
    "id": "zirtan-jatetxea",
@@ -5252,102 +5572,6 @@
    ]
   },
   {
-   "id": "sandwich-lab",
-   "name": "Sandwich Lab",
-   "nameZh": "",
-   "category": "cafe",
-   "cuisine": "外卖小店",
-   "address": "Federico García Lorca Pasealekua, 10, Loc 5, 20014 Donostia / San Sebastián, Gipuzkoa, Spain",
-   "lat": 43.3126532,
-   "lng": -1.9780869,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "曲奇",
-     "nameEn": "Cookies",
-     "must": true
-    },
-    {
-     "name": "三明治",
-     "nameEn": "Sandwiches",
-     "must": true
-    },
-    {
-     "name": "烟熏牛肉",
-     "nameEn": "Pastrami",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "青酱鸡肉",
-     "nameEn": "Chicken Pesto",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Takeout",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.9,
-    "count": 263,
-    "checked": "2026-12",
-    "topics": [
-     "pastrami sandwich (30)",
-     "chicken pesto (23)",
-     "cookies (47)",
-     "sandwiches (80)",
-     "chicken and bacon sandwich (11)",
-     "original sandwiches (4)",
-     "duck sandwich (2)",
-     "cookies with ice cream (2)",
-     "crusty bread (2)",
-     "charming staff (7)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Sandwich%20Lab%20Federico%20Garc%C3%ADa%20Lorca%20Pasealekua%2C%2010%2C%20Loc%205%2C%2020014%20Donostia%20/%20San%20Sebasti%C3%A1n%2C%20Gipuzkoa%2C%20Spain",
-    "quotes": [
-     "Great host, amazing sandwiches, good portions and price.",
-     "Fantastic sandwiches and super friendly atmosphere."
-    ],
-    "quotesZh": [
-     "主人很好，三明治很棒，分量和价格都好。",
-     "三明治很棒，氛围超友好。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%A1%9E%E5%B7%B4%E6%96%AF%E8%92%82%E5%AE%89%20Sandwich%20Lab"
-   },
-   "dishesTopic": [
-    {
-     "name": "曲奇",
-     "nameEn": "Cookies",
-     "must": true
-    },
-    {
-     "name": "三明治",
-     "nameEn": "Sandwiches",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：曲奇、三明治",
-    "Google reviewers often mention: Cookies, Sandwiches"
-   ]
-  },
-  {
    "id": "lasala-plaza-hotel-adults-on",
    "name": "Lasala Plaza Hotel - Adults Only",
    "nameZh": "",
@@ -5963,18 +6187,46 @@
    "price": "€",
    "dishes": [
     {
+     "name": "浓缩咖啡马天尼",
+     "nameEn": "Espresso Martini",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "特立尼达高球",
+     "nameEn": "Trini highball",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "提拉米苏",
      "nameEn": "Tiramisu",
      "must": false
+    },
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "orig": "Two Cocktails Served",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "莫斯科骡子",
+     "nameEn": "Moscow mule",
+     "orig": "Moscow Mule with Lime Garnish",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：提拉米苏",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Cocktail bar",
-    "note": "Google reviewers often mention: Tiramisu",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -5995,14 +6247,31 @@
      "curating (2)",
      "exquisite service (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Drinks%20Soul%20and%20Spirit%20San%20Bartolome%20Kalea%2C%2023%2C%20Bajo%203%2C%2020007%20Donostia%20/%20San%20Sebasti%C3%A1n%2C%20Gipuzkoa%2C%20Spain"
+    "url": "https://www.google.com/maps/search/?api=1&query=Drinks%20Soul%20and%20Spirit%20San%20Bartolome%20Kalea%2C%2023%2C%20Bajo%203%2C%2020007%20Donostia%20/%20San%20Sebasti%C3%A1n%2C%20Gipuzkoa%2C%20Spain",
+    "quotes": [
+     "Great atmosphere, lovely cocktails and perfect service."
+    ],
+    "quotesZh": [
+     "氛围很好，鸡尾酒好喝，服务完美。"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%A1%9E%E5%B7%B4%E6%96%AF%E8%92%82%E5%AE%89%20Drinks%20Soul%20and%20Spirit"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：提拉米苏",
+    "Google reviewers often mention: Tiramisu"
+   ]
   }
  ]
 }

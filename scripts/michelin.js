@@ -33,8 +33,10 @@ for (const slug of SLUGS) {
 }
 if (!all.length || all.some((x) => x.dist)) break;
 }
+// the page sometimes says "1 star" / "bib" instead of ONE_STAR / BIB_GOURMAND
+const norm = (d) => { const t = (d || "").toLowerCase(); return /three|3 star/.test(t) ? "THREE_STARS" : /two|2 star/.test(t) ? "TWO_STARS" : /one|1 star/.test(t) ? "ONE_STAR" : /bib/.test(t) ? "BIB_GOURMAND" : ""; };
 const seen = new Set();
 const out = all.filter((x) => x.name && !seen.has(x.name) && seen.add(x.name) && km(x.lat, x.lng, CENTER[0], CENTER[1]) <= CENTER[2] + 2)
-  .map((x) => ({ name: x.name, level: LEVEL[x.dist] || LEVEL[""], meta: x.meta, lat: x.lat, lng: x.lng }));
+  .map((x) => ({ name: x.name, level: LEVEL[norm(x.dist)] || LEVEL[""], meta: x.meta, lat: x.lat, lng: x.lng }));
 await fs.writeFile(`${ROOT}/out/${CITY}-michelin.json`, JSON.stringify(out, null, 1));
 console.log(CITY, "michelin raw", all.length, "kept", out.length, JSON.stringify(out.reduce((a, x) => (a[x.level] = (a[x.level] || 0) + 1, a), {})));

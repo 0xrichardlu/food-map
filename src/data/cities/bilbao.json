@@ -757,6 +757,119 @@
    ]
   },
   {
+   "id": "cafe-la-villa",
+   "name": "Cafe la villa,",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "巴斯克菜",
+   "address": "Uriortu Kalea, 48007 Bilbao, Bizkaia, Spain",
+   "lat": 43.266427,
+   "lng": -2.9256977,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "蛤蜊青口饭",
+     "nameEn": "Rice with clams and mussels",
+     "orig": "Arroz Con Almejas Y Mejillones",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "orig": "Tarta de Queso",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "西班牙法式吐司",
+     "nameEn": "Torrija",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸭胸",
+     "nameEn": "Duck breast",
+     "must": false
+    },
+    {
+     "name": "苹果派",
+     "nameEn": "Apple pie",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Basque",
+    "note": null,
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 731,
+    "checked": "2026-12",
+    "topics": [
+     "pork knuckle (17)",
+     "torrija (15)",
+     "pork tenderloin (7)",
+     "cash only (9)",
+     "duck breast (5)",
+     "chocolate cake (6)",
+     "apple pie (6)",
+     "creamy rice (30)",
+     "homemade desserts (16)",
+     "menu of the day (45)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cafe%20la%20villa%2C%20Uriortu%20Kalea%2C%2048007%20Bilbao%2C%20Bizkaia%2C%20Spain",
+    "quotes": [
+     "Excellent food, excellent service, in a very tasteful space with relaxing music.",
+     "We had the 3course menu, all was tasty and felt like a true home cooked meal."
+    ],
+    "quotesZh": [
+     "菜出色，服务出色，空间很有品味，音乐放松。",
+     "我们吃了三道式套餐，都很好吃，像真正的家常饭。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%95%E5%B0%94%E5%B7%B4%E9%84%82%20Cafe%20la%20villa%2C"
+   },
+   "dishesTopic": [
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "鸭胸",
+     "nameEn": "Duck breast",
+     "must": false
+    },
+    {
+     "name": "苹果派",
+     "nameEn": "Apple pie",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤猪肘、鸭胸、苹果派",
+    "Google reviewers often mention: Pork knuckle, Duck breast, Apple pie"
+   ]
+  },
+  {
    "id": "gape-jatetxea",
    "name": "Ágape jatetxea",
    "nameZh": "",
@@ -1113,23 +1226,41 @@
      "must": true
     },
     {
-     "name": "血肠",
-     "nameEn": "Blood sausage",
-     "must": false
+     "name": "战斧牛排配薯条",
+     "nameEn": "Beef chop with fries",
+     "orig": "Chuletón de Ternera Con Patatas Fr",
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "可乐饼",
-     "nameEn": "Croquettes",
-     "must": false
+     "name": "Txakoli Simón 芝士蛋糕",
+     "nameEn": "Txakoli Simón cheesecake",
+     "orig": "Tarta de Queso Txakoli Simón",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巴斯克大牛排",
+     "nameEn": "La Txuleta (Basque T-bone)",
+     "orig": "La Txuleta",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼腹肉沙拉",
+     "nameEn": "Ventresca tuna salad",
+     "orig": "Ensalada de Ventresca",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：章鱼、芝士蛋糕、血肠",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Grill",
-    "note": "Google reviewers often mention: Octopus, Cheesecake, Blood sausage",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1150,14 +1281,48 @@
      "croquettes (29)",
      "grilled octopus (17)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Asador%20Txakoli%20Sim%C3%B3n%20-%20Especialidad%20chulet%C3%B3n%20Cam.%20de%20San%20Roque%20Bidea%2C%2089%2C%2048015%20Bilbao%2C%20Biscay%2C%20Spain"
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Asador%20Txakoli%20Sim%C3%B3n%20-%20Especialidad%20chulet%C3%B3n%20Cam.%20de%20San%20Roque%20Bidea%2C%2089%2C%2048015%20Bilbao%2C%20Biscay%2C%20Spain",
+    "quotes": [
+     "Lovely outdoor seating, vegan food options, and English speaking staff",
+     "Amazing place for a great dinner,really tasty food and nice service."
+    ],
+    "quotesZh": [
+     "户外座位很好，有纯素选择，员工会说英语。",
+     "吃顿好晚餐的绝佳去处，菜真的好吃，服务好。"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%95%E5%B0%94%E5%B7%B4%E9%84%82%20Restaurante%20Asador%20Txakoli%20Sim%C3%B3n%20-%20Especialidad%20chulet%C3%B3n"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "血肠",
+     "nameEn": "Blood sausage",
+     "must": false
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：章鱼、芝士蛋糕、血肠",
+    "Google reviewers often mention: Octopus, Cheesecake, Blood sausage"
+   ]
   },
   {
    "id": "almodobar",
@@ -1361,23 +1526,51 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "鸡尾酒",
-     "nameEn": "Cocktails",
-     "must": true
-    },
-    {
      "name": "玉米片",
      "nameEn": "Nachos",
      "must": true
+    },
+    {
+     "name": "Pituko 招牌",
+     "nameEn": "Pituko",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛臀尖",
+     "nameEn": "Picanha",
+     "orig": "Picaña",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "Pituko 玉米片",
+     "nameEn": "Pituko nachos",
+     "orig": "Nachos Pituko",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三奶蛋糕",
+     "nameEn": "Tres leches cake",
+     "orig": "Tarta Tres Leches",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": false
     }
    ],
-   "note": "谷歌评论常提到：鸡尾酒、玉米片",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Grill",
-    "note": "Google reviewers often mention: Cocktails, Nachos",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1398,14 +1591,38 @@
      "rotisserie chicken (17)",
      "mixed grill for 4 (12)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Pituko%20Ega%C3%B1a%20Kalea%2C%2027%2C%20Abando%2C%2048010%20Bilbao%2C%20Bizkaia%2C%20Spain"
+    "url": "https://www.google.com/maps/search/?api=1&query=Pituko%20Ega%C3%B1a%20Kalea%2C%2027%2C%20Abando%2C%2048010%20Bilbao%2C%20Bizkaia%2C%20Spain",
+    "quotes": [
+     "Very nice place, excellent grilled meats and cocktails.",
+     "The meat was perfect, supernice location, the service was amazing."
+    ],
+    "quotesZh": [
+     "很好的店，烤肉和鸡尾酒都出色。",
+     "肉很完美，位置超好，服务很棒。"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%95%E5%B0%94%E5%B7%B4%E9%84%82%20Pituko"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "玉米片",
+     "nameEn": "Nachos",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒、玉米片",
+    "Google reviewers often mention: Cocktails, Nachos"
+   ]
   },
   {
    "id": "la-pizarra-brasa-y-barra",
@@ -1539,33 +1756,46 @@
    "price": "€",
    "dishes": [
     {
-     "name": "可乐饼",
-     "nameEn": "Croquettes",
-     "must": false
-    },
-    {
      "name": "玉米片",
      "nameEn": "Nachos",
      "must": true
     },
     {
-     "name": "汉堡",
-     "nameEn": "Burgers",
-     "must": false
+     "name": "巴斯克风味小吃",
+     "nameEn": "La Baskita",
+     "orig": null,
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "芝士蛋糕",
-     "nameEn": "Cheesecake",
-     "must": false
+     "name": "Brutalitas 小吃",
+     "nameEn": "Brutalitas",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "La Goxo 小吃",
+     "nameEn": "La Goxo",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "伊比利亚奶油可乐饼",
+     "nameEn": "Iberian cremoketas",
+     "orig": "Cremoketas Ibéricas",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：可乐饼、玉米片、汉堡",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bar & grill",
-    "note": "Google reviewers often mention: Croquettes, Nachos, Burgers",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1586,14 +1816,48 @@
      "vermouth (4)",
      "homemade snacks (2)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=El%20Gato%20Volador%20Printzipe%20Kalea%2C%203%2C%20bajo%20derecha%2C%20Abando%2C%2048001%20Bilbao%2C%20Biscay%2C%20Spain"
+    "url": "https://www.google.com/maps/search/?api=1&query=El%20Gato%20Volador%20Printzipe%20Kalea%2C%203%2C%20bajo%20derecha%2C%20Abando%2C%2048001%20Bilbao%2C%20Biscay%2C%20Spain",
+    "quotes": [
+     "The food was really good, the music was great and the service was soooo nice.",
+     "It has a great selection of craft beers, on tap and canned, fresh in the fridge."
+    ],
+    "quotesZh": [
+     "菜真的很好，音乐很棒，服务超级好。",
+     "精酿啤酒选择丰富，有生啤也有冰箱里的新鲜罐装。"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%95%E5%B0%94%E5%B7%B4%E9%84%82%20El%20Gato%20Volador"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    },
+    {
+     "name": "玉米片",
+     "nameEn": "Nachos",
+     "must": true
+    },
+    {
+     "name": "汉堡",
+     "nameEn": "Burgers",
+     "must": false
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可乐饼、玉米片、汉堡",
+    "Google reviewers often mention: Croquettes, Nachos, Burgers"
+   ]
   },
   {
    "id": "bar-fermn",
@@ -1705,23 +1969,44 @@
      "must": false
     },
     {
-     "name": "可乐饼",
-     "nameEn": "Croquettes",
-     "must": false
-    },
-    {
      "name": "蛋糕",
      "nameEn": "Cake",
      "must": false
+    },
+    {
+     "name": "阿尔巴公爵白兰地",
+     "nameEn": "Duke of Alba brandy",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼吐司",
+     "nameEn": "Salmon Toast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "金汤力",
+     "nameEn": "Gin and tonic",
+     "orig": "Cocktail Gin Tonic",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
     }
    ],
-   "note": "谷歌评论常提到：班尼迪克蛋、可乐饼、蛋糕",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bar & grill",
-    "note": "Google reviewers often mention: Eggs Benedict, Croquettes, Cake",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1742,14 +2027,43 @@
      "cake (2)",
      "rooftop (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=The%20Rooftop%20by%20The%20Artist%20Mazarredo%20Zumarkalea%2C%2061%2C%20Abando%2C%2048009%20Bilbao%2C%20Bizkaia%2C%20Spain"
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Rooftop%20by%20The%20Artist%20Mazarredo%20Zumarkalea%2C%2061%2C%20Abando%2C%2048009%20Bilbao%2C%20Bizkaia%2C%20Spain",
+    "quotes": [
+     "Went here for a few drinks and dessert, and it was priced reasonably and tasty.",
+     "Our spunky blonde waitress was also a delight and knew her wine list."
+    ],
+    "quotesZh": [
+     "来喝了几杯、吃了甜点，价格合理又好吃。",
+     "活泼的金发女服务员也很讨喜，很懂酒单。"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%95%E5%B0%94%E5%B7%B4%E9%84%82%20The%20Rooftop%20by%20The%20Artist"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "班尼迪克蛋",
+     "nameEn": "Eggs Benedict",
+     "must": false
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：班尼迪克蛋、可乐饼、蛋糕",
+    "Google reviewers often mention: Eggs Benedict, Croquettes, Cake"
+   ]
   },
   {
    "id": "dumpling",
@@ -2100,6 +2414,99 @@
    ]
   },
   {
+   "id": "gangnam-korean-bbq-abando",
+   "name": "Gangnam Korean BBQ Abando",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "韩餐",
+   "address": "Buenos Aires Kalea, 14, Abando, 48001 Bilbao, Bizkaia, Spain",
+   "lat": 43.2618507,
+   "lng": -2.9265586,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "炭烤肉类海鲜",
+     "nameEn": "Grilled meat and seafood",
+     "orig": "Grilling Meat and Seafood",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蔬菜鸡蛋拌饭",
+     "nameEn": "Bibimbap with egg and vegetables",
+     "orig": "Bibimbap Con Huevo Y Vegetales",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "韩式烤肉",
+     "nameEn": "Korean BBQ",
+     "must": false
+    },
+    {
+     "name": "辣炒年糕",
+     "nameEn": "Tteokbokki",
+     "orig": "Tteokbokki Con Salsa Picante",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1215,
+    "checked": "2026-12",
+    "topics": [
+     "complimentary shots (9)",
+     "Korean BBQ (6)",
+     "buffet (29)",
+     "staff friendliness (24)",
+     "Julen (7)",
+     "staff service (25)",
+     "secret (2)",
+     "Chupa Chups (3)",
+     "variety of food (27)",
+     "cheese ramen (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gangnam%20Korean%20BBQ%20Abando%20Buenos%20Aires%20Kalea%2C%2014%2C%20Abando%2C%2048001%20Bilbao%2C%20Bizkaia%2C%20Spain",
+    "quotes": [
+     "Quantity small, taste like in Chinese restaurant.",
+     "I really like their sushi and their lamb it was really worth the price."
+    ],
+    "quotesZh": [
+     "分量小，味道像中餐馆。",
+     "很喜欢他们的寿司和羊肉，物有所值。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%95%E5%B0%94%E5%B7%B4%E9%84%82%20Gangnam%20Korean%20BBQ%20Abando"
+   },
+   "dishesTopic": [
+    {
+     "name": "韩式烤肉",
+     "nameEn": "Korean BBQ",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：韩式烤肉",
+    "Google reviewers often mention: Korean BBQ"
+   ]
+  },
+  {
    "id": "ramen-shifu-indautxu",
    "name": "Ramen Shifu - Indautxu",
    "nameZh": "",
@@ -2255,6 +2662,13 @@
      "name": "煎饺",
      "nameEn": "Gyoza",
      "must": false
+    },
+    {
+     "name": "炙烤三文鱼卷（4 个）",
+     "nameEn": "Flamed salmon roll (4 pcs)",
+     "orig": "Japón Roll de Salmón Flambeado 4 U",
+     "must": false,
+     "src": "menu"
     },
     {
      "name": "麒麟啤酒",
@@ -2428,116 +2842,6 @@
    ]
   },
   {
-   "id": "kisim-takeaway-poke-sushi",
-   "name": "Kisim Takeaway (Poke & Sushi)",
-   "nameZh": "",
-   "category": "japanese",
-   "cuisine": "寿司外卖",
-   "address": "Poza Lizentziatuaren Kalea, 53, Abando, 48011 Bilbao, Bizkaia, Spain",
-   "lat": 43.2621332,
-   "lng": -2.9415131,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "波奇饭",
-     "nameEn": "Poke",
-     "must": true
-    },
-    {
-     "name": "煎饺",
-     "nameEn": "Gyoza",
-     "must": false
-    },
-    {
-     "name": "龙卷",
-     "nameEn": "Dragon uramaki",
-     "orig": "Uramaki Dragon",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "三文鱼握寿司（2个）",
-     "nameEn": "Salmon nigiri (2)",
-     "orig": "Nigiri Salmón 2 Uds",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "鸡肉煎饺（4个）",
-     "nameEn": "Chicken gyoza (4)",
-     "orig": "Gyozas de Pollo 4 Uds",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "三文鱼卷（8个）",
-     "nameEn": "Salmon maki (8)",
-     "orig": "MAKI Salmón 8 Uds",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Sushi takeaway",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 5,
-    "count": 222,
-    "checked": "2026-12",
-    "topics": [
-     "poke (45)",
-     "gyoza (5)",
-     "assorted sushi (3)",
-     "mochis (2)",
-     "fresh poke (2)",
-     "staff friendliness (11)",
-     "salsa section (2)",
-     "chicken poke (3)",
-     "gluten-free options (2)",
-     "quality ingredients (5)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Kisim%20Takeaway%20%28Poke%20%26%20Sushi%29%20Poza%20Lizentziatuaren%20Kalea%2C%2053%2C%20Abando%2C%2048011%20Bilbao%2C%20Bizkaia%2C%20Spain",
-    "quotes": [
-     "What a lovely bloke and a very tasty and filling poke bowl.",
-     "The food was delicious, service was quick, and the owner was very polite."
-    ],
-    "quotesZh": [
-     "老板人很好，波奇碗好吃又饱。",
-     "菜好吃，上菜快，老板很有礼貌。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%95%E5%B0%94%E5%B7%B4%E9%84%82%20Kisim%20Takeaway%20%28Poke%20%26%20Sushi%29"
-   },
-   "dishesTopic": [
-    {
-     "name": "波奇饭",
-     "nameEn": "Poke",
-     "must": true
-    },
-    {
-     "name": "煎饺",
-     "nameEn": "Gyoza",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：波奇饭、煎饺",
-    "Google reviewers often mention: Poke, Gyoza"
-   ]
-  },
-  {
    "id": "m-forastera",
    "name": "Forastera",
    "nameZh": "",
@@ -2571,6 +2875,13 @@
      "name": "虾",
      "nameEn": "Shrimp",
      "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "韭葱酱汁鱼",
+     "nameEn": "Fish with leek sauce",
+     "orig": "Pescado Con Salsa de Puerros",
      "must": false,
      "src": "menu"
     },
@@ -3898,59 +4209,6 @@
     "谷歌 4.6 分（1,918 条评价）",
     "Google 4.6 (1,918 reviews)"
    ]
-  },
-  {
-   "id": "residence-kafetegia",
-   "name": "Residence kafetegia",
-   "nameZh": "",
-   "category": "bar",
-   "cuisine": "鸡尾酒吧",
-   "address": "Barraincúa Kalea, 1, Abando, 48009 Bilbao, Bizkaia, Spain",
-   "lat": 43.2660755,
-   "lng": -2.9324548,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "威士忌",
-     "nameEn": "Whisky",
-     "must": true
-    }
-   ],
-   "note": "谷歌评论常提到：威士忌",
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Cocktail bar",
-    "note": "Google reviewers often mention: Whisky",
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 1190,
-    "checked": "2026-12",
-    "topics": [
-     "whisky (144)",
-     "live music (40)",
-     "vermouth (9)",
-     "Murphy's beer (3)",
-     "variety of cocktails (9)",
-     "combos (21)",
-     "whisky collection (2)",
-     "cocktail making (2)",
-     "Irish pub (4)",
-     "pleasant waiters (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Residence%20kafetegia%20Barrainc%C3%BAa%20Kalea%2C%201%2C%20Abando%2C%2048009%20Bilbao%2C%20Bizkaia%2C%20Spain"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%AF%95%E5%B0%94%E5%B7%B4%E9%84%82%20Residence%20kafetegia"
-   }
   }
  ]
 }

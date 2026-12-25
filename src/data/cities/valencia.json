@@ -1425,6 +1425,13 @@
      "src": "menu"
     },
     {
+     "name": "水果切片",
+     "nameEn": "Fruit slices",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "冰啤酒",
      "nameEn": "Chilled beer",
      "orig": null,
@@ -1502,18 +1509,46 @@
      "must": true
     },
     {
+     "name": "生蚝",
+     "nameEn": "Fresh oysters",
+     "orig": "Fresh Oysters Served with Lemon",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "加利西亚章鱼配土豆",
+     "nameEn": "Galician octopus with potatoes",
+     "orig": "Galician Style Octopus with Potato",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "瓦伦西亚海鲜饭",
+     "nameEn": "Paella Valenciana",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "龙虾沙拉",
+     "nameEn": "Lobster salad",
+     "orig": "Ensalada de Bogavante",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "多宝鱼",
      "nameEn": "Turbot",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：西班牙海鲜饭、多宝鱼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Mediterranean",
-    "note": "Google reviewers often mention: Paella, Turbot",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1534,14 +1569,38 @@
      "turbot (6)",
      "ham croquettes (5)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=TABERNA%20ALK%C3%81ZAR%20Carrer%20de%20Moss%C3%A8n%20Femades%2C%209%2C%20Ciutat%20Vella%2C%2046002%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain"
+    "url": "https://www.google.com/maps/search/?api=1&query=TABERNA%20ALK%C3%81ZAR%20Carrer%20de%20Moss%C3%A8n%20Femades%2C%209%2C%20Ciutat%20Vella%2C%2046002%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
+    "quotes": [
+     "Tasty food, very kind service, quite and private atmosphere",
+     "Stylish restaurant, great food and hardworking waiters for an afordable price."
+    ],
+    "quotesZh": [
+     "菜好吃，服务很亲切，氛围安静私密。",
+     "时尚的餐厅，菜很棒，服务员很勤快，价格实惠。"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20TABERNA%20ALK%C3%81ZAR"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "西班牙海鲜饭",
+     "nameEn": "Paella",
+     "must": true
+    },
+    {
+     "name": "多宝鱼",
+     "nameEn": "Turbot",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西班牙海鲜饭、多宝鱼",
+    "Google reviewers often mention: Paella, Turbot"
+   ]
   },
   {
    "id": "pan-y-vino-focaccia-wine-bar",
@@ -2000,28 +2059,51 @@
    "price": "€€€€",
    "dishes": [
     {
-     "name": "可乐饼",
-     "nameEn": "Croquettes",
-     "must": true
-    },
-    {
      "name": "龙虾",
      "nameEn": "Lobster",
      "must": true
     },
     {
-     "name": "煎饺",
-     "nameEn": "Gyoza",
+     "name": "豪华海鲜拼盘",
+     "nameEn": "Premium seafood platter",
+     "orig": "Mariscada Premium",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜饭",
+     "nameEn": "Seafood paella",
+     "orig": "Paella de Marisco Servida",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海扇贝",
+     "nameEn": "Queen scallops",
+     "orig": "Zamburiñas",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "条纹大虾",
+     "nameEn": "Striped prawns",
+     "orig": "Gamba Rayada",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：可乐饼、龙虾、煎饺",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Seafood",
-    "note": "Google reviewers often mention: Croquettes, Lobster, Gyoza",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2042,14 +2124,43 @@
      "lobster rice (9)",
      "creamy lobster rice (7)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Marisquer%C3%ADa%20La%20Caleta%20Valencia%20C/%20l%27Horta%20Nord%2C%203%2C%20Benicalap%2C%2046015%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain"
+    "url": "https://www.google.com/maps/search/?api=1&query=Marisquer%C3%ADa%20La%20Caleta%20Valencia%20C/%20l%27Horta%20Nord%2C%203%2C%20Benicalap%2C%2046015%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
+    "quotes": [
+     "Great food, from the starters to the drinks to the main dish... awsome!",
+     "Great service food was very good very clean restaurant, staff was very friendly."
+    ],
+    "quotesZh": [
+     "菜很棒，从前菜、饮品到主菜……都很赞！",
+     "服务很好，菜很好吃，餐厅很干净，员工非常友好。"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20Marisquer%C3%ADa%20La%20Caleta%20Valencia"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    },
+    {
+     "name": "龙虾",
+     "nameEn": "Lobster",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可乐饼、龙虾、煎饺",
+    "Google reviewers often mention: Croquettes, Lobster, Gyoza"
+   ]
   },
   {
    "id": "bendita-birra",
@@ -2186,15 +2297,43 @@
      "name": "章鱼",
      "nameEn": "Octopus",
      "must": true
+    },
+    {
+     "name": "煮海滩小虾",
+     "nameEn": "Boiled beach shrimp",
+     "orig": "Quisquilla de Playa Cocida",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌沙拉",
+     "nameEn": "House salad",
+     "orig": "Ensalada de la Casa",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸鱿鱼圈",
+     "nameEn": "Calamari",
+     "orig": "Calamar A la Romana",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "煮海鲜拼盘",
+     "nameEn": "Boiled seafood platter",
+     "orig": "Fuente de Marisco Cocido",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：西班牙海鲜饭、章鱼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Seafood",
-    "note": "Google reviewers often mention: Paella, Octopus",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2215,14 +2354,36 @@
      "seafood platter (18)",
      "salpicón (7)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Marisquer%C3%ADa%20Civera%20Carrer%20de%20Moss%C3%A8n%20Femades%2C%2010%2C%20Ciutat%20Vella%2C%2046002%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain"
+    "url": "https://www.google.com/maps/search/?api=1&query=Marisquer%C3%ADa%20Civera%20Carrer%20de%20Moss%C3%A8n%20Femades%2C%2010%2C%20Ciutat%20Vella%2C%2046002%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
+    "quotes": [
+     "Great seafood restaurant with very high quality dishes and nice atmosphere."
+    ],
+    "quotesZh": [
+     "很棒的海鲜餐厅，菜品质量很高，氛围好。"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20Marisquer%C3%ADa%20Civera"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "西班牙海鲜饭",
+     "nameEn": "Paella",
+     "must": true
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西班牙海鲜饭、章鱼",
+    "Google reviewers often mention: Paella, Octopus"
+   ]
   },
   {
    "id": "mevino-taberna-de-vinos-natu",
@@ -2253,6 +2414,13 @@
      "name": "冷切",
      "nameEn": "Cold cuts",
      "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "沙拉",
+     "nameEn": "Salad",
+     "orig": "Ensalada",
      "must": false,
      "src": "menu"
     },
@@ -2430,6 +2598,114 @@
    "noteTopic": [
     "谷歌评论常提到：煎饺、刈包、小笼包",
     "Google reviewers often mention: Gyoza, Bao buns, Xiao long bao"
+   ]
+  },
+  {
+   "id": "shullun-bbq-hot-pot-restaura",
+   "name": "Shullun BBQ & Hot Pot",
+   "nameZh": "蜀韵铁板和火锅",
+   "category": "chinese",
+   "cuisine": "火锅",
+   "address": "C/ de Pelai, 22, Extramurs, 46007 València, Valencia, Spain",
+   "lat": 39.4664865,
+   "lng": -0.3788181,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "韩式烤肉",
+     "nameEn": "Korean BBQ",
+     "must": true
+    },
+    {
+     "name": "牛肉炒饭",
+     "nameEn": "Fried rice with beef",
+     "orig": "Arroz Frito Con Ternera",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸南瓜",
+     "nameEn": "Fried pumpkin",
+     "orig": "Calabaza Frita",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "素火锅",
+     "nameEn": "Vegetarian hot pot",
+     "orig": "Hotpot Vegetariano",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    },
+    {
+     "name": "青岛啤酒",
+     "nameEn": "Tsingtao beer",
+     "orig": "Cerveza China Tsingtao",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hot pot",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 623,
+    "checked": "2026-12",
+    "topics": [
+     "Korean BBQ (12)",
+     "gyoza (4)",
+     "spicy broth (5)",
+     "Teppanyaki (3)",
+     "staff friendliness (16)",
+     "homemade sauces (3)",
+     "gluten-free options (4)",
+     "explanation of the dishes (7)",
+     "food serving robot (2)",
+     "Tina's service (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Shullun%20BBQ%20%26%20Hot%20Pot%20C/%20de%20Pelai%2C%2022%2C%20Extramurs%2C%2046007%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
+    "quotes": [
+     "I highly recommend this place if you enjoy great food and atmosphere."
+    ],
+    "quotesZh": [
+     "喜欢好菜和好氛围的话，强烈推荐这家。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20Shullun%20BBQ%20%26%20Hot%20Pot"
+   },
+   "dishesTopic": [
+    {
+     "name": "韩式烤肉",
+     "nameEn": "Korean BBQ",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：韩式烤肉、煎饺",
+    "Google reviewers often mention: Korean BBQ, Gyoza"
    ]
   },
   {
@@ -4711,6 +4987,90 @@
    ]
   },
   {
+   "id": "doux-amer-centro-caf-de-espe",
+   "name": "Doux-Amer Centro |Café de especialidad & Brunch Valencia",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "早午餐",
+   "address": "Carrer de les Garrigues, 15, Ciutat Vella, 46001 València, Valencia, Spain",
+   "lat": 39.4710223,
+   "lng": -0.3791682,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "班尼迪克蛋",
+     "nameEn": "Eggs benedict",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado toast",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：班尼迪克蛋、卡布奇诺、牛油果吐司",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Brunch",
+    "note": "Google reviewers often mention: Eggs benedict, Cappuccino, Avocado toast",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 2463,
+    "checked": "2026-12",
+    "topics": [
+     "eggs benedict (24)",
+     "pan con tomate (11)",
+     "welcoming staff (35)",
+     "pistachio pancakes (7)",
+     "benedict supreme (7)",
+     "vegan options (18)",
+     "cappuccino (22)",
+     "gluten free options (12)",
+     "avocado toast (7)",
+     "food presentation (28)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Doux-Amer%20Centro%20%7CCaf%C3%A9%20de%20especialidad%20%26%20Brunch%20Valencia%20Carrer%20de%20les%20Garrigues%2C%2015%2C%20Ciutat%20Vella%2C%2046001%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20Doux-Amer%20Centro%20%7CCaf%C3%A9%20de%20especialidad%20%26%20Brunch%20Valencia"
+   },
+   "dishesTopic": [
+    {
+     "name": "班尼迪克蛋",
+     "nameEn": "Eggs benedict",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado toast",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：班尼迪克蛋、卡布奇诺、牛油果吐司",
+    "Google reviewers often mention: Eggs benedict, Cappuccino, Avocado toast"
+   ]
+  },
+  {
    "id": "grey-cat-coffee-bakery",
    "name": "Grey Cat Coffee & Bakery",
    "nameZh": "",
@@ -4821,6 +5181,99 @@
    "noteTopic": [
     "谷歌评论常提到：阿根廷馅饼、吉事果、印度奶茶",
     "Google reviewers often mention: Empanadas, Churros, Chai latte"
+   ]
+  },
+  {
+   "id": "gelat-del-mercat-heladera-ar",
+   "name": "Gelat del Mercat",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "冰淇淋店",
+   "address": "Pl. del Baró de Cortés, 2 Puestos exteriores 44, 45, 46, 46006 València, Valencia, Spain",
+   "lat": 39.4624322,
+   "lng": -0.3716589,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "开心果冰淇淋",
+     "nameEn": "Pistachio ice cream",
+     "must": true
+    },
+    {
+     "name": "瓦伦西亚草莓冰淇淋",
+     "nameEn": "Valencian strawberry ice cream",
+     "orig": "Helado de Fresa de la Huerta Valen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "抹茶冰淇淋配油莎豆奶",
+     "nameEn": "Matcha ice cream with horchata",
+     "orig": "Helado de Té Matcha Con Horchata",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "手工蛋卷",
+     "nameEn": "Artisan wafers",
+     "orig": "Barquillos Artesanos",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ice cream shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1516,
+    "checked": "2026-12",
+    "topics": [
+     "horchata (123)",
+     "artisan ice cream (103)",
+     "dulce de leche (51)",
+     "Dubai chocolate (30)",
+     "meringue milk (20)",
+     "pistachio ice cream (31)",
+     "variety of flavors (255)",
+     "fartons (18)",
+     "pastelón (16)",
+     "natural ice cream (14)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gelat%20del%20Mercat%20Pl.%20del%20Bar%C3%B3%20de%20Cort%C3%A9s%2C%202%20Puestos%20exteriores%2044%2C%2045%2C%2046%2C%2046006%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
+    "quotes": [
+     "Great choice , great taste, great service for a good price best 🍦 in town 😀",
+     "Delicious homemade ice cream, iced lemon and iced coffee."
+    ],
+    "quotesZh": [
+     "选择多，味道好，服务好，价格好，城里最好的🍦😀",
+     "自制冰淇淋、冰柠檬水和冰咖啡都很好喝。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20Gelat%20del%20Mercat"
+   },
+   "dishesTopic": [
+    {
+     "name": "开心果冰淇淋",
+     "nameEn": "Pistachio ice cream",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：开心果冰淇淋",
+    "Google reviewers often mention: Pistachio ice cream"
    ]
   },
   {
@@ -5048,6 +5501,104 @@
    ]
   },
   {
+   "id": "gelateria-la-romana-dal-1947",
+   "name": "Gelateria La Romana dal 1947",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "冰淇淋店",
+   "address": "Carrer de Joaquín Costa, 2, L'Eixample, 46005 València, Valencia, Spain",
+   "lat": 39.4669366,
+   "lng": -0.3678618,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "开心果冰淇淋",
+     "nameEn": "Pistachio ice cream",
+     "must": true
+    },
+    {
+     "name": "经典可丽饼",
+     "nameEn": "Classic crêpes",
+     "orig": "Crepes Clásicas",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "西西里布里欧修",
+     "nameEn": "Sicilian brioche",
+     "orig": "Brioche Siciliana",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "饼干冰淇淋甜筒",
+     "nameEn": "Gelato cone with biscuit",
+     "orig": "Gelato Cone with Biscuit Topping",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "能多益卡仕达可丽饼",
+     "nameEn": "Nutella and custard crêpe",
+     "orig": "Crepe de Nutella Con Crema Pastele",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ice cream shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 7032,
+    "checked": "2026-12",
+    "topics": [
+     "Italian ice cream (97)",
+     "pistachio ice cream (87)",
+     "crepes (162)",
+     "artisan ice cream (55)",
+     "variety of flavors (551)",
+     "brioche (34)",
+     "flavor tasting (56)",
+     "flavor recommendations (58)",
+     "ice cream quality (41)",
+     "friendly staff (166)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gelateria%20La%20Romana%20dal%201947%20Carrer%20de%20Joaqu%C3%ADn%20Costa%2C%202%2C%20L%27Eixample%2C%2046005%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
+    "quotes": [
+     "Tasty gelato, variety of flavors and super friendly staff"
+    ],
+    "quotesZh": [
+     "意式冰淇淋好吃，口味多，员工超友好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20Gelateria%20La%20Romana%20dal%201947"
+   },
+   "dishesTopic": [
+    {
+     "name": "开心果冰淇淋",
+     "nameEn": "Pistachio ice cream",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：开心果冰淇淋",
+    "Google reviewers often mention: Pistachio ice cream"
+   ]
+  },
+  {
    "id": "le-monde-du-macaron",
    "name": "Le monde du macaron",
    "nameZh": "",
@@ -5153,431 +5704,6 @@
    "noteTopic": [
     "谷歌评论常提到：马卡龙、珍珠奶茶、冰淇淋",
     "Google reviewers often mention: Macarons, Bubble tea, Ice cream"
-   ]
-  },
-  {
-   "id": "cafeteria-guapas",
-   "name": "Cafeteria Guapas",
-   "nameZh": "",
-   "category": "cafe",
-   "cuisine": "早午餐",
-   "address": "Av. de França, 32, Camins al Grau, 46023 València, Valencia, Spain",
-   "lat": 39.4590324,
-   "lng": -0.3478737,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "挞",
-     "nameEn": "Tarts",
-     "must": true
-    },
-    {
-     "name": "阿根廷馅饼",
-     "nameEn": "Empanadas",
-     "must": true
-    },
-    {
-     "name": "牛奶咖啡",
-     "nameEn": "Café con leche",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "巧克力咖啡蛋糕",
-     "nameEn": "Chocolate and coffee cake",
-     "orig": "Tarta de Choco Y Café",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "华夫饼",
-     "nameEn": "Waffle",
-     "orig": "Gofre Guapo",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "柠檬派",
-     "nameEn": "Lemon Pie",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Brunch",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 1781,
-    "checked": "2026-12",
-    "topics": [
-     "tarts (207)",
-     "alfajores (30)",
-     "outdoor seating (4)",
-     "empanadas (43)",
-     "smoothies (21)",
-     "lemon pie (19)",
-     "croissants (17)",
-     "staff friendliness (48)",
-     "bagels (17)",
-     "terrace (17)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Cafeteria%20Guapas%20Av.%20de%20Fran%C3%A7a%2C%2032%2C%20Camins%20al%20Grau%2C%2046023%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
-    "quotes": [
-     "Very tasty food and drinks, cozy atmosphere and friendly staff.",
-     "Best place in the neighbourhood for breakfast, brunch or coffee/cake!"
-    ],
-    "quotesZh": [
-     "吃喝都好，氛围温馨，员工友好。",
-     "附近吃早餐、早午餐或咖啡蛋糕最好的地方！"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20Cafeteria%20Guapas"
-   },
-   "dishesTopic": [
-    {
-     "name": "挞",
-     "nameEn": "Tarts",
-     "must": true
-    },
-    {
-     "name": "阿根廷馅饼",
-     "nameEn": "Empanadas",
-     "must": true
-    },
-    {
-     "name": "可颂",
-     "nameEn": "Croissants",
-     "must": false
-    },
-    {
-     "name": "贝果",
-     "nameEn": "Bagels",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：挞、阿根廷馅饼、可颂",
-    "Google reviewers often mention: Tarts, Empanadas, Croissants"
-   ]
-  },
-  {
-   "id": "orxateria-santabrbara",
-   "name": "Orxateria Santabárbara",
-   "nameZh": "",
-   "category": "cafe",
-   "cuisine": "冰淇淋店",
-   "address": "Junto a esquina de Peris y Valero con Antiguo Reino de Valencia, C/ de l'Escultor Josep Capuz, 11, Quatre Carreres, 46004 València, Valencia, Spain",
-   "lat": 39.4615565,
-   "lng": -0.3622397,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "吉事果配油莎豆奶",
-     "nameEn": "Churros with horchata",
-     "orig": "Churros Horchata",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "两杯冰沙",
-     "nameEn": "Two smoothies",
-     "orig": "Due Smoothies",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "大可颂",
-     "nameEn": "Large croissant",
-     "orig": "Croissant Grande",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "一升外带冰淇淋",
-     "nameEn": "Litre of ice cream to go",
-     "orig": "Litro de Helado Para Llevar",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Ice cream shop",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 1209,
-    "checked": "2026-12",
-    "topics": [
-     "horchata (643)",
-     "churros with chocolate (62)",
-     "outdoor terrace (3)",
-     "fartons (245)",
-     "artisanal horchata (31)",
-     "coca de llanda (6)",
-     "horchata shop (33)",
-     "chufa (32)",
-     "porras (58)",
-     "indoor terrace (14)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Orxateria%20Santab%C3%A1rbara%20Junto%20a%20esquina%20de%20Peris%20y%20Valero%20con%20Antiguo%20Reino%20de%20Valencia%2C%20C/%20de%20l%27Escultor%20Josep%20Capuz%2C%2011%2C%20Quatre%20Carreres%2C%2046004%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
-    "quotes": [
-     "Woderful place: excelent place, clean, tasty products and nice owner."
-    ],
-    "quotesZh": [
-     "很棒的店：干净，产品好吃，老板很好。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20Orxateria%20Santab%C3%A1rbara"
-   },
-   "dishesTopic": [
-    {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌 4.8 分（1,209 条评价）",
-    "Google 4.8 (1,209 reviews)"
-   ]
-  },
-  {
-   "id": "taberna-el-templat",
-   "name": "Taberna El Templat",
-   "nameZh": "",
-   "category": "cafe",
-   "cuisine": "Tavern",
-   "address": "Plaça de Mossén Sorell, 4, Ciutat Vella, 46003 València, Valencia, Spain",
-   "lat": 39.4777031,
-   "lng": -0.3807762,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "炖肉丸",
-     "nameEn": "Stewed meatballs",
-     "orig": "Polpette In Umido",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "西班牙法式吐司",
-     "nameEn": "Torrija",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "金枪鱼薄片",
-     "nameEn": "Tuna carpaccio",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "土豆蛋饼",
-     "nameEn": "Potato tortilla",
-     "orig": "Tortilla de Patatas",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Tavern",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.9,
-    "count": 313,
-    "checked": "2026-12",
-    "topics": [
-     "Manchego cheese ice cream (8)",
-     "cuttlefish (15)",
-     "ajoarriero (9)",
-     "rabbit salad (8)",
-     "meatballs (30)",
-     "Russian salad (22)",
-     "ear (10)",
-     "homemade tapas (4)",
-     "torrija (6)",
-     "Tomato with tuna belly (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Taberna%20El%20Templat%20Pla%C3%A7a%20de%20Moss%C3%A9n%20Sorell%2C%204%2C%20Ciutat%20Vella%2C%2046003%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
-    "quotes": [
-     "I love this place, the food was great and the staff are even better!"
-    ],
-    "quotesZh": [
-     "很喜欢，菜很好，员工更好！"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20Taberna%20El%20Templat"
-   },
-   "dishesTopic": [
-    {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌 4.9 分（313 条评价）",
-    "Google 4.9 (313 reviews)"
-   ]
-  },
-  {
-   "id": "flora-bake-espresso-specialt",
-   "name": "FloRa bake & Espresso - Specialty coffee and pastry",
-   "nameZh": "",
-   "category": "cafe",
-   "cuisine": "意式咖啡吧",
-   "address": "Carrer del Dr. Sumsi, 8, L'Eixample, 46005 València, Valencia, Spain",
-   "lat": 39.4633537,
-   "lng": -0.369484,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "肉桂卷",
-     "nameEn": "Cinnamon roll",
-     "must": true
-    },
-    {
-     "name": "牛奶咖啡",
-     "nameEn": "Café con leche",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "Flat White",
-     "nameEn": "Flat white",
-     "must": false
-    },
-    {
-     "name": "贝果",
-     "nameEn": "Bagels",
-     "must": false
-    },
-    {
-     "name": "曲奇",
-     "nameEn": "Cookies",
-     "must": false
-    },
-    {
-     "name": "胡萝卜蛋糕",
-     "nameEn": "Carrot cake",
-     "must": false
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Espresso bar",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.9,
-    "count": 303,
-    "checked": "2026-12",
-    "topics": [
-     "cinnamon roll (51)",
-     "alfajores (15)",
-     "quiet atmosphere (17)",
-     "flat white (5)",
-     "bagels (25)",
-     "cookies (17)",
-     "carrot cake (6)",
-     "chocolate chip cookie (3)",
-     "blueberry cheesecake crumble (2)",
-     "specialty coffee (10)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=FloRa%20bake%20%26%20Espresso%20-%20Specialty%20coffee%20and%20pastry%20Carrer%20del%20Dr.%20Sumsi%2C%208%2C%20L%27Eixample%2C%2046005%20Val%C3%A8ncia%2C%20Valencia%2C%20Spain",
-    "quotes": [
-     "Great small cafe with nice coffee, delicious sweets and friendly staff.",
-     "Felt as it was made the morning of crispy, not to dry and good flavour."
-    ],
-    "quotesZh": [
-     "很棒的小咖啡馆，咖啡好，甜点好吃，员工友好。",
-     "感觉是早上现做的，酥脆不干，味道好。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%93%A6%E4%BC%A6%E8%A5%BF%E4%BA%9A%20FloRa%20bake%20%26%20Espresso%20-%20Specialty%20coffee%20and%20pastry"
-   },
-   "dishesTopic": [
-    {
-     "name": "肉桂卷",
-     "nameEn": "Cinnamon roll",
-     "must": true
-    },
-    {
-     "name": "Flat White",
-     "nameEn": "Flat white",
-     "must": false
-    },
-    {
-     "name": "贝果",
-     "nameEn": "Bagels",
-     "must": false
-    },
-    {
-     "name": "曲奇",
-     "nameEn": "Cookies",
-     "must": false
-    },
-    {
-     "name": "胡萝卜蛋糕",
-     "nameEn": "Carrot cake",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：肉桂卷、Flat White、贝果",
-    "Google reviewers often mention: Cinnamon roll, Flat white, Bagels"
    ]
   },
   {
@@ -5868,7 +5994,7 @@
      "Really nice place to have some good cocktails and the owners are sooo friendly!"
     ],
     "quotesZh": [
-     null
+     "喝好鸡尾酒的好地方，老板超级友好！"
     ]
    },
    "xhs": {
@@ -6180,6 +6306,13 @@
      "name": "姜黄代基里",
      "nameEn": "Turmeric daiquiri",
      "orig": "Cúrcuma Daiquiri",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Joselito 火腿大可乐饼",
+     "nameEn": "Joselito ham croquette",
+     "orig": "Croquetón de Jamón Joselito",
      "must": false,
      "src": "menu"
     }

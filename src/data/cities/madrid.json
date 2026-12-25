@@ -1181,6 +1181,13 @@
      "src": "menu"
     },
     {
+     "name": "阿利坎特米饭",
+     "nameEn": "Alicante-style rice",
+     "orig": "Arroz Alicantino",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "花草茶",
      "nameEn": "Infusions",
      "orig": null,
@@ -1672,6 +1679,20 @@
      "src": "menu"
     },
     {
+     "name": "椰子奶油黄油",
+     "nameEn": "Coco Cream Butter",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海带汤",
+     "nameEn": "Seaweed Soup",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "蜂蜜酒",
      "nameEn": "Mead",
      "must": false
@@ -1979,6 +2000,13 @@
      "name": "小面包",
      "nameEn": "Bread Roll",
      "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤蔬菜",
+     "nameEn": "Roasted vegetables",
+     "orig": "Roasted Vegetable",
      "must": false,
      "src": "menu"
     },
@@ -2417,6 +2445,13 @@
      "name": "巧克力蘑菇橄榄",
      "nameEn": "Chocolate, mushroom and olive",
      "orig": "Chocolate Setas Y Aceituna",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "野猪黑喇叭菌炖白豆",
+     "nameEn": "Fabada with wild boar and black trumpet mushrooms",
+     "orig": "Fabes Jabalí Y Trompeta de la Muer",
      "must": false,
      "src": "menu"
     },
@@ -4478,6 +4513,13 @@
      "src": "menu"
     },
     {
+     "name": "加那利皱皮土豆配莫霍酱",
+     "nameEn": "Canarian wrinkled potatoes with mojo sauces",
+     "orig": "Papas Arrugas Con Mojos Canarlos",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "夏日红酒",
      "nameEn": "Tinto de verano",
      "orig": null,
@@ -4518,7 +4560,7 @@
      "Great atmosphere, great food, great price and great service and staff!!!"
     ],
     "quotesZh": [
-     null,
+     "我们点了炸鱿鱼、塔可、鳕鱼配虾、鸡肉配三种蘸酱和芝士蛋糕。",
      "氛围、菜、价格、服务和员工都很棒！"
     ]
    },
@@ -4655,18 +4697,39 @@
      "must": true
     },
     {
+     "name": "瓦伦西亚海鲜饭与 Pedro X 海鲜饭",
+     "nameEn": "Paella valenciana & Paella Pedro X",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "自制芝士蛋糕",
+     "nameEn": "Homemade cheesecake",
+     "orig": "Tarta de Queso Casera",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "低温慢煮炸猪皮",
+     "nameEn": "Slow-cooked torreznos",
+     "orig": "Torreznos A Baja Temperatura",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "可乐饼",
      "nameEn": "Croquettes",
-     "must": true
+     "must": false
     }
    ],
-   "note": "谷歌评论常提到：芝士蛋糕、可乐饼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Rice",
-    "note": "Google reviewers often mention: Cheesecake, Croquettes",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -4687,14 +4750,38 @@
      "croquettes (36)",
      "Arroz del señoret (28)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=D%27stapa%20C.%20de%20Segovia%2C%208%2C%20centro%2C%20Centro%2C%2028005%20Madrid%2C%20Spain"
+    "url": "https://www.google.com/maps/search/?api=1&query=D%27stapa%20C.%20de%20Segovia%2C%208%2C%20centro%2C%20Centro%2C%2028005%20Madrid%2C%20Spain",
+    "quotes": [
+     "The staff, service, food, and dining area were all 5 star quality.",
+     "Perfectly crispy rice, flavorful shrimp/monkfish/mussels, and generous portions."
+    ],
+    "quotesZh": [
+     "员工、服务、食物和用餐环境都是五星水准。",
+     "米饭焦得恰到好处，虾、鮟鱇鱼和青口都很入味，分量也足。"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E5%BE%B7%E9%87%8C%20D%27stapa"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：芝士蛋糕、可乐饼",
+    "Google reviewers often mention: Cheesecake, Croquettes"
+   ]
   },
   {
    "id": "nice-to-meet-you-restaurant-",
@@ -5278,7 +5365,7 @@
      "It was bustling and I ordered cappuccino to enjoy my morning coffee."
     ],
     "quotesZh": [
-     null,
+     "不错的吉事果店，服务友好，街坊邻居都在这里闲坐。",
      "很热闹，早上点了杯卡布奇诺享受。"
     ]
    },
@@ -5637,6 +5724,13 @@
      "src": "menu"
     },
     {
+     "name": "鹅肝小面包",
+     "nameEn": "Montadito with foie gras",
+     "orig": "Montadito With Foie",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "夏日红酒",
      "nameEn": "Tinto de verano",
      "orig": null,
@@ -5721,18 +5815,41 @@
      "must": true
     },
     {
-     "name": "可乐饼",
-     "nameEn": "Croquettes",
-     "must": false
+     "name": "海鲜饭",
+     "nameEn": "Seafood paella",
+     "orig": "Seafood Paella In Pan",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炖牛尾",
+     "nameEn": "Oxtail stew",
+     "orig": "Rabo de Toro",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "orig": "Tarta de Queso",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "科尔多瓦番茄冷汤",
+     "nameEn": "Salmorejo",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：西班牙海鲜饭、肋眼牛排、可乐饼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Mediterranean",
-    "note": "Google reviewers often mention: Paella, Entrecôte, Croquettes",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -5753,14 +5870,43 @@
      "croquettes (34)",
      "lobster rice (9)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Dudua%20Palacio%20-%20Restaurante%20de%20cocina%20mediterr%C3%A1nea%20en%20el%20centro%20de%20Madrid%20Cta.%20de%20San%20Vicente%2C%202%2C%20Moncloa%20-%20Aravaca%2C%2028008%20Madrid%2C%20Spain"
+    "url": "https://www.google.com/maps/search/?api=1&query=Dudua%20Palacio%20-%20Restaurante%20de%20cocina%20mediterr%C3%A1nea%20en%20el%20centro%20de%20Madrid%20Cta.%20de%20San%20Vicente%2C%202%2C%20Moncloa%20-%20Aravaca%2C%2028008%20Madrid%2C%20Spain",
+    "quotes": [
+     "Amazing food, service, and atmosphere! very nice people, great bread as well!",
+     "They serve tapas, fish, and meat and have a vast spirit's selection."
+    ],
+    "quotesZh": [
+     "菜、服务和氛围都很棒！人很好，面包也很赞！",
+     "有小吃、鱼和肉，烈酒选择非常多。"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E5%BE%B7%E9%87%8C%20Dudua%20Palacio%20-%20Restaurante%20de%20cocina%20mediterr%C3%A1nea%20en%20el%20centro%20de%20Madrid"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "西班牙海鲜饭",
+     "nameEn": "Paella",
+     "must": true
+    },
+    {
+     "name": "肋眼牛排",
+     "nameEn": "Entrecôte",
+     "must": true
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西班牙海鲜饭、肋眼牛排、可乐饼",
+    "Google reviewers often mention: Paella, Entrecôte, Croquettes"
+   ]
   },
   {
    "id": "cervecera-restaurante-queved",
@@ -5894,18 +6040,32 @@
      "must": true
     },
     {
+     "name": "吉事果配浓热巧克力",
+     "nameEn": "Churros with Thick Hot Chocolate",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "粗吉事果",
+     "nameEn": "Porras (thick churros)",
+     "orig": "Porras",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "吉事果",
      "nameEn": "Churros",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：热巧克力、吉事果",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Churreria",
-    "note": "Google reviewers often mention: Hot chocolate, Churros",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -5933,7 +6093,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E5%BE%B7%E9%87%8C%20Churrer%C3%ADa%20Santa%20Ana"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "must": true
+    },
+    {
+     "name": "吉事果",
+     "nameEn": "Churros",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：热巧克力、吉事果",
+    "Google reviewers often mention: Hot chocolate, Churros"
+   ]
   },
   {
    "id": "latazo",
@@ -6050,15 +6226,36 @@
      "name": "热巧克力",
      "nameEn": "Hot chocolate",
      "must": true
+    },
+    {
+     "name": "粗吉事果圈",
+     "nameEn": "Ring of porras",
+     "orig": "Rosca de Porras",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "粗吉事果配巧克力",
+     "nameEn": "Porra with chocolate",
+     "orig": "Porra Con Chocolate",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛奶咖啡配吉事果",
+     "nameEn": "Café con leche and churros",
+     "orig": "Cafe Con Leche Y Churros",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：热巧克力",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Churreria",
-    "note": "Google reviewers often mention: Hot chocolate",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -6079,14 +6276,31 @@
      "half-meter porras (2)",
      "churros and porras (3)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Churrer%C3%ADa%20Chocolater%C3%ADa%20XIX%20Century%20Av.%20de%20la%20Albufera%2C%20270%2C%20Puente%20de%20Vallecas%2C%2028018%20Madrid%2C%20Spain"
+    "url": "https://www.google.com/maps/search/?api=1&query=Churrer%C3%ADa%20Chocolater%C3%ADa%20XIX%20Century%20Av.%20de%20la%20Albufera%2C%20270%2C%20Puente%20de%20Vallecas%2C%2028018%20Madrid%2C%20Spain",
+    "quotes": [
+     "Nice beer and great churros."
+    ],
+    "quotesZh": [
+     "啤酒不错，吉事果很棒。"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E5%BE%B7%E9%87%8C%20Churrer%C3%ADa%20Chocolater%C3%ADa%20XIX%20Century"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot chocolate",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：热巧克力",
+    "Google reviewers often mention: Hot chocolate"
+   ]
   },
   {
    "id": "red-dragon-hot-pot",
@@ -8742,6 +8956,13 @@
      "src": "menu"
     },
     {
+     "name": "糖醋鸡",
+     "nameEn": "Sweet and sour chicken",
+     "orig": "Pollo Agridulce",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "桃子烧酒",
      "nameEn": "Peach soju",
      "orig": "Soju de Durazno",
@@ -10408,6 +10629,13 @@
      "src": "menu"
     },
     {
+     "name": "炸大蕉片（4 块）",
+     "nameEn": "Tostones (4 pcs)",
+     "orig": "Tostones 4und",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "Polar 罐装啤酒",
      "nameEn": "Polar beer can",
      "orig": "Cerveza Polar Lata 33cl",
@@ -10801,6 +11029,106 @@
    ]
   },
   {
+   "id": "restaurante-himalaya-tandoor",
+   "name": "Restaurante Himalaya Tandoori Madrid",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "印度菜",
+   "address": "C. de Burgo de Osma, 6, Hortaleza, 28033 Madrid, Spain",
+   "lat": 40.4693461,
+   "lng": -3.6620457,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "咖喱鸡 Tikka Masala",
+     "nameEn": "Chicken tikka masala",
+     "must": true
+    },
+    {
+     "name": "喜马拉雅烧烤拼盘",
+     "nameEn": "Himalaya mixed grill",
+     "orig": "Himalaya Mix Grill",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "喜马拉雅特色比尔亚尼饭",
+     "nameEn": "Himalaya special biryani",
+     "orig": "Special Biryani Himalaya",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黄油鸡",
+     "nameEn": "Butter Chicken",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "馍馍（藏式饺子）",
+     "nameEn": "Momo",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Indian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1974,
+    "checked": "2026-12",
+    "topics": [
+     "momo (17)",
+     "terrace (27)",
+     "Nepalese food (15)",
+     "charming staff (24)",
+     "Pulao rice (5)",
+     "menu of the day (15)",
+     "chicken tikka masala (23)",
+     "lamb korma (4)",
+     "pleasant terrace (3)",
+     "prawn korma (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Himalaya%20Tandoori%20Madrid%20C.%20de%20Burgo%20de%20Osma%2C%206%2C%20Hortaleza%2C%2028033%20Madrid%2C%20Spain",
+    "quotes": [
+     "Very good service and good food all the staff so friendly",
+     "Nice place, accomodating people and good food."
+    ],
+    "quotesZh": [
+     "服务很好，菜也好吃，员工都非常友好。",
+     "地方不错，店员很周到，菜也好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E5%BE%B7%E9%87%8C%20Restaurante%20Himalaya%20Tandoori%20Madrid"
+   },
+   "dishesTopic": [
+    {
+     "name": "咖喱鸡 Tikka Masala",
+     "nameEn": "Chicken tikka masala",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：咖喱鸡 Tikka Masala",
+    "Google reviewers often mention: Chicken tikka masala"
+   ]
+  },
+  {
    "id": "thunder-vegan-la-latina",
    "name": "THUNDER Vegan La Latina",
    "nameZh": "",
@@ -10830,6 +11158,13 @@
      "nameEn": "Banana pudding",
      "orig": "Banana Puddin'",
      "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌薯条",
+     "nameEn": "Iconic Fries",
+     "orig": null,
+     "must": false,
      "src": "menu"
     },
     {
@@ -10993,6 +11328,116 @@
    "noteTopic": [
     "谷歌评论常提到：提拉米苏",
     "Google reviewers often mention: Tiramisu"
+   ]
+  },
+  {
+   "id": "indian-himalaya",
+   "name": "Indian himalaya",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "印度菜",
+   "address": "C. de José Calvo, 6, Tetuán, 28039 Madrid, Spain",
+   "lat": 40.4573147,
+   "lng": -3.707765,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "Tikka Masala 咖喱",
+     "nameEn": "Tikka masala",
+     "must": true
+    },
+    {
+     "name": "芝士烤饼",
+     "nameEn": "Cheese Naan",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "菠菜羊肉",
+     "nameEn": "Lamb palak",
+     "orig": "Cordero Palak",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "咖喱鸡块（提卡马萨拉）",
+     "nameEn": "Chicken tikka masala",
+     "orig": "Pollo Tikka Masala",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "印度薄脆饼",
+     "nameEn": "Papadum",
+     "orig": "Papadom",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "开心果冰淇淋",
+     "nameEn": "Pistachio ice cream",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Indian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1476,
+    "checked": "2026-12",
+    "topics": [
+     "tikka masala (16)",
+     "menu of the day (24)",
+     "pistachio ice cream (5)",
+     "Keema Samosa (4)",
+     "prawns (9)",
+     "chicken korma (8)",
+     "lamb korma (4)",
+     "chili chicken (5)",
+     "pilau rice (3)",
+     "chicken bhuna (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Indian%20himalaya%20C.%20de%20Jos%C3%A9%20Calvo%2C%206%2C%20Tetu%C3%A1n%2C%2028039%20Madrid%2C%20Spain",
+    "quotes": [
+     "Superb restaurant, incredibly tasty food and great service!!",
+     "Delicious food, fantastic vibe , good staff , well maintained 🫰🏻"
+    ],
+    "quotesZh": [
+     "超棒的餐厅，菜极其好吃，服务一流！",
+     "菜好吃，氛围棒，员工好，店面干净。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E5%BE%B7%E9%87%8C%20Indian%20himalaya"
+   },
+   "dishesTopic": [
+    {
+     "name": "Tikka Masala 咖喱",
+     "nameEn": "Tikka masala",
+     "must": true
+    },
+    {
+     "name": "开心果冰淇淋",
+     "nameEn": "Pistachio ice cream",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Tikka Masala 咖喱、开心果冰淇淋",
+    "Google reviewers often mention: Tikka masala, Pistachio ice cream"
    ]
   },
   {
@@ -11378,6 +11823,13 @@
      "orig": null,
      "must": false,
      "src": "menu"
+    },
+    {
+     "name": "冰珍珠奶茶",
+     "nameEn": "Iced bubble tea",
+     "orig": "Two Iced Bubble Tea Drinks",
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -11638,216 +12090,6 @@
    ]
   },
   {
-   "id": "baraat",
-   "name": "Baraat",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "清真餐厅",
-   "address": "C. de Arganda, 29, Arganzuela, 28005 Madrid, Spain",
-   "lat": 40.3982495,
-   "lng": -3.7046827,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "咖喱鸡 Tikka Masala",
-     "nameEn": "Chicken tikka masala",
-     "must": true
-    },
-    {
-     "name": "黄油鸡",
-     "nameEn": "Butter chicken",
-     "must": true
-    },
-    {
-     "name": "椰子馕",
-     "nameEn": "Coconut naan",
-     "orig": "Naan de Coco",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "洋葱炸饼",
-     "nameEn": "Onion bhaji",
-     "orig": "Cebolla Bhaji",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "印度薄脆饼（1片）",
-     "nameEn": "Papadum (each)",
-     "orig": "Papadom Unidad",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "鸡肉咖喱角",
-     "nameEn": "Chicken samosa",
-     "orig": "Samosa de Pollo",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Halal",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.9,
-    "count": 1056,
-    "checked": "2026-12",
-    "topics": [
-     "chicken tikka masala (49)",
-     "Indian food (112)",
-     "saag (8)",
-     "butter chicken (20)",
-     "samosas (9)",
-     "coconut bread (8)",
-     "TheFork discount (6)",
-     "chicken tikka (5)",
-     "Tandoori Lamb (4)",
-     "cozy place (22)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Baraat%20C.%20de%20Arganda%2C%2029%2C%20Arganzuela%2C%2028005%20Madrid%2C%20Spain",
-    "quotes": [
-     "Tasty food, nice atmosphere, great service.",
-     "We tried their chilli garlic recommended dishes with ternera."
-    ],
-    "quotesZh": [
-     "菜好吃，氛围好，服务好。",
-     "试了推荐的辣蒜牛肉菜。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E5%BE%B7%E9%87%8C%20Baraat"
-   },
-   "dishesTopic": [
-    {
-     "name": "咖喱鸡 Tikka Masala",
-     "nameEn": "Chicken tikka masala",
-     "must": true
-    },
-    {
-     "name": "黄油鸡",
-     "nameEn": "Butter chicken",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：咖喱鸡 Tikka Masala、黄油鸡",
-    "Google reviewers often mention: Chicken tikka masala, Butter chicken"
-   ]
-  },
-  {
-   "id": "la-criolla-asador-madrid",
-   "name": "La Criolla Asador Madrid",
-   "nameZh": "",
-   "category": "world",
-   "cuisine": "牛排馆",
-   "address": "C. de Lope de Vega, 20, Centro, 28014 Madrid, Spain",
-   "lat": 40.4135387,
-   "lng": -3.6968156,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "阿根廷馅饼",
-     "nameEn": "Empanadas",
-     "must": true
-    },
-    {
-     "name": "阿根廷青酱",
-     "nameEn": "Chimichurri sauce",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "馅饼配蘸酱",
-     "nameEn": "Empanada with dipping sauces",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "西冷牛排",
-     "nameEn": "Entrecôte",
-     "orig": "Entrecot",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "阿根廷香肠",
-     "nameEn": "Chorizo criollo",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Steak house",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 7946,
-    "checked": "2026-12",
-    "topics": [
-     "milanesa (137)",
-     "empanadas (177)",
-     "Argentine food (123)",
-     "provoleta (38)",
-     "staff friendliness (137)",
-     "mixed grill (69)",
-     "Mass (283)",
-     "chocotorta (18)",
-     "complimentary shot (21)",
-     "chorizo criollo (10)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=La%20Criolla%20Asador%20Madrid%20C.%20de%20Lope%20de%20Vega%2C%2020%2C%20Centro%2C%2028014%20Madrid%2C%20Spain",
-    "quotes": [
-     "Fries are flavorful and empanadas are so full of meat and flavor!",
-     "I had a lovely experience here, I got a ribeye, grilled veggies, and some wine."
-    ],
-    "quotesZh": [
-     "薯条有味，馅饼肉多味足！",
-     "体验很好，点了肋眼牛排、烤蔬菜和葡萄酒。"
-    ]
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E5%BE%B7%E9%87%8C%20La%20Criolla%20Asador%20Madrid"
-   },
-   "dishesTopic": [
-    {
-     "name": "阿根廷馅饼",
-     "nameEn": "Empanadas",
-     "must": true
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：阿根廷馅饼",
-    "Google reviewers often mention: Empanadas"
-   ]
-  },
-  {
    "id": "m-la-mam",
    "name": "La MaMá Restaurante",
    "nameZh": "",
@@ -11931,7 +12173,7 @@
     ],
     "quotesZh": [
      "价格、环境、服务和菜各方面都非常出色。",
-     null
+     "在温馨的小店里吃到美味，体验很棒。"
     ]
    },
    "xhs": {
@@ -12483,6 +12725,114 @@
    "noteTopic": [
     "谷歌评论常提到：班尼迪克蛋、番茄炖蛋 Shakshuka、牛油果吐司",
     "Google reviewers often mention: Eggs Benedict, Shakshuka, Avocado toast"
+   ]
+  },
+  {
+   "id": "loca-obsesin-malasaa-brunch-",
+   "name": "Loca Obsesión Malasaña",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "早午餐",
+   "address": "C. del Molino de Viento, 4, Centro, 28004 Madrid, Spain",
+   "lat": 40.4232529,
+   "lng": -3.703689,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "番茄炖蛋 Shakshuka",
+     "nameEn": "Shakshuka",
+     "must": true
+    },
+    {
+     "name": "松饼",
+     "nameEn": "Pancakes",
+     "must": true
+    },
+    {
+     "name": "迪拜开心果法式吐司",
+     "nameEn": "Dubai pistachio French toast",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "馥芮白",
+     "nameEn": "Flat White",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "韩式鸡蛋三明治",
+     "nameEn": "Korean Egg Sandwich",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "纽约松饼",
+     "nameEn": "New York Pancakes",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Brunch",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 3490,
+    "checked": "2026-12",
+    "topics": [
+     "shakshuka (43)",
+     "background music (3)",
+     "Korean egg sandwich (21)",
+     "staff friendliness (69)",
+     "potato waffle (13)",
+     "Benedict toast (11)",
+     "bikini steak (8)",
+     "pancakes (27)",
+     "Spanish Omelette with Toasted Bread (4)",
+     "Nora's service (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Loca%20Obsesi%C3%B3n%20Malasa%C3%B1a%20C.%20del%20Molino%20de%20Viento%2C%204%2C%20Centro%2C%2028004%20Madrid%2C%20Spain",
+    "quotes": [
+     "Very nice atmosphere, great service, excellent food and perfect coffee."
+    ],
+    "quotesZh": [
+     "氛围很好，服务周到，菜品出色，咖啡完美。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E5%BE%B7%E9%87%8C%20Loca%20Obsesi%C3%B3n%20Malasa%C3%B1a"
+   },
+   "dishesTopic": [
+    {
+     "name": "番茄炖蛋 Shakshuka",
+     "nameEn": "Shakshuka",
+     "must": true
+    },
+    {
+     "name": "松饼",
+     "nameEn": "Pancakes",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：番茄炖蛋 Shakshuka、松饼",
+    "Google reviewers often mention: Shakshuka, Pancakes"
    ]
   },
   {
@@ -13977,93 +14327,6 @@
    ]
   },
   {
-   "id": "heladera-brando",
-   "name": "Heladería Brando",
-   "nameZh": "",
-   "category": "cafe",
-   "cuisine": "冰淇淋店",
-   "address": "Calle de Hortaleza, 55, Centro, 28004 Madrid, Spain",
-   "lat": 40.4232006,
-   "lng": -3.6991078,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "黑巧克力与开心果",
-     "nameEn": "Dark chocolate and pistachio",
-     "orig": "Chocolate Negro Y Pistacho",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "冰块冰淇淋",
-     "nameEn": "Ice block ice cream",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "开心果冰淇淋",
-     "nameEn": "Pistachio ice cream",
-     "orig": "Helado de Pistacho",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "牛奶焦糖冰淇淋",
-     "nameEn": "Dulce de leche ice cream",
-     "orig": "Helado de Dulce de Leche",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Ice cream shop",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 1740,
-    "checked": "2026-12",
-    "topics": [
-     "alfajor ice cream (80)",
-     "dulce de leche (127)",
-     "artisan ice cream (71)",
-     "mango passion fruit (29)",
-     "Argentine ice cream (19)",
-     "lemon basil ice cream (19)",
-     "variety of flavors (233)",
-     "Ferrero Rocher (10)",
-     "sabayon (10)",
-     "Kinder Bueno (8)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Helader%C3%ADa%20Brando%20Calle%20de%20Hortaleza%2C%2055%2C%20Centro%2C%2028004%20Madrid%2C%20Spain"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E5%BE%B7%E9%87%8C%20Helader%C3%ADa%20Brando"
-   },
-   "dishesTopic": [
-    {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌 4.8 分（1,740 条评价）",
-    "Google 4.8 (1,740 reviews)"
-   ]
-  },
-  {
    "id": "shift-public-house-best-cock",
    "name": "Shift Public House // Best Cocktails Madrid.",
    "nameZh": "",
@@ -14520,6 +14783,20 @@
      "name": "歌剧魅影",
      "nameEn": "The Phantom of the Opera",
      "orig": "El Fantasma de la Ópera",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "“美女与野兽”",
+     "nameEn": "La Bella y la Bestia",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "无酒精椰子饮",
+     "nameEn": "Coconut mocktail",
+     "orig": "Coco-sin Alcohol",
      "must": true,
      "src": "menu"
     },
@@ -15346,7 +15623,30 @@
     {
      "name": "布拉塔奶酪",
      "nameEn": "Burrata",
-     "must": false
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼薄片",
+     "nameEn": "Octopus Carpaccio",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "菊苣",
+     "nameEn": "Endives",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黑胡椒奶酪意面",
+     "nameEn": "Cacio E Pepe",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     },
     {
      "name": "提拉米苏",
@@ -15354,13 +15654,13 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：布拉塔奶酪、提拉米苏",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bar",
-    "note": "Google reviewers often mention: Burrata, Tiramisu",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -15381,14 +15681,38 @@
      "tiramisu (2)",
      "pleasant waiters (4)"
     ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Casa%20Neutrale%C2%AE%20Wine%20Bar%20C.%20de%20Amador%20de%20los%20R%C3%ADos%2C%201%2C%20Chamber%C3%AD%2C%2028010%20Madrid%2C%20Spain"
+    "url": "https://www.google.com/maps/search/?api=1&query=Casa%20Neutrale%C2%AE%20Wine%20Bar%20C.%20de%20Amador%20de%20los%20R%C3%ADos%2C%201%2C%20Chamber%C3%AD%2C%2028010%20Madrid%2C%20Spain",
+    "quotes": [
+     "Food was delicious, service was nice and they had a very nice selection of wines",
+     "Great wine, great vibe, and a small menu where every dish is well chosen !"
+    ],
+    "quotesZh": [
+     "菜很好吃，服务不错，葡萄酒选择很丰富。",
+     "酒好、氛围好，菜单不长但每道都精挑细选！"
+    ]
    },
    "xhs": {
     "summary": null,
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E5%BE%B7%E9%87%8C%20Casa%20Neutrale%C2%AE%20Wine%20Bar"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": false
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：布拉塔奶酪、提拉米苏",
+    "Google reviewers often mention: Burrata, Tiramisu"
+   ]
   }
  ]
 }
