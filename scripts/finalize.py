@@ -92,7 +92,7 @@ from select_lib import STATE, STATES, CAP, COUNTRY
 NRW = ['duesseldorf', 'koeln', 'bonn', 'essen', 'dortmund', 'muenster', 'aachen', 'duisburg', 'bochum', 'wuppertal', 'bielefeld',
        'moenchengladbach', 'gelsenkirchen', 'krefeld', 'oberhausen']
 STATE_ORDER = ['NW', 'BE', 'HH', 'BY', 'BW', 'HE', 'SN', 'NI', 'HB', 'RP', 'ST', 'TH', 'SH', 'MV', 'BB', 'IDF', 'PACA', 'ARA', 'NAQ', 'OCC', 'GES', 'HDF', 'BFC', 'PDL', 'BRE', 'CVL', 'MC',
-              'LAZ', 'LOM', 'TOS', 'VEN', 'CAM', 'EMR', 'PIE', 'SIC', 'MAD', 'CAT', 'AND', 'VAL', 'PV', 'NHO', 'ZHO', 'UTR', 'BRU', 'VLG', 'ZRH', 'GE', 'BS', 'LU', 'BRN', 'WIE', 'SBG', 'TIR', 'STM', 'LIS', 'HAR', 'LUX', 'REY', 'BEG', 'LDN', 'EDH', 'MAN', 'WMD', 'MSY', 'SOM', 'OXF', 'CAM', 'DUB', 'COR', 'GAL', 'ZAG', 'SPL', 'DBK', 'UUS', 'IST', 'LJU', 'NOR', 'PRG', 'BUD', 'HOV', 'STO', 'OSL', 'MAZ', 'MPL', 'ATT']
+              'LAZ', 'LOM', 'TOS', 'VEN', 'CAM', 'EMR', 'PIE', 'SIC', 'LIG', 'PUG', 'MAD', 'CAT', 'AND', 'VAL', 'BAL', 'PV', 'NHO', 'ZHO', 'UTR', 'BRU', 'VLG', 'ZRH', 'GE', 'BS', 'LU', 'BRN', 'WIE', 'SBG', 'TIR', 'STM', 'LIS', 'HAR', 'LUX', 'REY', 'BEG', 'LDN', 'EDH', 'MAN', 'WMD', 'MSY', 'SOM', 'OXF', 'CAM', 'DUB', 'COR', 'GAL', 'ZAG', 'SPL', 'DBK', 'UUS', 'IST', 'LJU', 'NOR', 'PRG', 'BUD', 'HOV', 'STO', 'OSL', 'MAZ', 'MPL', 'ATT']
 ORDER = NRW + sorted((c for c in STATE if c not in NRW), key=lambda c: (STATE_ORDER.index(STATE[c]), -CAP[c], c))
 markers = {}
 def lite(s):  # only what the map, list and search need
