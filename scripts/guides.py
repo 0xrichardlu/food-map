@@ -368,6 +368,21 @@ D = {
  'ensaimada': ('螺旋酥', 'Ensaïmada', '🌀', '马略卡猪油螺旋面包。', 'Mallorca\'s spiral lard pastry.', ['ensaïmada', 'ensaimada', '螺旋']),
  'sobrasada': ('红椒软肠', 'Sobrasada', '🌶️', '马略卡的可涂抹红椒香肠。', 'Spreadable paprika sausage.', ['sobrasada', 'sobrassada', '软肠']),
  'tumbet': ('马略卡烩菜', 'Tumbet', '🍅', '茄子、土豆、甜椒层层烤。', 'Layered aubergine, potato and pepper.', ['tumbet', 'frito mallorquín', 'arroz brut', '烩菜']),
+ 'culurgiones': ('撒丁饺子', 'Culurgiones', '🥟', '麦穗捏边的土豆薄荷馅饺子，撒丁岛特产。', 'Wheat-ear sealed potato and mint dumplings.', ['culurgion', 'culurgiones', 'malloreddus', 'fregola', 'gnocchetti sardi', '撒丁']),
+ 'porceddu': ('撒丁烤乳猪', 'Porceddu', '🐖', '桃金娘熏烤的撒丁乳猪。', 'Myrtle-roasted suckling pig.', ['porceddu', 'maialetto', 'suckling pig', '乳猪']),
+ 'bottarga': ('鱼子干', 'Bottarga', '🐟', '撒丁岛的腌鲻鱼子，刨在意面上。', 'Cured mullet roe grated over pasta.', ['bottarga', '鱼子']),
+ 'seadas': ('撒丁蜂蜜奶酪饼', 'Seadas', '🍯', '炸奶酪饼淋苦蜂蜜。', 'Fried cheese pastry with bitter honey.', ['seadas', 'sebadas', '蜂蜜']),
+ 'casoncelli': ('贝加莫饺子', 'Casoncelli', '🥟', '黄油鼠尾草淋的肉馅饺子。', 'Meat ravioli with butter and sage.', ['casoncelli', 'casonsei', '饺子']),
+ 'polenta': ('玉米糊', 'Polenta', '🌽', '伦巴第山区主食，配炖肉或奶酪。', 'Polenta with stews or cheese.', ['polenta', 'taragna', '玉米糊']),
+ 'polentaosei': ('玉米糊小鸟蛋糕', 'Polenta e osei', '🐤', '贝加莫特色杏仁糖小鸟蛋糕。', 'Bergamo\'s marzipan bird cake.', ['polenta e osei', 'osei']),
+ 'tordelli': ('卢卡肉馅饺', 'Tordelli lucchesi', '🥟', '肉酱浇的卢卡大饺子。', 'Meat-filled pasta with ragù.', ['tordell', 'tortelli', '饺子']),
+ 'buccellato': ('茴香葡萄干面包', 'Buccellato', '🍞', '卢卡的环形甜面包。', 'Lucca\'s ring-shaped sweet bread.', ['buccellato', 'taddeucci']),
+ 'farro': ('斯佩尔特小麦汤', 'Farro soup', '🥣', '加尔法尼亚纳的斯佩尔特小麦汤。', 'Garfagnana spelt soup.', ['farro', 'zuppa di farro', 'spelt', 'garmugia']),
+ 'pulpo': ('加利西亚章鱼', 'Pulpo a feira', '🐙', '煮章鱼片撒红椒粉和橄榄油。', 'Boiled octopus with paprika and oil.', ['pulpo', 'polbo', 'octopus', '章鱼']),
+ 'marisco': ('加利西亚海鲜', 'Galician seafood', '🦀', '鹅颈藤壶、扇贝、蛤蜊和蟹。', 'Barnacles, scallops, clams and crab.', ['marisco', 'percebe', 'vieira', 'zamburiña', 'navaja', 'seafood', '海鲜']),
+ 'empanada_ga': ('加利西亚馅饼', 'Empanada gallega', '🥧', '大张的金枪鱼或扇贝馅饼。', 'Tuna or scallop pie.', ['empanada', '馅饼']),
+ 'tartasantiago': ('圣地亚哥杏仁蛋糕', 'Tarta de Santiago', '🍰', '印着圣雅各十字的杏仁蛋糕。', 'Almond cake with the cross of St James.', ['tarta de santiago', 'almond cake', '杏仁蛋糕']),
+ 'padron': ('帕德隆小青椒', 'Pimientos de Padrón', '🫑', '"有的辣有的不辣"的煎小青椒。', 'Blistered green peppers; some are hot.', ['padrón', 'padron', 'pimientos', '青椒']),
  'souvlaki': ('烤肉串 Souvlaki / Gyros', 'Souvlaki & gyros', '🥙', '皮塔饼卷烤肉、番茄洋葱和酸奶黄瓜酱。', 'Grilled meat in pita with tzatziki.', ['souvlaki', 'gyro', 'kalamaki', 'pita', '烤肉串']),
  'moussaka': ('希腊茄子千层 Moussaka', 'Moussaka', '🍆', '茄子、肉酱和白酱层层烤。', 'Layers of aubergine, meat sauce and béchamel.', ['moussaka', 'mousaka', 'pastitsio', '茄子千层']),
  'horiatiki': ('希腊沙拉', 'Greek salad', '🥗', '番茄黄瓜橄榄配一整块菲达奶酪。', 'Tomato, cucumber and olives under a slab of feta.', ['greek salad', 'horiatiki', 'feta', '希腊沙拉']),
@@ -448,6 +463,9 @@ city('bologna', '"胖子城"：饺子、肉酱宽面、摩德代拉和千层面�
 city('torino', '都灵：小方饺、金枪鱼酱小牛肉、Bicerin 和巴罗洛。', 'Agnolotti, vitello tonnato, bicerin and Barolo.', ['agnolotti', 'vitellotonnato', 'bicerin', 'barolo', 'aperitivo', 'gelato'])
 city('verona', '罗密欧与朱丽叶的城市：阿玛罗尼烩饭和黄金面包。', 'Amarone risotto and pandoro.', ['amarone', 'pandoro', 'tiramisu', 'aperitivo', 'gelato'])
 city('palermo', '西西里街头小吃之都：炸饭团、奶酪卷、鹰嘴豆饼和冰沙。', 'Arancine, cannoli, panelle and granita.', ['arancine', 'cannoli', 'panelle', 'pastasarde', 'granita', 'gelato'])
+city('cagliari', '撒丁岛首府：撒丁饺子、鱼子干意面、烤乳猪和蜂蜜奶酪饼。', 'Culurgiones, bottarga, porceddu and seadas.', ['culurgiones', 'bottarga', 'porceddu', 'seadas', 'gelato'])
+city('bergamo', '贝加莫：黄油鼠尾草饺子、玉米糊和小鸟蛋糕。', 'Casoncelli, polenta and polenta e osei.', ['casoncelli', 'polenta', 'polentaosei', 'aperitivo', 'gelato'])
+city('lucca', '卢卡：肉馅大饺子、小麦汤和茴香葡萄干面包。', 'Tordelli, farro soup and buccellato.', ['tordelli', 'farro', 'buccellato', 'bistecca', 'gelato'])
 city('genova', '热那亚：青酱特飞面、佛卡夏、鹰嘴豆薄饼和炸海鲜。', 'Pesto, focaccia, farinata and fried seafood.', ['pesto', 'focaccia_ge', 'farinata', 'frittomisto_ge', 'gelato'])
 city('catania', '卡塔尼亚：诺尔玛茄子面、尖顶炸饭团、马肉烧烤和冰沙。', 'Pasta alla Norma, arancini, horse meat and granita.', ['norma', 'arancini_ct', 'horsemeat', 'granita', 'cannoli'])
 city('bari', '巴里：猫耳朵面、番茄佛卡夏、生海鲜和炸面饺。', 'Orecchiette, focaccia barese and raw seafood.', ['orecchiette', 'focaccia_ba', 'crudo_ba', 'gelato'])
@@ -455,6 +473,7 @@ city('bari', '巴里：猫耳朵面、番茄佛卡夏、生海鲜和炸面饺。
 city('madrid', '首都的小吃酒吧：火腿、炸丸子、鱿鱼面包、炖菜和吉事果。', 'Jamón, croquetas, calamari rolls, cocido and churros.', ['jamon', 'croquetas', 'bravas', 'calamares', 'cocido', 'churros', 'vermut'])
 city('barcelona', '加泰罗尼亚：番茄面包、海鲜饭、土豆弹、苦艾酒和焦糖奶冻。', 'Pa amb tomàquet, seafood rice, bombas, vermut and crema catalana.', ['pantomaca', 'paella', 'bombas', 'vermut', 'seafood_es', 'cremacatalana', 'croquetas'])
 city('sevilla', '安达卢西亚：冷番茄汤、火腿、炖牛尾和炸小鱼。', 'Salmorejo, jamón, oxtail and fried fish.', ['salmorejo', 'jamon', 'rabo', 'pescaito', 'tortilla', 'croquetas'])
+city('santiago', '朝圣终点：加利西亚章鱼、海鲜、馅饼、小青椒和杏仁蛋糕。', 'Pulpo, seafood, empanada, Padrón peppers and almond cake.', ['pulpo', 'marisco', 'empanada_ga', 'padron', 'tartasantiago'])
 city('cordoba', '科尔多瓦：冷番茄汤、炸火腿肉卷、蜂蜜炸茄子和炖牛尾。', 'Salmorejo, flamenquín, honeyed aubergine and oxtail.', ['salmorejo', 'flamenquin', 'berenjenas', 'rabo', 'jamon'])
 city('palma', '帕尔马：螺旋酥、红椒软肠、马略卡烩菜和海鲜饭。', 'Ensaïmada, sobrasada, tumbet and rice dishes.', ['ensaimada', 'sobrasada', 'tumbet', 'paella', 'croquetas'])
 city('valencia', '海鲜饭的故乡：瓦伦西亚饭、面饭和油莎豆奶。', 'Home of paella, fideuà and horchata.', ['paella', 'fideua', 'horchata', 'seafood_es', 'bravas', 'croquetas'])

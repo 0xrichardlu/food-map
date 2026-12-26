@@ -110,6 +110,9 @@ _NEW_MORE = {
   'torino': ('都灵', 'Turin', 45.0703, 7.6869, 5, [(10121, 10156)], 'PIE', 50, ['piemonte/torino']),
   'verona': ('维罗纳', 'Verona', 45.4384, 10.9916, 4, [(37121, 37142)], 'VEN', 40, ['veneto/verona']),
   'palermo': ('巴勒莫', 'Palermo', 38.1157, 13.3615, 5, [(90121, 90151)], 'SIC', 40, ['sicilia/palermo']),
+  'cagliari': ('卡利亚里', 'Cagliari', 39.2238, 9.1217, 4, [(9121, 9134)], 'SAR', 50, ['sardegna/cagliari']),
+  'bergamo': ('贝加莫', 'Bergamo', 45.6983, 9.6773, 4, [(24121, 24129)], 'LOM', 40, ['lombardia/bergamo']),
+  'lucca': ('卢卡', 'Lucca', 43.8429, 10.5027, 4, [(55100, 55100)], 'TOS', 40, ['toscana/lucca']),
   'genova': ('热那亚', 'Genoa', 44.4073, 8.9339, 4, [(16121, 16167)], 'LIG', 60, ['liguria/genova']),
   'catania': ('卡塔尼亚', 'Catania', 37.5023, 15.0873, 4, [(95121, 95131)], 'SIC', 50, ['sicilia/catania']),
   'bari': ('巴里', 'Bari', 41.1253, 16.8667, 4, [(70121, 70132)], 'PUG', 50, ['puglia/bari']),
@@ -118,6 +121,7 @@ _NEW_MORE = {
   'madrid': ('马德里', 'Madrid', 40.4168, -3.7038, 7, [(28001, 28055)], 'MAD', 150, ['comunidad-de-madrid/madrid']),
   'barcelona': ('巴塞罗那', 'Barcelona', 41.3874, 2.1686, 6, [(8001, 8042)], 'CAT', 150, ['catalunya/barcelona']),
   'sevilla': ('塞维利亚', 'Seville', 37.3891, -5.9845, 5, [(41001, 41020)], 'AND', 60, ['andalucia/sevilla']),
+  'santiago': ('圣地亚哥-德孔波斯特拉', 'Santiago de Compostela', 42.8782, -8.5448, 4, [(15701, 15707)], 'GLC', 50, ['galicia/santiago-de-compostela']),
   'cordoba': ('科尔多瓦', 'Córdoba', 37.8845, -4.7796, 4, [(14001, 14014)], 'AND', 50, ['andalucia/cordoba']),
   'palma': ('帕尔马', 'Palma', 39.5696, 2.6502, 4, [(7001, 7015)], 'BAL', 50, ['islas-baleares/palma']),
   'valencia': ('瓦伦西亚', 'Valencia', 39.4699, -0.3763, 5, [(46001, 46026)], 'VAL', 60, ['comunidad-valenciana/valencia']),
@@ -222,8 +226,8 @@ _NEW_MORE = {
 }
 STATES.update({
  'LAZ': ('拉齐奥', 'Lazio'), 'LOM': ('伦巴第', 'Lombardy'), 'TOS': ('托斯卡纳', 'Tuscany'), 'VEN': ('威尼托', 'Veneto'), 'CAM': ('坎帕尼亚', 'Campania'),
- 'EMR': ('艾米利亚-罗马涅', 'Emilia-Romagna'), 'PIE': ('皮埃蒙特', 'Piedmont'), 'SIC': ('西西里', 'Sicily'), 'LIG': ('利古里亚', 'Liguria'), 'PUG': ('普利亚', 'Apulia'),
- 'MAD': ('马德里自治区', 'Community of Madrid'), 'CAT': ('加泰罗尼亚', 'Catalonia'), 'AND': ('安达卢西亚', 'Andalusia'), 'VAL': ('瓦伦西亚自治区', 'Valencian Community'), 'BAL': ('巴利阿里群岛', 'Balearic Islands'), 'PV': ('巴斯克', 'Basque Country'),
+ 'EMR': ('艾米利亚-罗马涅', 'Emilia-Romagna'), 'PIE': ('皮埃蒙特', 'Piedmont'), 'SIC': ('西西里', 'Sicily'), 'SAR': ('撒丁岛', 'Sardinia'), 'LIG': ('利古里亚', 'Liguria'), 'PUG': ('普利亚', 'Apulia'),
+ 'MAD': ('马德里自治区', 'Community of Madrid'), 'CAT': ('加泰罗尼亚', 'Catalonia'), 'AND': ('安达卢西亚', 'Andalusia'), 'VAL': ('瓦伦西亚自治区', 'Valencian Community'), 'BAL': ('巴利阿里群岛', 'Balearic Islands'), 'GLC': ('加利西亚', 'Galicia'), 'PV': ('巴斯克', 'Basque Country'),
  'NHO': ('北荷兰省', 'North Holland'), 'ZHO': ('南荷兰省', 'South Holland'), 'UTR': ('乌得勒支省', 'Utrecht'),
  'BRU': ('布鲁塞尔首都大区', 'Brussels-Capital'), 'VLG': ('佛兰德', 'Flanders'),
  'ZRH': ('苏黎世州', 'Canton of Zürich'), 'GE': ('日内瓦州', 'Canton of Geneva'), 'BS': ('巴塞尔城市州', 'Basel-Stadt'), 'LU': ('卢塞恩州', 'Canton of Lucerne'), 'BRN': ('伯尔尼州', 'Canton of Bern'),
