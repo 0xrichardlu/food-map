@@ -118,6 +118,7 @@ const LOCAL2 = {  // one city-specific local dish search, like french2
   stockholm: "köttbullar", oslo: "fiskesuppe seafood", warszawa: "pierogi", krakow: "obwarzanek pierogi", athina: "souvlaki",
   zagreb: "štrukli", split: "peka", dubrovnik: "Ston oysters black risotto", helsinki: "salmon soup reindeer", istanbul: "iskender döner", ljubljana: "štruklji",
   london: "pie and mash", edinburgh: "haggis", manchester: "Northern Quarter", dublin: "Guinness pub",
+  glasgow: "Scottish restaurant haggis", birmingham: "Balti curry", liverpool: "scouse", bath: "Sally Lunn bun", oxford: "traditional pub", cambridge: "traditional pub", cork: "English Market", galway: "oysters seafood",
   wien: "Tafelspitz Schnitzel", salzburg: "Salzburger Nockerl", innsbruck: "Tiroler Gröstl Knödel", graz: "Backhendl Kürbiskernöl",
 };
 if (MORE) {

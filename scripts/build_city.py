@@ -17,7 +17,9 @@ class _UK:
 class _IE:
     def search(self, a):
         m = re.search(r'\bD(\d{2}|6W)\b', a) or re.search(r'\bDublin (\d{1,2})\b', a)
-        return m and _Num(99 if m.group(1) == '6W' else int(m.group(1)))
+        if m: return _Num(99 if m.group(1) == '6W' else int(m.group(1)))
+        m = re.search(r'\b([AC-Y])(\d{2}) ?[A-Z0-9]{4}\b', a)  # Eircode routing key outside Dublin: 'T12' -> 8412
+        return m and _Num(ord(m.group(1)) * 100 + int(m.group(2)))
 class _Num:
     def __init__(self, v): self.v = str(v)
     def group(self, i): return self.v

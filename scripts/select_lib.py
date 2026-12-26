@@ -184,9 +184,17 @@ _NEW_MORE = {
   'london': ('伦敦', 'London', 51.5115, -0.1160, 9, [(5, 5), (138, 138), (14, 14), (401, 401), (518, 518), (536, 536), (23, 23), (624, 624)], 'LDN', 200, ['greater-london/london']),
   'edinburgh': ('爱丁堡', 'Edinburgh', 55.9533, -3.1883, 4, [(143, 143)], 'EDH', 60, ['city-of-edinburgh/edinburgh']),
   'manchester': ('曼彻斯特', 'Manchester', 53.4808, -2.2426, 5, [(13, 13)], 'MAN', 50, ['greater-manchester/manchester']),
+  'glasgow': ('格拉斯哥', 'Glasgow', 55.8609, -4.2514, 5, [(7, 7)], 'EDH', 60, ['glasgow-city/glasgow']),
+  'birmingham': ('伯明翰', 'Birmingham', 52.4797, -1.9027, 5, [(2, 2)], 'WMD', 60, ['west-midlands/birmingham']),
+  'liverpool': ('利物浦', 'Liverpool', 53.4058, -2.9800, 4, [(12, 12)], 'MSY', 50, ['merseyside/liverpool']),
+  'bath': ('巴斯', 'Bath', 51.3811, -2.3590, 3, [(55, 55)], 'SOM', 40, ['bath-and-north-east-somerset/bath']),
+  'oxford': ('牛津', 'Oxford', 51.7534, -1.2540, 3, [(429, 429)], 'OXF', 40, ['oxfordshire/oxford']),
+  'cambridge': ('剑桥', 'Cambridge', 52.2053, 0.1218, 3, [(83, 83)], 'CAM', 40, ['cambridgeshire/cambridge']),
  },
  'IE': {
   'dublin': ('都柏林', 'Dublin', 53.3438, -6.2588, 5, [(1, 24), (99, 99)], 'DUB', 80, ['dublin/dublin']),
+  'cork': ('科克', 'Cork', 51.8985, -8.4756, 4, [(8412, 8412), (8423, 8423)], 'COR', 50, ['cork/cork']),
+  'galway': ('戈尔韦', 'Galway', 53.2719, -9.0490, 3, [(7291, 7291)], 'GAL', 40, ['galway/galway']),
  },
  'AT': {
   'wien': ('维也纳', 'Vienna', 48.2082, 16.3738, 7, [(1010, 1230)], 'WIE', 100, ['vienna/wien']),
@@ -205,7 +213,7 @@ STATES.update({
  'LIS': ('里斯本大区', 'Lisbon'), 'NOR': ('北部大区', 'Norte'), 'PRG': ('布拉格', 'Prague'), 'BUD': ('布达佩斯', 'Budapest'), 'HOV': ('首都大区', 'Capital Region'),
  'STO': ('斯德哥尔摩省', 'Stockholm County'), 'OSL': ('奥斯陆', 'Oslo'), 'MAZ': ('马佐夫舍省', 'Masovia'), 'MPL': ('小波兰省', 'Lesser Poland'), 'ATT': ('阿提卡', 'Attica'),
  'ZAG': ('萨格勒布', 'City of Zagreb'), 'SPL': ('斯普利特-达尔马提亚', 'Split-Dalmatia'), 'DBK': ('杜布罗夫尼克-内雷特瓦', 'Dubrovnik-Neretva'), 'UUS': ('新地区', 'Uusimaa'), 'IST': ('伊斯坦布尔省', 'Istanbul'), 'LJU': ('中斯洛文尼亚', 'Central Slovenia'),
- 'LDN': ('大伦敦', 'Greater London'), 'EDH': ('苏格兰', 'Scotland'), 'MAN': ('大曼彻斯特', 'Greater Manchester'), 'DUB': ('都柏林郡', 'County Dublin'),
+ 'LDN': ('大伦敦', 'Greater London'), 'EDH': ('苏格兰', 'Scotland'), 'MAN': ('大曼彻斯特', 'Greater Manchester'), 'DUB': ('都柏林郡', 'County Dublin'), 'WMD': ('西米德兰兹', 'West Midlands'), 'MSY': ('默西赛德', 'Merseyside'), 'SOM': ('萨默塞特', 'Somerset'), 'OXF': ('牛津郡', 'Oxfordshire'), 'CAM': ('剑桥郡', 'Cambridgeshire'), 'COR': ('科克郡', 'County Cork'), 'GAL': ('戈尔韦郡', 'County Galway'),
  'WIE': ('维也纳', 'Vienna'), 'SBG': ('萨尔茨堡州', 'Salzburg'), 'TIR': ('蒂罗尔州', 'Tyrol'), 'STM': ('施蒂利亚州', 'Styria'),
 })
 for _c, _blk in _NEW_MORE.items():

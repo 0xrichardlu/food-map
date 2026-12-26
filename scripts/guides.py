@@ -332,6 +332,11 @@ D = {
  'irishstew': ('爱尔兰炖菜', 'Irish stew', '🍲', '羊肉土豆慢炖，或健力士炖牛肉。', 'Lamb and potato stew, or beef and Guinness.', ['irish stew', 'beef and guinness', 'guinness stew', 'coddle', '炖菜']),
  'oysters_ie': ('生蚝与海鲜杂烩汤', 'Oysters & chowder', '🦪', '爱尔兰生蚝配黑啤，海鲜奶油浓汤配黑面包。', 'Irish oysters and seafood chowder with brown bread.', ['oyster', 'chowder', 'seafood chowder', '生蚝']),
  'fullirish': ('爱尔兰全套早餐', 'Full Irish', '🍳', '加了白布丁和苏打面包的全套早餐。', 'Full breakfast with white pudding and soda bread.', ['full irish', 'irish breakfast', 'full breakfast', 'white pudding', 'soda bread', '爱尔兰早餐']),
+ 'balti': ('巴尔蒂咖喱', 'Balti', '🍛', '伯明翰发明的铁锅咖喱，"巴尔蒂三角"最出名。', "Birmingham's own wok-cooked curry.", ['balti', 'curry', '咖喱']),
+ 'scouse': ('利物浦炖菜 Scouse', 'Scouse', '🍲', '利物浦人的牛羊肉土豆炖菜，城市昵称就来自它。', "Liverpool's beef or lamb stew.", ['scouse', 'stew', 'lobscouse', '炖菜']),
+ 'sallylunn': ('莎莉露恩面包', 'Sally Lunn bun', '🍞', '巴斯老屋里的巨大布里欧修圆面包。', "Bath's giant brioche-style bun.", ['sally lunn', 'bun', 'bath bun', '面包']),
+ 'creamtea': ('奶油茶 Cream tea', 'Cream tea', '🫖', '司康配凝脂奶油和果酱，西南英格兰的下午传统。', 'Scones with clotted cream and jam.', ['cream tea', 'scone', 'afternoon tea', 'clotted cream', '司康']),
+ 'englishmarket': ('英国市场', 'English Market', '🧺', '科克有 200 多年历史的室内市场，熟食和海鲜。', "Cork's historic covered market.", ['english market', 'market', 'farmgate', '市场']),
  'souvlaki': ('烤肉串 Souvlaki / Gyros', 'Souvlaki & gyros', '🥙', '皮塔饼卷烤肉、番茄洋葱和酸奶黄瓜酱。', 'Grilled meat in pita with tzatziki.', ['souvlaki', 'gyro', 'kalamaki', 'pita', '烤肉串']),
  'moussaka': ('希腊茄子千层 Moussaka', 'Moussaka', '🍆', '茄子、肉酱和白酱层层烤。', 'Layers of aubergine, meat sauce and béchamel.', ['moussaka', 'mousaka', 'pastitsio', '茄子千层']),
  'horiatiki': ('希腊沙拉', 'Greek salad', '🥗', '番茄黄瓜橄榄配一整块菲达奶酪。', 'Tomato, cucumber and olives under a slab of feta.', ['greek salad', 'horiatiki', 'feta', '希腊沙拉']),
@@ -463,6 +468,14 @@ city('london', '伦敦：炸鱼薯条、周日烤肉、下午茶、英式肉派�
 city('edinburgh', '爱丁堡：羊杂布丁、苏格兰威士忌、炸鱼薯条和全套早餐。', 'Haggis, Scotch whisky, fish & chips and a full breakfast.', ['haggis', 'whisky', 'fishchips', 'fullenglish', 'gastropub'])
 city('manchester', '曼彻斯特：咖喱一条街、周日烤肉、肉派和酒馆。', 'Curry, Sunday roast, pies and pubs.', ['curry_uk', 'sundayroast', 'pie', 'gastropub', 'fishchips'])
 city('dublin', '都柏林：健力士、爱尔兰炖菜、生蚝和海鲜浓汤、全套早餐。', 'Guinness, Irish stew, oysters & chowder and a full Irish.', ['guinness', 'irishstew', 'oysters_ie', 'fullirish', 'fishchips'])
+city('glasgow', '格拉斯哥：羊杂布丁、威士忌、咖喱（这里有"咖喱之都"之称）和酒馆。', 'Haggis, whisky, curry and pubs.', ['haggis', 'whisky', 'curry_uk', 'fishchips', 'gastropub'])
+city('birmingham', '伯明翰：巴尔蒂咖喱的发源地，还有酒馆和周日烤肉。', 'Home of the balti, plus pubs and Sunday roast.', ['balti', 'curry_uk', 'sundayroast', 'gastropub', 'fishchips'])
+city('liverpool', '利物浦：Scouse 炖菜、炸鱼薯条和老酒馆。', 'Scouse, fish & chips and old pubs.', ['scouse', 'fishchips', 'sundayroast', 'gastropub', 'fullenglish'])
+city('bath', '巴斯：莎莉露恩面包、奶油茶和古镇酒馆。', 'Sally Lunn buns, cream tea and old pubs.', ['sallylunn', 'creamtea', 'sundayroast', 'gastropub', 'pie'])
+city('oxford', '牛津：学院城的老酒馆、周日烤肉和下午茶。', 'Historic pubs, Sunday roast and afternoon tea.', ['gastropub', 'sundayroast', 'afternoontea', 'pie', 'fullenglish'])
+city('cambridge', '剑桥：河边酒馆、下午茶和周日烤肉。', 'Riverside pubs, afternoon tea and Sunday roast.', ['gastropub', 'afternoontea', 'sundayroast', 'fishchips', 'fullenglish'])
+city('cork', '科克：英国市场、海鲜浓汤、本地黑啤和全套早餐。', 'English Market, chowder, local stout and a full Irish.', ['englishmarket', 'oysters_ie', 'guinness', 'fullirish', 'irishstew'])
+city('galway', '戈尔韦：生蚝和海鲜浓汤、酒馆音乐和炖菜。', 'Oysters & chowder, pub music and stew.', ['oysters_ie', 'guinness', 'irishstew', 'fishchips', 'fullirish'])
 
 def hay(s):
     g = s.get('google') or {}
