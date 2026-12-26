@@ -337,6 +337,22 @@ D = {
  'sallylunn': ('莎莉露恩面包', 'Sally Lunn bun', '🍞', '巴斯老屋里的巨大布里欧修圆面包。', "Bath's giant brioche-style bun.", ['sally lunn', 'bun', 'bath bun', '面包']),
  'creamtea': ('奶油茶 Cream tea', 'Cream tea', '🫖', '司康配凝脂奶油和果酱，西南英格兰的下午传统。', 'Scones with clotted cream and jam.', ['cream tea', 'scone', 'afternoon tea', 'clotted cream', '司康']),
  'englishmarket': ('英国市场', 'English Market', '🧺', '科克有 200 多年历史的室内市场，熟食和海鲜。', "Cork's historic covered market.", ['english market', 'market', 'farmgate', '市场']),
+ 'kiluleib': ('黑麦面包配鳀鱼', 'Sprat sandwich', '🐟', '爱沙尼亚黑面包配腌小鳀鱼和鸡蛋。', 'Rye bread with marinated sprats and egg.', ['sprat', 'kilu', 'black bread', 'rye bread', '鳀鱼']),
+ 'newnordic_ee': ('新北欧料理', 'New Nordic', '🌿', '塔林近年崛起的本地食材创意菜。', "Tallinn's local-produce tasting menus.", ['nordic', 'tasting menu', 'seasonal', '北欧']),
+ 'medieval': ('中世纪酒馆', 'Medieval tavern', '🏰', '老城里烛光下吃麋鹿汤、喝蜂蜜啤酒。', 'Elk soup and honey beer by candlelight.', ['medieval', 'elk', 'honey beer', 'tavern', '中世纪']),
+ 'kringel': ('肉桂辫子面包', 'Kringel', '🥨', '爱沙尼亚的肉桂辫子面包和杏仁糖。', 'Cardamom-cinnamon braid and marzipan.', ['kringel', 'cinnamon', 'marzipan', 'bakery', '面包']),
+ 'judd': ('烟熏猪颈配蚕豆', 'Judd mat Gaardebounen', '🥓', '卢森堡国菜：烟熏猪颈肉配奶油蚕豆。', 'Smoked pork collar with broad beans.', ['judd', 'gaardebounen', 'smoked pork', '猪颈']),
+ 'cremant': ('卢森堡起泡酒', 'Crémant', '🥂', '摩泽尔河谷的起泡酒和雷司令。', 'Moselle crémant and riesling.', ['crémant', 'cremant', 'riesling', 'moselle', 'wine', '起泡酒']),
+ 'kniddelen': ('面疙瘩 Kniddelen', 'Kniddelen', '🥟', '卢森堡面疙瘩配培根和奶油。', 'Dumplings with bacon and cream.', ['kniddelen', 'dumpling', 'gromperekichelcher', 'potato fritter', '面疙瘩']),
+ 'lambsoup': ('冰岛羊肉汤', 'Lamb soup', '🍲', '放养羊肉和根菜熬的暖身汤。', 'Hearty lamb and root vegetable soup.', ['lamb soup', 'kjötsúpa', 'lamb', '羊肉汤']),
+ 'hotdog_is': ('冰岛热狗', 'Icelandic hot dog', '🌭', '羊肉热狗配脆洋葱和特制酱。', 'Lamb hot dog with crispy onions.', ['hot dog', 'pylsa', 'pylsur', '热狗']),
+ 'lobstersoup': ('龙虾汤', 'Lobster soup', '🦞', '冰岛小龙虾熬的浓汤。', 'Creamy langoustine soup.', ['lobster soup', 'langoustine', 'humar', '龙虾汤']),
+ 'fish_is': ('北极鱼', 'Icelandic fish', '🐟', '鳕鱼、北极红点鲑和鱼肉炖菜。', 'Cod, arctic char and plokkfiskur.', ['cod', 'arctic char', 'plokkfiskur', 'fish stew', 'fish', '鳕鱼']),
+ 'skyr': ('冰岛酸奶 Skyr', 'Skyr', '🥛', '浓稠的冰岛酸奶，常做成甜点。', 'Thick Icelandic yoghurt, often as dessert.', ['skyr', '酸奶']),
+ 'pljeskavica': ('巴尔干肉饼', 'Pljeskavica', '🍔', '塞尔维亚炭烤大肉饼，夹面包配卡伊马克奶油。', 'Grilled patty with kajmak in flatbread.', ['pljeskavica', 'kajmak', '肉饼']),
+ 'karadjordjeva': ('卡拉乔尔杰炸肉卷', 'Karađorđeva', '🥩', '奶油芝士馅的炸肉卷。', 'Rolled breaded schnitzel filled with kajmak.', ['karađorđeva', 'karadjordjeva', 'šnicla', 'schnitzel', '肉卷']),
+ 'sarma': ('卷心菜肉卷', 'Sarma', '🥬', '酸卷心菜叶包肉米慢炖。', 'Sour cabbage rolls with meat and rice.', ['sarma', 'cabbage roll', '卷心菜']),
+ 'rakija': ('拉基亚果酒', 'Rakija', '🥃', '巴尔干水果白兰地，李子味最常见。', 'Balkan fruit brandy.', ['rakija', 'šljivovica', 'brandy', '果酒']),
  'souvlaki': ('烤肉串 Souvlaki / Gyros', 'Souvlaki & gyros', '🥙', '皮塔饼卷烤肉、番茄洋葱和酸奶黄瓜酱。', 'Grilled meat in pita with tzatziki.', ['souvlaki', 'gyro', 'kalamaki', 'pita', '烤肉串']),
  'moussaka': ('希腊茄子千层 Moussaka', 'Moussaka', '🍆', '茄子、肉酱和白酱层层烤。', 'Layers of aubergine, meat sauce and béchamel.', ['moussaka', 'mousaka', 'pastitsio', '茄子千层']),
  'horiatiki': ('希腊沙拉', 'Greek salad', '🥗', '番茄黄瓜橄榄配一整块菲达奶酪。', 'Tomato, cucumber and olives under a slab of feta.', ['greek salad', 'horiatiki', 'feta', '希腊沙拉']),
@@ -464,6 +480,10 @@ city('dubrovnik', '古城墙内外：斯通生蚝、墨鱼汁烩饭、铁钟焖�
 city('helsinki', '赫尔辛基：三文鱼奶油汤、驯鹿肉、卡累利阿米派和肉桂卷。', 'Salmon soup, reindeer, Karelian pies and korvapuusti.', ['lohikeitto', 'poro', 'karjalan', 'korvapuusti', 'newnordic_fi'])
 city('istanbul', '横跨欧亚：烤肉、开胃小菜配茴香酒、果仁蜜饼、土耳其早餐和鱼肉面包。', 'Kebap, meze & rakı, baklava, Turkish breakfast and fish sandwiches.', ['kebap', 'meze', 'baklava', 'kahvalti', 'balikekmek', 'lahmacun', 'turkcoffee'])
 city('ljubljana', '卢布尔雅那：卷饼、卡尼奥拉香肠、核桃卷和布莱德奶油蛋糕。', 'Štruklji, Carniolan sausage, potica and kremšnita.', ['struklji_si', 'kranjska', 'potica', 'kremsnita', 'burek'])
+city('tallinn', '塔林：黑麦面包配鳀鱼、中世纪酒馆、新北欧料理和肉桂面包。', 'Sprat sandwiches, medieval taverns, New Nordic and kringel.', ['kiluleib', 'medieval', 'newnordic_ee', 'kringel'])
+city('luxembourg', '卢森堡：烟熏猪颈配蚕豆、面疙瘩和摩泽尔起泡酒。', 'Judd mat Gaardebounen, kniddelen and Moselle crémant.', ['judd', 'kniddelen', 'cremant'])
+city('reykjavik', '雷克雅未克：羊肉汤、热狗、龙虾汤、北极鱼和 Skyr 酸奶。', 'Lamb soup, hot dogs, lobster soup, Icelandic fish and skyr.', ['lambsoup', 'hotdog_is', 'lobstersoup', 'fish_is', 'skyr'])
+city('beograd', '贝尔格莱德：烤肉肠、大肉饼、炸肉卷、卷心菜卷、布雷克和拉基亚。', 'Ćevapi, pljeskavica, Karađorđeva, sarma, burek and rakija.', ['cevapi', 'pljeskavica', 'karadjordjeva', 'sarma', 'burek', 'rakija'])
 city('london', '伦敦：炸鱼薯条、周日烤肉、下午茶、英式肉派、咖喱和美食酒馆。', 'Fish & chips, Sunday roast, afternoon tea, pies, curry and gastropubs.', ['fishchips', 'sundayroast', 'afternoontea', 'pie', 'curry_uk', 'gastropub', 'fullenglish'])
 city('edinburgh', '爱丁堡：羊杂布丁、苏格兰威士忌、炸鱼薯条和全套早餐。', 'Haggis, Scotch whisky, fish & chips and a full breakfast.', ['haggis', 'whisky', 'fishchips', 'fullenglish', 'gastropub'])
 city('manchester', '曼彻斯特：咖喱一条街、周日烤肉、肉派和酒馆。', 'Curry, Sunday roast, pies and pubs.', ['curry_uk', 'sundayroast', 'pie', 'gastropub', 'fishchips'])

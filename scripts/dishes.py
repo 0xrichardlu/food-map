@@ -173,6 +173,10 @@ KIND.update({'british restaurant': '英国菜', 'modern british restaurant': '�
  'fish & chips restaurant': '炸鱼薯条', 'irish restaurant': '爱尔兰菜', 'irish pub': '爱尔兰酒馆', 'scottish restaurant': '苏格兰菜', 'english restaurant': '英格兰菜',
  'tea house': '茶室', 'pie shop': '英式肉派', 'caribbean restaurant': '加勒比菜'})
 KIND_EN.update({v: k.title() for k, v in KIND.items() if v not in KIND_EN and not any(ch in k for ch in 'äöüß')})
+# EE/LU/IS/RS
+KIND.update({'estonian restaurant': '爱沙尼亚菜', 'luxembourgish restaurant': '卢森堡菜', 'icelandic restaurant': '冰岛菜', 'serbian restaurant': '塞尔维亚菜',
+ 'kafana': '塞尔维亚小酒馆 Kafana', 'hot dog stand': '热狗摊'})
+KIND_EN.update({v: k.title() for k, v in KIND.items() if v not in KIND_EN and not any(ch in k for ch in 'äöüß')})
 # HR/FI/TR/SI
 KIND.update({'croatian restaurant': '克罗地亚菜', 'dalmatian restaurant': '达尔马提亚菜', 'konoba': '达尔马提亚小酒馆 Konoba', 'balkan restaurant': '巴尔干菜',
  'finnish restaurant': '芬兰菜', 'turkish restaurant': '土耳其菜', 'kebab shop': '土耳其烤肉', 'meyhane': '土耳其酒馆 Meyhane', 'lokanta': '土耳其家常馆 Lokanta',

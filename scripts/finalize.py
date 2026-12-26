@@ -92,7 +92,7 @@ from select_lib import STATE, STATES, CAP, COUNTRY
 NRW = ['duesseldorf', 'koeln', 'bonn', 'essen', 'dortmund', 'muenster', 'aachen', 'duisburg', 'bochum', 'wuppertal', 'bielefeld',
        'moenchengladbach', 'gelsenkirchen', 'krefeld', 'oberhausen']
 STATE_ORDER = ['NW', 'BE', 'HH', 'BY', 'BW', 'HE', 'SN', 'NI', 'HB', 'RP', 'ST', 'TH', 'SH', 'MV', 'BB', 'IDF', 'PACA', 'ARA', 'NAQ', 'OCC', 'GES', 'HDF', 'BFC', 'PDL', 'BRE', 'CVL', 'MC',
-              'LAZ', 'LOM', 'TOS', 'VEN', 'CAM', 'EMR', 'PIE', 'SIC', 'MAD', 'CAT', 'AND', 'VAL', 'PV', 'NHO', 'ZHO', 'UTR', 'BRU', 'VLG', 'ZRH', 'GE', 'BS', 'LU', 'BRN', 'WIE', 'SBG', 'TIR', 'STM', 'LIS', 'LDN', 'EDH', 'MAN', 'WMD', 'MSY', 'SOM', 'OXF', 'CAM', 'DUB', 'COR', 'GAL', 'ZAG', 'SPL', 'DBK', 'UUS', 'IST', 'LJU', 'NOR', 'PRG', 'BUD', 'HOV', 'STO', 'OSL', 'MAZ', 'MPL', 'ATT']
+              'LAZ', 'LOM', 'TOS', 'VEN', 'CAM', 'EMR', 'PIE', 'SIC', 'MAD', 'CAT', 'AND', 'VAL', 'PV', 'NHO', 'ZHO', 'UTR', 'BRU', 'VLG', 'ZRH', 'GE', 'BS', 'LU', 'BRN', 'WIE', 'SBG', 'TIR', 'STM', 'LIS', 'HAR', 'LUX', 'REY', 'BEG', 'LDN', 'EDH', 'MAN', 'WMD', 'MSY', 'SOM', 'OXF', 'CAM', 'DUB', 'COR', 'GAL', 'ZAG', 'SPL', 'DBK', 'UUS', 'IST', 'LJU', 'NOR', 'PRG', 'BUD', 'HOV', 'STO', 'OSL', 'MAZ', 'MPL', 'ATT']
 ORDER = NRW + sorted((c for c in STATE if c not in NRW), key=lambda c: (STATE_ORDER.index(STATE[c]), -CAP[c], c))
 markers = {}
 def lite(s):  # only what the map, list and search need
@@ -106,7 +106,7 @@ BOX = {'DE': (47.2, 55.1, 5.8, 15.1), 'FR': (42.5, 51.2, -2.2, 8.5), 'IT': (36.5
        'NL': (50.7, 53.6, 3.3, 7.3), 'BE': (49.5, 51.6, 2.5, 6.5), 'CH': (45.8, 47.9, 5.9, 10.5), 'AT': (46.3, 49.1, 9.5, 17.2),
        'PT': (36.9, 42.2, -9.6, -6.1), 'CZ': (48.5, 51.1, 12.0, 18.9), 'HU': (45.7, 48.6, 16.1, 22.9), 'DK': (54.5, 57.8, 8.0, 15.2),
        'SE': (55.2, 69.1, 10.9, 24.2), 'NO': (57.9, 71.2, 4.5, 31.2), 'PL': (49.0, 54.9, 14.1, 24.2), 'GR': (34.8, 41.8, 19.3, 28.3),
-       'HR': (42.3, 46.6, 13.4, 19.5), 'FI': (59.7, 70.1, 19.4, 31.6), 'TR': (35.8, 42.2, 25.6, 44.9), 'SI': (45.4, 46.9, 13.3, 16.7),
+       'HR': (42.3, 46.6, 13.4, 19.5), 'FI': (59.7, 70.1, 19.4, 31.6), 'TR': (35.8, 42.2, 25.6, 44.9), 'SI': (45.4, 46.9, 13.3, 16.7), 'EE': (57.5, 59.9, 21.5, 28.3), 'LU': (49.4, 50.2, 5.7, 6.6), 'IS': (63.2, 66.6, -24.6, -13.4), 'RS': (42.2, 46.2, 18.8, 23.1),
        'GB': (49.8, 60.9, -8.7, 1.8), 'IE': (51.3, 55.5, -10.7, -5.9)}
 for cid in ORDER:
     p = f'{ROOT}/{cid}.json'
