@@ -95,6 +95,8 @@ for (const [name,w,h,mobile] of [['desk',1440,900,false],['mob',390,844,true]]) 
   console.log(name,'FI #helsinki:',JSON.stringify(await ev(fr)), await ev(`[...document.querySelectorAll('.gchip')].map(c=>c.textContent.trim()).join(' / ')`));
   await cmd('Page.navigate',{url:'http://localhost:4719/?m='+name+'si#ljubljana'}); await sleep(3000);
   console.log(name,'SI #ljubljana:',JSON.stringify(await ev(fr)), await ev(`[...document.querySelectorAll('.gchip')].map(c=>c.textContent.trim()).join(' / ')`));
+  await cmd('Page.navigate',{url:'http://localhost:4719/?m='+name+'gb#london'}); await sleep(3000);
+  console.log(name,'GB #london:',JSON.stringify(await ev(fr)), await ev(`[...document.querySelectorAll('.gchip')].map(c=>c.textContent.trim()).join(' / ')`));
   await shot(`${name}-roma.png`);
   // city must-eat guide: #lyon, tap quenelle, list filters, tap again clears
   await cmd('Page.navigate',{url:'http://localhost:4719/?m='+name+'g#lyon'}); await sleep(3000);
