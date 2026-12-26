@@ -1,0 +1,4029 @@
+{
+ "id": "lucca",
+ "name": "卢卡",
+ "nameEn": "Lucca",
+ "state": "TOS",
+ "country": "IT",
+ "updated": "2026-12-22",
+ "minRating": 4.0,
+ "sources": [
+  "Google Maps",
+  "MICHELIN Guide 2026"
+ ],
+ "shops": [
+  {
+   "id": "m-buca-di-sant-antonio",
+   "name": "Buca di Sant'Antonio",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "意大利菜",
+   "address": "Via della Cervia, 3, 55100 Lucca LU, Italy",
+   "lat": 43.842762,
+   "lng": 10.5016987,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤鳕鱼配鹰嘴豆",
+     "nameEn": "Grilled salt cod with chickpeas",
+     "orig": "Grilled Salt Cod Fish with Chick P",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "加尔法尼亚纳土豆大饺子",
+     "nameEn": "Potato tortellacci",
+     "orig": "Tortellacci Di Patate Garfagnine A",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "佛罗伦萨大牛排",
+     "nameEn": "Bistecca alla fiorentina",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛肝菌烩饭",
+     "nameEn": "Porcini risotto",
+     "orig": "Risotto Con Funghi Porcini",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "松露意面",
+     "nameEn": "Truffle pasta",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Italian",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 2406,
+    "checked": "2026-12",
+    "topics": [
+     "Florentine steak (21)",
+     "tordelli (58)",
+     "outdoor seating (10)",
+     "Tuscan cuisine (42)",
+     "Lucca (16)",
+     "historic venue (30)",
+     "Lucchese cuisine (16)",
+     "historic restaurant (12)",
+     "truffle pasta (5)",
+     "winery (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Buca%20di%20Sant%27Antonio%20Via%20della%20Cervia%2C%203%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Great restaurant - food, wine, staff and service all top quality!",
+     "LOL Quality of food was great nice location and ambience $$$"
+    ],
+    "quotesZh": [
+     "很棒的餐厅——菜、酒、员工和服务都一流！",
+     "菜品质很好，位置和氛围好，价格偏高。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Buca%20di%20Sant%27Antonio"
+   },
+   "dishesTopic": [
+    {
+     "name": "松露意面",
+     "nameEn": "Truffle pasta",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：松露意面",
+    "MICHELIN Selected 2026. Google reviewers often mention: Truffle pasta"
+   ]
+  },
+  {
+   "id": "m-giglio",
+   "name": "Ristorante Giglio",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "经典料理",
+   "address": "Piazza del Giglio, 2, 55100 Lucca LU, Italy",
+   "lat": 43.8411047,
+   "lng": 10.503283,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "蘑菇榛子烩饭",
+     "nameEn": "Mushroom and hazelnut risotto",
+     "orig": "Risotto with Mushrooms Hazelnut an",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "榛子巴黎布雷斯特",
+     "nameEn": "Hazelnut Paris-Brest",
+     "orig": "Hazelnut Paris Brest",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力甜点",
+     "nameEn": "Chocolate Dessert",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "兔杂酱宽面",
+     "nameEn": "Tagliatelle with rabbit ragù",
+     "orig": "Tagliatelle With Rabbit Offal Ragu",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Classic cuisine",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 931,
+    "checked": "2026-12",
+    "topics": [
+     "michelin star (39)",
+     "tasting menu (42)",
+     "outdoor seating (9)",
+     "sommelier (20)",
+     "Truffle chicken (5)",
+     "wine pairing (8)",
+     "chicken liver pâté (3)",
+     "sublime food (10)",
+     "amuse-bouche (2)",
+     "wine list (29)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ristorante%20Giglio%20Piazza%20del%20Giglio%2C%202%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Fabulous food (with gluten free options), excelent service, fair price.",
+     "Staff will always take care of your needs and suffer you about dishes and wine."
+    ],
+    "quotesZh": [
+     "菜很棒（有无麸质选择），服务出色，价格公道。",
+     "员工总会照顾到你的需要，会推荐菜和酒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Ristorante%20Giglio"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：品鉴套餐",
+    "MICHELIN Selected 2026. Google reviewers often mention: Tasting menu"
+   ]
+  },
+  {
+   "id": "m-all-olivo",
+   "name": "Ristorante All'Olivo (Chat sul sito)",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "托斯卡纳菜",
+   "address": "V. dell'Arancio, 38, 55100 Lucca LU, Italy",
+   "lat": 43.8431319,
+   "lng": 10.505011,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛排",
+     "nameEn": "Steak",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "生海螯虾粗面",
+     "nameEn": "Spaghettoni with raw langoustine",
+     "orig": "Spaghettoni Con Cruditè Di Scampi",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "意式奶冻",
+     "nameEn": "Panna cotta",
+     "orig": "Panna Cotta With Stranxeics",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "苹果派",
+     "nameEn": "Apple pie",
+     "must": false
+    },
+    {
+     "name": "小牛肉",
+     "nameEn": "Veal",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Tuscan",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.3,
+    "count": 826,
+    "checked": "2026-12",
+    "topics": [
+     "rack of lamb (5)",
+     "apple pie (2)",
+     "restaurant in lucca (4)",
+     "veal (3)",
+     "duck (2)",
+     "wine list (35)",
+     "Michelin Guide (13)",
+     "fresh pasta (2)",
+     "Well-prepared dishes (2)",
+     "presentation (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ristorante%20All%27Olivo%20%28Chat%20sul%20sito%29%20V.%20dell%27Arancio%2C%2038%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "We enjoyed the fine dining experience with fresh pasta, steak and appetizers.",
+     "Lovely food and drinks, good service, nice ambiance."
+    ],
+    "quotesZh": [
+     "我们享受了一顿精致晚餐：鲜意面、牛排和前菜。",
+     "菜和酒都好，服务好，氛围好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Ristorante%20All%27Olivo%20%28Chat%20sul%20sito%29"
+   },
+   "dishesTopic": [
+    {
+     "name": "苹果派",
+     "nameEn": "Apple pie",
+     "must": false
+    },
+    {
+     "name": "小牛肉",
+     "nameEn": "Veal",
+     "must": false
+    },
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：苹果派、小牛肉、鸭肉",
+    "MICHELIN Selected 2026. Google reviewers often mention: Apple pie, Veal, Duck"
+   ]
+  },
+  {
+   "id": "da-gastone-bottega-toscana",
+   "name": "Da Gastone - Bottega Toscana",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "Country food restaurant",
+   "address": "P.za San Michele, 45, 55100 Lucca LU, Italy",
+   "lat": 43.8426385,
+   "lng": 10.502699,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": true
+    },
+    {
+     "name": "摩塔德拉三明治",
+     "nameEn": "Mortadella sandwich",
+     "orig": "Mortazza 1",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "现做三明治",
+     "nameEn": "Sandwiches",
+     "orig": "Sandwich Preparation",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "手工披萨块",
+     "nameEn": "Pizza slices",
+     "orig": "Slices of Artisanal Pizza",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "火腿摩塔德拉三明治",
+     "nameEn": "Ham and mortadella sandwich",
+     "orig": "Prosciutto And Mortadella Sandwich",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Country food",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 2221,
+    "checked": "2026-12",
+    "topics": [
+     "focaccia (228)",
+     "schiacciata (242)",
+     "outdoor seating (3)",
+     "quality ingredients (164)",
+     "friendly staff (171)",
+     "cured meats (35)",
+     "crispy schiacciata (15)",
+     "friendly staff (171)",
+     "porchetta (13)",
+     "stuffed schiacciate (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Da%20Gastone%20-%20Bottega%20Toscana%20P.za%20San%20Michele%2C%2045%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "For two sandwiches and drinks it was 21 euros, an affordable price for the area.",
+     "Compliments to the staff for the great service and amazing food."
+    ],
+    "quotesZh": [
+     "两个三明治加饮料 21 欧，在这一带算实惠。",
+     "员工服务很好，菜超棒，点赞。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Da%20Gastone%20-%20Bottega%20Toscana"
+   },
+   "dishesTopic": [
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：佛卡夏",
+    "Google reviewers often mention: Focaccia"
+   ]
+  },
+  {
+   "id": "osteria-da-pasquale",
+   "name": "Osteria da Pasquale",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "意大利菜",
+   "address": "Corte Morovelli, 4, 55100 Lucca LU, Italy",
+   "lat": 43.8443958,
+   "lng": 10.5036655,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪酿去骨兔",
+     "nameEn": "Rabbit with provola",
+     "orig": "Boneless Rabbit Filled with Provol",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪酱蘑菇饺子",
+     "nameEn": "Mushroom ravioli",
+     "orig": "Mushroom Ravioli in a Cheese Sauce",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "西西里奶酪卷",
+     "nameEn": "Cannoli",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wine",
+     "orig": "Vino",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1346,
+    "checked": "2026-12",
+    "topics": [
+     "wine pairing (16)",
+     "Caponata (21)",
+     "outdoor seating (4)",
+     "winery (25)",
+     "wine recommendations (36)",
+     "meloncello (13)",
+     "tartar (16)",
+     "complimentary prosecco (8)",
+     "rabbit (14)",
+     "Pasquale (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Osteria%20da%20Pasquale%20Corte%20Morovelli%2C%204%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Nice place whit great food, good wine and friendly staff, very good service.",
+     "A delightful meal, excellent flavors for both the pasta and fish."
+    ],
+    "quotesZh": [
+     "好地方，菜好酒好，员工友好，服务很好。",
+     "很愉快的一餐，意面和鱼味道都很好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Osteria%20da%20Pasquale"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "l-angolo-tondo",
+   "name": "L'Angolo Tondo",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "意大利菜",
+   "address": "Piazza dell'Anfiteatro, 51, 55100 Lucca LU, Italy",
+   "lat": 43.845317,
+   "lng": 10.505695,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "野味宽面",
+     "nameEn": "Wild tagliatelle",
+     "orig": "Tagliatella Selvatica",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "手工冷肉奶酪拼盘",
+     "nameEn": "Cured meats and cheese",
+     "orig": "Selezione Di Salumi E Formaggi Art",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "百香果意式奶冻",
+     "nameEn": "Passion fruit panna cotta",
+     "orig": "Panna Cotta Al Frutto Della Passio",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "香草烩饭",
+     "nameEn": "Herb risotto",
+     "orig": "Risotto Aromatico",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    },
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1611,
+    "checked": "2026-12",
+    "topics": [
+     "trained staff (49)",
+     "explanation of the dishes (23)",
+     "Homemade bread (7)",
+     "typical Luccan cuisine (4)",
+     "winery (6)",
+     "plin ravioli with chicken livers (3)",
+     "local ingredients (10)",
+     "refined dishes (17)",
+     "Pairings (3)",
+     "tasting menu (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=L%27Angolo%20Tondo%20Piazza%20dell%27Anfiteatro%2C%2051%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Vers nice place to eat and very pleasent staff good wine and menu",
+     "We had lovely traditional Italian meals, pork, beef , risotto, tomato dishes."
+    ],
+    "quotesZh": [
+     "很好的用餐地方，员工很亲切，酒和菜单好。",
+     "我们吃了很好的传统意大利菜：猪肉、牛肉、烩饭、番茄菜。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20L%27Angolo%20Tondo"
+   },
+   "dishesTopic": [
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    },
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：自制面包、品鉴套餐",
+    "Google reviewers often mention: Homemade bread, Tasting menu"
+   ]
+  },
+  {
+   "id": "dante-gentucca",
+   "name": "Dante & Gentucca",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "披萨",
+   "address": "Via Fillungo, 3, 55100 Lucca LU, Italy",
+   "lat": 43.8428118,
+   "lng": 10.5040235,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": true
+    },
+    {
+     "name": "披萨块",
+     "nameEn": "Pizza slices",
+     "orig": "Assorted Pizza Slices on Display",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "竹炭披萨",
+     "nameEn": "Charcoal pizza",
+     "orig": "Carbon Pizza",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "竹炭披萨块",
+     "nameEn": "Charcoal pizza slice",
+     "orig": "Activated Charcoal Pizza Slice",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "白披萨",
+     "nameEn": "White pizza",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "基安蒂红酒",
+     "nameEn": "Chianti",
+     "orig": "Bottle of Chianti",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pizza",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1433,
+    "checked": "2026-12",
+    "topics": [
+     "crispy pizza (22)",
+     "limited seating (15)",
+     "Cecina (34)",
+     "farinata (13)",
+     "outdoor seating (5)",
+     "focaccia (19)",
+     "whole pizza (13)",
+     "pizza variety (9)",
+     "margherita pizza (11)",
+     "vegan options (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Dante%20%26%20Gentucca%20Via%20Fillungo%2C%203%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Variety of pizzas to choose from, short waiting time, nice service and tasty",
+     "Wood-fired pizza with crunchy crust and delicious toppings."
+    ],
+    "quotesZh": [
+     "披萨种类多，等待时间短，服务好又好吃。",
+     "柴火披萨，饼边酥脆，配料好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Dante%20%26%20Gentucca"
+   },
+   "dishesTopic": [
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：佛卡夏",
+    "Google reviewers often mention: Focaccia"
+   ]
+  },
+  {
+   "id": "fiaschetto-lucca",
+   "name": "Fiaschetto Lucca",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "三明治店",
+   "address": "Via V. Veneto, 60, 55100 Lucca LU, Italy",
+   "lat": 43.8403109,
+   "lng": 10.501775,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "牛肚包",
+     "nameEn": "Lampredotto panino",
+     "orig": "Panino Lampredotto",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": false
+    },
+    {
+     "name": "冷肉拼盘",
+     "nameEn": "Cold cuts",
+     "orig": "A Selection of Cold Meats",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "辣萨拉米",
+     "nameEn": "Spicy salami",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意式松露冰淇淋",
+     "nameEn": "Tartufo",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "杯装葡萄酒",
+     "nameEn": "Glass of wine",
+     "orig": "Calice Di Vino",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sandwich shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 532,
+    "checked": "2026-12",
+    "topics": [
+     "mortadella (11)",
+     "panini (59)",
+     "Lampredotto sandwich (19)",
+     "porchetta (9)",
+     "focaccia (5)",
+     "quality ingredients (27)",
+     "freshly made sandwiches (5)",
+     "custom sandwiches (5)",
+     "prosecco (3)",
+     "spicy salami (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Fiaschetto%20Lucca%20Via%20V.%20Veneto%2C%2060%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Lovely little place with friendly staff and tasty panini sandwiches ❤️",
+     "Great food with high quality ingredients and a super friendly and helpful staff."
+    ],
+    "quotesZh": [
+     "可爱的小店，员工友好，帕尼尼好吃 ❤️",
+     "食材高品质，菜很棒，员工超友好热心。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Fiaschetto%20Lucca"
+   },
+   "dishesTopic": [
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：佛卡夏",
+    "Google reviewers often mention: Focaccia"
+   ]
+  },
+  {
+   "id": "carbone",
+   "name": "Carbone",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "托斯卡纳菜",
+   "address": "Via Michele Rosi, 8, 55100 Lucca LU, Italy",
+   "lat": 43.8468346,
+   "lng": 10.5078798,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": true
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": true
+    },
+    {
+     "name": "肋眼牛排",
+     "nameEn": "Rib steak",
+     "orig": "Costata Di Manzo",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "卢卡肉馅饺",
+     "nameEn": "Tordelli",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉塔塔",
+     "nameEn": "Beef tartare",
+     "orig": "Tartare de Bœuf",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wine",
+     "orig": "Vino",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Tuscan",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 475,
+    "checked": "2026-12",
+    "topics": [
+     "cacio e pepe (14)",
+     "tordelli (12)",
+     "Homemade bread (8)",
+     "tartare (14)",
+     "complimentary prosecco (4)",
+     "coconut cookies (2)",
+     "picanha (2)",
+     "ceviche (2)",
+     "beef rib steak (2)",
+     "Lucchese cuisine (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Carbone%20Via%20Michele%20Rosi%2C%208%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Had an amazing Fiorentina steak with Italian fries and a great wine from Lucca.",
+     "Fantastic food, amazing service, beautiful location and atmosphere"
+    ],
+    "quotesZh": [
+     "吃了很棒的佛罗伦萨牛排配薯条，还有一款很好的卢卡酒。",
+     "菜很棒，服务超好，位置和氛围都美。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Carbone"
+   },
+   "dishesTopic": [
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": true
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": true
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：自制面包、鞑靼生牛肉、酸橘汁腌鱼",
+    "Google reviewers often mention: Homemade bread, Tartare, Ceviche"
+   ]
+  },
+  {
+   "id": "chiasso13",
+   "name": "Chiasso13",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "托斯卡纳菜",
+   "address": "Chiasso Barletti, 13, 55100 Lucca LU, Italy",
+   "lat": 43.8433562,
+   "lng": 10.5036403,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "生牛肉片",
+     "nameEn": "Carpaccio",
+     "must": true
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "must": true
+    },
+    {
+     "name": "生牛肉薄片",
+     "nameEn": "Beef Carpaccio",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼薄片配奶油酱",
+     "nameEn": "Tuna carpaccio",
+     "orig": "Tuna Carpaccio With Cream Sauce",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "生虾鞑靼意面",
+     "nameEn": "Spaghetti with prawn tartare",
+     "orig": "Spaghetti with Shrimp Tartar",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Tuscan",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 322,
+    "checked": "2026-12",
+    "topics": [
+     "carpaccio (11)",
+     "montanara (6)",
+     "outdoor seating (3)",
+     "scallops (10)",
+     "wine recommendations (12)",
+     "Tuna carpaccio (2)",
+     "chocolate cake (2)",
+     "refined dishes (8)",
+     "original dishes (3)",
+     "carefully cooked food (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Chiasso13%20Chiasso%20Barletti%2C%2013%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "The spaghetti with shrimp tartar was the best dish of the night."
+    ],
+    "quotesZh": [
+     "生虾鞑靼意面是当晚最好的一道菜。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Chiasso13"
+   },
+   "dishesTopic": [
+    {
+     "name": "生牛肉片",
+     "nameEn": "Carpaccio",
+     "must": true
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：生牛肉片、扇贝",
+    "Google reviewers often mention: Carpaccio, Scallops"
+   ]
+  },
+  {
+   "id": "quintovizio-lucca",
+   "name": "Quintovizio Lucca",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "Via Romana, 55100 Lucca LU, Italy",
+   "lat": 43.8435804,
+   "lng": 10.5441032,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "开胃拼盘",
+     "nameEn": "Aperitivo board",
+     "orig": "Tagliere Aperitivo",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "夹馅托斯卡纳饼",
+     "nameEn": "Filled schiacciata",
+     "orig": "Schiacciata Farcita",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "豪华拼盘",
+     "nameEn": "Magnifico board",
+     "orig": "Tagliere Magnifico",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wine",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 291,
+    "checked": "2026-12",
+    "topics": [
+     "aperitif (32)",
+     "cured meats (32)",
+     "clean environment (16)",
+     "mortadella (5)",
+     "wine (45)",
+     "crostoni (4)",
+     "excellent quality products (28)",
+     "Tuscan products (5)",
+     "cheeses (16)",
+     "penitent raw ham (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Quintovizio%20Lucca%20Via%20Romana%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Great night with delicious food and wine"
+    ],
+    "quotesZh": [
+     "美好的一晚，菜和酒都好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Quintovizio%20Lucca"
+   },
+   "dishesTopic": [
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wine",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：葡萄酒",
+    "Google reviewers often mention: Wine"
+   ]
+  },
+  {
+   "id": "al-gavino",
+   "name": "AL GAVINO",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "托斯卡纳菜",
+   "address": "Via del Crocifisso, 2, 55100 Lucca LU, Italy",
+   "lat": 43.842445,
+   "lng": 10.4982662,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "orig": "Tiramisu on Floral Plate",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "桃子与布拉塔",
+     "nameEn": "Peaches and burrata",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤牛肉配烤蔬菜",
+     "nameEn": "Roast beef with vegetables",
+     "orig": "Roast Beef with Grilled Vegetables",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "帕玛森刨片",
+     "nameEn": "Shaved parmesan",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Tuscan",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 176,
+    "checked": "2026-12",
+    "topics": [
+     "roast beef sandwiches (11)",
+     "porchetta sandwich (4)",
+     "tordelli (5)",
+     "roast beef salad bowl (2)",
+     "extra virgin olive oil (2)",
+     "super stuffed sandwich (2)",
+     "newly opened venue (2)",
+     "mini focaccias (2)",
+     "hot bread (2)",
+     "Food quality (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=AL%20GAVINO%20Via%20del%20Crocifisso%2C%202%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Great quiet place with outdoor seating area, fair prices and yummy food!",
+     "Also had generous and tasty chicken salad with fresh veg and toasted aubergine."
+    ],
+    "quotesZh": [
+     "安静的好地方，有户外座位，价格公道，菜好吃！",
+     "鸡肉沙拉分量大又好吃，有新鲜蔬菜和烤茄子。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20AL%20GAVINO"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 5 分（176 条评价）",
+    "Google 5 (176 reviews)"
+   ]
+  },
+  {
+   "id": "osteria-nova",
+   "name": "Osteria Nova",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "托斯卡纳菜",
+   "address": "Via Sant'Andrea, 8, 55100 Lucca LU, Italy",
+   "lat": 43.8437828,
+   "lng": 10.5049873,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "松露意面",
+     "nameEn": "Truffle pasta",
+     "must": true
+    },
+    {
+     "name": "双人托斯卡纳牛排",
+     "nameEn": "Tuscan beef for two",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉碎配煎蛋",
+     "nameEn": "Beef battuta with fried egg",
+     "orig": "Battuta Di Manzo Con Uovo Fritto",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黑松露细面",
+     "nameEn": "Tagliolini with black truffle",
+     "orig": "Tagliolini Pasta With Black Truffle",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": false
+    },
+    {
+     "name": "Spritz",
+     "nameEn": "Spritz",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Tuscan",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 610,
+    "checked": "2026-12",
+    "topics": [
+     "truffle pasta (8)",
+     "background music (4)",
+     "amuse-bouche (6)",
+     "Lamb ravioli (2)",
+     "well-presented dishes (13)",
+     "Amberjack (2)",
+     "yuzu (5)",
+     "refined dishes (15)",
+     "octopus (3)",
+     "scallops (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Osteria%20Nova%20Via%20Sant%27Andrea%2C%208%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Super friendly staff, good vibes, great truffle pasta.",
+     "Cosy atmosphere, great food and service!"
+    ],
+    "quotesZh": [
+     "员工超友好，氛围好，松露意面很棒。",
+     "氛围温馨，菜和服务都好！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Osteria%20Nova"
+   },
+   "dishesTopic": [
+    {
+     "name": "松露意面",
+     "nameEn": "Truffle pasta",
+     "must": true
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": false
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：松露意面、章鱼、扇贝",
+    "Google reviewers often mention: Truffle pasta, Octopus, Scallops"
+   ]
+  },
+  {
+   "id": "osteria-la-dritta",
+   "name": "Osteria la Dritta",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "Piazza S.Francesco, 33, 55100 Lucca LU, Italy",
+   "lat": 43.8451632,
+   "lng": 10.5102587,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "鼠尾草炸凤尾鱼",
+     "nameEn": "Fried anchovies with sage",
+     "orig": "Alici Fritte Con Salvia",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "orig": "Tiramisù",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸面团",
+     "nameEn": "Fritters",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤牛肉",
+     "nameEn": "Roast Beef",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wine",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 323,
+    "checked": "2026-12",
+    "topics": [
+     "wine (20)",
+     "Food presentation (11)",
+     "cozy atmosphere (17)",
+     "friendly staff (23)",
+     "cozy place (19)",
+     "sommelier (5)",
+     "fregola (3)",
+     "wine list (12)",
+     "Tuscan cuisine (4)",
+     "winery (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Osteria%20la%20Dritta%20Piazza%20S.Francesco%2C%2033%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "The service, food, atmosphere and wine were all impeccable.",
+     "We enjoyed delicious stuffed peppers, and meat of the day!"
+    ],
+    "quotesZh": [
+     "服务、菜、氛围和酒都无可挑剔。",
+     "我们吃了很好吃的酿甜椒和当日肉菜！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Osteria%20la%20Dritta"
+   },
+   "dishesTopic": [
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wine",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：葡萄酒",
+    "Google reviewers often mention: Wine"
+   ]
+  },
+  {
+   "id": "da-rosolo",
+   "name": "Da Rosolo",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "Corte Campana, 3, 55100 Lucca LU, Italy",
+   "lat": 43.842425,
+   "lng": 10.5019677,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "千层面",
+     "nameEn": "Lasagna",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "核桃酱饺子",
+     "nameEn": "Ravioli with walnut cream",
+     "orig": "Ravioli Alla Crema Di Noci",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "野猪炖肉配玉米糊",
+     "nameEn": "Wild boar stew with polenta",
+     "orig": "Stufato Di Cinghiale Con Polenta",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "卡邦尼意面",
+     "nameEn": "Carbonara",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 2833,
+    "checked": "2026-12",
+    "topics": [
+     "wild boar pappardelle (56)",
+     "outdoor seating (10)",
+     "lasagna (123)",
+     "Tuscan cuisine (26)",
+     "tiramisu (67)",
+     "tortelli (59)",
+     "carbonara (87)",
+     "Florentine steak (31)",
+     "Lucca-style tortelli (23)",
+     "friendly staff (123)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Da%20Rosolo%20Corte%20Campana%2C%203%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Very good atmosphere, passionate staff, very good service and good food!",
+     "We ate fish, salad, pasta and everything tasted good."
+    ],
+    "quotesZh": [
+     "氛围很好，员工有热情，服务很好，菜好！",
+     "吃了鱼、沙拉、意面，样样都好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Da%20Rosolo"
+   },
+   "dishesTopic": [
+    {
+     "name": "千层面",
+     "nameEn": "Lasagna",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "卡邦尼意面",
+     "nameEn": "Carbonara",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：千层面、提拉米苏、卡邦尼意面",
+    "Google reviewers often mention: Lasagna, Tiramisu, Carbonara"
+   ]
+  },
+  {
+   "id": "ciacco",
+   "name": "Ciacco",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "P.za Napoleone, 10, 55100 Lucca LU, Italy",
+   "lat": 43.841865,
+   "lng": 10.5026964,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": true
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": true
+    },
+    {
+     "name": "阿佩罗橙光",
+     "nameEn": "Aperol Spritz",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌拼盘",
+     "nameEn": "House board",
+     "orig": "Tagliere Di Ciacco",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉碎配布拉塔",
+     "nameEn": "Beef battuta with burrata",
+     "orig": "Battuta Di Manzo Con Burrata",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wines",
+     "orig": "Vini",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 2200,
+    "checked": "2026-12",
+    "topics": [
+     "paninis (169)",
+     "tartare (118)",
+     "view of Piazza Napoleone (14)",
+     "crostoni (78)",
+     "sandwiches (343)",
+     "outdoor seating (8)",
+     "friendly staff (99)",
+     "cured meats (26)",
+     "aperitif (35)",
+     "salads (82)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ciacco%20P.za%20Napoleone%2C%2010%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "A perfect selection of tasty deli sandwiches and delicious ice cold beer.",
+     "The food, drinks, location and the service were all exceptional."
+    ],
+    "quotesZh": [
+     "熟食三明治选得完美，冰啤酒好喝。",
+     "菜、酒、位置和服务都出色。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Ciacco"
+   },
+   "dishesTopic": [
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": true
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": true
+    },
+    {
+     "name": "沙拉",
+     "nameEn": "Salads",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鞑靼生牛肉、三明治、沙拉",
+    "Google reviewers often mention: Tartare, Sandwiches, Salads"
+   ]
+  },
+  {
+   "id": "keplero-pizza",
+   "name": "Keplero Pizza",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "披萨",
+   "address": "Via di Sant'Alessio, 954, 55100 Lucca LU, Italy",
+   "lat": 43.8600229,
+   "lng": 10.4951734,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "orig": "Focaccia Con",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "熟火腿辣萨拉米",
+     "nameEn": "Ham and spicy salami",
+     "orig": "Prosciutto Cotto E Salamino Piccan",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "西葫芦小番茄",
+     "nameEn": "Courgette and cherry tomatoes",
+     "orig": "Zucchine E Pomodorini",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "四季披萨",
+     "nameEn": "Quattro stagioni",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "红葡萄酒",
+     "nameEn": "Red wine",
+     "orig": "Rotwein",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pizza",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 432,
+    "checked": "2026-12",
+    "topics": [
+     "focaccias (13)",
+     "crispy pizza (5)",
+     "calzones (5)",
+     "light pizza (3)",
+     "top-quality ingredients (8)",
+     "modern bakery (2)",
+     "crunchiness (8)",
+     "craft beers (3)",
+     "early opening hours (2)",
+     "Italian pizza (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Keplero%20Pizza%20Via%20di%20Sant%27Alessio%2C%20954%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Awesome service, the food taste amazing and the staff is super friendly"
+    ],
+    "quotesZh": [
+     "服务超棒，菜很好吃，员工超友好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Keplero%20Pizza"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（432 条评价）",
+    "Google 4.7 (432 reviews)"
+   ]
+  },
+  {
+   "id": "ristorante-calici-alti",
+   "name": "Ristorante Calici Alti",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "托斯卡纳菜",
+   "address": "Via S. Giorgio, 36, 55100 Lucca LU, Italy",
+   "lat": 43.8449575,
+   "lng": 10.5029846,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "红虾海螯虾扁面",
+     "nameEn": "Linguine with prawns and langoustine",
+     "orig": "Linguine Al Gambero Rosa E Scampi",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "肉酱卢卡饺子",
+     "nameEn": "Tordelli lucchesi with ragù",
+     "orig": "Tordelli Lucchesi Al Ragù Di Carne",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "托斯卡纳冷肉大拼盘",
+     "nameEn": "Tuscan cured meats board",
+     "orig": "Gran Tagliere Di Salumi Toscani",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤鸡配烤土豆",
+     "nameEn": "Grilled chicken with roast potatoes",
+     "orig": "Pollo Alla Griglia E Patate Al For",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Creme brulee",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Tuscan",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 398,
+    "checked": "2026-12",
+    "topics": [
+     "pear ravioli (8)",
+     "tordelli (6)",
+     "outdoor seating (3)",
+     "carbonara with truffle (2)",
+     "zuppa frantoiana (2)",
+     "creme brulee (3)",
+     "branzino (5)",
+     "kids menu (4)",
+     "linguine (5)",
+     "restaurant in Lucca (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ristorante%20Calici%20Alti%20Via%20S.%20Giorgio%2C%2036%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Fabulous true Italian restaurant, great service, friendly staff and great food.",
+     "My partner ordered steak and mashed potatoes-totally worth it."
+    ],
+    "quotesZh": [
+     "很棒的正宗意大利餐厅，服务好，员工友好，菜很好。",
+     "我伴侣点了牛排配土豆泥——完全值得。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Ristorante%20Calici%20Alti"
+   },
+   "dishesTopic": [
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Creme brulee",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：焦糖布丁",
+    "Google reviewers often mention: Creme brulee"
+   ]
+  },
+  {
+   "id": "m-nida",
+   "name": "NIDA",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Via Nicola Barbantini, 338, 55100 Lucca LU, Italy",
+   "lat": 43.8483955,
+   "lng": 10.5190056,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "must": true
+    },
+    {
+     "name": "面条",
+     "nameEn": "Noodles",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallop",
+     "orig": "Soap Scallop",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "握寿司拼盘",
+     "nameEn": "Nigiri set",
+     "orig": "Assorted Sushi Nigiri Set",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "刺身",
+     "nameEn": "Sashimi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林必比登",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林必比登 2026",
+   "en": {
+    "cuisine": "Japanese",
+    "note": "MICHELIN Bib Gourmand 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Bib Gourmand 2026"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 330,
+    "checked": "2026-12",
+    "topics": [
+     "tasting menu (51)",
+     "wagyu (9)",
+     "Japanese atmosphere (25)",
+     "chef Masaki Kuroda (12)",
+     "nikuman (2)",
+     "sake tasting (2)",
+     "raw (5)",
+     "friendly chef (5)",
+     "14 courses (2)",
+     "friendly staff (24)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=NIDA%20Via%20Nicola%20Barbantini%2C%20338%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "2 The food: tempura of scallops with a somewhat spicy sauce was good and tasty.",
+     "We took the omakase menu, Eclectic fusion of Japanese and some Italian touch."
+    ],
+    "quotesZh": [
+     "天妇罗扇贝配微辣酱很好吃。",
+     "我们选了主厨菜单，日料融合一些意式元素。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20NIDA"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林必比登，谷歌评论常提到：品鉴套餐、和牛",
+    "MICHELIN Bib Gourmand 2026. Google reviewers often mention: Tasting menu, Wagyu"
+   ]
+  },
+  {
+   "id": "mic-ramen-lucca",
+   "name": "MIC Ramen Lucca",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "拉面",
+   "address": "Viale Alcide De Gasperi, 83A, 55100 Lucca LU, Italy",
+   "lat": 43.8479766,
+   "lng": 10.473458,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌煎饺（4个）",
+     "nameEn": "House gyoza (4)",
+     "orig": "Gyoza Mezca 4pz",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "辣味炸鸡排拉面",
+     "nameEn": "Spicy Chicken Katsu Ramen",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": false
+    },
+    {
+     "name": "烤鸡拉面",
+     "nameEn": "Grilled chicken ramen",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ramen",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1147,
+    "checked": "2026-12",
+    "topics": [
+     "friendly staff (79)",
+     "kid-friendly (14)",
+     "takoyaki (6)",
+     "mic ramen (3)",
+     "anime-themed venue (3)",
+     "Onigiri (2)",
+     "ravioli (9)",
+     "generous portions (9)",
+     "great ramen (4)",
+     "ramen broth (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=MIC%20Ramen%20Lucca%20Viale%20Alcide%20De%20Gasperi%2C%2083A%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Wonderful food and service and atmosphere."
+    ],
+    "quotesZh": [
+     "菜、服务和氛围都很棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20MIC%20Ramen%20Lucca"
+   },
+   "dishesTopic": [
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：章鱼烧",
+    "Google reviewers often mention: Takoyaki"
+   ]
+  },
+  {
+   "id": "da-dino-cibo-asiatico-sri-la",
+   "name": "DA Dino Cibo Asiatico Sri lankese & bengalese",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "泛亚洲菜",
+   "address": "Via delle Tagliate di S. Marco, 637, 55100 Lucca LU, Italy",
+   "lat": 43.8515287,
+   "lng": 10.5062222,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "蔬菜炒饼丝",
+     "nameEn": "Vegetable kottu",
+     "orig": "Kottu Verdure",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "咖喱角",
+     "nameEn": "Samosa",
+     "must": false
+    },
+    {
+     "name": "鱼卷",
+     "nameEn": "Fish rolls",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "甜菜",
+     "nameEn": "Beetroot",
+     "orig": "Barbabietola",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蔬菜或鸡肉香饭",
+     "nameEn": "Vegetable or chicken biryani",
+     "orig": "Biriyani Cin Verdure O Pollo",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pan-Asian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 342,
+    "checked": "2026-12",
+    "topics": [
+     "Sri Lankan cuisine (60)",
+     "home cooking (26)",
+     "family atmosphere (29)",
+     "typical Sri Lankan food (7)",
+     "tasting menu (13)",
+     "explanation of the dishes (18)",
+     "ginger tea (6)",
+     "samosa (2)",
+     "delicious food (22)",
+     "friendly staff (55)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=DA%20Dino%20Cibo%20Asiatico%20Sri%20lankese%20%26%20bengalese%20Via%20delle%20Tagliate%20di%20S.%20Marco%2C%20637%2C%2055100%20Lucca%20LU%2C%20Italy"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20DA%20Dino%20Cibo%20Asiatico%20Sri%20lankese%20%26%20bengalese"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "咖喱角",
+     "nameEn": "Samosa",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：品鉴套餐、咖喱角",
+    "Google reviewers often mention: Tasting menu, Samosa"
+   ]
+  },
+  {
+   "id": "miss-poke-sushi",
+   "name": "Miss Poke & Sushi",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "Hawaiian restaurant",
+   "address": "Via S. Paolino, 100, 55100 Lucca LU, Italy",
+   "lat": 43.8430979,
+   "lng": 10.4989231,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "握寿司",
+     "nameEn": "Nigiri",
+     "must": false
+    },
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": false
+    },
+    {
+     "name": "什锦波奇碗",
+     "nameEn": "Mixed poke",
+     "orig": "Poke Mix",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "春卷",
+     "nameEn": "Spring rolls",
+     "orig": "Involtini Primavera - 2 Pezzi",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "照烧",
+     "nameEn": "Teriyaki",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸虾波奇碗",
+     "nameEn": "Poke with fried prawns",
+     "orig": "Poke Bowl Con Gamberi Fritti",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hawaiian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 223,
+    "checked": "2026-12",
+    "topics": [
+     "nigiri (3)",
+     "build your own bowl (3)",
+     "meat ravioli (2)",
+     "freshness of the fish (3)",
+     "takoyaki (2)",
+     "poke experience (2)",
+     "vegan options (8)",
+     "inside lucca walls (2)",
+     "à la carte sushi (2)",
+     "cozy place (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Miss%20Poke%20%26%20Sushi%20Via%20S.%20Paolino%2C%20100%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Fabulously fresh sushi, nice cold beer and excellent staff.",
+     "Honestly, this is the best sushi I have ever eaten with great prices."
+    ],
+    "quotesZh": [
+     "寿司超新鲜，冰啤酒好，员工出色。",
+     "说实话，这是我吃过最好的寿司，价格也很好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Miss%20Poke%20%26%20Sushi"
+   },
+   "dishesTopic": [
+    {
+     "name": "握寿司",
+     "nameEn": "Nigiri",
+     "must": false
+    },
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：握寿司、章鱼烧",
+    "Google reviewers often mention: Nigiri, Takoyaki"
+   ]
+  },
+  {
+   "id": "savon-japan-ramen",
+   "name": "Savon Japan Ramen",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "拉面",
+   "address": "Via Borgo Giannotti, 25, 55100 Lucca LU, Italy",
+   "lat": 43.8494836,
+   "lng": 10.5068447,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "牛骨盐拉面",
+     "nameEn": "Gyukotsu shio ramen",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "虾汤拉面",
+     "nameEn": "Ebi ramen",
+     "orig": "Ebi Supu Ramen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海带沙拉",
+     "nameEn": "Wakame salad",
+     "orig": "Wakame",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蔬菜春卷",
+     "nameEn": "Vegetable spring rolls",
+     "orig": "Involtini Con Verdure Tsingtao",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ramen",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 140,
+    "checked": "2026-12",
+    "topics": [
+     "vegan options (9)",
+     "shrimp tempura (2)",
+     "aperitif dinner (2)",
+     "Anime setting (2)",
+     "ravioli (8)",
+     "friendly staff (18)",
+     "choice of ingredients (7)",
+     "cozy place (6)",
+     "kind owner (6)",
+     "fresh ingredients (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Savon%20Japan%20Ramen%20Via%20Borgo%20Giannotti%2C%2025%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "A great Japanese place, got the Special Ramen and it was so good.",
+     "Great Ramen, and very friendly owners."
+    ],
+    "quotesZh": [
+     "很棒的日料店，特色拉面很好吃。",
+     "拉面很棒，老板很友好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Savon%20Japan%20Ramen"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "ristorante-akito-ramen-poke",
+   "name": "Ristorante Akito ramen poke",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Viale G. Puccini, 310, 55100 Lucca LU, Italy",
+   "lat": 43.8440054,
+   "lng": 10.4875572,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "波奇饭",
+     "nameEn": "Poke",
+     "must": true
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "叉烧拉面",
+     "nameEn": "Chashu ramen",
+     "orig": "Ramen Chashao",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "握寿司",
+     "nameEn": "Nigiri",
+     "must": false
+    },
+    {
+     "name": "寿司套餐",
+     "nameEn": "Sushi set",
+     "orig": "Sushi B5",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鲜虾拉面",
+     "nameEn": "Prawn ramen",
+     "orig": "Ramen EBI Gamberi",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 323,
+    "checked": "2026-12",
+    "topics": [
+     "wok (15)",
+     "poke (47)",
+     "ramen (73)",
+     "ravioli (16)",
+     "wok bowl (4)",
+     "friendly waiters (7)",
+     "quality ingredients (12)",
+     "marinated egg (2)",
+     "à la carte menu (6)",
+     "nigiri (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ristorante%20Akito%20ramen%20poke%20Viale%20G.%20Puccini%2C%20310%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Nice sushi/poke/Japanese/Chinese restaurant right outside the walls of Lucca.",
+     "Delicious ramen (huge portion) and fairly priced."
+    ],
+    "quotesZh": [
+     "卢卡城墙外不错的寿司/波奇/日料/中餐馆。",
+     "拉面好吃（分量超大），价格公道。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Ristorante%20Akito%20ramen%20poke"
+   },
+   "dishesTopic": [
+    {
+     "name": "波奇饭",
+     "nameEn": "Poke",
+     "must": true
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "握寿司",
+     "nameEn": "Nigiri",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：波奇饭、拉面、握寿司",
+    "Google reviewers often mention: Poke, Ramen, Nigiri"
+   ]
+  },
+  {
+   "id": "m-l-imbuto",
+   "name": "L'imbuto",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "创意料理",
+   "address": "Via della Pieve Santo Stefano, 967/c, 55100 Lucca LU, Italy",
+   "lat": 43.8683997,
+   "lng": 10.4832062,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "橄榄油帕玛森饺子",
+     "nameEn": "Tortelli with oil and parmesan",
+     "orig": "Tortelli all'olio E Parmigiano",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "菜板牛排",
+     "nameEn": "Steak",
+     "orig": "Bistecca Primitiva Servita Su Cort",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "意式烩饭",
+     "nameEn": "Risotto",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "杏仁冰淇淋",
+     "nameEn": "Almond gelato",
+     "orig": "Gelato Mandorla",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Creative",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 687,
+    "checked": "2026-12",
+    "topics": [
+     "Chef Tomei (27)",
+     "Chef Cristiano Tomei (4)",
+     "Primitive steak served on tree bark (3)",
+     "Tortelli with olive oil and parmesan (7)",
+     "trained staff (12)",
+     "Chef's passion (3)",
+     "Wine tasting (3)",
+     "Chef present (3)",
+     "Michelin-starred restaurant (5)",
+     "Pairings (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=L%27imbuto%20Via%20della%20Pieve%20Santo%20Stefano%2C%20967/c%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "The meat tasted fresh and of remarkably good quality and flavor."
+    ],
+    "quotesZh": [
+     "肉很新鲜，品质和味道都特别好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20L%27imbuto"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌 4.7 分（687 条评价）",
+    "MICHELIN Selected 2026. Google 4.7 (687 reviews)"
+   ]
+  },
+  {
+   "id": "antica-macelleria-ciberia-pu",
+   "name": "Antica Macelleria Ciberia Pucci Lucca",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Butcher shop",
+   "address": "Via Nottolini, 871, 55100 Lucca LU, Italy",
+   "lat": 43.8347018,
+   "lng": 10.5131748,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：鞑靼生牛肉",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Butcher shop",
+    "note": "Google reviewers often mention: Tartare",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 544,
+    "checked": "2026-12",
+    "topics": [
+     "tartare (21)",
+     "Florentine steak (13)",
+     "Meat quality (33)",
+     "friendly staff (26)",
+     "imperial charcuterie board (3)",
+     "tortelli with ragù (2)",
+     "local ribeye steak (2)",
+     "butcher shop with kitchen (3)",
+     "tagliata (13)",
+     "bruschetta (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Antica%20Macelleria%20Ciberia%20Pucci%20Lucca%20Via%20Nottolini%2C%20871%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "The right place to eat a great steak if you are in the area.",
+     "Lovely restaurant with nice staff and amazing food."
+    ],
+    "quotesZh": [
+     "在这一带想吃好牛排就来这里。",
+     "可爱的餐厅，员工好，菜超棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Antica%20Macelleria%20Ciberia%20Pucci%20Lucca"
+   },
+   "dishesTopic": [
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鞑靼生牛肉",
+    "Google reviewers often mention: Tartare"
+   ]
+  },
+  {
+   "id": "il-grammofono",
+   "name": "Il Grammofono",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "创意料理",
+   "address": "Via della Fratta, 7, 55100 Lucca LU, Italy",
+   "lat": 43.845133,
+   "lng": 10.508623,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "orig": "Jakobsmuscheln",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    },
+    {
+     "name": "塔可",
+     "nameEn": "Taco",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "素泰式炒河粉",
+     "nameEn": "Vegetable pad thai",
+     "orig": "Pad Thai with Vegetables",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Eclectic",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 588,
+    "checked": "2026-12",
+    "topics": [
+     "fusion cuisine (28)",
+     "Homemade bread (5)",
+     "gluten-free focaccia (3)",
+     "refined dishes (16)",
+     "Pairings (4)",
+     "italian food (24)",
+     "Food presentation (9)",
+     "tuna tataki (2)",
+     "live jazz music (2)",
+     "wine advice (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Il%20Grammofono%20Via%20della%20Fratta%2C%207%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Best meal, best bread, best wine, best service, and atmosphere !!",
+     "Food was amazing, great combinations and quality of products."
+    ],
+    "quotesZh": [
+     "最好的菜、面包、酒、服务和氛围！！",
+     "菜超棒，搭配有意思，食材品质好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Il%20Grammofono"
+   },
+   "dishesTopic": [
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：自制面包",
+    "Google reviewers often mention: Homemade bread"
+   ]
+  },
+  {
+   "id": "in-pasta-cibo-e-convivio",
+   "name": "In Pasta - Cibo e Convivio",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "素食餐厅",
+   "address": "Corso Garibaldi, 50, 55100 Lucca LU, Italy",
+   "lat": 43.8398606,
+   "lng": 10.5028467,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "本地奶酪",
+     "nameEn": "Local cheese",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "意式烤面包",
+     "nameEn": "Bruschetta",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "番茄布拉塔饺子",
+     "nameEn": "Ravioli with tomato and burrata",
+     "orig": "Ravioli Con Pomodoro E Burrata",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vegetarian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 3174,
+    "checked": "2026-12",
+    "topics": [
+     "fresh pasta (131)",
+     "ravioli (196)",
+     "outdoor seating (13)",
+     "tiramisu (48)",
+     "Bruschetta (84)",
+     "free water (114)",
+     "homemade pasta (100)",
+     "friendly staff (134)",
+     "vegan options (90)",
+     "friendly staff (342)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=In%20Pasta%20-%20Cibo%20e%20Convivio%20Corso%20Garibaldi%2C%2050%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "A small selection of beers and a more extensive wine list complement the menu."
+    ],
+    "quotesZh": [
+     "啤酒选择少，酒单更丰富，和菜单相得益彰。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20In%20Pasta%20-%20Cibo%20e%20Convivio"
+   },
+   "dishesTopic": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：提拉米苏",
+    "Google reviewers often mention: Tiramisu"
+   ]
+  },
+  {
+   "id": "strabuono",
+   "name": "Strabuono",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "三明治店",
+   "address": "Via Buia, 2, 55100 Lucca LU, Italy",
+   "lat": 43.8438278,
+   "lng": 10.5029394,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "洋葱圈",
+     "nameEn": "Onion Rings",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "猪肉三明治",
+     "nameEn": "Pork sandwich",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌三明治",
+     "nameEn": "Panini",
+     "orig": "Panini Strabuoni",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "松露",
+     "nameEn": "Truffle",
+     "orig": "Trufa",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sandwich shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1027,
+    "checked": "2026-12",
+    "topics": [
+     "paninis (138)",
+     "pucce (44)",
+     "porchetta (24)",
+     "focaccias (12)",
+     "sandwich selection (32)",
+     "cured meats (13)",
+     "central location (5)",
+     "street food (33)",
+     "quality ingredients (20)",
+     "chicken cutlet sandwich (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Strabuono%20Via%20Buia%2C%202%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Great service and good selection of simple, delicious sandwiches and salads.",
+     "Great food with many options, large servings, and quick service."
+    ],
+    "quotesZh": [
+     "服务好，简单好吃的三明治和沙拉选择多。",
+     "菜好，选择多，分量大，上菜快。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Strabuono"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（1,027 条评价）",
+    "Google 4.6 (1,027 reviews)"
+   ]
+  },
+  {
+   "id": "collegio-culinario",
+   "name": "Collegio Culinario",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "海鲜",
+   "address": "Via Gaetano Luporini, 1115/b, 55100 Lucca LU, Italy",
+   "lat": 43.839688,
+   "lng": 10.48151,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "orig": "Tiramisù",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉鞑靼配蛋",
+     "nameEn": "Beef tartare with egg",
+     "orig": "Tartar Di Manzo E Uovo",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "意式饺子",
+     "nameEn": "Ravioli",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黑巧克力甜点",
+     "nameEn": "Dark chocolate dessert",
+     "orig": "Dark Side of Chocolat",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Seafood",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 317,
+    "checked": "2026-12",
+    "topics": [
+     "katsu sando (2)",
+     "refined dishes (13)",
+     "original dishes (6)",
+     "quality ingredients (8)",
+     "Well-prepared dishes (5)",
+     "innovative cuisine (7)",
+     "Food presentation (4)",
+     "trained staff (6)",
+     "friendly staff (18)",
+     "Eastern influences (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Collegio%20Culinario%20Via%20Gaetano%20Luporini%2C%201115/b%2C%2055100%20Lucca%20LU%2C%20Italy"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Collegio%20Culinario"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（317 条评价）",
+    "Google 4.7 (317 reviews)"
+   ]
+  },
+  {
+   "id": "caff-del-teatro-pasticceria-",
+   "name": "Caffè del Teatro: Pasticceria Napoletana",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "蛋糕店",
+   "address": "Via S. Girolamo, 6, 55100 Lucca LU, Italy",
+   "lat": 43.8403727,
+   "lng": 10.502461,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "西西里奶酪卷",
+     "nameEn": "Cannoli",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "开心果可颂",
+     "nameEn": "Pistachio cornetto",
+     "orig": "Cornetto Pistacchio",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "西西里炸饭团",
+     "nameEn": "Arancini",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "那不勒斯三明治",
+     "nameEn": "Neapolitan panino",
+     "orig": "Panino Napoletano",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "那不勒斯巴巴",
+     "nameEn": "Babà",
+     "orig": "Babá Napoletano",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cake shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 357,
+    "checked": "2026-12",
+    "topics": [
+     "Neapolitan pastry shop (44)",
+     "sfogliatelle (14)",
+     "welcoming atmosphere (17)",
+     "arancini (12)",
+     "cannoli (9)",
+     "outdoor seating (3)",
+     "family run (18)",
+     "friendly staff (64)",
+     "cornetto (5)",
+     "cappuccino (23)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Caff%C3%A8%20del%20Teatro%3A%20Pasticceria%20Napoletana%20Via%20S.%20Girolamo%2C%206%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Amazing (Neapolitan) place with amazing food and very friendly staff"
+    ],
+    "quotesZh": [
+     "超棒的那不勒斯风格店，菜很棒，员工很友好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Caff%C3%A8%20del%20Teatro%3A%20Pasticceria%20Napoletana"
+   },
+   "dishesTopic": [
+    {
+     "name": "西西里奶酪卷",
+     "nameEn": "Cannoli",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西西里奶酪卷、卡布奇诺",
+    "Google reviewers often mention: Cannoli, Cappuccino"
+   ]
+  },
+  {
+   "id": "forno-francesco-casali",
+   "name": "Forno Francesco Casali",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "面包房",
+   "address": "Via Guinigi, 32, 55100 Lucca LU, Italy",
+   "lat": 43.8441798,
+   "lng": 10.5076666,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": true
+    },
+    {
+     "name": "烤猪肉奶酪丝夹饼",
+     "nameEn": "Schiacciata with porchetta",
+     "orig": "Schiacciata Con Porchetta E Stracc",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "玉米佛卡夏",
+     "nameEn": "Corn focaccia",
+     "orig": "Focaccia Di Mais",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "玉米粉佛卡夏",
+     "nameEn": "Cornmeal focaccia",
+     "orig": "Focaccia Con Farina Di Mais",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "全麦佛卡夏",
+     "nameEn": "Wholemeal focaccia",
+     "orig": "Focaccia Integrale",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bakery",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 332,
+    "checked": "2026-12",
+    "topics": [
+     "focaccia (150)",
+     "mortadella sandwich (14)",
+     "cornmeal focaccia (10)",
+     "stuffed focaccia (6)",
+     "friendly staff (35)",
+     "cantucci (4)",
+     "historic bakery (4)",
+     "homemade focaccia (2)",
+     "onion focaccia (2)",
+     "Forno Casali (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Forno%20Francesco%20Casali%20Via%20Guinigi%2C%2032%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Beautiful service and beautiful food."
+    ],
+    "quotesZh": [
+     "服务漂亮，菜也漂亮。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Forno%20Francesco%20Casali"
+   },
+   "dishesTopic": [
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：佛卡夏",
+    "Google reviewers often mention: Focaccia"
+   ]
+  },
+  {
+   "id": "forno-a-vapore-amedeo-giusti",
+   "name": "Forno a Vapore Amedeo Giusti",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "面包房",
+   "address": "Via Santa Lucia, 20, 55100 Lucca LU, Italy",
+   "lat": 43.8435394,
+   "lng": 10.5031778,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": true
+    },
+    {
+     "name": "卢卡茴香葡萄干面包",
+     "nameEn": "Buccellato",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力豆面包",
+     "nameEn": "Chocolate chip loaf",
+     "orig": "Pastry Loaf with Chocolate Chips",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "甜佛卡夏",
+     "nameEn": "Sweet focaccia",
+     "orig": "Focaccia Dolce",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bakery",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 586,
+    "checked": "2026-12",
+    "topics": [
+     "focaccia (139)",
+     "schiacciata (23)",
+     "great atmosphere (4)",
+     "hearth-baked focaccia (8)",
+     "sweet focaccia (7)",
+     "historic bakery (6)",
+     "Valdostana (9)",
+     "historic venue (9)",
+     "historic bakery (5)",
+     "savory focaccia (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Forno%20a%20Vapore%20Amedeo%20Giusti%20Via%20Santa%20Lucia%2C%2020%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Friendly service, good choice, tasty pizza and breads"
+    ],
+    "quotesZh": [
+     "服务友好，选择多，披萨和面包好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Forno%20a%20Vapore%20Amedeo%20Giusti"
+   },
+   "dishesTopic": [
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：佛卡夏",
+    "Google reviewers often mention: Focaccia"
+   ]
+  },
+  {
+   "id": "momo-gelati",
+   "name": "Momo Gelati",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "冰淇淋店",
+   "address": "Via della Fratta, 11, 55100 Lucca LU, Italy",
+   "lat": 43.8451487,
+   "lng": 10.5087288,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "冰蛋糕",
+     "nameEn": "Iced cake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "两球手工冰淇淋",
+     "nameEn": "Two scoops of gelato",
+     "orig": "Two Scoops Of Artisan Gelato",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "杯装巧克力碎冰淇淋",
+     "nameEn": "Stracciatella gelato",
+     "orig": "Stracciatella Gelato In A CUP",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "布里欧夹冰淇淋",
+     "nameEn": "Brioche with gelato",
+     "orig": "Brioche Mit Eis",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ice cream shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 258,
+    "checked": "2026-12",
+    "topics": [
+     "pistachio gelato (40)",
+     "indoor seating (7)",
+     "dark chocolate ice cream (9)",
+     "homemade gelato (3)",
+     "gluten-free crepes (2)",
+     "cherry gelato (2)",
+     "hazelnut ice cream (2)",
+     "cozy place to sit (3)",
+     "artisanal gelato (4)",
+     "non dairy options (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Momo%20Gelati%20Via%20della%20Fratta%2C%2011%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Delicious gelato and a nice cosy place to sit down.",
+     "Very very sweet staff and delicious ice cream with some unique flavors."
+    ],
+    "quotesZh": [
+     "冰淇淋好吃，有舒服的地方坐。",
+     "员工非常非常亲切，冰淇淋好吃，有特别口味。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Momo%20Gelati"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（258 条评价）",
+    "Google 4.8 (258 reviews)"
+   ]
+  },
+  {
+   "id": "brivido-dolce",
+   "name": "Brivido Dolce",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "冰淇淋店",
+   "address": "V. Sarzanese, 360, 55100 Lucca LU, Italy",
+   "lat": 43.8493094,
+   "lng": 10.4639196,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "珍珠奶茶",
+     "nameEn": "Bubble tea",
+     "must": false
+    },
+    {
+     "name": "开心果冰淇淋",
+     "nameEn": "Pistachio gelato",
+     "orig": "Gelato Pistacchio E",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ice cream shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 428,
+    "checked": "2026-12",
+    "topics": [
+     "semifreddo dessert (4)",
+     "yogurt (33)",
+     "cozy atmosphere (7)",
+     "generous portions (16)",
+     "artisanal ice cream (5)",
+     "friendly staff (29)",
+     "crepes (9)",
+     "dark chocolate (4)",
+     "bubble tea (2)",
+     "ice cream quality (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Brivido%20Dolce%20V.%20Sarzanese%2C%20360%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Very tasty own made ice creams."
+    ],
+    "quotesZh": [
+     "自制冰淇淋很好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Brivido%20Dolce"
+   },
+   "dishesTopic": [
+    {
+     "name": "珍珠奶茶",
+     "nameEn": "Bubble tea",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：珍珠奶茶",
+    "Google reviewers often mention: Bubble tea"
+   ]
+  },
+  {
+   "id": "rios-lucca",
+   "name": "Rios Lucca",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "Poke bar",
+   "address": "Viale Castruccio Castracani, 38, 55100 Lucca LU, Italy",
+   "lat": 43.8435738,
+   "lng": 10.5163865,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "珍珠奶茶",
+     "nameEn": "Bubble tea",
+     "must": true
+    },
+    {
+     "name": "包子",
+     "nameEn": "Bao",
+     "must": false
+    },
+    {
+     "name": "抹茶珍珠奶茶",
+     "nameEn": "Matcha bubble tea",
+     "orig": "Matcha Milk Tea and Tapioca",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "黑米寿司",
+     "nameEn": "Black rice sushi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "波奇碗",
+     "nameEn": "Poke",
+     "orig": "Pokè",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉碗",
+     "nameEn": "Chicken bowl",
+     "orig": "Bowle Chicken",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Poke bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 498,
+    "checked": "2026-12",
+    "topics": [
+     "bubble tea (35)",
+     "Milk tea (13)",
+     "bao (4)",
+     "shrimp ravioli (3)",
+     "mango punch (2)",
+     "poke restaurant (4)",
+     "fortune cookies (3)",
+     "Lucca (2)",
+     "friendly owners (2)",
+     "Variety of food (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Rios%20Lucca%20Viale%20Castruccio%20Castracani%2C%2038%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Delicious fresh ingredients, friendly service and great prices."
+    ],
+    "quotesZh": [
+     "食材新鲜好吃，服务友好，价格很好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Rios%20Lucca"
+   },
+   "dishesTopic": [
+    {
+     "name": "珍珠奶茶",
+     "nameEn": "Bubble tea",
+     "must": true
+    },
+    {
+     "name": "包子",
+     "nameEn": "Bao",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：珍珠奶茶、包子",
+    "Google reviewers often mention: Bubble tea, Bao"
+   ]
+  },
+  {
+   "id": "la-tana-del-boia",
+   "name": "La Tana del Boia",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒馆",
+   "address": "P.za San Michele, 37, 55100 Lucca LU, Italy",
+   "lat": 43.8429189,
+   "lng": 10.5032123,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": true
+    },
+    {
+     "name": "阿佩罗橙光",
+     "nameEn": "Aperol Spritz",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wine",
+     "orig": "Vino",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "冷肉与奶酪",
+     "nameEn": "Cured meats and cheese",
+     "orig": "Salumi E Formaggi",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "甜酒配脆饼",
+     "nameEn": "Sweet wine with biscotti",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pub",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1360,
+    "checked": "2026-12",
+    "topics": [
+     "cured meats (49)",
+     "sandwiches (152)",
+     "outdoor seating (7)",
+     "aperitif (39)",
+     "bruschetta (26)",
+     "outdoor seating (5)",
+     "craft beers (29)",
+     "charcuterie board (4)",
+     "Tuscan bread (3)",
+     "friendly managers (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Tana%20del%20Boia%20P.za%20San%20Michele%2C%2037%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Great place for wine and a plate of salami ham and cheese"
+    ],
+    "quotesZh": [
+     "喝酒配一盘萨拉米、火腿和奶酪的好地方。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20La%20Tana%20del%20Boia"
+   },
+   "dishesTopic": [
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：三明治",
+    "Google reviewers often mention: Sandwiches"
+   ]
+  },
+  {
+   "id": "rios-lucca-santanna-pok-sush",
+   "name": "Rios Lucca-Sant‘Anna (Poké",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "Poke bar",
+   "address": "Viale G. Puccini, 395, 55100 Lucca LU, Italy",
+   "lat": 43.8439618,
+   "lng": 10.486611,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "包子",
+     "nameEn": "Bao",
+     "must": false
+    },
+    {
+     "name": "鸡肉波奇碗",
+     "nameEn": "Chicken poke",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鞑靼卷饼",
+     "nameEn": "Tartare burrito",
+     "orig": "Tartar Burrito",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Poke bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 169,
+    "checked": "2026-12",
+    "topics": [
+     "bao (3)",
+     "sushi burrito (3)",
+     "fast staff (9)",
+     "choice of toppings (3)",
+     "extensive menu (5)",
+     "relaxing place (2)",
+     "quick food (2)",
+     "cozy place (3)",
+     "custom poke (2)",
+     "friendly owner (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Rios%20Lucca-Sant%E2%80%98Anna%20%28Pok%C3%A9%20Viale%20G.%20Puccini%2C%20395%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Really good tasty food, freshly cooked, hot and delicious."
+    ],
+    "quotesZh": [
+     "菜真的很好吃，现做的，热乎美味。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Rios%20Lucca-Sant%E2%80%98Anna%20%28Pok%C3%A9"
+   },
+   "dishesTopic": [
+    {
+     "name": "包子",
+     "nameEn": "Bao",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：包子",
+    "Google reviewers often mention: Bao"
+   ]
+  },
+  {
+   "id": "ghianda-vineria",
+   "name": "Ghianda Vineria",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Via V. Veneto, 62, 55100 Lucca LU, Italy",
+   "lat": 43.840286,
+   "lng": 10.5017765,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "什锦冷切拼盘",
+     "nameEn": "Mixed cured-meat board",
+     "orig": "Tagliere Misto",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "白葡萄酒配开胃拼盘",
+     "nameEn": "White wine and appetisers",
+     "orig": "White Wine and Appetizer Platter",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冷肉奶酪拼盘",
+     "nameEn": "Cured meat & cheese board",
+     "orig": "Tagliere Di Salumi E Formaggi",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "红葡萄酒",
+     "nameEn": "Red wine",
+     "orig": "Rdeče Vino",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 125,
+    "checked": "2026-12",
+    "topics": [
+     "wine selection (28)",
+     "aperitif (20)",
+     "knowledgeable staff (16)",
+     "wine bar (11)",
+     "pinsas (2)",
+     "Italian wines (3)",
+     "local wine (4)",
+     "vegan options (4)",
+     "welcoming owners (3)",
+     "chalice (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ghianda%20Vineria%20Via%20V.%20Veneto%2C%2062%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Cracking wine bar, great staff, lovely food, thoroughly recommend.",
+     "Served generous wine servings 😉, accompanied with some tasty snacks."
+    ],
+    "quotesZh": [
+     "很棒的葡萄酒吧，员工好，菜可爱，强烈推荐。",
+     "酒倒得很足 😉，还配了好吃的小食。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Ghianda%20Vineria"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "franklin-33-lucca",
+   "name": "Franklin 33 Lucca",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Via S. Giorgio, 43, 55100 Lucca LU, Italy",
+   "lat": 43.844935,
+   "lng": 10.5020204,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktail",
+     "must": true
+    },
+    {
+     "name": "柠檬樱桃酒鸡尾酒",
+     "nameEn": "Lemon and maraschino cocktail",
+     "orig": "Fresh Lemon Juice Maraschino Lique",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "尼格罗尼",
+     "nameEn": "Negroni",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌鸡尾酒",
+     "nameEn": "Messico e nuvole",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Pisco Sour",
+     "nameEn": "Pisco sour",
+     "must": false
+    },
+    {
+     "name": "伏特加汤力",
+     "nameEn": "Vodka tonic",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 769,
+    "checked": "2026-12",
+    "topics": [
+     "cocktail (243)",
+     "aperitif (21)",
+     "retro style (8)",
+     "pisco sour (2)",
+     "cozy place (15)",
+     "friendly staff (16)",
+     "mezzanine (2)",
+     "sophisticated cocktails (10)",
+     "center of Lucca (2)",
+     "helpful staff (12)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Franklin%2033%20Lucca%20Via%20S.%20Giorgio%2C%2043%2C%2055100%20Lucca%20LU%2C%20Italy",
+    "quotes": [
+     "Very cool place to have a craft cocktail, reasonable prices."
+    ],
+    "quotesZh": [
+     "喝精酿鸡尾酒很酷的地方，价格合理。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%A2%E5%8D%A1%20Franklin%2033%20Lucca"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktail",
+     "must": true
+    },
+    {
+     "name": "Pisco Sour",
+     "nameEn": "Pisco sour",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒、Pisco Sour",
+    "Google reviewers often mention: Cocktail, Pisco sour"
+   ]
+  }
+ ]
+}
