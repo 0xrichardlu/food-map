@@ -321,7 +321,7 @@ D = {
  'kremsnita': ('布莱德奶油蛋糕', 'Kremšnita', '🍰', '香草奶油与鲜奶油的千层方块。', 'Bled-style custard cream slice.', ['kremšnita', 'kremsnita', 'cream cake', 'cream slice', '奶油蛋糕']),
  'fishchips': ('炸鱼薯条', 'Fish & chips', '🐟', '啤酒面糊炸鳕鱼，配粗薯条、豌豆泥和麦芽醋。', 'Battered cod with chips, mushy peas and malt vinegar.', ['fish and chips', 'fish & chips', 'fish n chips', 'chippy', 'chipper', '炸鱼薯条']),
  'sundayroast': ('周日烤肉', 'Sunday roast', '🥩', '酒馆周日的烤牛肉、约克郡布丁和肉汁。', 'Roast beef, Yorkshire pudding and gravy at the pub.', ['sunday roast', 'roast beef', 'yorkshire pudding', 'roast dinner', '周日烤肉']),
- 'fullenglish': ('英式全套早餐', 'Full English', '🍳', '煎蛋、培根、香肠、焗豆、黑布丁。', 'Eggs, bacon, sausage, beans and black pudding.', ['full english', 'english breakfast', 'fry up', 'full breakfast', '英式早餐']),
+ 'fullenglish': ('英式全套早餐', 'Full English', '🍳', '煎蛋、培根、香肠、焗豆、黑布丁。', 'Eggs, bacon, sausage, beans and black pudding.', ['full english', 'english breakfast', 'full scottish', 'scottish breakfast', 'fry up', 'full breakfast', '英式早餐']),
  'afternoontea': ('下午茶', 'Afternoon tea', '🫖', '三层架上的司康、凝脂奶油和小三明治。', 'Scones, clotted cream and finger sandwiches.', ['afternoon tea', 'cream tea', 'scone', 'high tea', '下午茶', '司康']),
  'pie': ('英式肉派', 'Pies', '🥧', '牛肉腰子派、伦敦东区的派和土豆泥。', 'Steak pies and East End pie & mash.', ['pie and mash', 'pie & mash', 'steak pie', 'pie', 'sausage roll', '肉派']),
  'curry_uk': ('英式咖喱', 'British curry', '🍛', '咖喱几乎是英国国民菜，提卡马萨拉就诞生在这里。', 'Tikka masala and the curry house tradition.', ['curry', 'tikka masala', 'balti', 'biryani', 'dishoom', '咖喱']),
