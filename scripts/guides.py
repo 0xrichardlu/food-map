@@ -375,6 +375,21 @@ D = {
  'casoncelli': ('贝加莫饺子', 'Casoncelli', '🥟', '黄油鼠尾草淋的肉馅饺子。', 'Meat ravioli with butter and sage.', ['casoncelli', 'casonsei', '饺子']),
  'polenta': ('玉米糊', 'Polenta', '🌽', '伦巴第山区主食，配炖肉或奶酪。', 'Polenta with stews or cheese.', ['polenta', 'taragna', '玉米糊']),
  'polentaosei': ('玉米糊小鸟蛋糕', 'Polenta e osei', '🐤', '贝加莫特色杏仁糖小鸟蛋糕。', 'Bergamo\'s marzipan bird cake.', ['polenta e osei', 'osei']),
+ 'parmigiano': ('帕玛森奶酪与帕尔马火腿', 'Parmigiano & prosciutto', '🧀', '帕尔马本地的陈年帕玛森和风干火腿拼盘。', 'Aged Parmigiano Reggiano and Prosciutto di Parma.', ['parmigiano', 'parmesan', 'prosciutto', 'parma ham', 'culatello', '帕玛森', '火腿']),
+ 'anolini': ('帕尔马小饺子 Anolini', 'Anolini in brodo', '🥟', '炖牛肉馅小圆饺，泡在清汤里吃。', 'Small stuffed pasta served in broth.', ['anolini', 'cappelletti', 'tortelli', 'tortelli d\'erbetta', '饺子']),
+ 'tortafritta': ('炸面包 Torta fritta', 'Torta fritta / gnocco fritto', '🥟', '炸得鼓起的面饼，配火腿冷肉一起吃。', 'Puffy fried dough eaten with cured meats.', ['torta fritta', 'gnocco fritto', 'gnocco', 'tigelle', 'crescentine', '炸面包', '炸面饼']),
+ 'balsamico': ('摩德纳黑醋', 'Aceto balsamico', '🍇', '传统陈年黑醋，滴在帕玛森、草莓甚至冰淇淋上。', 'Traditional aged balsamic, on cheese, fruit or gelato.', ['balsamic', 'balsamico', '黑醋', '香醋']),
+ 'tortellini_mo': ('摩德纳饺子 Tortellini', 'Tortellini', '🥟', '肉馅小饺子泡清汤，或奶油焗。', 'Tiny meat-filled pasta in broth or cream.', ['tortellini', 'tortelloni', '饺子']),
+ 'pici': ('锡耶纳粗面 Pici', 'Pici', '🍝', '手搓的粗意面，配蒜香番茄或野猪肉酱。', 'Hand-rolled thick pasta, with garlic-tomato or wild boar ragù.', ['pici', '粗面', 'cinghiale', 'wild boar', '野猪']),
+ 'panforte': ('锡耶纳硬糕 Panforte', 'Panforte & ricciarelli', '🍪', '香料坚果硬糕和杏仁软饼干。', 'Spiced nut cake and soft almond biscuits.', ['panforte', 'ricciarelli', 'cantucci', '杏仁饼']),
+ 'cecina': ('鹰嘴豆薄饼 Cecina', 'Cecina', '🥞', '比萨街头的鹰嘴豆粉烤饼，夹在佛卡夏里吃。', 'Chickpea flatbread, often stuffed in focaccia.', ['cecina', 'farinata', 'torta di ceci', '鹰嘴豆']),
+ 'gnocchisorr': ('索伦托焗团子', 'Gnocchi alla sorrentina', '🍅', '番茄马苏里拉焗土豆团子，陶碗上桌。', 'Potato gnocchi baked with tomato and mozzarella.', ['gnocchi', 'sorrentina', '团子', '土豆团子']),
+ 'limone': ('柠檬与柠檬酒', 'Lemons & limoncello', '🍋', '索伦托大柠檬做的柠檬酒、柠檬蛋糕和柠檬雪葩。', 'Limoncello, delizia al limone and lemon sorbet.', ['limoncello', 'limone', 'lemon', 'delizia', '柠檬']),
+ 'seafood_amalfi': ('海边海鲜', 'Seafood by the sea', '🐟', '蛤蜊面、炸海鲜和当日鲜鱼。', 'Spaghetti alle vongole, fried seafood and catch of the day.', ['vongole', 'clams', 'frittura', 'pesce', 'seafood', 'fish', '海鲜', '蛤蜊']),
+ 'tortillitas': ('炸虾饼 Tortillitas', 'Tortillitas de camarones', '🦐', '加的斯的小虾薄脆煎饼。', 'Crispy shrimp fritters from Cádiz.', ['tortillita', 'camarones', 'shrimp fritter', '虾饼']),
+ 'atun': ('红金枪鱼 Almadraba', 'Almadraba tuna', '🐟', '加的斯定置网捕的大西洋红金枪鱼，烤、生吃都行。', 'Bluefin tuna from the traditional almadraba.', ['atún', 'atun', 'tuna', 'almadraba', '金枪鱼']),
+ 'ternasco': ('阿拉贡烤羔羊 Ternasco', 'Ternasco de Aragón', '🐑', '烤乳羊排配土豆，萨拉戈萨招牌。', 'Roast suckling lamb with potatoes.', ['ternasco', 'cordero', 'lamb', '羊', '羔羊']),
+ 'tapas_zgz': ('El Tubo 小吃街', 'Tapas in El Tubo', '🍢', '老城 El Tubo 小巷里一家家吃小吃。', 'Tapas crawl through the El Tubo lanes.', ['tapas', 'tapa', 'pincho', 'pintxo', '小吃']),
  'tordelli': ('卢卡肉馅饺', 'Tordelli lucchesi', '🥟', '肉酱浇的卢卡大饺子。', 'Meat-filled pasta with ragù.', ['tordell', 'tortelli', '饺子']),
  'buccellato': ('茴香葡萄干面包', 'Buccellato', '🍞', '卢卡的环形甜面包。', 'Lucca\'s ring-shaped sweet bread.', ['buccellato', 'taddeucci']),
  'farro': ('斯佩尔特小麦汤', 'Farro soup', '🥣', '加尔法尼亚纳的斯佩尔特小麦汤。', 'Garfagnana spelt soup.', ['farro', 'zuppa di farro', 'spelt', 'garmugia']),
@@ -479,6 +494,13 @@ city('palermo', '西西里街头小吃之都：炸饭团、奶酪卷、鹰嘴豆
 city('cagliari', '撒丁岛首府：撒丁饺子、鱼子干意面、烤乳猪和蜂蜜奶酪饼。', 'Culurgiones, bottarga, porceddu and seadas.', ['culurgiones', 'bottarga', 'porceddu', 'seadas', 'gelato'])
 city('bergamo', '贝加莫：黄油鼠尾草饺子、玉米糊和小鸟蛋糕。', 'Casoncelli, polenta and polenta e osei.', ['casoncelli', 'polenta', 'polentaosei', 'aperitivo', 'gelato'])
 city('lucca', '卢卡：肉馅大饺子、小麦汤和茴香葡萄干面包。', 'Tordelli, farro soup and buccellato.', ['tordelli', 'farro', 'buccellato', 'bistecca', 'gelato'])
+city('parma', '帕尔马：火腿、帕玛森、清汤小饺子和炸面包。', 'Prosciutto, Parmigiano, anolini and torta fritta.', ['parmigiano', 'anolini', 'tortafritta', 'gelato'])
+city('modena', '摩德纳：黑醋、肉馅小饺子和炸面饼。', 'Balsamic, tortellini and gnocco fritto.', ['balsamico', 'tortellini_mo', 'tortafritta', 'gelato'])
+city('siena', '锡耶纳：手搓粗面、野猪肉酱、面包汤和香料硬糕。', 'Pici, wild boar, ribollita and panforte.', ['pici', 'ribollita', 'bistecca', 'panforte', 'gelato'])
+city('pisa', '比萨：鹰嘴豆薄饼、托斯卡纳家常菜和冰淇淋。', 'Cecina, Tuscan home cooking and gelato.', ['cecina', 'ribollita', 'bistecca', 'gelato'])
+city('sorrento', '索伦托：焗团子、柠檬酒、海鲜和冰淇淋。', 'Gnocchi alla sorrentina, limoncello, seafood and gelato.', ['gnocchisorr', 'limone', 'seafood_amalfi', 'gelato'])
+city('cadiz', '加的斯：炸小鱼、炸虾饼和红金枪鱼。', 'Fried fish, shrimp fritters and almadraba tuna.', ['pescaito', 'tortillitas', 'atun', 'jamon'])
+city('zaragoza', '萨拉戈萨：烤羔羊和 El Tubo 小吃街。', 'Ternasco lamb and tapas in El Tubo.', ['ternasco', 'tapas_zgz', 'jamon'])
 city('genova', '热那亚：青酱特飞面、佛卡夏、鹰嘴豆薄饼和炸海鲜。', 'Pesto, focaccia, farinata and fried seafood.', ['pesto', 'focaccia_ge', 'farinata', 'frittomisto_ge', 'gelato'])
 city('catania', '卡塔尼亚：诺尔玛茄子面、尖顶炸饭团、马肉烧烤和冰沙。', 'Pasta alla Norma, arancini, horse meat and granita.', ['norma', 'arancini_ct', 'horsemeat', 'granita', 'cannoli'])
 city('bari', '巴里：猫耳朵面、番茄佛卡夏、生海鲜和炸面饺。', 'Orecchiette, focaccia barese and raw seafood.', ['orecchiette', 'focaccia_ba', 'crudo_ba', 'gelato'])
