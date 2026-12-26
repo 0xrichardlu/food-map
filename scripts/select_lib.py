@@ -143,8 +143,8 @@ _NEW_MORE = {
  'AT': {
   'wien': ('维也纳', 'Vienna', 48.2082, 16.3738, 7, [(1010, 1230)], 'WIE', 100, ['vienna/wien']),
   'salzburg': ('萨尔茨堡', 'Salzburg', 47.8095, 13.0550, 4, [(5020, 5026)], 'SBG', 50, ['salzburg-region/salzburg']),
-  'innsbruck': ('因斯布鲁克', 'Innsbruck', 47.2692, 11.4041, 4, [(6020, 6080)], 'TIR', 40, ['tirol/innsbruck']),
-  'graz': ('格拉茨', 'Graz', 47.0707, 15.4395, 4, [(8010, 8055)], 'STM', 40, ['steiermark/graz']),
+  'innsbruck': ('因斯布鲁克', 'Innsbruck', 47.2692, 11.4041, 4, [(6020, 6080)], 'TIR', 40, []),
+  'graz': ('格拉茨', 'Graz', 47.0707, 15.4395, 4, [(8010, 8055)], 'STM', 40, []),
  },
 }
 STATES.update({
@@ -159,5 +159,6 @@ STATES.update({
 for _c, _blk in _NEW_MORE.items():
     for _id, (_zh, _en, _lat, _lng, _r, _plz, _st, _cap, _slugs) in _blk.items():
         CENTERS[_id] = (_lat, _lng, _r); CITY_NAMES[_id] = (_zh, _en); PLZ[_id] = _plz
-        STATE[_id] = _st; CAP[_id] = _cap; MICHELIN_SLUGS[_id] = _slugs; COUNTRY[_id] = _c
+        STATE[_id] = _st; CAP[_id] = _cap; COUNTRY[_id] = _c
+        if _slugs: MICHELIN_SLUGS[_id] = _slugs
 POSTCODE_DIGITS = {'DE': 5, 'FR': 5, 'IT': 5, 'ES': 5, 'NL': 4, 'BE': 4, 'CH': 4, 'AT': 4}
