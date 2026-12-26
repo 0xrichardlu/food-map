@@ -1,0 +1,4021 @@
+{
+ "id": "bath",
+ "name": "巴斯",
+ "nameEn": "Bath",
+ "state": "SOM",
+ "country": "GB",
+ "updated": "2026-12-22",
+ "minRating": 4.0,
+ "sources": [
+  "Google Maps",
+  "MICHELIN Guide 2026"
+ ],
+ "shops": [
+  {
+   "id": "m-olive-tree",
+   "name": "Olive Tree Restaurant",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "The Queensberry hotel, 4-7 Russell St, Bath BA1 2QF, United Kingdom",
+   "lat": 51.3871231,
+   "lng": -2.3630161,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "龙虾",
+     "nameEn": "Lobster",
+     "must": true
+    },
+    {
+     "name": "六道品鉴菜单",
+     "nameEn": "Six-course tasting menu",
+     "orig": "6 Tastings Menu",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "手工面包配风味黄油",
+     "nameEn": "Bread with flavoured butter",
+     "orig": "Artisan Bread with Flavoured Butter",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸭肉配甜菜、金橘和菊苣",
+     "nameEn": "Duck with beetroot, kumquat and chicory",
+     "orig": "Duck Beetroot Kumquat and Chicory",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 465,
+    "checked": "2026-12",
+    "topics": [
+     "michelin star (58)",
+     "tasting menu (87)",
+     "veal sweetbread (14)",
+     "wine pairing (43)",
+     "vegetarian tasting menu (17)",
+     "6 Tastings Menu (11)",
+     "monkfish (8)",
+     "spelt (6)",
+     "lobster (9)",
+     "sommelier (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Olive%20Tree%20Restaurant%20The%20Queensberry%20hotel%2C%204-7%20Russell%20St%2C%20Bath%20BA1%202QF%2C%20United%20Kingdom",
+    "quotes": [
+     "Lovely food and service, warm atmosphere, memorable dishes!",
+     "The staff were extremely helpful with menu choices and made you feel welcome."
+    ],
+    "quotesZh": [
+     "菜和服务都可爱，氛围温暖，菜令人难忘！",
+     "员工在点菜上非常热心，让人宾至如归。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Olive%20Tree%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "龙虾",
+     "nameEn": "Lobster",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：品鉴套餐、龙虾",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu, Lobster"
+   ]
+  },
+  {
+   "id": "m-the-chequers",
+   "name": "The Chequers",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "传统料理",
+   "address": "50 Rivers St, Bath BA1 2QA, United Kingdom",
+   "lat": 51.3875002,
+   "lng": -2.3649613,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "五花肉",
+     "nameEn": "Pork belly",
+     "must": true
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "must": true
+    },
+    {
+     "name": "分享周日烤肉",
+     "nameEn": "Sharing roast",
+     "orig": "The Sharing Roast",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "太妃布丁",
+     "nameEn": "Sticky toffee pudding",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鹿肉",
+     "nameEn": "Venison",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "羊肉",
+     "nameEn": "Lamb",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林必比登",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林必比登 2026",
+   "en": {
+    "cuisine": "Traditional",
+    "note": "MICHELIN Bib Gourmand 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Bib Gourmand 2026"
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 874,
+    "checked": "2026-12",
+    "topics": [
+     "sunday roast (136)",
+     "cheesy leeks (11)",
+     "pork belly (11)",
+     "beef roast (10)",
+     "Sticky Toffee Pudding (11)",
+     "gastro pub (10)",
+     "monkfish (6)",
+     "scallops (13)",
+     "Yorkshire pudding (7)",
+     "Sirloin Steak (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Chequers%2050%20Rivers%20St%2C%20Bath%20BA1%202QA%2C%20United%20Kingdom",
+    "quotes": [
+     "Top dinning great staff great atmosphere brilliant beer quality food",
+     "Spicy lentil main dish good portion, tasty."
+    ],
+    "quotesZh": [
+     "顶级用餐，员工好，氛围好，啤酒出色，菜有品质",
+     "辣扁豆主菜分量足，好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20The%20Chequers"
+   },
+   "dishesTopic": [
+    {
+     "name": "五花肉",
+     "nameEn": "Pork belly",
+     "must": true
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林必比登，谷歌评论常提到：五花肉、扇贝",
+    "MICHELIN Bib Gourmand 2026. Google reviewers often mention: Pork belly, Scallops"
+   ]
+  },
+  {
+   "id": "m-beckford-canteen",
+   "name": "Beckford Canteen",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "现代英国菜",
+   "address": "11-12 Bartlett St, Bath BA1 2QZ, United Kingdom",
+   "lat": 51.3854013,
+   "lng": -2.3616349,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鹿肉",
+     "nameEn": "Venison",
+     "must": true
+    },
+    {
+     "name": "周日烤肉",
+     "nameEn": "Sunday roast",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤牛肉",
+     "nameEn": "Roast Beef",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "洋蓟意式饺子",
+     "nameEn": "Artichoke ravioli",
+     "orig": "Ravioli Artichoke",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤猪肉",
+     "nameEn": "Roast pork",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Modern British",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 340,
+    "checked": "2026-12",
+    "topics": [
+     "confit potatoes (13)",
+     "celeriac main (5)",
+     "outdoor seating (5)",
+     "cauliflower cheese (7)",
+     "ham hock terrine (3)",
+     "venison (9)",
+     "Yorkshire pudding (6)",
+     "roast pork (3)",
+     "cardamom ice cream (2)",
+     "chocolate fondant (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Beckford%20Canteen%2011-12%20Bartlett%20St%2C%20Bath%20BA1%202QZ%2C%20United%20Kingdom",
+    "quotes": [
+     "A lovely selection of seasonal plates, accompanied by a fab drinks menu too.",
+     "Amazing experience, Michelin star quality food and service."
+    ],
+    "quotesZh": [
+     "时令小盘菜选择很棒，酒水单也很赞。",
+     "很棒的体验，米其林星级水准的菜和服务。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Beckford%20Canteen"
+   },
+   "dishesTopic": [
+    {
+     "name": "鹿肉",
+     "nameEn": "Venison",
+     "must": true
+    },
+    {
+     "name": "烤猪肉",
+     "nameEn": "Roast pork",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：鹿肉、烤猪肉",
+    "MICHELIN Selected 2026. Google reviewers often mention: Venison, Roast pork"
+   ]
+  },
+  {
+   "id": "m-upstairs-at-landrace",
+   "name": "Upstairs at Landrace",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "地中海菜",
+   "address": "FIRST FLOOR, 59 Walcot St, Bath BA1 5BN, United Kingdom",
+   "lat": 51.3858428,
+   "lng": -2.3599386,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "小牛排配根菜泥与紫甘蓝",
+     "nameEn": "Veal chop with root mash and kale",
+     "orig": "Veal Chop Bashed Roots Purple Kale",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "宽带面",
+     "nameEn": "Pappardelle",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    },
+    {
+     "name": "酸种面包",
+     "nameEn": "Sourdough",
+     "must": false
+    },
+    {
+     "name": "多宝鱼",
+     "nameEn": "Turbot",
+     "must": false
+    },
+    {
+     "name": "肉冻",
+     "nameEn": "Terrine",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Mediterranean",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 289,
+    "checked": "2026-12",
+    "topics": [
+     "homemade bread (2)",
+     "cheddar fritters (7)",
+     "ragu (8)",
+     "sourdough (7)",
+     "custard tart with rhubarb (3)",
+     "monkfish (4)",
+     "seasonal menu (16)",
+     "local ingredients (12)",
+     "turbot (2)",
+     "anchovies (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Upstairs%20at%20Landrace%20FIRST%20FLOOR%2C%2059%20Walcot%20St%2C%20Bath%20BA1%205BN%2C%20United%20Kingdom",
+    "quotes": [
+     "Consistently high quality food, coffee and baked goods and the best service."
+    ],
+    "quotesZh": [
+     "菜、咖啡和烘焙一直高品质，服务最好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Upstairs%20at%20Landrace"
+   },
+   "dishesTopic": [
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    },
+    {
+     "name": "酸种面包",
+     "nameEn": "Sourdough",
+     "must": false
+    },
+    {
+     "name": "多宝鱼",
+     "nameEn": "Turbot",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：自制面包、酸种面包、多宝鱼",
+    "MICHELIN Selected 2026. Google reviewers often mention: Homemade bread, Sourdough, Turbot"
+   ]
+  },
+  {
+   "id": "the-raven",
+   "name": "The Raven",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "酒馆",
+   "address": "7 Queen St, Bath BA1 1HE, United Kingdom",
+   "lat": 51.3831601,
+   "lng": -2.3619316,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "农夫午餐拼盘",
+     "nameEn": "Ploughman's lunch",
+     "orig": "The Ploughman's",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "艾尔红洋葱",
+     "nameEn": "Ale & red onion",
+     "orig": "Raven Ale & Red Onion",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pub",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 5423,
+    "checked": "2026-12",
+    "topics": [
+     "pies (582)",
+     "steak pie (25)",
+     "upstairs seating (8)",
+     "pie and mash (71)",
+     "real ales (109)",
+     "outdoor seating (14)",
+     "meat pies (42)",
+     "seating areas (6)",
+     "traditional pub (69)",
+     "venison pie (15)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Raven%207%20Queen%20St%2C%20Bath%20BA1%201HE%2C%20United%20Kingdom",
+    "quotes": [
+     "Excellent choice if food, beer & cider, great service and wonderful atmosphere"
+    ],
+    "quotesZh": [
+     "吃的、啤酒和苹果酒选择都很棒，服务好，氛围好"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20The%20Raven"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（5,423 条评价）",
+    "Google 4.7 (5,423 reviews)"
+   ]
+  },
+  {
+   "id": "the-star-inn",
+   "name": "The Star Inn",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "酒馆",
+   "address": "23 Guinea Ln, Bath BA1 5NA, United Kingdom",
+   "lat": 51.3878546,
+   "lng": -2.3600992,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "巴斯淡色艾尔",
+     "nameEn": "Bass ale",
+     "orig": "Bass",
+     "must": true,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pub",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 709,
+    "checked": "2026-12",
+    "topics": [
+     "real ales (13)",
+     "traditional pub (42)",
+     "no music (3)",
+     "cosy interior (6)",
+     "live music (3)",
+     "pint of bass (4)",
+     "heritage interior (4)",
+     "dark wood panelling (3)",
+     "small rooms (6)",
+     "pickled eggs (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Star%20Inn%2023%20Guinea%20Ln%2C%20Bath%20BA1%205NA%2C%20United%20Kingdom",
+    "quotes": [
+     "Lovely old fashioned pub with friendly staff, good beer and a cosy atmosphere.",
+     "Friendly service and great coffee and food."
+    ],
+    "quotesZh": [
+     "可爱的老式酒馆，员工友好，啤酒好，氛围温馨。",
+     "服务友好，咖啡和菜都很棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20The%20Star%20Inn"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（709 条评价）",
+    "Google 4.7 (709 reviews)"
+   ]
+  },
+  {
+   "id": "bath-cider-house",
+   "name": "Bath Cider House",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "酒馆",
+   "address": "7 Bladud Buildings, Bath BA1 5LS, United Kingdom",
+   "lat": 51.3854575,
+   "lng": -2.360424,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "披萨",
+     "nameEn": "Pizza",
+     "must": true
+    },
+    {
+     "name": "芝士蒜香面包",
+     "nameEn": "Cheesy garlic bread",
+     "orig": "14 Cheesy Garlic Bread",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烧烤披萨",
+     "nameEn": "BBQ pizza",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝士披萨",
+     "nameEn": "Cheese pizza",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自酿苹果酒",
+     "nameEn": "House cider",
+     "orig": "Our Cider",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pub",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 608,
+    "checked": "2026-12",
+    "topics": [
+     "cider selection (106)",
+     "cider house (17)",
+     "watching sport (4)",
+     "cider tasters (5)",
+     "pizza (151)",
+     "blueberry cider (3)",
+     "pub quiz (5)",
+     "gluten free pizza (3)",
+     "rhubarb cider (3)",
+     "pizza crust (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bath%20Cider%20House%207%20Bladud%20Buildings%2C%20Bath%20BA1%205LS%2C%20United%20Kingdom",
+    "quotes": [
+     "Pizzas are yummy and a great selection of ciders.",
+     "Place is class, service good, food good and atmosphere is class."
+    ],
+    "quotesZh": [
+     "披萨好吃，苹果酒选择很多。",
+     "很有格调的地方，服务好，菜好，氛围好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Bath%20Cider%20House"
+   },
+   "dishesTopic": [
+    {
+     "name": "披萨",
+     "nameEn": "Pizza",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：披萨",
+    "Google reviewers often mention: Pizza"
+   ]
+  },
+  {
+   "id": "the-claremont",
+   "name": "The Claremont",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "酒馆",
+   "address": "5 Claremont Rd, Bath BA1 6EH, United Kingdom",
+   "lat": 51.3950353,
+   "lng": -2.3529303,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "披萨",
+     "nameEn": "Pizza",
+     "must": true
+    },
+    {
+     "name": "蒜香披萨",
+     "nameEn": "Garlic pizza",
+     "orig": "The Garlic Pizza",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "周日烤肉",
+     "nameEn": "Sunday roast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸鱼薯条",
+     "nameEn": "Fish and Chips",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "现烤羊肉",
+     "nameEn": "Roast lamb",
+     "orig": "Freshly Roasted Lamb",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pub",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 308,
+    "checked": "2026-12",
+    "topics": [
+     "pizza (99)",
+     "pub quiz (5)",
+     "outdoor seating (8)",
+     "helpful landlord (9)",
+     "gluten free pizza (3)",
+     "board games (5)",
+     "local ingredients (7)",
+     "sunday roast (8)",
+     "friendly team (9)",
+     "fresh pizza (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Claremont%205%20Claremont%20Rd%2C%20Bath%20BA1%206EH%2C%20United%20Kingdom",
+    "quotes": [
+     "Great pizza and a good selection of well kept beers.",
+     "Lovely pu nice food reasonably priced been refurbished nice staff funky place"
+    ],
+    "quotesZh": [
+     "披萨很棒，啤酒选择不错，保存得好。",
+     "可爱的酒馆，菜好，价格合理，刚翻新过，员工好，很有个性"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20The%20Claremont"
+   },
+   "dishesTopic": [
+    {
+     "name": "披萨",
+     "nameEn": "Pizza",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：披萨",
+    "Google reviewers often mention: Pizza"
+   ]
+  },
+  {
+   "id": "the-pump-room-restaurant",
+   "name": "The Pump Room Restaurant",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "英格兰菜",
+   "address": "Searcys at the Pump Room, Stall St, Bath BA1 1LZ, United Kingdom",
+   "lat": 51.3812455,
+   "lng": -2.3598326,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "巧克力蛋糕配比利时巧克力酱",
+     "nameEn": "Chocolate cake with Belgian sauce",
+     "orig": "Chocolate Cake with Rich Belgian S",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烟熏三文鱼班尼迪克蛋",
+     "nameEn": "Eggs Benedict with smoked salmon",
+     "orig": "Eggs Benedict Mit Räucherlachs",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "手指三明治",
+     "nameEn": "Finger sandwiches",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "禧年下午茶",
+     "nameEn": "Jubilee afternoon tea",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "English",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 2377,
+    "checked": "2026-12",
+    "topics": [
+     "afternoon tea (509)",
+     "pianist (172)",
+     "live music (105)",
+     "view of roman baths (16)",
+     "scones (115)",
+     "jane austen tea (56)",
+     "live classical music (26)",
+     "bath bun (14)",
+     "live piano music (40)",
+     "vegan afternoon tea (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Pump%20Room%20Restaurant%20Searcys%20at%20the%20Pump%20Room%2C%20Stall%20St%2C%20Bath%20BA1%201LZ%2C%20United%20Kingdom",
+    "quotes": [
+     "Great atmosphere, live piano, Perfect service and polite staff Food was tasty.",
+     "Beautiful dining room, top notch service, delicious food, relaxing ambiance."
+    ],
+    "quotesZh": [
+     "氛围好，有现场钢琴，服务完美，员工礼貌，菜好吃。",
+     "餐厅漂亮，服务一流，菜好吃，氛围放松。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20The%20Pump%20Room%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（2,377 条评价）",
+    "Google 4.6 (2,377 reviews)"
+   ]
+  },
+  {
+   "id": "the-salamander",
+   "name": "The Salamander",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "酒馆",
+   "address": "3 John St, Bath BA1 2JL, United Kingdom",
+   "lat": 51.3834576,
+   "lng": -2.3621072,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "五花肉",
+     "nameEn": "Pork belly",
+     "must": true
+    },
+    {
+     "name": "小份炸鱼薯条",
+     "nameEn": "Small fish and chips",
+     "orig": "Small Fish and Chipa",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "周日烤牛肉",
+     "nameEn": "Sunday roast beef",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉汉堡",
+     "nameEn": "Beef Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巴斯艾尔",
+     "nameEn": "Bath Ales Gem",
+     "orig": "Bath Ales Gem Beer",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pub",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1466,
+    "checked": "2026-12",
+    "topics": [
+     "ales (73)",
+     "cider selection (32)",
+     "upstairs seating (4)",
+     "sunday roast (60)",
+     "gluten free options (25)",
+     "pork belly (10)",
+     "sausage roll (6)",
+     "Bath Ales (6)",
+     "real ales (12)",
+     "hake (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Salamander%203%20John%20St%2C%20Bath%20BA1%202JL%2C%20United%20Kingdom",
+    "quotes": [
+     "The onion rings were crispy, beef burger was juicy, and packed full of flavour.",
+     "Smaller options on all main meals - highly recommend pork belly bites!"
+    ],
+    "quotesZh": [
+     "洋葱圈酥脆，牛肉汉堡多汁，味道浓郁。",
+     "所有主菜都有小份选择——强烈推荐五花肉小食！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20The%20Salamander"
+   },
+   "dishesTopic": [
+    {
+     "name": "五花肉",
+     "nameEn": "Pork belly",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：五花肉",
+    "Google reviewers often mention: Pork belly"
+   ]
+  },
+  {
+   "id": "the-bell-inn",
+   "name": "The Bell Inn",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "酒馆",
+   "address": "103 Walcot St, Bath BA1 5BW, United Kingdom",
+   "lat": 51.3875431,
+   "lng": -2.3593016,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "虾片",
+     "nameEn": "Prawn crackers",
+     "orig": "Shrimp Chips",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "火腿披萨",
+     "nameEn": "Ham pizza",
+     "orig": "Hamazing Pizza",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pub",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1301,
+    "checked": "2026-12",
+    "topics": [
+     "open mic night (9)",
+     "live music (79)",
+     "real ale (22)",
+     "music venue (29)",
+     "proper pub (28)",
+     "community owned (10)",
+     "DJ set (3)",
+     "outdoor seating (13)",
+     "beer garden (9)",
+     "bar billiards (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Bell%20Inn%20103%20Walcot%20St%2C%20Bath%20BA1%205BW%2C%20United%20Kingdom",
+    "quotes": [
+     "Great selection of tasty beers, friendly staff, excellent live music.",
+     "Lovely old school pub, real ales, food, good music."
+    ],
+    "quotesZh": [
+     "啤酒选择多又好喝，员工友好，现场音乐出色。",
+     "可爱的老派酒馆，真麦芽艾尔、菜和音乐都好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20The%20Bell%20Inn"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（1,301 条评价）",
+    "Google 4.6 (1,301 reviews)"
+   ]
+  },
+  {
+   "id": "the-old-green-tree",
+   "name": "The Old Green Tree",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "酒馆",
+   "address": "12 Green St, Bath BA1 2JZ, United Kingdom",
+   "lat": 51.3834183,
+   "lng": -2.3601917,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "威士忌",
+     "nameEn": "Whisky",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "例汤配手工面包",
+     "nameEn": "Soup with artisan bread",
+     "orig": "Soup of the Day with Artisan Bread",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pub",
+    "note": null,
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 719,
+    "checked": "2026-12",
+    "topics": [
+     "real ales (38)",
+     "small pub (44)",
+     "traditional pub (39)",
+     "cash only (10)",
+     "oldest pub in bath (3)",
+     "oak panelled pub (2)",
+     "friendly regulars (8)",
+     "stout (2)",
+     "countryside pub feel (2)",
+     "intimate space (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Old%20Green%20Tree%2012%20Green%20St%2C%20Bath%20BA1%202JZ%2C%20United%20Kingdom",
+    "quotes": [
+     "Good ales and friendly...small very cosy place, lunchtime food only",
+     "Very kind people at the bar and good variety of beer."
+    ],
+    "quotesZh": [
+     "艾尔好喝，很友好……小而温馨，只有午餐供应",
+     "吧台的人很和善，啤酒种类多。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20The%20Old%20Green%20Tree"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（719 条评价）",
+    "Google 4.6 (719 reviews)"
+   ]
+  },
+  {
+   "id": "noodle-bath",
+   "name": "Noodle Bath",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "中式面馆",
+   "address": "39 Monmouth St, Bath BA1 1EN, United Kingdom",
+   "lat": 51.3815997,
+   "lng": -2.3628893,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "港式烧肉汤面",
+     "nameEn": "Roast pork noodle soup",
+     "orig": "Chinese Style Roast Pork Soup Nood",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "素春卷",
+     "nameEn": "Vegetable spring rolls",
+     "orig": "Vegetarian Spring Rolls",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "红烧牛肉面",
+     "nameEn": "Braised Beef Noodles",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "咖喱鱼蛋",
+     "nameEn": "Curry fish balls",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chinese noodle",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 699,
+    "checked": "2026-12",
+    "topics": [
+     "pork noodle soup (6)",
+     "braised beef noodle soup (15)",
+     "duck dry noodles (6)",
+     "curry fish balls (4)",
+     "welcoming staff (18)",
+     "vegetarian options (15)",
+     "family owned (8)",
+     "chashu pork noodles (2)",
+     "udon noodles (2)",
+     "spicy chicken noodles (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Noodle%20Bath%2039%20Monmouth%20St%2C%20Bath%20BA1%201EN%2C%20United%20Kingdom",
+    "quotes": [
+     "Great all round for authentic yummy fast food and cosy family vibes"
+    ],
+    "quotesZh": [
+     "地道好吃的快餐，有温馨的家庭氛围"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Noodle%20Bath"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "chilli-family-noodles",
+   "name": "Chilli Family Noodles",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "中餐",
+   "address": "1 Dorchester St, Bath BA1 1SS, United Kingdom",
+   "lat": 51.3778335,
+   "lng": -2.359708,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "must": true
+    },
+    {
+     "name": "牛腩汤面",
+     "nameEn": "Stewed beef noodle soup",
+     "orig": "Stewed Beef with Wheat Noodle Soup",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "家常面",
+     "nameEn": "Family noodles",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸭肉面",
+     "nameEn": "Duck Noodles",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "肉饺子",
+     "nameEn": "Meat dumplings",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chinese",
+    "note": null,
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 825,
+    "checked": "2026-12",
+    "topics": [
+     "crispy duck (42)",
+     "cash only (50)",
+     "limited seating (5)",
+     "Chongqing noodles (16)",
+     "Hot and Sour Noodles (17)",
+     "spicy noodles (15)",
+     "chinese noodles (24)",
+     "beef tripe (9)",
+     "authentic chinese food (24)",
+     "duck noodle dish (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Chilli%20Family%20Noodles%201%20Dorchester%20St%2C%20Bath%20BA1%201SS%2C%20United%20Kingdom",
+    "quotes": [
+     "I ordered a bowl of rice topped with crispy duck and chili sauce.",
+     "Superb quality, fresh, tasty food, good portions at reasonable prices."
+    ],
+    "quotesZh": [
+     "我点了一碗脆皮鸭配辣酱的盖饭。",
+     "品质极好，新鲜好吃，分量足，价格合理。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Chilli%20Family%20Noodles"
+   },
+   "dishesTopic": [
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：香酥鸭",
+    "Google reviewers often mention: Crispy duck"
+   ]
+  },
+  {
+   "id": "noya-s-kitchen",
+   "name": "Noya's Kitchen",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "7 St James's Parade, Bath BA1 1UL, United Kingdom",
+   "lat": 51.3796224,
+   "lng": -2.3613923,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "牛肉米粉",
+     "nameEn": "Bun bo",
+     "must": true
+    },
+    {
+     "name": "越南鲜虾夏卷",
+     "nameEn": "Vietnamese prawn summer rolls",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "越南咖喱鸡",
+     "nameEn": "Vietnamese chicken curry",
+     "orig": "An's Vietnamese Chicken Curry",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "脆豆腐包",
+     "nameEn": "Crispy tofu parcel",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "班兰蜂巢蛋糕配椰子",
+     "nameEn": "Pandan honeycomb cake",
+     "orig": "Pandan Honeycomb Cake with Coconut",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1602,
+    "checked": "2026-12",
+    "topics": [
+     "pork belly noodles (42)",
+     "pork dumplings (32)",
+     "outdoor seating (3)",
+     "Vietnamese Prawn Summer Rolls (25)",
+     "chicken curry (63)",
+     "tofu curry (11)",
+     "pandan cake (10)",
+     "Bun bo (13)",
+     "mango ice cream (7)",
+     "small menu (29)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Noya%27s%20Kitchen%207%20St%20James%27s%20Parade%2C%20Bath%20BA1%201UL%2C%20United%20Kingdom",
+    "quotes": [
+     "The service was great and the small menu was packed with flavour and choice."
+    ],
+    "quotesZh": [
+     "服务很好，菜单虽小但风味足、选择多。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Noya%27s%20Kitchen"
+   },
+   "dishesTopic": [
+    {
+     "name": "牛肉米粉",
+     "nameEn": "Bun bo",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：牛肉米粉",
+    "Google reviewers often mention: Bun bo"
+   ]
+  },
+  {
+   "id": "rosa-s-thai-bath",
+   "name": "Rosa's Thai Bath",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "泰国菜",
+   "address": "4 Cheap St, Bath BA1 1NE, United Kingdom",
+   "lat": 51.3816642,
+   "lng": -2.3598246,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad Thai",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "红咖喱",
+     "nameEn": "Red Curry",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "醉面",
+     "nameEn": "Drunken noodles",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "泰北咖喱面",
+     "nameEn": "Khao soi",
+     "orig": "Khao Soi Noodle Soup",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Thai",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1932,
+    "checked": "2026-12",
+    "topics": [
+     "pork skewers (11)",
+     "waterfall beef (11)",
+     "outdoor seating (4)",
+     "sweetcorn fritters (6)",
+     "friendly waitress (9)",
+     "roti (11)",
+     "kind staff (69)",
+     "Pad Kra Pao (3)",
+     "tofu pad thai (3)",
+     "drunken noodles (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Rosa%27s%20Thai%20Bath%204%20Cheap%20St%2C%20Bath%20BA1%201NE%2C%20United%20Kingdom",
+    "quotes": [
+     "I ordered pad Thai prawn and it was delicious and I enjoyed every bit of it.",
+     "Really lovely place to eat friendly staff and fab food"
+    ],
+    "quotesZh": [
+     "我点了鲜虾泰式炒河粉，很好吃，每一口都享受。",
+     "吃饭的好地方，员工友好，菜很棒"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Rosa%27s%20Thai%20Bath"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（1,932 条评价）",
+    "Google 4.7 (1,932 reviews)"
+   ]
+  },
+  {
+   "id": "giggling-squid-bath",
+   "name": "Giggling Squid - Bath",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "泰国菜",
+   "address": "Bluecoat House, Saw Cl, Bath BA1 1EY, United Kingdom",
+   "lat": 51.3822381,
+   "lng": -2.3619571,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "糖醋鸡",
+     "nameEn": "Sticky chicken",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "红咖喱鸭",
+     "nameEn": "Red duck curry",
+     "orig": "Rising Star Red Duck Curry",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad thai",
+     "orig": "Giggling Pad Thai",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "椒盐鱿鱼",
+     "nameEn": "Salt & pepper squid",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Thai",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 3078,
+    "checked": "2026-12",
+    "topics": [
+     "Sticky Chicken (21)",
+     "Salt & Pepper Squid (19)",
+     "outdoor seating (25)",
+     "chubby cheek pork (7)",
+     "welcoming staff (59)",
+     "quick seating (5)",
+     "Mild Chicken Massaman Curry with Jasmine Rice (8)",
+     "pork dumplings (5)",
+     "Giggling Squid Coconut Water (4)",
+     "vegan options (24)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Giggling%20Squid%20-%20Bath%20Bluecoat%20House%2C%20Saw%20Cl%2C%20Bath%20BA1%201EY%2C%20United%20Kingdom",
+    "quotes": [
+     "The location/place was great, the service was good, the food was alright."
+    ],
+    "quotesZh": [
+     "位置很好，服务好，菜还行。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Giggling%20Squid%20-%20Bath"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "yum-yum-thai-bath",
+   "name": "Yum Yum Thai Bath",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "泰国菜",
+   "address": "17 Kingsmead Square, Bath BA1 2AE, United Kingdom",
+   "lat": 51.3814668,
+   "lng": -2.3631523,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    },
+    {
+     "name": "白米饭",
+     "nameEn": "Steamed rice",
+     "orig": "Khao Suay",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "泰式烤虾串",
+     "nameEn": "Prawn skewers",
+     "orig": "Khao Kebab Goong",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "沙爹",
+     "nameEn": "Satay",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "泰北咖喱面",
+     "nameEn": "Khao Soi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤鸭",
+     "nameEn": "Roast duck",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Thai",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1179,
+    "checked": "2026-12",
+    "topics": [
+     "Steamed rice (8)",
+     "crispy pork belly (11)",
+     "outdoor seating (4)",
+     "prawn pad thai (7)",
+     "duck (20)",
+     "roast duck (3)",
+     "grilled pork neck (4)",
+     "Mango and Sticky Rice Dessert (2)",
+     "beef panang curry (2)",
+     "Crispy pork belly with holy basil on rice (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Yum%20Yum%20Thai%20Bath%2017%20Kingsmead%20Square%2C%20Bath%20BA1%202AE%2C%20United%20Kingdom",
+    "quotes": [
+     "Excellent food, great service, fab location and reasonably priced.",
+     "I had fish cakes with prawn noodles and a beer - best meal since I got to Bath!"
+    ],
+    "quotesZh": [
+     "菜出色，服务好，位置好，价格合理。",
+     "我吃了鱼饼虾面配啤酒——来巴斯后吃过最好的一餐！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Yum%20Yum%20Thai%20Bath"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    },
+    {
+     "name": "烤鸭",
+     "nameEn": "Roast duck",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸭肉、烤鸭",
+    "Google reviewers often mention: Duck, Roast duck"
+   ]
+  },
+  {
+   "id": "charm-thai-restaurant",
+   "name": "Charm Thai Restaurant",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "泰国菜",
+   "address": "Charm Thai Restaurant, 2 George St, Bath BA1 2EH, United Kingdom",
+   "lat": 51.3846954,
+   "lng": -2.3623623,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    },
+    {
+     "name": "打抛猪肉末",
+     "nameEn": "Pad kra pao pork",
+     "orig": "Pad Kra Pow Moo Sub",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "帕能咖喱茄子",
+     "nameEn": "Panang aubergine",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "泰式猪肉末沙拉",
+     "nameEn": "Larb moo",
+     "orig": "Larb Mhoo",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "泰北咖喱面",
+     "nameEn": "Khao soi",
+     "orig": "khao soi ข้าวซอย gf",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤鸭",
+     "nameEn": "Roast duck",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Thai",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 805,
+    "checked": "2026-12",
+    "topics": [
+     "Tom Yum Noodles with Prawns (10)",
+     "duck (20)",
+     "crispy pork larb (2)",
+     "mango sticky rice (11)",
+     "roast duck (2)",
+     "salt and pepper squid (2)",
+     "Massaman Curry (5)",
+     "som tam (2)",
+     "vegetarian options (17)",
+     "dog friendly (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Charm%20Thai%20Restaurant%20Charm%20Thai%20Restaurant%2C%202%20George%20St%2C%20Bath%20BA1%202EH%2C%20United%20Kingdom",
+    "quotes": [
+     "Yummy tom yum soup noodle and red duck curry ..really tasty and good services",
+     "Great price: for the service and food I think we paid a reasonable price."
+    ],
+    "quotesZh": [
+     "冬阴功汤面和红咖喱鸭很好吃……服务也好",
+     "价格好：这样的服务和菜，价格算合理。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Charm%20Thai%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    },
+    {
+     "name": "烤鸭",
+     "nameEn": "Roast duck",
+     "must": false
+    },
+    {
+     "name": "马沙文咖喱",
+     "nameEn": "Massaman Curry",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸭肉、烤鸭、马沙文咖喱",
+    "Google reviewers often mention: Duck, Roast duck, Massaman Curry"
+   ]
+  },
+  {
+   "id": "mai-thai-bath",
+   "name": "Mai Thai Bath",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "泰国菜",
+   "address": "10 Chelsea Rd, Bath BA1 3DU, United Kingdom",
+   "lat": 51.3853781,
+   "lng": -2.3889205,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    },
+    {
+     "name": "椰香饭",
+     "nameEn": "Coconut rice",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冬阴功",
+     "nameEn": "Tom Yum",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "天妇罗空心菜",
+     "nameEn": "Tempura morning glory",
+     "orig": "Pak Chup Pang Tod Tempura Battered",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蔬菜青咖喱",
+     "nameEn": "Green curry with vegetables",
+     "orig": "Green Curry Kang Khiaw Wan Pak Veg",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Thai",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 163,
+    "checked": "2026-12",
+    "topics": [
+     "hot sour soup (3)",
+     "original decor (2)",
+     "wine selection (3)",
+     "flavourful food (6)",
+     "lovely owners (2)",
+     "authentic fare (2)",
+     "duck (2)",
+     "vegetarian food (2)",
+     "kind staff (4)",
+     "small restaurant (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mai%20Thai%20Bath%2010%20Chelsea%20Rd%2C%20Bath%20BA1%203DU%2C%20United%20Kingdom",
+    "quotes": [
+     "Friendly stuff, high quality of food and prices adequate to the portions"
+    ],
+    "quotesZh": [
+     "员工友好，菜品质高，价格和分量相称"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Mai%20Thai%20Bath"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸭肉",
+    "Google reviewers often mention: Duck"
+   ]
+  },
+  {
+   "id": "m-beckford-bottle-shop",
+   "name": "The Beckford Bottle Shop",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "餐厅",
+   "address": "5-8 Saville Row, Bath BA1 2QP, United Kingdom",
+   "lat": 51.3864746,
+   "lng": -2.3621107,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "奶酪拼盘",
+     "nameEn": "Cheese Board",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪冷肉拼盘",
+     "nameEn": "Cheese and charcuterie board",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "凤尾鱼吐司",
+     "nameEn": "Anchovies on toast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wine",
+     "orig": "Vino",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林必比登",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林必比登 2026",
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "MICHELIN Bib Gourmand 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Bib Gourmand 2026"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 472,
+    "checked": "2026-12",
+    "topics": [
+     "small plates (49)",
+     "outdoor seating (9)",
+     "wine tasting (4)",
+     "courgette fritters (6)",
+     "tapas (18)",
+     "sharing plates (9)",
+     "corkage fee (8)",
+     "bath chaps (4)",
+     "wine list (13)",
+     "prosecco (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Beckford%20Bottle%20Shop%205-8%20Saville%20Row%2C%20Bath%20BA1%202QP%2C%20United%20Kingdom",
+    "quotes": [
+     "We were so impressed with the quality of service, food and wine.",
+     "Friendly and knowledgable staff, great selection of wines and beers."
+    ],
+    "quotesZh": [
+     "服务、菜和酒的品质让我们印象深刻。",
+     "员工友好懂行，葡萄酒和啤酒选择很棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20The%20Beckford%20Bottle%20Shop"
+   },
+   "dishesTopic": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林必比登，谷歌评论常提到：Tapas",
+    "MICHELIN Bib Gourmand 2026. Google reviewers often mention: Tapas"
+   ]
+  },
+  {
+   "id": "m-menu-gordon-jones",
+   "name": "Menu Gordon Jones",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "现代料理",
+   "address": "2 Wellsway, Bath BA2 3AQ, United Kingdom",
+   "lat": 51.3741667,
+   "lng": -2.3666667,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "惊喜套餐",
+     "nameEn": "Surprise menu",
+     "must": true
+    },
+    {
+     "name": "巧克力砖",
+     "nameEn": "Chocolate bricks",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鹅肝",
+     "nameEn": "Foie Gras",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu Beef",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力",
+     "nameEn": "Chocolates",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 483,
+    "checked": "2026-12",
+    "topics": [
+     "surprise menu (30)",
+     "wine flight (17)",
+     "8 course tasting menu (5)",
+     "knowledgeable sommelier (3)",
+     "intimate venue (4)",
+     "intimate restaurant (6)",
+     "surprise courses (4)",
+     "wine pairing (21)",
+     "pork dish (2)",
+     "chef interaction (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Menu%20Gordon%20Jones%202%20Wellsway%2C%20Bath%20BA2%203AQ%2C%20United%20Kingdom",
+    "quotes": [
+     "Quirky atmosphere, cool setting, great food if a bit edgy.",
+     "Ambitious selection of wines, and some world beers for non wine drinkers."
+    ],
+    "quotesZh": [
+     "氛围古怪，环境很酷，菜很棒，有点前卫。",
+     "葡萄酒选择很有野心，不喝葡萄酒的也有世界各地的啤酒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Menu%20Gordon%20Jones"
+   },
+   "dishesTopic": [
+    {
+     "name": "惊喜套餐",
+     "nameEn": "Surprise menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：惊喜套餐",
+    "MICHELIN Selected 2026. Google reviewers often mention: Surprise menu"
+   ]
+  },
+  {
+   "id": "m-oak",
+   "name": "OAK Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Small plates restaurant",
+   "address": "2 N Parade, Bath BA1 1NX, United Kingdom",
+   "lat": 51.3807123,
+   "lng": -2.3585324,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": true
+    },
+    {
+     "name": "每日例汤",
+     "nameEn": "Soup of the Day",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "橡树园沙拉",
+     "nameEn": "Garden salad",
+     "orig": "Oak Garden Salad",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "素食",
+     "nameEn": "Veggie",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意式饺子",
+     "nameEn": "Ravioli",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Small plates",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1101,
+    "checked": "2026-12",
+    "topics": [
+     "vegetarian food (313)",
+     "beetroot pate (23)",
+     "tasting menu (41)",
+     "wine pairing (31)",
+     "jerusalem artichokes (10)",
+     "portion sizes (28)",
+     "focaccia (10)",
+     "Arancini (7)",
+     "seasonal ingredients (17)",
+     "Ravioli (16)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=OAK%20Restaurant%202%20N%20Parade%2C%20Bath%20BA1%201NX%2C%20United%20Kingdom",
+    "quotes": [
+     "Beautiful cosy place for veggie small plates.",
+     "Really enjoyed the lunch , very tasty food , nice atmosphere and nice staff."
+    ],
+    "quotesZh": [
+     "吃素食小盘菜的温馨好地方。",
+     "午餐很满意，菜很好吃，氛围好，员工好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20OAK%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：品鉴套餐、佛卡夏",
+    "MICHELIN Selected 2026. Google reviewers often mention: Tasting menu, Focaccia"
+   ]
+  },
+  {
+   "id": "frites-caesar",
+   "name": "Frites Caesar",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "牛排馆",
+   "address": "27 Westgate St, Bath BA1 1EP, United Kingdom",
+   "lat": 51.381483,
+   "lng": -2.3617481,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "哈罗米芝士",
+     "nameEn": "Halloumi",
+     "must": true
+    },
+    {
+     "name": "牛排薯条",
+     "nameEn": "Steak frites",
+     "orig": "Steak and Frites",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "薯条配龙虾",
+     "nameEn": "Lobster and fries",
+     "orig": "Frites and Lobster",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "薯条配炸鱿鱼",
+     "nameEn": "Calamari and fries",
+     "orig": "Frites and Calamari",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "薯条配哈罗米奶酪",
+     "nameEn": "Halloumi and fries",
+     "orig": "Frites and Halloumi",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Steak house",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 2646,
+    "checked": "2026-12",
+    "topics": [
+     "Steak and Frites (136)",
+     "chocolate strawberries (57)",
+     "limited seating (3)",
+     "chimichurri sauce (18)",
+     "outdoor seating (6)",
+     "halloumi (21)",
+     "crispy fries (20)",
+     "peppercorn sauce (24)",
+     "lamb cutlets (13)",
+     "steak sandwich (25)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Frites%20Caesar%2027%20Westgate%20St%2C%20Bath%20BA1%201EP%2C%20United%20Kingdom",
+    "quotes": [
+     "Very good food and service, the music had a very good atmosphere and vibe.",
+     "We ordered the medium rare sirloin steak with fries and creamy mushroom sauce."
+    ],
+    "quotesZh": [
+     "菜和服务都很好，音乐营造了很好的氛围。",
+     "我们点了五分熟西冷牛排配薯条和奶油蘑菇酱。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Frites%20Caesar"
+   },
+   "dishesTopic": [
+    {
+     "name": "哈罗米芝士",
+     "nameEn": "Halloumi",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：哈罗米芝士",
+    "Google reviewers often mention: Halloumi"
+   ]
+  },
+  {
+   "id": "sanremo-the-italian-restaura",
+   "name": "Sanremo The Italian Restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "15 High St, Bath BA1 5AQ, United Kingdom",
+   "lat": 51.3821505,
+   "lng": -2.3592898,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "生蚝",
+     "nameEn": "Oysters",
+     "must": true
+    },
+    {
+     "name": "牛脸肉",
+     "nameEn": "Beef cheeks",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸鱿鱼",
+     "nameEn": "Fried calamari",
+     "orig": "Calamari Fritti",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "乳清奶酪饺",
+     "nameEn": "Ricotta ravioli",
+     "orig": "Ravioli Ricotta",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 2724,
+    "checked": "2026-12",
+    "topics": [
+     "oysters (81)",
+     "sea bream (15)",
+     "beef cheeks (10)",
+     "gluten free options (23)",
+     "complimentary prosecco (7)",
+     "arancini (11)",
+     "mushroom risotto (6)",
+     "complimentary dessert (8)",
+     "Birthday Cake (12)",
+     "anniversary celebration (48)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sanremo%20The%20Italian%20Restaurant%2015%20High%20St%2C%20Bath%20BA1%205AQ%2C%20United%20Kingdom",
+    "quotes": [
+     "The service, quality / price of food and ambiance was superlative .",
+     "Great menu and selection, polite staff and good prices"
+    ],
+    "quotesZh": [
+     "服务、菜的品质与价格、氛围都是一流。",
+     "菜单好，选择多，员工礼貌，价格好"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Sanremo%20The%20Italian%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "生蚝",
+     "nameEn": "Oysters",
+     "must": true
+    },
+    {
+     "name": "牛脸肉",
+     "nameEn": "Beef cheeks",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：生蚝、牛脸肉",
+    "Google reviewers often mention: Oysters, Beef cheeks"
+   ]
+  },
+  {
+   "id": "sotto-sotto",
+   "name": "Sotto Sotto",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "12a N Parade, Bath BA2 4AL, United Kingdom",
+   "lat": 51.3806839,
+   "lng": -2.3561489,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "炸鱿鱼",
+     "nameEn": "Calamari",
+     "must": true
+    },
+    {
+     "name": "鲜虾烤面包",
+     "nameEn": "Prawn bruschetta",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "意式烩饭",
+     "nameEn": "Risotto",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "纪念日提拉米苏",
+     "nameEn": "Tiramisu",
+     "orig": "Tiramisu for Anniversary Celebrati",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "帕玛森宽面",
+     "nameEn": "Tagliatelle with parmesan",
+     "orig": "Tagliatelle with Grated Parmesan C",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 2551,
+    "checked": "2026-12",
+    "topics": [
+     "Tiramisu for Anniversary Celebration (36)",
+     "Prawn Bruschetta (22)",
+     "Penne Alla Vodka (25)",
+     "swordfish (13)",
+     "salmon risotto (9)",
+     "prawn starter (8)",
+     "seafood linguine (7)",
+     "sea bass (9)",
+     "calamari (22)",
+     "Lakmal (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sotto%20Sotto%2012a%20N%20Parade%2C%20Bath%20BA2%204AL%2C%20United%20Kingdom",
+    "quotes": [
+     "Great service, tasty food, good prices and very cosy space"
+    ],
+    "quotesZh": [
+     "服务好，菜好吃，价格好，空间很温馨"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Sotto%20Sotto"
+   },
+   "dishesTopic": [
+    {
+     "name": "炸鱿鱼",
+     "nameEn": "Calamari",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸鱿鱼",
+    "Google reviewers often mention: Calamari"
+   ]
+  },
+  {
+   "id": "baba-s-mezze-bath",
+   "name": "Baba's Mezze Bath",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "伊朗菜",
+   "address": "19 Barton St, Bath BA1 1HG, United Kingdom",
+   "lat": 51.3825272,
+   "lng": -2.3627208,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "中东拼盘 Mezze",
+     "nameEn": "Mezze",
+     "must": true
+    },
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    },
+    {
+     "name": "鹰嘴豆泥",
+     "nameEn": "Hummus",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "波斯酸奶茄子泥",
+     "nameEn": "Kashk-e bademjan",
+     "orig": "Kashk E Bademjoon",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "石榴鸡翅",
+     "nameEn": "Pomegranate wings",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烟熏茄子蛋",
+     "nameEn": "Mirza ghasemi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Persian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1240,
+    "checked": "2026-12",
+    "topics": [
+     "baba ganoush (15)",
+     "mezze (33)",
+     "outdoor seating (4)",
+     "baklava (56)",
+     "baba's feast (11)",
+     "lamb chops (22)",
+     "cutlet (6)",
+     "wings (15)",
+     "lamb shank (19)",
+     "persian bread (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Baba%27s%20Mezze%20Bath%2019%20Barton%20St%2C%20Bath%20BA1%201HG%2C%20United%20Kingdom",
+    "quotes": [
+     "Food was fantastic, the chicken was perfectly cooked, juicy and full of flavour."
+    ],
+    "quotesZh": [
+     "菜很棒，鸡肉火候完美，多汁入味。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Baba%27s%20Mezze%20Bath"
+   },
+   "dishesTopic": [
+    {
+     "name": "中东拼盘 Mezze",
+     "nameEn": "Mezze",
+     "must": true
+    },
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": true
+    },
+    {
+     "name": "羊排",
+     "nameEn": "Lamb chops",
+     "must": false
+    },
+    {
+     "name": "羊腿",
+     "nameEn": "Lamb shank",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：中东拼盘 Mezze、果仁蜜饼、羊排",
+    "Google reviewers often mention: Mezze, Baklava, Lamb chops"
+   ]
+  },
+  {
+   "id": "sarthi-authentic-indian-rest",
+   "name": "Sarthi- Authentic Indian Restaurant Bath",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "印度菜",
+   "address": "88 Walcot St, Upper Weston, Bath BA1 5BD, United Kingdom",
+   "lat": 51.3861884,
+   "lng": -2.3594304,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "炸洋葱饼",
+     "nameEn": "Onion Bhaji",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "印度炸奶球",
+     "nameEn": "Gulab Jamun",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黄油马萨拉",
+     "nameEn": "Butter masala",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "辣炒花椰菜",
+     "nameEn": "Chilli gobi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芒果拉西",
+     "nameEn": "Mango Lassi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Indian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1154,
+    "checked": "2026-12",
+    "topics": [
+     "vegan options (153)",
+     "paneer angara (12)",
+     "chilli gobi (11)",
+     "bang bang cauliflower (10)",
+     "dosa (22)",
+     "dahi puri (7)",
+     "palak patta chaat (5)",
+     "hara bhara kebab (5)",
+     "naan breads (6)",
+     "Kaju paneer masala (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sarthi-%20Authentic%20Indian%20Restaurant%20Bath%2088%20Walcot%20St%2C%20Upper%20Weston%2C%20Bath%20BA1%205BD%2C%20United%20Kingdom",
+    "quotes": [
+     "Tasty food and loads of choice on the menu along with friendly service.",
+     "Delicious food that had the vibe of a home cooked Indian meal."
+    ],
+    "quotesZh": [
+     "菜好吃，菜单选择多，服务友好。",
+     "菜好吃，有家常印度菜的感觉。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Sarthi-%20Authentic%20Indian%20Restaurant%20Bath"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "slim-chickens",
+   "name": "Slim Chickens",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Chicken shop",
+   "address": "8 Brunel Square, Bath BA1 1SX, United Kingdom",
+   "lat": 51.3774666,
+   "lng": -2.3577516,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "卷饼套餐",
+     "nameEn": "Wrap meal",
+     "orig": "Slim's Wrap Meal",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": false
+    },
+    {
+     "name": "炸鸡",
+     "nameEn": "Fried chicken",
+     "orig": "Slim Chickens",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡柳套餐",
+     "nameEn": "Chicken tender meal",
+     "orig": "7 Tender Meal and Classic Chicken",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡翅",
+     "nameEn": "Chicken Wings",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "高峰要等位",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chicken shop",
+    "note": null,
+    "warn": "Expect a wait at peak times",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 999,
+    "checked": "2026-12",
+    "topics": [
+     "kind staff (58)",
+     "chicken tenders (19)",
+     "wings (24)",
+     "milkshake (30)",
+     "Texas toast (3)",
+     "wait time (11)",
+     "crispy chicken (3)",
+     "dipping sauces (5)",
+     "prasath (3)",
+     "halal food (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Slim%20Chickens%208%20Brunel%20Square%2C%20Bath%20BA1%201SX%2C%20United%20Kingdom",
+    "quotes": [
+     "Food was delicious and the service was amazing, very kind staff",
+     "Great place to eat, good food and tasty shakes"
+    ],
+    "quotesZh": [
+     "菜好吃，服务很棒，员工很和善",
+     "吃饭的好地方，菜好，奶昔好喝"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Slim%20Chickens"
+   },
+   "dishesTopic": [
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：脆皮鸡",
+    "Google reviewers often mention: Crispy chicken"
+   ]
+  },
+  {
+   "id": "angelos-bakery",
+   "name": "Angelo’s Bakery",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "面包房",
+   "address": "14 Cheap St, Bath BA1 1LY, United Kingdom",
+   "lat": 51.3816423,
+   "lng": -2.3593733,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "米兰三明治",
+     "nameEn": "Milano sandwich",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "萨拉米与芝麻菜",
+     "nameEn": "Salami and rocket",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蔬菜披萨",
+     "nameEn": "Veggie Pizza",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酸种面包",
+     "nameEn": "Sourdough bread",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bakery",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 514,
+    "checked": "2026-12",
+    "topics": [
+     "focaccia (69)",
+     "tiramisu (33)",
+     "sourdough bread (20)",
+     "parma sandwich (17)",
+     "sandwiches (70)",
+     "fresh ingredients (32)",
+     "italian food (58)",
+     "fresh roman style pizza (5)",
+     "milano sandwich (4)",
+     "friendly owner (21)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Angelo%E2%80%99s%20Bakery%2014%20Cheap%20St%2C%20Bath%20BA1%201LY%2C%20United%20Kingdom",
+    "quotes": [
+     "Great service, great sandwiches and tasty tiramisu 🤌",
+     "The food was served crispy and hot, I ordered Pepperoni toppings on mine."
+    ],
+    "quotesZh": [
+     "服务好，三明治很棒，提拉米苏好吃 🤌",
+     "上菜酥脆热乎，我加了意式辣肠。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Angelo%E2%80%99s%20Bakery"
+   },
+   "dishesTopic": [
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "酸种面包",
+     "nameEn": "Sourdough bread",
+     "must": false
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：佛卡夏、提拉米苏、酸种面包",
+    "Google reviewers often mention: Focaccia, Tiramisu, Sourdough bread"
+   ]
+  },
+  {
+   "id": "janes-espresso-bar",
+   "name": "Janes Espresso Bar",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "54, Guildhall Indoor Market, Bath BA2 4AW, United Kingdom",
+   "lat": 51.3824981,
+   "lng": -2.3585541,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "土耳其咖啡与软糖",
+     "nameEn": "Turkish coffee & delight",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot Chocolate",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "姜黄拿铁",
+     "nameEn": "Turmeric latte",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "苹果酒",
+     "nameEn": "Thatchers cider",
+     "orig": "Thatchers 500ml",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 491,
+    "checked": "2026-12",
+    "topics": [
+     "scones (89)",
+     "sultana scone (11)",
+     "cheese and chive scone (10)",
+     "clotted cream (16)",
+     "homemade scones (12)",
+     "chocolate scone (2)",
+     "cream tea (14)",
+     "chutney (3)",
+     "turkish delight (6)",
+     "banoffee scone (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Janes%20Espresso%20Bar%2054%2C%20Guildhall%20Indoor%20Market%2C%20Bath%20BA2%204AW%2C%20United%20Kingdom",
+    "quotes": [
+     "Nice atmosphere, super friendly staff - the Turkish coffee is a must try",
+     "The owners were so polite and the food and drinks was simply delicious."
+    ],
+    "quotesZh": [
+     "氛围好，员工超友好——土耳其咖啡必试",
+     "老板很有礼貌，吃的喝的都很好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Janes%20Espresso%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 5 分（491 条评价）",
+    "Google 5 (491 reviews)"
+   ]
+  },
+  {
+   "id": "go-slow-and-enjoy",
+   "name": "Go Slow and Enjoy",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡店",
+   "address": "7 Rivers St Pl, Julian Rd, Bath BA1 2RS, United Kingdom",
+   "lat": 51.3877331,
+   "lng": -2.3638561,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
+     "must": true
+    },
+    {
+     "name": "煎蛋卷",
+     "nameEn": "Omelette",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力蛋糕",
+     "nameEn": "Chocolate Cake",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "肉桂蛋糕",
+     "nameEn": "Cinnamon cake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 412,
+    "checked": "2026-12",
+    "topics": [
+     "cinnamon cake (13)",
+     "pan de bono (27)",
+     "homemade cakes (25)",
+     "omelette (39)",
+     "tres leches cake (11)",
+     "lentil bread (9)",
+     "homemade food (41)",
+     "dulce de leche cake (8)",
+     "banana bread (9)",
+     "cornbread (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Go%20Slow%20and%20Enjoy%207%20Rivers%20St%20Pl%2C%20Julian%20Rd%2C%20Bath%20BA1%202RS%2C%20United%20Kingdom",
+    "quotes": [
+     "Home cooked delicious food and coffee and super friendly and warm atmosphere!",
+     "Very tasty homecooked food, delicious cakes and great service."
+    ],
+    "quotesZh": [
+     "家常菜和咖啡都好吃，氛围超友好温暖！",
+     "家常菜很好吃，蛋糕美味，服务好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Go%20Slow%20and%20Enjoy"
+   },
+   "dishesTopic": [
+    {
+     "name": "香蕉面包",
+     "nameEn": "Banana bread",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：香蕉面包",
+    "Google reviewers often mention: Banana bread"
+   ]
+  },
+  {
+   "id": "didicakes",
+   "name": "DidiCakes",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "蛋糕店",
+   "address": "132 Walcot St, Bath BA1 5BG, United Kingdom",
+   "lat": 51.3879992,
+   "lng": -2.3589722,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "纸杯蛋糕",
+     "nameEn": "Cupcakes",
+     "must": true
+    },
+    {
+     "name": "巧克力蛋糕",
+     "nameEn": "Chocolate Cake",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "维多利亚海绵蛋糕",
+     "nameEn": "Victoria Sponge Cake",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "生日蛋糕",
+     "nameEn": "Birthday Cake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "婚礼蛋糕",
+     "nameEn": "Wedding Cake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cake shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 472,
+    "checked": "2026-12",
+    "topics": [
+     "Wedding Cake (29)",
+     "cupcakes (88)",
+     "cupcake bouquet (18)",
+     "Victoria sponge (17)",
+     "gluten free cake (15)",
+     "moist cake (16)",
+     "gluten-free options (27)",
+     "custom cake (11)",
+     "chocolate cake (15)",
+     "salted caramel cake (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=DidiCakes%20132%20Walcot%20St%2C%20Bath%20BA1%205BG%2C%20United%20Kingdom",
+    "quotes": [
+     "Great service and delicious cakes at a fab price.",
+     "The cake itself was absolutely delicious, so moist and loads of tasty icing."
+    ],
+    "quotesZh": [
+     "服务好，蛋糕好吃，价格很好。",
+     "蛋糕本身非常好吃，很湿润，糖霜也多。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20DidiCakes"
+   },
+   "dishesTopic": [
+    {
+     "name": "纸杯蛋糕",
+     "nameEn": "Cupcakes",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：纸杯蛋糕",
+    "Google reviewers often mention: Cupcakes"
+   ]
+  },
+  {
+   "id": "cortado-caf",
+   "name": "Cortado Café",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "7 Bridge St, Bath BA2 4AS, United Kingdom",
+   "lat": 51.3829427,
+   "lng": -2.3586391,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "must": true
+    },
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": true
+    },
+    {
+     "name": "可塔朵",
+     "nameEn": "Cortado",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "拉花咖啡",
+     "nameEn": "Latte art coffees",
+     "orig": "Latte Art Coffee Drinks",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酸面包配蛋",
+     "nameEn": "Eggs on sourdough",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 660,
+    "checked": "2026-12",
+    "topics": [
+     "empanadas (116)",
+     "pistachio pancakes (11)",
+     "limited seating (6)",
+     "turkish eggs (9)",
+     "outdoor seating (9)",
+     "flat white (17)",
+     "carrot cake (11)",
+     "vegan options (23)",
+     "friendly staff (192)",
+     "poached eggs (12)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cortado%20Caf%C3%A9%207%20Bridge%20St%2C%20Bath%20BA2%204AS%2C%20United%20Kingdom",
+    "quotes": [
+     "Great coffee and food, friendly staff and a nice ambience to the place.",
+     "Ate brunch her - tasty food😋 Also n ice people working there."
+    ],
+    "quotesZh": [
+     "咖啡和菜都很棒，员工友好，氛围好。",
+     "在这里吃了早午餐——菜好吃😋 店员也很好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Cortado%20Caf%C3%A9"
+   },
+   "dishesTopic": [
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "must": true
+    },
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": true
+    },
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：阿根廷馅饼、Flat White、胡萝卜蛋糕",
+    "Google reviewers often mention: Empanadas, Flat white, Carrot cake"
+   ]
+  },
+  {
+   "id": "colonna-small-s",
+   "name": "Colonna & Small's",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡店",
+   "address": "6 Chapel Row, Bath BA1 1HT, United Kingdom",
+   "lat": 51.3827446,
+   "lng": -2.3644114,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": true
+    },
+    {
+     "name": "手冲",
+     "nameEn": "Filter coffee",
+     "must": true
+    },
+    {
+     "name": "馥芮白与拿铁",
+     "nameEn": "Flat white & latte",
+     "orig": "Flat White Coffee & Latte",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "红茶",
+     "nameEn": "Black tea",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1583,
+    "checked": "2026-12",
+    "topics": [
+     "bean selection (101)",
+     "carrot cake (40)",
+     "outdoor seating (9)",
+     "filter coffee (45)",
+     "specialty coffee (28)",
+     "friendly staff (192)",
+     "minimalist decor (9)",
+     "croissants (7)",
+     "cakes (16)",
+     "single origin coffee (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Colonna%20%26%20Small%27s%206%20Chapel%20Row%2C%20Bath%20BA1%201HT%2C%20United%20Kingdom",
+    "quotes": [
+     "Lovely place, with excellent coffee (and cakes) served by super friendly people.",
+     "They offer a great selection of beans and brew an excellent cup of coffee."
+    ],
+    "quotesZh": [
+     "可爱的地方，咖啡（和蛋糕）出色，员工超友好。",
+     "咖啡豆选择很多，冲出来的咖啡非常好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Colonna%20%26%20Small%27s"
+   },
+   "dishesTopic": [
+    {
+     "name": "胡萝卜蛋糕",
+     "nameEn": "Carrot cake",
+     "must": true
+    },
+    {
+     "name": "手冲",
+     "nameEn": "Filter coffee",
+     "must": true
+    },
+    {
+     "name": "精品咖啡",
+     "nameEn": "Specialty coffee",
+     "must": false
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": false
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cakes",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：胡萝卜蛋糕、手冲、精品咖啡",
+    "Google reviewers often mention: Carrot cake, Filter coffee, Specialty coffee"
+   ]
+  },
+  {
+   "id": "cafe-pastel",
+   "name": "Cafe Pastel",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Cafe Pastel, 8 Abbey Grn, Bath BA1 1NW, United Kingdom",
+   "lat": 51.3804921,
+   "lng": -2.3591736,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "马卡龙",
+     "nameEn": "Macarons",
+     "must": true
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cakes",
+     "must": true
+    },
+    {
+     "name": "司康",
+     "nameEn": "Scone",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "曲奇",
+     "nameEn": "Cookies",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "土耳其咖啡",
+     "nameEn": "Turkish Coffee",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 460,
+    "checked": "2026-12",
+    "topics": [
+     "scones (80)",
+     "macarons (31)",
+     "outdoor seating (9)",
+     "almond croissant (15)",
+     "granola bowl (10)",
+     "pistachio cookie (7)",
+     "welcoming staff (29)",
+     "friendly staff (134)",
+     "chocolate cake (6)",
+     "cakes (21)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cafe%20Pastel%20Cafe%20Pastel%2C%208%20Abbey%20Grn%2C%20Bath%20BA1%201NW%2C%20United%20Kingdom",
+    "quotes": [
+     "Good service and selection of tasty food.",
+     "Honestly, this place has the best coffee and the sweetest staff!"
+    ],
+    "quotesZh": [
+     "服务好，菜好吃选择多。",
+     "说真的，这里咖啡最好，员工最贴心！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Cafe%20Pastel"
+   },
+   "dishesTopic": [
+    {
+     "name": "马卡龙",
+     "nameEn": "Macarons",
+     "must": true
+    },
+    {
+     "name": "蛋糕",
+     "nameEn": "Cakes",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：马卡龙、蛋糕",
+    "Google reviewers often mention: Macarons, Cakes"
+   ]
+  },
+  {
+   "id": "boom-battle-bar-bath",
+   "name": "Boom Battle Bar Bath",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Kingsmead Leisure Complex, 5-10 James St W, Bath BA1 2BX, United Kingdom",
+   "lat": 51.3810866,
+   "lng": -2.3647745,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "马天尼",
+     "nameEn": "Martini",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "土豆球",
+     "nameEn": "Tater tots",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "生日蛋糕",
+     "nameEn": "Birthday Cake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蓝色泻湖",
+     "nameEn": "Blue Lagoon",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 3727,
+    "checked": "2026-12",
+    "topics": [
+     "axe throwing (737)",
+     "welcoming staff (115)",
+     "beer pong (28)",
+     "hen do (64)",
+     "shuffleboard (29)",
+     "boom battle bar (22)",
+     "karaoke (35)",
+     "darts (40)",
+     "crazy golf (67)",
+     "axe throwing (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Boom%20Battle%20Bar%20Bath%20Kingsmead%20Leisure%20Complex%2C%205-10%20James%20St%20W%2C%20Bath%20BA1%202BX%2C%20United%20Kingdom"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Boom%20Battle%20Bar%20Bath"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（3,727 条评价）",
+    "Google 4.9 (3,727 reviews)"
+   ]
+  },
+  {
+   "id": "the-hideout",
+   "name": "The Hideout",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "1 Lilliput Court, Bath BA1 1ND, United Kingdom",
+   "lat": 51.3806545,
+   "lng": -2.3584282,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.8 分（736 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": "Google 4.8 (736 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 736,
+    "checked": "2026-12",
+    "topics": [
+     "whisky selection (183)",
+     "knowledgeable staff (208)",
+     "outdoor seating (10)",
+     "Hideout Old Fashioned (21)",
+     "whisky bar (13)",
+     "crabsmasher (6)",
+     "inventive cocktails (7)",
+     "whisky flights (6)",
+     "cocktail selection (22)",
+     "quirky bar (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Hideout%201%20Lilliput%20Court%2C%20Bath%20BA1%201ND%2C%20United%20Kingdom"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20The%20Hideout"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（736 条评价）",
+    "Google 4.8 (736 reviews)"
+   ]
+  },
+  {
+   "id": "the-dark-horse",
+   "name": "The Dark Horse",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "7A Kingsmead Square, Bath BA1 2AB, United Kingdom",
+   "lat": 51.3811002,
+   "lng": -2.3631836,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "Old Fashioned",
+     "nameEn": "Old fashioned",
+     "must": true
+    },
+    {
+     "name": "威士忌酸酒",
+     "nameEn": "Whiskey Sour",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "浓缩咖啡马天尼",
+     "nameEn": "Espresso Martini",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "戴吉利",
+     "nameEn": "Daiquiri",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "迈泰",
+     "nameEn": "Mai Tai",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1000,
+    "checked": "2026-12",
+    "topics": [
+     "speakeasy style bar (12)",
+     "original cocktails (12)",
+     "bar seating (7)",
+     "dimly lit (8)",
+     "quirky decor (8)",
+     "outdoor seating (4)",
+     "old fashioned (11)",
+     "penicillin cocktail (2)",
+     "cocktail menu (28)",
+     "welcoming staff (18)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Dark%20Horse%207A%20Kingsmead%20Square%2C%20Bath%20BA1%202AB%2C%20United%20Kingdom"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20The%20Dark%20Horse"
+   },
+   "dishesTopic": [
+    {
+     "name": "Old Fashioned",
+     "nameEn": "Old fashioned",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Old Fashioned",
+    "Google reviewers often mention: Old fashioned"
+   ]
+  },
+  {
+   "id": "fidel-rum-bar",
+   "name": "Fidel Rum Bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "3 Trim Bridge, Bath BA1 1HD, United Kingdom",
+   "lat": 51.3824878,
+   "lng": -2.3617671,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "戴吉利",
+     "nameEn": "Daiquiri",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "迈泰",
+     "nameEn": "Mai Tai",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金酒",
+     "nameEn": "Gin",
+     "must": false
+    },
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "must": false
+    },
+    {
+     "name": "自由古巴",
+     "nameEn": "Cuba Libre",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 509,
+    "checked": "2026-12",
+    "topics": [
+     "rum selection (56)",
+     "cocktails (178)",
+     "upstairs seating (3)",
+     "rum bar (16)",
+     "outdoor seating (3)",
+     "gin (6)",
+     "rum old fashioned (3)",
+     "cherry bakewell cocktail (3)",
+     "mojito (7)",
+     "welcoming staff (11)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Fidel%20Rum%20Bar%203%20Trim%20Bridge%2C%20Bath%20BA1%201HD%2C%20United%20Kingdom",
+    "quotes": [
+     "Lovely cocktails, friendly service, nice decor, great selection of rums."
+    ],
+    "quotesZh": [
+     "鸡尾酒可爱，服务友好，装修好，朗姆酒选择很多。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E6%96%AF%20Fidel%20Rum%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "金酒",
+     "nameEn": "Gin",
+     "must": false
+    },
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒、金酒、莫吉托",
+    "Google reviewers often mention: Cocktails, Gin, Mojito"
+   ]
+  }
+ ]
+}
