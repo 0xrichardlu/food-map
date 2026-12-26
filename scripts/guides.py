@@ -277,6 +277,31 @@ D = {
  'polse': ('丹麦热狗 Pølse', 'Danish hot dog', '🌭', '街边热狗车的红肠配炸洋葱和酸黄瓜。', 'Red sausages with crispy onions from street carts.', ['pølse', 'polse', 'hot dog', '热狗']),
  'newnordic': ('新北欧料理', 'New Nordic', '🌿', '哥本哈根带起的本地时令发酵料理潮流。', 'The local, seasonal, fermented movement born here.', ['new nordic', 'nordic', 'fermented', 'foraged', '北欧']),
  'flaeskesteg': ('脆皮烤猪 Flæskesteg', 'Flæskesteg', '🍖', '脆皮烤猪肉配紫甘蓝，丹麦家常菜。', 'Crackling roast pork with red cabbage.', ['flæskesteg', 'flaeskesteg', 'pork roast', 'roast pork', 'crackling', '烤猪']),
+ # ---- Sweden / Norway / Poland / Greece ----
+ 'kottbullar': ('瑞典肉丸 Köttbullar', 'Swedish meatballs', '🧆', '肉丸配奶油酱、越橘酱和土豆泥。', 'Meatballs with cream sauce, lingonberries and mash.', ['köttbullar', 'kottbullar', 'meatball', '肉丸']),
+ 'skagen': ('斯卡根虾吐司', 'Toast Skagen', '🦐', '黄油煎面包堆满蛋黄酱拌虾和鱼子。', 'Butter-fried toast piled with shrimp mayo and roe.', ['skagen', 'shrimp', 'räk', '虾']),
+ 'kanelbulle': ('肉桂卷 Kanelbulle', 'Cinnamon bun', '🥐', 'Fika 时间的肉桂卷和豆蔻卷。', 'Cinnamon and cardamom buns for fika.', ['kanelbulle', 'kardemumma', 'cardamom', 'cinnamon', 'bun', '肉桂卷', 'fika']),
+ 'sill': ('腌鲱鱼 Sill', 'Pickled herring', '🐟', '芥末、莳萝各种口味的腌鲱鱼配新土豆。', 'Pickled herring with new potatoes.', ['sill', 'herring', 'strömming', '鲱鱼']),
+ 'gravlax': ('腌三文鱼 Gravlax', 'Gravlax', '🐟', '糖盐莳萝腌制三文鱼，配甜芥末酱。', 'Salt-sugar-dill cured salmon with mustard sauce.', ['gravlax', 'gravad', 'gravlaks', 'cured salmon', 'salmon', '三文鱼']),
+ 'newnordic_se': ('新北欧料理', 'New Nordic', '🌿', '本地时令食材的北欧精致料理。', 'Seasonal Nordic fine dining.', ['new nordic', 'nordic', 'fermented', 'foraged', '北欧']),
+ 'laks': ('挪威三文鱼', 'Norwegian salmon', '🐟', '烟熏、生食或烤，挪威三文鱼怎么吃都好。', 'Smoked, raw or grilled.', ['salmon', 'laks', '三文鱼']),
+ 'fiskesuppe': ('奶油鱼汤 Fiskesuppe', 'Fish soup', '🍲', '奶油白汤里煮鳕鱼、三文鱼和虾。', 'Creamy soup with cod, salmon and shrimp.', ['fish soup', 'fiskesuppe', 'seafood soup', '鱼汤']),
+ 'kingcrab': ('帝王蟹', 'King crab', '🦀', '北极帝王蟹腿，蘸黄油吃。', 'Arctic king crab legs with butter.', ['king crab', 'kongekrabbe', '帝王蟹', 'crab']),
+ 'brunost': ('棕奶酪 Brunost', 'Brown cheese', '🧀', '焦糖味的乳清奶酪，切薄片配华夫饼。', 'Caramelly whey cheese on waffles.', ['brunost', 'brown cheese', 'waffle', 'vaffel', '棕奶酪']),
+ 'skillingsbolle': ('肉桂卷 Skillingsbolle', 'Cinnamon bun', '🥐', '挪威面包店的大肉桂卷和豆蔻卷。', 'Big cinnamon and cardamom buns.', ['skillingsbolle', 'kanelbolle', 'cardamom', 'cinnamon', 'bun', '肉桂卷']),
+ 'pierogi': ('波兰饺子 Pierogi', 'Pierogi', '🥟', '土豆奶酪、酸菜蘑菇或肉馅，煮或煎配洋葱。', 'Dumplings with potato-cheese, sauerkraut or meat.', ['pierog', 'dumpling', '饺子']),
+ 'zurek': ('酸黑麦汤 Żurek', 'Żurek', '🍲', '发酵黑麦汤加香肠和鸡蛋，常装在面包碗里。', 'Sour rye soup with sausage and egg.', ['żurek', 'zurek', 'sour rye', 'rye soup', '酸汤']),
+ 'bigos': ('猎人炖菜 Bigos', 'Bigos', '🥘', '酸菜和多种肉慢炖，越热越香。', 'Sauerkraut stewed with meats.', ['bigos', 'hunter', 'sauerkraut', '酸菜']),
+ 'schabowy': ('波兰炸猪排 Schabowy', 'Kotlet schabowy', '🍖', '裹粉炸猪排配土豆和卷心菜沙拉。', 'Breaded pork cutlet with potatoes and slaw.', ['schabowy', 'kotlet', 'pork chop', 'schnitzel', 'cutlet', '炸猪排']),
+ 'paczki': ('波兰甜甜圈 Pączki', 'Pączki', '🍩', '玫瑰果酱夹心的油炸甜甜圈。', 'Rose-jam filled doughnuts.', ['pączk', 'paczk', 'doughnut', 'donut', '甜甜圈']),
+ 'zapiekanka': ('法棍披萨 Zapiekanka', 'Zapiekanka', '🥖', '半根法棍铺蘑菇奶酪烤，克拉科夫卡齐米日的夜宵。', 'Open baguette with mushrooms and cheese.', ['zapiekank', '法棍披萨']),
+ 'obwarzanek': ('克拉科夫面包圈', 'Obwarzanek', '🥯', '街头小推车卖的扭花芝麻面包圈。', 'Braided sesame bread rings from street carts.', ['obwarzanek', 'bagel', '面包圈']),
+ 'souvlaki': ('烤肉串 Souvlaki / Gyros', 'Souvlaki & gyros', '🥙', '皮塔饼卷烤肉、番茄洋葱和酸奶黄瓜酱。', 'Grilled meat in pita with tzatziki.', ['souvlaki', 'gyro', 'kalamaki', 'pita', '烤肉串']),
+ 'moussaka': ('希腊茄子千层 Moussaka', 'Moussaka', '🍆', '茄子、肉酱和白酱层层烤。', 'Layers of aubergine, meat sauce and béchamel.', ['moussaka', 'mousaka', 'pastitsio', '茄子千层']),
+ 'horiatiki': ('希腊沙拉', 'Greek salad', '🥗', '番茄黄瓜橄榄配一整块菲达奶酪。', 'Tomato, cucumber and olives under a slab of feta.', ['greek salad', 'horiatiki', 'feta', '希腊沙拉']),
+ 'grilledfish_gr': ('烤鱼和章鱼', 'Grilled fish & octopus', '🐙', '海边小馆的炭烤鲜鱼和章鱼，配柠檬橄榄油。', 'Charcoal-grilled fish and octopus.', ['octopus', 'grilled fish', 'fresh fish', 'calamari', 'sardine', '章鱼', '烤鱼']),
+ 'loukoumades': ('希腊蜂蜜球 Loukoumades', 'Loukoumades', '🍯', '炸小面球淋蜂蜜撒肉桂核桃。', 'Fried dough balls with honey and cinnamon.', ['loukoumad', '蜂蜜球']),
+ 'freddo': ('希腊冰咖啡 Freddo', 'Freddo espresso', '☕', '希腊人一年四季都喝的冰摇浓缩。', 'Shaken iced espresso.', ['freddo', 'frappe', 'frappé', '冰咖啡']),
 }
 G = {}
 
@@ -386,6 +411,12 @@ city('porto', '杜罗河畔：波尔图三明治、波特酒、鳕鱼和蛋挞�
 city('praha', '百塔之城：奶油牛肉、烤猪肘、炖牛肉、面包丸子和生啤。', 'Svíčková, pork knuckle, goulash, dumplings and pilsner.', ['svickova', 'koleno', 'gulas_cz', 'knedliky', 'pilsner', 'trdelnik'])
 city('budapest', '多瑙河明珠：牛肉汤、红椒鸡、炸面饼、烟囱卷和托卡伊。', 'Gulyás, paprikash, lángos, chimney cake and Tokaji.', ['gulyas', 'paprikas', 'langos', 'kurtos', 'hu_cake', 'tokaji'])
 city('kobenhavn', '新北欧料理之都：开放三明治、肉桂卷、腌鲱鱼和热狗。', 'Smørrebrød, cinnamon swirls, herring and hot dogs.', ['smorrebrod', 'newnordic', 'kanelsnegl', 'sild', 'polse', 'flaeskesteg'])
+# Sweden / Norway / Poland / Greece
+city('stockholm', '北方威尼斯：肉丸、虾吐司、腌鲱鱼、肉桂卷和新北欧料理。', 'Köttbullar, Toast Skagen, herring, kanelbullar and New Nordic.', ['kottbullar', 'skagen', 'sill', 'gravlax', 'kanelbulle', 'newnordic_se'])
+city('oslo', '峡湾之城：三文鱼、奶油鱼汤、帝王蟹、棕奶酪和肉桂卷。', 'Salmon, fish soup, king crab, brunost and cinnamon buns.', ['laks', 'fiskesuppe', 'kingcrab', 'brunost', 'skillingsbolle', 'newnordic_se'])
+city('warszawa', '华沙：饺子、酸黑麦汤、炸猪排和甜甜圈。', 'Pierogi, żurek, schabowy and pączki.', ['pierogi', 'zurek', 'schabowy', 'bigos', 'paczki'])
+city('krakow', '古都克拉科夫：饺子、法棍披萨、面包圈和猎人炖菜。', 'Pierogi, zapiekanka, obwarzanek and bigos.', ['pierogi', 'zapiekanka', 'obwarzanek', 'zurek', 'bigos', 'schabowy'])
+city('athina', '卫城脚下：烤肉串、茄子千层、希腊沙拉、烤章鱼和蜂蜜球。', 'Souvlaki, moussaka, Greek salad, grilled octopus and loukoumades.', ['souvlaki', 'moussaka', 'horiatiki', 'grilledfish_gr', 'loukoumades', 'freddo'])
 
 def hay(s):
     g = s.get('google') or {}

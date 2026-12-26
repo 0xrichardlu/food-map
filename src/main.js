@@ -47,8 +47,12 @@ const COUNTRIES = {
   CZ: { zh: '捷克', en: 'Czechia', abbr: '捷', unitZh: '州', unitEn: 'regions', short: 'CZ', local: { zh: '捷克菜 · 啤酒馆', en: 'Czech · Pivnice', color: '#a0522d', icon: '🍺' } },
   HU: { zh: '匈牙利', en: 'Hungary', abbr: '匈', unitZh: '州', unitEn: 'regions', short: 'HU', local: { zh: '匈牙利菜 · 小馆', en: 'Hungarian · Csárda', color: '#b22222', icon: '🌶️' } },
   DK: { zh: '丹麦', en: 'Denmark', abbr: '丹', unitZh: '大区', unitEn: 'regions', short: 'DK', local: { zh: '丹麦菜 · 开放三明治', en: 'Danish · Smørrebrød', color: '#c0392b', icon: '🥪' } },
+  SE: { zh: '瑞典', en: 'Sweden', abbr: '典', unitZh: '省', unitEn: 'counties', short: 'SE', local: { zh: '瑞典菜 · 肉丸', en: 'Swedish · Husmanskost', color: '#1f5fa8', icon: '🫙' } },
+  NO: { zh: '挪威', en: 'Norway', abbr: '挪', unitZh: '郡', unitEn: 'counties', short: 'NO', local: { zh: '挪威菜 · 海鲜', en: 'Norwegian · Seafood', color: '#2b4c7e', icon: '🐟' } },
+  PL: { zh: '波兰', en: 'Poland', abbr: '波', unitZh: '省', unitEn: 'voivodeships', short: 'PL', local: { zh: '波兰菜 · 饺子', en: 'Polish · Pierogi', color: '#b03040', icon: '🥟' } },
+  GR: { zh: '希腊', en: 'Greece', abbr: '希', unitZh: '大区', unitEn: 'regions', short: 'GR', local: { zh: '希腊菜 · 小酒馆', en: 'Greek · Taverna', color: '#1565c0', icon: '🫒' } },
 };
-const FLAG = { DE: '🇩🇪', FR: '🇫🇷', IT: '🇮🇹', ES: '🇪🇸', NL: '🇳🇱', BE: '🇧🇪', CH: '🇨🇭', AT: '🇦🇹', PT: '🇵🇹', CZ: '🇨🇿', HU: '🇭🇺', DK: '🇩🇰' };
+const FLAG = { DE: '🇩🇪', FR: '🇫🇷', IT: '🇮🇹', ES: '🇪🇸', NL: '🇳🇱', BE: '🇧🇪', CH: '🇨🇭', AT: '🇦🇹', PT: '🇵🇹', CZ: '🇨🇿', HU: '🇭🇺', DK: '🇩🇰', SE: '🇸🇪', NO: '🇳🇴', PL: '🇵🇱', GR: '🇬🇷' };
 // only countries that have data appear in the switcher
 const HAS = new Set(cityIndex.map((c) => c.country || 'DE'));
 let country = 'DE';

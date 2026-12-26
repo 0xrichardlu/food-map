@@ -153,6 +153,19 @@ _NEW_MORE = {
  'DK': {
   'kobenhavn': ('哥本哈根', 'Copenhagen', 55.6761, 12.5683, 5, [(1050, 2500)], 'HOV', 80, ['capital-region/copenhagen']),
  },
+ 'SE': {
+  'stockholm': ('斯德哥尔摩', 'Stockholm', 59.3293, 18.0686, 6, [(10000, 19999)], 'STO', 80, ['stockholm-region/stockholm']),
+ },
+ 'NO': {
+  'oslo': ('奥斯陆', 'Oslo', 59.9139, 10.7522, 5, [(1, 1299)], 'OSL', 60, ['oslo-region/oslo']),
+ },
+ 'PL': {
+  'warszawa': ('华沙', 'Warsaw', 52.2297, 21.0122, 6, [(1, 4999)], 'MAZ', 60, ['masovia/warsaw']),
+  'krakow': ('克拉科夫', 'Kraków', 50.0647, 19.9450, 5, [(30001, 31999)], 'MPL', 60, ['lesser-poland/krakow']),
+ },
+ 'GR': {
+  'athina': ('雅典', 'Athens', 37.9838, 23.7275, 6, [(10000, 11899)], 'ATT', 80, ['attica/athens']),
+ },
  'AT': {
   'wien': ('维也纳', 'Vienna', 48.2082, 16.3738, 7, [(1010, 1230)], 'WIE', 100, ['vienna/wien']),
   'salzburg': ('萨尔茨堡', 'Salzburg', 47.8095, 13.0550, 4, [(5020, 5026)], 'SBG', 50, ['salzburg-region/salzburg']),
@@ -168,6 +181,7 @@ STATES.update({
  'BRU': ('布鲁塞尔首都大区', 'Brussels-Capital'), 'VLG': ('佛兰德', 'Flanders'),
  'ZRH': ('苏黎世州', 'Canton of Zürich'), 'GE': ('日内瓦州', 'Canton of Geneva'), 'BS': ('巴塞尔城市州', 'Basel-Stadt'), 'LU': ('卢塞恩州', 'Canton of Lucerne'), 'BRN': ('伯尔尼州', 'Canton of Bern'),
  'LIS': ('里斯本大区', 'Lisbon'), 'NOR': ('北部大区', 'Norte'), 'PRG': ('布拉格', 'Prague'), 'BUD': ('布达佩斯', 'Budapest'), 'HOV': ('首都大区', 'Capital Region'),
+ 'STO': ('斯德哥尔摩省', 'Stockholm County'), 'OSL': ('奥斯陆', 'Oslo'), 'MAZ': ('马佐夫舍省', 'Masovia'), 'MPL': ('小波兰省', 'Lesser Poland'), 'ATT': ('阿提卡', 'Attica'),
  'WIE': ('维也纳', 'Vienna'), 'SBG': ('萨尔茨堡州', 'Salzburg'), 'TIR': ('蒂罗尔州', 'Tyrol'), 'STM': ('施蒂利亚州', 'Styria'),
 })
 for _c, _blk in _NEW_MORE.items():
@@ -175,4 +189,4 @@ for _c, _blk in _NEW_MORE.items():
         CENTERS[_id] = (_lat, _lng, _r); CITY_NAMES[_id] = (_zh, _en); PLZ[_id] = _plz
         STATE[_id] = _st; CAP[_id] = _cap; COUNTRY[_id] = _c
         if _slugs: MICHELIN_SLUGS[_id] = _slugs
-POSTCODE_DIGITS = {'DE': 5, 'FR': 5, 'IT': 5, 'ES': 5, 'NL': 4, 'BE': 4, 'CH': 4, 'AT': 4, 'PT': 4, 'CZ': 5, 'HU': 4, 'DK': 4}
+POSTCODE_DIGITS = {'DE': 5, 'FR': 5, 'IT': 5, 'ES': 5, 'NL': 4, 'BE': 4, 'CH': 4, 'AT': 4, 'PT': 4, 'CZ': 5, 'HU': 4, 'DK': 4, 'SE': 5, 'NO': 4, 'PL': 5, 'GR': 5}

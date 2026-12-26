@@ -168,3 +168,8 @@ KIND.update({'portuguese restaurant': '葡萄牙菜', 'czech restaurant': '捷�
  'pub': '酒馆', 'csárda': '匈牙利乡村小馆 Csárda', 'smørrebrød restaurant': '丹麦开放三明治', 'new nordic restaurant': '新北欧料理', 'brazilian restaurant': '巴西菜',
  'mozambican restaurant': '莫桑比克菜', 'goan restaurant': '果阿菜', 'georgian restaurant': '格鲁吉亚菜', 'ukrainian restaurant': '乌克兰菜'})
 KIND_EN.update({v: k.title() for k, v in KIND.items() if v not in KIND_EN and not any(ch in k for ch in 'äöüß')})
+# SE/NO/PL/GR
+KIND.update({'swedish restaurant': '瑞典菜', 'norwegian restaurant': '挪威菜', 'polish restaurant': '波兰菜', 'greek restaurant': '希腊菜', 'taverna': '希腊小酒馆 Taverna',
+ 'pierogi restaurant': '波兰饺子 Pierogi', 'milk bar': '波兰牛奶吧', 'ouzeri': '希腊茴香酒馆 Ouzeri', 'souvlaki restaurant': '希腊烤肉串 Souvlaki', 'gyro restaurant': '希腊烤肉 Gyros',
+ 'cretan restaurant': '克里特菜', 'husmanskost restaurant': '瑞典家常菜', 'konditori': '瑞典甜点店'})
+KIND_EN.update({v: k.title() for k, v in KIND.items() if v not in KIND_EN and not any(ch in k for ch in 'äöüß')})
