@@ -145,6 +145,7 @@ _NEW_MORE = {
  'CH': {
   'zuerich': ('苏黎世', 'Zürich', 47.3769, 8.5417, 5, [(8001, 8064)], 'ZRH', 60, ['zurich-region/zurich']),
   'geneve': ('日内瓦', 'Geneva', 46.2044, 6.1432, 4, [(1201, 1209)], 'GE', 50, ['geneve-region/geneve']),
+  'lausanne': ('洛桑', 'Lausanne', 46.5197, 6.6323, 4, [(1000, 1018)], 'VD', 40, ['vaud/lausanne']),
   'basel': ('巴塞尔', 'Basel', 47.5596, 7.5886, 4, [(4001, 4059)], 'BS', 40, ['basel-stadt/basel']),
   'luzern': ('卢塞恩', 'Lucerne', 47.0502, 8.3093, 4, [(6002, 6015)], 'LU', 40, ['luzern-region/luzern']),
   'bern': ('伯尔尼', 'Bern', 46.9480, 7.4474, 4, [(3001, 3027)], 'BRN', 40, ['bern-region/bern']),
@@ -161,12 +162,18 @@ _NEW_MORE = {
  },
  'DK': {
   'kobenhavn': ('哥本哈根', 'Copenhagen', 55.6761, 12.5683, 5, [(1050, 2500)], 'HOV', 80, ['capital-region/copenhagen']),
+  'aarhus': ('奥胡斯', 'Aarhus', 56.1629, 10.2039, 4, [(8000, 8270)], 'MJY', 40, ['central-denmark/aarhus']),
  },
  'SE': {
   'stockholm': ('斯德哥尔摩', 'Stockholm', 59.3293, 18.0686, 6, [(10000, 19999)], 'STO', 80, ['stockholm-region/stockholm']),
+  'goteborg': ('哥德堡', 'Gothenburg', 57.7089, 11.9746, 5, [(40000, 41999)], 'VGO', 50, ['vastra-gotaland/gothenburg']),
+  'malmo': ('马尔默', 'Malmö', 55.6050, 13.0038, 4, [(21100, 21799)], 'SKA', 40, ['skane/malmo']),
  },
  'NO': {
   'oslo': ('奥斯陆', 'Oslo', 59.9139, 10.7522, 5, [(1, 1299)], 'OSL', 60, ['oslo-region/oslo']),
+  'bergen': ('卑尔根', 'Bergen', 60.3913, 5.3221, 4, [(5003, 5099)], 'VLD', 40, ['hordaland/bergen']),
+  'stavanger': ('斯塔万格', 'Stavanger', 58.9700, 5.7331, 4, [(4001, 4099)], 'ROG', 40, ['rogaland/stavanger']),
+  'trondheim': ('特隆赫姆', 'Trondheim', 63.4305, 10.3951, 4, [(7010, 7099)], 'TRL', 40, ['trondelag/trondheim']),
  },
  'PL': {
   'warszawa': ('华沙', 'Warsaw', 52.2297, 21.0122, 6, [(1, 4999)], 'MAZ', 60, ['masovia/warsaw']),
@@ -235,7 +242,7 @@ STATES.update({
  'BRU': ('布鲁塞尔首都大区', 'Brussels-Capital'), 'VLG': ('佛兰德', 'Flanders'),
  'ZRH': ('苏黎世州', 'Canton of Zürich'), 'GE': ('日内瓦州', 'Canton of Geneva'), 'BS': ('巴塞尔城市州', 'Basel-Stadt'), 'LU': ('卢塞恩州', 'Canton of Lucerne'), 'BRN': ('伯尔尼州', 'Canton of Bern'),
  'LIS': ('里斯本大区', 'Lisbon'), 'NOR': ('北部大区', 'Norte'), 'PRG': ('布拉格', 'Prague'), 'BUD': ('布达佩斯', 'Budapest'), 'HOV': ('首都大区', 'Capital Region'),
- 'STO': ('斯德哥尔摩省', 'Stockholm County'), 'OSL': ('奥斯陆', 'Oslo'), 'MAZ': ('马佐夫舍省', 'Masovia'), 'MPL': ('小波兰省', 'Lesser Poland'), 'ATT': ('阿提卡', 'Attica'),
+ 'STO': ('斯德哥尔摩省', 'Stockholm County'), 'VGO': ('西约塔兰省', 'Västra Götaland'), 'SKA': ('斯科讷省', 'Skåne'), 'MJY': ('中日德兰大区', 'Central Denmark'), 'VLD': ('韦斯特兰郡', 'Vestland'), 'ROG': ('罗加兰郡', 'Rogaland'), 'TRL': ('特伦德拉格郡', 'Trøndelag'), 'VD': ('沃州', 'Vaud'), 'OSL': ('奥斯陆', 'Oslo'), 'MAZ': ('马佐夫舍省', 'Masovia'), 'MPL': ('小波兰省', 'Lesser Poland'), 'ATT': ('阿提卡', 'Attica'),
  'ZAG': ('萨格勒布', 'City of Zagreb'), 'MLT': ('马耳他', 'Malta'), 'SPL': ('斯普利特-达尔马提亚', 'Split-Dalmatia'), 'DBK': ('杜布罗夫尼克-内雷特瓦', 'Dubrovnik-Neretva'), 'UUS': ('新地区', 'Uusimaa'), 'IST': ('伊斯坦布尔省', 'Istanbul'), 'LJU': ('中斯洛文尼亚', 'Central Slovenia'), 'HAR': ('哈尔尤县', 'Harju'), 'LUX': ('卢森堡区', 'Luxembourg'), 'REY': ('首都地区', 'Capital Region'), 'BEG': ('贝尔格莱德市', 'City of Belgrade'),
  'LDN': ('大伦敦', 'Greater London'), 'EDH': ('苏格兰', 'Scotland'), 'MAN': ('大曼彻斯特', 'Greater Manchester'), 'DUB': ('都柏林郡', 'County Dublin'), 'WMD': ('西米德兰兹', 'West Midlands'), 'MSY': ('默西赛德', 'Merseyside'), 'SOM': ('萨默塞特', 'Somerset'), 'OXF': ('牛津郡', 'Oxfordshire'), 'CAM': ('剑桥郡', 'Cambridgeshire'), 'COR': ('科克郡', 'County Cork'), 'GAL': ('戈尔韦郡', 'County Galway'),
  'WIE': ('维也纳', 'Vienna'), 'SBG': ('萨尔茨堡州', 'Salzburg'), 'TIR': ('蒂罗尔州', 'Tyrol'), 'STM': ('施蒂利亚州', 'Styria'),

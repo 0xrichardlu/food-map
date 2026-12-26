@@ -389,6 +389,13 @@ D = {
  'lampuki': ('鲯鳅鱼派', 'Lampuki', '🐟', '秋季鲯鳅鱼做成鱼派或煎鱼。', 'Dorado, baked in pies or pan-fried.', ['lampuki', 'aljotta', 'fish soup', 'lampuka', '鱼派']),
  'maltaplatter': ('马耳他拼盘', 'Maltese platter', '🧀', '小羊奶酪、豆泥、香肠和面包的拼盘。', 'Gbejna, bigilla, sausage and bread.', ['maltese platter', 'gbejna', 'ġbejna', 'bigilla', 'platter', '拼盘']),
  'kinnie': ('苦橙汽水与本地啤酒', 'Kinnie & Cisk', '🍺', '马耳他苦橙汽水和 Cisk 啤酒。', 'Bitter-orange soda and Cisk lager.', ['kinnie', 'cisk', '啤酒']),
+ 'raksmorgas': ('鲜虾三明治', 'Räksmörgås', '🦐', '黑麦面包上堆满北海甜虾、蛋和莳萝。', 'Open sandwich piled with shrimp and egg.', ['räksmörgås', 'raksmorgas', 'räkor', 'shrimp sandwich', 'skagen', '虾']),
+ 'seafood_got': ('西海岸海鲜', 'West-coast seafood', '🦞', '哥德堡"鱼教堂"市场边的生蚝、龙虾和鱼汤。', 'Oysters, lobster and fish soup by the Fish Church.', ['seafood', 'oyster', 'lobster', 'hummer', 'fisk', 'fish', 'skaldjur', '海鲜']),
+ 'hagabulle': ('哈加大肉桂卷', 'Haga cinnamon bun', '🥐', '哈加老街的巨型肉桂卷。', 'Giant cinnamon buns in the Haga district.', ['kanelbulle', 'cinnamon bun', 'hagabulle', '肉桂卷']),
+ 'falafel_mo': ('马尔默炸丸子', 'Malmö falafel', '🧆', '马尔默人的"国民快餐"，几十克朗一个卷。', 'Malmö\'s beloved cheap falafel wrap.', ['falafel', '炸丸子']),
+ 'spettekaka': ('斯科讷塔糕', 'Spettekaka', '🎂', '斯科讷特产的蛋白霜塔糕。', 'Skåne\'s tall meringue spit cake.', ['spettekaka', 'äggakaka', 'ålagille', 'skånsk', '塔糕']),
+ 'fisketorget': ('卑尔根鱼市', 'Bergen fish market', '🐟', '港口鱼市的鱼汤、帝王蟹和鲸鱼。', 'Fish soup, king crab and more at the harbour.', ['fish market', 'fisketorget', 'fiskesuppe', 'fish soup', 'king crab', '鱼市']),
+ 'sodd': ('特隆赫姆肉丸汤', 'Sodd', '🍲', '特伦德拉格的清汤羊肉丸，配薄饼。', 'Clear mutton-and-meatball soup with flatbread.', ['sodd', 'meatball soup', '肉丸汤']),
  'souvlaki': ('烤肉串 Souvlaki / Gyros', 'Souvlaki & gyros', '🥙', '皮塔饼卷烤肉、番茄洋葱和酸奶黄瓜酱。', 'Grilled meat in pita with tzatziki.', ['souvlaki', 'gyro', 'kalamaki', 'pita', '烤肉串']),
  'moussaka': ('希腊茄子千层 Moussaka', 'Moussaka', '🍆', '茄子、肉酱和白酱层层烤。', 'Layers of aubergine, meat sauce and béchamel.', ['moussaka', 'mousaka', 'pastitsio', '茄子千层']),
  'horiatiki': ('希腊沙拉', 'Greek salad', '🥗', '番茄黄瓜橄榄配一整块菲达奶酪。', 'Tomato, cucumber and olives under a slab of feta.', ['greek salad', 'horiatiki', 'feta', '希腊沙拉']),
@@ -498,6 +505,7 @@ city('brugge', '中世纪水城：啤酒炖牛肉、青口、巧克力和华夫�
 # Switzerland
 city('zuerich', '苏黎世：奶油小牛肉、薯饼、奶酪火锅和巧克力。', 'Geschnetzeltes, rösti, fondue and chocolate.', ['geschnetzeltes', 'roesti', 'fondue_ch', 'chocolate_ch', 'luxemburgerli', 'bratwurst_ch'])
 city('geneve', '日内瓦湖畔：湖鲈鱼柳、奶酪火锅和巧克力。', 'Lake perch, fondue and chocolate.', ['perch', 'fondue_ch', 'raclette_ch', 'chocolate_ch', 'roesti'])
+city('lausanne', '日内瓦湖北岸：湖鲈鱼柳、奶酪火锅、烤奶酪和巧克力。', 'Lake perch, fondue, raclette and chocolate.', ['perch', 'fondue_ch', 'raclette_ch', 'chocolate_ch'])
 city('basel', '巴塞尔：面粉汤、奶酪火锅和薯饼。', 'Mehlsuppe, fondue and rösti.', ['mehlsuppe', 'fondue_ch', 'roesti', 'chocolate_ch', 'bratwurst_ch'])
 city('luzern', '卢塞恩：酥皮肉馅、奶酪火锅和湖鱼。', 'Chügelipastete, fondue and lake fish.', ['chuegelipastete', 'fondue_ch', 'roesti', 'perch', 'chocolate_ch'])
 city('bern', '伯尔尼：伯尔尼大拼盘、薯饼和奶酪火锅。', 'Berner Platte, rösti and fondue.', ['bernerplatte', 'roesti', 'fondue_ch', 'raclette_ch', 'chocolate_ch'])
@@ -513,9 +521,15 @@ city('porto', '杜罗河畔：波尔图三明治、波特酒、鳕鱼和蛋挞�
 city('praha', '百塔之城：奶油牛肉、烤猪肘、炖牛肉、面包丸子和生啤。', 'Svíčková, pork knuckle, goulash, dumplings and pilsner.', ['svickova', 'koleno', 'gulas_cz', 'knedliky', 'pilsner', 'trdelnik'])
 city('budapest', '多瑙河明珠：牛肉汤、红椒鸡、炸面饼、烟囱卷和托卡伊。', 'Gulyás, paprikash, lángos, chimney cake and Tokaji.', ['gulyas', 'paprikas', 'langos', 'kurtos', 'hu_cake', 'tokaji'])
 city('kobenhavn', '新北欧料理之都：开放三明治、肉桂卷、腌鲱鱼和热狗。', 'Smørrebrød, cinnamon swirls, herring and hot dogs.', ['smorrebrod', 'newnordic', 'kanelsnegl', 'sild', 'polse', 'flaeskesteg'])
+city('aarhus', '奥胡斯：开放三明治、新北欧料理、肉桂卷和热狗。', 'Smørrebrød, New Nordic, kanelsnegl and hot dogs.', ['smorrebrod', 'newnordic', 'kanelsnegl', 'polse'])
 # Sweden / Norway / Poland / Greece
 city('stockholm', '北方威尼斯：肉丸、虾吐司、腌鲱鱼、肉桂卷和新北欧料理。', 'Köttbullar, Toast Skagen, herring, kanelbullar and New Nordic.', ['kottbullar', 'skagen', 'sill', 'gravlax', 'kanelbulle', 'newnordic_se'])
+city('goteborg', '西海岸海鲜之都：鲜虾三明治、海鲜、哈加大肉桂卷和肉丸。', 'Shrimp sandwiches, seafood, Haga buns and meatballs.', ['raksmorgas', 'seafood_got', 'hagabulle', 'kottbullar', 'newnordic_se'])
+city('malmo', '马尔默：炸丸子卷、斯科讷塔糕、肉丸和肉桂卷。', 'Falafel, spettekaka, meatballs and cinnamon buns.', ['falafel_mo', 'spettekaka', 'kottbullar', 'kanelbulle', 'newnordic_se'])
 city('oslo', '峡湾之城：三文鱼、奶油鱼汤、帝王蟹、棕奶酪和肉桂卷。', 'Salmon, fish soup, king crab, brunost and cinnamon buns.', ['laks', 'fiskesuppe', 'kingcrab', 'brunost', 'skillingsbolle', 'newnordic_se'])
+city('bergen', '雨城卑尔根：鱼市、奶油鱼汤、三文鱼和肉桂卷。', 'Fish market, fish soup, salmon and cinnamon buns.', ['fisketorget', 'fiskesuppe', 'laks', 'skillingsbolle', 'kingcrab'])
+city('stavanger', '石油之都：奶油鱼汤、三文鱼、帝王蟹和新北欧料理。', 'Fish soup, salmon, king crab and New Nordic.', ['fiskesuppe', 'laks', 'kingcrab', 'newnordic_se'])
+city('trondheim', '特隆赫姆：肉丸汤、三文鱼、肉桂卷和新北欧料理。', 'Sodd, salmon, cinnamon buns and New Nordic.', ['sodd', 'laks', 'skillingsbolle', 'newnordic_se'])
 city('warszawa', '华沙：饺子、酸黑麦汤、炸猪排和甜甜圈。', 'Pierogi, żurek, schabowy and pączki.', ['pierogi', 'zurek', 'schabowy', 'bigos', 'paczki'])
 city('krakow', '古都克拉科夫：饺子、法棍披萨、面包圈和猎人炖菜。', 'Pierogi, zapiekanka, obwarzanek and bigos.', ['pierogi', 'zapiekanka', 'obwarzanek', 'zurek', 'bigos', 'schabowy'])
 city('athina', '卫城脚下：烤肉串、茄子千层、希腊沙拉、烤章鱼和蜂蜜球。', 'Souvlaki, moussaka, Greek salad, grilled octopus and loukoumades.', ['souvlaki', 'moussaka', 'horiatiki', 'grilledfish_gr', 'loukoumades', 'freddo'])

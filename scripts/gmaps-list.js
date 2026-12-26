@@ -130,7 +130,7 @@ const LOCAL2 = {  // one city-specific local dish search, like french2
   bruxelles: "stoemp carbonnade", antwerpen: "frituur bolleke", gent: "waterzooi", brugge: "Flemish stew",
   zuerich: "Zürcher Geschnetzeltes", geneve: "filets de perche", basel: "Basler Mehlsuppe", luzern: "Chügelipastete", bern: "Berner Platte",
   lisboa: "bacalhau sardinhas", porto: "francesinha", praha: "svíčková pork knuckle", budapest: "goulash lángos", kobenhavn: "smørrebrød",
-  stockholm: "köttbullar", oslo: "fiskesuppe seafood", warszawa: "pierogi", krakow: "obwarzanek pierogi", athina: "souvlaki",
+  stockholm: "köttbullar", goteborg: "räksmörgås seafood Feskekôrka", malmo: "falafel", aarhus: "smørrebrød", bergen: "fish market fiskesuppe", stavanger: "fish soup seafood", trondheim: "sodd Bakklandet", lausanne: "filets de perche fondue", oslo: "fiskesuppe seafood", warszawa: "pierogi", krakow: "obwarzanek pierogi", athina: "souvlaki",
   zagreb: "štrukli", split: "peka", dubrovnik: "Ston oysters black risotto", helsinki: "salmon soup reindeer", istanbul: "iskender döner", ljubljana: "štruklji", tallinn: "Old Town medieval", luxembourg: "Grund", reykjavik: "lobster soup", beograd: "Skadarlija", valletta: "rabbit stew Valletta Sliema",
   london: "pie and mash", edinburgh: "haggis", manchester: "Northern Quarter", dublin: "Guinness pub",
   glasgow: "Scottish restaurant haggis", birmingham: "Balti curry", liverpool: "scouse", bath: "Sally Lunn bun", oxford: "traditional pub", cambridge: "traditional pub", cork: "English Market", galway: "oysters seafood",
