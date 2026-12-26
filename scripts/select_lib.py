@@ -166,6 +166,20 @@ _NEW_MORE = {
  'GR': {
   'athina': ('雅典', 'Athens', 37.9838, 23.7275, 6, [(10000, 11899)], 'ATT', 80, ['attica/athens']),
  },
+ 'HR': {
+  'zagreb': ('萨格勒布', 'Zagreb', 45.8150, 15.9819, 5, [(10000, 10999)], 'ZAG', 60, ['zagreb-region/zagreb']),
+  'split': ('斯普利特', 'Split', 43.5081, 16.4402, 4, [(21000, 21999)], 'SPL', 40, ['split-dalmatia/split']),
+  'dubrovnik': ('杜布罗夫尼克', 'Dubrovnik', 42.6507, 18.0944, 4, [(20000, 20999)], 'DBK', 40, ['dubrovnik-neretva/dubrovnik']),
+ },
+ 'FI': {
+  'helsinki': ('赫尔辛基', 'Helsinki', 60.1699, 24.9384, 5, [(100, 990)], 'UUS', 60, ['uusimaa/helsinki']),
+ },
+ 'TR': {
+  'istanbul': ('伊斯坦布尔', 'Istanbul', 41.0310, 28.9784, 8, [(34000, 34999)], 'IST', 100, ['istanbul-province/istanbul']),
+ },
+ 'SI': {
+  'ljubljana': ('卢布尔雅那', 'Ljubljana', 46.0511, 14.5051, 4, [(1000, 1261)], 'LJU', 40, ['central-slovenia/ljubljana']),
+ },
  'AT': {
   'wien': ('维也纳', 'Vienna', 48.2082, 16.3738, 7, [(1010, 1230)], 'WIE', 100, ['vienna/wien']),
   'salzburg': ('萨尔茨堡', 'Salzburg', 47.8095, 13.0550, 4, [(5020, 5026)], 'SBG', 50, ['salzburg-region/salzburg']),
@@ -182,6 +196,7 @@ STATES.update({
  'ZRH': ('苏黎世州', 'Canton of Zürich'), 'GE': ('日内瓦州', 'Canton of Geneva'), 'BS': ('巴塞尔城市州', 'Basel-Stadt'), 'LU': ('卢塞恩州', 'Canton of Lucerne'), 'BRN': ('伯尔尼州', 'Canton of Bern'),
  'LIS': ('里斯本大区', 'Lisbon'), 'NOR': ('北部大区', 'Norte'), 'PRG': ('布拉格', 'Prague'), 'BUD': ('布达佩斯', 'Budapest'), 'HOV': ('首都大区', 'Capital Region'),
  'STO': ('斯德哥尔摩省', 'Stockholm County'), 'OSL': ('奥斯陆', 'Oslo'), 'MAZ': ('马佐夫舍省', 'Masovia'), 'MPL': ('小波兰省', 'Lesser Poland'), 'ATT': ('阿提卡', 'Attica'),
+ 'ZAG': ('萨格勒布', 'City of Zagreb'), 'SPL': ('斯普利特-达尔马提亚', 'Split-Dalmatia'), 'DBK': ('杜布罗夫尼克-内雷特瓦', 'Dubrovnik-Neretva'), 'UUS': ('新地区', 'Uusimaa'), 'IST': ('伊斯坦布尔省', 'Istanbul'), 'LJU': ('中斯洛文尼亚', 'Central Slovenia'),
  'WIE': ('维也纳', 'Vienna'), 'SBG': ('萨尔茨堡州', 'Salzburg'), 'TIR': ('蒂罗尔州', 'Tyrol'), 'STM': ('施蒂利亚州', 'Styria'),
 })
 for _c, _blk in _NEW_MORE.items():
@@ -189,4 +204,4 @@ for _c, _blk in _NEW_MORE.items():
         CENTERS[_id] = (_lat, _lng, _r); CITY_NAMES[_id] = (_zh, _en); PLZ[_id] = _plz
         STATE[_id] = _st; CAP[_id] = _cap; COUNTRY[_id] = _c
         if _slugs: MICHELIN_SLUGS[_id] = _slugs
-POSTCODE_DIGITS = {'DE': 5, 'FR': 5, 'IT': 5, 'ES': 5, 'NL': 4, 'BE': 4, 'CH': 4, 'AT': 4, 'PT': 4, 'CZ': 5, 'HU': 4, 'DK': 4, 'SE': 5, 'NO': 4, 'PL': 5, 'GR': 5}
+POSTCODE_DIGITS = {'DE': 5, 'FR': 5, 'IT': 5, 'ES': 5, 'NL': 4, 'BE': 4, 'CH': 4, 'AT': 4, 'PT': 4, 'CZ': 5, 'HU': 4, 'DK': 4, 'SE': 5, 'NO': 4, 'PL': 5, 'GR': 5, 'HR': 5, 'FI': 5, 'TR': 5, 'SI': 4}

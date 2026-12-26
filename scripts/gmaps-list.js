@@ -88,6 +88,18 @@ const MORE = {
   GR: { local: ["Greek taverna", "souvlaki gyros", "ouzeri meze", "fish taverna"], local2: ["bougatsa", "kafeneio", "Cretan restaurant", "wine bar"],
         world: ["Italian restaurant pizza", "burger", "Indian restaurant", "Middle Eastern restaurant", "Japanese fusion"], world2: ["steakhouse", "vegan restaurant", "Mexican restaurant", "Thai restaurant", "Korean restaurant", "Georgian restaurant"],
         cafe: ["specialty coffee freddo", "bakery", "brunch", "loukoumades"], cafe2: ["patisserie", "ice cream", "breakfast café"], bar: ["cocktail bar", "rooftop bar", "wine bar"] },
+  HR: { local: ["Croatian restaurant", "konoba", "seafood restaurant", "traditional Dalmatian cuisine"], local2: ["peka", "burek pekara", "ćevapi", "wine bar"],
+        world: ["Italian restaurant pizza", "burger", "Indian restaurant", "Middle Eastern restaurant", "Japanese fusion"], world2: ["steakhouse", "vegan restaurant", "Mexican restaurant", "Thai restaurant", "Korean restaurant"],
+        cafe: ["specialty coffee", "bakery", "brunch", "ice cream"], cafe2: ["slastičarna pastry", "breakfast café"], bar: ["cocktail bar", "wine bar", "craft beer bar"] },
+  FI: { local: ["Finnish restaurant", "new Nordic restaurant", "seafood restaurant", "traditional Finnish food"], local2: ["salmon soup", "market hall", "bakery korvapuusti", "wine bar"],
+        world: ["Italian restaurant pizza", "burger", "Indian restaurant", "Middle Eastern restaurant", "Japanese fusion"], world2: ["steakhouse", "vegan restaurant", "Mexican restaurant", "Thai restaurant", "Korean restaurant", "Nepalese restaurant"],
+        cafe: ["specialty coffee", "bakery", "brunch", "ice cream"], cafe2: ["patisserie", "breakfast café"], bar: ["cocktail bar", "wine bar", "craft beer bar"] },
+  TR: { local: ["Turkish restaurant", "kebab ocakbaşı", "meyhane meze", "lokanta esnaf"], local2: ["baklava künefe", "Turkish breakfast kahvaltı", "balık ekmek fish", "pide lahmacun", "simit börek", "Turkish coffee"],
+        world: ["Italian restaurant pizza", "burger", "Middle Eastern restaurant", "Japanese fusion", "Georgian restaurant"], world2: ["steakhouse", "vegan restaurant", "Mexican restaurant", "Thai restaurant", "Korean restaurant"],
+        cafe: ["specialty coffee", "bakery", "brunch", "ice cream"], cafe2: ["patisserie", "tea garden çay bahçesi"], bar: ["cocktail bar", "rooftop bar", "wine bar"] },
+  SI: { local: ["Slovenian restaurant", "gostilna", "traditional Slovenian cuisine", "wine bar"], local2: ["štruklji", "burek", "kranjska klobasa"],
+        world: ["Italian restaurant pizza", "burger", "Indian restaurant", "Middle Eastern restaurant", "Japanese fusion"], world2: ["steakhouse", "vegan restaurant", "Mexican restaurant", "Thai restaurant"],
+        cafe: ["specialty coffee", "bakery", "brunch", "ice cream"], cafe2: ["slaščičarna pastry", "breakfast café"], bar: ["cocktail bar", "wine bar", "craft beer bar"] },
 }[COUNTRY];
 const LOCAL2 = {  // one city-specific local dish search, like french2
   roma: "carbonara cacio e pepe", milano: "risotto alla milanese cotoletta", firenze: "bistecca fiorentina lampredotto", venezia: "bacaro cicchetti", napoli: "pizza napoletana",
@@ -98,6 +110,7 @@ const LOCAL2 = {  // one city-specific local dish search, like french2
   zuerich: "Zürcher Geschnetzeltes", geneve: "filets de perche", basel: "Basler Mehlsuppe", luzern: "Chügelipastete", bern: "Berner Platte",
   lisboa: "bacalhau sardinhas", porto: "francesinha", praha: "svíčková pork knuckle", budapest: "goulash lángos", kobenhavn: "smørrebrød",
   stockholm: "köttbullar", oslo: "fiskesuppe seafood", warszawa: "pierogi", krakow: "obwarzanek pierogi", athina: "souvlaki",
+  zagreb: "štrukli", split: "peka", dubrovnik: "Ston oysters black risotto", helsinki: "salmon soup reindeer", istanbul: "iskender döner", ljubljana: "štruklji",
   wien: "Tafelspitz Schnitzel", salzburg: "Salzburger Nockerl", innsbruck: "Tiroler Gröstl Knödel", graz: "Backhendl Kürbiskernöl",
 };
 if (MORE) {
@@ -115,6 +128,7 @@ const DISTRICTS = {
   madrid: ["Malasaña", "La Latina", "Chueca", "Salamanca", "Lavapiés"], barcelona: ["El Born", "Gràcia", "Eixample", "Poble Sec", "Barceloneta"],
   lisboa: ["Alfama", "Bairro Alto", "Príncipe Real", "Cais do Sodré"], praha: ["Vinohrady", "Malá Strana", "Žižkov"], budapest: ["District VII", "District V", "District VIII"], kobenhavn: ["Vesterbro", "Nørrebro", "Christianshavn"],
   stockholm: ["Södermalm", "Östermalm", "Vasastan"], athina: ["Plaka", "Psyrri", "Koukaki", "Exarchia"], warszawa: ["Śródmieście", "Praga"],
+  istanbul: ["Beyoğlu", "Kadıköy", "Sultanahmet", "Karaköy", "Beşiktaş", "Nişantaşı"],
   amsterdam: ["Jordaan", "De Pijp", "Oost", "Centrum"], wien: ["Innere Stadt", "Neubau", "Leopoldstadt", "Wieden"],
   muenchen: ["Maxvorstadt", "Glockenbachviertel", "Schwabing", "Haidhausen", "Westend", "Altstadt", "Neuhausen"],
 }[CITY] || [];

@@ -296,6 +296,29 @@ D = {
  'paczki': ('波兰甜甜圈 Pączki', 'Pączki', '🍩', '玫瑰果酱夹心的油炸甜甜圈。', 'Rose-jam filled doughnuts.', ['pączk', 'paczk', 'doughnut', 'donut', '甜甜圈']),
  'zapiekanka': ('法棍披萨 Zapiekanka', 'Zapiekanka', '🥖', '半根法棍铺蘑菇奶酪烤，克拉科夫卡齐米日的夜宵。', 'Open baguette with mushrooms and cheese.', ['zapiekank', '法棍披萨']),
  'obwarzanek': ('克拉科夫面包圈', 'Obwarzanek', '🥯', '街头小推车卖的扭花芝麻面包圈。', 'Braided sesame bread rings from street carts.', ['obwarzanek', 'bagel', '面包圈']),
+ 'peka': ('铁钟焖烤 Peka', 'Peka', '🍲', '铁钟盖下炭火慢焖的羊肉、小牛肉或章鱼，多需提前预订。', 'Lamb, veal or octopus slow-baked under an iron bell.', ['peka', 'ispod peke', '铁钟']),
+ 'crnirizot': ('墨鱼汁烩饭', 'Black risotto', '🦑', '达尔马提亚经典，墨鱼汁染黑的海鲜烩饭。', 'Dalmatian squid-ink risotto.', ['black risotto', 'crni rižot', 'crni rizot', 'squid ink', 'cuttlefish risotto', '墨鱼汁']),
+ 'cevapi': ('巴尔干烤肉肠 Ćevapi', 'Ćevapi', '🌭', '小肉肠配面饼、红椒酱和洋葱。', 'Grilled minced-meat fingers with flatbread and ajvar.', ['ćevapi', 'cevapi', 'cevapcici', 'ćevapčići', '烤肉肠']),
+ 'strukli': ('奶酪面卷 Štrukli', 'Štrukli', '🧀', '萨格勒布招牌，面皮裹鲜奶酪，水煮或焗烤。', 'Zagreb cheese-filled pastry, boiled or baked.', ['štrukli', 'strukli', 'štruklji', 'struklji', '面卷']),
+ 'oysters_hr': ('斯通生蚝', 'Ston oysters', '🦪', '杜布罗夫尼克附近斯通湾的扁蚝。', 'Flat oysters from nearby Ston.', ['oyster', 'ston', 'kamenice', '生蚝']),
+ 'burek': ('布雷克酥饼 Burek', 'Burek', '🥧', '巴尔干早餐，薄酥皮包肉或奶酪。', 'Flaky Balkan pie with meat or cheese.', ['burek', 'börek', 'borek', '酥饼']),
+ 'pasticada': ('达尔马提亚炖牛肉', 'Pašticada', '🥩', '红酒和李子干慢炖牛肉，配面疙瘩。', 'Beef braised with wine and prunes, with gnocchi.', ['pašticada', 'pasticada', '炖牛肉']),
+ 'lohikeitto': ('三文鱼奶油汤 Lohikeitto', 'Salmon soup', '🐟', '赫尔辛基人的家常汤，三文鱼、土豆、莳萝。', 'Creamy salmon soup with dill.', ['salmon soup', 'lohikeitto', '三文鱼汤']),
+ 'poro': ('炒驯鹿肉', 'Reindeer', '🦌', '拉普兰风味，配土豆泥和越橘酱。', 'Sautéed reindeer with mash and lingonberries.', ['reindeer', 'poro', 'poronkäristys', '驯鹿']),
+ 'karjalan': ('卡累利阿米派', 'Karelian pie', '🥧', '黑麦薄皮包米粥，抹蛋黄油。', 'Rye crust filled with rice porridge.', ['karelian', 'karjalanpiirakka', '卡累利阿']),
+ 'korvapuusti': ('芬兰肉桂卷 Korvapuusti', 'Korvapuusti', '🥐', '"耳光"肉桂卷，配咖啡最好。', 'Finnish cinnamon-cardamom bun.', ['korvapuusti', 'cinnamon bun', 'cinnamon roll', 'cardamom', '肉桂卷']),
+ 'newnordic_fi': ('新北欧料理', 'New Nordic', '🌿', '本地野生食材与当季料理。', 'Wild, seasonal Nordic tasting menus.', ['new nordic', 'nordic', 'tasting menu', '北欧']),
+ 'kebap': ('土耳其烤肉 Kebap', 'Kebap', '🥙', '炭火烤肉：阿达纳、乌尔法、伊斯坎德尔。', 'Charcoal kebabs: Adana, Urfa, İskender.', ['kebab', 'kebap', 'adana', 'urfa', 'iskender', 'döner', 'doner', 'ocakbaşı', '烤肉']),
+ 'meze': ('开胃小菜 Meze 与茴香酒', 'Meze & rakı', '🫒', '酒馆里一桌冷热小菜配茴香酒。', 'Small plates with rakı in a meyhane.', ['meze', 'meyhane', 'rakı', 'raki', '小菜']),
+ 'baklava': ('果仁蜜饼 Baklava', 'Baklava', '🍯', '开心果千层酥，糖浆浸透。', 'Pistachio filo pastry in syrup.', ['baklava', 'künefe', 'kunefe', 'kadayıf', '蜜饼']),
+ 'kahvalti': ('土耳其早餐 Kahvaltı', 'Turkish breakfast', '🍳', '奶酪、橄榄、蜂蜜奶油、炒蛋，一大桌。', 'A spread of cheese, olives, honey, eggs.', ['turkish breakfast', 'kahvaltı', 'kahvalti', 'menemen', '早餐']),
+ 'balikekmek': ('鱼肉面包 Balık ekmek', 'Fish sandwich', '🐟', '码头边的烤鲭鱼三明治。', 'Grilled mackerel sandwich by the water.', ['balık ekmek', 'balik ekmek', 'fish sandwich', 'midye', 'mussel', '鱼肉面包']),
+ 'lahmacun': ('土耳其薄饼 Lahmacun / Pide', 'Lahmacun & pide', '🫓', '薄脆肉末饼和船形烤饼。', 'Thin minced-meat flatbread and boat pide.', ['lahmacun', 'pide', '薄饼']),
+ 'turkcoffee': ('土耳其咖啡与茶', 'Turkish coffee & tea', '☕', '铜壶煮咖啡、郁金香杯红茶。', 'Cezve coffee and tulip-glass tea.', ['turkish coffee', 'türk kahvesi', 'çay', 'turkish tea', '土耳其咖啡']),
+ 'struklji_si': ('卷饼 Štruklji', 'Štruklji', '🧀', '斯洛文尼亚面卷，填核桃、龙蒿或奶酪。', 'Rolled dumplings with cheese, tarragon or walnut.', ['štruklji', 'struklji', '卷饼']),
+ 'kranjska': ('卡尼奥拉香肠', 'Kranjska klobasa', '🌭', '斯洛文尼亚国宝香肠，配芥末辣根。', 'Carniolan sausage with mustard and horseradish.', ['kranjska', 'klobasa', 'carniolan', 'sausage', '香肠']),
+ 'potica': ('核桃卷 Potica', 'Potica', '🍞', '节庆核桃卷蛋糕。', 'Festive walnut roll cake.', ['potica', 'walnut roll', '核桃卷']),
+ 'kremsnita': ('布莱德奶油蛋糕', 'Kremšnita', '🍰', '香草奶油与鲜奶油的千层方块。', 'Bled-style custard cream slice.', ['kremšnita', 'kremsnita', 'cream cake', 'cream slice', '奶油蛋糕']),
  'souvlaki': ('烤肉串 Souvlaki / Gyros', 'Souvlaki & gyros', '🥙', '皮塔饼卷烤肉、番茄洋葱和酸奶黄瓜酱。', 'Grilled meat in pita with tzatziki.', ['souvlaki', 'gyro', 'kalamaki', 'pita', '烤肉串']),
  'moussaka': ('希腊茄子千层 Moussaka', 'Moussaka', '🍆', '茄子、肉酱和白酱层层烤。', 'Layers of aubergine, meat sauce and béchamel.', ['moussaka', 'mousaka', 'pastitsio', '茄子千层']),
  'horiatiki': ('希腊沙拉', 'Greek salad', '🥗', '番茄黄瓜橄榄配一整块菲达奶酪。', 'Tomato, cucumber and olives under a slab of feta.', ['greek salad', 'horiatiki', 'feta', '希腊沙拉']),
@@ -417,6 +440,12 @@ city('oslo', '峡湾之城：三文鱼、奶油鱼汤、帝王蟹、棕奶酪和
 city('warszawa', '华沙：饺子、酸黑麦汤、炸猪排和甜甜圈。', 'Pierogi, żurek, schabowy and pączki.', ['pierogi', 'zurek', 'schabowy', 'bigos', 'paczki'])
 city('krakow', '古都克拉科夫：饺子、法棍披萨、面包圈和猎人炖菜。', 'Pierogi, zapiekanka, obwarzanek and bigos.', ['pierogi', 'zapiekanka', 'obwarzanek', 'zurek', 'bigos', 'schabowy'])
 city('athina', '卫城脚下：烤肉串、茄子千层、希腊沙拉、烤章鱼和蜂蜜球。', 'Souvlaki, moussaka, Greek salad, grilled octopus and loukoumades.', ['souvlaki', 'moussaka', 'horiatiki', 'grilledfish_gr', 'loukoumades', 'freddo'])
+city('zagreb', '萨格勒布：奶酪面卷、烤肉肠、布雷克酥饼和墨鱼汁烩饭。', 'Štrukli, ćevapi, burek and black risotto.', ['strukli', 'cevapi', 'burek', 'crnirizot', 'pasticada'])
+city('split', '戴克里先宫边的海港：铁钟焖烤、墨鱼汁烩饭、达尔马提亚炖牛肉。', 'Peka, black risotto, pašticada and ćevapi.', ['peka', 'crnirizot', 'pasticada', 'cevapi', 'burek'])
+city('dubrovnik', '古城墙内外：斯通生蚝、墨鱼汁烩饭、铁钟焖烤。', 'Ston oysters, black risotto and peka.', ['oysters_hr', 'crnirizot', 'peka', 'pasticada', 'cevapi'])
+city('helsinki', '赫尔辛基：三文鱼奶油汤、驯鹿肉、卡累利阿米派和肉桂卷。', 'Salmon soup, reindeer, Karelian pies and korvapuusti.', ['lohikeitto', 'poro', 'karjalan', 'korvapuusti', 'newnordic_fi'])
+city('istanbul', '横跨欧亚：烤肉、开胃小菜配茴香酒、果仁蜜饼、土耳其早餐和鱼肉面包。', 'Kebap, meze & rakı, baklava, Turkish breakfast and fish sandwiches.', ['kebap', 'meze', 'baklava', 'kahvalti', 'balikekmek', 'lahmacun', 'turkcoffee'])
+city('ljubljana', '卢布尔雅那：卷饼、卡尼奥拉香肠、核桃卷和布莱德奶油蛋糕。', 'Štruklji, Carniolan sausage, potica and kremšnita.', ['struklji_si', 'kranjska', 'potica', 'kremsnita', 'burek'])
 
 def hay(s):
     g = s.get('google') or {}

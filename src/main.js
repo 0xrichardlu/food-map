@@ -41,18 +41,22 @@ const COUNTRIES = {
   ES: { zh: '西班牙', en: 'Spain', abbr: '西', unitZh: '自治区', unitEn: 'regions', short: 'ES', local: { zh: '西班牙菜 · 小吃', en: 'Spanish · Tapas', color: '#c0392b', icon: '🥘' } },
   NL: { zh: '荷兰', en: 'Netherlands', abbr: '荷', unitZh: '省', unitEn: 'provinces', short: 'NL', local: { zh: '荷兰菜 · 小馆', en: 'Dutch · Eetcafé', color: '#d35400', icon: '🧀' } },
   BE: { zh: '比利时', en: 'Belgium', abbr: '比', unitZh: '大区', unitEn: 'regions', short: 'BE', local: { zh: '比利时菜 · 啤酒', en: 'Belgian · Beer', color: '#8e6c1a', icon: '🍟' } },
-  CH: { zh: '瑞士', en: 'Switzerland', abbr: '瑞', unitZh: '州', unitEn: 'cantons', short: 'CH', local: { zh: '瑞士菜 · 奶酪火锅', en: 'Swiss · Fondue', color: '#b03a2e', icon: '🫕' } },
+  CH: { zh: '瑞士', en: 'Switzerland', abbr: '瑞士', unitZh: '州', unitEn: 'cantons', short: 'CH', local: { zh: '瑞士菜 · 奶酪火锅', en: 'Swiss · Fondue', color: '#b03a2e', icon: '🫕' } },
   AT: { zh: '奥地利', en: 'Austria', abbr: '奥', unitZh: '州', unitEn: 'states', short: 'AT', local: { zh: '奥地利菜 · 小酒馆', en: 'Austrian · Beisl', color: '#9a6a1f', icon: '🥨' } },
   PT: { zh: '葡萄牙', en: 'Portugal', abbr: '葡', unitZh: '大区', unitEn: 'regions', short: 'PT', local: { zh: '葡萄牙菜 · 小馆', en: 'Portuguese · Tasca', color: '#1e6f5c', icon: '🐟' } },
   CZ: { zh: '捷克', en: 'Czechia', abbr: '捷', unitZh: '州', unitEn: 'regions', short: 'CZ', local: { zh: '捷克菜 · 啤酒馆', en: 'Czech · Pivnice', color: '#a0522d', icon: '🍺' } },
   HU: { zh: '匈牙利', en: 'Hungary', abbr: '匈', unitZh: '州', unitEn: 'regions', short: 'HU', local: { zh: '匈牙利菜 · 小馆', en: 'Hungarian · Csárda', color: '#b22222', icon: '🌶️' } },
   DK: { zh: '丹麦', en: 'Denmark', abbr: '丹', unitZh: '大区', unitEn: 'regions', short: 'DK', local: { zh: '丹麦菜 · 开放三明治', en: 'Danish · Smørrebrød', color: '#c0392b', icon: '🥪' } },
-  SE: { zh: '瑞典', en: 'Sweden', abbr: '典', unitZh: '省', unitEn: 'counties', short: 'SE', local: { zh: '瑞典菜 · 肉丸', en: 'Swedish · Husmanskost', color: '#1f5fa8', icon: '🫙' } },
+  SE: { zh: '瑞典', en: 'Sweden', abbr: '瑞典', unitZh: '省', unitEn: 'counties', short: 'SE', local: { zh: '瑞典菜 · 肉丸', en: 'Swedish · Husmanskost', color: '#1f5fa8', icon: '🫙' } },
   NO: { zh: '挪威', en: 'Norway', abbr: '挪', unitZh: '郡', unitEn: 'counties', short: 'NO', local: { zh: '挪威菜 · 海鲜', en: 'Norwegian · Seafood', color: '#2b4c7e', icon: '🐟' } },
   PL: { zh: '波兰', en: 'Poland', abbr: '波', unitZh: '省', unitEn: 'voivodeships', short: 'PL', local: { zh: '波兰菜 · 饺子', en: 'Polish · Pierogi', color: '#b03040', icon: '🥟' } },
+  HR: { zh: '克罗地亚', en: 'Croatia', abbr: '克', unitZh: '县', unitEn: 'counties', short: 'HR', local: { zh: '克罗地亚菜 · 小酒馆', en: 'Croatian · Konoba', color: '#1565c0', icon: '🦑' } },
+  FI: { zh: '芬兰', en: 'Finland', abbr: '芬', unitZh: '大区', unitEn: 'regions', short: 'FI', local: { zh: '芬兰菜 · 北欧', en: 'Finnish · Nordic', color: '#1565c0', icon: '🐟' } },
+  TR: { zh: '土耳其', en: 'Türkiye', abbr: '土', unitZh: '省', unitEn: 'provinces', short: 'TR', local: { zh: '土耳其菜 · 烤肉', en: 'Turkish · Kebab', color: '#c62828', icon: '🥙' } },
+  SI: { zh: '斯洛文尼亚', en: 'Slovenia', abbr: '斯', unitZh: '大区', unitEn: 'regions', short: 'SI', local: { zh: '斯洛文尼亚菜 · 小馆', en: 'Slovenian · Gostilna', color: '#2e7d32', icon: '🥟' } },
   GR: { zh: '希腊', en: 'Greece', abbr: '希', unitZh: '大区', unitEn: 'regions', short: 'GR', local: { zh: '希腊菜 · 小酒馆', en: 'Greek · Taverna', color: '#1565c0', icon: '🫒' } },
 };
-const FLAG = { DE: '🇩🇪', FR: '🇫🇷', IT: '🇮🇹', ES: '🇪🇸', NL: '🇳🇱', BE: '🇧🇪', CH: '🇨🇭', AT: '🇦🇹', PT: '🇵🇹', CZ: '🇨🇿', HU: '🇭🇺', DK: '🇩🇰', SE: '🇸🇪', NO: '🇳🇴', PL: '🇵🇱', GR: '🇬🇷' };
+const FLAG = { DE: '🇩🇪', FR: '🇫🇷', IT: '🇮🇹', ES: '🇪🇸', NL: '🇳🇱', BE: '🇧🇪', CH: '🇨🇭', AT: '🇦🇹', PT: '🇵🇹', CZ: '🇨🇿', HU: '🇭🇺', DK: '🇩🇰', SE: '🇸🇪', NO: '🇳🇴', PL: '🇵🇱', GR: '🇬🇷', HR: '🇭🇷', FI: '🇫🇮', TR: '🇹🇷', SI: '🇸🇮' };
 // only countries that have data appear in the switcher
 const HAS = new Set(cityIndex.map((c) => c.country || 'DE'));
 let country = 'DE';

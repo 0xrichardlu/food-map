@@ -8,7 +8,7 @@ from select_lib import CENTERS, CITY_NAMES, PLZ, CAP, STATE, COUNTRY, POSTCODE_D
 CTRY = COUNTRY.get(sys.argv[1], 'DE')
 FR = CTRY == 'FR'
 NEWC = CTRY not in ('DE', 'FR')  # countries with a single 'local' cuisine category
-PCRE = re.compile(r'\b(\d{3} ?\d{2})\b' if CTRY in ('CZ', 'SE', 'GR') else r'\b(\d{2}-\d{3})\b' if CTRY == 'PL' else r'\b(\d{%d})\b' % POSTCODE_DIGITS[CTRY])  # '110 00' / '00-950'
+PCRE = re.compile(r'\b(\d{3} ?\d{2})\b' if CTRY in ('CZ', 'SE', 'GR', 'FI') else r'\b(\d{2}-\d{3})\b' if CTRY == 'PL' else r'\b(\d{%d})\b' % POSTCODE_DIGITS[CTRY])  # '110 00' / '00-950'
 SAME = [c for c in PLZ if COUNTRY.get(c, 'DE') == CTRY]  # 4-digit postcodes overlap across countries (Wien 1010 / Bruxelles 1000)
 # local cuisine per new country: Google 'kind' words, shop-name regex, review-topic regex
 LOCAL = {
@@ -38,6 +38,14 @@ LOCAL = {
         r'pierogarnia|bar mleczny|karczma|gospoda|restauracja|bistro|zapiekank|cukiernia|piekarnia|wódka|wodka', r'pierogi|dumpling|żurek|zurek|bigos|kotlet|schabowy|placki|gołąbki|golabki|kiełbasa|kielbasa|zapiekanka|obwarzanek|pączki|paczki|barszcz|borscht|duck|kaczka|vodka|wódka|sernik|cheesecake'),
  'GR': (['greek', 'taverna', 'tavern', 'mediterranean', 'seafood', 'ouzeri', 'meze', 'souvlaki', 'gyro', 'traditional', 'modern cuisine', 'market cuisine', 'cretan'],
         r'taverna|ταβέρνα|ouzeri|ouzo|mezed|souvlak|gyro|psarotaverna|kafeneio|kafenio|bougatsa', r'souvlaki|gyros|moussaka|spanakopita|tzatziki|feta|horiatiki|greek salad|loukoumades|baklava|octopus|grilled fish|calamari|ouzo|retsina|dolmades|souvlaki|kebab|bougatsa|freddo|frappe|meze'),
+ 'HR': (['croatian', 'dalmatian', 'balkan', 'mediterranean', 'seafood', 'traditional', 'modern cuisine', 'market cuisine', 'istrian'],
+        r'konoba|gostionica|restoran|bistro|pivnica|slastičarn|vinoteka|buregdžinica|pekara', r'peka|black risotto|crni rižot|squid ink|ćevapi|cevapi|burek|štrukli|strukli|pašticada|pasticada|octopus|hobotnica|grilled fish|oysters|ston|truffle|tartufi|fritule|rožata|prosciutto|pršut|cheese|paški|sarma'),
+ 'FI': (['finnish', 'scandinavian', 'nordic', 'new nordic', 'traditional', 'modern cuisine', 'market cuisine', 'seafood'],
+        r'ravintola|bistro|kahvila|leipomo|kauppahalli|market hall|nordic|baari', r'salmon soup|lohikeitto|reindeer|poro|karelian|karjalanpiirakka|rye bread|ruisleipä|korvapuusti|cinnamon bun|cardamom|vendace|muikku|baltic herring|silakka|lingonberry|puolukka|meatball|lihapullat|new nordic|sauna'),
+ 'TR': (['turkish', 'anatolian', 'ottoman', 'kebab', 'meze', 'meyhane', 'seafood', 'mediterranean', 'traditional', 'modern cuisine', 'market cuisine', 'lokanta', 'balık'],
+        r'lokanta|meyhane|kebap|kebab|ocakbaşı|ocakbasi|köfte|kofte|pide|lahmacun|börek|borek|baklava|tatlı|tatli|kahve|çay|balık|balik|dürüm|durum|simit|künefe|kunefe|mantı|manti', r'kebab|kebap|döner|doner|iskender|köfte|kofte|lahmacun|pide|meze|baklava|künefe|kunefe|simit|börek|borek|mantı|manti|balık ekmek|fish sandwich|turkish breakfast|kahvaltı|kahvalti|turkish coffee|türk kahvesi|turkish delight|lokum|raki|rakı|ayran|kokoreç|kokorec|midye|stuffed mussels|adana|urfa'),
+ 'SI': (['slovenian', 'balkan', 'central european', 'traditional', 'modern cuisine', 'market cuisine', 'mediterranean'],
+        r'gostilna|gostišče|gostisce|restavracija|bistro|kavarna|slaščičarna|vinoteka|pivnica|klobas', r'štruklji|struklji|potica|kranjska|carniolan sausage|idrija|žlikrofi|zlikrofi|jota|prekmurska|gibanica|ričet|burek|trout|postrv|truffle|kremšnita|cream cake|bled|teran|wine'),
  'AT': (['austrian', 'german', 'viennese', 'tyrolean', 'styrian', 'beisl', 'heuriger', 'wine tavern', 'coffee house', 'tavern', 'beer hall', 'brewpub', 'gastropub', 'schnitzel'],
         r'beisl|heurig|gasthaus|gasthof|wirtshaus|stüberl|stuberl|kaffeehaus|caf[eé] [a-z]|bräu|brau|keller|figlm|plachutta|weinhaus', r'schnitzel|tafelspitz|goulash|gulasch|apfelstrudel|strudel|sachertorte|kaiserschmarrn|knödel|dumpling|backhendl|wiener|käsespätzle|kasnocken|kaspressknödel|tiroler|beef broth|melange|pumpkin seed|kürbis|zwiebelrostbraten|boiled beef'),
 }
