@@ -8,7 +8,20 @@ from select_lib import CENTERS, CITY_NAMES, PLZ, CAP, STATE, COUNTRY, POSTCODE_D
 CTRY = COUNTRY.get(sys.argv[1], 'DE')
 FR = CTRY == 'FR'
 NEWC = CTRY not in ('DE', 'FR')  # countries with a single 'local' cuisine category
-PCRE = re.compile(r'\b(\d{3} ?\d{2})\b' if CTRY in ('CZ', 'SE', 'GR', 'FI') else r'\b(\d{2}-\d{3})\b' if CTRY == 'PL' else r'\b(\d{%d})\b' % POSTCODE_DIGITS[CTRY])  # '110 00' / '00-950'
+def _area(s):  # UK outward area letters -> number ('SW' -> 19*27+23)
+    return sum((ord(ch) - 64) * 27 ** i for i, ch in enumerate(reversed(s.upper())))
+class _UK:
+    R = re.compile(r'\b([A-Z]{1,2})\d[A-Z\d]? ?\d[A-Z]{2}\b')
+    def search(self, a):
+        m = self.R.search(a); return m and _Num(_area(m.group(1)))
+class _IE:
+    def search(self, a):
+        m = re.search(r'\bD(\d{2}|6W)\b', a) or re.search(r'\bDublin (\d{1,2})\b', a)
+        return m and _Num(99 if m.group(1) == '6W' else int(m.group(1)))
+class _Num:
+    def __init__(self, v): self.v = str(v)
+    def group(self, i): return self.v
+PCRE = _UK() if CTRY == 'GB' else _IE() if CTRY == 'IE' else re.compile(r'\b(\d{3} ?\d{2})\b' if CTRY in ('CZ', 'SE', 'GR', 'FI') else r'\b(\d{2}-\d{3})\b' if CTRY == 'PL' else r'\b(\d{%d})\b' % POSTCODE_DIGITS[CTRY])  # '110 00' / '00-950'
 SAME = [c for c in PLZ if COUNTRY.get(c, 'DE') == CTRY]  # 4-digit postcodes overlap across countries (Wien 1010 / Bruxelles 1000)
 # local cuisine per new country: Google 'kind' words, shop-name regex, review-topic regex
 LOCAL = {
@@ -46,6 +59,10 @@ LOCAL = {
         r'lokanta|meyhane|kebap|kebab|ocakbaşı|ocakbasi|köfte|kofte|pide|lahmacun|börek|borek|baklava|tatlı|tatli|kahve|çay|balık|balik|dürüm|durum|simit|künefe|kunefe|mantı|manti', r'kebab|kebap|döner|doner|iskender|köfte|kofte|lahmacun|pide|meze|baklava|künefe|kunefe|simit|börek|borek|mantı|manti|balık ekmek|fish sandwich|turkish breakfast|kahvaltı|kahvalti|turkish coffee|türk kahvesi|turkish delight|lokum|raki|rakı|ayran|kokoreç|kokorec|midye|stuffed mussels|adana|urfa'),
  'SI': (['slovenian', 'balkan', 'central european', 'traditional', 'modern cuisine', 'market cuisine', 'mediterranean'],
         r'gostilna|gostišče|gostisce|restavracija|bistro|kavarna|slaščičarna|vinoteka|pivnica|klobas', r'štruklji|struklji|potica|kranjska|carniolan sausage|idrija|žlikrofi|zlikrofi|jota|prekmurska|gibanica|ričet|burek|trout|postrv|truffle|kremšnita|cream cake|bled|teran|wine'),
+ 'GB': (['british', 'english', 'scottish', 'gastropub', 'pub', 'fish and chips', 'modern british', 'traditional', 'modern cuisine', 'market cuisine', 'seafood', 'steakhouse'],
+        r'\bpub\b|tavern|arms\b|inn\b|chippy|fish (&|and) chips|chop house|pie (&|and) mash|bakery|café', r'fish (&|and) chips|sunday roast|roast beef|yorkshire pudding|pie|pie (&|and) mash|full english|english breakfast|haggis|scotch egg|sausage roll|bangers|beef wellington|afternoon tea|scone|sticky toffee|cream tea|ale|bitter|gin|whisky|crumpet|black pudding|jellied eel|bacon sandwich|bacon roll'),
+ 'IE': (['irish', 'british', 'gastropub', 'pub', 'fish and chips', 'traditional', 'modern cuisine', 'market cuisine', 'seafood', 'steakhouse'],
+        r'\bpub\b|tavern|chipper|fish (&|and) chips|bakery|café', r'irish stew|guinness|fish (&|and) chips|full irish|irish breakfast|seafood chowder|chowder|soda bread|boxty|coddle|oysters|smoked salmon|black pudding|whiskey|colcannon|beef and guinness'),
  'AT': (['austrian', 'german', 'viennese', 'tyrolean', 'styrian', 'beisl', 'heuriger', 'wine tavern', 'coffee house', 'tavern', 'beer hall', 'brewpub', 'gastropub', 'schnitzel'],
         r'beisl|heurig|gasthaus|gasthof|wirtshaus|stüberl|stuberl|kaffeehaus|caf[eé] [a-z]|bräu|brau|keller|figlm|plachutta|weinhaus', r'schnitzel|tafelspitz|goulash|gulasch|apfelstrudel|strudel|sachertorte|kaiserschmarrn|knödel|dumpling|backhendl|wiener|käsespätzle|kasnocken|kaspressknödel|tiroler|beef broth|melange|pumpkin seed|kürbis|zwiebelrostbraten|boiled beef'),
 }

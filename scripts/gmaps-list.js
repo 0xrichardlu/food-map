@@ -100,6 +100,12 @@ const MORE = {
   SI: { local: ["Slovenian restaurant", "gostilna", "traditional Slovenian cuisine", "wine bar"], local2: ["štruklji", "burek", "kranjska klobasa"],
         world: ["Italian restaurant pizza", "burger", "Indian restaurant", "Middle Eastern restaurant", "Japanese fusion"], world2: ["steakhouse", "vegan restaurant", "Mexican restaurant", "Thai restaurant"],
         cafe: ["specialty coffee", "bakery", "brunch", "ice cream"], cafe2: ["slaščičarna pastry", "breakfast café"], bar: ["cocktail bar", "wine bar", "craft beer bar"] },
+  GB: { local: ["gastropub", "traditional British restaurant", "fish and chips", "pub food"], local2: ["Sunday roast", "afternoon tea", "pie and mash", "full English breakfast", "bakery sausage roll"],
+        world: ["Italian restaurant pizza", "burger", "Indian restaurant curry", "Middle Eastern restaurant", "Japanese fusion"], world2: ["steakhouse", "vegan restaurant", "Mexican restaurant", "Thai restaurant", "Korean restaurant", "Turkish restaurant", "Caribbean restaurant"],
+        cafe: ["specialty coffee", "bakery", "brunch", "ice cream"], cafe2: ["patisserie", "breakfast café", "tea room"], bar: ["cocktail bar", "wine bar", "craft beer pub"] },
+  IE: { local: ["Irish pub food", "traditional Irish restaurant", "seafood restaurant", "gastropub"], local2: ["fish and chips chipper", "full Irish breakfast", "Irish stew", "oysters Guinness"],
+        world: ["Italian restaurant pizza", "burger", "Indian restaurant", "Middle Eastern restaurant", "Japanese fusion"], world2: ["steakhouse", "vegan restaurant", "Mexican restaurant", "Thai restaurant", "Korean restaurant"],
+        cafe: ["specialty coffee", "bakery", "brunch", "ice cream"], cafe2: ["patisserie", "breakfast café"], bar: ["cocktail bar", "wine bar", "traditional pub"] },
 }[COUNTRY];
 const LOCAL2 = {  // one city-specific local dish search, like french2
   roma: "carbonara cacio e pepe", milano: "risotto alla milanese cotoletta", firenze: "bistecca fiorentina lampredotto", venezia: "bacaro cicchetti", napoli: "pizza napoletana",
@@ -111,6 +117,7 @@ const LOCAL2 = {  // one city-specific local dish search, like french2
   lisboa: "bacalhau sardinhas", porto: "francesinha", praha: "svíčková pork knuckle", budapest: "goulash lángos", kobenhavn: "smørrebrød",
   stockholm: "köttbullar", oslo: "fiskesuppe seafood", warszawa: "pierogi", krakow: "obwarzanek pierogi", athina: "souvlaki",
   zagreb: "štrukli", split: "peka", dubrovnik: "Ston oysters black risotto", helsinki: "salmon soup reindeer", istanbul: "iskender döner", ljubljana: "štruklji",
+  london: "pie and mash", edinburgh: "haggis", manchester: "Northern Quarter", dublin: "Guinness pub",
   wien: "Tafelspitz Schnitzel", salzburg: "Salzburger Nockerl", innsbruck: "Tiroler Gröstl Knödel", graz: "Backhendl Kürbiskernöl",
 };
 if (MORE) {
@@ -128,6 +135,7 @@ const DISTRICTS = {
   madrid: ["Malasaña", "La Latina", "Chueca", "Salamanca", "Lavapiés"], barcelona: ["El Born", "Gràcia", "Eixample", "Poble Sec", "Barceloneta"],
   lisboa: ["Alfama", "Bairro Alto", "Príncipe Real", "Cais do Sodré"], praha: ["Vinohrady", "Malá Strana", "Žižkov"], budapest: ["District VII", "District V", "District VIII"], kobenhavn: ["Vesterbro", "Nørrebro", "Christianshavn"],
   stockholm: ["Södermalm", "Östermalm", "Vasastan"], athina: ["Plaka", "Psyrri", "Koukaki", "Exarchia"], warszawa: ["Śródmieście", "Praga"],
+  london: ["Soho", "Shoreditch", "Covent Garden", "Marylebone", "Borough", "Brixton", "Notting Hill", "Chinatown London", "Islington", "Camden"],
   istanbul: ["Beyoğlu", "Kadıköy", "Sultanahmet", "Karaköy", "Beşiktaş", "Nişantaşı"],
   amsterdam: ["Jordaan", "De Pijp", "Oost", "Centrum"], wien: ["Innere Stadt", "Neubau", "Leopoldstadt", "Wieden"],
   muenchen: ["Maxvorstadt", "Glockenbachviertel", "Schwabing", "Haidhausen", "Westend", "Altstadt", "Neuhausen"],

@@ -319,6 +319,19 @@ D = {
  'kranjska': ('卡尼奥拉香肠', 'Kranjska klobasa', '🌭', '斯洛文尼亚国宝香肠，配芥末辣根。', 'Carniolan sausage with mustard and horseradish.', ['kranjska', 'klobasa', 'carniolan', 'sausage', '香肠']),
  'potica': ('核桃卷 Potica', 'Potica', '🍞', '节庆核桃卷蛋糕。', 'Festive walnut roll cake.', ['potica', 'walnut roll', '核桃卷']),
  'kremsnita': ('布莱德奶油蛋糕', 'Kremšnita', '🍰', '香草奶油与鲜奶油的千层方块。', 'Bled-style custard cream slice.', ['kremšnita', 'kremsnita', 'cream cake', 'cream slice', '奶油蛋糕']),
+ 'fishchips': ('炸鱼薯条', 'Fish & chips', '🐟', '啤酒面糊炸鳕鱼，配粗薯条、豌豆泥和麦芽醋。', 'Battered cod with chips, mushy peas and malt vinegar.', ['fish and chips', 'fish & chips', 'fish n chips', 'chippy', 'chipper', '炸鱼薯条']),
+ 'sundayroast': ('周日烤肉', 'Sunday roast', '🥩', '酒馆周日的烤牛肉、约克郡布丁和肉汁。', 'Roast beef, Yorkshire pudding and gravy at the pub.', ['sunday roast', 'roast beef', 'yorkshire pudding', 'roast dinner', '周日烤肉']),
+ 'fullenglish': ('英式全套早餐', 'Full English', '🍳', '煎蛋、培根、香肠、焗豆、黑布丁。', 'Eggs, bacon, sausage, beans and black pudding.', ['full english', 'english breakfast', 'fry up', 'full breakfast', '英式早餐']),
+ 'afternoontea': ('下午茶', 'Afternoon tea', '🫖', '三层架上的司康、凝脂奶油和小三明治。', 'Scones, clotted cream and finger sandwiches.', ['afternoon tea', 'cream tea', 'scone', 'high tea', '下午茶', '司康']),
+ 'pie': ('英式肉派', 'Pies', '🥧', '牛肉腰子派、伦敦东区的派和土豆泥。', 'Steak pies and East End pie & mash.', ['pie and mash', 'pie & mash', 'steak pie', 'pie', 'sausage roll', '肉派']),
+ 'curry_uk': ('英式咖喱', 'British curry', '🍛', '咖喱几乎是英国国民菜，提卡马萨拉就诞生在这里。', 'Tikka masala and the curry house tradition.', ['curry', 'tikka masala', 'balti', 'biryani', 'dishoom', '咖喱']),
+ 'gastropub': ('美食酒馆', 'Gastropub', '🍺', '老酒馆里吃认真做的英国菜，配一品脱生啤。', 'Serious British cooking with a pint.', ['gastropub', 'pub', 'ale', 'bitter', '酒馆']),
+ 'haggis': ('羊杂布丁 Haggis', 'Haggis', '🐑', '苏格兰国菜，配芜菁泥和土豆泥。', 'Scotland\'s national dish, with neeps and tatties.', ['haggis', 'neeps', '羊杂']),
+ 'whisky': ('苏格兰威士忌', 'Scotch whisky', '🥃', '在老酒吧里试几款单一麦芽。', 'Single malts in an old bar.', ['whisky', 'single malt', 'scotch', '威士忌']),
+ 'guinness': ('健力士黑啤', 'Guinness', '🍺', '都柏林老酒馆里倒得最好的一品脱。', 'The perfect pint in a Dublin pub.', ['guinness', 'stout', '健力士']),
+ 'irishstew': ('爱尔兰炖菜', 'Irish stew', '🍲', '羊肉土豆慢炖，或健力士炖牛肉。', 'Lamb and potato stew, or beef and Guinness.', ['irish stew', 'beef and guinness', 'guinness stew', 'coddle', '炖菜']),
+ 'oysters_ie': ('生蚝与海鲜杂烩汤', 'Oysters & chowder', '🦪', '爱尔兰生蚝配黑啤，海鲜奶油浓汤配黑面包。', 'Irish oysters and seafood chowder with brown bread.', ['oyster', 'chowder', 'seafood chowder', '生蚝']),
+ 'fullirish': ('爱尔兰全套早餐', 'Full Irish', '🍳', '加了白布丁和苏打面包的全套早餐。', 'Full breakfast with white pudding and soda bread.', ['full irish', 'irish breakfast', 'full breakfast', 'white pudding', 'soda bread', '爱尔兰早餐']),
  'souvlaki': ('烤肉串 Souvlaki / Gyros', 'Souvlaki & gyros', '🥙', '皮塔饼卷烤肉、番茄洋葱和酸奶黄瓜酱。', 'Grilled meat in pita with tzatziki.', ['souvlaki', 'gyro', 'kalamaki', 'pita', '烤肉串']),
  'moussaka': ('希腊茄子千层 Moussaka', 'Moussaka', '🍆', '茄子、肉酱和白酱层层烤。', 'Layers of aubergine, meat sauce and béchamel.', ['moussaka', 'mousaka', 'pastitsio', '茄子千层']),
  'horiatiki': ('希腊沙拉', 'Greek salad', '🥗', '番茄黄瓜橄榄配一整块菲达奶酪。', 'Tomato, cucumber and olives under a slab of feta.', ['greek salad', 'horiatiki', 'feta', '希腊沙拉']),
@@ -446,6 +459,10 @@ city('dubrovnik', '古城墙内外：斯通生蚝、墨鱼汁烩饭、铁钟焖�
 city('helsinki', '赫尔辛基：三文鱼奶油汤、驯鹿肉、卡累利阿米派和肉桂卷。', 'Salmon soup, reindeer, Karelian pies and korvapuusti.', ['lohikeitto', 'poro', 'karjalan', 'korvapuusti', 'newnordic_fi'])
 city('istanbul', '横跨欧亚：烤肉、开胃小菜配茴香酒、果仁蜜饼、土耳其早餐和鱼肉面包。', 'Kebap, meze & rakı, baklava, Turkish breakfast and fish sandwiches.', ['kebap', 'meze', 'baklava', 'kahvalti', 'balikekmek', 'lahmacun', 'turkcoffee'])
 city('ljubljana', '卢布尔雅那：卷饼、卡尼奥拉香肠、核桃卷和布莱德奶油蛋糕。', 'Štruklji, Carniolan sausage, potica and kremšnita.', ['struklji_si', 'kranjska', 'potica', 'kremsnita', 'burek'])
+city('london', '伦敦：炸鱼薯条、周日烤肉、下午茶、英式肉派、咖喱和美食酒馆。', 'Fish & chips, Sunday roast, afternoon tea, pies, curry and gastropubs.', ['fishchips', 'sundayroast', 'afternoontea', 'pie', 'curry_uk', 'gastropub', 'fullenglish'])
+city('edinburgh', '爱丁堡：羊杂布丁、苏格兰威士忌、炸鱼薯条和全套早餐。', 'Haggis, Scotch whisky, fish & chips and a full breakfast.', ['haggis', 'whisky', 'fishchips', 'fullenglish', 'gastropub'])
+city('manchester', '曼彻斯特：咖喱一条街、周日烤肉、肉派和酒馆。', 'Curry, Sunday roast, pies and pubs.', ['curry_uk', 'sundayroast', 'pie', 'gastropub', 'fishchips'])
+city('dublin', '都柏林：健力士、爱尔兰炖菜、生蚝和海鲜浓汤、全套早餐。', 'Guinness, Irish stew, oysters & chowder and a full Irish.', ['guinness', 'irishstew', 'oysters_ie', 'fullirish', 'fishchips'])
 
 def hay(s):
     g = s.get('google') or {}

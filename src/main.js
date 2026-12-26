@@ -54,9 +54,11 @@ const COUNTRIES = {
   FI: { zh: '芬兰', en: 'Finland', abbr: '芬', unitZh: '大区', unitEn: 'regions', short: 'FI', local: { zh: '芬兰菜 · 北欧', en: 'Finnish · Nordic', color: '#1565c0', icon: '🐟' } },
   TR: { zh: '土耳其', en: 'Türkiye', abbr: '土', unitZh: '省', unitEn: 'provinces', short: 'TR', local: { zh: '土耳其菜 · 烤肉', en: 'Turkish · Kebab', color: '#c62828', icon: '🥙' } },
   SI: { zh: '斯洛文尼亚', en: 'Slovenia', abbr: '斯', unitZh: '大区', unitEn: 'regions', short: 'SI', local: { zh: '斯洛文尼亚菜 · 小馆', en: 'Slovenian · Gostilna', color: '#2e7d32', icon: '🥟' } },
+  GB: { zh: '英国', en: 'United Kingdom', abbr: '英', unitZh: '地区', unitEn: 'regions', short: 'UK', local: { zh: '英国菜 · 酒馆', en: 'British · Pub', color: '#1565c0', icon: '🍺' } },
+  IE: { zh: '爱尔兰', en: 'Ireland', abbr: '爱', unitZh: '郡', unitEn: 'counties', short: 'IE', local: { zh: '爱尔兰菜 · 酒馆', en: 'Irish · Pub', color: '#2e7d32', icon: '🍀' } },
   GR: { zh: '希腊', en: 'Greece', abbr: '希', unitZh: '大区', unitEn: 'regions', short: 'GR', local: { zh: '希腊菜 · 小酒馆', en: 'Greek · Taverna', color: '#1565c0', icon: '🫒' } },
 };
-const FLAG = { DE: '🇩🇪', FR: '🇫🇷', IT: '🇮🇹', ES: '🇪🇸', NL: '🇳🇱', BE: '🇧🇪', CH: '🇨🇭', AT: '🇦🇹', PT: '🇵🇹', CZ: '🇨🇿', HU: '🇭🇺', DK: '🇩🇰', SE: '🇸🇪', NO: '🇳🇴', PL: '🇵🇱', GR: '🇬🇷', HR: '🇭🇷', FI: '🇫🇮', TR: '🇹🇷', SI: '🇸🇮' };
+const FLAG = { DE: '🇩🇪', FR: '🇫🇷', IT: '🇮🇹', ES: '🇪🇸', NL: '🇳🇱', BE: '🇧🇪', CH: '🇨🇭', AT: '🇦🇹', PT: '🇵🇹', CZ: '🇨🇿', HU: '🇭🇺', DK: '🇩🇰', SE: '🇸🇪', NO: '🇳🇴', PL: '🇵🇱', GR: '🇬🇷', HR: '🇭🇷', FI: '🇫🇮', TR: '🇹🇷', SI: '🇸🇮', GB: '🇬🇧', IE: '🇮🇪' };
 // only countries that have data appear in the switcher
 const HAS = new Set(cityIndex.map((c) => c.country || 'DE'));
 let country = 'DE';
