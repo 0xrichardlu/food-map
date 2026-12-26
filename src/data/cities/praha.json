@@ -246,6 +246,13 @@
      "src": "menu"
     },
     {
+     "name": "鲶鱼",
+     "nameEn": "Catfish",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "甜酒",
      "nameEn": "Dessert wine",
      "orig": "Utopia-Patient Dessert Wine",
@@ -612,6 +619,13 @@
     {
      "name": "鞑靼生牛肉",
      "nameEn": "Beef Tartare",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鲶鱼",
+     "nameEn": "Catfish",
      "orig": null,
      "must": false,
      "src": "menu"
@@ -2976,9 +2990,18 @@
      "src": "menu"
     },
     {
-     "name": "法式咸派",
-     "nameEn": "Quiche",
-     "must": false
+     "name": "招牌早午餐",
+     "nameEn": "Woody brunch",
+     "orig": "Brunchový Woody",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "英式早餐",
+     "nameEn": "English breakfast",
+     "orig": "Anglická Na Anglické",
+     "must": false,
+     "src": "menu"
     },
     {
      "name": "肉桂拿铁",
@@ -3186,6 +3209,13 @@
      "name": "猪头肉冻",
      "nameEn": "Pork head cheese",
      "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "土豆沙拉",
+     "nameEn": "Potato salad",
+     "orig": "Bramborový Salat",
      "must": true,
      "src": "menu"
     },
@@ -3662,6 +3692,13 @@
      "nameEn": "Salmon sashimi",
      "orig": "Sashimi Salmon",
      "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "照烧三文鱼",
+     "nameEn": "Teriyaki salmon",
+     "orig": "Teri Sake",
+     "must": false,
      "src": "menu"
     }
    ],
@@ -4733,6 +4770,13 @@
      "src": "menu"
     },
     {
+     "name": "煎牛排配烤蔬菜",
+     "nameEn": "Seared steak with roasted vegetables",
+     "orig": "Seared Steak with Roasted Vegetabl",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "葡萄酒",
      "nameEn": "Wine",
      "orig": "Víno",
@@ -5224,6 +5268,13 @@
      "src": "menu"
     },
     {
+     "name": "BBQ 汉堡",
+     "nameEn": "BBQ Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "生啤",
      "nameEn": "Draught beer",
      "orig": "Draft Beer",
@@ -5520,6 +5571,13 @@
      "nameEn": "Lobio",
      "orig": null,
      "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "格鲁吉亚肉饼",
+     "nameEn": "Kubdari",
+     "orig": null,
+     "must": false,
      "src": "menu"
     },
     {
@@ -6032,9 +6090,11 @@
      "src": "menu"
     },
     {
-     "name": "四道菜套餐",
-     "nameEn": "4-course menu",
-     "must": false
+     "name": "牛排配酱汁和蔬菜",
+     "nameEn": "Steak with sauce and vegetables",
+     "orig": "Steak S Omáčkou A Zeleninou",
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": "米其林必比登",
@@ -6133,6 +6193,13 @@
      "name": "格鲁吉亚肉包（5 个）",
      "nameEn": "Khinkali, meat (5 pcs)",
      "orig": "Khinkali Meat 5pcs",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛猪肉葡萄叶卷",
+     "nameEn": "Dolma with beef and pork",
+     "orig": "Tolma S Hovězím A Vepřovým Masem",
      "must": false,
      "src": "menu"
     }
