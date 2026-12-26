@@ -4,7 +4,7 @@ import 'leaflet.markercluster';
 import './style.css';
 import cityIndex from './data/cities/index.json';
 import MARKERS from './data/markers.json'; // slim per-shop records (written by scripts/finalize.py)
-import { norm, expand, fieldScore, quality, hits, groupLabel, km } from './search.js';
+import { norm, expand, fieldScore, quality, hits, groupLabel, km, CJK } from './search.js';
 
 const CATS = {
   japanese: { zh: '日韩 · 亚洲', en: 'Japanese · Asian', color: '#c8553d', icon: '🍜' },
@@ -24,9 +24,9 @@ const UI = {
     reviews: (n) => `${n} 条评价`, checked: (d) => `${d} 查询`, xhsEmpty: '点下方按钮看最新笔记', gmaps: '谷歌地图', xhs: '小红书', nav: '导航', close: '关闭',
     credits: (c, n, min, st) => `${C().zh} ${st} 个${C().unitZh} ${c} 座城市 · 共 ${n} 家（只收谷歌评分高于 ${min} 的店）<br>评分为查询时快照，菜品来自谷歌评论高频词、米其林指南与网络口碑，出发前请在地图上确认营业时间。`,
     guideTitle: '🍴 本地必吃', guideHint: '点一道菜，地图上只显示做这道菜的店', guideCount: (n) => `${n} 家`,
-    gsearch: '搜美食：拉面、生蚝、蛋挞…', sAll: '全部国家', sCountry: () => C().zh, sNear: '我附近', sMich: '✿ 米其林', sPrice: '价位不限', sRel: '相关度', sRating: '评分最高', sCount: '评论最多',
-    sSum: (q, n, k, c) => `“${q}” · ${n} 家 · ${k} 国 ${c} 城`, sNone: '没找到，换个说法试试，比如“饺子”“steak”', sGo: (q) => `搜索 “${q}”`, sShops: (n, c) => `${n} 家 · ${c} 城`,
-    sNearFail: '无法获取位置，已显示全部国家', sNearEmpty: '你附近 5 公里内还没有收录的店', sKinds: { q: '美食', dish: '菜名', city: '城市', guide: '本地必吃', shop: '店' },
+    gsearch: () => `搜${C().zh}美食：拉面、生蚝、牛排…`, sCountry: () => C().zh, sNear: '我附近', sMich: '✿ 米其林', sPrice: '价位不限', sRel: '相关度', sRating: '评分最高', sCount: '评论最多',
+    sSum: (q, n, c) => `“${q}” · 全${C().abbr} ${n} 家 · ${c} 城`, sNone: '没找到，换个说法试试，比如“饺子”“steak”', sGo: (q) => `搜索 “${q}”`, sShops: (n, c) => `${n} 家 · ${c} 城`,
+    sNearFail: '无法获取位置，已显示全国结果', sNearEmpty: '你附近 5 公里内还没有收录的店', sKinds: { q: '美食', dish: '菜名', city: '城市', guide: '本地必吃', shop: '店' },
     lang: 'EN', htmlLang: 'zh',
   },
   en: {
@@ -35,9 +35,9 @@ const UI = {
     reviews: (n) => `${n} reviews`, checked: (d) => `checked ${d}`, xhsEmpty: 'Tap below for the latest notes', gmaps: 'Google Maps', xhs: 'Xiaohongshu', nav: 'Directions', close: 'Close',
     credits: (c, n, min, st) => `${c} ${c === 1 ? "city" : "cities"} in ${st} ${C().unitEn} · ${n} places (only Google rating above ${min})<br>Ratings are snapshots; dishes come from Google review topics, the MICHELIN Guide and online reviews. Check opening hours before you go.`,
     guideTitle: '🍴 Must-eat here', guideHint: 'Tap a dish to see only the places that serve it', guideCount: (n) => `${n} ${n === 1 ? 'place' : 'places'}`,
-    gsearch: 'Search food: ramen, oysters, pastel de nata…', sAll: 'All countries', sCountry: () => C().en, sNear: 'Near me', sMich: '✿ Michelin', sPrice: 'Any price', sRel: 'Best match', sRating: 'Top rated', sCount: 'Most reviewed',
-    sSum: (q, n, k, c) => `“${q}” · ${n} ${n === 1 ? 'place' : 'places'} · ${k} ${k === 1 ? 'country' : 'countries'}, ${c} ${c === 1 ? 'city' : 'cities'}`, sNone: 'Nothing found — try another word, e.g. “dumplings”, “牛排”', sGo: (q) => `Search “${q}”`, sShops: (n, c) => `${n} places · ${c} cities`,
-    sNearFail: 'Could not get your location — showing all countries', sNearEmpty: 'Nothing listed within 5 km of you yet', sKinds: { q: 'Food', dish: 'Dish', city: 'City', guide: 'Must-eat', shop: 'Place' },
+    gsearch: () => `Search food in ${C().en}: ramen, oysters…`, sCountry: () => C().en, sNear: 'Near me', sMich: '✿ Michelin', sPrice: 'Any price', sRel: 'Best match', sRating: 'Top rated', sCount: 'Most reviewed',
+    sSum: (q, n, c) => `“${q}” · ${n} ${n === 1 ? 'place' : 'places'} in ${C().en} · ${c} ${c === 1 ? 'city' : 'cities'}`, sNone: 'Nothing found — try another word, e.g. “dumplings”, “牛排”', sGo: (q) => `Search “${q}”`, sShops: (n, c) => `${n} places · ${c} cities`,
+    sNearFail: 'Could not get your location — showing the whole country', sNearEmpty: 'Nothing listed within 5 km of you yet', sKinds: { q: 'Food', dish: 'Dish', city: 'City', guide: 'Must-eat', shop: 'Place' },
     lang: '中文', htmlLang: 'en',
   },
 };
@@ -223,7 +223,7 @@ function itemHtml(s, extra = '') {
   const c = CATS[s.category];
   const musts = s.dishes.filter((d) => d.must).map(dishName);
   const must = musts.length ? `★ ${musts.join(' · ')}` : `${T().rec}${s.dishes.map(dishName).join(' · ')}`;
-  const where = state.search ? `${FLAG[s.cc] || ''} ${EN() ? s.cityNameEn : s.cityName}` : EN() ? s.cityNameEn : s.cityName;
+  const where = EN() ? s.cityNameEn : s.cityName;
   return `<li class="item${state.active === s.uid ? ' active' : ''}" data-id="${s.uid}" style="--c:${c.color}">
         <div class="item-top"><b>${esc(title(s))}</b>${s.google ? stars(s.google.rating) : ''}</div>
         ${s.michelin ? `<div class="michelin">✿ ${esc(f(s, 'michelin'))}</div>` : ''}
@@ -339,18 +339,37 @@ function showCity(id, { animate = true } = {}) {
 const SEARCH_LIMIT = 200;
 let here = null; // {lat,lng} once the visitor shares their location
 const cityById = new Map(cities.map((c) => [c.id, c]));
+// city / region names in the query (in the selected country) narrow the area instead of being matched as text.
+// Whole names only, longest first: in Ireland "都柏林" is taken as Dublin before "柏林" could ever match.
+function splitPlaces(q) {
+  const byName = new Map();
+  const regionShort = (z) => String(z || '').replace(/(自治区|大区|地区|州|省|郡|县|区)$/, '');
+  for (const c of CC()) for (const nm of [c.name, c.nameEn, c.id, c.stateZh, regionShort(c.stateZh), c.stateEn]) {
+    const n = norm(nm);
+    if (n.length >= 2) (byName.get(n) || byName.set(n, new Set()).get(n)).add(c.id);
+  }
+  let rest = ` ${norm(q)} `;
+  const places = new Set();
+  for (const n of [...byName.keys()].sort((a, b) => b.length - a.length)) {
+    const pat = CJK.test(n) ? n : ` ${n} `;
+    if (!rest.includes(pat)) continue;
+    for (const id of byName.get(n)) places.add(id);
+    rest = rest.split(pat).join(' ');
+  }
+  return { places: places.size ? places : null, rest: rest.trim() };
+}
 function computeSearch() {
   const S = state.search;
   const cur = $('#city').value;
-  let src = ALL;
-  if (S.scope === 'country') src = SHOPS;
-  else if (S.scope === 'city') src = cur === 'all' ? SHOPS : cityById.get(cur)?.shops || SHOPS;
-  else if (S.scope === 'near' && here) src = ALL.filter((s) => km(s, here) <= 5);
+  let src = SHOPS;
+  if (S.scope === 'city') src = cur === 'all' ? SHOPS : cityById.get(cur)?.shops || SHOPS;
+  else if (S.scope === 'near' && here) src = SHOPS.filter((s) => km(s, here) <= 5);
+  if (S.places) src = src.filter((s) => S.places.has(s.cityId));
   const info = new Map();
   for (const s of src) {
     if (S.mich && !s.michelin) continue;
     if (S.price && s.price !== S.price) continue;
-    const fs = fieldScore(ix(s), S.words);
+    const fs = S.words.length ? fieldScore(ix(s), S.words) : 1;
     if (fs) info.set(s.uid, { rel: fs * 2 + quality(s), d: here ? km(s, here) : 0 });
   }
   S.info = info;
@@ -365,8 +384,9 @@ const fitShops = (list, animate = true) => {
 function runSearch(q, { animate = true } = {}) {
   q = q.trim();
   if (!q) return exitSearch();
-  const prev = state.search || { scope: 'all', mich: false, price: '', sort: 'rel' };
-  state.search = { ...prev, q, words: expand(q), msg: '' };
+  const prev = state.search || { scope: 'country', mich: false, price: '', sort: 'rel' };
+  const { places, rest } = splitPlaces(q);
+  state.search = { ...prev, q, places, words: expand(rest), msg: '' };
   state.guide = null;
   state.cats = new Set(Object.keys(CATS));
   computeSearch();
@@ -376,7 +396,7 @@ function runSearch(q, { animate = true } = {}) {
   $('#card').hidden = true;
   if (state.active) setActiveIcon(state.active, false);
   state.active = null;
-  history.replaceState(null, '', `#search=${encodeURIComponent(q)}`);
+  history.replaceState(null, '', `#${country.toLowerCase()}/search=${encodeURIComponent(q)}`);
   render();
   setPanel(true);
   fitShops(pool().filter(matches), animate);
@@ -407,7 +427,7 @@ function renderSearchFilters() {
   if (!S) { el.innerHTML = ''; return; }
   const t = T();
   const cur = $('#city').value;
-  const scopes = [['all', t.sAll], ['country', `${FLAG[country]} ${t.sCountry()}`], ...(cur !== 'all' ? [['city', cityLabel(cityById.get(cur)).split(' ')[0]]] : []), ['near', `📍 ${t.sNear}`]];
+  const scopes = [['country', `${FLAG[country]} ${t.sCountry()}`], ...(cur !== 'all' ? [['city', cityLabel(cityById.get(cur)).split(' ')[0]]] : []), ['near', `📍 ${t.sNear}`]];
   el.innerHTML = `<div class="seg">${scopes.map(([v, l]) => `<button data-scope="${v}" class="${S.scope === v ? 'on' : ''}">${esc(l)}</button>`).join('')}</div>
     <div class="srow"><button class="stog${S.mich ? ' on' : ''}" data-mich>${t.sMich}</button>
     <select data-k="price" aria-label="price"><option value="">${t.sPrice}</option>${['€', '€€', '€€€', '€€€€'].map((p) => `<option${S.price === p ? ' selected' : ''}>${p}</option>`).join('')}</select>
@@ -421,9 +441,8 @@ function renderSearchList() {
   if (S.scope === 'near') shown.sort((a, b) => S.info.get(a.uid).d - S.info.get(b.uid).d);
   else shown.sort((a, b) => key(b) - key(a) || (b.google?.rating ?? 0) - (a.google?.rating ?? 0));
   $('#count').textContent = shown.length;
-  const nk = new Set(shown.map((s) => s.cc)).size;
   const nc = new Set(shown.map((s) => s.cityId)).size;
-  $('#scope').innerHTML = `${S.msg ? `<span class="smsg">${esc(S.msg)}</span><br>` : ''}${esc(t.sSum(S.q, shown.length, nk, nc))} <button class="gclear sclear" aria-label="${t.close}">×</button>`;
+  $('#scope').innerHTML = `${S.msg ? `<span class="smsg">${esc(S.msg)}</span><br>` : ''}${esc(t.sSum(S.q, shown.length, nc))} <button class="gclear sclear" aria-label="${t.close}">×</button>`;
   const top = shown.slice(0, SEARCH_LIMIT);
   let html = '';
   if (S.scope === 'near') html = top.map((s) => itemHtml(s, ` · ${S.info.get(s.uid).d.toFixed(1)} km`)).join('');
@@ -434,7 +453,7 @@ function renderSearchList() {
     for (const [id, list] of groups) {
       const c = cityById.get(id);
       const all = shown.filter((s) => s.cityId === id).length;
-      html += `<li class="grp" data-grp="${id}">${FLAG[c.country || 'DE'] || ''} ${esc(EN() ? c.nameEn : c.name)} <em>${all}</em></li>` + list.map((s) => itemHtml(s)).join('');
+      html += `<li class="grp" data-grp="${id}">${esc(EN() ? c.nameEn : c.name)} <em>${all}</em></li>` + list.map((s) => itemHtml(s)).join('');
     }
   } else html = top.map((s) => itemHtml(s)).join('');
   $('#list').innerHTML = html || `<li class="empty">${t.sNone}</li>`;
@@ -461,10 +480,10 @@ $('#sfilters').addEventListener('click', (e) => {
   const b = e.target.closest('button');
   if (!S || !b) return;
   if (b.dataset.scope === 'near') {
-    if (!navigator.geolocation) { S.msg = T().sNearFail; S.scope = 'all'; return refreshSearch(); }
+    if (!navigator.geolocation) { S.msg = T().sNearFail; S.scope = 'country'; return refreshSearch(); }
     navigator.geolocation.getCurrentPosition(
       (p) => { here = { lat: p.coords.latitude, lng: p.coords.longitude }; S.scope = 'near'; computeSearch(); S.msg = S.pool.length ? '' : T().sNearEmpty; render(); if (S.pool.length) fitShops(S.pool); else map.flyTo([here.lat, here.lng], 13); },
-      () => { S.msg = T().sNearFail; S.scope = 'all'; refreshSearch(); },
+      () => { S.msg = T().sNearFail; S.scope = 'country'; refreshSearch(); },
       { timeout: 10000, maximumAge: 600000 },
     );
     return;
@@ -484,11 +503,13 @@ $('#sfilters').addEventListener('change', (e) => {
 $('#scope').addEventListener('click', (e) => { if (e.target.closest('.sclear')) exitSearch(); });
 
 // ---- live suggestions ----
-let DISHES = null; // normalised dish name → {zh, en, n}
+let DISHES = null; // normalised dish name → {zh, en, n}, for the current country
+let DISHES_FOR = '';
 function dishDict() {
-  if (DISHES) return DISHES;
+  if (DISHES && DISHES_FOR === country) return DISHES;
   DISHES = new Map();
-  for (const s of ALL) {
+  DISHES_FOR = country;
+  for (const s of SHOPS) {
     const seen = new Set();
     for (const d of s.dishes) {
       const k = norm(d.name);
@@ -500,10 +521,10 @@ function dishDict() {
   }
   return DISHES;
 }
-const countHits = (words) => {
+const countHits = (words, places = null) => {
   let n = 0;
   const cs = new Set();
-  for (const s of ALL) if (fieldScore(ix(s), words)) { n++; cs.add(s.cityId); }
+  for (const s of SHOPS) if ((!places || places.has(s.cityId)) && (!words.length || fieldScore(ix(s), words))) { n++; cs.add(s.cityId); }
   return { n, c: cs.size };
 };
 let sugg = [];
@@ -513,17 +534,18 @@ function buildSuggest(q) {
   if (!n) return [];
   const t = T();
   const out = [];
-  const words = expand(q);
+  const { places, rest } = splitPlaces(q);
+  const words = expand(rest);
   // the food itself, via synonym groups
-  const groups = words.length === 1 ? words[0].groups.slice(0, 3) : [];
+  const groups = !places && words.length === 1 ? words[0].groups.slice(0, 3) : [];
   for (const i of groups) {
     const g = groupLabel(i);
     const label = EN() ? g.en : g.zh;
-    const r = countHits(expand(label));
+    const r = countHits(expand(label), places);
     if (r.n) out.push({ k: 'q', v: label, html: `${esc(g.zh)} <small>${esc(g.en)}</small>`, sub: t.sShops(r.n, r.c) });
   }
   if (!out.some((o) => norm(o.v) === n)) {
-    const r = countHits(words);
+    const r = countHits(words, places);
     if (r.n) out.unshift({ k: 'q', v: q.trim(), html: esc(t.sGo(q.trim())), sub: t.sShops(r.n, r.c) });
   }
   // dish names on menus
@@ -531,17 +553,17 @@ function buildSuggest(q) {
   const ds = [...dishDict()].filter(([k, d]) => d.n > 1 && k.includes(n) && !seen.has(k)).sort((a, b) => b[1].n - a[1].n).slice(0, 3);
   for (const [, d] of ds) out.push({ k: 'dish', v: EN() ? d.en : d.zh, html: esc(EN() ? d.en : d.zh), sub: t.guideCount(d.n) });
   // cities
-  for (const c of cities.filter((c) => norm(`${c.name} ${c.nameEn} ${c.id}`).includes(n) && c.shops.length).slice(0, 3))
-    out.push({ k: 'city', id: c.id, html: `${FLAG[c.country || 'DE'] || ''} ${esc(cityLabel(c))}`, sub: t.guideCount(c.shops.length) });
+  for (const c of CC().filter((c) => norm(`${c.name} ${c.nameEn} ${c.id}`).includes(n) && c.shops.length).slice(0, 3))
+    out.push({ k: 'city', id: c.id, html: esc(cityLabel(c)), sub: t.guideCount(c.shops.length) });
   // must-eat guides
   if (GUIDES) {
     const gs = [];
-    for (const [id, g] of Object.entries(GUIDES)) g.eat.forEach((d, i) => { if (cityById.has(id) && norm(`${d.zh} ${d.en}`).includes(n)) gs.push({ id, i, d }); });
-    for (const { id, i, d } of gs.slice(0, 3)) out.push({ k: 'guide', id, i, html: `${d.icon} ${esc(EN() ? d.en : d.zh)}`, sub: `${FLAG[cityById.get(id).country || 'DE'] || ''} ${esc(EN() ? cityById.get(id).nameEn : cityById.get(id).name)}` });
+    for (const [id, g] of Object.entries(GUIDES)) g.eat.forEach((d, i) => { if (cityCountry(cityById.get(id) || {}) === country && cityById.has(id) && norm(`${d.zh} ${d.en}`).includes(n)) gs.push({ id, i, d }); });
+    for (const { id, i, d } of gs.slice(0, 3)) out.push({ k: 'guide', id, i, html: `${d.icon} ${esc(EN() ? d.en : d.zh)}`, sub: esc(EN() ? cityById.get(id).nameEn : cityById.get(id).name) });
   }
   // shops by name
-  const shops = ALL.filter((s) => words.every((w) => hits(ix(s).name, w))).sort((a, b) => quality(b) - quality(a)).slice(0, 4);
-  for (const s of shops) out.push({ k: 'shop', uid: s.uid, html: esc(title(s)), sub: `${FLAG[s.cc] || ''} ${esc(EN() ? s.cityNameEn : s.cityName)} ★${s.google?.rating?.toFixed(1) ?? ''}` });
+  const shops = (words.length ? SHOPS : []).filter((s) => (!places || places.has(s.cityId)) && words.every((w) => hits(ix(s).name, w))).sort((a, b) => quality(b) - quality(a)).slice(0, 4);
+  for (const s of shops) out.push({ k: 'shop', uid: s.uid, html: esc(title(s)), sub: `${esc(EN() ? s.cityNameEn : s.cityName)} ★${s.google?.rating?.toFixed(1) ?? ''}` });
   return out.slice(0, 14);
 }
 function showSuggest() {
@@ -651,7 +673,7 @@ function applyLang() {
   $('#ctry').innerHTML = Object.entries(COUNTRIES).filter(([k]) => HAS.has(k)).map(([k, v]) => `<option value="${k}"${k === country ? ' selected' : ''}>${FLAG[k]} ${EN() ? v.en : v.zh}</option>`).join('');
   $('#listLabel').textContent = t.list;
   $('#q').placeholder = t.search;
-  $('#gq').placeholder = t.gsearch;
+  $('#gq').placeholder = t.gsearch();
   $('#highLabel').textContent = t.high;
   $('#lang').textContent = t.lang;
   const cur = $('#city').value || startId;
@@ -692,10 +714,10 @@ $('#ctry').addEventListener('change', (e) => {
   render();
 });
 
-// #paris → that city's country; #fr / #de → whole country; #search=拉面 → food search; otherwise the last country used
+// #paris → that city's country; #fr / #de → whole country; #it/search=拉面 → food search in Italy; otherwise the last country used
 let startQ = null;
-try { const h = decodeURIComponent(location.hash.slice(1)); if (h.startsWith('search=')) startQ = h.slice(7); } catch {}
-const hash = startQ ? '' : location.hash.slice(1).toLowerCase();
+let hash = location.hash.slice(1).toLowerCase();
+try { const m = decodeURIComponent(location.hash.slice(1)).match(/^(?:([a-z]{2})\/)?search=(.*)$/i); if (m) { startQ = m[2]; hash = (m[1] || '').toLowerCase(); } } catch {}
 const startCity = cities.find((c) => c.id === hash);
 setCountry(startCity ? cityCountry(startCity) : hash.toUpperCase() in COUNTRIES ? hash.toUpperCase() : localStorage.getItem('country') || 'DE');
 const startId = startCity?.id || 'all';

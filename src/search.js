@@ -53,7 +53,8 @@ export function expand(q) {
 export const hits = (text, word) => word.fns.some((f) => f(text));
 
 // field weights: where the word was found says how relevant the shop is
-const W = [['name', 6], ['must', 5], ['dish', 4], ['cuis', 3], ['city', 1]];
+// (place names are not scored here: main.js turns them into an area filter, so 柏林 never matches 都柏林)
+const W = [['name', 6], ['must', 5], ['dish', 4], ['cuis', 3]];
 export function fieldScore(ix, words) {
   let sum = 0;
   for (const w of words) {

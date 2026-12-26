@@ -29,16 +29,16 @@ for (const [name,w,h,mobile] of [['desk',1440,900,false],['mob',390,844,true]]) 
   await enter();
   console.log(name,'拉面:',JSON.stringify(await ev(res)));
   await shot(`${name}-s-ramen.png`);
-  for (const q of ['饺子','schnitzel','paella','生蚝','pastel de nata','牛排','cinnamon bun','柏林 拉面','croissant']) {
+  for (const q of ['饺子','schnitzel','paella','生蚝','pastel de nata','牛排','cinnamon bun','维也纳 牛排','维也纳牛排','Graz schnitzel','croissant']) {
     await type(q); await enter();
     const r = await ev(`(()=>{const it=[...document.querySelectorAll('#list .item')];const flags={};for(const l of it){const m=l.querySelector('.item-meta').textContent.match(/\\p{RI}\\p{RI}/u);if(m)flags[m[0]]=(flags[m[0]]||0)+1}return document.getElementById('scope').textContent.trim()+' :: '+JSON.stringify(flags)})()`);
     console.log(name,q+':',r);
   }
   // filters on 饺子
   await type('饺子'); await enter();
+  await ev(`document.querySelector('[data-scope=city]').click()`); await sleep(800);
+  console.log(name,'饺子 city(wien):',await ev(`document.getElementById('scope').textContent.trim()`));
   await ev(`document.querySelector('[data-scope=country]').click()`); await sleep(800);
-  console.log(name,'饺子 country(AT):',await ev(`document.getElementById('scope').textContent.trim()`));
-  await ev(`document.querySelector('[data-scope=all]').click()`); await sleep(800);
   await ev(`document.querySelector('[data-mich]').click()`); await sleep(800);
   console.log(name,'饺子 michelin:',await ev(`document.getElementById('scope').textContent.trim()+' allMich='+[...document.querySelectorAll('#list .item')].every(l=>l.querySelector('.michelin'))`));
   await ev(`document.querySelector('[data-mich]').click()`); await sleep(500);
@@ -59,8 +59,13 @@ for (const [name,w,h,mobile] of [['desk',1440,900,false],['mob',390,844,true]]) 
   console.log(name,'suggest nata:',await ev(`[...document.querySelectorAll('#suggest li')].map(l=>l.textContent.trim().replace(/\\s+/g,' ')).join(' | ')`));
   await ev(`[...document.querySelectorAll('#suggest li')].find(l=>l.classList.contains('sg-guide'))?.click()`); await sleep(1500);
   console.log(name,'guide pick:',JSON.stringify(await ev(`({ctry:document.getElementById('ctry').value,city:document.getElementById('city').value,scope:document.getElementById('scope').textContent.trim()})`)));
+  // place names narrow the area (whole names only: 柏林 must not match 都柏林)
+  for (const [hsh,q] of [['ie','都柏林 拉面'],['ie','柏林 拉面'],['de','柏林 拉面'],['de','巴伐利亚 猪肘'],['de','柏林']]) {
+    await cmd('Page.navigate',{url:'http://localhost:4719/?s='+name+hsh+encodeURIComponent(q)+'#'+hsh+'/search='+encodeURIComponent(q)}); await sleep(2500);
+    console.log(name,'place',hsh,q+':',await ev(`document.getElementById('scope').textContent.trim()+' :: '+[...document.querySelectorAll('#list .grp')].map(g=>g.textContent.trim()).join(' | ')`));
+  }
   // deep link + EN
-  await cmd('Page.navigate',{url:'http://localhost:4719/?s='+name+'d#search='+encodeURIComponent('海鲜饭')}); await sleep(3000);
+  await cmd('Page.navigate',{url:'http://localhost:4719/?s='+name+'d#es/search='+encodeURIComponent('海鲜饭')}); await sleep(3000);
   console.log(name,'deep link:',JSON.stringify(await ev(res)));
   await ev(`document.getElementById('lang').click()`); await sleep(600);
   console.log(name,'EN:',JSON.stringify(await ev(`({scope:document.getElementById('scope').textContent.trim(),f:document.getElementById('sfilters').textContent.replace(/\\s+/g,' ').trim(),ph:document.getElementById('gq').placeholder})`)));
