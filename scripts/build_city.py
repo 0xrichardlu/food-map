@@ -20,10 +20,14 @@ class _IE:
         if m: return _Num(99 if m.group(1) == '6W' else int(m.group(1)))
         m = re.search(r'\b([AC-Y])(\d{2}) ?[A-Z0-9]{4}\b', a)  # Eircode routing key outside Dublin: 'T12' -> 8412
         return m and _Num(ord(m.group(1)) * 100 + int(m.group(2)))
+class _MT:  # Maltese postcode 'VLT 1117' -> area letters as number
+    R = re.compile(r'\b([A-Z]{3}) ?\d{4}\b')
+    def search(self, a):
+        m = self.R.search(a); return m and _Num(_area(m.group(1)))
 class _Num:
     def __init__(self, v): self.v = str(v)
     def group(self, i): return self.v
-PCRE = _UK() if CTRY == 'GB' else _IE() if CTRY == 'IE' else re.compile(r'\b(\d{3} ?\d{2})\b' if CTRY in ('CZ', 'SE', 'GR', 'FI') else r'\b(\d{2}-\d{3})\b' if CTRY == 'PL' else r'\b(\d{%d})\b' % POSTCODE_DIGITS[CTRY])  # '110 00' / '00-950'
+PCRE = _UK() if CTRY == 'GB' else _IE() if CTRY == 'IE' else _MT() if CTRY == 'MT' else re.compile(r'\b(\d{3} ?\d{2})\b' if CTRY in ('CZ', 'SE', 'GR', 'FI') else r'\b(\d{2}-\d{3})\b' if CTRY == 'PL' else r'\b(\d{%d})\b' % POSTCODE_DIGITS[CTRY])  # '110 00' / '00-950'
 SAME = [c for c in PLZ if COUNTRY.get(c, 'DE') == CTRY]  # 4-digit postcodes overlap across countries (Wien 1010 / Bruxelles 1000)
 # local cuisine per new country: Google 'kind' words, shop-name regex, review-topic regex
 LOCAL = {
@@ -65,6 +69,8 @@ LOCAL = {
         r'brasserie|bistrot|bistro|wënzer|winstub|pâtisserie', r'judd mat gaardebounen|judd|kniddelen|bouneschlupp|gromperekichelcher|quetschentaart|rieslingspaschtéit|riesling pie|crémant|cremant|moselle|bouchée|feierstengszalot|wäinzoossiss'),
  'IS': (['icelandic', 'nordic', 'traditional', 'modern cuisine', 'seafood', 'market cuisine', 'creative'],
         r'fish market|fiskmarkað|kaffi|bakarí|bakari|hot dog|pylsur', r'lamb soup|kjötsúpa|plokkfiskur|fish stew|hot dog|pylsa|skyr|arctic char|cod|langoustine|humar|lobster soup|puffin|whale|rúgbrauð|rye bread|kleina|cinnamon bun|brennivín'),
+ 'MT': (['maltese', 'mediterranean', 'traditional', 'modern cuisine', 'market cuisine', 'seafood', 'creative', 'pastizzeria'],
+        r'pastizz|ta[\' ]|il-|ftira|kantina|crystal palace', r'pastizz|rabbit|stuffat tal-fenek|fenek|ftira|lampuki|aljotta|bragioli|timpana|kinnie|cisk|gbejna|ġbejna|hobz|ħobż|qassatat|imqaret|ravjul|octopus|maltese'),
  'RS': (['serbian', 'balkan', 'traditional', 'modern cuisine', 'market cuisine', 'grill', 'creative'],
         r'kafana|restoran|roštilj|rostilj|pekara|ćevabdžinica|cevabdzinica|poslastičarnica', r'ćevapi|cevapi|pljeskavica|karađorđeva|karadjordjeva|sarma|kajmak|ajvar|burek|gibanica|proja|rakija|šopska|sopska|pasulj|prebranac|mućkalica|kafana|roštilj|grill'),
  'SI': (['slovenian', 'balkan', 'central european', 'traditional', 'modern cuisine', 'market cuisine', 'mediterranean'],

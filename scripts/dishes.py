@@ -174,6 +174,7 @@ KIND.update({'british restaurant': '英国菜', 'modern british restaurant': '�
  'tea house': '茶室', 'pie shop': '英式肉派', 'caribbean restaurant': '加勒比菜'})
 KIND_EN.update({v: k.title() for k, v in KIND.items() if v not in KIND_EN and not any(ch in k for ch in 'äöüß')})
 # EE/LU/IS/RS
+KIND.update({'maltese restaurant': '马耳他菜', 'pastizzeria': '马耳他酥饼店 Pastizzeria'})
 KIND.update({'estonian restaurant': '爱沙尼亚菜', 'luxembourgish restaurant': '卢森堡菜', 'icelandic restaurant': '冰岛菜', 'serbian restaurant': '塞尔维亚菜',
  'kafana': '塞尔维亚小酒馆 Kafana', 'hot dog stand': '热狗摊'})
 KIND_EN.update({v: k.title() for k, v in KIND.items() if v not in KIND_EN and not any(ch in k for ch in 'äöüß')})

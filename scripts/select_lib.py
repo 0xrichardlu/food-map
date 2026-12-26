@@ -198,6 +198,9 @@ _NEW_MORE = {
  'RS': {
   'beograd': ('贝尔格莱德', 'Belgrade', 44.8176, 20.4633, 5, [(11000, 11999)], 'BEG', 50, ['belgrade-region/belgrade']),
  },
+ 'MT': {
+  'valletta': ('瓦莱塔', 'Valletta', 35.9050, 14.4970, 6, [(16382, 16382), (4874, 4874), (14188, 14188), (14401, 14401), (5823, 5823), (9994, 9994), (12205, 12205), (14489, 14489), (1951, 1951), (7086, 7086), (1821, 1821), (8332, 8332)], 'MLT', 50, ['malta-south-eastern-region/valletta', 'malta-central-region/st-julian-s', 'malta-central-region/sliema']),
+ },
  'SI': {
   'ljubljana': ('卢布尔雅那', 'Ljubljana', 46.0511, 14.5051, 4, [(1000, 1261)], 'LJU', 40, ['central-slovenia/ljubljana']),
  },
@@ -233,7 +236,7 @@ STATES.update({
  'ZRH': ('苏黎世州', 'Canton of Zürich'), 'GE': ('日内瓦州', 'Canton of Geneva'), 'BS': ('巴塞尔城市州', 'Basel-Stadt'), 'LU': ('卢塞恩州', 'Canton of Lucerne'), 'BRN': ('伯尔尼州', 'Canton of Bern'),
  'LIS': ('里斯本大区', 'Lisbon'), 'NOR': ('北部大区', 'Norte'), 'PRG': ('布拉格', 'Prague'), 'BUD': ('布达佩斯', 'Budapest'), 'HOV': ('首都大区', 'Capital Region'),
  'STO': ('斯德哥尔摩省', 'Stockholm County'), 'OSL': ('奥斯陆', 'Oslo'), 'MAZ': ('马佐夫舍省', 'Masovia'), 'MPL': ('小波兰省', 'Lesser Poland'), 'ATT': ('阿提卡', 'Attica'),
- 'ZAG': ('萨格勒布', 'City of Zagreb'), 'SPL': ('斯普利特-达尔马提亚', 'Split-Dalmatia'), 'DBK': ('杜布罗夫尼克-内雷特瓦', 'Dubrovnik-Neretva'), 'UUS': ('新地区', 'Uusimaa'), 'IST': ('伊斯坦布尔省', 'Istanbul'), 'LJU': ('中斯洛文尼亚', 'Central Slovenia'), 'HAR': ('哈尔尤县', 'Harju'), 'LUX': ('卢森堡区', 'Luxembourg'), 'REY': ('首都地区', 'Capital Region'), 'BEG': ('贝尔格莱德市', 'City of Belgrade'),
+ 'ZAG': ('萨格勒布', 'City of Zagreb'), 'MLT': ('马耳他', 'Malta'), 'SPL': ('斯普利特-达尔马提亚', 'Split-Dalmatia'), 'DBK': ('杜布罗夫尼克-内雷特瓦', 'Dubrovnik-Neretva'), 'UUS': ('新地区', 'Uusimaa'), 'IST': ('伊斯坦布尔省', 'Istanbul'), 'LJU': ('中斯洛文尼亚', 'Central Slovenia'), 'HAR': ('哈尔尤县', 'Harju'), 'LUX': ('卢森堡区', 'Luxembourg'), 'REY': ('首都地区', 'Capital Region'), 'BEG': ('贝尔格莱德市', 'City of Belgrade'),
  'LDN': ('大伦敦', 'Greater London'), 'EDH': ('苏格兰', 'Scotland'), 'MAN': ('大曼彻斯特', 'Greater Manchester'), 'DUB': ('都柏林郡', 'County Dublin'), 'WMD': ('西米德兰兹', 'West Midlands'), 'MSY': ('默西赛德', 'Merseyside'), 'SOM': ('萨默塞特', 'Somerset'), 'OXF': ('牛津郡', 'Oxfordshire'), 'CAM': ('剑桥郡', 'Cambridgeshire'), 'COR': ('科克郡', 'County Cork'), 'GAL': ('戈尔韦郡', 'County Galway'),
  'WIE': ('维也纳', 'Vienna'), 'SBG': ('萨尔茨堡州', 'Salzburg'), 'TIR': ('蒂罗尔州', 'Tyrol'), 'STM': ('施蒂利亚州', 'Styria'),
 })
@@ -242,4 +245,4 @@ for _c, _blk in _NEW_MORE.items():
         CENTERS[_id] = (_lat, _lng, _r); CITY_NAMES[_id] = (_zh, _en); PLZ[_id] = _plz
         STATE[_id] = _st; CAP[_id] = _cap; COUNTRY[_id] = _c
         if _slugs: MICHELIN_SLUGS[_id] = _slugs
-POSTCODE_DIGITS = {'DE': 5, 'FR': 5, 'IT': 5, 'ES': 5, 'NL': 4, 'BE': 4, 'CH': 4, 'AT': 4, 'PT': 4, 'CZ': 5, 'HU': 4, 'DK': 4, 'SE': 5, 'NO': 4, 'PL': 5, 'GR': 5, 'HR': 5, 'FI': 5, 'TR': 5, 'SI': 4, 'EE': 5, 'LU': 4, 'IS': 3, 'RS': 5, 'GB': 0, 'IE': 0}
+POSTCODE_DIGITS = {'DE': 5, 'FR': 5, 'IT': 5, 'ES': 5, 'NL': 4, 'BE': 4, 'CH': 4, 'AT': 4, 'PT': 4, 'CZ': 5, 'HU': 4, 'DK': 4, 'SE': 5, 'NO': 4, 'PL': 5, 'GR': 5, 'HR': 5, 'FI': 5, 'TR': 5, 'SI': 4, 'EE': 5, 'LU': 4, 'IS': 3, 'RS': 5, 'MT': 0, 'GB': 0, 'IE': 0}

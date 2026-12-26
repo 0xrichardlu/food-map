@@ -383,6 +383,12 @@ D = {
  'empanada_ga': ('加利西亚馅饼', 'Empanada gallega', '🥧', '大张的金枪鱼或扇贝馅饼。', 'Tuna or scallop pie.', ['empanada', '馅饼']),
  'tartasantiago': ('圣地亚哥杏仁蛋糕', 'Tarta de Santiago', '🍰', '印着圣雅各十字的杏仁蛋糕。', 'Almond cake with the cross of St James.', ['tarta de santiago', 'almond cake', '杏仁蛋糕']),
  'padron': ('帕德隆小青椒', 'Pimientos de Padrón', '🫑', '"有的辣有的不辣"的煎小青椒。', 'Blistered green peppers; some are hot.', ['padrón', 'padron', 'pimientos', '青椒']),
+ 'pastizzi': ('马耳他酥饼', 'Pastizzi', '🥐', '乳清奶酪或豌豆馅的千层酥，几毛钱一个。', 'Flaky ricotta or pea pastries.', ['pastizz', 'qassatat', '酥饼']),
+ 'fenek': ('马耳他炖兔肉', 'Stuffat tal-fenek', '🐇', '马耳他国菜：红酒番茄炖兔肉。', 'Rabbit stewed in wine and tomato.', ['rabbit', 'fenek', '兔']),
+ 'ftira': ('马耳他夹饼', 'Ftira', '🥖', '圆环面包夹番茄酱、金枪鱼、橄榄和刺山柑。', 'Ring bread with tomato, tuna, olives and capers.', ['ftira', 'hobz', 'ħobż', 'maltese bread', '夹饼']),
+ 'lampuki': ('鲯鳅鱼派', 'Lampuki', '🐟', '秋季鲯鳅鱼做成鱼派或煎鱼。', 'Dorado, baked in pies or pan-fried.', ['lampuki', 'aljotta', 'fish soup', 'lampuka', '鱼派']),
+ 'maltaplatter': ('马耳他拼盘', 'Maltese platter', '🧀', '小羊奶酪、豆泥、香肠和面包的拼盘。', 'Gbejna, bigilla, sausage and bread.', ['maltese platter', 'gbejna', 'ġbejna', 'bigilla', 'platter', '拼盘']),
+ 'kinnie': ('苦橙汽水与本地啤酒', 'Kinnie & Cisk', '🍺', '马耳他苦橙汽水和 Cisk 啤酒。', 'Bitter-orange soda and Cisk lager.', ['kinnie', 'cisk', '啤酒']),
  'souvlaki': ('烤肉串 Souvlaki / Gyros', 'Souvlaki & gyros', '🥙', '皮塔饼卷烤肉、番茄洋葱和酸奶黄瓜酱。', 'Grilled meat in pita with tzatziki.', ['souvlaki', 'gyro', 'kalamaki', 'pita', '烤肉串']),
  'moussaka': ('希腊茄子千层 Moussaka', 'Moussaka', '🍆', '茄子、肉酱和白酱层层烤。', 'Layers of aubergine, meat sauce and béchamel.', ['moussaka', 'mousaka', 'pastitsio', '茄子千层']),
  'horiatiki': ('希腊沙拉', 'Greek salad', '🥗', '番茄黄瓜橄榄配一整块菲达奶酪。', 'Tomato, cucumber and olives under a slab of feta.', ['greek salad', 'horiatiki', 'feta', '希腊沙拉']),
@@ -523,6 +529,7 @@ city('tallinn', '塔林：黑麦面包配鳀鱼、中世纪酒馆、新北欧料
 city('luxembourg', '卢森堡：烟熏猪颈配蚕豆、面疙瘩和摩泽尔起泡酒。', 'Judd mat Gaardebounen, kniddelen and Moselle crémant.', ['judd', 'kniddelen', 'cremant'])
 city('reykjavik', '雷克雅未克：羊肉汤、热狗、龙虾汤、北极鱼和 Skyr 酸奶。', 'Lamb soup, hot dogs, lobster soup, Icelandic fish and skyr.', ['lambsoup', 'hotdog_is', 'lobstersoup', 'fish_is', 'skyr'])
 city('beograd', '贝尔格莱德：烤肉肠、大肉饼、炸肉卷、卷心菜卷、布雷克和拉基亚。', 'Ćevapi, pljeskavica, Karađorđeva, sarma, burek and rakija.', ['cevapi', 'pljeskavica', 'karadjordjeva', 'sarma', 'burek', 'rakija'])
+city('valletta', '马耳他：酥饼、炖兔肉、夹饼、鲯鳅鱼和本地拼盘。', 'Pastizzi, rabbit stew, ftira, lampuki and a Maltese platter.', ['pastizzi', 'fenek', 'ftira', 'lampuki', 'maltaplatter', 'kinnie'])
 city('london', '伦敦：炸鱼薯条、周日烤肉、下午茶、英式肉派、咖喱和美食酒馆。', 'Fish & chips, Sunday roast, afternoon tea, pies, curry and gastropubs.', ['fishchips', 'sundayroast', 'afternoontea', 'pie', 'curry_uk', 'gastropub', 'fullenglish'])
 city('edinburgh', '爱丁堡：羊杂布丁、苏格兰威士忌、炸鱼薯条和全套早餐。', 'Haggis, Scotch whisky, fish & chips and a full breakfast.', ['haggis', 'whisky', 'fishchips', 'fullenglish', 'gastropub'])
 city('manchester', '曼彻斯特：咖喱一条街、周日烤肉、肉派和酒馆。', 'Curry, Sunday roast, pies and pubs.', ['curry_uk', 'sundayroast', 'pie', 'gastropub', 'fishchips'])
