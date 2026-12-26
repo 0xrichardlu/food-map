@@ -250,6 +250,33 @@ D = {
  'speck': ('蒂罗尔烟熏火腿 Speck', 'Tiroler Speck', '🥓', '风干烟熏火腿，配面包和山区奶酪。', 'Smoked cured ham with mountain cheese.', ['speck', '火腿', 'brettljause', 'jause']),
  'backhendl': ('施蒂利亚炸鸡 Backhendl', 'Backhendl', '🍗', '裹面包屑炸鸡配南瓜籽油沙拉。', 'Breaded fried chicken with pumpkin-seed oil salad.', ['backhendl', 'fried chicken', '炸鸡']),
  'kuerbiskernoel': ('南瓜籽油', 'Pumpkin-seed oil', '🎃', '施蒂利亚墨绿色南瓜籽油，淋沙拉和冰淇淋。', 'Dark-green Styrian oil, on salad and even ice cream.', ['kürbis', 'kurbis', 'pumpkin', '南瓜籽']),
+ # ---- Portugal / Czechia / Hungary / Denmark ----
+ 'nata': ('葡式蛋挞 Pastel de nata', 'Pastel de nata', '🥧', '酥皮奶油蛋挞撒肉桂，Belém 老店最出名。', 'Flaky custard tart dusted with cinnamon.', ['pastel de nata', 'pastéis de nata', 'pasteis de nata', 'custard tart', 'nata', '蛋挞']),
+ 'bacalhau': ('葡式鳕鱼 Bacalhau', 'Bacalhau', '🐟', '咸鳕鱼据说有 365 种做法，炸鳕鱼饼和焗鳕鱼最常见。', 'Salt cod, said to have 365 recipes.', ['bacalhau', 'bacalao', 'salt cod', 'codfish', 'cod', '鳕鱼']),
+ 'sardinhas': ('炭烤沙丁鱼', 'Grilled sardines', '🐟', '夏天街头炭烤整条沙丁鱼，配面包和烤甜椒。', 'Whole sardines grilled in the street in summer.', ['sardinha', 'sardine', '沙丁鱼']),
+ 'bifana': ('猪排包 Bifana', 'Bifana', '🥪', '蒜酒腌猪排夹软面包，配一杯啤酒。', 'Garlic-wine marinated pork in a soft roll.', ['bifana', 'prego', '猪排包', 'pork sandwich']),
+ 'polvo': ('葡式章鱼', 'Polvo à lagareiro', '🐙', '烤章鱼淋大量橄榄油，配拍扁的小土豆。', 'Roast octopus drenched in olive oil with crushed potatoes.', ['polvo', 'octopus', '章鱼']),
+ 'ginjinha': ('樱桃酒 Ginjinha', 'Ginjinha', '🍒', '里斯本街角小店一口一杯的酸樱桃利口酒。', 'Sour-cherry liqueur by the shot.', ['ginjinha', 'ginja', 'cherry liqueur', '樱桃酒']),
+ 'francesinha': ('波尔图三明治 Francesinha', 'Francesinha', '🥪', '多层肉夹面包盖满融化奶酪，泡在啤酒番茄酱里。', 'Meat-stacked sandwich under melted cheese and beer sauce.', ['francesinha', '波尔图三明治']),
+ 'portwine': ('波特酒', 'Port wine', '🍷', '杜罗河对岸的酒窖品尝甜型加强葡萄酒。', 'Fortified wine tasted in the Gaia cellars.', ['port wine', 'porto wine', 'tawny', 'vinho do porto', '波特酒', 'wine', 'vinho']),
+ 'svickova': ('奶油牛肉 Svíčková', 'Svíčková', '🥩', '腌牛里脊配蔬菜奶油酱、面包丸子和蔓越莓。', 'Marinated beef in vegetable cream sauce with dumplings.', ['svíčková', 'svickova', 'sirloin in cream', 'beef sirloin', '奶油牛肉']),
+ 'pilsner': ('捷克生啤', 'Czech lager', '🍺', '皮尔森的故乡，酒馆里一杯接一杯的泡沫生啤。', 'Home of pilsner, poured with a thick head.', ['pilsner', 'pilsen', 'beer', 'pivo', 'lager', 'tankové', '啤酒']),
+ 'koleno': ('烤猪肘 Pečené koleno', 'Roast pork knuckle', '🍖', '整只烤猪肘配芥末和辣根，两个人吃。', 'Whole roast knuckle with mustard and horseradish.', ['koleno', 'pork knuckle', 'knuckle', '猪肘', 'pork knee']),
+ 'knedliky': ('面包丸子 Knedlíky', 'Knedlíky', '🍞', '切片面包丸子，蘸汁吃，捷克菜标配。', 'Sliced bread dumplings for mopping up sauce.', ['knedlík', 'knedlik', 'dumpling', '丸子']),
+ 'gulas_cz': ('捷克炖牛肉 Guláš', 'Czech goulash', '🍲', '浓稠的红椒洋葱炖牛肉，配面包丸子和啤酒。', 'Thick paprika beef stew with dumplings.', ['guláš', 'gulas', 'goulash', '炖牛肉']),
+ 'trdelnik': ('烟囱卷 Trdelník', 'Trdelník', '🍩', '面团缠在铁棒上烤，滚糖和核桃，游客最爱。', 'Spit-baked sugar pastry.', ['trdelník', 'trdelnik', 'chimney cake', '烟囱卷']),
+ 'gulyas': ('匈牙利牛肉汤 Gulyás', 'Gulyás', '🍲', '红椒粉牛肉汤，匈牙利国菜。', 'Paprika beef soup, the national dish.', ['gulyás', 'gulyas', 'goulash', '牛肉汤', '炖牛肉']),
+ 'paprikas': ('红椒鸡 Paprikás', 'Chicken paprikash', '🌶️', '红椒粉酸奶油炖鸡，配小面疙瘩。', 'Chicken in paprika sour-cream sauce with nokedli.', ['paprikás', 'paprikas', 'paprikash', '红椒鸡', 'pörkölt', 'porkolt']),
+ 'langos': ('炸面饼 Lángos', 'Lángos', '🫓', '炸面饼抹酸奶油撒奶酪和蒜。', 'Fried dough with sour cream, cheese and garlic.', ['lángos', 'langos', '炸面饼']),
+ 'kurtos': ('烟囱卷 Kürtőskalács', 'Chimney cake', '🍩', '面团缠在木棒上烤成焦糖空心卷。', 'Spit-baked caramelised spiral cake.', ['kürtős', 'kurtos', 'chimney cake', '烟囱卷']),
+ 'hu_cake': ('匈牙利蛋糕', 'Hungarian cakes', '🍰', '老咖啡馆的多博什蛋糕、苏姆洛伊海绵蛋糕和果馅卷。', 'Dobos torte, Somlói galuska and strudel in old cafés.', ['dobos', 'somlói', 'somloi', 'rétes', 'retes', 'strudel', 'flódni', 'esterházy', 'cake', '蛋糕']),
+ 'tokaji': ('托卡伊贵腐酒', 'Tokaji', '🍷', '"酒中之王"甜白葡萄酒，配鹅肝最好。', 'Sweet "wine of kings".', ['tokaj', 'tokaji', 'aszú', 'wine', '葡萄酒', 'bor']),
+ 'smorrebrod': ('开放三明治 Smørrebrød', 'Smørrebrød', '🥪', '黑麦面包上堆鲱鱼、烤猪肉或虾，午餐配阿夸维特酒。', 'Open rye sandwiches with herring, pork or shrimp.', ['smørrebrød', 'smorrebrod', 'open sandwich', 'open-faced', '开放三明治', 'rugbrød']),
+ 'kanelsnegl': ('肉桂卷 Kanelsnegl', 'Cinnamon swirl', '🥐', '丹麦面包店的肉桂卷和"丹麦酥"。', 'Cinnamon swirls and Danish pastries.', ['kanelsnegl', 'cinnamon', 'cardamom', 'pastry', 'danish', 'wienerbrød', '肉桂卷']),
+ 'sild': ('腌鲱鱼 Sild', 'Pickled herring', '🐟', '各种口味的腌鲱鱼，配黑麦面包。', 'Pickled herring in many flavours.', ['sild', 'herring', '鲱鱼']),
+ 'polse': ('丹麦热狗 Pølse', 'Danish hot dog', '🌭', '街边热狗车的红肠配炸洋葱和酸黄瓜。', 'Red sausages with crispy onions from street carts.', ['pølse', 'polse', 'hot dog', '热狗']),
+ 'newnordic': ('新北欧料理', 'New Nordic', '🌿', '哥本哈根带起的本地时令发酵料理潮流。', 'The local, seasonal, fermented movement born here.', ['new nordic', 'nordic', 'fermented', 'foraged', '北欧']),
+ 'flaeskesteg': ('脆皮烤猪 Flæskesteg', 'Flæskesteg', '🍖', '脆皮烤猪肉配紫甘蓝，丹麦家常菜。', 'Crackling roast pork with red cabbage.', ['flæskesteg', 'flaeskesteg', 'pork roast', 'roast pork', 'crackling', '烤猪']),
 }
 G = {}
 
@@ -353,6 +380,12 @@ city('salzburg', '莫扎特故乡：萨尔茨堡舒芙蕾、莫扎特球、炸�
 city('innsbruck', '阿尔卑斯山城：蒂罗尔丸子、奶酪面疙瘩、烟熏火腿和皇帝松饼。', 'Knödel, Kässpätzle, Speck and Kaiserschmarrn.', ['knoedel', 'kaesespaetzle_at', 'speck', 'kaiserschmarrn', 'wienerschnitzel'])
 city('graz', '施蒂利亚：炸鸡、南瓜籽油、炸小牛排和葡萄酒。', 'Backhendl, pumpkin-seed oil, schnitzel and wine.', ['backhendl', 'kuerbiskernoel', 'wienerschnitzel', 'heuriger', 'strudel'])
 
+# Portugal / Czechia / Hungary / Denmark
+city('lisboa', '七丘之城：葡式蛋挞、鳕鱼、炭烤沙丁鱼、猪排包和樱桃酒。', 'Pastéis de nata, bacalhau, sardines, bifanas and ginjinha.', ['nata', 'bacalhau', 'sardinhas', 'bifana', 'polvo', 'ginjinha'])
+city('porto', '杜罗河畔：波尔图三明治、波特酒、鳕鱼和蛋挞。', 'Francesinha, port wine, bacalhau and nata.', ['francesinha', 'portwine', 'bacalhau', 'nata', 'polvo', 'bifana'])
+city('praha', '百塔之城：奶油牛肉、烤猪肘、炖牛肉、面包丸子和生啤。', 'Svíčková, pork knuckle, goulash, dumplings and pilsner.', ['svickova', 'koleno', 'gulas_cz', 'knedliky', 'pilsner', 'trdelnik'])
+city('budapest', '多瑙河明珠：牛肉汤、红椒鸡、炸面饼、烟囱卷和托卡伊。', 'Gulyás, paprikash, lángos, chimney cake and Tokaji.', ['gulyas', 'paprikas', 'langos', 'kurtos', 'hu_cake', 'tokaji'])
+city('kobenhavn', '新北欧料理之都：开放三明治、肉桂卷、腌鲱鱼和热狗。', 'Smørrebrød, cinnamon swirls, herring and hot dogs.', ['smorrebrod', 'newnordic', 'kanelsnegl', 'sild', 'polse', 'flaeskesteg'])
 
 def hay(s):
     g = s.get('google') or {}

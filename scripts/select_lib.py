@@ -140,6 +140,19 @@ _NEW_MORE = {
   'luzern': ('卢塞恩', 'Lucerne', 47.0502, 8.3093, 4, [(6002, 6015)], 'LU', 40, ['luzern-region/luzern']),
   'bern': ('伯尔尼', 'Bern', 46.9480, 7.4474, 4, [(3001, 3027)], 'BRN', 40, ['bern-region/bern']),
  },
+ 'PT': {
+  'lisboa': ('里斯本', 'Lisbon', 38.7223, -9.1393, 6, [(1000, 1998)], 'LIS', 100, ['lisboa-region/lisboa']),
+  'porto': ('波尔图', 'Porto', 41.1579, -8.6291, 5, [(4000, 4369)], 'NOR', 60, ['porto-region/porto']),
+ },
+ 'CZ': {
+  'praha': ('布拉格', 'Prague', 50.0755, 14.4378, 6, [(10000, 19999)], 'PRG', 80, ['prague/prague']),
+ },
+ 'HU': {
+  'budapest': ('布达佩斯', 'Budapest', 47.4979, 19.0402, 6, [(1011, 1239)], 'BUD', 80, ['central-hungary/budapest']),
+ },
+ 'DK': {
+  'kobenhavn': ('哥本哈根', 'Copenhagen', 55.6761, 12.5683, 5, [(1050, 2500)], 'HOV', 80, ['capital-region/copenhagen']),
+ },
  'AT': {
   'wien': ('维也纳', 'Vienna', 48.2082, 16.3738, 7, [(1010, 1230)], 'WIE', 100, ['vienna/wien']),
   'salzburg': ('萨尔茨堡', 'Salzburg', 47.8095, 13.0550, 4, [(5020, 5026)], 'SBG', 50, ['salzburg-region/salzburg']),
@@ -154,6 +167,7 @@ STATES.update({
  'NHO': ('北荷兰省', 'North Holland'), 'ZHO': ('南荷兰省', 'South Holland'), 'UTR': ('乌得勒支省', 'Utrecht'),
  'BRU': ('布鲁塞尔首都大区', 'Brussels-Capital'), 'VLG': ('佛兰德', 'Flanders'),
  'ZRH': ('苏黎世州', 'Canton of Zürich'), 'GE': ('日内瓦州', 'Canton of Geneva'), 'BS': ('巴塞尔城市州', 'Basel-Stadt'), 'LU': ('卢塞恩州', 'Canton of Lucerne'), 'BRN': ('伯尔尼州', 'Canton of Bern'),
+ 'LIS': ('里斯本大区', 'Lisbon'), 'NOR': ('北部大区', 'Norte'), 'PRG': ('布拉格', 'Prague'), 'BUD': ('布达佩斯', 'Budapest'), 'HOV': ('首都大区', 'Capital Region'),
  'WIE': ('维也纳', 'Vienna'), 'SBG': ('萨尔茨堡州', 'Salzburg'), 'TIR': ('蒂罗尔州', 'Tyrol'), 'STM': ('施蒂利亚州', 'Styria'),
 })
 for _c, _blk in _NEW_MORE.items():
@@ -161,4 +175,4 @@ for _c, _blk in _NEW_MORE.items():
         CENTERS[_id] = (_lat, _lng, _r); CITY_NAMES[_id] = (_zh, _en); PLZ[_id] = _plz
         STATE[_id] = _st; CAP[_id] = _cap; COUNTRY[_id] = _c
         if _slugs: MICHELIN_SLUGS[_id] = _slugs
-POSTCODE_DIGITS = {'DE': 5, 'FR': 5, 'IT': 5, 'ES': 5, 'NL': 4, 'BE': 4, 'CH': 4, 'AT': 4}
+POSTCODE_DIGITS = {'DE': 5, 'FR': 5, 'IT': 5, 'ES': 5, 'NL': 4, 'BE': 4, 'CH': 4, 'AT': 4, 'PT': 4, 'CZ': 5, 'HU': 4, 'DK': 4}

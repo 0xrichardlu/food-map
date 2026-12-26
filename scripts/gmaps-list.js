@@ -64,6 +64,18 @@ const MORE = {
   AT: { local: ["Austrian restaurant", "Beisl Gasthaus", "Wiener Schnitzel", "traditional coffee house"], local2: ["Heuriger wine tavern", "Tafelspitz", "Würstelstand", "Konditorei"],
         world: ["Italian restaurant pizza", "burger", "Middle Eastern restaurant", "Indian restaurant", "Balkan restaurant"], world2: ["steakhouse", "vegan restaurant", "Turkish restaurant", "Mexican restaurant", "Greek restaurant", "seafood restaurant"],
         cafe: ["specialty coffee", "bakery", "brunch", "ice cream"], cafe2: ["patisserie", "breakfast café", "chocolate"], bar: ["cocktail bar", "wine bar", "craft beer bar"] },
+  PT: { local: ["traditional Portuguese restaurant", "tasca", "marisqueira seafood", "churrasqueira grill"], local2: ["pastelaria pastel de nata", "petiscos", "bifana prego", "wine bar vinho"],
+        world: ["Italian restaurant pizza", "burger", "Indian restaurant", "Brazilian restaurant", "Japanese fusion"], world2: ["steakhouse", "vegan restaurant", "Mexican restaurant", "Mozambican Cape Verdean restaurant", "Middle Eastern restaurant", "Goan restaurant"],
+        cafe: ["specialty coffee", "pastelaria", "brunch", "gelataria"], cafe2: ["padaria bakery", "breakfast café", "tea house"], bar: ["cocktail bar", "wine bar", "ginjinha bar"] },
+  CZ: { local: ["traditional Czech restaurant", "pivnice beer hall", "Czech pub", "brewery restaurant"], local2: ["svíčková", "kavárna coffee house", "bistro", "wine bar vinárna"],
+        world: ["Italian restaurant pizza", "burger", "Indian restaurant", "Vietnamese restaurant", "Middle Eastern restaurant"], world2: ["steakhouse", "vegan restaurant", "Mexican restaurant", "Georgian restaurant", "Ukrainian restaurant", "seafood restaurant"],
+        cafe: ["specialty coffee", "bakery", "brunch", "cukrárna patisserie"], cafe2: ["ice cream", "breakfast café", "tea room"], bar: ["cocktail bar", "craft beer bar", "wine bar"] },
+  HU: { local: ["traditional Hungarian restaurant", "csárda", "bisztró", "kifőzde"], local2: ["lángos", "cukrászda kávéház", "wine bar borbár", "ruin bar food"],
+        world: ["Italian restaurant pizza", "burger", "Indian restaurant", "Middle Eastern restaurant", "Japanese fusion"], world2: ["steakhouse", "vegan restaurant", "Mexican restaurant", "Georgian restaurant", "Greek restaurant", "seafood restaurant"],
+        cafe: ["specialty coffee", "bakery", "brunch", "ice cream"], cafe2: ["patisserie", "breakfast café", "chimney cake"], bar: ["cocktail bar", "ruin bar", "wine bar"] },
+  DK: { local: ["Danish restaurant", "smørrebrød", "new Nordic restaurant", "bodega"], local2: ["bakery kanelsnegl", "pølsevogn hot dog", "wine bar natural wine", "seafood restaurant"],
+        world: ["Italian restaurant pizza", "burger", "Indian restaurant", "Middle Eastern restaurant", "Japanese fusion"], world2: ["steakhouse", "vegan restaurant", "Mexican restaurant", "Thai restaurant", "Korean restaurant", "Lebanese restaurant"],
+        cafe: ["specialty coffee", "bakery", "brunch", "ice cream"], cafe2: ["patisserie", "breakfast café", "tea room"], bar: ["cocktail bar", "wine bar", "craft beer bar"] },
 }[COUNTRY];
 const LOCAL2 = {  // one city-specific local dish search, like french2
   roma: "carbonara cacio e pepe", milano: "risotto alla milanese cotoletta", firenze: "bistecca fiorentina lampredotto", venezia: "bacaro cicchetti", napoli: "pizza napoletana",
@@ -72,6 +84,7 @@ const LOCAL2 = {  // one city-specific local dish search, like french2
   amsterdam: "bitterballen", rotterdam: "Markthal food", utrecht: "Dutch pancakes", denhaag: "herring Scheveningen",
   bruxelles: "stoemp carbonnade", antwerpen: "frituur bolleke", gent: "waterzooi", brugge: "Flemish stew",
   zuerich: "Zürcher Geschnetzeltes", geneve: "filets de perche", basel: "Basler Mehlsuppe", luzern: "Chügelipastete", bern: "Berner Platte",
+  lisboa: "bacalhau sardinhas", porto: "francesinha", praha: "svíčková pork knuckle", budapest: "goulash lángos", kobenhavn: "smørrebrød",
   wien: "Tafelspitz Schnitzel", salzburg: "Salzburger Nockerl", innsbruck: "Tiroler Gröstl Knödel", graz: "Backhendl Kürbiskernöl",
 };
 if (MORE) {
@@ -87,6 +100,7 @@ const DISTRICTS = {
   lyon: ["Vieux Lyon", "Croix-Rousse", "Presqu'île", "Part-Dieu"],
   roma: ["Trastevere", "Monti", "Testaccio", "Prati", "Centro Storico"], milano: ["Brera", "Navigli", "Isola", "Porta Venezia"],
   madrid: ["Malasaña", "La Latina", "Chueca", "Salamanca", "Lavapiés"], barcelona: ["El Born", "Gràcia", "Eixample", "Poble Sec", "Barceloneta"],
+  lisboa: ["Alfama", "Bairro Alto", "Príncipe Real", "Cais do Sodré"], praha: ["Vinohrady", "Malá Strana", "Žižkov"], budapest: ["District VII", "District V", "District VIII"], kobenhavn: ["Vesterbro", "Nørrebro", "Christianshavn"],
   amsterdam: ["Jordaan", "De Pijp", "Oost", "Centrum"], wien: ["Innere Stadt", "Neubau", "Leopoldstadt", "Wieden"],
   muenchen: ["Maxvorstadt", "Glockenbachviertel", "Schwabing", "Haidhausen", "Westend", "Altstadt", "Neuhausen"],
 }[CITY] || [];

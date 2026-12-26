@@ -8,7 +8,7 @@ from select_lib import CENTERS, CITY_NAMES, PLZ, CAP, STATE, COUNTRY, POSTCODE_D
 CTRY = COUNTRY.get(sys.argv[1], 'DE')
 FR = CTRY == 'FR'
 NEWC = CTRY not in ('DE', 'FR')  # countries with a single 'local' cuisine category
-PCRE = re.compile(r'\b(\d{%d})\b' % POSTCODE_DIGITS[CTRY])
+PCRE = re.compile(r'\b(\d{3} ?\d{2})\b' if CTRY == 'CZ' else r'\b(\d{%d})\b' % POSTCODE_DIGITS[CTRY])  # Czech: '110 00'
 SAME = [c for c in PLZ if COUNTRY.get(c, 'DE') == CTRY]  # 4-digit postcodes overlap across countries (Wien 1010 / Bruxelles 1000)
 # local cuisine per new country: Google 'kind' words, shop-name regex, review-topic regex
 LOCAL = {
@@ -22,6 +22,14 @@ LOCAL = {
         r'brasserie|estaminet|frit|frituur|bistro|taverne|staminee|brouwerij|\bchez\b|wafel|gaufre', r'moules|mussel|frites|fries|waffle|gaufre|wafel|carbonnade|stoofvlees|stew|waterzooi|vol-au-vent|stoemp|croquette|shrimp|chocolate|praline|beer|tripel|lambic|gueuze|kriek|speculoos|chicon|endive'),
  'CH': (['swiss', 'fondue', 'raclette', 'german', 'austrian', 'french', 'bistro', 'brasserie', 'beer hall', 'brewpub', 'tavern', 'gastropub'],
         r'zunfthaus|wirtschaft|gasthaus|gasthof|beiz|stübli|stubli|brasserie|café du|cafe du|bistrot|\bchez\b|kronenhalle|zeughauskeller|walliser|chalet', r'fondue|raclette|rösti|rosti|röschti|geschnetzelt|zürcher|zurich-style|älplermagronen|malakoff|filets de perche|perch|cordon bleu|schnitzel|bratwurst|cervelat|chocolate|wine|veal|leberli|capuns|pizokel'),
+ 'PT': (['portuguese', 'tasca', 'seafood', 'grill', 'churrasqueira', 'marisqueira', 'petiscos', 'traditional', 'market cuisine', 'modern cuisine', 'regional', 'mediterranean'],
+        r'tasca|taberna|marisqueira|churrasqueira|cervejaria|casa |adega|petisc|tasquinha|pastelaria|confeitaria|bifana|francesinha', r'bacalhau|cod|sardine|sardinha|pastel de nata|custard tart|francesinha|bifana|polvo|octopus|caldo verde|ginjinha|port wine|vinho verde|amêijoas|clams|prego|arroz de marisco|seafood rice|cataplana|chouriço|tripas|leitão'),
+ 'CZ': (['czech', 'bohemian', 'pub', 'beer hall', 'brewpub', 'brewery', 'tavern', 'gastropub', 'traditional', 'modern cuisine', 'market cuisine', 'central european'],
+        r'hosp|pivnice|pivovar|restaurace|lokál|lokal|u [a-zž]|kavárna|kavarna|bistro|jídelna', r'svíčková|svickova|goulash|guláš|gulas|knedlík|dumpling|pilsner|beer|pork knuckle|koleno|duck|kachna|schnitzel|řízek|trdelník|chimney cake|smažený sýr|fried cheese|tatarák|tartare|kulajda|sauerkraut'),
+ 'HU': (['hungarian', 'csárda', 'bistro', 'wine bar', 'traditional', 'modern cuisine', 'market cuisine', 'central european'],
+        r'csárda|csarda|vendéglő|vendeglo|étterem|etterem|kifőzde|bisztró|bistro|cukrászda|kávéház|kavehaz|borbár', r'goulash|gulyás|gulyas|lángos|langos|paprikash|paprikás|chimney cake|kürtőskalács|kurtos|dobos|somlói|strudel|rétes|pörkölt|stew|tokaji|pálinka|palinka|halászlé|fish soup|stuffed cabbage|töltött|duck|libamáj|foie'),
+ 'DK': (['danish', 'nordic', 'scandinavian', 'smørrebrød', 'bakery', 'traditional', 'modern cuisine', 'market cuisine', 'new nordic', 'seafood'],
+        r'smørrebrød|smorrebrod|kro|bageri|kaffe|bodega|vinbar|nordisk|nordic|hot dog|pølse', r'smørrebrød|smorrebrod|open sandwich|herring|sild|pastry|danish|cinnamon|kanelsnegl|frikadeller|meatball|flæskesteg|pork roast|pølse|hot dog|rye bread|rugbrød|aquavit|akvavit|stjerneskud|new nordic|fermented'),
  'AT': (['austrian', 'german', 'viennese', 'tyrolean', 'styrian', 'beisl', 'heuriger', 'wine tavern', 'coffee house', 'tavern', 'beer hall', 'brewpub', 'gastropub', 'schnitzel'],
         r'beisl|heurig|gasthaus|gasthof|wirtshaus|stüberl|stuberl|kaffeehaus|caf[eé] [a-z]|bräu|brau|keller|figlm|plachutta|weinhaus', r'schnitzel|tafelspitz|goulash|gulasch|apfelstrudel|strudel|sachertorte|kaiserschmarrn|knödel|dumpling|backhendl|wiener|käsespätzle|kasnocken|kaspressknödel|tiroler|beef broth|melange|pumpkin seed|kürbis|zwiebelrostbraten|boiled beef'),
 }
@@ -129,11 +137,11 @@ for sid, r in scan.items():
         if sid not in extra: continue
     if km((r['lat'], r['lng']), (lat0, lng0)) > R + (6 if is_m or sid in extra else 0): continue
     plz = PCRE.search(r.get('address') or '')
-    if is_m and plz and not any(a <= int(plz.group(1)) <= b for a, b in PLZ[city]):  # suburban Michelin pick: keep it in one city only
-        p = int(plz.group(1))
+    if is_m and plz and not any(a <= int(plz.group(1).replace(' ', '')) <= b for a, b in PLZ[city]):  # suburban Michelin pick: keep it in one city only
+        p = int(plz.group(1).replace(' ', ''))
         if any(any(a <= p <= b for a, b in PLZ[c]) for c in SAME if c != city): continue  # it belongs to another city on the map
         if min(SAME, key=lambda c: km((r['lat'], r['lng']), CENTERS[c][:2])) != city: continue  # nearer to another city
-    if not is_m and not (sid in extra and 'match' not in extra[sid]) and not (plz and any(a <= int(plz.group(1)) <= b for a, b in PLZ[city])): continue  # e.g. Herne/Mülheim shop in a neighbour's search
+    if not is_m and not (sid in extra and 'match' not in extra[sid]) and not (plz and any(a <= int(plz.group(1).replace(' ', '')) <= b for a, b in PLZ[city])): continue  # e.g. Herne/Mülheim shop in a neighbour's search
     level = m['level'] if m else None
     cat = category(r.get('kind'), level, r['name'] or '', picked[sid]['cat'] if sid in picked and not is_m else extra.get(sid, {}).get('cat', 'world'), r.get('topics', []))
     topics = [parse_topic(t) for t in r.get('topics', [])]

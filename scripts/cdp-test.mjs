@@ -67,6 +67,10 @@ for (const [name,w,h,mobile] of [['desk',1440,900,false],['mob',390,844,true]]) 
   console.log(name,'NL #amsterdam:',JSON.stringify(await ev(fr)), await ev(`[...document.querySelectorAll('.gchip')].map(c=>c.textContent.trim()).join(' / ')`));
   await cmd('Page.navigate',{url:'http://localhost:4719/?m='+name+'be#bruxelles'}); await sleep(3000);
   console.log(name,'BE #bruxelles:',JSON.stringify(await ev(fr)), await ev(`[...document.querySelectorAll('.gchip')].map(c=>c.textContent.trim()).join(' / ')`));
+  await cmd('Page.navigate',{url:'http://localhost:4719/?m='+name+'at#wien'}); await sleep(3000);
+  console.log(name,'AT #wien:',JSON.stringify(await ev(fr)), await ev(`[...document.querySelectorAll('.gchip')].map(c=>c.textContent.trim()).join(' / ')`));
+  await cmd('Page.navigate',{url:'http://localhost:4719/?m='+name+'ch#zuerich'}); await sleep(3000);
+  console.log(name,'CH #zuerich:',JSON.stringify(await ev(fr)), await ev(`[...document.querySelectorAll('.gchip')].map(c=>c.textContent.trim()).join(' / ')`));
   await shot(`${name}-roma.png`);
   // city must-eat guide: #lyon, tap quenelle, list filters, tap again clears
   await cmd('Page.navigate',{url:'http://localhost:4719/?m='+name+'g#lyon'}); await sleep(3000);

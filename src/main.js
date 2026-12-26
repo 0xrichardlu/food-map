@@ -43,8 +43,12 @@ const COUNTRIES = {
   BE: { zh: '比利时', en: 'Belgium', abbr: '比', unitZh: '大区', unitEn: 'regions', short: 'BE', local: { zh: '比利时菜 · 啤酒', en: 'Belgian · Beer', color: '#8e6c1a', icon: '🍟' } },
   CH: { zh: '瑞士', en: 'Switzerland', abbr: '瑞', unitZh: '州', unitEn: 'cantons', short: 'CH', local: { zh: '瑞士菜 · 奶酪火锅', en: 'Swiss · Fondue', color: '#b03a2e', icon: '🫕' } },
   AT: { zh: '奥地利', en: 'Austria', abbr: '奥', unitZh: '州', unitEn: 'states', short: 'AT', local: { zh: '奥地利菜 · 小酒馆', en: 'Austrian · Beisl', color: '#9a6a1f', icon: '🥨' } },
+  PT: { zh: '葡萄牙', en: 'Portugal', abbr: '葡', unitZh: '大区', unitEn: 'regions', short: 'PT', local: { zh: '葡萄牙菜 · 小馆', en: 'Portuguese · Tasca', color: '#1e6f5c', icon: '🐟' } },
+  CZ: { zh: '捷克', en: 'Czechia', abbr: '捷', unitZh: '州', unitEn: 'regions', short: 'CZ', local: { zh: '捷克菜 · 啤酒馆', en: 'Czech · Pivnice', color: '#a0522d', icon: '🍺' } },
+  HU: { zh: '匈牙利', en: 'Hungary', abbr: '匈', unitZh: '州', unitEn: 'regions', short: 'HU', local: { zh: '匈牙利菜 · 小馆', en: 'Hungarian · Csárda', color: '#b22222', icon: '🌶️' } },
+  DK: { zh: '丹麦', en: 'Denmark', abbr: '丹', unitZh: '大区', unitEn: 'regions', short: 'DK', local: { zh: '丹麦菜 · 开放三明治', en: 'Danish · Smørrebrød', color: '#c0392b', icon: '🥪' } },
 };
-const FLAG = { DE: '🇩🇪', FR: '🇫🇷', IT: '🇮🇹', ES: '🇪🇸', NL: '🇳🇱', BE: '🇧🇪', CH: '🇨🇭', AT: '🇦🇹' };
+const FLAG = { DE: '🇩🇪', FR: '🇫🇷', IT: '🇮🇹', ES: '🇪🇸', NL: '🇳🇱', BE: '🇧🇪', CH: '🇨🇭', AT: '🇦🇹', PT: '🇵🇹', CZ: '🇨🇿', HU: '🇭🇺', DK: '🇩🇰' };
 // only countries that have data appear in the switcher
 const HAS = new Set(cityIndex.map((c) => c.country || 'DE'));
 let country = 'DE';

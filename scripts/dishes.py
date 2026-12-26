@@ -162,3 +162,9 @@ KIND.update({'roman restaurant': '罗马菜', 'tuscan restaurant': '托斯卡纳
  'pintxo bar': '巴斯克小吃 Pintxos', 'beisl': '维也纳小馆 Beisl', 'wine tavern': '葡萄酒馆', 'konditorei': '甜点店', 'neapolitan pizza restaurant': '那不勒斯披萨',
  'emilia-romagna restaurant': '艾米利亚菜', 'sicilian pastry shop': '西西里甜点', 'arepa restaurant': '委内瑞拉玉米饼'})
 KIND_EN.update({v: k.title() for k, v in KIND.items() if v not in KIND_EN and not any(ch in k for ch in 'äöüß')})
+# PT/CZ/HU/DK
+KIND.update({'portuguese restaurant': '葡萄牙菜', 'czech restaurant': '捷克菜', 'hungarian restaurant': '匈牙利菜', 'danish restaurant': '丹麦菜', 'scandinavian restaurant': '北欧菜',
+ 'nordic restaurant': '北欧菜', 'tasca': '葡式小馆 Tasca', 'marisqueira': '葡式海鲜馆', 'churrasqueira': '葡式烤鸡 · 烤肉', 'pastelaria': '葡式甜点店', 'bohemian restaurant': '波希米亚菜',
+ 'pub': '酒馆', 'csárda': '匈牙利乡村小馆 Csárda', 'smørrebrød restaurant': '丹麦开放三明治', 'new nordic restaurant': '新北欧料理', 'brazilian restaurant': '巴西菜',
+ 'mozambican restaurant': '莫桑比克菜', 'goan restaurant': '果阿菜', 'georgian restaurant': '格鲁吉亚菜', 'ukrainian restaurant': '乌克兰菜'})
+KIND_EN.update({v: k.title() for k, v in KIND.items() if v not in KIND_EN and not any(ch in k for ch in 'äöüß')})

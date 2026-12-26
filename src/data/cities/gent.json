@@ -1613,9 +1613,9 @@
      "src": "menu"
     },
     {
-     "name": "素食汉堡",
-     "nameEn": "Veggie Burger",
-     "orig": null,
+     "name": "酱汁",
+     "nameEn": "Sauces",
+     "orig": "Molhos",
      "must": true,
      "src": "menu"
     },
@@ -2053,6 +2053,13 @@
      "nameEn": "Crispy tofu with sesame and chilli oil",
      "orig": "flaming crispy tofu 麻酱油泼豆腐",
      "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "老北京炸酱面",
+     "nameEn": "Old Beijing zhajiang noodles",
+     "orig": "Old Beijing Noodles Zajiang Noodles",
+     "must": false,
      "src": "menu"
     },
     {
@@ -2792,6 +2799,13 @@
     {
      "name": "每日例汤",
      "nameEn": "Soup of the Day",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "时令汤",
+     "nameEn": "Seasonal soups",
      "orig": null,
      "must": false,
      "src": "menu"
