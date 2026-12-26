@@ -1,0 +1,5811 @@
+{
+ "id": "porto",
+ "name": "波尔图",
+ "nameEn": "Porto",
+ "state": "NOR",
+ "country": "PT",
+ "updated": "2026-12-22",
+ "minRating": 4.0,
+ "sources": [
+  "Google Maps",
+  "MICHELIN Guide 2026"
+ ],
+ "shops": [
+  {
+   "id": "m-on",
+   "name": "ÉON Restaurante",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "R. de Ricardo Severo 21, 4050-515 Porto, Portugal",
+   "lat": 41.1558316,
+   "lng": -8.6253844,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "秘鲁巧克力",
+     "nameEn": "Peruvian chocolate",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "煎牛里脊配蔬菜",
+     "nameEn": "Pan-fried beef fillet with vegetables",
+     "orig": "Gebratenes Rinderfilet Mit Gemüse",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "手工面包配黄油",
+     "nameEn": "Artisan bread with butter",
+     "orig": "Pane Artigianale Con Burro",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": false
+    },
+    {
+     "name": "番茄料理",
+     "nameEn": "Tomato dish",
+     "orig": "Tomato",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 37,
+    "checked": "2026-12",
+    "topics": [
+     "bluefin tuna (2)",
+     "Michelin star (6)",
+     "sommelier (6)",
+     "crab (2)",
+     "friendly team (6)",
+     "wine pairing (8)",
+     "tasting menu (4)",
+     "Product quality (2)",
+     "friendly staff (2)",
+     "wine list (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=%C3%89ON%20Restaurante%20R.%20de%20Ricardo%20Severo%2021%2C%204050-515%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20%C3%89ON%20Restaurante"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：品鉴套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu"
+   ]
+  },
+  {
+   "id": "m-le-monument",
+   "name": "Le Monument",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "Av. dos Aliados 151, 4000-067 Porto, Portugal",
+   "lat": 41.148401,
+   "lng": -8.611475,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "note": "米其林一星，谷歌评论常提到：品鉴套餐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 352,
+    "checked": "2026-12",
+    "topics": [
+     "michelin star (44)",
+     "tasting menu (22)",
+     "Chef Julien Montbabut (5)",
+     "sommelier (25)",
+     "wine pairing (38)",
+     "14 course menu (5)",
+     "kitchen tour (6)",
+     "meeting the chef (11)",
+     "French chef (6)",
+     "brioche (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Le%20Monument%20Av.%20dos%20Aliados%20151%2C%204000-067%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Le%20Monument"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：品鉴套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu"
+   ]
+  },
+  {
+   "id": "m-blind",
+   "name": "Blind Restaurant",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "创意料理",
+   "address": "Rua de Entreparedes 40, 4000-197 Porto, Portugal",
+   "lat": 41.1451902,
+   "lng": -8.6058708,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "香煎鱼配虾",
+     "nameEn": "Seared fish with shrimp",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤鸭配蔬菜",
+     "nameEn": "Roast duck with vegetables",
+     "orig": "Roasted Duck with Vegetables",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Creative",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 251,
+    "checked": "2026-12",
+    "topics": [
+     "delicious courses (9)",
+     "wine pairing (31)",
+     "beet risotto (2)",
+     "sommelier (12)",
+     "blindfold dish (2)",
+     "immersive experience (6)",
+     "dish presentation (7)",
+     "blind experience (8)",
+     "elevated experience (2)",
+     "porto wine (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Blind%20Restaurant%20Rua%20de%20Entreparedes%2040%2C%204000-197%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Blind%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：品鉴套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu"
+   ]
+  },
+  {
+   "id": "m-antiqvvm",
+   "name": "Restaurante Antiqvvm",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "创意料理",
+   "address": "R. de Entre-Quintas 220, 4050-240 Porto, Portugal",
+   "lat": 41.147458,
+   "lng": -8.6284843,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "鹅肝",
+     "nameEn": "Foie gras",
+     "must": true
+    },
+    {
+     "name": "奶酪甜点",
+     "nameEn": "Cheese dessert",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "龙虾与虾",
+     "nameEn": "Lobster and shrimp",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "柠檬派",
+     "nameEn": "Lemon Pie",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "配酒套餐",
+     "nameEn": "Wine Pairing",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林二星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林二星 2026",
+   "en": {
+    "cuisine": "Creative",
+    "note": "MICHELIN 2 Stars 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 2 Stars 2026"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 795,
+    "checked": "2026-12",
+    "topics": [
+     "michelin stars (90)",
+     "tasting menu (61)",
+     "river view (25)",
+     "portuguese wines (7)",
+     "foie gras (15)",
+     "vegetarian tasting menu (11)",
+     "wine pairing (49)",
+     "sensory moments tasting menu (5)",
+     "wine selections (8)",
+     "view of the Douro (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Antiqvvm%20R.%20de%20Entre-Quintas%20220%2C%204050-240%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Restaurante%20Antiqvvm"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "鹅肝",
+     "nameEn": "Foie gras",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林二星，谷歌评论常提到：品鉴套餐、鹅肝",
+    "MICHELIN 2 Stars 2026. Google reviewers often mention: Tasting menu, Foie gras"
+   ]
+  },
+  {
+   "id": "m-gastro-by-elemento",
+   "name": "Gastro by Elemento",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "R. Maria Adelaide Freitas Gonçalves 13, 4350-109 Porto, Portugal",
+   "lat": 41.1643244,
+   "lng": -8.588282,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "海螯虾",
+     "nameEn": "Langoustine",
+     "must": false
+    },
+    {
+     "name": "白芦笋",
+     "nameEn": "White Asparagus",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "香煎扇贝",
+     "nameEn": "Seared Scallop",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "布里欧修配蘸油",
+     "nameEn": "Brioche with dipping oils",
+     "orig": "Brioche Bread with Dipping Oils",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "龙虾配泡沫",
+     "nameEn": "Lobster with foam",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 177,
+    "checked": "2026-12",
+    "topics": [
+     "langoustine (2)",
+     "michelin star (18)",
+     "tasting menu (28)",
+     "Algarve red prawn (3)",
+     "petit fours (2)",
+     "wood-burning stove (4)",
+     "Brioche Bread with Dipping Oils (5)",
+     "Brown crab & curry (2)",
+     "wine pairing (18)",
+     "chef's table (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gastro%20by%20Elemento%20R.%20Maria%20Adelaide%20Freitas%20Gon%C3%A7alves%2013%2C%204350-109%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Gastro%20by%20Elemento"
+   },
+   "dishesTopic": [
+    {
+     "name": "海螯虾",
+     "nameEn": "Langoustine",
+     "must": false
+    },
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：海螯虾、品鉴套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Langoustine, Tasting menu"
+   ]
+  },
+  {
+   "id": "m-dop",
+   "name": "DOP",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "Lgo de S. Domingos 16, 4050-545 Porto, Portugal",
+   "lat": 41.1427451,
+   "lng": -8.6146848,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    },
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "奶油酱意面",
+     "nameEn": "Pasta with cream sauce",
+     "orig": "Pasta Dish with Cream Sauce",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力与香草",
+     "nameEn": "Chocolate and vanilla",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝麻脆饼",
+     "nameEn": "Sesame crackers",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "扇贝配豌豆小龙虾酱",
+     "nameEn": "Scallops with peas and crayfish sauce",
+     "orig": "Scallops with Peas and Cryfish Sau",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.3,
+    "count": 1019,
+    "checked": "2026-12",
+    "topics": [
+     "Chef Rui Paula (7)",
+     "octopus (14)",
+     "cod (12)",
+     "tasting menu (25)",
+     "ceviche (7)",
+     "carbonara (7)",
+     "suckling pig (2)",
+     "quail (2)",
+     "black pork (2)",
+     "sommelier (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=DOP%20Lgo%20de%20S.%20Domingos%2016%2C%204050-545%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20DOP"
+   },
+   "dishesTopic": [
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    },
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    },
+    {
+     "name": "卡邦尼意面",
+     "nameEn": "Carbonara",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：章鱼、品鉴套餐、酸橘汁腌鱼",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Octopus, Tasting menu, Ceviche"
+   ]
+  },
+  {
+   "id": "m-euskalduna-studio",
+   "name": "Euskalduna Studio",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "R. de Santo Ildefonso 404, 4000-466 Porto, Portugal",
+   "lat": 41.147387,
+   "lng": -8.600928,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "糖釉布里欧修",
+     "nameEn": "Glazed brioche",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "猪肉与西葫芦",
+     "nameEn": "Pork and courgette",
+     "orig": "Pork and Zucchini",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "香煎鱼配香草酱",
+     "nameEn": "Seared Fish with Herb Sauce",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "整颗西兰花",
+     "nameEn": "Whole broccoli",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 665,
+    "checked": "2026-12",
+    "topics": [
+     "portuguese wine pairing (8)",
+     "chef's table (22)",
+     "bar seating (10)",
+     "sommelier (42)",
+     "michelin star (21)",
+     "Chef Vasco (5)",
+     "tasting menu (23)",
+     "local produce (6)",
+     "chef interaction (5)",
+     "kombucha (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Euskalduna%20Studio%20R.%20de%20Santo%20Ildefonso%20404%2C%204000-466%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Euskalduna%20Studio"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：品鉴套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu"
+   ]
+  },
+  {
+   "id": "m-pedro-lemos",
+   "name": "Pedro Lemos",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "R. do Ouro 258, 4150-554 Porto, Portugal",
+   "lat": 41.1480641,
+   "lng": -8.6500361,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "鹅肝",
+     "nameEn": "Foie gras",
+     "must": true
+    },
+    {
+     "name": "咸酥点心",
+     "nameEn": "Savoury pastry",
+     "orig": "Savory Pastry",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "乳鸽、鹅肝、茴香",
+     "nameEn": "Pigeon, foie gras, fennel",
+     "orig": "Imperial Pigeon I Foie Gras I Fenn",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海胆配哈密瓜",
+     "nameEn": "Sea urchin with cantaloupe",
+     "orig": "Sea Urchini Cantaloupe",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "玛德琳",
+     "nameEn": "Madeleines",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 503,
+    "checked": "2026-12",
+    "topics": [
+     "tasting menu (39)",
+     "foie gras (13)",
+     "amuse bouche (6)",
+     "wine pairing (29)",
+     "monkfish (2)",
+     "caviar supplement (2)",
+     "sommelier (8)",
+     "kitchen tour (2)",
+     "beef dish (3)",
+     "local wines (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Pedro%20Lemos%20R.%20do%20Ouro%20258%2C%204150-554%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Pedro%20Lemos"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "鹅肝",
+     "nameEn": "Foie gras",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：品鉴套餐、鹅肝",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu, Foie gras"
+   ]
+  },
+  {
+   "id": "m-vinha",
+   "name": "Vinha restaurante",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "Fine Dining",
+   "address": "R. Fonte da Vinha 383, 4430-487 Vila Nova de Gaia, Portugal",
+   "lat": 41.1321732,
+   "lng": -8.5749491,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallop",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "猪肉与蛤蜊",
+     "nameEn": "Pork and clams",
+     "orig": "Pork and Clam",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "煎牛排配蔬菜",
+     "nameEn": "Seared steak with vegetables",
+     "orig": "Seared Steak with Vegetable Garnish",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "伊比利亚猪",
+     "nameEn": "Ibérico pork",
+     "orig": "Iberia Pork",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "起泡酒",
+     "nameEn": "Sparkling Wine",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Fine Dining",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 57,
+    "checked": "2026-12",
+    "topics": [
+     "tasting menu (10)",
+     "fish stew (2)",
+     "Michelin restaurant (6)",
+     "sommelier (4)",
+     "Plating (7)",
+     "gourmet (2)",
+     "wine pairing (6)",
+     "experienced staff (2)",
+     "pleasant space (2)",
+     "decor (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Vinha%20restaurante%20R.%20Fonte%20da%20Vinha%20383%2C%204430-487%20Vila%20Nova%20de%20Gaia%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Vinha%20restaurante"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：品鉴套餐",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu"
+   ]
+  },
+  {
+   "id": "m-the-yeatman-gastronomic-r",
+   "name": "The Yeatman Gastronomic Restaurant",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "创意料理",
+   "address": "Rua do Choupelo, 4400-088 Vila Nova de Gaia, Portugal",
+   "lat": 41.1335677,
+   "lng": -8.6130635,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "海鲜前菜配鱼子酱",
+     "nameEn": "Seafood starter with caviar",
+     "orig": "Seafood Appetizer with Caviar",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": false
+    },
+    {
+     "name": "烤乳猪",
+     "nameEn": "Suckling pig",
+     "orig": "Suckling Pig on Pig Plate",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "精致鱼配奶油酱",
+     "nameEn": "Fish with cream sauce",
+     "orig": "Gourmet Fish with Cream Sauce",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "开胃小点配白葡萄酒",
+     "nameEn": "Amuse-bouche with white wine",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林二星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林二星 2026",
+   "en": {
+    "cuisine": "Creative",
+    "note": "MICHELIN 2 Stars 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 2 Stars 2026"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 62,
+    "checked": "2026-12",
+    "topics": [
+     "michelin stars (11)",
+     "view of Porto (2)",
+     "amazing view (4)",
+     "wine pairing (9)",
+     "sparkling wine (2)",
+     "kitchen tour (2)",
+     "city view (2)",
+     "beautifully presented dishes (2)",
+     "presentation of the menu (2)",
+     "tasting menu (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Yeatman%20Gastronomic%20Restaurant%20Rua%20do%20Choupelo%2C%204400-088%20Vila%20Nova%20de%20Gaia%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20The%20Yeatman%20Gastronomic%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林二星，谷歌评论常提到：品鉴套餐",
+    "MICHELIN 2 Stars 2026. Google reviewers often mention: Tasting menu"
+   ]
+  },
+  {
+   "id": "m-vila-foz",
+   "name": "Restaurante Flor de Lis By Vila Foz",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "Av. de Montevideu 236, 4150-379 Porto, Portugal",
+   "lat": 41.161402,
+   "lng": -8.6845093,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "扇贝配青酱烩饭",
+     "nameEn": "Scallop with green risotto",
+     "orig": "Vieira Com Risotto Verde",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "墨鱼汁细扁面配鱿鱼和虾",
+     "nameEn": "Black linguine with squid and prawns",
+     "orig": "Linguini Nero Com Lula E Camarão",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蔬菜浓汤",
+     "nameEn": "Vegetable cream soup",
+     "orig": "Creme de Legumes",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "葡式法式吐司配香草奶油",
+     "nameEn": "Rabanada with vanilla cream",
+     "orig": "Rabanada Com Creme de Baunilha",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "生蚝",
+     "nameEn": "Oysters",
+     "must": false
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 477,
+    "checked": "2026-12",
+    "topics": [
+     "wine selection (18)",
+     "michelin restaurant (14)",
+     "sea view (5)",
+     "Terrace (5)",
+     "risotto (9)",
+     "oysters (6)",
+     "magnificent setting (4)",
+     "market fish (2)",
+     "cod (2)",
+     "cozy space (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Flor%20de%20Lis%20By%20Vila%20Foz%20Av.%20de%20Montevideu%20236%2C%204150-379%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Restaurante%20Flor%20de%20Lis%20By%20Vila%20Foz"
+   },
+   "dishesTopic": [
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "生蚝",
+     "nameEn": "Oysters",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：烩饭、生蚝",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Risotto, Oysters"
+   ]
+  },
+  {
+   "id": "m-in-diferente",
+   "name": "InDiferente",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "R. Dr. Sousa Rosa 23, 4150-719 Porto, Portugal",
+   "lat": 41.1554898,
+   "lng": -8.6769225,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "葡式蛋挞",
+     "nameEn": "Pastel de nata",
+     "must": true
+    },
+    {
+     "name": "鹅肝",
+     "nameEn": "Foie Gras",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "小牛里脊",
+     "nameEn": "Veal tenderloin",
+     "orig": "Lombo de Novilho Veal Tenderloin",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "黑巧克力",
+     "nameEn": "Dark chocolate",
+     "orig": "Chocolate Negro Dark Chocolate",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 695,
+    "checked": "2026-12",
+    "topics": [
+     "tasting menu (98)",
+     "pastel de nata (14)",
+     "sommelier (38)",
+     "portuguese cuisine (15)",
+     "michelin restaurant (21)",
+     "Octopus carpaccio (5)",
+     "wine pairing (61)",
+     "brazilian chef (6)",
+     "Foie gras (8)",
+     "Duck rice (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=InDiferente%20R.%20Dr.%20Sousa%20Rosa%2023%2C%204150-719%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20InDiferente"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "葡式蛋挞",
+     "nameEn": "Pastel de nata",
+     "must": true
+    },
+    {
+     "name": "鹅肝",
+     "nameEn": "Foie gras",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：品鉴套餐、葡式蛋挞、鹅肝",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu, Pastel de nata, Foie gras"
+   ]
+  },
+  {
+   "id": "m-culto-ao-bacalhau",
+   "name": "Culto ao Bacalhau",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "葡萄牙菜",
+   "address": "Piso Galeria, R. Formosa 322 Lj R8, 4000-248 Porto, Portugal",
+   "lat": 41.1490743,
+   "lng": -8.6075021,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "橄榄酱与腌菜",
+     "nameEn": "Tapenade and pickles",
+     "orig": "Olives Paste Tapenade and Pickled",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "传统鸡蛋布丁",
+     "nameEn": "Traditional egg pudding",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鳕鱼千层",
+     "nameEn": "Bacalhau mille-feuille",
+     "orig": "Mil Folhas de Bacalhau",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "焗鳕鱼土豆泥",
+     "nameEn": "Bacalhau à Zé do Pipo",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Portuguese",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1888,
+    "checked": "2026-12",
+    "topics": [
+     "Bacalhau à Zé do Pipo (51)",
+     "mille-feuille (72)",
+     "outdoor seating (4)",
+     "cod dishes (40)",
+     "Gratinated cod with prawns (21)",
+     "Bacalhau à Brás (24)",
+     "sponge cake (12)",
+     "octopus salad (13)",
+     "Cod mille-feuille (20)",
+     "tribute to cod (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Culto%20ao%20Bacalhau%20Piso%20Galeria%2C%20R.%20Formosa%20322%20Lj%20R8%2C%204000-248%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Culto%20ao%20Bacalhau"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌 4.7 分（1,888 条评价）",
+    "MICHELIN Selected 2026. Google 4.7 (1,888 reviews)"
+   ]
+  },
+  {
+   "id": "dama-p-de-cabra",
+   "name": "Dama Pé de Cabra",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "Passeio de São Lázaro 5, 4000-507 Porto, Portugal",
+   "lat": 41.1457858,
+   "lng": -8.6033291,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "炒蛋配玉米面包",
+     "nameEn": "Scrambled eggs with broa",
+     "orig": "Scrambled Eggs and Broa Portuguese",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪熏肠",
+     "nameEn": "Paiola with cheese",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "吐司",
+     "nameEn": "Toast",
+     "orig": "Tostada Con",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "波特酒",
+     "nameEn": "Port",
+     "orig": "Porto",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1520,
+    "checked": "2026-12",
+    "topics": [
+     "pumpkin bread (51)",
+     "cornbreads (26)",
+     "welcoming atmosphere (38)",
+     "chestnut bread (23)",
+     "explanation of the dishes (65)",
+     "Scrambled Eggs and Broa Portuguese Bread (28)",
+     "cash only (16)",
+     "friendly owner (60)",
+     "tripas (12)",
+     "homemade food (43)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Dama%20P%C3%A9%20de%20Cabra%20Passeio%20de%20S%C3%A3o%20L%C3%A1zaro%205%2C%204000-507%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Dama%20P%C3%A9%20de%20Cabra"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（1,520 条评价）",
+    "Google 4.9 (1,520 reviews)"
+   ]
+  },
+  {
+   "id": "cana-verde",
+   "name": "Cana Verde",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "葡萄牙菜",
+   "address": "Rua dos Caldeireiros 121, 4050-140 Porto, Portugal",
+   "lat": 41.14535,
+   "lng": -8.613137,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "烤鱼配烤土豆",
+     "nameEn": "Grilled fish with roast potatoes",
+     "orig": "Grilled Fish with Roasted Potatoes",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "沙丁鱼",
+     "nameEn": "Sardines",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤鸭饭",
+     "nameEn": "Oven-baked duck rice",
+     "orig": "Arroz de Pato No Forno",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "沙拉",
+     "nameEn": "Salad",
+     "orig": "Ensalada",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸鱿鱼",
+     "nameEn": "Calamari",
+     "must": false
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Portuguese",
+    "note": null,
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 2612,
+    "checked": "2026-12",
+    "topics": [
+     "duck rice (207)",
+     "cash only (104)",
+     "Grilled Fish with Roasted Potatoes (30)",
+     "gilthead seabream (45)",
+     "sea bass (29)",
+     "sardines (26)",
+     "complimentary digestif (8)",
+     "welcoming staff (70)",
+     "croquettes (7)",
+     "calamari (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cana%20Verde%20Rua%20dos%20Caldeireiros%20121%2C%204050-140%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Cana%20Verde"
+   },
+   "dishesTopic": [
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    },
+    {
+     "name": "炸鱿鱼",
+     "nameEn": "Calamari",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可乐饼、炸鱿鱼",
+    "Google reviewers often mention: Croquettes, Calamari"
+   ]
+  },
+  {
+   "id": "taberna-folias-de-baco-natur",
+   "name": "Taberna Folias de Baco",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "Rua dos Caldeireiros 136, 4050-138 Porto, Portugal",
+   "lat": 41.1452544,
+   "lng": -8.6137148,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "章鱼沙拉",
+     "nameEn": "Octopus Salad",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "火腿烤面包",
+     "nameEn": "Prosciutto torricado",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "葡式香肠",
+     "nameEn": "Chouriço",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wine",
+     "orig": "Of Wine",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1886,
+    "checked": "2026-12",
+    "topics": [
+     "octopus salad (36)",
+     "natural wines (53)",
+     "cash only (32)",
+     "tasting menu (56)",
+     "alheira (19)",
+     "tapas (39)",
+     "vegetarian options (34)",
+     "cured meats (22)",
+     "estate-grown wines (6)",
+     "wine recommendations (12)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Taberna%20Folias%20de%20Baco%20Rua%20dos%20Caldeireiros%20136%2C%204050-138%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Taberna%20Folias%20de%20Baco"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：品鉴套餐、Tapas",
+    "Google reviewers often mention: Tasting menu, Tapas"
+   ]
+  },
+  {
+   "id": "bia-lounge-tapas-bar-cocktai",
+   "name": "Bia Lounge Tapas Bar & Cocktails",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "R. de Saraiva de Carvalho 24, 4000-520 Porto, Portugal",
+   "lat": 41.1431737,
+   "lng": -8.6099574,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    },
+    {
+     "name": "牛排三明治",
+     "nameEn": "Steak sandwich",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "煎蛋配香肠土豆",
+     "nameEn": "Fried egg with chouriço potatoes",
+     "orig": "Fried Egg with Chorizo Potatoes",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "茄子",
+     "nameEn": "Aubergine",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "青柠金汤力",
+     "nameEn": "Gin and tonic with lime",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1743,
+    "checked": "2026-12",
+    "topics": [
+     "tapas (197)",
+     "outdoor seating (8)",
+     "steak sandwich (26)",
+     "octopus (33)",
+     "charcuterie (12)",
+     "teriyaki tuna (9)",
+     "port tasting (11)",
+     "welcoming staff (32)",
+     "aubergine (7)",
+     "ovos rotos & chorizo (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bia%20Lounge%20Tapas%20Bar%20%26%20Cocktails%20R.%20de%20Saraiva%20de%20Carvalho%2024%2C%204000-520%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Bia%20Lounge%20Tapas%20Bar%20%26%20Cocktails"
+   },
+   "dishesTopic": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Tapas、章鱼",
+    "Google reviewers often mention: Tapas, Octopus"
+   ]
+  },
+  {
+   "id": "casa-viva",
+   "name": "Casa Viúva",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "葡萄牙菜",
+   "address": "R. do Actor João Guedes 17, 4050-526 Porto, Portugal",
+   "lat": 41.1480225,
+   "lng": -8.6154752,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "烤鸡",
+     "nameEn": "Grilled chicken",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Flan",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "orig": "Cheese Cake",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "葡式鱼菜与啤酒",
+     "nameEn": "Portuguese fish and beer",
+     "orig": "Portuguese Fish Dishes and Beer",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "只收现金；常要排队",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Portuguese",
+    "note": null,
+    "warn": "Cash only; Often a queue",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1738,
+    "checked": "2026-12",
+    "topics": [
+     "cash only (99)",
+     "gilthead seabream (32)",
+     "Portuguese canteen (8)",
+     "fresh fish (24)",
+     "vegetable soup (12)",
+     "alheira (4)",
+     "gluten-free options (6)",
+     "queue (36)",
+     "small place (40)",
+     "local food (29)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Casa%20Vi%C3%BAva%20R.%20do%20Actor%20Jo%C3%A3o%20Guedes%2017%2C%204050-526%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Casa%20Vi%C3%BAva"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（1,738 条评价）",
+    "Google 4.8 (1,738 reviews)"
+   ]
+  },
+  {
+   "id": "casta-porto-wine-tapas",
+   "name": "Casta Porto Wine & Tapas",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "R. de Sá de Noronha 157, 4050-190 Porto, Portugal",
+   "lat": 41.148803,
+   "lng": -8.614995,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "腌肉拼盘",
+     "nameEn": "Cured meats board",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "火烤葡式香肠",
+     "nameEn": "Flamed chouriço",
+     "orig": "Roasted Chouriço",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "香肠片",
+     "nameEn": "Sliced chouriço",
+     "orig": "Sliced Chorizo",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "杜罗白葡萄酒",
+     "nameEn": "Quinta dos Mattos white wine",
+     "orig": "Vinho Quinta dos Mattos Reserva Br",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 545,
+    "checked": "2026-12",
+    "topics": [
+     "wine tasting (15)",
+     "wine bar (18)",
+     "port tasting (11)",
+     "pinchos (9)",
+     "cheese board (7)",
+     "bifanas (5)",
+     "chorizo (7)",
+     "cheese and meat sharing boards (2)",
+     "welcoming staff (13)",
+     "Fado (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Casta%20Porto%20Wine%20%26%20Tapas%20R.%20de%20S%C3%A1%20de%20Noronha%20157%2C%204050-190%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Casta%20Porto%20Wine%20%26%20Tapas"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（545 条评价）",
+    "Google 4.9 (545 reviews)"
+   ]
+  },
+  {
+   "id": "casa-guedes-rooftop",
+   "name": "Casa Guedes Rooftop",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "Praça dos Poveiros 76 80, 4000-393 Porto, Portugal",
+   "lat": 41.1459532,
+   "lng": -8.6041074,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤猪肉",
+     "nameEn": "Roast pork",
+     "must": true
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": true
+    },
+    {
+     "name": "招牌湿身三明治",
+     "nameEn": "Francesinha Guedes",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "青柠挞",
+     "nameEn": "Lime tart",
+     "orig": "Tarte de Lima",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "葡式橄榄油烤章鱼",
+     "nameEn": "Polvo à lagareiro",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "传统湿身三明治",
+     "nameEn": "Traditional francesinha",
+     "orig": "Francesinha Tradicional",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 18179,
+    "checked": "2026-12",
+    "topics": [
+     "francesinha, mentioned in 1,264 reviews",
+     "Roast pork (551)",
+     "roast pork sandwich (338)",
+     "rooftop (280)",
+     "sandwiches (733)",
+     "cod fritters (46)",
+     "sangria (57)",
+     "staff friendliness (151)",
+     "roast pork sandwich (97)",
+     "Lime tart (21)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Casa%20Guedes%20Rooftop%20Pra%C3%A7a%20dos%20Poveiros%2076%2080%2C%204000-393%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Casa%20Guedes%20Rooftop"
+   },
+   "dishesTopic": [
+    {
+     "name": "烤猪肉",
+     "nameEn": "Roast pork",
+     "must": true
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤猪肉、三明治",
+    "Google reviewers often mention: Roast pork, Sandwiches"
+   ]
+  },
+  {
+   "id": "prgar-baixa",
+   "name": "Prégar Baixa",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "Lgo de S. Domingos 96, 4050-265 Porto, Portugal",
+   "lat": 41.1429302,
+   "lng": -8.6144922,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": true
+    },
+    {
+     "name": "汉堡",
+     "nameEn": "Burgers",
+     "must": true
+    },
+    {
+     "name": "西葫芦三文鱼卷",
+     "nameEn": "Courgette and salmon rolls",
+     "orig": "Rolinhos de Curgete Com Salmão E R",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼塔塔基配芝麻菜",
+     "nameEn": "Tuna tataki with rocket",
+     "orig": "Tataki de Atum Com Rúcula",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "里脊湿身三明治",
+     "nameEn": "Pork loin francesinha",
+     "orig": "Francesinha de Lombo",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "榛子巧克力慕斯",
+     "nameEn": "Chocolate mousse with hazelnuts",
+     "orig": "Mousse de Chocolate Com Avelãs",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 4576,
+    "checked": "2026-12",
+    "topics": [
+     "steak sandwich (472)",
+     "francesinha (241)",
+     "outdoor seating (7)",
+     "sandwiches (287)",
+     "burgers (184)",
+     "tuna sandwich (36)",
+     "Tuna Tataki with Arugula (32)",
+     "Lime tart (26)",
+     "sangria (28)",
+     "garlic steak sandwich (86)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Pr%C3%A9gar%20Baixa%20Lgo%20de%20S.%20Domingos%2096%2C%204050-265%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Pr%C3%A9gar%20Baixa"
+   },
+   "dishesTopic": [
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": true
+    },
+    {
+     "name": "汉堡",
+     "nameEn": "Burgers",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：三明治、汉堡",
+    "Google reviewers often mention: Sandwiches, Burgers"
+   ]
+  },
+  {
+   "id": "sabores-acores",
+   "name": "Sabores & Acores",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "R. de Miguel Bombarda 285, 4050-381 Porto, Portugal",
+   "lat": 41.1496048,
+   "lng": -8.6203306,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "青柠挞",
+     "nameEn": "Lime tart",
+     "orig": "Tarte de Lima",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "咖喱肉",
+     "nameEn": "Vindaloo",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "普里斯科斯修道院布丁",
+     "nameEn": "Pudim Abade de Priscos",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "杏仁蛋糕配蛋黄酱",
+     "nameEn": "Almond cake with ovos moles",
+     "orig": "Bolo de Amendoa Com Ovos Moles",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 206,
+    "checked": "2026-12",
+    "topics": [
+     "Codfish açorda (2)",
+     "watermelon soup (2)",
+     "Azorean food (3)",
+     "terrace (6)",
+     "quiet space (3)",
+     "portuguese food (3)",
+     "exotic flavors (2)",
+     "friendly staff (2)",
+     "pie (3)",
+     "Indian food (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sabores%20%26%20Acores%20R.%20de%20Miguel%20Bombarda%20285%2C%204050-381%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Sabores%20%26%20Acores"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（206 条评价）",
+    "Google 4.6 (206 reviews)"
+   ]
+  },
+  {
+   "id": "kungfu-niuniu",
+   "name": "KungFu Niuniu",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "面馆",
+   "address": "Portugal, Porto, R. do Dr. Ricardo Jorge, PT邮政编码: 4050-514",
+   "lat": 41.150389,
+   "lng": -8.6117911,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "北京烤鸭",
+     "nameEn": "Peking duck",
+     "must": true
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "小笼包",
+     "nameEn": "Xiaolongbao",
+     "orig": "Xiaolong Bao",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "虾饺",
+     "nameEn": "Har gow",
+     "orig": "Har Gow Camarão",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼小丸子",
+     "nameEn": "Takoyaki",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸金针菇",
+     "nameEn": "Fried enoki mushrooms",
+     "orig": "Cogumelo Enoki Frito",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Noodle shop",
+    "note": null,
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 3406,
+    "checked": "2026-12",
+    "topics": [
+     "Peking duck (41)",
+     "ramen (146)",
+     "gyoza (15)",
+     "cash only (18)",
+     "takoyaki (13)",
+     "chinese noodles (10)",
+     "Hot oil noodles (7)",
+     "emon (13)",
+     "pork dumplings (6)",
+     "portion size (48)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=KungFu%20Niuniu%20Portugal%2C%20Porto%2C%20R.%20do%20Dr.%20Ricardo%20Jorge%2C%20PT%E9%82%AE%E6%94%BF%E7%BC%96%E7%A0%81%3A%204050-514"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20KungFu%20Niuniu"
+   },
+   "dishesTopic": [
+    {
+     "name": "北京烤鸭",
+     "nameEn": "Peking duck",
+     "must": true
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    },
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：北京烤鸭、拉面、煎饺",
+    "Google reviewers often mention: Peking duck, Ramen, Gyoza"
+   ]
+  },
+  {
+   "id": "huangtable-barbecue-e-hot-po",
+   "name": "HuangTable Barbecue e Hot Pot (Lordelo do ouro)",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "火锅",
+   "address": "R. de Grijó 44, 4150-384 Porto, Portugal",
+   "lat": 41.1552326,
+   "lng": -8.6480692,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "小份麻辣火锅",
+     "nameEn": "Small spicy hot pot",
+     "orig": "Spicy Hot Pot Pequeno",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "泡菜豆腐汤",
+     "nameEn": "Kimchi tofu soup",
+     "orig": "Sopa de Kimchi Com Tofu",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "泡菜",
+     "nameEn": "Kimchi",
+     "must": false
+    },
+    {
+     "name": "韩国米酒",
+     "nameEn": "Makgeolli",
+     "orig": "Vinho Coreano Sujo",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hot pot",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 274,
+    "checked": "2026-12",
+    "topics": [
+     "Korean barbecue (12)",
+     "mushroom broth (2)",
+     "Chinese hot pot (2)",
+     "fondue (2)",
+     "Soup base (2)",
+     "kimchi (2)",
+     "sago (2)",
+     "dipping sauces (3)",
+     "fresh veggies (4)",
+     "Korean food (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=HuangTable%20Barbecue%20e%20Hot%20Pot%20%28Lordelo%20do%20ouro%29%20R.%20de%20Grij%C3%B3%2044%2C%204150-384%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20HuangTable%20Barbecue%20e%20Hot%20Pot%20%28Lordelo%20do%20ouro%29"
+   },
+   "dishesTopic": [
+    {
+     "name": "泡菜",
+     "nameEn": "Kimchi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：泡菜",
+    "Google reviewers often mention: Kimchi"
+   ]
+  },
+  {
+   "id": "m-izakaya-japanese-cuisine",
+   "name": "Izakaya Japanese Cuisine",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "R. do Barão de São Cosme 96, 4000-500 Porto, Portugal",
+   "lat": 41.1455441,
+   "lng": -8.5989424,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "Omakase",
+     "nameEn": "Omakase",
+     "must": true
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海藻沙拉",
+     "nameEn": "Seaweed Salad",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallop",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌握寿司",
+     "nameEn": "Jikan nigiri",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Japanese",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 254,
+    "checked": "2026-12",
+    "topics": [
+     "omakase (35)",
+     "wine selection (20)",
+     "intimate setting (5)",
+     "chef ruben (5)",
+     "dining experience (12)",
+     "counter seating (5)",
+     "chef's passion (10)",
+     "10-Piece Nigiri (8)",
+     "welcoming atmosphere (26)",
+     "fresh wasabi (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Izakaya%20Japanese%20Cuisine%20R.%20do%20Bar%C3%A3o%20de%20S%C3%A3o%20Cosme%2096%2C%204000-500%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Izakaya%20Japanese%20Cuisine"
+   },
+   "dishesTopic": [
+    {
+     "name": "Omakase",
+     "nameEn": "Omakase",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：Omakase",
+    "MICHELIN Selected 2026. Google reviewers often mention: Omakase"
+   ]
+  },
+  {
+   "id": "seoulstice",
+   "name": "Seoulstice",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "韩餐",
+   "address": "R. de Miguel Bombarda 319, 4050-381 Porto, Portugal",
+   "lat": 41.14963,
+   "lng": -8.6206483,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "韩式热狗",
+     "nameEn": "Corn dog",
+     "must": true
+    },
+    {
+     "name": "辣炒年糕",
+     "nameEn": "Tteokbokki",
+     "must": true
+    },
+    {
+     "name": "雪浓汤",
+     "nameEn": "Seolleongtang beef soup",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "马苏里拉芝士热狗",
+     "nameEn": "Mozzarella corn dog",
+     "orig": "Mozzarella Corndog",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "辣炒猪肉饭",
+     "nameEn": "Jeyuk bowl",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "甜辣无骨炸鸡",
+     "nameEn": "Sweet & spicy boneless chicken",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1389,
+    "checked": "2026-12",
+    "topics": [
+     "Pork rice soup (88)",
+     "Seolleongtang (37)",
+     "corn dog (51)",
+     "Tteokbokki (65)",
+     "Radish kimchi (37)",
+     "Dakgangjeong (18)",
+     "Chapagetti (17)",
+     "Mini gimbap (17)",
+     "Rose Tteokbokki (15)",
+     "Spicy pork rice bowl (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Seoulstice%20R.%20de%20Miguel%20Bombarda%20319%2C%204050-381%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Seoulstice"
+   },
+   "dishesTopic": [
+    {
+     "name": "韩式热狗",
+     "nameEn": "Corn dog",
+     "must": true
+    },
+    {
+     "name": "辣炒年糕",
+     "nameEn": "Tteokbokki",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：韩式热狗、辣炒年糕",
+    "Google reviewers often mention: Corn dog, Tteokbokki"
+   ]
+  },
+  {
+   "id": "moona-chicken-porto",
+   "name": "Moona Chicken Porto",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "餐厅",
+   "address": "R. de Cedofeita 301, 4050-172 Porto, Portugal",
+   "lat": 41.1523393,
+   "lng": -8.6180821,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "辣炒年糕",
+     "nameEn": "Tteokbokki",
+     "must": true
+    },
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": true
+    },
+    {
+     "name": "脆薯条",
+     "nameEn": "Crispy fries",
+     "orig": "Crispy Fries Batata Frita",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌秘制炸鸡",
+     "nameEn": "Black Secret chicken",
+     "orig": "Frango Black Secret Black Secret C",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Super Bock 啤酒",
+     "nameEn": "Super Bock",
+     "orig": "Superbock Original",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1268,
+    "checked": "2026-12",
+    "topics": [
+     "Tteokbokki (28)",
+     "chicken wrap (7)",
+     "crispy chicken (23)",
+     "kimchi (31)",
+     "boneless thighs (10)",
+     "juicy chicken (10)",
+     "moona chicken (6)",
+     "Gimbap (6)",
+     "yangnyeom sauce (4)",
+     "chicken burger (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Moona%20Chicken%20Porto%20R.%20de%20Cedofeita%20301%2C%204050-172%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Moona%20Chicken%20Porto"
+   },
+   "dishesTopic": [
+    {
+     "name": "辣炒年糕",
+     "nameEn": "Tteokbokki",
+     "must": true
+    },
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": true
+    },
+    {
+     "name": "泡菜",
+     "nameEn": "Kimchi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：辣炒年糕、脆皮鸡、泡菜",
+    "Google reviewers often mention: Tteokbokki, Crispy chicken, Kimchi"
+   ]
+  },
+  {
+   "id": "rua-busan",
+   "name": "Rua Busan",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "韩餐",
+   "address": "R. da Arroteia 40, 4200-091 São Mamede de Infesta, Portugal",
+   "lat": 41.1827299,
+   "lng": -8.5967753,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "烤肉盖饭",
+     "nameEn": "Bulgogi deopbap",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "拌饭",
+     "nameEn": "Bibimbap",
+     "orig": "Bibim Bap",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "原味紫菜包饭",
+     "nameEn": "Gimbap",
+     "orig": "Original Gimbap",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "泡菜煎饼",
+     "nameEn": "Kimchi jeon",
+     "orig": "Kim-Chi Jeon",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "辣炒年糕",
+     "nameEn": "Tteokbokki",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 567,
+    "checked": "2026-12",
+    "topics": [
+     "gimbap (35)",
+     "sweet spicy chicken (2)",
+     "Bulgogi Ssambap (8)",
+     "Kimchi pancake (11)",
+     "Spicy stir-fried pork (8)",
+     "Soybean paste stew (2)",
+     "vegan options (7)",
+     "Tteokbokki (5)",
+     "authentic food (16)",
+     "home-cooked food (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Rua%20Busan%20R.%20da%20Arroteia%2040%2C%204200-091%20S%C3%A3o%20Mamede%20de%20Infesta%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Rua%20Busan"
+   },
+   "dishesTopic": [
+    {
+     "name": "辣炒年糕",
+     "nameEn": "Tteokbokki",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：辣炒年糕",
+    "Google reviewers often mention: Tteokbokki"
+   ]
+  },
+  {
+   "id": "han-table-barbecue-porto",
+   "name": "Han Table Barbecue Porto",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "餐厅",
+   "address": "PT Porto, Rua do Almada 267, 4000-407 Porto, Portugal",
+   "lat": 41.1489904,
+   "lng": -8.612184,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "韩式烤肉",
+     "nameEn": "Korean BBQ",
+     "must": true
+    },
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "must": true
+    },
+    {
+     "name": "海鲜煎饼",
+     "nameEn": "Seafood Pancake",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "石锅拌饭",
+     "nameEn": "Bibimbap",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "麻薯",
+     "nameEn": "Mochi",
+     "must": false
+    },
+    {
+     "name": "烧酒鸡尾酒",
+     "nameEn": "Soju cocktail",
+     "orig": "Han Soju Cocktail",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 6698,
+    "checked": "2026-12",
+    "topics": [
+     "Korean BBQ (344)",
+     "wagyu (112)",
+     "soju (75)",
+     "cash only (47)",
+     "Korean food (91)",
+     "kimchi fried rice (19)",
+     "mochi (21)",
+     "kind staff (104)",
+     "barbecue (69)",
+     "meat quality (52)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Han%20Table%20Barbecue%20Porto%20PT%20Porto%2C%20Rua%20do%20Almada%20267%2C%204000-407%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Han%20Table%20Barbecue%20Porto"
+   },
+   "dishesTopic": [
+    {
+     "name": "韩式烤肉",
+     "nameEn": "Korean BBQ",
+     "must": true
+    },
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "must": true
+    },
+    {
+     "name": "麻薯",
+     "nameEn": "Mochi",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：韩式烤肉、和牛、麻薯",
+    "Google reviewers often mention: Korean BBQ, Wagyu, Mochi"
+   ]
+  },
+  {
+   "id": "iguarias-de-hani",
+   "name": "Iguarias de HANÓI",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Rua da Torrinha 232, 4050-610 Porto, Portugal",
+   "lat": 41.1529088,
+   "lng": -8.6220442,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": true
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": true
+    },
+    {
+     "name": "牛小排河粉",
+     "nameEn": "Pho bò with beef short rib",
+     "orig": "Pho Bo with Beef Short Rib",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸春卷",
+     "nameEn": "Fried spring roll",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy Duck",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "越南炼乳咖啡",
+     "nameEn": "Vietnamese coffee with condensed milk",
+     "orig": "Vietnamese Coffee with Condensed M",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 895,
+    "checked": "2026-12",
+    "topics": [
+     "Pho (92)",
+     "vietnamese food (173)",
+     "beef pho (22)",
+     "vegan options (40)",
+     "summer rolls (20)",
+     "welcoming staff (36)",
+     "Vietnamese coffee (7)",
+     "banh mi (7)",
+     "spring rolls (24)",
+     "crispy duck (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Iguarias%20de%20HAN%C3%93I%20Rua%20da%20Torrinha%20232%2C%204050-610%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Iguarias%20de%20HAN%C3%93I"
+   },
+   "dishesTopic": [
+    {
+     "name": "越南河粉 Pho",
+     "nameEn": "Pho",
+     "must": true
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": true
+    },
+    {
+     "name": "越南法棍 Bánh mì",
+     "nameEn": "Banh mi",
+     "must": false
+    },
+    {
+     "name": "春卷",
+     "nameEn": "Spring rolls",
+     "must": false
+    },
+    {
+     "name": "香酥鸭",
+     "nameEn": "Crispy duck",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：越南河粉 Pho、越南春卷、越南法棍 Bánh mì",
+    "Google reviewers often mention: Pho, Summer rolls, Banh mi"
+   ]
+  },
+  {
+   "id": "ikeda-japanese-cuisine",
+   "name": "IKEDA - Japanese Cuisine",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Rua do Campo Alegre 416, 4150-178 Porto, Portugal",
+   "lat": 41.1527003,
+   "lng": -8.6334805,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "热炸卷",
+     "nameEn": "Hot roll",
+     "orig": "Hot Ikeda Roll",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鱼塔可",
+     "nameEn": "Fish taco",
+     "orig": "Taco Sakana",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "大腹金枪鱼秘鲁鱼生",
+     "nameEn": "O-toro tiradito",
+     "orig": "Tiradito Atum O-toro",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸虾天妇罗",
+     "nameEn": "Ebi tempura",
+     "orig": "Tempura Ebi",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 2381,
+    "checked": "2026-12",
+    "topics": [
+     "tasting menu (23)",
+     "wagyu nigiri (4)",
+     "Japanese cheesecake (2)",
+     "fish quality (7)",
+     "fusion sushi (2)",
+     "ceviche (3)",
+     "temaki (3)",
+     "cozy space (6)",
+     "dining experience (22)",
+     "gyozas (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=IKEDA%20-%20Japanese%20Cuisine%20Rua%20do%20Campo%20Alegre%20416%2C%204150-178%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20IKEDA%20-%20Japanese%20Cuisine"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：品鉴套餐、酸橘汁腌鱼",
+    "Google reviewers often mention: Tasting menu, Ceviche"
+   ]
+  },
+  {
+   "id": "ondo-korean-kitchen",
+   "name": "ondo korean kitchen",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "韩餐",
+   "address": "Rua de S. Victor 148, 4000-512 Porto, Portugal",
+   "lat": 41.1431878,
+   "lng": -8.5981918,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "辣炒猪肉拌饭",
+     "nameEn": "Jeyuk bibimbap",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "韩式甜辣炸鸡",
+     "nameEn": "Sweet & spicy Korean chicken",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "辣炒猪肉定食",
+     "nameEn": "Jeyuk bokkeum set",
+     "orig": "Jeyuk Bokkum Hansang",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "韩式杂菜",
+     "nameEn": "Japchae",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1538,
+    "checked": "2026-12",
+    "topics": [
+     "Kimchi stew (419)",
+     "Rabokki (72)",
+     "Gimbap (115)",
+     "Hotteok (27)",
+     "Seasoned fried chicken (66)",
+     "Kimchi pancake (40)",
+     "Kimchi fried rice (28)",
+     "Spicy stir-fried pork (18)",
+     "Dolsot bibimbap (15)",
+     "Dumpling salad (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=ondo%20korean%20kitchen%20Rua%20de%20S.%20Victor%20148%2C%204000-512%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20ondo%20korean%20kitchen"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（1,538 条评价）",
+    "Google 4.8 (1,538 reviews)"
+   ]
+  },
+  {
+   "id": "siktak",
+   "name": "SIKTAK",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "韩餐",
+   "address": "Rua dos Bragas 346, 4050-122 Porto, Portugal",
+   "lat": 41.1525924,
+   "lng": -8.6175901,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "杂菜",
+     "nameEn": "Japchae",
+     "must": true
+    },
+    {
+     "name": "煎蛋拌饭",
+     "nameEn": "Bibimbap with fried egg",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蔬菜煎饼",
+     "nameEn": "Yachae jeon",
+     "orig": "Yachaejeon",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "韩式杂菜",
+     "nameEn": "Japchae",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炒年糕串",
+     "nameEn": "Tteok-kkochi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1204,
+    "checked": "2026-12",
+    "topics": [
+     "Kimchi stew (211)",
+     "Rolled omelette (26)",
+     "Stir-fried squid (41)",
+     "Spicy stir-fried pork (99)",
+     "Squid rice bowl (18)",
+     "Spicy stir-fried pork (15)",
+     "Mini gimbap (11)",
+     "Japchae (22)",
+     "Braised tofu (9)",
+     "Seaweed soup (11)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=SIKTAK%20Rua%20dos%20Bragas%20346%2C%204050-122%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20SIKTAK"
+   },
+   "dishesTopic": [
+    {
+     "name": "杂菜",
+     "nameEn": "Japchae",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：杂菜",
+    "Google reviewers often mention: Japchae"
+   ]
+  },
+  {
+   "id": "m-oma",
+   "name": "OMA Restaurante",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "现代料理",
+   "address": "Rua de Oliveira Monteiro 183, 4050-442 Porto, Portugal",
+   "lat": 41.1577081,
+   "lng": -8.622069,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "刈包猪排包",
+     "nameEn": "Bifana bao",
+     "orig": "Bifanas Em PAO Bao",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "自制面包配黄油橄榄油",
+     "nameEn": "Homemade bread with butter and olive oil",
+     "orig": "Pão Caseiro Manteiga E Azeite",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼、章鱼饭和甜椒",
+     "nameEn": "Octopus with octopus rice and peppers",
+     "orig": "Polvo Arroz do Mesmo E Pimentos",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "柑橘、马斯卡彭与蜂蜜",
+     "nameEn": "Citrus, mascarpone and honey",
+     "orig": "Citrinos Mascarpone E Mel",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林必比登",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林必比登 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Bib Gourmand 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Bib Gourmand 2026"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 434,
+    "checked": "2026-12",
+    "topics": [
+     "tasting menu (47)",
+     "wine pairing (21)",
+     "welcoming atmosphere (30)",
+     "iberian pork (5)",
+     "fine dining (27)",
+     "Francesona (3)",
+     "welcoming team (10)",
+     "well-prepared dishes (8)",
+     "food presentation (13)",
+     "wine list (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=OMA%20Restaurante%20Rua%20de%20Oliveira%20Monteiro%20183%2C%204050-442%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20OMA%20Restaurante"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林必比登，谷歌评论常提到：品鉴套餐",
+    "MICHELIN Bib Gourmand 2026. Google reviewers often mention: Tasting menu"
+   ]
+  },
+  {
+   "id": "m-fauno",
+   "name": "Fauno",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "现代料理",
+   "address": "R. Estreita dos Lóios 5, 4050-244 Porto, Portugal",
+   "lat": 41.145494,
+   "lng": -8.6129386,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "五道菜套餐",
+     "nameEn": "5-course menu",
+     "must": true
+    },
+    {
+     "name": "面包与橄榄油",
+     "nameEn": "Bread and olive oil",
+     "orig": "Pão E Azeite",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "红虾鸟蛤海鲜炖",
+     "nameEn": "Red prawn and cockle stew",
+     "orig": "Caldeirada de Gamba Rosa Berbigão",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芜菁、瑞典甜菜、紫苏",
+     "nameEn": "Turnip, rutabaga, shiso",
+     "orig": "Nabo Rutabaga Shiso",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "雪葩",
+     "nameEn": "Sorbet",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 302,
+    "checked": "2026-12",
+    "topics": [
+     "wine pairing (70)",
+     "tasting menu (36)",
+     "sommelier (19)",
+     "5-course menu (10)",
+     "portuguese wine (6)",
+     "cocktails (33)",
+     "tuna tartare (2)",
+     "elevated cooking style (2)",
+     "fine dining (13)",
+     "original cocktails (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Fauno%20R.%20Estreita%20dos%20L%C3%B3ios%205%2C%204050-244%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Fauno"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "五道菜套餐",
+     "nameEn": "5-course menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：品鉴套餐、五道菜套餐",
+    "MICHELIN Selected 2026. Google reviewers often mention: Tasting menu, 5-course menu"
+   ]
+  },
+  {
+   "id": "m-camilo",
+   "name": "Camilo Restaurante",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "现代料理",
+   "address": "Rua do Almada 378, 4050-033 Porto, Portugal",
+   "lat": 41.1499918,
+   "lng": -8.6120339,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "每日烤鱼",
+     "nameEn": "Grilled fish of the day",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛排配煎蛋薯条",
+     "nameEn": "Steak with fried egg and chips",
+     "orig": "Steak with Fried Egg Chips",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤鱿鱼",
+     "nameEn": "Grilled Squid",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "羊肉",
+     "nameEn": "Lamb",
+     "must": false
+    },
+    {
+     "name": "鸭胸",
+     "nameEn": "Duck breast",
+     "must": false
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 263,
+    "checked": "2026-12",
+    "topics": [
+     "wine pairing (23)",
+     "lamb (6)",
+     "tasting menu (14)",
+     "suckling pig (5)",
+     "duck breast (4)",
+     "paella (7)",
+     "fine dining (19)",
+     "Scallops (4)",
+     "chocolate dessert with port (2)",
+     "cauliflower (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Camilo%20Restaurante%20Rua%20do%20Almada%20378%2C%204050-033%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Camilo%20Restaurante"
+   },
+   "dishesTopic": [
+    {
+     "name": "羊肉",
+     "nameEn": "Lamb",
+     "must": false
+    },
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "鸭胸",
+     "nameEn": "Duck breast",
+     "must": false
+    },
+    {
+     "name": "西班牙海鲜饭",
+     "nameEn": "Paella",
+     "must": false
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：羊肉、品鉴套餐、鸭胸",
+    "MICHELIN Selected 2026. Google reviewers often mention: Lamb, Tasting menu, Duck breast"
+   ]
+  },
+  {
+   "id": "farinha",
+   "name": "Farinha",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "餐厅",
+   "address": "R. do Dr. Barbosa de Castro 74, 4050-090 Porto, Portugal",
+   "lat": 41.1442906,
+   "lng": -8.6173943,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Crème brûlée",
+     "must": true
+    },
+    {
+     "name": "玛格丽特披萨",
+     "nameEn": "Margherita",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "熏牛肉与烟熏奶酪",
+     "nameEn": "Pastrami and scamorza",
+     "orig": "Pastrami E Scamorza",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼",
+     "nameEn": "Tuna",
+     "orig": "Atum",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Super Bock 啤酒",
+     "nameEn": "Super Bock",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 5184,
+    "checked": "2026-12",
+    "topics": [
+     "tiramisu (280)",
+     "pizza, mentioned in 1,843 reviews",
+     "bar seating (10)",
+     "lasagne (210)",
+     "welcoming staff (158)",
+     "outdoor seating (9)",
+     "crème brûlée (31)",
+     "pizza dough (41)",
+     "salads (213)",
+     "vegan pizza (28)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Farinha%20R.%20do%20Dr.%20Barbosa%20de%20Castro%2074%2C%204050-090%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Farinha"
+   },
+   "dishesTopic": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Crème brûlée",
+     "must": true
+    },
+    {
+     "name": "沙拉",
+     "nameEn": "Salads",
+     "must": false
+    },
+    {
+     "name": "纯素披萨",
+     "nameEn": "Vegan pizza",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：提拉米苏、焦糖布丁、沙拉",
+    "Google reviewers often mention: Tiramisu, Crème brûlée, Salads"
+   ]
+  },
+  {
+   "id": "green-diamond-indian-restaur",
+   "name": "Green Diamond Indian Restaurant & Bar",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "印度菜",
+   "address": "R. de Ceuta 88, 4050-198 Porto, Portugal",
+   "lat": 41.1484363,
+   "lng": -8.614254,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "黄油奶酪咖喱",
+     "nameEn": "Paneer butter masala",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "酸奶黄瓜酱",
+     "nameEn": "Raita",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黄油鸡",
+     "nameEn": "Butter Chicken",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鹰嘴豆咖喱",
+     "nameEn": "Chana masala",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Indian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 5124,
+    "checked": "2026-12",
+    "topics": [
+     "garlic cheese naan (17)",
+     "samosa chat (37)",
+     "chicken kadai (18)",
+     "pani puri (28)",
+     "rogan josh (9)",
+     "peshwari naan (9)",
+     "chicken korma (15)",
+     "dal tadka (9)",
+     "lamb saag (6)",
+     "vegetarian options (94)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Green%20Diamond%20Indian%20Restaurant%20%26%20Bar%20R.%20de%20Ceuta%2088%2C%204050-198%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Green%20Diamond%20Indian%20Restaurant%20%26%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "muu-steakhouse",
+   "name": "Muu Steakhouse",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "牛排馆",
+   "address": "Rua do Almada 149A, 4050-037 Porto, Portugal",
+   "lat": 41.1475778,
+   "lng": -8.6122028,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": true
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": true
+    },
+    {
+     "name": "迷迭香 T 骨牛排",
+     "nameEn": "T-bone steak with rosemary",
+     "orig": "Sliced T-Bone Steak with Rosemary",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "面包",
+     "nameEn": "Bread",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "约翰尼苏格兰威士忌",
+     "nameEn": "Johnny's Scotch",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "黑安格斯牛排",
+     "nameEn": "Black Angus",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Steak house",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 4119,
+    "checked": "2026-12",
+    "topics": [
+     "sparkling wine (89)",
+     "Txuleton (43)",
+     "T-bone steak (94)",
+     "burrata (16)",
+     "tomahawk (22)",
+     "free dessert (20)",
+     "tartare (19)",
+     "wagyu (13)",
+     "Chocolate Poker (7)",
+     "Welcome drink (26)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Muu%20Steakhouse%20Rua%20do%20Almada%20149A%2C%204050-037%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Muu%20Steakhouse"
+   },
+   "dishesTopic": [
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": true
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": true
+    },
+    {
+     "name": "和牛",
+     "nameEn": "Wagyu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：布拉塔奶酪、鞑靼生牛肉、和牛",
+    "Google reviewers often mention: Burrata, Tartare, Wagyu"
+   ]
+  },
+  {
+   "id": "holy",
+   "name": "Holy",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "餐厅",
+   "address": "R. do Comércio do Porto 130, 4050-209 Porto, Portugal",
+   "lat": 41.1423354,
+   "lng": -8.6158096,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "must": true
+    },
+    {
+     "name": "压扁汉堡",
+     "nameEn": "Smash burger",
+     "must": true
+    },
+    {
+     "name": "招牌汉堡",
+     "nameEn": "Holy burger",
+     "orig": "Burger Holy",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "熏牛肉薯条",
+     "nameEn": "Pastrami fries",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "素炸鸡花",
+     "nameEn": "Vegan chicken flower",
+     "orig": "Fake Chicken Flower",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "熏牛肉巴西鸡腿可乐饼",
+     "nameEn": "Pastrami coxinha",
+     "orig": "Coxinha de Pastrami",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 3154,
+    "checked": "2026-12",
+    "topics": [
+     "pastrami (172)",
+     "burgers, mentioned in 1,041 reviews",
+     "bar seating (26)",
+     "coxinha (208)",
+     "sloppy joe (21)",
+     "pudding (56)",
+     "fries (162)",
+     "smash burger (18)",
+     "motz burger (16)",
+     "miami burger (15)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Holy%20R.%20do%20Com%C3%A9rcio%20do%20Porto%20130%2C%204050-209%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Holy"
+   },
+   "dishesTopic": [
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "must": true
+    },
+    {
+     "name": "压扁汉堡",
+     "nameEn": "Smash burger",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：薯条、压扁汉堡",
+    "Google reviewers often mention: Fries, Smash burger"
+   ]
+  },
+  {
+   "id": "cmplice-steakhouse-bar",
+   "name": "Cúmplice Steakhouse & Bar",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Meat dish restaurant",
+   "address": "R. de Passos Manuel 225 r/c, 4000-385 Porto, Portugal",
+   "lat": 41.1466263,
+   "lng": -8.6046082,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "战斧牛排配米饭",
+     "nameEn": "Tomahawk steak with rice",
+     "orig": "Sliced Tomahawk Steak with Rice",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌猪肉",
+     "nameEn": "Pork Floyd",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉鞑靼",
+     "nameEn": "Beef tartare",
+     "orig": "Beef Tartare with Garnish",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "松露土豆泥",
+     "nameEn": "Truffled mash",
+     "orig": "Truffled Mashed Potatoes",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Meat dish",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 2577,
+    "checked": "2026-12",
+    "topics": [
+     "tomahawk (53)",
+     "ribeye (48)",
+     "sangria (56)",
+     "t-bone (60)",
+     "Truffled Mashed Potatoes (37)",
+     "tomahawk steak (26)",
+     "grilled vegetables (34)",
+     "Pork Floyd (15)",
+     "wine recommendations (23)",
+     "welcome drink (41)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=C%C3%BAmplice%20Steakhouse%20%26%20Bar%20R.%20de%20Passos%20Manuel%20225%20r/c%2C%204000-385%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20C%C3%BAmplice%20Steakhouse%20%26%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（2,577 条评价）",
+    "Google 4.9 (2,577 reviews)"
+   ]
+  },
+  {
+   "id": "la-salumeria-porto",
+   "name": "La Salumeria Porto",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "R. das Flores 51, 4050-262 Porto, Portugal",
+   "lat": 41.1438593,
+   "lng": -8.6139615,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "西西里奶酪卷",
+     "nameEn": "Cannoli",
+     "must": true
+    },
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": true
+    },
+    {
+     "name": "小份冷肉拼盘与烤面包",
+     "nameEn": "Small charcuterie and bruschetta",
+     "orig": "Small Charcuterie Board and Brusce",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "经典意式烤面包",
+     "nameEn": "Classic bruschetta",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "索伦托焗土豆团子",
+     "nameEn": "Gnocchi alla sorrentina",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 2395,
+    "checked": "2026-12",
+    "topics": [
+     "gnocchi al ragu (41)",
+     "live music (17)",
+     "cannoli (48)",
+     "porchetta (24)",
+     "outdoor seating (16)",
+     "chicken cacciatore (14)",
+     "burrata (38)",
+     "people watching (7)",
+     "Gnocchi alla Sorrentina (10)",
+     "Panna cotta (11)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Salumeria%20Porto%20R.%20das%20Flores%2051%2C%204050-262%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20La%20Salumeria%20Porto"
+   },
+   "dishesTopic": [
+    {
+     "name": "西西里奶酪卷",
+     "nameEn": "Cannoli",
+     "must": true
+    },
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": true
+    },
+    {
+     "name": "意式奶冻",
+     "nameEn": "Panna cotta",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西西里奶酪卷、布拉塔奶酪、意式奶冻",
+    "Google reviewers often mention: Cannoli, Burrata, Panna cotta"
+   ]
+  },
+  {
+   "id": "braza-mercado-bom-sucesso",
+   "name": "Braza - Mercado Bom Sucesso",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "巴西菜",
+   "address": "Praça do Bom Sucesso 74-90 Lj 101, 4150-145 Porto, Portugal",
+   "lat": 41.1557892,
+   "lng": -8.6293113,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "香肠",
+     "nameEn": "Sausage",
+     "must": true
+    },
+    {
+     "name": "巴西巧克力球",
+     "nameEn": "Brigadeiro",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "配菜",
+     "nameEn": "Sides",
+     "orig": "Guarniciones",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉配配菜",
+     "nameEn": "Grilled meats with sides",
+     "orig": "Grilled Meats with Side Dishes",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "瓜拉纳汽水",
+     "nameEn": "Guaraná Antarctica",
+     "orig": "Guarana Antartica 33cl",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Brazilian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 2031,
+    "checked": "2026-12",
+    "topics": [
+     "picanha (60)",
+     "tri-tip (8)",
+     "brigadeiro (8)",
+     "Brazilian barbecue (5)",
+     "juicy meat (7)",
+     "farofa (5)",
+     "pudding (16)",
+     "cheddar burger (3)",
+     "sausage (13)",
+     "sharing platter (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Braza%20-%20Mercado%20Bom%20Sucesso%20Pra%C3%A7a%20do%20Bom%20Sucesso%2074-90%20Lj%20101%2C%204150-145%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Braza%20-%20Mercado%20Bom%20Sucesso"
+   },
+   "dishesTopic": [
+    {
+     "name": "香肠",
+     "nameEn": "Sausage",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：香肠",
+    "Google reviewers often mention: Sausage"
+   ]
+  },
+  {
+   "id": "mimo-s-smoke-house",
+   "name": "Mimo's Smoke House",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "美式",
+   "address": "R. do Comércio do Porto 146, 4050-295 Porto, Portugal",
+   "lat": 41.1423854,
+   "lng": -8.6155959,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "烟熏牛胸肉",
+     "nameEn": "Brisket",
+     "must": true
+    },
+    {
+     "name": "手撕猪肉",
+     "nameEn": "Pulled pork",
+     "must": true
+    },
+    {
+     "name": "洋葱圈",
+     "nameEn": "Onion Rings",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烟熏猪肉堆",
+     "nameEn": "Smoky pork stack",
+     "orig": "Smoky Stack Pork",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "手撕猪肉芝士通心粉",
+     "nameEn": "Mac & cheese with pulled pork",
+     "orig": "Mac & Cheese Pulled Pork",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "芝士猪肉薯条",
+     "nameEn": "Cheese pork fries",
+     "orig": "Fries & Cheese Pork",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "American",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1953,
+    "checked": "2026-12",
+    "topics": [
+     "brisket (74)",
+     "pulled pork (61)",
+     "Texas BBQ (10)",
+     "smash burgers (25)",
+     "burgers (227)",
+     "mac and cheese (52)",
+     "baby back ribs (9)",
+     "nachos (27)",
+     "house shot (3)",
+     "authentic american bbq (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mimo%27s%20Smoke%20House%20R.%20do%20Com%C3%A9rcio%20do%20Porto%20146%2C%204050-295%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Mimo%27s%20Smoke%20House"
+   },
+   "dishesTopic": [
+    {
+     "name": "烟熏牛胸肉",
+     "nameEn": "Brisket",
+     "must": true
+    },
+    {
+     "name": "手撕猪肉",
+     "nameEn": "Pulled pork",
+     "must": true
+    },
+    {
+     "name": "汉堡",
+     "nameEn": "Burgers",
+     "must": false
+    },
+    {
+     "name": "玉米片",
+     "nameEn": "Nachos",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烟熏牛胸肉、手撕猪肉、汉堡",
+    "Google reviewers often mention: Brisket, Pulled pork, Burgers"
+   ]
+  },
+  {
+   "id": "do-norte-caf-by-hungry-biker",
+   "name": "Do Norte Café by Hungry Biker",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "早午餐",
+   "address": "Rua do Almada 57/59 4000, 4050-036 Porto, Portugal",
+   "lat": 41.1465637,
+   "lng": -8.6122432,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "法式吐司",
+     "nameEn": "French toast",
+     "must": true
+    },
+    {
+     "name": "焦糖拿铁卡布奇诺",
+     "nameEn": "Caramel latte and cappuccino",
+     "orig": "Cappuccino Latte Caramel",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "冰沙",
+     "nameEn": "Smoothies",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "藜麦牛油果碗配奶昔",
+     "nameEn": "Quinoa bowl with avocado smoothie",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "菲达奶酪咸松饼",
+     "nameEn": "Savoury pancakes with feta",
+     "orig": "Salty Pancakes with Feta",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "高峰要等位",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Brunch",
+    "note": null,
+    "warn": "Expect a wait at peak times",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 5704,
+    "checked": "2026-12",
+    "topics": [
+     "quinoa bowl (17)",
+     "salty pancakes (46)",
+     "portions (250)",
+     "french toast (93)",
+     "salty waffles (29)",
+     "ginger latte (31)",
+     "royal toast (30)",
+     "sweet pancakes (25)",
+     "generous portions (56)",
+     "wait time (171)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Do%20Norte%20Caf%C3%A9%20by%20Hungry%20Biker%20Rua%20do%20Almada%2057/59%204000%2C%204050-036%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Do%20Norte%20Caf%C3%A9%20by%20Hungry%20Biker"
+   },
+   "dishesTopic": [
+    {
+     "name": "法式吐司",
+     "nameEn": "French toast",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：法式吐司",
+    "Google reviewers often mention: French toast"
+   ]
+  },
+  {
+   "id": "story",
+   "name": "STORY",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Rua dos Mártires da Liberdade 30, 4050-358 Porto, Portugal",
+   "lat": 41.1503166,
+   "lng": -8.6145458,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "罗宋汤",
+     "nameEn": "Borscht",
+     "must": true
+    },
+    {
+     "name": "法式吐司",
+     "nameEn": "French toast",
+     "must": true
+    },
+    {
+     "name": "拿铁咖啡果汁",
+     "nameEn": "Latte, coffee and juice",
+     "orig": "Latte with Coffee and Juice",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼早午餐",
+     "nameEn": "Salmon brunch",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "馥芮白",
+     "nameEn": "Flat White",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 5166,
+    "checked": "2026-12",
+    "topics": [
+     "borscht (171)",
+     "outdoor seating (47)",
+     "Syrnyky (274)",
+     "ukrainian food (102)",
+     "french toast (39)",
+     "waffles (49)",
+     "kind staff (89)",
+     "cozy place (73)",
+     "portions (72)",
+     "terrace (24)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=STORY%20Rua%20dos%20M%C3%A1rtires%20da%20Liberdade%2030%2C%204050-358%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20STORY"
+   },
+   "dishesTopic": [
+    {
+     "name": "罗宋汤",
+     "nameEn": "Borscht",
+     "must": true
+    },
+    {
+     "name": "法式吐司",
+     "nameEn": "French toast",
+     "must": true
+    },
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：罗宋汤、法式吐司、华夫饼",
+    "Google reviewers often mention: Borscht, French toast, Waffles"
+   ]
+  },
+  {
+   "id": "xau-laura",
+   "name": "Xau Laura",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "餐厅",
+   "address": "R. de Miguel Bombarda 589, 4050-379 Porto, Portugal",
+   "lat": 41.1491901,
+   "lng": -8.6239091,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "巧克力慕斯",
+     "nameEn": "Chocolate Mousse",
+     "must": true
+    },
+    {
+     "name": "猪肉三明治配奶酪薯条",
+     "nameEn": "Pork sandwich with cheese chips",
+     "orig": "Pork Sandwich and Chips and Cheese",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "百香果芝士蛋糕",
+     "nameEn": "Passion fruit cheesecake",
+     "orig": "Passion Fruit Cheescake",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛排",
+     "nameEn": "Steak",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鳕鱼球",
+     "nameEn": "Bolinho de bacalhau",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1536,
+    "checked": "2026-12",
+    "topics": [
+     "roast pork sandwich (118)",
+     "cheesecake (61)",
+     "outdoor seating (12)",
+     "rissoles (39)",
+     "Serra cheese (33)",
+     "salt cod fritters (21)",
+     "Chocolate Mousse (13)",
+     "cod (18)",
+     "Gizzards (12)",
+     "Alheira plate (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Xau%20Laura%20R.%20de%20Miguel%20Bombarda%20589%2C%204050-379%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Xau%20Laura"
+   },
+   "dishesTopic": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "巧克力慕斯",
+     "nameEn": "Chocolate Mousse",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：芝士蛋糕、巧克力慕斯",
+    "Google reviewers often mention: Cheesecake, Chocolate Mousse"
+   ]
+  },
+  {
+   "id": "dom-specialty-coffee-brunch-",
+   "name": "DOM - Specialty Coffee, Brunch & Dinner",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "餐厅",
+   "address": "R. da Boavista 469, 4050-108 Porto, Portugal",
+   "lat": 41.1561404,
+   "lng": -8.6188613,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "罗宋汤",
+     "nameEn": "Borscht",
+     "must": true
+    },
+    {
+     "name": "精品咖啡",
+     "nameEn": "Specialty coffee",
+     "must": true
+    },
+    {
+     "name": "蘑菇早午餐",
+     "nameEn": "Mushroom brunch",
+     "orig": "Mushroom Brunch a K a Dranch",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "桃子乳清奶酪可丽饼",
+     "nameEn": "Peach and ricotta crêpes",
+     "orig": "Peach and Ricotta Crepes",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "馥芮白",
+     "nameEn": "Flat White",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "榛子酱薄饼",
+     "nameEn": "Blini with Nutella",
+     "orig": "Blin with Nutella",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1374,
+    "checked": "2026-12",
+    "topics": [
+     "draniki (273)",
+     "belarusian cuisine (68)",
+     "cozy atmosphere (204)",
+     "syrniki (138)",
+     "blini (97)",
+     "outdoor seating (3)",
+     "borscht (57)",
+     "specialty coffee (33)",
+     "crepes (30)",
+     "flat white (30)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=DOM%20-%20Specialty%20Coffee%2C%20Brunch%20%26%20Dinner%20R.%20da%20Boavista%20469%2C%204050-108%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20DOM%20-%20Specialty%20Coffee%2C%20Brunch%20%26%20Dinner"
+   },
+   "dishesTopic": [
+    {
+     "name": "罗宋汤",
+     "nameEn": "Borscht",
+     "must": true
+    },
+    {
+     "name": "精品咖啡",
+     "nameEn": "Specialty coffee",
+     "must": true
+    },
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：罗宋汤、精品咖啡、Flat White",
+    "Google reviewers often mention: Borscht, Specialty coffee, Flat white"
+   ]
+  },
+  {
+   "id": "donko-gelato",
+   "name": "DONKO Gelato",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "Sundae restaurant",
+   "address": "R. de Rodrigues Sampaio 176, 4000-424 Porto, Portugal",
+   "lat": 41.1488836,
+   "lng": -8.6098878,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "意式冰淇淋",
+     "nameEn": "Gelato",
+     "must": true
+    },
+    {
+     "name": "开心果冰淇淋",
+     "nameEn": "Pistachio ice cream",
+     "must": true
+    },
+    {
+     "name": "意式冰淇淋甜筒和杯",
+     "nameEn": "Gelato cones and cups",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "阿芙佳朵",
+     "nameEn": "Affogato",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自制华夫饼",
+     "nameEn": "Homemade waffle",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "罗望子",
+     "nameEn": "Tamarind",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sundae",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1271,
+    "checked": "2026-12",
+    "topics": [
+     "gelato (178)",
+     "pistachio ice cream (65)",
+     "dulce de leche (28)",
+     "artisanal ice creams (20)",
+     "homemade gelato (8)",
+     "friendly owners (27)",
+     "chocolate gelato (6)",
+     "affogato (5)",
+     "kind staff (35)",
+     "Generous portions (12)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=DONKO%20Gelato%20R.%20de%20Rodrigues%20Sampaio%20176%2C%204000-424%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20DONKO%20Gelato"
+   },
+   "dishesTopic": [
+    {
+     "name": "意式冰淇淋",
+     "nameEn": "Gelato",
+     "must": true
+    },
+    {
+     "name": "开心果冰淇淋",
+     "nameEn": "Pistachio ice cream",
+     "must": true
+    },
+    {
+     "name": "阿芙佳朵",
+     "nameEn": "Affogato",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：意式冰淇淋、开心果冰淇淋、阿芙佳朵",
+    "Google reviewers often mention: Gelato, Pistachio ice cream, Affogato"
+   ]
+  },
+  {
+   "id": "verde-hut-restaurante-vegano",
+   "name": "Verde Hut Restaurante Vegano",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "餐厅",
+   "address": "R. de Santa Catarina 632, 4000-450 Porto, Portugal",
+   "lat": 41.1517308,
+   "lng": -8.6049902,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": true
+    },
+    {
+     "name": "无麸质巧克力蛋糕",
+     "nameEn": "Gluten-free chocolate cake",
+     "orig": "Gluten Free Chocolate Cake",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "纯素芝士蛋糕",
+     "nameEn": "Vegan cheesecake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "奶油汤",
+     "nameEn": "Cream soup",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1263,
+    "checked": "2026-12",
+    "topics": [
+     "vegan food (208)",
+     "chocolate cake (15)",
+     "outdoor seating (4)",
+     "vegan buffet (62)",
+     "all you can eat (54)",
+     "tofu (27)",
+     "homemade lemonade (8)",
+     "kind staff (35)",
+     "variety of food (43)",
+     "banana cake (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Verde%20Hut%20Restaurante%20Vegano%20R.%20de%20Santa%20Catarina%20632%2C%204000-450%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Verde%20Hut%20Restaurante%20Vegano"
+   },
+   "dishesTopic": [
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：自制柠檬水",
+    "Google reviewers often mention: Homemade lemonade"
+   ]
+  },
+  {
+   "id": "castro-atelier-de-pastis-de-",
+   "name": "Castro - Atelier de Pastéis de Nata",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "甜点店",
+   "address": "R. de Mouzinho da Silveira 61, 4050-420 Porto, Portugal",
+   "lat": 41.1428811,
+   "lng": -8.614162,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "蛋挞",
+     "nameEn": "Egg tart",
+     "must": true
+    },
+    {
+     "name": "挞",
+     "nameEn": "Tarts",
+     "must": true
+    },
+    {
+     "name": "葡式蛋挞与咖啡",
+     "nameEn": "Pastel de nata and coffee",
+     "orig": "Pastel de Nata Y Cafe",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "肉桂葡式蛋挞",
+     "nameEn": "Pastel de nata with cinnamon",
+     "orig": "Pastel De Nata Mit Zimt",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "葡式蛋挞",
+     "nameEn": "Pastel de nata",
+     "orig": "Pastel de Nata Pastry",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "樱桃酒",
+     "nameEn": "Ginjinha",
+     "orig": "Ginjinha Cherry Liqueur",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pastry shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 5275,
+    "checked": "2026-12",
+    "topics": [
+     "pastel de nata, mentioned in 1,854 reviews",
+     "natas (349)",
+     "limited seating (16)",
+     "Egg tart (118)",
+     "cinnamon (187)",
+     "flaky pastry (31)",
+     "crispy pastry (18)",
+     "freshly made (42)",
+     "tarts (28)",
+     "custard (21)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Castro%20-%20Atelier%20de%20Past%C3%A9is%20de%20Nata%20R.%20de%20Mouzinho%20da%20Silveira%2061%2C%204050-420%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Castro%20-%20Atelier%20de%20Past%C3%A9is%20de%20Nata"
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋挞",
+     "nameEn": "Egg tart",
+     "must": true
+    },
+    {
+     "name": "挞",
+     "nameEn": "Tarts",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋挞、挞",
+    "Google reviewers often mention: Egg tart, Tarts"
+   ]
+  },
+  {
+   "id": "floresta-cafe-by-hungry-bike",
+   "name": "Floresta cafe by Hungry biker",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "早午餐",
+   "address": "R. das Flores 146, 4050-263 Porto, Portugal",
+   "lat": 41.1441968,
+   "lng": -8.6130602,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "法式吐司",
+     "nameEn": "French toast",
+     "must": true
+    },
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": true
+    },
+    {
+     "name": "拉花卡布奇诺",
+     "nameEn": "Cappuccino with latte art",
+     "orig": "Cappuccino with Coffee Art",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烟熏三文鱼早午餐",
+     "nameEn": "Smoked salmon brunch plate",
+     "orig": "Smoked Salmon Brunch Breakfast Pla",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "解酒华夫饼",
+     "nameEn": "Hangover waffle",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "熏牛肉吐司",
+     "nameEn": "Pastrami toast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "高峰要等位",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Brunch",
+    "note": null,
+    "warn": "Expect a wait at peak times",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 4798,
+    "checked": "2026-12",
+    "topics": [
+     "pastrami toast (40)",
+     "outdoor seating (28)",
+     "portions (348)",
+     "salmon toast (33)",
+     "Hangover Waffle (33)",
+     "french toast (64)",
+     "veggie toast (22)",
+     "waffles (40)",
+     "wait time (176)",
+     "ginger latte (16)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Floresta%20cafe%20by%20Hungry%20biker%20R.%20das%20Flores%20146%2C%204050-263%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Floresta%20cafe%20by%20Hungry%20biker"
+   },
+   "dishesTopic": [
+    {
+     "name": "法式吐司",
+     "nameEn": "French toast",
+     "must": true
+    },
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：法式吐司、华夫饼",
+    "Google reviewers often mention: French toast, Waffles"
+   ]
+  },
+  {
+   "id": "churrasqueira-braza-shopping",
+   "name": "Churrasqueira Braza - Shopping Via Catarina",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "烧烤",
+   "address": "R. de Santa Catarina 312, 4000-443 Porto, Portugal",
+   "lat": 41.1489143,
+   "lng": -8.6057801,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "炭烤沙拉",
+     "nameEn": "Braza salad",
+     "orig": "Salada Braza",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "Mahou 黑啤",
+     "nameEn": "Mahou Dunkel",
+     "orig": "Cerveja Mahou Dunkel Maestra",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炭烤鸡胸（单人）",
+     "nameEn": "Chargrilled chicken breast (single)",
+     "orig": "Peito de Frango Na Brasa - Individ",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炭烤去骨鸡（单人）",
+     "nameEn": "Chargrilled boneless chicken (single)",
+     "orig": "Frango Desossado Indiv No Churrasc",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Barbecue",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 4095,
+    "checked": "2026-12",
+    "topics": [
+     "picanha (96)",
+     "farofa (35)",
+     "pleasant atmosphere (28)",
+     "Brazilian food (121)",
+     "feijoada (27)",
+     "friendly staff (52)",
+     "Brazilian flavor (20)",
+     "coxinha (11)",
+     "brigadeiro (8)",
+     "generous portion (25)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Churrasqueira%20Braza%20-%20Shopping%20Via%20Catarina%20R.%20de%20Santa%20Catarina%20312%2C%204000-443%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Churrasqueira%20Braza%20-%20Shopping%20Via%20Catarina"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（4,095 条评价）",
+    "Google 4.9 (4,095 reviews)"
+   ]
+  },
+  {
+   "id": "arco-das-verdades",
+   "name": "Arco Das Verdades",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "葡萄酒吧",
+   "address": "Escadas das Verdades 13, 4050-622 Porto, Portugal",
+   "lat": 41.141526,
+   "lng": -8.6112404,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "冷肉奶酪拼盘",
+     "nameEn": "Charcuterie and cheese board",
+     "orig": "Charcuterie Board with Assorted Ch",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "红酒配城景",
+     "nameEn": "Red wine with a view",
+     "orig": "Red Wine with City View",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪拼盘",
+     "nameEn": "Cheese platter",
+     "orig": "Käseplatte",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "面包配多种蘸酱",
+     "nameEn": "Bread with dips",
+     "orig": "Brot Mit Verschiedenen Dips",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Wine bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 947,
+    "checked": "2026-12",
+    "topics": [
+     "view of the bridge (22)",
+     "river view (81)",
+     "jazz music (60)",
+     "friendly owners (52)",
+     "dips (26)",
+     "view of the Douro (8)",
+     "portuguese wines (11)",
+     "amazing view (42)",
+     "Charcuterie Board with Assorted Cheese (8)",
+     "view of Porto (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Arco%20Das%20Verdades%20Escadas%20das%20Verdades%2013%2C%204050-622%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Arco%20Das%20Verdades"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "a-bifana-portuguesa",
+   "name": "A Bifana Portuguesa",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "葡萄酒吧",
+   "address": "Rua dos Caldeireiros 182, 4050-138 Porto, Portugal",
+   "lat": 41.1451355,
+   "lng": -8.6141778,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "传统葡式猪排包",
+     "nameEn": "Traditional bifana",
+     "orig": "Traditional Portuguese Pork Bifana",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "葡式猪排包",
+     "nameEn": "Bifana",
+     "orig": "Bifana Portuguesa",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "餐前面包橄榄",
+     "nameEn": "Couvert: bread, olive oil and olives",
+     "orig": "Couvert Azeite Pão E Azeitonas",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "砂锅鸡胗",
+     "nameEn": "Gizzard casserole",
+     "orig": "Caçarola de Moelas",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Wine bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1899,
+    "checked": "2026-12",
+    "topics": [
+     "cod croquette (30)",
+     "traditional bifana (19)",
+     "Caldo verde (16)",
+     "pork sandwich (10)",
+     "pork bifanas (10)",
+     "Vinho Verde (12)",
+     "elmo wine (5)",
+     "gizzard pot (5)",
+     "vegetarian bifana (4)",
+     "welcoming staff (36)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=A%20Bifana%20Portuguesa%20Rua%20dos%20Caldeireiros%20182%2C%204050-138%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20A%20Bifana%20Portuguesa"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（1,899 条评价）",
+    "Google 4.9 (1,899 reviews)"
+   ]
+  },
+  {
+   "id": "a-cave-do-bon-vivant",
+   "name": "A Cave Do Bon Vivant",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "葡萄酒吧",
+   "address": "R. de Santa Catarina 763, 4000-454 Porto, Portugal",
+   "lat": 41.1528973,
+   "lng": -8.6048618,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "冷切拼盘配手工面包",
+     "nameEn": "Charcuterie board with artisan bread",
+     "orig": "Charcuterie Board with Artisanal B",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鹰嘴豆泥配烤面包",
+     "nameEn": "Hummus with toast",
+     "orig": "Hummus Served with Toasted Bread",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "波特酒",
+     "nameEn": "Port wine",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wines",
+     "orig": "Vini",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownie",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Wine bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 932,
+    "checked": "2026-12",
+    "topics": [
+     "orange wine (7)",
+     "porto tasting (3)",
+     "tuna tataki (3)",
+     "wine advice (21)",
+     "Charcuterie Board with Artisanal Bread (2)",
+     "pleasant terrace (2)",
+     "local wines (9)",
+     "wine pairing (5)",
+     "french wines (3)",
+     "brownie (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=A%20Cave%20Do%20Bon%20Vivant%20R.%20de%20Santa%20Catarina%20763%2C%204000-454%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20A%20Cave%20Do%20Bon%20Vivant"
+   },
+   "dishesTopic": [
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownie",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：布朗尼",
+    "Google reviewers often mention: Brownie"
+   ]
+  },
+  {
+   "id": "marlindo-1959-cocktail-bar",
+   "name": "Marlindo 1959 - Cocktail Bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "R. de Trás 15, 4000-615 Porto, Portugal",
+   "lat": 41.1457006,
+   "lng": -8.6127032,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "葡萄牙矿泉水",
+     "nameEn": "Água Lusa",
+     "orig": "Agua Lusa",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "两杯特调鸡尾酒",
+     "nameEn": "Two craft cocktails",
+     "orig": "Two Craft Cocktails Served",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "杏仁酸酒",
+     "nameEn": "Amaretto Sour",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "推荐鸡尾酒",
+     "nameEn": "Recommended cocktail",
+     "orig": "추천 칵테일",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 828,
+    "checked": "2026-12",
+    "topics": [
+     "creative cocktails (39)",
+     "tailored cocktails (9)",
+     "balanced cocktails (5)",
+     "welcoming staff (21)",
+     "mixologists (9)",
+     "coral cocktail (2)",
+     "cocktail stories (4)",
+     "cozy space (7)",
+     "secret menu (5)",
+     "porto experience (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Marlindo%201959%20-%20Cocktail%20Bar%20R.%20de%20Tr%C3%A1s%2015%2C%204000-615%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Marlindo%201959%20-%20Cocktail%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（828 条评价）",
+    "Google 4.9 (828 reviews)"
+   ]
+  },
+  {
+   "id": "baobab-craft-beer-bar",
+   "name": "Baobab - craft beer bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Rua do Almada 377, 4000-303 Porto, Portugal",
+   "lat": 41.1503915,
+   "lng": -8.6121423,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "啤酒品鉴",
+     "nameEn": "Beer tasting",
+     "must": true
+    },
+    {
+     "name": "Session IPA",
+     "nameEn": "Crak-Sessioh IPA",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "精酿啤酒精选",
+     "nameEn": "Selection of craft beers",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "精酿啤酒",
+     "nameEn": "Craft beer",
+     "orig": "Pint of Craft Beer",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "精酿艾尔",
+     "nameEn": "Craft ale",
+     "orig": "Craft Ale Craft Beer",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 778,
+    "checked": "2026-12",
+    "topics": [
+     "beer selection (167)",
+     "stouts (11)",
+     "friendly owners (87)",
+     "fridge selection (36)",
+     "IPAs (15)",
+     "friendly staff (146)",
+     "beer tasting (9)",
+     "canned beer (12)",
+     "bottled beers (10)",
+     "taps (29)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Baobab%20-%20craft%20beer%20bar%20Rua%20do%20Almada%20377%2C%204000-303%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Baobab%20-%20craft%20beer%20bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "啤酒品鉴",
+     "nameEn": "Beer tasting",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：啤酒品鉴",
+    "Google reviewers often mention: Beer tasting"
+   ]
+  },
+  {
+   "id": "prova",
+   "name": "Prova",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "葡萄酒吧",
+   "address": "R. de Ferreira Borges 86, 4050-252 Porto, Portugal",
+   "lat": 41.1424958,
+   "lng": -8.6151668,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "冷肉奶酪拼盘",
+     "nameEn": "Meat and cheese board",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "20 年陈白波特",
+     "nameEn": "Andresen 20-year white port",
+     "orig": "Andresen 20yo Vintage White Port",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "绿酒",
+     "nameEn": "Vinho verde",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "凤尾鱼小吐司（4 个）",
+     "nameEn": "Anchovy crostini (4)",
+     "orig": "Anchovy On Crostini 4uni",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Wine bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1192,
+    "checked": "2026-12",
+    "topics": [
+     "knowledgeable staff (275)",
+     "portuguese wines (22)",
+     "jazz music (40)",
+     "cheese selection (21)",
+     "wine recommendations (53)",
+     "outdoor seating (5)",
+     "sommelier (20)",
+     "cheese board (13)",
+     "almond tart (3)",
+     "charcuterie (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Prova%20R.%20de%20Ferreira%20Borges%2086%2C%204050-252%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20Prova"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（1,192 条评价）",
+    "Google 4.8 (1,192 reviews)"
+   ]
+  },
+  {
+   "id": "eddie-s-klub-bar-whisky-bout",
+   "name": "EDDIE.S.KLUB - Bar & Whisky Boutique",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Rua da Lapa 59, 4050-332 Porto, Portugal",
+   "lat": 41.1564685,
+   "lng": -8.6132301,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "威士忌入门",
+     "nameEn": "Whisky basics",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "威士忌姜汁",
+     "nameEn": "Whisky & ginger",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "10 年茶色波特",
+     "nameEn": "10-year tawny port",
+     "orig": "10yo Tawny Port Wine",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "威士忌品鉴",
+     "nameEn": "Whisky tasting",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 351,
+    "checked": "2026-12",
+    "topics": [
+     "knowledgeable staff (90)",
+     "Whisky Basics (22)",
+     "whisky bar (20)",
+     "whiskey tasting (13)",
+     "tasting flights (11)",
+     "cocktails (56)",
+     "whisky selection (115)",
+     "wine selection (10)",
+     "bourbon selection (4)",
+     "whisky tasting (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=EDDIE.S.KLUB%20-%20Bar%20%26%20Whisky%20Boutique%20Rua%20da%20Lapa%2059%2C%204050-332%20Porto%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%A2%E5%B0%94%E5%9B%BE%20EDDIE.S.KLUB%20-%20Bar%20%26%20Whisky%20Boutique"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒",
+    "Google reviewers often mention: Cocktails"
+   ]
+  }
+ ]
+}
