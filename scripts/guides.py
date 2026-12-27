@@ -463,6 +463,17 @@ D = {
  'papanasi': ('奶酪甜甜圈 Papanași', 'Papanași', '🍩', '炸奶酪甜甜圈，配酸奶油和果酱。', 'Fried cheese doughnuts with sour cream and jam.', ['papanași', 'papanasi', 'doughnut', 'donut', '甜甜圈']),
  'balticbeer': ('本地精酿与啤酒馆', 'Local beer halls', '🍺', '东欧啤酒便宜好喝，配下酒小吃如蒜香炸面包。', 'Cheap, good local beer with bar snacks like garlic bread.', ['beer', 'brewery', 'pivnica', 'alus', 'craft', 'pub', '啤酒']),
  'ciorba': ('罗马尼亚酸汤 Ciorbă', 'Ciorbă', '🍲', '微酸的汤，牛肚汤 ciorbă de burtă 最有名。', 'Sour soups, most famously tripe soup.', ['ciorbă', 'ciorba', 'soup', 'tripe', '汤']),
+ 'bosniancoffee': ('波黑咖啡与甜点', 'Bosnian coffee & sweets', '☕', '铜壶煮的浓咖啡，配方糖和土耳其软糖；甜点有果仁蜜饼和酿苹果 tufahija。', 'Copper-pot coffee with lokum; baklava and tufahija.', ['bosnian coffee', 'coffee', 'kafa', 'baklava', 'tufahija', 'lokum', '咖啡']),
+ 'pita_ba': ('波黑卷饼 Pita', 'Burek & pita', '🥧', '螺旋酥皮卷，肉馅叫 burek，奶酪 sirnica，菠菜 zeljanica。', 'Coiled filo pies: burek, sirnica, zeljanica.', ['burek', 'pita', 'sirnica', 'zeljanica', 'krompiruša', '酥饼']),
+ 'begova': ('贝伊汤与波黑家常菜', 'Begova čorba & home cooking', '🍲', '奶油鸡肉秋葵汤，和酿洋葱、葡萄叶卷等家常炖菜。', 'Creamy chicken-okra soup and stuffed vegetables.', ['begova', 'čorba', 'corba', 'dolma', 'japrak', 'klepe', 'stew', '汤']),
+ 'njeguski': ('涅古什火腿与奶酪', 'Njeguši prosciutto & cheese', '🥓', '山区风干火腿配本地奶酪和红酒。', 'Air-dried mountain ham with local cheese and wine.', ['njegu', 'prosciutto', 'pršut', 'prsut', 'cheese', 'ham', '火腿']),
+ 'kotor_fish': ('科托尔湾海鲜', 'Bay of Kotor seafood', '🐟', '炭烤鲜鱼、青口、墨鱼汁烩饭和章鱼。', 'Grilled fish, mussels, black risotto and octopus.', ['fish', 'seafood', 'mussels', 'black risotto', 'octopus', 'squid', '鱼']),
+ 'tavekosi': ('酸奶焗羊肉 Tavë Kosi', 'Tavë kosi & fërgesë', '🍲', '阿尔巴尼亚国菜：羊肉焗酸奶鸡蛋；fërgesë 是红椒番茄奶酪炖菜。', 'Baked lamb in yoghurt; fërgesë pepper-cheese stew.', ['tavë', 'tave', 'kosi', 'fërgesë', 'fergese', 'lamb', '羊肉']),
+ 'byrek': ('阿尔巴尼亚酥饼 Byrek', 'Byrek', '🥧', '酥皮夹菠菜、奶酪或肉，早餐配酸奶。', 'Filo pie with spinach, cheese or meat.', ['byrek', 'burek', 'pie', 'pastry', '酥饼']),
+ 'qofte': ('烤肉丸 Qofte 与烤肉', 'Qofte & grill', '🍖', '香草肉丸和炭烤肉串，配沙拉和酸奶。', 'Herbed meatballs and grilled skewers.', ['qofte', 'qofte', 'grill', 'zgara', 'skewer', 'kebab', '肉丸']),
+ 'meze_cy': ('塞浦路斯开胃菜宴 Meze', 'Cypriot meze', '🫒', '二三十道小菜轮番上：哈罗米、肉串、炖羊肉一路吃到饱。', 'A parade of 20-30 small plates, from halloumi to kleftiko.', ['meze', 'mezze', 'taverna', 'tavern', '开胃菜']),
+ 'halloumi': ('哈罗米奶酪', 'Halloumi', '🧀', '塞浦路斯特产半硬奶酪，煎烤后外焦里韧。', 'Grilled squeaky Cypriot cheese.', ['halloumi', 'hellim', 'cheese', '奶酪']),
+ 'souvla': ('塞浦路斯烤肉 Souvla', 'Souvla & sheftalia', '🍖', '大块炭烤肉串和网油肉肠 sheftalia。', 'Big charcoal skewers and caul-fat sausages.', ['souvla', 'souvlaki', 'sheftalia', 'kleftiko', 'grill', '烤肉']),
  'tordelli': ('卢卡肉馅饺', 'Tordelli lucchesi', '🥟', '肉酱浇的卢卡大饺子。', 'Meat-filled pasta with ragù.', ['tordell', 'tortelli', '饺子']),
  'buccellato': ('茴香葡萄干面包', 'Buccellato', '🍞', '卢卡的环形甜面包。', 'Lucca\'s ring-shaped sweet bread.', ['buccellato', 'taddeucci']),
  'farro': ('斯佩尔特小麦汤', 'Farro soup', '🥣', '加尔法尼亚纳的斯佩尔特小麦汤。', 'Garfagnana spelt soup.', ['farro', 'zuppa di farro', 'spelt', 'garmugia']),
@@ -678,6 +689,13 @@ city('riga', '里加：灰豌豆配培根、黑麦面包、黑香脂酒和中央
 city('vilnius', '维尔纽斯：齐柏林土豆饺、粉红冷汤、馅饼和啤酒小吃。', 'Cepelinai, pink soup, kibinai and beer snacks.', ['cepelinai', 'saltibarsciai', 'kibinai', 'balticbeer'])
 city('sofia', '索非亚：奶酪酥饼、保加利亚沙拉、烤肉肠和酸奶。', 'Banitsa, shopska salad, kebapche and yoghurt.', ['banitsa', 'shopska', 'kebapche', 'meze'])
 city('bucuresti', '小巴黎布加勒斯特：卷心菜卷、烤肉肠、酸汤和奶酪甜甜圈。', 'Sarmale, mici, ciorbă and papanași.', ['sarmale', 'mici', 'ciorba', 'papanasi'])
+city('cluj', '特兰西瓦尼亚首府：卷心菜卷、烤肉肠、酸汤和奶酪甜甜圈。', 'Sarmale, mici, ciorbă and papanași.', ['sarmale', 'mici', 'ciorba', 'papanasi'])
+city('plovdiv', '古城普罗夫迪夫：奶酪酥饼、保加利亚沙拉和烤肉。', 'Banitsa, shopska salad and grill.', ['banitsa', 'shopska', 'kebapche'])
+city('kaunas', '考纳斯：齐柏林土豆饺、粉红冷汤和啤酒小吃。', 'Cepelinai, pink soup and beer snacks.', ['cepelinai', 'saltibarsciai', 'kibinai', 'balticbeer'])
+city('sarajevo', '东西方交汇的萨拉热窝：烤肉肠、卷饼、贝伊汤和波黑咖啡。', 'Ćevapi, burek, begova čorba and Bosnian coffee.', ['cevapi', 'pita_ba', 'begova', 'bosniancoffee'])
+city('kotor', '科托尔湾：海鲜、墨鱼汁烩饭和涅古什火腿。', 'Bay seafood, black risotto and Njeguši ham.', ['kotor_fish', 'njeguski', 'cevapi'])
+city('tirana', '地拉那：酸奶焗羊肉、酥饼、烤肉丸和果子白兰地。', 'Tavë kosi, byrek, qofte and raki.', ['tavekosi', 'byrek', 'qofte'])
+city('limassol', '利马索尔：开胃菜宴、哈罗米、炭烤肉串和海鲜。', 'Meze, halloumi, souvla and seafood.', ['meze_cy', 'halloumi', 'souvla'])
 city('tallinn', '塔林：黑麦面包配鳀鱼、中世纪酒馆、新北欧料理和肉桂面包。', 'Sprat sandwiches, medieval taverns, New Nordic and kringel.', ['kiluleib', 'medieval', 'newnordic_ee', 'kringel'])
 city('tartu', '大学城塔尔图：爱沙尼亚菜、黑麦面包和肉桂面包。', 'Estonian cooking, rye bread and kringel.', ['kiluleib', 'kringel', 'newnordic_ee'])
 city('luxembourg', '卢森堡：烟熏猪颈配蚕豆、面疙瘩和摩泽尔起泡酒。', 'Judd mat Gaardebounen, kniddelen and Moselle crémant.', ['judd', 'kniddelen', 'cremant'])

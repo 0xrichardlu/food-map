@@ -1,0 +1,3171 @@
+{
+ "id": "kotor",
+ "name": "科托尔",
+ "nameEn": "Kotor",
+ "state": "KOT",
+ "country": "ME",
+ "updated": "2026-12-22",
+ "minRating": 4.0,
+ "sources": [
+  "Google Maps",
+  "MICHELIN Guide 2026"
+ ],
+ "shops": [
+  {
+   "id": "konoba-portun",
+   "name": "Konoba Portun",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "168, Donji put, Dobrota, Montenegro",
+   "lat": 42.4449066,
+   "lng": 18.7646277,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鱼汤",
+     "nameEn": "Fish soup",
+     "must": true
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：鱼汤、章鱼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google reviewers often mention: Fish soup, Octopus",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 3410,
+    "checked": "2026-12",
+    "topics": [
+     "fish platter (79)",
+     "fish soup (55)",
+     "sunset view (30)",
+     "apple cake (39)",
+     "octopus (50)",
+     "outdoor seating (5)",
+     "sea view (17)",
+     "grilled octopus (24)",
+     "Black Risotto (39)",
+     "tuna steak (21)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Konoba%20Portun%20168%2C%20Donji%20put%2C%20Dobrota%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Konoba%20Portun"
+   }
+  },
+  {
+   "id": "restaurant-mondo",
+   "name": "Restaurant Mondo",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "Bokeljskih brigada, Kotor 85330, Montenegro",
+   "lat": 42.4324936,
+   "lng": 18.7672173,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "炸鱿鱼",
+     "nameEn": "Calamari",
+     "must": true
+    },
+    {
+     "name": "黑山披萨",
+     "nameEn": "Montenegrin pizza",
+     "orig": "Crnogorska Pizza",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蛤蜊意面",
+     "nameEn": "Pasta vongole",
+     "orig": "Pasta SA Vongolama 400 G",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤鱿鱼",
+     "nameEn": "Grilled squid",
+     "orig": "Lignje Na Žaru 350 G",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "健身鸡胸配蔬菜",
+     "nameEn": "Chicken breast with vegetables",
+     "orig": "Fitnes File Sa Povrćem",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 2979,
+    "checked": "2026-12",
+    "topics": [
+     "seafood platter (36)",
+     "cevapi (29)",
+     "sea view (20)",
+     "live music (44)",
+     "risotto (52)",
+     "calamari (31)",
+     "view of the bay (8)",
+     "sunset view (5)",
+     "grilled octopus (9)",
+     "tuna steak (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Mondo%20Bokeljskih%20brigada%2C%20Kotor%2085330%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Restaurant%20Mondo"
+   },
+   "dishesTopic": [
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "炸鱿鱼",
+     "nameEn": "Calamari",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烩饭、炸鱿鱼",
+    "Google reviewers often mention: Risotto, Calamari"
+   ]
+  },
+  {
+   "id": "restaurant-city",
+   "name": "Restaurant City",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "Family restaurant",
+   "address": "Unnamed Road, Kotor, Montenegro",
+   "lat": 42.4245499,
+   "lng": 18.7711199,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": true
+    },
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "炸鱿鱼",
+     "nameEn": "Calamari",
+     "must": false
+    },
+    {
+     "name": "海鲜",
+     "nameEn": "Seafood",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：青口贝、烩饭、炸鱿鱼",
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Family",
+    "note": "Google reviewers often mention: Mussels, Risotto, Calamari",
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 3252,
+    "checked": "2026-12",
+    "topics": [
+     "mussels (51)",
+     "fish plate (44)",
+     "live music (46)",
+     "risotto (67)",
+     "calamari (42)",
+     "prawns (13)",
+     "seafood (27)",
+     "black risotto (7)",
+     "cash only (9)",
+     "terrace (18)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20City%20Unnamed%20Road%2C%20Kotor%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Restaurant%20City"
+   }
+  },
+  {
+   "id": "mediterranean-nights",
+   "name": "Mediterranean Nights",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "地中海菜",
+   "address": "45 Jadranska magistrala, Muo, Montenegro",
+   "lat": 42.4294493,
+   "lng": 18.7578557,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：布拉塔奶酪",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mediterranean",
+    "note": "Google reviewers often mention: Burrata",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 412,
+    "checked": "2026-12",
+    "topics": [
+     "saffron shrimp risotto (5)",
+     "filet mignon (5)",
+     "stunning view (8)",
+     "burrata (5)",
+     "seafood risotto (4)",
+     "grilled calamari (4)",
+     "seafood pasta (3)",
+     "chicken gorgonzola (2)",
+     "pork neck (2)",
+     "fish plate (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mediterranean%20Nights%2045%20Jadranska%20magistrala%2C%20Muo%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Mediterranean%20Nights"
+   }
+  },
+  {
+   "id": "konoba-timun",
+   "name": "Konoba Timun",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "海鲜",
+   "address": "181 E65, Dobrota, Montenegro",
+   "lat": 42.4495958,
+   "lng": 18.7651286,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鱼汤",
+     "nameEn": "Fish soup",
+     "must": true
+    },
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": true
+    },
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：鱼汤、青口贝、烩饭",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Seafood",
+    "note": "Google reviewers often mention: Fish soup, Mussels, Risotto",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 661,
+    "checked": "2026-12",
+    "topics": [
+     "octopus salad (10)",
+     "sea bass (5)",
+     "terrace seating (4)",
+     "fish soup (26)",
+     "mussels (20)",
+     "prawn carpaccio (6)",
+     "Grilled Octopus with Side Vegetables (10)",
+     "risotto (24)",
+     "swordfish (5)",
+     "tuna steak (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Konoba%20Timun%20181%20E65%2C%20Dobrota%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Konoba%20Timun"
+   }
+  },
+  {
+   "id": "the-drunken-sailor",
+   "name": "The Drunken Sailor",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "海鲜",
+   "address": "Stari grad 343, Kotor 85330, Montenegro",
+   "lat": 42.4248277,
+   "lng": 18.7719339,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "鱼肉汉堡",
+     "nameEn": "Fish burger",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸鱿鱼和鱼薯条",
+     "nameEn": "Calamari and fish chips",
+     "orig": "Fried Calamari and Fish Chips",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "天妇罗虾",
+     "nameEn": "Tempura shrimp",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "面包糠炸虾配薯条",
+     "nameEn": "Panko prawns",
+     "orig": "Panko Prawns with Chips",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Seafood",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 228,
+    "checked": "2026-12",
+    "topics": [
+     "tuna tacos (12)",
+     "fish tacos (21)",
+     "tempura fish (6)",
+     "fish burger (7)",
+     "risotto (11)",
+     "shaded patio (3)",
+     "aglio olio (2)",
+     "tuna steak (2)",
+     "shrimp pasta (2)",
+     "fried calamari (12)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=The%20Drunken%20Sailor%20Stari%20grad%20343%2C%20Kotor%2085330%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20The%20Drunken%20Sailor"
+   },
+   "dishesTopic": [
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烩饭",
+    "Google reviewers often mention: Risotto"
+   ]
+  },
+  {
+   "id": "konoba-scala-santa",
+   "name": "Konoba Scala Santa",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "Salad Square, Kotor 85330, Montenegro",
+   "lat": 42.4236679,
+   "lng": 18.7715089,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    },
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": true
+    },
+    {
+     "name": "烤章鱼",
+     "nameEn": "Grilled Octopus",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鱼汤",
+     "nameEn": "Fish Soup",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "传统青口",
+     "nameEn": "Mussels",
+     "orig": "Mussels in Traditional",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "帕玛森墨鱼汁烩饭",
+     "nameEn": "Black risotto",
+     "orig": "Black Risotto with Parmesan Cheese",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 2426,
+    "checked": "2026-12",
+    "topics": [
+     "seafood platter (61)",
+     "octopus (111)",
+     "live music (45)",
+     "mussels (69)",
+     "grilled squid (36)",
+     "outdoor seating (21)",
+     "black risotto (34)",
+     "fish soup (29)",
+     "shrimp pasta (21)",
+     "fish carpaccio (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Konoba%20Scala%20Santa%20Salad%20Square%2C%20Kotor%2085330%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Konoba%20Scala%20Santa"
+   },
+   "dishesTopic": [
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    },
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": true
+    },
+    {
+     "name": "鱼汤",
+     "nameEn": "Fish soup",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：章鱼、青口贝、鱼汤",
+    "Google reviewers often mention: Octopus, Mussels, Fish soup"
+   ]
+  },
+  {
+   "id": "ombra-restaurant",
+   "name": "Ombra Restaurant",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "海鲜",
+   "address": "Stari Grad 374, Kotor 85339, Montenegro",
+   "lat": 42.4251312,
+   "lng": 18.7703878,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "纯素披萨",
+     "nameEn": "Vegan pizza",
+     "must": true
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：纯素披萨、章鱼",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Seafood",
+    "note": "Google reviewers often mention: Vegan pizza, Octopus",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 1753,
+    "checked": "2026-12",
+    "topics": [
+     "Complimentary Turkish coffee (55)",
+     "vegan options (117)",
+     "live music (26)",
+     "vegan pizza (32)",
+     "seafood risotto (13)",
+     "outdoor seating (9)",
+     "vegan sandwich (12)",
+     "secret garden (7)",
+     "octopus (14)",
+     "pork shank (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ombra%20Restaurant%20Stari%20Grad%20374%2C%20Kotor%2085339%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Ombra%20Restaurant"
+   }
+  },
+  {
+   "id": "restaurant-prun",
+   "name": "Restaurant PRŽUN",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "地中海菜",
+   "address": "Stari grad 397, Kotor 85330, Montenegro",
+   "lat": 42.4248247,
+   "lng": 18.7719524,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "柠檬蒸青口",
+     "nameEn": "Steamed mussels",
+     "orig": "Steamed Mussels with Lemon Wedges",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "双人鱼拼",
+     "nameEn": "Fish platter for two",
+     "orig": "Fish Plate for 2 Persons",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "青口意面",
+     "nameEn": "Spaghetti with mussels",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "IPA 精酿",
+     "nameEn": "IPA",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mediterranean",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 1414,
+    "checked": "2026-12",
+    "topics": [
+     "limoncello (17)",
+     "prosciutto (16)",
+     "happy hour (6)",
+     "sea bream (17)",
+     "seafood carbonara (10)",
+     "outdoor seating (9)",
+     "IPA (10)",
+     "mussels (26)",
+     "seafood risotto (9)",
+     "minestrone soup (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20PR%C5%BDUN%20Stari%20grad%20397%2C%20Kotor%2085330%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Restaurant%20PR%C5%BDUN"
+   },
+   "dishesTopic": [
+    {
+     "name": "IPA 精酿",
+     "nameEn": "IPA",
+     "must": true
+    },
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：IPA 精酿、青口贝",
+    "Google reviewers often mention: IPA, Mussels"
+   ]
+  },
+  {
+   "id": "restoran-cesarica",
+   "name": "Restoran Cesarica",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "stari grad 375, Kotor 85330, Montenegro",
+   "lat": 42.4253573,
+   "lng": 18.7708848,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": true
+    },
+    {
+     "name": "鱼汤",
+     "nameEn": "Fish soup",
+     "must": true
+    },
+    {
+     "name": "烤章鱼",
+     "nameEn": "Grilled Octopus",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "墨鱼汁烩饭",
+     "nameEn": "Black risotto",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "双人拼盘",
+     "nameEn": "Platter for two",
+     "orig": "Cesarica-Plata for Two People",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "白酒青口",
+     "nameEn": "Mussels in wine sauce",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 1274,
+    "checked": "2026-12",
+    "topics": [
+     "seafood pasta (12)",
+     "stuffed squid (47)",
+     "outdoor seating (13)",
+     "black risotto (35)",
+     "mussels (41)",
+     "sea bass (35)",
+     "fish soup (38)",
+     "fresh fish (36)",
+     "sea bream (17)",
+     "Grilled Octopus (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restoran%20Cesarica%20stari%20grad%20375%2C%20Kotor%2085330%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Restoran%20Cesarica"
+   },
+   "dishesTopic": [
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": true
+    },
+    {
+     "name": "鱼汤",
+     "nameEn": "Fish soup",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：青口贝、鱼汤",
+    "Google reviewers often mention: Mussels, Fish soup"
+   ]
+  },
+  {
+   "id": "lav-gastro-bar",
+   "name": "Lav Gastro Bar",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "地中海菜",
+   "address": "Kotor, Montenegro",
+   "lat": 42.4269996,
+   "lng": 18.768959,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "卡邦尼意面",
+     "nameEn": "Carbonara",
+     "must": true
+    },
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "玛格丽特披萨",
+     "nameEn": "Pizza Margherita",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：卡邦尼意面、烩饭、玛格丽特披萨",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mediterranean",
+    "note": "Google reviewers often mention: Carbonara, Risotto, Pizza Margherita",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 1240,
+    "checked": "2026-12",
+    "topics": [
+     "carbonara (11)",
+     "outdoor seating (3)",
+     "seafood pasta (6)",
+     "risotto (20)",
+     "local wine (2)",
+     "pizza montenegro (3)",
+     "pizza diavolo (2)",
+     "turkish coffee (4)",
+     "octopus salad (2)",
+     "Pizza Margherita (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Lav%20Gastro%20Bar%20Kotor%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Lav%20Gastro%20Bar"
+   }
+  },
+  {
+   "id": "konoba-vila-marija-prcanj",
+   "name": "Konoba Vila Marija Prcanj",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "海鲜",
+   "address": "Prcanj 148, Kotor/Prcanj 85335, Montenegro",
+   "lat": 42.4559367,
+   "lng": 18.7468798,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "土豆团子 Gnocchi",
+     "nameEn": "Gnocchi",
+     "must": true
+    },
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：土豆团子 Gnocchi、烩饭",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Seafood",
+    "note": "Google reviewers often mention: Gnocchi, Risotto",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 1214,
+    "checked": "2026-12",
+    "topics": [
+     "grilled squid (7)",
+     "bay view (12)",
+     "gnocchi (16)",
+     "pasta carbonara (8)",
+     "sunset view (6)",
+     "sea bass pasta (5)",
+     "bruschetta (10)",
+     "idyllic setting (5)",
+     "risotto (20)",
+     "live music (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Konoba%20Vila%20Marija%20Prcanj%20Prcanj%20148%2C%20Kotor/Prcanj%2085335%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Konoba%20Vila%20Marija%20Prcanj"
+   }
+  },
+  {
+   "id": "sorriso-restaurant-kotor",
+   "name": "Sorriso Restaurant Kotor",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "美食酒馆 Gastropub",
+   "address": "Put I Bokeljske Brigade, Kotor 85330, Montenegro",
+   "lat": 42.4361053,
+   "lng": 18.7651749,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": false
+    },
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": false
+    },
+    {
+     "name": "培根蛋酱意面",
+     "nameEn": "Spaghetti Carbonara",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤虾",
+     "nameEn": "Grilled prawns",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "墨鱼汁烩饭",
+     "nameEn": "Black risotto",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼鞑靼",
+     "nameEn": "Tuna Tartare",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Gastropub",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 130,
+    "checked": "2026-12",
+    "topics": [
+     "seaside views (3)",
+     "capricciosa pizza (2)",
+     "risotto (6)",
+     "cuttlefish (2)",
+     "Spaghetti Carbonara (3)",
+     "promenade location (2)",
+     "mountain view (2)",
+     "mussels (2)",
+     "caesar salad (2)",
+     "sunset (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sorriso%20Restaurant%20Kotor%20Put%20I%20Bokeljske%20Brigade%2C%20Kotor%2085330%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Sorriso%20Restaurant%20Kotor"
+   },
+   "dishesTopic": [
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": false
+    },
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烩饭、青口贝",
+    "Google reviewers often mention: Risotto, Mussels"
+   ]
+  },
+  {
+   "id": "bbq-tanjga",
+   "name": "BBQ Tanjga",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "牛排馆",
+   "address": "E65, Kotor, Montenegro",
+   "lat": 42.4218951,
+   "lng": 18.7703894,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "烤肉",
+     "nameEn": "Bbq",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：烤肉",
+   "warn": "高峰要等位",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chophouse",
+    "note": "Google reviewers often mention: Bbq",
+    "warn": "Expect a wait at peak times",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 8565,
+    "checked": "2026-12",
+    "topics": [
+     "Fresh Raw Meat Selection (131)",
+     "cevapi (81)",
+     "outdoor seating (48)",
+     "wait time (362)",
+     "portions (770)",
+     "ribeye steak (45)",
+     "meat platter (38)",
+     "T-bone steak (36)",
+     "mixed grill (59)",
+     "bbq (176)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=BBQ%20Tanjga%20E65%2C%20Kotor%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20BBQ%20Tanjga"
+   }
+  },
+  {
+   "id": "restoran-atrium",
+   "name": "Restoran Atrium",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "266 1 sprat, Kotor, Montenegro",
+   "lat": 42.4228732,
+   "lng": 18.7719525,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "冬阴功",
+     "nameEn": "Tom Yum",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：冬阴功",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": "Google reviewers often mention: Tom Yum",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 936,
+    "checked": "2026-12",
+    "topics": [
+     "tuna tartare (20)",
+     "Chocolate Fondant Au Chocolat (9)",
+     "outdoor seating (3)",
+     "chicken schnitzel (9)",
+     "blue cheese mussels (7)",
+     "burrata salad (8)",
+     "salmon ceviche (5)",
+     "mushroom risotto (5)",
+     "Tom Yum (8)",
+     "seafood risotto (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restoran%20Atrium%20266%201%20sprat%2C%20Kotor%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Restoran%20Atrium"
+   }
+  },
+  {
+   "id": "pizza-di-tom",
+   "name": "PIZZA DI TOM",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "披萨",
+   "address": "Dobrota 85330, Montenegro",
+   "lat": 42.4342726,
+   "lng": 18.768202,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "生火腿芝麻菜披萨",
+     "nameEn": "Prosciutto pizza",
+     "orig": "Prosciutto Pizza with Fresh Arugula",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "披萨",
+     "nameEn": "Pizza",
+     "orig": "Pizza Di",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "辣肠披萨",
+     "nameEn": "Pepperoni pizza",
+     "orig": "Spicy Pepperoni Pizza",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意式提拉米苏",
+     "nameEn": "Tiramisù",
+     "orig": "Klasyczne Włoskie Tiramisu Z Kakao",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pizza",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 706,
+    "checked": "2026-12",
+    "topics": [
+     "neapolitan pizza (10)",
+     "tiramisu (17)",
+     "margarita pizza (9)",
+     "spicy pizza (6)",
+     "Prosciutto Pizza with Fresh Arugula (2)",
+     "4-cheese pizza (4)",
+     "friendly chef (8)",
+     "free beer (2)",
+     "perfect crust (2)",
+     "thin crust pizza (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=PIZZA%20DI%20TOM%20Dobrota%2085330%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20PIZZA%20DI%20TOM"
+   },
+   "dishesTopic": [
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：那不勒斯披萨、提拉米苏",
+    "Google reviewers often mention: Neapolitan pizza, Tiramisu"
+   ]
+  },
+  {
+   "id": "incontro-bar-food",
+   "name": "INCONTRO BAR & FOOD",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "披萨",
+   "address": "Škaljari 46, 85330, Montenegro",
+   "lat": 42.415,
+   "lng": 18.7676483,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "卡邦尼意面",
+     "nameEn": "Carbonara",
+     "must": true
+    },
+    {
+     "name": "意式肉肠披萨",
+     "nameEn": "Mortadella pizza",
+     "orig": "Pizza Mortadella 500g",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "辣汉堡",
+     "nameEn": "Spicy burger",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黑山披萨",
+     "nameEn": "Pizza Montenegro",
+     "orig": "Pizza Montenegro 500g",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pizza",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1015,
+    "checked": "2026-12",
+    "topics": [
+     "pizza montenegro (12)",
+     "cats (60)",
+     "pesto pasta (6)",
+     "portion size (35)",
+     "truffle burger (3)",
+     "Caprese Salad (3)",
+     "carbonara (14)",
+     "rakija (2)",
+     "pleasant terrace (2)",
+     "vegetarian options (11)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=INCONTRO%20BAR%20%26%20FOOD%20%C5%A0kaljari%2046%2C%2085330%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20INCONTRO%20BAR%20%26%20FOOD"
+   },
+   "dishesTopic": [
+    {
+     "name": "卡邦尼意面",
+     "nameEn": "Carbonara",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：卡邦尼意面",
+    "Google reviewers often mention: Carbonara"
+   ]
+  },
+  {
+   "id": "marenda-steak-house",
+   "name": "Marenda Steak House",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Lunch restaurant",
+   "address": "232 Put prvoborca, Kotor 85330, Montenegro",
+   "lat": 42.4211523,
+   "lng": 18.7701614,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    },
+    {
+     "name": "肋排",
+     "nameEn": "Ribs",
+     "must": true
+    },
+    {
+     "name": "红屋牛排",
+     "nameEn": "Porterhouse Steak",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉拼配薯条",
+     "nameEn": "Mixed grill with fries",
+     "orig": "Plateau De Grillades Et Frites",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "干式熟成牛肉汉堡",
+     "nameEn": "Dry-aged burger",
+     "orig": "Dry Aged Beef Burger",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "干式熟成汉堡",
+     "nameEn": "Dry-aged burger",
+     "orig": "Dry Aged Burger",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Lunch",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 2303,
+    "checked": "2026-12",
+    "topics": [
+     "ribeye steak (42)",
+     "outdoor seating (9)",
+     "porterhouse steak (31)",
+     "burger (64)",
+     "ribs (22)",
+     "mixed grill (14)",
+     "cevapi (7)",
+     "beef tenderloin (10)",
+     "Montenegro steak (6)",
+     "grilled vegetables (12)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Marenda%20Steak%20House%20232%20Put%20prvoborca%2C%20Kotor%2085330%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Marenda%20Steak%20House"
+   },
+   "dishesTopic": [
+    {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "must": true
+    },
+    {
+     "name": "肋排",
+     "nameEn": "Ribs",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：汉堡、肋排",
+    "Google reviewers often mention: Burger, Ribs"
+   ]
+  },
+  {
+   "id": "trattoria-karampana",
+   "name": "Trattoria Karampana",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "Kotor 85330, Montenegro",
+   "lat": 42.4251318,
+   "lng": 18.7711503,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "肉酱面疙瘩",
+     "nameEn": "Gnocchi bolognese",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌意面",
+     "nameEn": "Pasta",
+     "orig": "Pasta Rafinata",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪拼盘",
+     "nameEn": "Cheese platter",
+     "must": false
+    },
+    {
+     "name": "生火腿芝麻菜披萨",
+     "nameEn": "Prosciutto pizza",
+     "orig": "Prosciutto Pizza with Arugula Topp",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "罗勒蘑菇宽面",
+     "nameEn": "Mushroom tagliatelle",
+     "orig": "Mushroom Tagliatelle with Basil",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 2039,
+    "checked": "2026-12",
+    "topics": [
+     "Milka (121)",
+     "black pasta (11)",
+     "outdoor seating (18)",
+     "steak sandwich (7)",
+     "alissan (6)",
+     "cheese platter (7)",
+     "seafood pasta (9)",
+     "funny staff (19)",
+     "montenegrin platter (3)",
+     "pasta forest (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Trattoria%20Karampana%20Kotor%2085330%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Trattoria%20Karampana"
+   },
+   "dishesTopic": [
+    {
+     "name": "奶酪拼盘",
+     "nameEn": "Cheese platter",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：奶酪拼盘",
+    "Google reviewers often mention: Cheese platter"
+   ]
+  },
+  {
+   "id": "picasso-pizzeria",
+   "name": "Picasso Pizzeria",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "快餐",
+   "address": "Riva, Sea Gate, Kotor 85330, Montenegro",
+   "lat": 42.4244034,
+   "lng": 18.7697634,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "披萨",
+     "nameEn": "Pizza",
+     "must": true
+    },
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": false
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": false
+    },
+    {
+     "name": "披萨三明治",
+     "nameEn": "Pizza sandwich",
+     "orig": "Pizzasandwich",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "玛格丽特披萨",
+     "nameEn": "Margherita pizza",
+     "orig": "Pizza Margarita",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Fast food",
+    "note": null,
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 347,
+    "checked": "2026-12",
+    "topics": [
+     "mini pancakes (13)",
+     "pizza (103)",
+     "dutch mini pancakes (7)",
+     "fresh pizza (7)",
+     "neapolitan pizza (4)",
+     "chicken sandwich (7)",
+     "Capricciosa pizza (3)",
+     "pizza dough (3)",
+     "cash only (3)",
+     "sandwiches (17)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Picasso%20Pizzeria%20Riva%2C%20Sea%20Gate%2C%20Kotor%2085330%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Picasso%20Pizzeria"
+   },
+   "dishesTopic": [
+    {
+     "name": "披萨",
+     "nameEn": "Pizza",
+     "must": true
+    },
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": false
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：披萨、那不勒斯披萨、三明治",
+    "Google reviewers often mention: Pizza, Neapolitan pizza, Sandwiches"
+   ]
+  },
+  {
+   "id": "spaghetti-wine-bar",
+   "name": "SPAGHETTI & WINE BAR",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "Стари гред 364, Kotor, Montenegro",
+   "lat": 42.4244546,
+   "lng": 18.7703081,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.6 分（869 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": "Google 4.6 (869 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 869,
+    "checked": "2026-12",
+    "topics": [
+     "fresh pasta (58)",
+     "Grana Padano pasta (20)",
+     "chicken pesto (20)",
+     "homemade pasta (26)",
+     "gamberi pasta (8)",
+     "pasta al dente (9)",
+     "bolognese (26)",
+     "amatriciana (6)",
+     "tomato and basil (3)",
+     "wine tasting (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=SPAGHETTI%20%26%20WINE%20BAR%20%D0%A1%D1%82%D0%B0%D1%80%D0%B8%20%D0%B3%D1%80%D0%B5%D0%B4%20364%2C%20Kotor%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20SPAGHETTI%20%26%20WINE%20BAR"
+   }
+  },
+  {
+   "id": "osteria-grano",
+   "name": "Osteria Grano",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "shopping center Butiko, Radanovici, Kotor, Montenegro",
+   "lat": 42.3860965,
+   "lng": 18.7423582,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "自制冰淇淋",
+     "nameEn": "Homemade ice cream",
+     "must": false
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Lemonades",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：自制冰淇淋、自制柠檬水",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": "Google reviewers often mention: Homemade ice cream, Lemonades",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 395,
+    "checked": "2026-12",
+    "topics": [
+     "oxtail (8)",
+     "pistachio tiramisu (5)",
+     "osso bucco (3)",
+     "kids' play area (4)",
+     "homemade ice cream (3)",
+     "lazy vareniki (2)",
+     "lemonades (4)",
+     "bone marrow (2)",
+     "beef liver (2)",
+     "T-bone steak (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Osteria%20Grano%20shopping%20center%20Butiko%2C%20Radanovici%2C%20Kotor%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Osteria%20Grano"
+   }
+  },
+  {
+   "id": "boutique-hotel-astoria",
+   "name": "Boutique Hotel Astoria",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "餐厅",
+   "address": "Trg od pošte, Kotor, Montenegro",
+   "lat": 42.4241827,
+   "lng": 18.7705352,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.5 分（1,146 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google 4.5 (1,146 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 1146,
+    "checked": "2026-12",
+    "topics": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Boutique%20Hotel%20Astoria%20Trg%20od%20po%C5%A1te%2C%20Kotor%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Boutique%20Hotel%20Astoria"
+   }
+  },
+  {
+   "id": "cave-coffee-specialty",
+   "name": "CAVE Coffee Specialty",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡店",
+   "address": "Square Mata Petrovića, Kotor, Montenegro",
+   "lat": 42.4277485,
+   "lng": 18.7701551,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "精品咖啡",
+     "nameEn": "Specialty coffee",
+     "must": true
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": false
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：精品咖啡、抹茶、Flat White",
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": "Google reviewers often mention: Specialty coffee, Matcha, Flat white",
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1129,
+    "checked": "2026-12",
+    "topics": [
+     "creme brulee latte (12)",
+     "specialty coffee (44)",
+     "matcha (38)",
+     "cash only (13)",
+     "popcorn latte (7)",
+     "flat white (10)",
+     "iced latte (20)",
+     "bumble coffee (6)",
+     "cappuccino (23)",
+     "Raf coffee (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=CAVE%20Coffee%20Specialty%20Square%20Mata%20Petrovi%C4%87a%2C%20Kotor%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20CAVE%20Coffee%20Specialty"
+   }
+  },
+  {
+   "id": "donkey-kotor",
+   "name": "Donkey Kotor",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "Art cafe",
+   "address": "368, Kotor 85330, Montenegro",
+   "lat": 42.4248052,
+   "lng": 18.7707683,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "能多益甜点",
+     "nameEn": "Nutella",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "冰拿铁",
+     "nameEn": "Iced Latte",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冰美式",
+     "nameEn": "Iced Americano",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "西班牙拿铁",
+     "nameEn": "Spanish latte",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Art cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 823,
+    "checked": "2026-12",
+    "topics": [
+     "frozen banana (24)",
+     "cheesecake (13)",
+     "strawberry with chocolate (8)",
+     "strawberries (31)",
+     "crepe (21)",
+     "kind staff (25)",
+     "belgian chocolate (3)",
+     "fresh orange juice (3)",
+     "sweet treats (6)",
+     "ice chocolate drink (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Donkey%20Kotor%20368%2C%20Kotor%2085330%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Donkey%20Kotor"
+   },
+   "dishesTopic": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：芝士蛋糕",
+    "Google reviewers often mention: Cheesecake"
+   ]
+  },
+  {
+   "id": "sandrela-pekara-bakery",
+   "name": "Sandrela Pekara / Bakery",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "面包房",
+   "address": "Jadranska 76, Dobrota 85330, Montenegro",
+   "lat": 42.4381587,
+   "lng": 18.7659214,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "巴尔干肉馅酥饼 Burek",
+     "nameEn": "Burek",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "奶油酥",
+     "nameEn": "Krempita",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "苹果卷",
+     "nameEn": "Strudel",
+     "must": false
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bakery",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 764,
+    "checked": "2026-12",
+    "topics": [
+     "burek (76)",
+     "Krempita (40)",
+     "croissants (33)",
+     "strudel (20)",
+     "Trileçe (6)",
+     "sandwiches (50)",
+     "fresh bread (16)",
+     "spinach börek (4)",
+     "friendly staff (87)",
+     "pistachio croissant (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sandrela%20Pekara%20/%20Bakery%20Jadranska%2076%2C%20Dobrota%2085330%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Sandrela%20Pekara%20/%20Bakery"
+   },
+   "dishesTopic": [
+    {
+     "name": "巴尔干肉馅酥饼 Burek",
+     "nameEn": "Burek",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "苹果卷",
+     "nameEn": "Strudel",
+     "must": false
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": false
+    },
+    {
+     "name": "开心果可颂",
+     "nameEn": "Pistachio croissant",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：巴尔干肉馅酥饼 Burek、可颂、苹果卷",
+    "Google reviewers often mention: Burek, Croissants, Strudel"
+   ]
+  },
+  {
+   "id": "patisserie-by-wine-house",
+   "name": "Patisserie by Wine House",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡店",
+   "address": "Stari grad 488, Kotor 85330, Montenegro",
+   "lat": 42.4253865,
+   "lng": 18.7718785,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "挞",
+     "nameEn": "Tarts",
+     "must": false
+    },
+    {
+     "name": "浓缩咖啡马天尼",
+     "nameEn": "Espresso martini",
+     "must": false
+    },
+    {
+     "name": "浓缩咖啡果昔碗",
+     "nameEn": "Smoothie bowl",
+     "orig": "Espresso Smoothie Bowl",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "双份意式浓缩",
+     "nameEn": "Double Espresso",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 731,
+    "checked": "2026-12",
+    "topics": [
+     "croissants (104)",
+     "tiramisu (22)",
+     "outdoor seating (5)",
+     "tarts (51)",
+     "lemon tart (12)",
+     "people watching (5)",
+     "Krempita (11)",
+     "cocktails (71)",
+     "espresso martini (9)",
+     "lemon meringue pie (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Patisserie%20by%20Wine%20House%20Stari%20grad%20488%2C%20Kotor%2085330%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Patisserie%20by%20Wine%20House"
+   },
+   "dishesTopic": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "挞",
+     "nameEn": "Tarts",
+     "must": false
+    },
+    {
+     "name": "浓缩咖啡马天尼",
+     "nameEn": "Espresso martini",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可颂、提拉米苏、挞",
+    "Google reviewers often mention: Croissants, Tiramisu, Tarts"
+   ]
+  },
+  {
+   "id": "niente-cafe-bar",
+   "name": "Niente Cafe Bar",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡店",
+   "address": "Stari grad 266, Kotor, Montenegro",
+   "lat": 42.4231076,
+   "lng": 18.7717975,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "冰淇淋",
+     "nameEn": "Ice cream",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：冰淇淋",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": "Google reviewers often mention: Ice cream",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 430,
+    "checked": "2026-12",
+    "topics": [
+     "ice cream (81)",
+     "turkish coffee (6)",
+     "people watching (8)",
+     "cocktails (36)",
+     "friendly owner (27)",
+     "outdoor seating (3)",
+     "Krempita (3)",
+     "Snickers gelato (2)",
+     "Aperol Spritz (2)",
+     "not sour (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Niente%20Cafe%20Bar%20Stari%20grad%20266%2C%20Kotor%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Niente%20Cafe%20Bar"
+   }
+  },
+  {
+   "id": "perch-gelateria",
+   "name": "Perchè Gelateria",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "冰淇淋店",
+   "address": "Old town 476, Kotor 85339, Montenegro",
+   "lat": 42.4258077,
+   "lng": 18.7714056,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.7 分（332 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ice cream shop",
+    "note": "Google 4.7 (332 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 332,
+    "checked": "2026-12",
+    "topics": [
+     "Krempita (21)",
+     "dark chocolate gelato (16)",
+     "pistachio gelato (14)",
+     "walnut and fig gelato (7)",
+     "lemon and mint (14)",
+     "milk gianduja gelato (4)",
+     "gluten free cones (5)",
+     "pistachio premium (4)",
+     "hazelnut gelato (2)",
+     "homemade gelato (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Perch%C3%A8%20Gelateria%20Old%20town%20476%2C%20Kotor%2085339%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Perch%C3%A8%20Gelateria"
+   }
+  },
+  {
+   "id": "small-talks",
+   "name": "Small Talks",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡店",
+   "address": "Put Prvoborca, Kotor 85330, Montenegro",
+   "lat": 42.421417,
+   "lng": 18.7699343,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "班尼迪克蛋",
+     "nameEn": "Eggs Benedict",
+     "must": true
+    },
+    {
+     "name": "馥芮白",
+     "nameEn": "Flat white",
+     "orig": "Flat White Mit Latte Art",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼班尼迪克蛋",
+     "nameEn": "Salmon Benedict",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "意式烤面包",
+     "nameEn": "Bruschetta",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "番茄炖蛋 Shakshuka",
+     "nameEn": "Shakshuka",
+     "must": false
+    },
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon roll",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 700,
+    "checked": "2026-12",
+    "topics": [
+     "shakshuka (7)",
+     "Eggs Benedict (13)",
+     "mountain view (9)",
+     "cinnamon roll (8)",
+     "friendly staff (115)",
+     "people watching (5)",
+     "outdoor seating (3)",
+     "croissant (9)",
+     "salmon benedict (6)",
+     "flat white (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Small%20Talks%20Put%20Prvoborca%2C%20Kotor%2085330%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Small%20Talks"
+   },
+   "dishesTopic": [
+    {
+     "name": "番茄炖蛋 Shakshuka",
+     "nameEn": "Shakshuka",
+     "must": false
+    },
+    {
+     "name": "班尼迪克蛋",
+     "nameEn": "Eggs Benedict",
+     "must": true
+    },
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon roll",
+     "must": false
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": false
+    },
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：番茄炖蛋 Shakshuka、班尼迪克蛋、肉桂卷",
+    "Google reviewers often mention: Shakshuka, Eggs Benedict, Cinnamon roll"
+   ]
+  },
+  {
+   "id": "tendita-bakery",
+   "name": "Tendita Bakery",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "面包房",
+   "address": "Dobrota 55, 85330, Montenegro",
+   "lat": 42.4352216,
+   "lng": 18.7681723,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "甜点",
+     "nameEn": "Desserts",
+     "must": true
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": false
+    },
+    {
+     "name": "水果可颂配拿铁",
+     "nameEn": "Fruit croissant",
+     "orig": "Fruit Croissant with Latte",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "抹茶泡芙",
+     "nameEn": "Matcha cream puff",
+     "orig": "Matcha Cream Puff Pastry",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "开心果覆盆子泡芙",
+     "nameEn": "Cream puff",
+     "orig": "Pistachio and Raspberry Cream Puff",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bakery",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 104,
+    "checked": "2026-12",
+    "topics": [
+     "desserts (16)",
+     "pistachio princess krofna (3)",
+     "coziness (5)",
+     "cream puff (3)",
+     "cheesecake (5)",
+     "croissant (4)",
+     "wide variety of desserts (2)",
+     "friendly waiter (3)",
+     "friendly staff (21)",
+     "busy with locals (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Tendita%20Bakery%20Dobrota%2055%2C%2085330%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Tendita%20Bakery"
+   },
+   "dishesTopic": [
+    {
+     "name": "甜点",
+     "nameEn": "Desserts",
+     "must": true
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：甜点、芝士蛋糕、可颂",
+    "Google reviewers often mention: Desserts, Cheesecake, Croissant"
+   ]
+  },
+  {
+   "id": "platanus",
+   "name": "Platanus",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "创意料理",
+   "address": "Put Bokeljskih Brigada, Dobrota 85330, Montenegro",
+   "lat": 42.4358889,
+   "lng": 18.7652724,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "土豆团子 Gnocchi",
+     "nameEn": "Gnocchi",
+     "must": true
+    },
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "海鲈鱼",
+     "nameEn": "Sea bass",
+     "orig": "Sea Bass With",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鱿鱼",
+     "nameEn": "Squid",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉汉堡",
+     "nameEn": "Beef Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Eclectic",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 1815,
+    "checked": "2026-12",
+    "topics": [
+     "gnocchi (11)",
+     "sea bass (21)",
+     "bay view (7)",
+     "view of kotor bay (3)",
+     "bruschetta (13)",
+     "risotto (24)",
+     "croissants (13)",
+     "live music (14)",
+     "Dubai tart (4)",
+     "eggs benedict (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Platanus%20Put%20Bokeljskih%20Brigada%2C%20Dobrota%2085330%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Platanus"
+   },
+   "dishesTopic": [
+    {
+     "name": "土豆团子 Gnocchi",
+     "nameEn": "Gnocchi",
+     "must": true
+    },
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": false
+    },
+    {
+     "name": "班尼迪克蛋",
+     "nameEn": "Eggs benedict",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：土豆团子 Gnocchi、烩饭、可颂",
+    "Google reviewers often mention: Gnocchi, Risotto, Croissants"
+   ]
+  },
+  {
+   "id": "la-rotta-focaccia-bar",
+   "name": "La Rotta - Focaccia Bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "三明治店",
+   "address": "Stari grad 412, Kotor 85330, Montenegro",
+   "lat": 42.4251283,
+   "lng": 18.7721462,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "摩泰台拉开心果佛卡夏",
+     "nameEn": "Mortadella focaccia",
+     "orig": "Mortadella and Pistachio Focaccia",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "那不勒斯风味",
+     "nameEn": "Napoletana",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": false
+    },
+    {
+     "name": "佛卡夏三明治",
+     "nameEn": "Focaccia sandwiches",
+     "orig": "Fresh Focaccia Sandwiches",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "生火腿芝麻菜佛卡夏",
+     "nameEn": "Prosciutto focaccia",
+     "orig": "Prosciutto and Arugula Focaccia Sa",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sandwich shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 825,
+    "checked": "2026-12",
+    "topics": [
+     "focaccia sandwich (39)",
+     "genovese focaccia (11)",
+     "Cattaro sandwich (8)",
+     "crispy focaccia (6)",
+     "Neapolitan pizza (5)",
+     "limoncello spritz (4)",
+     "sicilian sandwich (4)",
+     "Sicilian (3)",
+     "focaccia bar (3)",
+     "Toscana pizza (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Rotta%20-%20Focaccia%20Bar%20Stari%20grad%20412%2C%20Kotor%2085330%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20La%20Rotta%20-%20Focaccia%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：那不勒斯披萨",
+    "Google reviewers often mention: Neapolitan pizza"
+   ]
+  },
+  {
+   "id": "old-town-pub-kotor",
+   "name": "Old Town Pub Kotor",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒馆",
+   "address": "Kotor 85330, Montenegro",
+   "lat": 42.4252503,
+   "lng": 18.7720007,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "浓缩咖啡马天尼",
+     "nameEn": "Espresso martini",
+     "must": true
+    },
+    {
+     "name": "阿佩罗橙光",
+     "nameEn": "Aperol Spritz",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "生啤",
+     "nameEn": "Draught beer",
+     "orig": "Draft Beer",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pub",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1256,
+    "checked": "2026-12",
+    "topics": [
+     "cocktails (223)",
+     "mango daiquiri (2)",
+     "people watching (7)",
+     "espresso martini (11)",
+     "Hugo Spritz (7)",
+     "cat watching (3)",
+     "whiskey sour (3)",
+     "cats (8)",
+     "outdoor seating (6)",
+     "strawberry daiquiri (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Old%20Town%20Pub%20Kotor%20Kotor%2085330%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Old%20Town%20Pub%20Kotor"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "浓缩咖啡马天尼",
+     "nameEn": "Espresso martini",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒、浓缩咖啡马天尼",
+    "Google reviewers often mention: Cocktails, Espresso martini"
+   ]
+  },
+  {
+   "id": "resto-bar-taraca",
+   "name": "Resto Bar Taraca",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "餐厅",
+   "address": "556 Tabacina, Kotor 85330, Montenegro",
+   "lat": 42.4271725,
+   "lng": 18.7717828,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": true
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado toast",
+     "must": true
+    },
+    {
+     "name": "招牌汉堡",
+     "nameEn": "Burger",
+     "orig": "Taraca Burger",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "素食汉堡",
+     "nameEn": "Vegan Burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "希腊烤肉 Gyros",
+     "nameEn": "Gyros",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "佛陀碗",
+     "nameEn": "Buddha Bowl",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 2840,
+    "checked": "2026-12",
+    "topics": [
+     "vegetarian options (540)",
+     "river view (167)",
+     "falafel (55)",
+     "vegan burger (37)",
+     "outdoor seating (7)",
+     "buddha bowl (26)",
+     "vegetarian lasagna (16)",
+     "Taraca Burger (15)",
+     "vegan curry (13)",
+     "avocado toast (11)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Resto%20Bar%20Taraca%20556%20Tabacina%2C%20Kotor%2085330%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Resto%20Bar%20Taraca"
+   },
+   "dishesTopic": [
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": true
+    },
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado toast",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸鹰嘴豆丸 Falafel、牛油果吐司",
+    "Google reviewers often mention: Falafel, Avocado toast"
+   ]
+  },
+  {
+   "id": "holy-shot-bar",
+   "name": "Holy Shot Bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Old Town 420, Kotor 85339, Montenegro",
+   "lat": 42.4250623,
+   "lng": 18.7717937,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：鸡尾酒",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": "Google reviewers often mention: Cocktails",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 211,
+    "checked": "2026-12",
+    "topics": [
+     "cocktails (70)",
+     "shot bar (8)",
+     "whiskey sour (4)",
+     "shots (40)",
+     "holy shot cocktails (3)",
+     "special cocktails (5)",
+     "absinthe (2)",
+     "pickle back shot (2)",
+     "irish berry (2)",
+     "off-menu cocktails (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Holy%20Shot%20Bar%20Old%20Town%20420%2C%20Kotor%2085339%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Holy%20Shot%20Bar"
+   }
+  },
+  {
+   "id": "klub-invalida",
+   "name": "Klub Invalida",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "CQGC+8GP, Ulica 1 (istok-zapad), Kotor, Montenegro",
+   "lat": 42.425835,
+   "lng": 18.7713254,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.8 分（300 条评价）",
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": "Google 4.8 (300 reviews)",
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 300,
+    "checked": "2026-12",
+    "topics": [
+     "rakija (12)",
+     "cash only (5)",
+     "outdoor seating (4)",
+     "authentic bar (6)",
+     "local beer (4)",
+     "bar in the old town (2)",
+     "authentic place (6)",
+     "generous host (3)",
+     "fruit brandies (6)",
+     "local coffee (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Klub%20Invalida%20CQGC%2B8GP%2C%20Ulica%201%20%28istok-zapad%29%2C%20Kotor%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Klub%20Invalida"
+   }
+  },
+  {
+   "id": "gastro-pub-mojakafanica-koto",
+   "name": "Gastro Pub \" MojaKafanica \"Kotor",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "餐厅",
+   "address": "Stari Grad 364, Kotor, Montenegro",
+   "lat": 42.4245234,
+   "lng": 18.7702469,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.6 分（1,794 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google 4.6 (1,794 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1794,
+    "checked": "2026-12",
+    "topics": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gastro%20Pub%20%22%20MojaKafanica%20%22Kotor%20Stari%20Grad%20364%2C%20Kotor%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Gastro%20Pub%20%22%20MojaKafanica%20%22Kotor"
+   }
+  },
+  {
+   "id": "snack-bar-studio",
+   "name": "Snack Bar Studio",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "餐厅",
+   "address": "Rakite, Kotor 85330, Montenegro",
+   "lat": 42.4187449,
+   "lng": 18.7670128,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "炸鱿鱼",
+     "nameEn": "Fried Calamari",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "匈牙利炖牛肉",
+     "nameEn": "Goulash",
+     "must": false
+    },
+    {
+     "name": "烤肉肠配薯条啤酒",
+     "nameEn": "Ćevapi with fries",
+     "orig": "Ćevapi with Fries and Beer",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉肠配薯条沙拉",
+     "nameEn": "Ćevapi with fries and salad",
+     "orig": "Cevapcici Mit Pommes Und Salat",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 233,
+    "checked": "2026-12",
+    "topics": [
+     "cevapi (7)",
+     "goulash (7)",
+     "large portions (10)",
+     "friendly waitress (3)",
+     "Greek salad (2)",
+     "home cooking (2)",
+     "polite staff (4)",
+     "fast staff (2)",
+     "quiet place (2)",
+     "local food (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Snack%20Bar%20Studio%20Rakite%2C%20Kotor%2085330%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Snack%20Bar%20Studio"
+   },
+   "dishesTopic": [
+    {
+     "name": "匈牙利炖牛肉",
+     "nameEn": "Goulash",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：匈牙利炖牛肉",
+    "Google reviewers often mention: Goulash"
+   ]
+  },
+  {
+   "id": "bandiera",
+   "name": "Bandiera",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Ulica 2 (sjever-jug), Kotor, Montenegro",
+   "lat": 42.4231941,
+   "lng": 18.7717753,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "Aperol Spritz",
+     "nameEn": "Aperol Spritz",
+     "must": true
+    },
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：Aperol Spritz、莫吉托",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": "Google reviewers often mention: Aperol Spritz, Mojito",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 816,
+    "checked": "2026-12",
+    "topics": [
+     "Aperol Spritz (16)",
+     "dark beer (6)",
+     "people watching (6)",
+     "Hugo Spritz (3)",
+     "local beer (6)",
+     "outdoor seating (5)",
+     "mojito (3)",
+     "clean toilet (2)",
+     "authentic pub (2)",
+     "local hangout (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bandiera%20Ulica%202%20%28sjever-jug%29%2C%20Kotor%2C%20Montenegro"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Bandiera"
+   }
+  }
+ ]
+}

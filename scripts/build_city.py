@@ -73,6 +73,14 @@ LOCAL = {
         r'bulgar|механа|mehana|ресторант|restorant|kebapcheta|скара|skara|баничарница|banitsa|sladkarnitsa', r'bulgarian|banitsa|баница|shopska|шопска|kebapche|кебапче|kyufte|кюфте|tarator|таратор|moussaka|мусака|kavarma|каварма|lyutenitsa|лютеница|sirene|rakia|ракия|yogurt|кисело мляко|grill'),
  'RO': (['romanian', 'balkan', 'eastern european', 'traditional', 'modern cuisine', 'market cuisine', 'grill', 'creative'],
         r'romanian|românesc|romanesc|restaurant tradițional|traditional|cramă|crama|berărie|berarie|hanul|han |bistro|cofetărie|cofetarie|patiserie', r'romanian|sarmale|mici|mititei|ciorbă|ciorba|papanași|papanasi|mămăligă|mamaliga|polenta|tochitură|tochitura|cozonac|covrigi|zacuscă|zacusca|plum brandy|țuică|tuica|palinca|grill'),
+ 'BA': (['bosnian', 'balkan', 'traditional', 'modern cuisine', 'market cuisine', 'grill', 'creative'],
+        r'bosnian|ćevabdžinica|cevabdzinica|aščinica|ascinica|buregdžinica|buregdzinica|restoran|kafana|slastičarna|slasticarna|baščaršija|bascarsija', r'bosnian|ćevapi|cevapi|burek|pita|begova|sogan dolma|klepe|japrak|baklava|tufahija|bosnian coffee|grill'),
+ 'ME': (['montenegrin', 'balkan', 'mediterranean', 'seafood', 'traditional', 'modern cuisine', 'market cuisine', 'grill'],
+        r'montenegr|konoba|restoran|kafana|pekara', r'montenegrin|njeguški|njeguski|prosciutto|kačamak|kacamak|black risotto|crni rižot|octopus|seafood|mussels|ćevapi|cevapi|grill'),
+ 'AL': (['albanian', 'balkan', 'mediterranean', 'traditional', 'modern cuisine', 'market cuisine', 'grill'],
+        r'albanian|tradicional|traditional|zgara|byrektore|furra|restorant|oda', r'albanian|tavë kosi|tave kosi|fërgesë|fergese|byrek|qofte|qofte|tave|raki|grill'),
+ 'CY': (['cypriot', 'greek', 'mediterranean', 'meze', 'taverna', 'seafood', 'traditional', 'modern cuisine', 'market cuisine'],
+        r'cypriot|taverna|tavern|meze|psistaria|ouzeri|kafeneio', r'cypriot|meze|halloumi|souvla|souvlaki|kleftiko|sheftalia|loukoumades|commandaria|tavern'),
  'EE': (['estonian', 'nordic', 'baltic', 'traditional', 'modern cuisine', 'market cuisine', 'creative'],
         r'kõrts|korts|trahter|kohvik|pubi|tavern', r'kiluvõileib|sprat|black bread|rye bread|leib|verivorst|blood sausage|mulgipuder|kama|herring|räim|elk|wild boar|kringel|vana tallinn|marzipan|smoked fish'),
  'LU': (['luxembourgish', 'french', 'traditional', 'modern cuisine', 'market cuisine', 'classic cuisine', 'creative'],
@@ -137,14 +145,14 @@ def category(*a, **k):
         c = _category(*a, **k)
         kl, nl = (kind or '').lower(), (name or '').lower()
         if any(w in kl for w in kw): return 'local'
-        nat = {'SK': 'slovak', 'LV': 'latvian', 'LT': 'lithuanian', 'BG': 'bulgarian', 'RO': 'romanian'}.get(CTRY)
+        nat = {'SK': 'slovak', 'LV': 'latvian', 'LT': 'lithuanian', 'BG': 'bulgarian', 'RO': 'romanian', 'BA': 'bosnian', 'ME': 'montenegrin', 'AL': 'albanian', 'CY': 'cypriot'}.get(CTRY)
         if nat and (kl in GENERIC or re.search(r'pub|european|grill|beer|brew', kl)) and re.search(nat + r'\w* (food|cuisine|dish|beer)', ' '.join(k.get('topics') or (a[4] if len(a) > 4 else ())).lower()): return 'local'
         if kl not in GENERIC and c not in ('german', 'french'): return c  # Google says it's another cuisine / a café / a bar
         foreign = re.search(r'indian|indiano|corean|korea|cines|chinese|giappon|japan|sushi|ramen|thai|viet|argentin|mexic|messic|peru|vegan|burger|kebab|libanes|lebanes|greek|grec|turk|sichuan|wok|poke|hindu|nepal|afric|etiop|ethiop|brazil|cuban|syri|persian|asia', nl)
         if re.search(nrx, nl) and not foreign: return 'local'
-        if c == 'french' and CTRY in ('SK', 'LV', 'LT', 'BG', 'RO'):  # 'Bistro' says nothing about the cuisine here
+        if c == 'french' and CTRY in ('SK', 'LV', 'LT', 'BG', 'RO', 'BA', 'ME', 'AL', 'CY'):  # 'Bistro' says nothing about the cuisine here
             return 'japanese' if re.search(r'\bpho\b|vietnam|sushi|ramen|thai|asian|korean', ' '.join(a[4] if len(a) > 4 else ()).lower()) else 'world'
-        if c in ('german', 'french'): return 'local' if CTRY in ('CH', 'AT', 'BE', 'SK', 'LV', 'LT', 'BG', 'RO') else 'world'
+        if c in ('german', 'french'): return 'local' if CTRY in ('CH', 'AT', 'BE', 'SK', 'LV', 'LT', 'BG', 'RO', 'BA', 'ME', 'AL') else 'world'
         if c == 'world' and kl in GENERIC and re.search(trx, ' '.join(k.get('topics') or (a[4] if len(a) > 4 else ())).lower()): return 'local'
         return c
     c = _category(*a, **k)
@@ -181,6 +189,7 @@ def parse_topic(t):
     m = re.match(r'(.+?) \((\d+)\)$', t)
     return (m.group(1).strip(), int(m.group(2))) if m else (t, 0)
 
+NOPLZ_OK = {'kotor': r'Kotor|Dobrota|Muo|Prčanj|Prcanj'}
 untranslated = {}
 shops = []
 for sid, r in scan.items():
@@ -204,6 +213,7 @@ for sid, r in scan.items():
         p = int(re.sub(r'[ -]', '', plz.group(1)))
         if any(any(a <= p <= b for a, b in PLZ[c]) for c in SAME if c != city): continue  # it belongs to another city on the map
         if min(SAME, key=lambda c: km((r['lat'], r['lng']), CENTERS[c][:2])) != city: continue  # nearer to another city
+    if not is_m and not plz and city in NOPLZ_OK and re.search(NOPLZ_OK[city], r.get('address') or ''): plz = re.match(r'(\d+)', str(PLZ[city][0][0]))  # small towns where Google often omits the postcode
     if not is_m and not (sid in extra and 'match' not in extra[sid]) and not (plz and any(a <= int(re.sub(r'[ -]', '', plz.group(1))) <= b for a, b in PLZ[city])): continue  # e.g. Herne/Mülheim shop in a neighbour's search
     level = m['level'] if m else None
     cat = category(r.get('kind'), level, r['name'] or '', picked[sid]['cat'] if sid in picked and not is_m else extra.get(sid, {}).get('cat', 'world'), r.get('topics', []))
