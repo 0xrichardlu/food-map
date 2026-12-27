@@ -441,6 +441,7 @@ D = {
  'debreceni': ('德布勒森香肠', 'Debreceni sausage', '🌭', '用红椒粉调味的烟熏猪肉香肠，以这座城命名。', 'Paprika-spiced smoked pork sausage named after the city.', ['debreceni', 'kolbász', 'kolbasz', 'sausage', '香肠']),
  'ulsterfry': ('阿尔斯特早餐 Ulster Fry', 'Ulster fry', '🍳', '北爱尔兰全套早餐，加苏打面包和土豆饼。', 'Full breakfast with soda farl and potato bread.', ['ulster fry', 'fry', 'soda bread', 'soda farl', 'potato bread', 'breakfast', '早餐']),
  'rogal': ('圣马丁牛角包 Rogal', 'St. Martin croissant', '🥐', '波兹南特产，白罂粟籽杏仁馅的大牛角包。', "Poznań's white-poppy-seed croissant.", ['rogal', 'rogale', 'croissant', '牛角包', '可颂']),
+ 'gzik': ('土豆配洋葱奶酪 Pyry z gzikiem', 'Pyry z gzikiem', '🥔', '波兹南家常菜：带皮土豆配洋葱香葱拌的鲜奶酪。', 'Jacket potatoes with quark, onion and chives.', ['gzik', 'pyry', 'pyra', 'szare kluski', '土豆']),
  'tordelli': ('卢卡肉馅饺', 'Tordelli lucchesi', '🥟', '肉酱浇的卢卡大饺子。', 'Meat-filled pasta with ragù.', ['tordell', 'tortelli', '饺子']),
  'buccellato': ('茴香葡萄干面包', 'Buccellato', '🍞', '卢卡的环形甜面包。', 'Lucca\'s ring-shaped sweet bread.', ['buccellato', 'taddeucci']),
  'farro': ('斯佩尔特小麦汤', 'Farro soup', '🥣', '加尔法尼亚纳的斯佩尔特小麦汤。', 'Garfagnana spelt soup.', ['farro', 'zuppa di farro', 'spelt', 'garmugia']),
@@ -630,7 +631,7 @@ city('warszawa', '华沙：饺子、酸黑麦汤、炸猪排和甜甜圈。', 'P
 city('krakow', '古都克拉科夫：饺子、法棍披萨、面包圈和猎人炖菜。', 'Pierogi, zapiekanka, obwarzanek and bigos.', ['pierogi', 'zapiekanka', 'obwarzanek', 'zurek', 'bigos', 'schabowy'])
 city('gdansk', '格但斯克：饺子、波罗的海鱼、酸黑麦汤和金箔酒。', 'Pierogi, Baltic fish, żurek and Goldwasser.', ['pierogi', 'fish_pl', 'zurek', 'goldwasser'])
 city('wroclaw', '弗罗茨瓦夫：饺子、酸黑麦汤、炸猪排和法棍披萨。', 'Pierogi, żurek, schabowy and zapiekanka.', ['pierogi', 'zurek', 'schabowy', 'zapiekanka'])
-city('poznan', '波兹南：圣马丁牛角包、饺子、酸黑麦汤和炸猪排。', 'Rogal, pierogi, żurek and schabowy.', ['rogal', 'pierogi', 'zurek', 'schabowy'])
+city('poznan', '波兹南：圣马丁牛角包、饺子、酸黑麦汤和炸猪排。', 'Rogal, pierogi, żurek and schabowy.', ['rogal', 'gzik', 'pierogi', 'zurek', 'schabowy'])
 city('athina', '卫城脚下：烤肉串、茄子千层、希腊沙拉、烤章鱼和蜂蜜球。', 'Souvlaki, moussaka, Greek salad, grilled octopus and loukoumades.', ['souvlaki', 'moussaka', 'horiatiki', 'grilledfish_gr', 'loukoumades', 'freddo'])
 city('thessaloniki', '塞萨洛尼基：奶油酥、烤肉串、小菜配茴香酒。', 'Bougatsa, souvlaki and meze with ouzo.', ['bougatsa', 'souvlaki', 'meze_gr', 'horiatiki'])
 city('zagreb', '萨格勒布：奶酪面卷、烤肉肠、布雷克酥饼和墨鱼汁烩饭。', 'Štrukli, ćevapi, burek and black risotto.', ['strukli', 'cevapi', 'burek', 'crnirizot', 'pasticada'])
