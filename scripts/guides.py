@@ -477,6 +477,20 @@ D = {
  'fishpaprikas': ('多瑙河鱼汤 Riblja čorba', 'Fish paprikash', '🐟', '伏伊伏丁那河畔小馆的红椒鲤鱼汤，配面条或面包。', 'Paprika river-fish stew from Vojvodina riverside inns.', ['fish', 'riblja', 'paprikaš', 'paprikas', 'čorba', 'corba', '鱼汤']),
  'mostar_grill': ('黑塞哥维那烤肉与鳟鱼', 'Herzegovina grill & trout', '🍖', '古桥边吃烤肉肠、酿菜和内雷特瓦河鳟鱼。', 'Ćevapi, dolma and Neretva trout by the Old Bridge.', ['ćevapi', 'cevapi', 'trout', 'dolma', 'grill', '烤肉']),
  'struklji_maribor': ('施塔杰斯卡葡萄酒与南瓜籽油', 'Štajerska wine & pumpkin-seed oil', '🍷', '马里博尔有世界最老的葡萄藤，配南瓜籽油沙拉和农家菜。', 'Wine from the oldest vine and pumpkin-seed-oil dishes.', ['wine', 'pumpkin', 'vino', 'gostilna', '葡萄酒']),
+ 'tavce': ('焗白豆 Tavče Gravče', 'Tavče gravče', '🫘', '北马其顿国菜：陶锅焗红椒白豆。', 'Baked beans in a clay pot, the national dish.', ['tavče', 'tavce', 'gravče', 'gravce', 'beans', '豆']),
+ 'ajvar': ('红椒酱 Ajvar 与巴尔干沙拉', 'Ajvar & Balkan salads', '🫑', '烤红椒茄子酱，配肖普斯卡沙拉和白奶酪。', 'Roasted pepper relish with shopska salad and white cheese.', ['ajvar', 'shopska', 'šopska', 'salad', 'cheese', '沙拉']),
+ 'ohridtrout': ('奥赫里德湖鳟鱼', 'Ohrid trout', '🐟', '古老湖泊里的特有鳟鱼，炭烤或焗烤。', 'The lake’s endemic trout, grilled or baked.', ['trout', 'fish', 'pastrmka', '鳟鱼', '鱼']),
+ 'khinkali': ('格鲁吉亚汤包 Khinkali', 'Khinkali', '🥟', '大褶子肉汤包，拎着顶端咬一口先吸汤。', 'Twisted soup dumplings: bite, slurp, then eat.', ['khinkali', 'hinkali', 'dumpling', '包子', '饺']),
+ 'khachapuri': ('奶酪饼 Khachapuri', 'Khachapuri', '🧀', '船形阿扎尔奶酪饼配蛋黄黄油，或圆形伊梅列季版。', 'Cheese bread; the Adjarian boat comes with egg and butter.', ['khachapuri', 'adjaruli', 'imeruli', 'cheese bread', '奶酪饼']),
+ 'georgianwine': ('陶罐葡萄酒与恰恰', 'Qvevri wine & chacha', '🍷', '八千年历史的陶罐酿酒法，琥珀色橙酒和葡萄渣白兰地恰恰。', 'Amber qvevri wines and chacha grape brandy.', ['wine', 'qvevri', 'kvevri', 'saperavi', 'chacha', '葡萄酒']),
+ 'mtsvadi': ('格鲁吉亚烤肉与小菜', 'Mtsvadi & pkhali', '🍖', '葡萄藤炭烤肉串，配核桃菜泥 pkhali 和茄子卷。', 'Vine-wood skewers with walnut pkhali and aubergine rolls.', ['mtsvadi', 'pkhali', 'badrijani', 'lobio', 'shashlik', 'grill', '烤肉']),
+ 'khorovats': ('亚美尼亚烤肉 Khorovats', 'Khorovats', '🍖', '亚美尼亚炭烤肉串，配薄饼 lavash 和香草。', 'Charcoal barbecue wrapped in lavash with herbs.', ['khorovats', 'barbecue', 'kebab', 'grill', 'shashlik', '烤肉']),
+ 'tolma': ('亚美尼亚菜叶卷与薄饼', 'Tolma & lavash', '🌿', '葡萄叶卷肉、薄饼 lavash 和香草饼 zhingyalov hats。', 'Vine-leaf tolma, lavash and herb flatbread.', ['tolma', 'dolma', 'lavash', 'zhingyalov', 'harissa', '叶卷']),
+ 'armenianbrandy': ('亚美尼亚白兰地与葡萄酒', 'Armenian brandy & wine', '🥃', '亚拉腊白兰地和本地 Areni 红酒。', 'Ararat brandy and Areni red wine.', ['brandy', 'cognac', 'wine', 'areni', 'ararat', '白兰地']),
+ 'gata': ('亚美尼亚甜面包 Gata', 'Gata & sweets', '🥐', '酥甜面包 gata 和果仁甜点。', 'Sweet buttery gata and nut pastries.', ['gata', 'pakhlava', 'baklava', 'pastry', '甜点']),
+ 'placinte': ('摩尔多瓦馅饼 Plăcinte', 'Plăcinte', '🥧', '薄皮馅饼，奶酪、土豆、卷心菜或南瓜馅。', 'Thin pies with cheese, potato, cabbage or pumpkin.', ['placinte', 'plăcinte', 'pie', 'pastry', '馅饼']),
+ 'mamaliga': ('玉米糊 Mămăligă 与鸡汤', 'Mămăligă & zeamă', '🍲', '玉米糊配酸奶油羊奶酪，摩尔多瓦酸鸡汤 zeamă。', 'Polenta with sour cream and brânză; sour chicken soup.', ['mamaliga', 'mămăligă', 'zeama', 'zeamă', 'polenta', 'soup', '汤']),
+ 'moldovanwine': ('摩尔多瓦葡萄酒', 'Moldovan wine', '🍷', '地下酒窖之国：本地 Fetească 和 Rara Neagră。', 'Land of vast cellars: Fetească and Rara Neagră.', ['wine', 'vin', 'feteasca', 'fetească', 'cricova', 'purcari', '葡萄酒']),
  'tordelli': ('卢卡肉馅饺', 'Tordelli lucchesi', '🥟', '肉酱浇的卢卡大饺子。', 'Meat-filled pasta with ragù.', ['tordell', 'tortelli', '饺子']),
  'buccellato': ('茴香葡萄干面包', 'Buccellato', '🍞', '卢卡的环形甜面包。', 'Lucca\'s ring-shaped sweet bread.', ['buccellato', 'taddeucci']),
  'farro': ('斯佩尔特小麦汤', 'Farro soup', '🥣', '加尔法尼亚纳的斯佩尔特小麦汤。', 'Garfagnana spelt soup.', ['farro', 'zuppa di farro', 'spelt', 'garmugia']),
@@ -695,6 +709,12 @@ city('bucuresti', '小巴黎布加勒斯特：卷心菜卷、烤肉肠、酸汤�
 city('cluj', '特兰西瓦尼亚首府：卷心菜卷、烤肉肠、酸汤和奶酪甜甜圈。', 'Sarmale, mici, ciorbă and papanași.', ['sarmale', 'mici', 'ciorba', 'papanasi'])
 city('plovdiv', '古城普罗夫迪夫：奶酪酥饼、保加利亚沙拉和烤肉。', 'Banitsa, shopska salad and grill.', ['banitsa', 'shopska', 'kebapche'])
 city('kaunas', '考纳斯：齐柏林土豆饺、粉红冷汤和啤酒小吃。', 'Cepelinai, pink soup and beer snacks.', ['cepelinai', 'saltibarsciai', 'kibinai', 'balticbeer'])
+city('skopje', '斯科普里：焗白豆、红椒酱、烤肉肠和老巴扎甜点。', 'Tavče gravče, ajvar, kebapi and bazaar sweets.', ['tavce', 'ajvar', 'cevapi', 'baklava'])
+city('ohrid', '奥赫里德湖畔：湖鳟鱼、焗白豆和红椒酱。', 'Ohrid trout, tavče gravče and ajvar.', ['ohridtrout', 'tavce', 'ajvar'])
+city('tbilisi', '第比利斯：汤包、奶酪饼、葡萄藤烤肉和陶罐葡萄酒。', 'Khinkali, khachapuri, mtsvadi and qvevri wine.', ['khinkali', 'khachapuri', 'mtsvadi', 'georgianwine'])
+city('batumi', '黑海边的巴统：阿扎尔奶酪船、汤包和海鲜。', 'Adjarian khachapuri, khinkali and Black Sea fish.', ['khachapuri', 'khinkali', 'georgianwine'])
+city('yerevan', '埃里温：炭烤肉、菜叶卷、薄饼和亚拉腊白兰地。', 'Khorovats, tolma, lavash and Ararat brandy.', ['khorovats', 'tolma', 'armenianbrandy', 'gata'])
+city('chisinau', '基希讷乌：馅饼、玉米糊、酸鸡汤和葡萄酒。', 'Plăcinte, mămăligă, zeamă and wine.', ['placinte', 'mamaliga', 'moldovanwine', 'sarmale'])
 city('novisad', '诺维萨德：多瑙河鱼汤、烤肉肠、大肉饼和果子白兰地。', 'Fish paprikash, ćevapi, pljeskavica and rakija.', ['fishpaprikas', 'cevapi', 'pljeskavica', 'rakija'])
 city('maribor', '马里博尔：施塔杰斯卡葡萄酒、卡尼奥拉香肠和烤肉肠。', 'Štajerska wine, Carniolan sausage and ćevapi.', ['struklji_maribor', 'kranjska', 'cevapi'])
 city('kosice', '科希策：羊奶酪土豆疙瘩、酸菜汤和啤酒馆。', 'Bryndzové halušky, kapustnica and beer halls.', ['halusky', 'kapustnica', 'balticbeer'])
