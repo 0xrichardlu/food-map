@@ -390,6 +390,17 @@ D = {
  'atun': ('红金枪鱼 Almadraba', 'Almadraba tuna', '🐟', '加的斯定置网捕的大西洋红金枪鱼，烤、生吃都行。', 'Bluefin tuna from the traditional almadraba.', ['atún', 'atun', 'tuna', 'almadraba', '金枪鱼']),
  'ternasco': ('阿拉贡烤羔羊 Ternasco', 'Ternasco de Aragón', '🐑', '烤乳羊排配土豆，萨拉戈萨招牌。', 'Roast suckling lamb with potatoes.', ['ternasco', 'cordero', 'lamb', '羊', '羔羊']),
  'tapas_zgz': ('El Tubo 小吃街', 'Tapas in El Tubo', '🍢', '老城 El Tubo 小巷里一家家吃小吃。', 'Tapas crawl through the El Tubo lanes.', ['tapas', 'tapa', 'pincho', 'pintxo', '小吃']),
+ 'normand': ('诺曼底菜', 'Normandy cooking', '🧈', '奶油、苹果和卡蒙贝尔奶酪做的诺曼底菜，鲁昂鸭最有名。', 'Cream, apples and Camembert; Rouen duck is the classic.', ['normand', 'normande', 'canard à la rouennaise', 'camembert', 'neufchâtel', 'crème', '诺曼底']),
+ 'calvados': ('苹果白兰地与苹果酒', 'Calvados & cider', '🍏', '诺曼底苹果酒和苹果白兰地，餐中“诺曼底洞”来一杯。', 'Normandy cider and apple brandy.', ['calvados', 'cidre', 'cider', 'pommeau', '苹果酒']),
+ 'gratin': ('焗奶油土豆 Gratin dauphinois', 'Gratin dauphinois', '🥔', '多菲内的奶油焗土豆片，配肉一起上。', 'Potatoes baked in cream.', ['gratin', 'dauphinois', '焗土豆']),
+ 'noix': ('格勒诺布尔核桃', 'Grenoble walnuts', '🌰', '核桃挞和核桃酒，格勒诺布尔核桃是原产地保护产品。', 'Walnut tart and walnut liqueur.', ['noix', 'walnut', '核桃']),
+ 'quiche': ('洛林咸派 Quiche lorraine', 'Quiche lorraine', '🥧', '鸡蛋奶油培根馅的咸派，诞生在洛林。', 'Egg, cream and bacon tart from Lorraine.', ['quiche', 'lorraine', '咸派']),
+ 'mirabelle': ('黄香李与马卡龙', 'Mirabelles & macarons', '🍑', '洛林黄香李挞、李子酒，还有南锡老式马卡龙和佛手柑糖。', 'Mirabelle plum tarts, Nancy macarons and bergamotes.', ['mirabelle', 'macaron', 'bergamote', 'baba', '黄香李', '马卡龙']),
+ 'brandade_n': ('尼姆鳕鱼泥', 'Brandade de Nîmes', '🐟', '咸鳕鱼橄榄油土豆泥，尼姆招牌。', 'Salt cod, olive oil and potato purée.', ['brandade', 'morue', 'cod', '鳕鱼']),
+ 'leitao': ('烤乳猪 Leitão', 'Leitão da Bairrada', '🐖', '科英布拉附近 Bairrada 的脆皮烤乳猪，配胡椒酱和起泡酒。', 'Crispy suckling pig with peppery sauce.', ['leitão', 'leitao', 'suckling pig', '乳猪']),
+ 'chanfana': ('红酒炖羊 Chanfana', 'Chanfana', '🍷', '陶锅红酒炖山羊肉，科英布拉一带的农家菜。', 'Goat slow-cooked in red wine in clay pots.', ['chanfana', 'cabrito', 'goat', '羊']),
+ 'cataplana': ('海鲜铜锅 Cataplana', 'Cataplana', '🦐', '阿尔加维的铜锅焖海鲜、猪肉和蛤蜊。', 'Copper-pot seafood stew from the Algarve.', ['cataplana', 'arroz de marisco', 'marisco', 'seafood', '海鲜']),
+ 'doces_alg': ('杏仁无花果甜点', 'Algarve sweets', '🍬', '阿尔加维的杏仁蛋黄小点心和无花果糖。', 'Almond, fig and egg-yolk sweets.', ['doce', 'amêndoa', 'almond', 'figo', '杏仁']),
  'tordelli': ('卢卡肉馅饺', 'Tordelli lucchesi', '🥟', '肉酱浇的卢卡大饺子。', 'Meat-filled pasta with ragù.', ['tordell', 'tortelli', '饺子']),
  'buccellato': ('茴香葡萄干面包', 'Buccellato', '🍞', '卢卡的环形甜面包。', 'Lucca\'s ring-shaped sweet bread.', ['buccellato', 'taddeucci']),
  'farro': ('斯佩尔特小麦汤', 'Farro soup', '🥣', '加尔法尼亚纳的斯佩尔特小麦汤。', 'Garfagnana spelt soup.', ['farro', 'zuppa di farro', 'spelt', 'garmugia']),
@@ -479,6 +490,10 @@ city('nantes', '卢瓦尔河口：荞麦饼、白黄油酱鱼、密斯卡岱和�
 city('rennes', '布列塔尼首府：荞麦饼、苹果酒和香肠荞麦卷。', 'Brittany: galettes, cider and galette-saucisse.', ['crepe', 'galettesaucisse', 'cider', 'kouignamann', 'oysters'])
 city('saintmalo', '海盗城：生蚝海鲜、荞麦饼和黄油焦糖酥。', 'Corsair city of oysters, galettes and kouign-amann.', ['oysters', 'crepe', 'cider', 'kouignamann', 'moulesfrites'])
 city('tours', '卢瓦尔河谷城堡区：熟肉酱、葡萄酒和翻转苹果挞。', 'Château country: rillettes, Loire wine and tarte Tatin.', ['rillettes', 'loirewine', 'tartetatin', 'crepe', 'steakfrites'])
+city('rouen', '鲁昂：诺曼底奶油菜、鲁昂鸭、苹果酒和生蚝。', 'Normandy cream cooking, Rouen duck, cider and oysters.', ['normand', 'calvados', 'oysters', 'crepe'])
+city('grenoble', '格勒诺布尔：焗奶油土豆、核桃、奶酪火锅和阿尔卑斯奶酪。', 'Gratin dauphinois, walnuts and Alpine cheese.', ['gratin', 'noix', 'tartiflette'])
+city('nancy', '南锡：洛林咸派、黄香李、老式马卡龙和朗姆巴巴。', 'Quiche lorraine, mirabelles, macarons and baba.', ['quiche', 'mirabelle'])
+city('nimes', '尼姆：鳕鱼泥、普罗旺斯菜和桃红酒。', 'Brandade, Provençal cooking and rosé.', ['brandade_n', 'rose'])
 
 
 # Italy
@@ -540,6 +555,8 @@ city('graz', '施蒂利亚：炸鸡、南瓜籽油、炸小牛排和葡萄酒。
 # Portugal / Czechia / Hungary / Denmark
 city('lisboa', '七丘之城：葡式蛋挞、鳕鱼、炭烤沙丁鱼、猪排包和樱桃酒。', 'Pastéis de nata, bacalhau, sardines, bifanas and ginjinha.', ['nata', 'bacalhau', 'sardinhas', 'bifana', 'polvo', 'ginjinha'])
 city('porto', '杜罗河畔：波尔图三明治、波特酒、鳕鱼和蛋挞。', 'Francesinha, port wine, bacalhau and nata.', ['francesinha', 'portwine', 'bacalhau', 'nata', 'polvo', 'bifana'])
+city('coimbra', '科英布拉：脆皮烤乳猪、红酒炖羊和葡式蛋挞。', 'Leitão, chanfana and pastéis de nata.', ['leitao', 'chanfana', 'bacalhau', 'nata'])
+city('faro', '法鲁：海鲜铜锅、炭烤沙丁鱼、章鱼和杏仁甜点。', 'Cataplana, sardines, octopus and almond sweets.', ['cataplana', 'sardinhas', 'polvo', 'doces_alg'])
 city('praha', '百塔之城：奶油牛肉、烤猪肘、炖牛肉、面包丸子和生啤。', 'Svíčková, pork knuckle, goulash, dumplings and pilsner.', ['svickova', 'koleno', 'gulas_cz', 'knedliky', 'pilsner', 'trdelnik'])
 city('budapest', '多瑙河明珠：牛肉汤、红椒鸡、炸面饼、烟囱卷和托卡伊。', 'Gulyás, paprikash, lángos, chimney cake and Tokaji.', ['gulyas', 'paprikas', 'langos', 'kurtos', 'hu_cake', 'tokaji'])
 city('kobenhavn', '新北欧料理之都：开放三明治、肉桂卷、腌鲱鱼和热狗。', 'Smørrebrød, cinnamon swirls, herring and hot dogs.', ['smorrebrod', 'newnordic', 'kanelsnegl', 'sild', 'polse', 'flaeskesteg'])

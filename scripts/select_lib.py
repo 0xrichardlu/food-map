@@ -74,6 +74,10 @@ _NEW_FR = {
  'montpellier': ('蒙彼利埃', 'Montpellier', 43.6108, 3.8767, 5, [(34000, 34000), (34070, 34070), (34080, 34080), (34090, 34090)], 'OCC', 60, ['occitanie/montpellier']),
  'rennes': ('雷恩', 'Rennes', 48.1173, -1.6778, 5, [(35000, 35000), (35200, 35200), (35700, 35700)], 'BRE', 60, ['bretagne/rennes']),
  'saintmalo': ('圣马洛', 'Saint-Malo', 48.6493, -2.0257, 4, [(35400, 35400)], 'BRE', 40, ['bretagne/saint-malo']),
+ 'rouen': ('鲁昂', 'Rouen', 49.4432, 1.0999, 4, [(76000, 76000), (76100, 76100)], 'NMD', 40, ['normandie/rouen']),
+ 'grenoble': ('格勒诺布尔', 'Grenoble', 45.1885, 5.7245, 4, [(38000, 38000), (38100, 38100)], 'ARA', 40, ['auvergne-rhone-alpes/grenoble']),
+ 'nancy': ('南锡', 'Nancy', 48.6921, 6.1844, 4, [(54000, 54000), (54100, 54100)], 'GES', 40, ['grand-est/nancy']),
+ 'nimes': ('尼姆', 'Nîmes', 43.8367, 4.3601, 4, [(30000, 30000), (30900, 30900)], 'OCC', 40, ['occitanie/nimes']),
  'tours': ('图尔', 'Tours', 47.3941, 0.6848, 4, [(37000, 37000), (37100, 37100), (37200, 37200)], 'CVL', 40, ['centre-val-de-loire/tours']),
  'carcassonne': ('卡尔卡松', 'Carcassonne', 43.2130, 2.3491, 4, [(11000, 11000)], 'OCC', 40, ['occitanie/carcassonne']),
  'chamonix': ('霞慕尼', 'Chamonix', 45.9237, 6.8694, 4, [(74400, 74400)], 'ARA', 40, ['auvergne-rhone-alpes/chamonix-mont-blanc']),
@@ -85,7 +89,7 @@ STATES = {'NW': ('北莱茵-威斯特法伦州', 'North Rhine-Westphalia'), 'BE'
           'SH': ('石勒苏益格-荷尔斯泰因州', 'Schleswig-Holstein'), 'MV': ('梅克伦堡-前波莫瑞州', 'Mecklenburg-Western Pomerania'), 'BB': ('勃兰登堡州', 'Brandenburg'),
           'IDF': ('法兰西岛', 'Île-de-France'), 'PACA': ('普罗旺斯-阿尔卑斯-蓝色海岸', "Provence-Alpes-Côte d'Azur"), 'MC': ('摩纳哥', 'Monaco'),
           'ARA': ('奥弗涅-罗讷-阿尔卑斯', 'Auvergne-Rhône-Alpes'), 'NAQ': ('新阿基坦', 'Nouvelle-Aquitaine'), 'OCC': ('奥克西塔尼', 'Occitanie'),
-          'GES': ('大东部', 'Grand Est'), 'HDF': ('上法兰西', 'Hauts-de-France'), 'BFC': ('勃艮第-弗朗什-孔泰', 'Bourgogne-Franche-Comté'),
+          'GES': ('大东部', 'Grand Est'), 'NMD': ('诺曼底', 'Normandy'), 'HDF': ('上法兰西', 'Hauts-de-France'), 'BFC': ('勃艮第-弗朗什-孔泰', 'Bourgogne-Franche-Comté'),
           'PDL': ('卢瓦尔河地区', 'Pays de la Loire'), 'BRE': ('布列塔尼', 'Brittany'), 'CVL': ('中央-卢瓦尔河谷', 'Centre-Val de Loire')}
 STATE = {c: 'NW' for c in CENTERS}
 CAP = {c: 60 for c in CENTERS}
@@ -160,6 +164,8 @@ _NEW_MORE = {
  'PT': {
   'lisboa': ('里斯本', 'Lisbon', 38.7223, -9.1393, 6, [(1000, 1998)], 'LIS', 100, ['lisboa-region/lisboa']),
   'porto': ('波尔图', 'Porto', 41.1579, -8.6291, 5, [(4000, 4369)], 'NOR', 60, ['porto-region/porto']),
+  'coimbra': ('科英布拉', 'Coimbra', 40.2033, -8.4103, 4, [(3000, 3049)], 'CEN', 40, ['coimbra/coimbra']),
+  'faro': ('法鲁', 'Faro', 37.0194, -7.9304, 4, [(8000, 8009)], 'ALG', 40, ['faro-region/faro']),
  },
  'CZ': {
   'praha': ('布拉格', 'Prague', 50.0755, 14.4378, 6, [(10000, 19999)], 'PRG', 80, ['prague/prague']),
@@ -248,7 +254,7 @@ STATES.update({
  'NHO': ('北荷兰省', 'North Holland'), 'ZHO': ('南荷兰省', 'South Holland'), 'UTR': ('乌得勒支省', 'Utrecht'),
  'BRU': ('布鲁塞尔首都大区', 'Brussels-Capital'), 'VLG': ('佛兰德', 'Flanders'),
  'ZRH': ('苏黎世州', 'Canton of Zürich'), 'GE': ('日内瓦州', 'Canton of Geneva'), 'BS': ('巴塞尔城市州', 'Basel-Stadt'), 'LU': ('卢塞恩州', 'Canton of Lucerne'), 'BRN': ('伯尔尼州', 'Canton of Bern'),
- 'LIS': ('里斯本大区', 'Lisbon'), 'NOR': ('北部大区', 'Norte'), 'PRG': ('布拉格', 'Prague'), 'BUD': ('布达佩斯', 'Budapest'), 'HOV': ('首都大区', 'Capital Region'),
+ 'LIS': ('里斯本大区', 'Lisbon'), 'NOR': ('北部大区', 'Norte'), 'CEN': ('中部大区', 'Centro'), 'ALG': ('阿尔加维', 'Algarve'), 'PRG': ('布拉格', 'Prague'), 'BUD': ('布达佩斯', 'Budapest'), 'HOV': ('首都大区', 'Capital Region'),
  'STO': ('斯德哥尔摩省', 'Stockholm County'), 'VGO': ('西约塔兰省', 'Västra Götaland'), 'SKA': ('斯科讷省', 'Skåne'), 'MJY': ('中日德兰大区', 'Central Denmark'), 'VLD': ('韦斯特兰郡', 'Vestland'), 'ROG': ('罗加兰郡', 'Rogaland'), 'TRL': ('特伦德拉格郡', 'Trøndelag'), 'VD': ('沃州', 'Vaud'), 'OSL': ('奥斯陆', 'Oslo'), 'MAZ': ('马佐夫舍省', 'Masovia'), 'MPL': ('小波兰省', 'Lesser Poland'), 'ATT': ('阿提卡', 'Attica'),
  'ZAG': ('萨格勒布', 'City of Zagreb'), 'MLT': ('马耳他', 'Malta'), 'SPL': ('斯普利特-达尔马提亚', 'Split-Dalmatia'), 'DBK': ('杜布罗夫尼克-内雷特瓦', 'Dubrovnik-Neretva'), 'UUS': ('新地区', 'Uusimaa'), 'IST': ('伊斯坦布尔省', 'Istanbul'), 'LJU': ('中斯洛文尼亚', 'Central Slovenia'), 'HAR': ('哈尔尤县', 'Harju'), 'LUX': ('卢森堡区', 'Luxembourg'), 'REY': ('首都地区', 'Capital Region'), 'BEG': ('贝尔格莱德市', 'City of Belgrade'),
  'LDN': ('大伦敦', 'Greater London'), 'EDH': ('苏格兰', 'Scotland'), 'MAN': ('大曼彻斯特', 'Greater Manchester'), 'DUB': ('都柏林郡', 'County Dublin'), 'WMD': ('西米德兰兹', 'West Midlands'), 'MSY': ('默西赛德', 'Merseyside'), 'SOM': ('萨默塞特', 'Somerset'), 'OXF': ('牛津郡', 'Oxfordshire'), 'CAM': ('剑桥郡', 'Cambridgeshire'), 'COR': ('科克郡', 'County Cork'), 'GAL': ('戈尔韦郡', 'County Galway'),
