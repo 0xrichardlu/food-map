@@ -701,7 +701,7 @@ city('rhodes', '罗得岛：古城小酒馆、烤章鱼、希腊沙拉和烤肉�
 city('santorini', '圣托里尼：黄豌豆泥、番茄饼、海鲜和火山葡萄酒。', 'Fava, tomato fritters, seafood and Assyrtiko.', ['santorini_fava', 'grilledfish_gr', 'horiatiki'])
 city('corfu', '科孚：香料炖肉面、白酒蒜醋牛排和金桔。', 'Pastitsada, sofrito and kumquat.', ['corfu_pastitsada', 'grilledfish_gr', 'moussaka'])
 city('bodrum', '博德鲁姆：海鲜开胃菜、烤鱼、烤肉和土耳其甜点。', 'Seafood meze, grilled fish, kebab and baklava.', ['bodrum_meze', 'kebap', 'baklava'])
-city('rovinj', '罗维尼：伊斯特拉松露面、海鲜和墨鱼汁烩饭。', 'Istrian truffle pasta, seafood and black risotto.', ['istria_truffle', 'crnirizot', 'oysters_hr'])
+city('rovinj', '罗维尼：伊斯特拉松露面、海鲜和达尔马提亚炖牛肉。', 'Istrian truffle pasta, seafood and pašticada.', ['istria_truffle', 'oysters_hr', 'pasticada'])
 city('thessaloniki', '塞萨洛尼基：奶油酥、烤肉串、小菜配茴香酒。', 'Bougatsa, souvlaki and meze with ouzo.', ['bougatsa', 'souvlaki', 'meze_gr', 'horiatiki'])
 city('zagreb', '萨格勒布：奶酪面卷、烤肉肠、布雷克酥饼和墨鱼汁烩饭。', 'Štrukli, ćevapi, burek and black risotto.', ['strukli', 'cevapi', 'burek', 'crnirizot', 'pasticada'])
 city('split', '戴克里先宫边的海港：铁钟焖烤、墨鱼汁烩饭、达尔马提亚炖牛肉。', 'Peka, black risotto, pašticada and ćevapi.', ['peka', 'crnirizot', 'pasticada', 'cevapi', 'burek'])
