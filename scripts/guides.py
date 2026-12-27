@@ -491,6 +491,12 @@ D = {
  'placinte': ('摩尔多瓦馅饼 Plăcinte', 'Plăcinte', '🥧', '薄皮馅饼，奶酪、土豆、卷心菜或南瓜馅。', 'Thin pies with cheese, potato, cabbage or pumpkin.', ['placinte', 'plăcinte', 'pie', 'pastry', '馅饼']),
  'mamaliga': ('玉米糊 Mămăligă 与鸡汤', 'Mămăligă & zeamă', '🍲', '玉米糊配酸奶油羊奶酪，摩尔多瓦酸鸡汤 zeamă。', 'Polenta with sour cream and brânză; sour chicken soup.', ['mamaliga', 'mămăligă', 'zeama', 'zeamă', 'polenta', 'soup', '汤']),
  'moldovanwine': ('摩尔多瓦葡萄酒', 'Moldovan wine', '🍷', '地下酒窖之国：本地 Fetească 和 Rara Neagră。', 'Land of vast cellars: Fetească and Rara Neagră.', ['wine', 'vin', 'feteasca', 'fetească', 'cricova', 'purcari', '葡萄酒']),
+ 'cretan': ('克里特菜 Dakos 与 Staka', 'Cretan dishes', '🫒', '大麦干面包沙拉 dakos、奶油黄油 staka、蜗牛和婚礼饭。', 'Dakos rusk salad, staka, snails and gamopilafo.', ['dakos', 'staka', 'cretan', 'snails', 'chochlioi', 'gamopilafo', 'kalitsounia', '克里特']),
+ 'raki_gr': ('克里特拉基与小菜', 'Tsikoudia & meze', '🥃', '饭后免费送的葡萄渣白兰地 tsikoudia 和小点心。', 'Complimentary tsikoudia raki with small bites.', ['raki', 'tsikoudia', 'meze', '白兰地']),
+ 'santorini_fava': ('圣托里尼黄豌豆泥与番茄饼', 'Fava & tomato fritters', '🍅', '火山土种的黄豌豆泥 fava 和小番茄炸饼。', 'Volcanic-soil fava and tomatokeftedes.', ['fava', 'tomato fritter', 'tomatokeftedes', 'assyrtiko', '豌豆']),
+ 'corfu_pastitsada': ('科孚威尼斯风味菜', 'Pastitsada & sofrito', '🍝', '威尼斯遗风：香料炖肉配面 pastitsada、白酒蒜醋牛排 sofrito。', 'Venetian-legacy pastitsada and sofrito.', ['pastitsada', 'sofrito', 'bourdeto', 'kumquat', '炖肉']),
+ 'bodrum_meze': ('博德鲁姆海鲜与开胃菜', 'Bodrum seafood & meze', '🐟', '海边小酒馆的爱琴海开胃菜、烤鱼和茴香酒。', 'Aegean meze, grilled fish and rakı by the sea.', ['fish', 'seafood', 'meze', 'octopus', 'rakı', 'raki', '海鲜']),
+ 'istria_truffle': ('伊斯特拉松露与手卷面', 'Istrian truffles & fuži', '🍄', '伊斯特拉白松露、黑松露配手卷面 fuži 和 pljukanci。', 'Truffles over hand-rolled fuži and pljukanci.', ['truffle', 'tartufi', 'fuži', 'fuzi', 'pljukanci', '松露']),
  'tordelli': ('卢卡肉馅饺', 'Tordelli lucchesi', '🥟', '肉酱浇的卢卡大饺子。', 'Meat-filled pasta with ragù.', ['tordell', 'tortelli', '饺子']),
  'buccellato': ('茴香葡萄干面包', 'Buccellato', '🍞', '卢卡的环形甜面包。', 'Lucca\'s ring-shaped sweet bread.', ['buccellato', 'taddeucci']),
  'farro': ('斯佩尔特小麦汤', 'Farro soup', '🥣', '加尔法尼亚纳的斯佩尔特小麦汤。', 'Garfagnana spelt soup.', ['farro', 'zuppa di farro', 'spelt', 'garmugia']),
@@ -689,6 +695,13 @@ city('gdansk', '格但斯克：饺子、波罗的海鱼、酸黑麦汤和金箔�
 city('wroclaw', '弗罗茨瓦夫：饺子、酸黑麦汤、炸猪排和法棍披萨。', 'Pierogi, żurek, schabowy and zapiekanka.', ['pierogi', 'zurek', 'schabowy', 'zapiekanka'])
 city('poznan', '波兹南：圣马丁牛角包、饺子、酸黑麦汤和炸猪排。', 'Rogal, pierogi, żurek and schabowy.', ['rogal', 'gzik', 'pierogi', 'zurek', 'schabowy'])
 city('athina', '卫城脚下：烤肉串、茄子千层、希腊沙拉、烤章鱼和蜂蜜球。', 'Souvlaki, moussaka, Greek salad, grilled octopus and loukoumades.', ['souvlaki', 'moussaka', 'horiatiki', 'grilledfish_gr', 'loukoumades', 'freddo'])
+city('chania', '哈尼亚：大麦干面包沙拉、克里特奶酪饼、烤羊肉和拉基。', 'Dakos, kalitsounia, lamb and tsikoudia.', ['cretan', 'raki_gr', 'souvlaki', 'grilledfish_gr'])
+city('heraklion', '伊拉克利翁：克里特小菜、蜗牛、烤肉串和拉基。', 'Cretan meze, snails, souvlaki and raki.', ['cretan', 'raki_gr', 'souvlaki', 'loukoumades'])
+city('rhodes', '罗得岛：古城小酒馆、烤章鱼、希腊沙拉和烤肉串。', 'Old Town tavernas, octopus, Greek salad and souvlaki.', ['grilledfish_gr', 'horiatiki', 'souvlaki', 'moussaka'])
+city('santorini', '圣托里尼：黄豌豆泥、番茄饼、海鲜和火山葡萄酒。', 'Fava, tomato fritters, seafood and Assyrtiko.', ['santorini_fava', 'grilledfish_gr', 'horiatiki'])
+city('corfu', '科孚：香料炖肉面、白酒蒜醋牛排和金桔。', 'Pastitsada, sofrito and kumquat.', ['corfu_pastitsada', 'grilledfish_gr', 'moussaka'])
+city('bodrum', '博德鲁姆：海鲜开胃菜、烤鱼、烤肉和土耳其甜点。', 'Seafood meze, grilled fish, kebab and baklava.', ['bodrum_meze', 'kebap', 'baklava'])
+city('rovinj', '罗维尼：伊斯特拉松露面、海鲜和墨鱼汁烩饭。', 'Istrian truffle pasta, seafood and black risotto.', ['istria_truffle', 'crnirizot', 'oysters_hr'])
 city('thessaloniki', '塞萨洛尼基：奶油酥、烤肉串、小菜配茴香酒。', 'Bougatsa, souvlaki and meze with ouzo.', ['bougatsa', 'souvlaki', 'meze_gr', 'horiatiki'])
 city('zagreb', '萨格勒布：奶酪面卷、烤肉肠、布雷克酥饼和墨鱼汁烩饭。', 'Štrukli, ćevapi, burek and black risotto.', ['strukli', 'cevapi', 'burek', 'crnirizot', 'pasticada'])
 city('split', '戴克里先宫边的海港：铁钟焖烤、墨鱼汁烩饭、达尔马提亚炖牛肉。', 'Peka, black risotto, pašticada and ćevapi.', ['peka', 'crnirizot', 'pasticada', 'cevapi', 'burek'])
