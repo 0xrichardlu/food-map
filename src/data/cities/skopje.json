@@ -1780,9 +1780,11 @@
      "src": "menu"
     },
     {
-     "name": "煎饺",
-     "nameEn": "Gyoza",
-     "must": false
+     "name": "牛肉包",
+     "nameEn": "Beef bao",
+     "orig": "Mamma Bao with Beef",
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -2398,6 +2400,20 @@
      "must": false
     },
     {
+     "name": "塔可拼",
+     "nameEn": "Tacos",
+     "orig": "Assorted Tacos with Fresh Toppings",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "纯素墨西哥卷",
+     "nameEn": "Vegan burrito",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "椰香冰咖啡",
      "nameEn": "Coconut iced coffee",
      "orig": "Iced Coffee with Coconut Rim",
@@ -2573,6 +2589,13 @@
      "name": "蜂蜜糖浆",
      "nameEn": "Honey syrup",
      "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "木火辣肠披萨",
+     "nameEn": "Pepperoni pizza",
+     "orig": "Wood Fired Pepperoni Pizza",
      "must": false,
      "src": "menu"
     },
