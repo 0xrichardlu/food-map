@@ -170,7 +170,7 @@ _NEW_MORE = {
   'brugge': ('布鲁日', 'Bruges', 51.2093, 3.2247, 4, [(8000, 8200)], 'VLG', 40, ['west-vlaanderen/brugge']),
  },
  'CH': {
-  'stgallen': ('圣加仑', 'St. Gallen', 47.4245, 9.3767, 3, [(9000, 9016)], 'SG', 40, ['sankt-gallen-region/st-gallen']),
+  'stgallen': ('圣加仑', 'St. Gallen', 47.4245, 9.3767, 3, [(9000, 9016)], 'SG', 40, ['sankt-gallen-region/sankt-gallen']),
   'lugano': ('卢加诺', 'Lugano', 46.0037, 8.9511, 4, [(6900, 6912)], 'TI', 40, ['ticino/lugano']),
   'zuerich': ('苏黎世', 'Zürich', 47.3769, 8.5417, 5, [(8001, 8064)], 'ZRH', 60, ['zurich-region/zurich']),
   'geneve': ('日内瓦', 'Geneva', 46.2044, 6.1432, 4, [(1201, 1209)], 'GE', 50, ['geneve-region/geneve']),
