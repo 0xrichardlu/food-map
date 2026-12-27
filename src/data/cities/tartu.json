@@ -1,0 +1,3618 @@
+{
+ "id": "tartu",
+ "name": "塔尔图",
+ "nameEn": "Tartu",
+ "state": "TAR",
+ "country": "EE",
+ "updated": "2026-12-22",
+ "minRating": 4.0,
+ "sources": [
+  "Google Maps",
+  "MICHELIN Guide 2026"
+ ],
+ "shops": [
+  {
+   "id": "hotel-sophia",
+   "name": "Hotel Sophia",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "Lääneringtee 39-50407, 51014 Tartu, Estonia",
+   "lat": 58.3569568,
+   "lng": 26.6780521,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.7 分（1,044 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google 4.7 (1,044 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1044,
+    "checked": "2026-12",
+    "topics": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Hotel%20Sophia%20L%C3%A4%C3%A4neringtee%2039-50407%2C%2051014%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Hotel%20Sophia"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（1,044 条评价）",
+    "Google 4.7 (1,044 reviews)"
+   ]
+  },
+  {
+   "id": "restoran-spargel",
+   "name": "Restoran Spargel",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "Family restaurant",
+   "address": "Kalevi tn 13, 51010 Tartu, Estonia",
+   "lat": 58.3746643,
+   "lng": 26.7286911,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    },
+    {
+     "name": "欧防风浓汤",
+     "nameEn": "Parsnip cream soup",
+     "orig": "Pastinaagikreem",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "楚德湖梭鲈排",
+     "nameEn": "Pike-perch fillet",
+     "orig": "Peipsi Kohafilee",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "山羊奶酪沙拉",
+     "nameEn": "Goat cheese salad",
+     "orig": "Kitsejuustusalat",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "奶油小龙虾汤",
+     "nameEn": "Crayfish soup",
+     "orig": "Kreemjas Vähisupp",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Family",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 782,
+    "checked": "2026-12",
+    "topics": [
+     "Pavlova (7)",
+     "duck (8)",
+     "cozy atmosphere (34)",
+     "goat cheese salad (4)",
+     "playroom (9)",
+     "vegan options (9)",
+     "duck fillet (3)",
+     "beef cheek (3)",
+     "cozy place (15)",
+     "liver shashlik (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restoran%20Spargel%20Kalevi%20tn%2013%2C%2051010%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Restoran%20Spargel"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸭肉",
+    "Google reviewers often mention: Duck"
+   ]
+  },
+  {
+   "id": "likooli-kohvik-drinkgeld",
+   "name": "Ülikooli Kohvik / DRINKGELD",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "Ülikooli tn 20, 51005 Tartu, Estonia",
+   "lat": 58.3816246,
+   "lng": 26.7199762,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    },
+    {
+     "name": "素肉酱",
+     "nameEn": "Vegan bolognese",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪蔬菜汤",
+     "nameEn": "Cheese and vegetable soup",
+     "orig": "Cheese and Veggie Soup",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼配土豆",
+     "nameEn": "Salmon and potatoes",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冷热自助与甜点台",
+     "nameEn": "Buffet",
+     "orig": "Külm Laud Soe Buffe Desserdilaud",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 385,
+    "checked": "2026-12",
+    "topics": [
+     "kringle (3)",
+     "cozy space (3)",
+     "private rooms (2)",
+     "duck (2)",
+     "daily offer (3)",
+     "kind staff (3)",
+     "cocktails (3)",
+     "legendary place (2)",
+     "quality food (2)",
+     "Ambience (11)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=%C3%9Clikooli%20Kohvik%20/%20DRINKGELD%20%C3%9Clikooli%20tn%2020%2C%2051005%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20%C3%9Clikooli%20Kohvik%20/%20DRINKGELD"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    },
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸭肉、鸡尾酒",
+    "Google reviewers often mention: Duck, Cocktails"
+   ]
+  },
+  {
+   "id": "hansa-hotell",
+   "name": "Hansa Hotell",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "Turu tn 27a, 50106 Tartu, Estonia",
+   "lat": 58.3707297,
+   "lng": 26.7390966,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.5 分（674 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google 4.5 (674 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 674,
+    "checked": "2026-12",
+    "topics": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Hansa%20Hotell%20Turu%20tn%2027a%2C%2050106%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Hansa%20Hotell"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.5 分（674 条评价）",
+    "Google 4.5 (674 reviews)"
+   ]
+  },
+  {
+   "id": "indochina-tartu-kaasamk",
+   "name": "Indochina Tartu (Kaasamüük)",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "中餐外卖",
+   "address": "Narva mnt 111, 51008 Tartu, Estonia",
+   "lat": 58.3879204,
+   "lng": 26.7275259,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "冬阴功",
+     "nameEn": "Tom yum",
+     "must": false
+    },
+    {
+     "name": "面条",
+     "nameEn": "Noodles",
+     "must": false
+    },
+    {
+     "name": "唐杜里饼与冬阴功虾汤",
+     "nameEn": "Tandoori bread and tom yum",
+     "orig": "Tandoori Bread Tom-Yum Soup Prawns",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "川味猪肉",
+     "nameEn": "Sichuan pork",
+     "orig": "Pork in Szechuan Souce",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸香蕉配冰淇淋",
+     "nameEn": "Fried banana with ice cream",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "高峰要等位",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chinese takeaway",
+    "note": null,
+    "warn": "Expect a wait at peak times",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 151,
+    "checked": "2026-12",
+    "topics": [
+     "Tom yum (3)",
+     "cozy place (4)",
+     "Indian dishes (2)",
+     "noodles (5)",
+     "shrimps (2)",
+     "waiting time (3)",
+     "good food (5)",
+     "polite staff (2)",
+     "portions (6)",
+     "ingredients (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Indochina%20Tartu%20%28Kaasam%C3%BC%C3%BCk%29%20Narva%20mnt%20111%2C%2051008%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Indochina%20Tartu%20%28Kaasam%C3%BC%C3%BCk%29"
+   },
+   "dishesTopic": [
+    {
+     "name": "冬阴功",
+     "nameEn": "Tom yum",
+     "must": false
+    },
+    {
+     "name": "面条",
+     "nameEn": "Noodles",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：冬阴功、面条",
+    "Google reviewers often mention: Tom yum, Noodles"
+   ]
+  },
+  {
+   "id": "smile-restoran",
+   "name": "Smile Restoran",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "Armenian restaurant",
+   "address": "Riia tn 15b, 51003 Tartu, Estonia",
+   "lat": 58.3731206,
+   "lng": 26.7199654,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "格鲁吉亚奶酪饼",
+     "nameEn": "Khachapuri",
+     "must": true
+    },
+    {
+     "name": "格鲁吉亚饺子",
+     "nameEn": "Khinkali",
+     "must": true
+    },
+    {
+     "name": "烤肉沙拉",
+     "nameEn": "Kebab salad",
+     "orig": "Kebabi Salat",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "格瓦斯",
+     "nameEn": "Kvass",
+     "orig": "Kvass A Le Coq Imperial",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "葡萄叶卷",
+     "nameEn": "Dolma",
+     "orig": "Dolma Viinamarja Lehtedega",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "格鲁吉亚核桃酱鸡",
+     "nameEn": "Satsivi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Armenian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 544,
+    "checked": "2026-12",
+    "topics": [
+     "khachapuri (13)",
+     "Khinkali (12)",
+     "cozy place (26)",
+     "khashlama (2)",
+     "kind waitress (3)",
+     "Georgian cuisine (8)",
+     "dumplings (5)",
+     "kids' menu (3)",
+     "family-run (2)",
+     "dolma (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Smile%20Restoran%20Riia%20tn%2015b%2C%2051003%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Smile%20Restoran"
+   },
+   "dishesTopic": [
+    {
+     "name": "格鲁吉亚奶酪饼",
+     "nameEn": "Khachapuri",
+     "must": true
+    },
+    {
+     "name": "格鲁吉亚饺子",
+     "nameEn": "Khinkali",
+     "must": true
+    },
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：格鲁吉亚奶酪饼、格鲁吉亚饺子、饺子 / 丸子",
+    "Google reviewers often mention: Khachapuri, Khinkali, Dumplings"
+   ]
+  },
+  {
+   "id": "taiko-sushi",
+   "name": "TAIKO SUSHI",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "Raatuse tn 23, 50603 Tartu, Estonia",
+   "lat": 58.3821101,
+   "lng": 26.7315307,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "三文鱼虾味噌汤",
+     "nameEn": "Miso soup with salmon",
+     "orig": "Miso Soup with Salmon and Shrimp",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "虾仁波奇碗",
+     "nameEn": "Prawn poke bowl",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "抹茶百香果冰拿铁",
+     "nameEn": "Matcha passion iced latte",
+     "orig": "Matcha-Passioni Jäälatte",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 111,
+    "checked": "2026-12",
+    "topics": [
+     "prawn tempura (2)",
+     "kimchi mayo (2)",
+     "vegan options (4)",
+     "sushi bar (2)",
+     "cozy place (2)",
+     "presentation (2)",
+     "tasty food (2)",
+     "freshness (5)",
+     "menu options (2)",
+     "food (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=TAIKO%20SUSHI%20Raatuse%20tn%2023%2C%2050603%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20TAIKO%20SUSHI"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "wok-stop-kaubamaja",
+   "name": "WOK STOP KAUBAMAJA",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Riia tn 1, 51004 Tartu, Estonia",
+   "lat": 58.3774915,
+   "lng": 26.727299,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "川味炒锅",
+     "nameEn": "Sichuan wok",
+     "orig": "Schezwan Wok",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "春卷",
+     "nameEn": "Spring rolls",
+     "must": false
+    },
+    {
+     "name": "海鲜",
+     "nameEn": "Seafood",
+     "must": false
+    },
+    {
+     "name": "炒菜咖喱拼盘",
+     "nameEn": "Stir-fry and curry platter",
+     "orig": "Stir Fry and Curry Platter",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 181,
+    "checked": "2026-12",
+    "topics": [
+     "honey chicken noodles (2)",
+     "crispy shrimp (2)",
+     "customizable wok (2)",
+     "polite waiter (4)",
+     "spiciness (6)",
+     "yoyo dish (2)",
+     "low cost (2)",
+     "portion size (7)",
+     "spring rolls (2)",
+     "seafood (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=WOK%20STOP%20KAUBAMAJA%20Riia%20tn%201%2C%2051004%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20WOK%20STOP%20KAUBAMAJA"
+   },
+   "dishesTopic": [
+    {
+     "name": "春卷",
+     "nameEn": "Spring rolls",
+     "must": false
+    },
+    {
+     "name": "海鲜",
+     "nameEn": "Seafood",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：春卷、海鲜",
+    "Google reviewers often mention: Spring rolls, Seafood"
+   ]
+  },
+  {
+   "id": "monk-tartu",
+   "name": "Monk Tartu",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲融合菜",
+   "address": "Turu tn 2, 51004 Tartu, Estonia",
+   "lat": 58.3780483,
+   "lng": 26.7306581,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "费城卷",
+     "nameEn": "Philadelphia maki",
+     "orig": "Philadelphia Maki Monk Special Tem",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌奶酪咖喱",
+     "nameEn": "Paneer",
+     "orig": "Paneer Nurani",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "唐杜里鸡块沙拉",
+     "nameEn": "Tandoori chicken salad",
+     "orig": "Tandoori Kana Tikka Salat",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "铁板三文鱼",
+     "nameEn": "Sizzling salmon",
+     "orig": "Lõhe Särisev Taldrik",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蒜香烤饼",
+     "nameEn": "Garlic naan",
+     "must": false
+    },
+    {
+     "name": "咖喱鸡 Tikka Masala",
+     "nameEn": "Chicken tikka masala",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian fusion",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 210,
+    "checked": "2026-12",
+    "topics": [
+     "garlic naan (2)",
+     "chicken tikka masala (3)",
+     "house lemonade (2)",
+     "river view (2)",
+     "indian food (8)",
+     "naan (3)",
+     "authentic flavours (2)",
+     "large windows (3)",
+     "chicken korma (2)",
+     "large selection of food (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Monk%20Tartu%20Turu%20tn%202%2C%2051004%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Monk%20Tartu"
+   },
+   "dishesTopic": [
+    {
+     "name": "蒜香烤饼",
+     "nameEn": "Garlic naan",
+     "must": false
+    },
+    {
+     "name": "咖喱鸡 Tikka Masala",
+     "nameEn": "Chicken tikka masala",
+     "must": false
+    },
+    {
+     "name": "印度烤饼",
+     "nameEn": "Naan",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蒜香烤饼、咖喱鸡 Tikka Masala、印度烤饼",
+    "Google reviewers often mention: Garlic naan, Chicken tikka masala, Naan"
+   ]
+  },
+  {
+   "id": "metro",
+   "name": "Metro",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "三明治店",
+   "address": "51013 Tartu, Estonia",
+   "lat": 58.3818209,
+   "lng": 26.7293373,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": false
+    },
+    {
+     "name": "鸡油菌烤肉",
+     "nameEn": "Roast with chanterelles",
+     "orig": "Praad Kananagitsatega",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "咖啡",
+     "nameEn": "Coffee",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sandwich shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 586,
+    "checked": "2026-12",
+    "topics": [
+     "wraps (15)",
+     "dumplings (2)",
+     "rude (2)",
+     "stopover (2)",
+     "customization (2)",
+     "cozy (2)",
+     "party (3)",
+     "French fries (3)",
+     "Atmosphere (4)",
+     "fast food (18)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Metro%2051013%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Metro"
+   },
+   "dishesTopic": [
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：饺子 / 丸子",
+    "Google reviewers often mention: Dumplings"
+   ]
+  },
+  {
+   "id": "tokumaru-tartu-kaubamaja",
+   "name": "Tokumaru Tartu Kaubamaja",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Riia tn 1a, 51004 Tartu, Estonia",
+   "lat": 58.3779036,
+   "lng": 26.7274476,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "素担担拉面",
+     "nameEn": "Vegan tantan ramen",
+     "orig": "Vegan Tantan-Ramen",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "花生豆腐牛油果饭",
+     "nameEn": "Tofu avocado don",
+     "orig": "Maapähkline Tofu-Avokaado-Don",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "照烧三文鱼饭",
+     "nameEn": "Teriyaki salmon don",
+     "orig": "Ainult Woltis Teriyaki-Lõhe-Don",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "酱油拉面配饭团",
+     "nameEn": "Shoyu ramen and onigiri",
+     "orig": "Shoyu-Ramen Onigiri",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": false
+    },
+    {
+     "name": "抹茶拿铁",
+     "nameEn": "Matcha latte",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 554,
+    "checked": "2026-12",
+    "topics": [
+     "matcha latte (3)",
+     "kimchi ramen (2)",
+     "vegan options (8)",
+     "crispy chicken (2)",
+     "gyoza (7)",
+     "dumpling (2)",
+     "maki (3)",
+     "cozy place (5)",
+     "pet-friendly (2)",
+     "spicy ramen (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Tokumaru%20Tartu%20Kaubamaja%20Riia%20tn%201a%2C%2051004%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Tokumaru%20Tartu%20Kaubamaja"
+   },
+   "dishesTopic": [
+    {
+     "name": "抹茶拿铁",
+     "nameEn": "Matcha latte",
+     "must": false
+    },
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": false
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    },
+    {
+     "name": "饺子",
+     "nameEn": "Dumpling",
+     "must": false
+    },
+    {
+     "name": "寿司卷",
+     "nameEn": "Maki",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：抹茶拿铁、脆皮鸡、煎饺",
+    "Google reviewers often mention: Matcha latte, Crispy chicken, Gyoza"
+   ]
+  },
+  {
+   "id": "vaga-mama",
+   "name": "Vaga Mama",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "Ülikooli 2a, Ülikooli tn 2, 51003 Tartu, Estonia",
+   "lat": 58.377465,
+   "lng": 26.724671,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "糖醋鸡",
+     "nameEn": "Sweet and sour chicken",
+     "orig": "Magushapu Kana",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "意面",
+     "nameEn": "Pasta",
+     "must": false
+    },
+    {
+     "name": "冬阴椰汁虾汤",
+     "nameEn": "Tom kha with prawns",
+     "orig": "Tom Kha Soup with Shrimps and Mush",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "番茄汁",
+     "nameEn": "Tomato juice",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "今日主菜",
+     "nameEn": "Dish of the day",
+     "orig": "Päevapraad",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 391,
+    "checked": "2026-12",
+    "topics": [
+     "Nepalese dishes (3)",
+     "chicken tom yum (2)",
+     "chili paste (2)",
+     "Daily special (4)",
+     "quiet place (2)",
+     "cozy place (2)",
+     "spicy (7)",
+     "portions (6)",
+     "pasta (2)",
+     "atmosphere (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Vaga%20Mama%20%C3%9Clikooli%202a%2C%20%C3%9Clikooli%20tn%202%2C%2051003%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Vaga%20Mama"
+   },
+   "dishesTopic": [
+    {
+     "name": "意面",
+     "nameEn": "Pasta",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：意面",
+    "Google reviewers often mention: Pasta"
+   ]
+  },
+  {
+   "id": "yakuza-sushi-bar",
+   "name": "Yakuza Sushi Bar",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "餐厅",
+   "address": "Turu tn 2, 51014 Tartu, Estonia",
+   "lat": 58.3776731,
+   "lng": 26.7305032,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "照烧三文鱼",
+     "nameEn": "Salmon teriyaki",
+     "orig": "Sake Teriyaki",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "天妇罗",
+     "nameEn": "Tempura",
+     "must": false
+    },
+    {
+     "name": "海鲜炒锅",
+     "nameEn": "Seafood wok",
+     "orig": "King Sifudo Wok",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼炒锅",
+     "nameEn": "Salmon wok",
+     "orig": "Sake Wok",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌寿司",
+     "nameEn": "Sushi",
+     "orig": "Yakuza Sushi Stuff",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 373,
+    "checked": "2026-12",
+    "topics": [
+     "sushi (42)",
+     "tempura (5)",
+     "fresh sushi (2)",
+     "wasabi sauce (2)",
+     "cozy space (2)",
+     "miso soup (2)",
+     "city view (2)",
+     "friendly staff (3)",
+     "cocktails (2)",
+     "rolls (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Yakuza%20Sushi%20Bar%20Turu%20tn%202%2C%2051014%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Yakuza%20Sushi%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "天妇罗",
+     "nameEn": "Tempura",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：寿司、天妇罗",
+    "Google reviewers often mention: Sushi, Tempura"
+   ]
+  },
+  {
+   "id": "ginger-grill-restaurant",
+   "name": "Ginger Grill Restaurant",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "泛亚洲菜",
+   "address": "Küüni tn 5b, 51004 Tartu, Estonia",
+   "lat": 58.3786155,
+   "lng": 26.7242132,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "黄油鸡",
+     "nameEn": "Butter chicken",
+     "orig": "Võikana",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "菠菜奶酪",
+     "nameEn": "Palak paneer",
+     "orig": "Palk Paneer",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "印度烤饼",
+     "nameEn": "Naan",
+     "must": false
+    },
+    {
+     "name": "印度套餐",
+     "nameEn": "Thali",
+     "orig": "India Thali",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pan-Asian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 357,
+    "checked": "2026-12",
+    "topics": [
+     "naan (6)",
+     "chicken masala (2)",
+     "indian food (9)",
+     "cozy spot (3)",
+     "spiciness (2)",
+     "paneer (2)",
+     "daily offer (4)",
+     "take out (2)",
+     "portions (10)",
+     "gravy (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ginger%20Grill%20Restaurant%20K%C3%BC%C3%BCni%20tn%205b%2C%2051004%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Ginger%20Grill%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "印度烤饼",
+     "nameEn": "Naan",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：印度烤饼",
+    "Google reviewers often mention: Naan"
+   ]
+  },
+  {
+   "id": "ihamaru-pizza-kbliku-brewery",
+   "name": "Ihamaru Pizza & Käbliku Brewery Taproom",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "披萨",
+   "address": "Vallikraavi tn 6, 51003 Tartu, Estonia",
+   "lat": 58.3778593,
+   "lng": 26.7215949,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": true
+    },
+    {
+     "name": "蘑菇菜",
+     "nameEn": "Mushroom dish",
+     "orig": "Fungus Fellas",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "素食",
+     "nameEn": "Vegetarian",
+     "orig": "Varbuse Vege",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌茶",
+     "nameEn": "Tea",
+     "orig": "Postitee Extra",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pizza",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 455,
+    "checked": "2026-12",
+    "topics": [
+     "neapolitan pizza (11)",
+     "craft beer (23)",
+     "Käbliku beers (11)",
+     "italian-style pizza (4)",
+     "wood oven (4)",
+     "Puskaru pizza (2)",
+     "wood-fired pizza (2)",
+     "local brewery beers (2)",
+     "creative pizzas (2)",
+     "vegetarian pizza (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ihamaru%20Pizza%20%26%20K%C3%A4bliku%20Brewery%20Taproom%20Vallikraavi%20tn%206%2C%2051003%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Ihamaru%20Pizza%20%26%20K%C3%A4bliku%20Brewery%20Taproom"
+   },
+   "dishesTopic": [
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：那不勒斯披萨",
+    "Google reviewers often mention: Neapolitan pizza"
+   ]
+  },
+  {
+   "id": "restoran-hlm",
+   "name": "Restoran Hõlm",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Fine Dining",
+   "address": "Ülikooli tn 14, 51003 Tartu, Estonia",
+   "lat": 58.3795318,
+   "lng": 26.7217236,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "帕玛森薄片",
+     "nameEn": "Carpaccio with parmesan",
+     "orig": "Täidetud Carpaccio Parmesan Ja Maa",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "煎梭鲈",
+     "nameEn": "Fried pike-perch",
+     "orig": "Praetud Koha",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "覆盆子甜点",
+     "nameEn": "Raspberry dessert",
+     "orig": "Magustoit Vaarikaga",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鹿肉配野蒜",
+     "nameEn": "Venison with wild garlic",
+     "orig": "Hirv Karulauk Ja Must Torbikseen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Beef tartare",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Fine dining",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 406,
+    "checked": "2026-12",
+    "topics": [
+     "Stuffed carpaccio, parmesan and Jerusalem artichoke (2)",
+     "best restaurant in Tartu (3)",
+     "beef tartare (2)",
+     "house bread (2)",
+     "quail (2)",
+     "large table (6)",
+     "tasting menu (13)",
+     "wine selection (16)",
+     "fantastic chef (2)",
+     "local ingredients (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restoran%20H%C3%B5lm%20%C3%9Clikooli%20tn%2014%2C%2051003%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Restoran%20H%C3%B5lm"
+   },
+   "dishesTopic": [
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Beef tartare",
+     "must": false
+    },
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鞑靼生牛肉、品鉴套餐",
+    "Google reviewers often mention: Beef tartare, Tasting menu"
+   ]
+  },
+  {
+   "id": "la-dolce-vita",
+   "name": "La Dolce Vita",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "意大利菜",
+   "address": "Kompanii tn 10, 51007 Tartu, Estonia",
+   "lat": 58.3818407,
+   "lng": 26.7227316,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "生牛肉片",
+     "nameEn": "Carpaccio",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "千层面",
+     "nameEn": "Lasagne",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力马斯卡彭酥",
+     "nameEn": "Chocolate fagottino",
+     "orig": "Fagottino Al Cioccolato Con Mascar",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜意面",
+     "nameEn": "Seafood spaghetti",
+     "orig": "Spaghetti Ai Frutti Di Mare",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Italian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 3372,
+    "checked": "2026-12",
+    "topics": [
+     "neapolitan pizza (4)",
+     "italian pizza (7)",
+     "carpaccio (8)",
+     "Crudo e burrata pizza (2)",
+     "panna cotta (2)",
+     "vitello tonnato (3)",
+     "restaurant in Tartu (2)",
+     "banana split (2)",
+     "gelato (6)",
+     "seafood soup (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Dolce%20Vita%20Kompanii%20tn%2010%2C%2051007%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20La%20Dolce%20Vita"
+   },
+   "dishesTopic": [
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": false
+    },
+    {
+     "name": "生牛肉片",
+     "nameEn": "Carpaccio",
+     "must": true
+    },
+    {
+     "name": "意式奶冻",
+     "nameEn": "Panna cotta",
+     "must": false
+    },
+    {
+     "name": "金枪鱼酱小牛肉",
+     "nameEn": "Vitello tonnato",
+     "must": false
+    },
+    {
+     "name": "意式冰淇淋",
+     "nameEn": "Gelato",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：那不勒斯披萨、生牛肉片、意式奶冻",
+    "Google reviewers often mention: Neapolitan pizza, Carpaccio, Panna cotta"
+   ]
+  },
+  {
+   "id": "tartu-flame",
+   "name": "Tartu Flame",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Döner",
+   "address": "Küüni tn 7, 51004 Tartu, Estonia",
+   "lat": 58.3777605,
+   "lng": 26.7243652,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "烤肉卷",
+     "nameEn": "Kebab roll",
+     "orig": "Kebabirull",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "酥皮点心",
+     "nameEn": "Pastries",
+     "must": false
+    },
+    {
+     "name": "中份烤肉盒饭",
+     "nameEn": "Kebab box",
+     "orig": "Medium Kebab Box",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉碗",
+     "nameEn": "Döner bowl",
+     "orig": "Doner Kebab Bowls",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "金酒青柠",
+     "nameEn": "Gin and lime",
+     "orig": "Gin and Lime Drinks",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Doner kebab",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 216,
+    "checked": "2026-12",
+    "topics": [
+     "halal options (8)",
+     "big portions (3)",
+     "discount (2)",
+     "pastries (2)",
+     "polite staff (2)",
+     "presentation (2)",
+     "lighting (2)",
+     "students (2)",
+     "atmosphere (6)",
+     "tasty food (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Tartu%20Flame%20K%C3%BC%C3%BCni%20tn%207%2C%2051004%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Tartu%20Flame"
+   },
+   "dishesTopic": [
+    {
+     "name": "酥皮点心",
+     "nameEn": "Pastries",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：酥皮点心",
+    "Google reviewers often mention: Pastries"
+   ]
+  },
+  {
+   "id": "sirius-aardla",
+   "name": "Sirius Aardla",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "快餐",
+   "address": "Võru tn 83, 50112 Tartu, Estonia",
+   "lat": 58.3550464,
+   "lng": 26.7207826,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "俄式饺子",
+     "nameEn": "Pelmeni",
+     "must": false
+    },
+    {
+     "name": "烤肉 Kebab",
+     "nameEn": "Kebab",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "大汉堡",
+     "nameEn": "Burger",
+     "orig": "Maxi Burger",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "脆鸡沙拉",
+     "nameEn": "Crispy chicken salad",
+     "orig": "Krõbeda Kana Salat",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "脆鸡",
+     "nameEn": "Crispy chicken",
+     "orig": "Krõbekanapraad",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Fast food",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 2080,
+    "checked": "2026-12",
+    "topics": [
+     "Crispy chicken salad (14)",
+     "wrap (18)",
+     "messy burger (2)",
+     "Maxi burger (3)",
+     "Salami pizza (2)",
+     "Pelmeni (2)",
+     "portion (3)",
+     "grilled burger (3)",
+     "French fries (11)",
+     "varied menu (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sirius%20Aardla%20V%C3%B5ru%20tn%2083%2C%2050112%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Sirius%20Aardla"
+   },
+   "dishesTopic": [
+    {
+     "name": "俄式饺子",
+     "nameEn": "Pelmeni",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：俄式饺子",
+    "Google reviewers often mention: Pelmeni"
+   ]
+  },
+  {
+   "id": "hansa-tall-hansa-hoov",
+   "name": "Hansa Tall & Hansa Hoov",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "餐厅",
+   "address": "Turu tn 27a, 50106 Tartu, Estonia",
+   "lat": 58.3707297,
+   "lng": 26.7390966,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "咸三文鱼配土豆",
+     "nameEn": "Salted salmon with potatoes",
+     "orig": "Salty Salmon with Potatoes and Sal",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "雪球汤",
+     "nameEn": "Snowball soup",
+     "orig": "Lumepallisupp",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鲈鱼排配土豆",
+     "nameEn": "Perch with potatoes",
+     "orig": "Ahvenafilee Keedukartuliga",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "甜菜肉汤",
+     "nameEn": "Beetroot soup",
+     "orig": "Beetroot Soup with Meat",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1534,
+    "checked": "2026-12",
+    "topics": [
+     "cozy place (30)",
+     "Floating island (3)",
+     "estonian food (9)",
+     "crispy pork schnitzel (2)",
+     "Portions (20)",
+     "layered dessert (2)",
+     "Solyanka (4)",
+     "English menu (2)",
+     "cozy eatery (2)",
+     "Party venue (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Hansa%20Tall%20%26%20Hansa%20Hoov%20Turu%20tn%2027a%2C%2050106%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Hansa%20Tall%20%26%20Hansa%20Hoov"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（1,534 条评价）",
+    "Google 4.6 (1,534 reviews)"
+   ]
+  },
+  {
+   "id": "restoran-fii",
+   "name": "Restoran Fii",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "法式 Brasserie",
+   "address": "Lääneringtee 39, 51014 Tartu, Estonia",
+   "lat": 58.3570501,
+   "lng": 26.6784243,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Beef tartare",
+     "must": true
+    },
+    {
+     "name": "生鳟鱼",
+     "nameEn": "Trout crudo",
+     "orig": "Karilatsi Trout Crudo",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    },
+    {
+     "name": "羊肉",
+     "nameEn": "Lamb",
+     "must": false
+    },
+    {
+     "name": "鱼",
+     "nameEn": "Fish",
+     "must": false
+    },
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Crème caramel",
+     "orig": "Creme Caramel",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Brasserie",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 439,
+    "checked": "2026-12",
+    "topics": [
+     "beef tartare (9)",
+     "maitsev tartu menu (3)",
+     "fine dining (11)",
+     "duck (3)",
+     "lamb (4)",
+     "ravioli (2)",
+     "tartare (4)",
+     "special food (2)",
+     "food presentation (5)",
+     "fish (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restoran%20Fii%20L%C3%A4%C3%A4neringtee%2039%2C%2051014%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Restoran%20Fii"
+   },
+   "dishesTopic": [
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Beef tartare",
+     "must": true
+    },
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    },
+    {
+     "name": "羊肉",
+     "nameEn": "Lamb",
+     "must": false
+    },
+    {
+     "name": "鱼",
+     "nameEn": "Fish",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鞑靼生牛肉、鸭肉、羊肉",
+    "Google reviewers often mention: Beef tartare, Duck, Lamb"
+   ]
+  },
+  {
+   "id": "nokk",
+   "name": "NOKK",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "餐厅",
+   "address": "Tähe tn 21, 51013 Tartu, Estonia",
+   "lat": 58.3699873,
+   "lng": 26.7274364,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "葡式蛋挞",
+     "nameEn": "Pastel de nata",
+     "must": false
+    },
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": false
+    },
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "must": false
+    },
+    {
+     "name": "烤鸡",
+     "nameEn": "Grilled chicken",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "韩式汉堡",
+     "nameEn": "Korean burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "霹雳鸡塔可",
+     "nameEn": "Piri-piri chicken taco",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 250,
+    "checked": "2026-12",
+    "topics": [
+     "chicken burger (8)",
+     "Nashville chicken (3)",
+     "Korean burger (2)",
+     "pastel de nata (2)",
+     "grilled corn (2)",
+     "crispy chicken (2)",
+     "juicy chicken (2)",
+     "fries (11)",
+     "local beer (2)",
+     "wings (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=NOKK%20T%C3%A4he%20tn%2021%2C%2051013%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20NOKK"
+   },
+   "dishesTopic": [
+    {
+     "name": "葡式蛋挞",
+     "nameEn": "Pastel de nata",
+     "must": false
+    },
+    {
+     "name": "脆皮鸡",
+     "nameEn": "Crispy chicken",
+     "must": false
+    },
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：葡式蛋挞、脆皮鸡、薯条",
+    "Google reviewers often mention: Pastel de nata, Crispy chicken, Fries"
+   ]
+  },
+  {
+   "id": "vilde-ja-vine",
+   "name": "Vilde Ja Vine",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "现代欧陆菜",
+   "address": "Vallikraavi tn 4, 51003 Tartu, Estonia",
+   "lat": 58.3781198,
+   "lng": 26.723041,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    },
+    {
+     "name": "汤",
+     "nameEn": "Soup",
+     "must": false
+    },
+    {
+     "name": "鱼前菜",
+     "nameEn": "Fish starter",
+     "orig": "Fish Entree",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "土豆片",
+     "nameEn": "Potatoes",
+     "orig": "Sliced Potatoes",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉鞑靼",
+     "nameEn": "Beef tartare",
+     "orig": "Veise Tartar",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "红葡萄酒",
+     "nameEn": "Red Wine",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Modern European",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 971,
+    "checked": "2026-12",
+    "topics": [
+     "balcony (8)",
+     "dark bread (2)",
+     "Daily special (8)",
+     "terrace (13)",
+     "duck (3)",
+     "house wine (3)",
+     "vegetarian (2)",
+     "friendly staff (3)",
+     "art displays (2)",
+     "soup (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Vilde%20Ja%20Vine%20Vallikraavi%20tn%204%2C%2051003%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Vilde%20Ja%20Vine"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": false
+    },
+    {
+     "name": "汤",
+     "nameEn": "Soup",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸭肉、汤",
+    "Google reviewers often mention: Duck, Soup"
+   ]
+  },
+  {
+   "id": "kalevi-tartu-okolaadipood",
+   "name": "Kalevi Tartu šokolaadipood",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "巧克力店",
+   "address": "Küüni tn 4, 51004 Tartu, Estonia",
+   "lat": 58.3795168,
+   "lng": 26.7237085,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "巧克力提拉米苏",
+     "nameEn": "Chocolate tiramisu",
+     "orig": "Tiramisu Šokolaad",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chocolate shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 925,
+    "checked": "2026-12",
+    "topics": [
+     "marzipan (5)",
+     "selection of sweets (10)",
+     "kalev products (4)",
+     "estonian candies (3)",
+     "discount (17)",
+     "chocolate selection (10)",
+     "dessert selection (4)",
+     "Special offers (7)",
+     "gift sweets (2)",
+     "Kalev chocolates (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kalevi%20Tartu%20%C5%A1okolaadipood%20K%C3%BC%C3%BCni%20tn%204%2C%2051004%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Kalevi%20Tartu%20%C5%A1okolaadipood"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（925 条评价）",
+    "Google 4.7 (925 reviews)"
+   ]
+  },
+  {
+   "id": "patisserie-almond",
+   "name": "Patisserie “Almond”",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Veski tn 5a, 51005 Tartu, Estonia",
+   "lat": 58.3820953,
+   "lng": 26.7091864,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "酥皮点心",
+     "nameEn": "Pastries",
+     "must": true
+    },
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon buns",
+     "must": false
+    },
+    {
+     "name": "曲奇",
+     "nameEn": "Cookies",
+     "must": false
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "拿铁配点心",
+     "nameEn": "Latte with pastries",
+     "orig": "Latte Art with Pastry Treats",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力莓果蛋糕",
+     "nameEn": "Chocolate cake",
+     "orig": "Chocolate Glazed Cake with Berries",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 398,
+    "checked": "2026-12",
+    "topics": [
+     "pastries (28)",
+     "cinnamon buns (5)",
+     "cozy atmosphere (19)",
+     "savory pies (2)",
+     "freshly baked croissants (2)",
+     "secret garden (2)",
+     "cream puff (2)",
+     "fresh pastries (2)",
+     "cookies (4)",
+     "friendly hosts (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Patisserie%20%E2%80%9CAlmond%E2%80%9D%20Veski%20tn%205a%2C%2051005%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Patisserie%20%E2%80%9CAlmond%E2%80%9D"
+   },
+   "dishesTopic": [
+    {
+     "name": "酥皮点心",
+     "nameEn": "Pastries",
+     "must": true
+    },
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon buns",
+     "must": false
+    },
+    {
+     "name": "曲奇",
+     "nameEn": "Cookies",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：酥皮点心、肉桂卷、曲奇",
+    "Google reviewers often mention: Pastries, Cinnamon buns, Cookies"
+   ]
+  },
+  {
+   "id": "cafe-restaurant-werner",
+   "name": "Cafe-restaurant Werner",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Ülikooli tn 11, 51003 Tartu, Estonia",
+   "lat": 58.3805181,
+   "lng": 26.7209742,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cakes",
+     "must": true
+    },
+    {
+     "name": "酥皮点心",
+     "nameEn": "Pastries",
+     "must": true
+    },
+    {
+     "name": "班尼迪克蛋",
+     "nameEn": "Eggs Benedict",
+     "orig": "Egg Benedict",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "红丝绒曲奇",
+     "nameEn": "Red velvet cookie",
+     "orig": "Cookie Red Velvet 65g",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "荷包蛋",
+     "nameEn": "Fried eggs",
+     "orig": "Werneri Härjasilmad",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 2524,
+    "checked": "2026-12",
+    "topics": [
+     "cakes (176)",
+     "quiches (29)",
+     "sweets (17)",
+     "pastries (45)",
+     "vegan options (14)",
+     "cake selection (4)",
+     "vegan cake (3)",
+     "savory treats (8)",
+     "variety of cakes (6)",
+     "Brita cake (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cafe-restaurant%20Werner%20%C3%9Clikooli%20tn%2011%2C%2051003%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Cafe-restaurant%20Werner"
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cakes",
+     "must": true
+    },
+    {
+     "name": "酥皮点心",
+     "nameEn": "Pastries",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、酥皮点心",
+    "Google reviewers often mention: Cakes, Pastries"
+   ]
+  },
+  {
+   "id": "karlova-kohv",
+   "name": "Karlova Kohv",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡店",
+   "address": "Tähe tn 63, 50107 Tartu, Estonia",
+   "lat": 58.3666918,
+   "lng": 26.7295536,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "松饼",
+     "nameEn": "Pancakes",
+     "must": true
+    },
+    {
+     "name": "燕麦粥",
+     "nameEn": "Porridge",
+     "must": true
+    },
+    {
+     "name": "手冲",
+     "nameEn": "Filter coffee",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：松饼、燕麦粥、手冲",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": "Google reviewers often mention: Pancakes, Porridge, Filter coffee",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 515,
+    "checked": "2026-12",
+    "topics": [
+     "self-roasted coffee (6)",
+     "cinnamon bun (5)",
+     "pancakes (20)",
+     "porridge (18)",
+     "filter coffee (6)",
+     "morning porridge (3)",
+     "organic coffee (3)",
+     "cozy place (13)",
+     "cozy cafe (7)",
+     "homemade baked goods (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Karlova%20Kohv%20T%C3%A4he%20tn%2063%2C%2050107%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Karlova%20Kohv"
+   },
+   "dishesTopic": [
+    {
+     "name": "松饼",
+     "nameEn": "Pancakes",
+     "must": true
+    },
+    {
+     "name": "燕麦粥",
+     "nameEn": "Porridge",
+     "must": true
+    },
+    {
+     "name": "手冲",
+     "nameEn": "Filter coffee",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：松饼、燕麦粥、手冲",
+    "Google reviewers often mention: Pancakes, Porridge, Filter coffee"
+   ]
+  },
+  {
+   "id": "crepp",
+   "name": "Crepp",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Rüütli tn 16, 51007 Tartu, Estonia",
+   "lat": 58.381903,
+   "lng": 26.721284,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "沙拉",
+     "nameEn": "Salads",
+     "must": true
+    },
+    {
+     "name": "松饼",
+     "nameEn": "Pancakes",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "虾仁沙拉",
+     "nameEn": "Prawn salad",
+     "orig": "Krevetisalat G",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "橙香可丽饼",
+     "nameEn": "Crêpe Suzette",
+     "orig": "Suzette",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "拿铁",
+     "nameEn": "Caffè latte",
+     "orig": "Caffe Latte",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1173,
+    "checked": "2026-12",
+    "topics": [
+     "crepes (71)",
+     "salads (83)",
+     "galettes (19)",
+     "pancakes (68)",
+     "large portions (17)",
+     "cozy place (17)",
+     "sweet crepes (2)",
+     "chicken liver salad (2)",
+     "marinated chicken salad (2)",
+     "quiche (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Crepp%20R%C3%BC%C3%BCtli%20tn%2016%2C%2051007%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Crepp"
+   },
+   "dishesTopic": [
+    {
+     "name": "沙拉",
+     "nameEn": "Salads",
+     "must": true
+    },
+    {
+     "name": "松饼",
+     "nameEn": "Pancakes",
+     "must": true
+    },
+    {
+     "name": "法式咸派",
+     "nameEn": "Quiche",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：沙拉、松饼、法式咸派",
+    "Google reviewers often mention: Salads, Pancakes, Quiche"
+   ]
+  },
+  {
+   "id": "waf-pehme-jtis",
+   "name": "WAF Pehme Jäätis",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "冰淇淋店",
+   "address": "Küüni tn, 51006 Tartu, Estonia",
+   "lat": 58.3781857,
+   "lng": 26.7255005,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "开心果冰淇淋",
+     "nameEn": "Pistachio ice cream",
+     "must": false
+    }
+   ],
+   "note": "谷歌评论常提到：开心果冰淇淋",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ice cream shop",
+    "note": "Google reviewers often mention: Pistachio ice cream",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 165,
+    "checked": "2026-12",
+    "topics": [
+     "summer berry ice cream (2)",
+     "soft serve (2)",
+     "pistachio ice cream (2)",
+     "waf ice cream food truck (2)",
+     "ice cream portions (2)",
+     "creaminess (3)",
+     "good ice cream (3)",
+     "delicious flavors (2)",
+     "Location (5)",
+     "overall experience (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=WAF%20Pehme%20J%C3%A4%C3%A4tis%20K%C3%BC%C3%BCni%20tn%2C%2051006%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20WAF%20Pehme%20J%C3%A4%C3%A4tis"
+   },
+   "dishesTopic": [
+    {
+     "name": "开心果冰淇淋",
+     "nameEn": "Pistachio ice cream",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：开心果冰淇淋",
+    "Google reviewers often mention: Pistachio ice cream"
+   ]
+  },
+  {
+   "id": "anna-edasi",
+   "name": "Anna Edasi",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Tähe tn 20, 50103 Tartu, Estonia",
+   "lat": 58.3702889,
+   "lng": 26.7277344,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cakes",
+     "must": true
+    },
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": false
+    },
+    {
+     "name": "汤",
+     "nameEn": "Soups",
+     "must": false
+    },
+    {
+     "name": "火腿奶酪煎饼",
+     "nameEn": "Ham and cheese pancake",
+     "orig": "Pancake with Ham and Cheese",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "煎蛋卷",
+     "nameEn": "Omelette",
+     "orig": "Omlett",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "美式咖啡配黑麦蓝莓蛋糕",
+     "nameEn": "Americano and blueberry cake",
+     "orig": "Amerikano Rukki-Mustika Kook",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 306,
+    "checked": "2026-12",
+    "topics": [
+     "Cakes (32)",
+     "cozy cafe (8)",
+     "cozy place (7)",
+     "homemade (5)",
+     "waffles (2)",
+     "soups (7)",
+     "dog friendly (2)",
+     "sweet treats (2)",
+     "authentic (2)",
+     "tasty food (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Anna%20Edasi%20T%C3%A4he%20tn%2020%2C%2050103%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Anna%20Edasi"
+   },
+   "dishesTopic": [
+    {
+     "name": "蛋糕",
+     "nameEn": "Cakes",
+     "must": true
+    },
+    {
+     "name": "华夫饼",
+     "nameEn": "Waffles",
+     "must": false
+    },
+    {
+     "name": "汤",
+     "nameEn": "Soups",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蛋糕、华夫饼、汤",
+    "Google reviewers often mention: Cakes, Waffles, Soups"
+   ]
+  },
+  {
+   "id": "cruffin-aparaaditehases",
+   "name": "Cruffin Aparaaditehases",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "面包房",
+   "address": "Kastani tn 42, 50410 Tartu, Estonia",
+   "lat": 58.370772,
+   "lng": 26.7159625,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "焦糖布丁可颂",
+     "nameEn": "Crème brûlée croissant",
+     "orig": "Creme Brulee Croissant",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炒蛋配烤番茄",
+     "nameEn": "Scrambled eggs with tomato",
+     "orig": "Munapuder Röstitud Tomatiga",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "咸焦糖可颂松饼",
+     "nameEn": "Salted caramel cruffin",
+     "orig": "Cruffini Soolakaramell",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "杏仁可颂",
+     "nameEn": "Almond croissant",
+     "orig": "Mandlicroissant",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bakery",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 285,
+    "checked": "2026-12",
+    "topics": [
+     "croissants (52)",
+     "flat white (4)",
+     "cardamom bun (7)",
+     "cinnamon rolls (8)",
+     "creme brulee croissant (5)",
+     "pistachio croissant (5)",
+     "cruffin (5)",
+     "almond croissant (5)",
+     "Limoncello pistachio (2)",
+     "crunchy croissant (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cruffin%20Aparaaditehases%20Kastani%20tn%2042%2C%2050410%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Cruffin%20Aparaaditehases"
+   },
+   "dishesTopic": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": false
+    },
+    {
+     "name": "豆蔻卷",
+     "nameEn": "Cardamom bun",
+     "must": false
+    },
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon rolls",
+     "must": false
+    },
+    {
+     "name": "开心果可颂",
+     "nameEn": "Pistachio croissant",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可颂、Flat White、豆蔻卷",
+    "Google reviewers often mention: Croissants, Flat white, Cardamom bun"
+   ]
+  },
+  {
+   "id": "myitaly-toidustuudio",
+   "name": "MyItaly Toidustuudio",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "Lutsu tn 3, 51006 Tartu, Estonia",
+   "lat": 58.3821714,
+   "lng": 26.7185933,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "披萨",
+     "nameEn": "Pizza",
+     "must": true
+    },
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": false
+    },
+    {
+     "name": "意式冰淇淋",
+     "nameEn": "Gelato",
+     "must": false
+    },
+    {
+     "name": "烘焙点心",
+     "nameEn": "Baked goods",
+     "must": false
+    },
+    {
+     "name": "西西里奶酪卷",
+     "nameEn": "Cannoli",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "咖啡",
+     "nameEn": "Coffee",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 171,
+    "checked": "2026-12",
+    "topics": [
+     "pizza (36)",
+     "buffalo mozzarella (2)",
+     "neapolitan pizza (2)",
+     "wood-fired oven (2)",
+     "Italian food (7)",
+     "gelato (2)",
+     "fresh ingredients (3)",
+     "Italian drink (2)",
+     "sweets (4)",
+     "Baked goods (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=MyItaly%20Toidustuudio%20Lutsu%20tn%203%2C%2051006%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20MyItaly%20Toidustuudio"
+   },
+   "dishesTopic": [
+    {
+     "name": "披萨",
+     "nameEn": "Pizza",
+     "must": true
+    },
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": false
+    },
+    {
+     "name": "意式冰淇淋",
+     "nameEn": "Gelato",
+     "must": false
+    },
+    {
+     "name": "烘焙点心",
+     "nameEn": "Baked goods",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：披萨、那不勒斯披萨、意式冰淇淋",
+    "Google reviewers often mention: Pizza, Neapolitan pizza, Gelato"
+   ]
+  },
+  {
+   "id": "lydia-hotel-4-superior",
+   "name": "Lydia Hotel 4 Superior",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "餐厅",
+   "address": "Ülikooli tn 14, 51003 Tartu, Estonia",
+   "lat": 58.3794653,
+   "lng": 26.7219181,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.8 分（1,037 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google 4.8 (1,037 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1037,
+    "checked": "2026-12",
+    "topics": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Lydia%20Hotel%204%20Superior%20%C3%9Clikooli%20tn%2014%2C%2051003%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Lydia%20Hotel%204%20Superior"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（1,037 条评价）",
+    "Google 4.8 (1,037 reviews)"
+   ]
+  },
+  {
+   "id": "v-spa-hotel-and-conference-c",
+   "name": "V Spa Hotel and Conference centre",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "餐厅",
+   "address": "Riia tn 2, 51004 Tartu, Estonia",
+   "lat": 58.376453,
+   "lng": 26.7287496,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.7 分（4,088 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google 4.7 (4,088 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 4088,
+    "checked": "2026-12",
+    "topics": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=V%20Spa%20Hotel%20and%20Conference%20centre%20Riia%20tn%202%2C%2051004%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20V%20Spa%20Hotel%20and%20Conference%20centre"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（4,088 条评价）",
+    "Google 4.7 (4,088 reviews)"
+   ]
+  },
+  {
+   "id": "barlova",
+   "name": "Barlova",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Tähe tn 29, 50108 Tartu, Estonia",
+   "lat": 58.3697156,
+   "lng": 26.7276781,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "红酒",
+     "nameEn": "Red wine",
+     "orig": "Barlova Red Wine",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "沙棘斯普里茨",
+     "nameEn": "Sea buckthorn spritz",
+     "orig": "Astelpaju Spriz",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪卷",
+     "nameEn": "Cheese rolls",
+     "orig": "Juusturullid",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 726,
+    "checked": "2026-12",
+    "topics": [
+     "beer selection (15)",
+     "estonian craft beers (3)",
+     "live music (6)",
+     "cosy bar (8)",
+     "helpful bartenders (3)",
+     "outdoor seating (3)",
+     "neighborhood bar (5)",
+     "hipster bar (3)",
+     "cozy venue (4)",
+     "friendly staff (24)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Barlova%20T%C3%A4he%20tn%2029%2C%2050108%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Barlova"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（726 条评价）",
+    "Google 4.7 (726 reviews)"
+   ]
+  },
+  {
+   "id": "phaste-kelder",
+   "name": "Pühaste Kelder",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Rüütli tn 11, 51005, 51007 Tartu, Estonia",
+   "lat": 58.3814565,
+   "lng": 26.7218221,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "精酿啤酒",
+     "nameEn": "Craft beer",
+     "must": true
+    },
+    {
+     "name": "三倍 IPA",
+     "nameEn": "Triple IPA",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黑醋栗小麦啤酒",
+     "nameEn": "Weissbier with cassis",
+     "orig": "Weisse with Cassis",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "午夜玛奇朵",
+     "nameEn": "Macchiato",
+     "orig": "Midnight Macchiato",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可乐",
+     "nameEn": "Cola",
+     "orig": "Fentiman's Curiosity Cola",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 498,
+    "checked": "2026-12",
+    "topics": [
+     "craft beer (36)",
+     "beer selection (67)",
+     "stouts (4)",
+     "local brewery (8)",
+     "draft beers (8)",
+     "coziness (5)",
+     "estonian craft beer (2)",
+     "taproom (4)",
+     "beer cellar (2)",
+     "cellar pub (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=P%C3%BChaste%20Kelder%20R%C3%BC%C3%BCtli%20tn%2011%2C%2051005%2C%2051007%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20P%C3%BChaste%20Kelder"
+   },
+   "dishesTopic": [
+    {
+     "name": "精酿啤酒",
+     "nameEn": "Craft beer",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：精酿啤酒",
+    "Google reviewers often mention: Craft beer"
+   ]
+  },
+  {
+   "id": "lucky-loore",
+   "name": "Lucky Loore",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "Sports bar",
+   "address": "Küüni tn 7, 51004 Tartu, Estonia",
+   "lat": 58.378082,
+   "lng": 26.7250393,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "迎宾饮品",
+     "nameEn": "Welcome drink",
+     "orig": "Loore's Welcome",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌菜",
+     "nameEn": "Dish",
+     "orig": "Hea Roog",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sports bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 440,
+    "checked": "2026-12",
+    "topics": [
+     "pool tables (10)",
+     "Billiards (9)",
+     "darts (11)",
+     "rally simulator (2)",
+     "place in Tartu (2)",
+     "spotless tables (2)",
+     "vip area (3)",
+     "smoking room (2)",
+     "game bar (2)",
+     "modern place (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Lucky%20Loore%20K%C3%BC%C3%BCni%20tn%207%2C%2051004%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Lucky%20Loore"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（440 条评价）",
+    "Google 4.7 (440 reviews)"
+   ]
+  },
+  {
+   "id": "wine-and-vine",
+   "name": "Wine and Vine",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "葡萄酒吧",
+   "address": "Rüütli tn 8, 51007 Tartu, Estonia",
+   "lat": 58.3812539,
+   "lng": 26.7218242,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "奶酪拼盘",
+     "nameEn": "Cheese platter",
+     "must": false
+    },
+    {
+     "name": "前菜拼盘",
+     "nameEn": "Antipasti",
+     "must": false
+    },
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": false
+    },
+    {
+     "name": "香槟",
+     "nameEn": "Champagne",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "马尔贝克红酒",
+     "nameEn": "Malbec",
+     "orig": "Vein Malbec",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "阿佩罗橙光",
+     "nameEn": "Aperol Spritz",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Wine bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 434,
+    "checked": "2026-12",
+    "topics": [
+     "knowledgeable bartenders (5)",
+     "selection of spirits (2)",
+     "cheese platter (2)",
+     "antipasti (2)",
+     "panini (2)",
+     "outside setting (2)",
+     "relaxed place (3)",
+     "house wine (3)",
+     "cocktails (6)",
+     "cheeses (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Wine%20and%20Vine%20R%C3%BC%C3%BCtli%20tn%208%2C%2051007%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20Wine%20and%20Vine"
+   },
+   "dishesTopic": [
+    {
+     "name": "奶酪拼盘",
+     "nameEn": "Cheese platter",
+     "must": false
+    },
+    {
+     "name": "前菜拼盘",
+     "nameEn": "Antipasti",
+     "must": false
+    },
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：奶酪拼盘、前菜拼盘、鸡尾酒",
+    "Google reviewers often mention: Cheese platter, Antipasti, Cocktails"
+   ]
+  },
+  {
+   "id": "ula-baar",
+   "name": "ULA baar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Vallikraavi tn 23, 51003 Tartu, Estonia",
+   "lat": 58.3778028,
+   "lng": 26.7149731,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "阿佩罗橙光",
+     "nameEn": "Aperol Spritz",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "orig": "Apple Cider",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 128,
+    "checked": "2026-12",
+    "topics": [
+     "cider selection (2)",
+     "board games (4)",
+     "outdoor seating (4)",
+     "spacious outdoors (2)",
+     "friendly owners (3)",
+     "nice bartender (2)",
+     "cosy place (3)",
+     "cute bar (2)",
+     "concerts (2)",
+     "design (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=ULA%20baar%20Vallikraavi%20tn%2023%2C%2051003%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20ULA%20baar"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（128 条评价）",
+    "Google 4.9 (128 reviews)"
+   ]
+  },
+  {
+   "id": "lleministeerium",
+   "name": "Õlleministeerium",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Vanemuise tn 21a, 51003 Tartu, Estonia",
+   "lat": 58.376042,
+   "lng": 26.719624,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "啤酒",
+     "nameEn": "Beer",
+     "must": false
+    },
+    {
+     "name": "豆子",
+     "nameEn": "Beans",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 157,
+    "checked": "2026-12",
+    "topics": [
+     "pilsners (2)",
+     "friendly staff (5)",
+     "cool place (5)",
+     "atmosphere (3)",
+     "sauna (4)",
+     "quiet (2)",
+     "beer (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=%C3%95lleministeerium%20Vanemuise%20tn%2021a%2C%2051003%20Tartu%2C%20Estonia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%94%E5%B0%94%E5%9B%BE%20%C3%95lleministeerium"
+   },
+   "dishesTopic": [
+    {
+     "name": "啤酒",
+     "nameEn": "Beer",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：啤酒",
+    "Google reviewers often mention: Beer"
+   ]
+  }
+ ]
+}
