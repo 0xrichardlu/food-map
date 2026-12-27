@@ -124,6 +124,9 @@ _NEW_MORE = {
   'sorrento': ('索伦托', 'Sorrento', 40.6263, 14.3758, 4, [(80061, 80067)], 'CAM', 40, ['campania/sorrento']),
   'genova': ('热那亚', 'Genoa', 44.4073, 8.9339, 4, [(16121, 16167)], 'LIG', 60, ['liguria/genova']),
   'catania': ('卡塔尼亚', 'Catania', 37.5023, 15.0873, 4, [(95121, 95131)], 'SIC', 50, ['sicilia/catania']),
+  'lecce': ('莱切', 'Lecce', 40.3515, 18.1750, 4, [(73100, 73100)], 'PUG', 40, ['puglia/lecce']),
+  'trento': ('特伦托', 'Trento', 46.0748, 11.1217, 4, [(38121, 38123)], 'TAA', 40, ['trentino-alto-adige/trento']),
+  'perugia': ('佩鲁贾', 'Perugia', 43.1107, 12.3908, 4, [(6121, 6135)], 'UMB', 40, ['umbria/perugia']),
   'bari': ('巴里', 'Bari', 41.1253, 16.8667, 4, [(70121, 70132)], 'PUG', 50, ['puglia/bari']),
  },
  'ES': {
@@ -135,6 +138,9 @@ _NEW_MORE = {
   'cadiz': ('加的斯', 'Cádiz', 36.5271, -6.2886, 4, [(11001, 11012)], 'AND', 40, ['andalucia/cadiz']),
   'zaragoza': ('萨拉戈萨', 'Zaragoza', 41.6488, -0.8891, 5, [(50001, 50021)], 'ARG', 50, ['aragon/zaragoza']),
   'palma': ('帕尔马', 'Palma', 39.5696, 2.6502, 4, [(7001, 7015)], 'BAL', 50, ['islas-baleares/palma']),
+  'salamanca': ('萨拉曼卡', 'Salamanca', 40.9701, -5.6635, 4, [(37001, 37008)], 'CYL', 40, ['castilla-y-leon/salamanca']),
+  'toledo': ('托莱多', 'Toledo', 39.8628, -4.0273, 4, [(45001, 45008)], 'CLM', 40, []),
+  'alicante': ('阿利坎特', 'Alicante', 38.3452, -0.4810, 4, [(3001, 3016)], 'VAL', 40, []),
   'valencia': ('瓦伦西亚', 'Valencia', 39.4699, -0.3763, 5, [(46001, 46026)], 'VAL', 60, ['comunidad-valenciana/valencia']),
   'sansebastian': ('圣塞巴斯蒂安', 'San Sebastián', 43.3183, -1.9812, 4, [(20001, 20018)], 'PV', 60, ['pais-vasco/es-donostia-san-sebastian']),
   'bilbao': ('毕尔巴鄂', 'Bilbao', 43.2630, -2.9350, 4, [(48001, 48015)], 'PV', 40, ['pais-vasco/bilbao']),
@@ -210,6 +216,7 @@ _NEW_MORE = {
   'helsinki': ('赫尔辛基', 'Helsinki', 60.1699, 24.9384, 5, [(100, 990)], 'UUS', 60, ['uusimaa/helsinki']),
  },
  'TR': {
+  'izmir': ('伊兹密尔', 'İzmir', 38.4237, 27.1428, 6, [(35000, 35999)], 'IZM', 50, []),
   'istanbul': ('伊斯坦布尔', 'Istanbul', 41.0310, 28.9784, 8, [(34000, 34999)], 'IST', 100, ['istanbul-province/istanbul']),
  },
  'EE': {
@@ -260,7 +267,7 @@ STATES.update({
  'NHO': ('北荷兰省', 'North Holland'), 'ZHO': ('南荷兰省', 'South Holland'), 'UTR': ('乌得勒支省', 'Utrecht'),
  'BRU': ('布鲁塞尔首都大区', 'Brussels-Capital'), 'VLG': ('佛兰德', 'Flanders'),
  'ZRH': ('苏黎世州', 'Canton of Zürich'), 'GE': ('日内瓦州', 'Canton of Geneva'), 'BS': ('巴塞尔城市州', 'Basel-Stadt'), 'LU': ('卢塞恩州', 'Canton of Lucerne'), 'BRN': ('伯尔尼州', 'Canton of Bern'),
- 'LIS': ('里斯本大区', 'Lisbon'), 'LIM': ('林堡省', 'Limburg'), 'WAL': ('瓦隆', 'Wallonia'), 'JMK': ('南摩拉维亚州', 'South Moravia'), 'POM': ('波美拉尼亚省', 'Pomerania'), 'DSL': ('下西里西亚省', 'Lower Silesia'), 'CMA': ('中马其顿', 'Central Macedonia'), 'NOR': ('北部大区', 'Norte'), 'CEN': ('中部大区', 'Centro'), 'ALG': ('阿尔加维', 'Algarve'), 'PRG': ('布拉格', 'Prague'), 'BUD': ('布达佩斯', 'Budapest'), 'HOV': ('首都大区', 'Capital Region'),
+ 'LIS': ('里斯本大区', 'Lisbon'), 'TAA': ('特伦蒂诺-上阿迪杰', 'Trentino-Alto Adige'), 'UMB': ('翁布里亚', 'Umbria'), 'CYL': ('卡斯蒂利亚-莱昂', 'Castile and León'), 'CLM': ('卡斯蒂利亚-拉曼恰', 'Castilla-La Mancha'), 'IZM': ('伊兹密尔省', 'İzmir'), 'LIM': ('林堡省', 'Limburg'), 'WAL': ('瓦隆', 'Wallonia'), 'JMK': ('南摩拉维亚州', 'South Moravia'), 'POM': ('波美拉尼亚省', 'Pomerania'), 'DSL': ('下西里西亚省', 'Lower Silesia'), 'CMA': ('中马其顿', 'Central Macedonia'), 'NOR': ('北部大区', 'Norte'), 'CEN': ('中部大区', 'Centro'), 'ALG': ('阿尔加维', 'Algarve'), 'PRG': ('布拉格', 'Prague'), 'BUD': ('布达佩斯', 'Budapest'), 'HOV': ('首都大区', 'Capital Region'),
  'STO': ('斯德哥尔摩省', 'Stockholm County'), 'VGO': ('西约塔兰省', 'Västra Götaland'), 'SKA': ('斯科讷省', 'Skåne'), 'MJY': ('中日德兰大区', 'Central Denmark'), 'VLD': ('韦斯特兰郡', 'Vestland'), 'ROG': ('罗加兰郡', 'Rogaland'), 'TRL': ('特伦德拉格郡', 'Trøndelag'), 'VD': ('沃州', 'Vaud'), 'OSL': ('奥斯陆', 'Oslo'), 'MAZ': ('马佐夫舍省', 'Masovia'), 'MPL': ('小波兰省', 'Lesser Poland'), 'ATT': ('阿提卡', 'Attica'),
  'ZAG': ('萨格勒布', 'City of Zagreb'), 'MLT': ('马耳他', 'Malta'), 'SPL': ('斯普利特-达尔马提亚', 'Split-Dalmatia'), 'DBK': ('杜布罗夫尼克-内雷特瓦', 'Dubrovnik-Neretva'), 'UUS': ('新地区', 'Uusimaa'), 'IST': ('伊斯坦布尔省', 'Istanbul'), 'LJU': ('中斯洛文尼亚', 'Central Slovenia'), 'HAR': ('哈尔尤县', 'Harju'), 'LUX': ('卢森堡区', 'Luxembourg'), 'REY': ('首都地区', 'Capital Region'), 'BEG': ('贝尔格莱德市', 'City of Belgrade'),
  'LDN': ('大伦敦', 'Greater London'), 'EDH': ('苏格兰', 'Scotland'), 'MAN': ('大曼彻斯特', 'Greater Manchester'), 'DUB': ('都柏林郡', 'County Dublin'), 'WMD': ('西米德兰兹', 'West Midlands'), 'MSY': ('默西赛德', 'Merseyside'), 'SOM': ('萨默塞特', 'Somerset'), 'OXF': ('牛津郡', 'Oxfordshire'), 'CAM': ('剑桥郡', 'Cambridgeshire'), 'COR': ('科克郡', 'County Cork'), 'GAL': ('戈尔韦郡', 'County Galway'),

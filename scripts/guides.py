@@ -410,6 +410,22 @@ D = {
  'goldwasser': ('金箔酒 Goldwasser', 'Goldwasser', '🥃', '格但斯克老牌草药利口酒，里面漂着金箔。', 'Herbal liqueur with gold flakes.', ['goldwasser', 'nalewka', 'vodka', 'wódka', '伏特加']),
  'bougatsa': ('希腊奶油酥 Bougatsa', 'Bougatsa', '🥧', '塞萨洛尼基早餐：千层酥皮包奶油、奶酪或肉末，撒糖粉肉桂。', "Thessaloniki's filo pie with custard or cheese.", ['bougatsa', 'μπουγάτσα', 'pie', 'pita', '奶油酥']),
  'meze_gr': ('希腊小菜 Meze', 'Meze & ouzo', '🫒', '小酒馆的小盘菜配茴香酒或齐普罗酒。', 'Small plates with ouzo or tsipouro.', ['meze', 'ouzo', 'tsipouro', 'ouzeri', '小菜']),
+ 'pasticciotto': ('莱切奶油酥 Pasticciotto', 'Pasticciotto', '🥧', '酥皮包卡仕达，莱切人的早餐，配杏仁奶冰咖啡。', 'Custard-filled shortcrust, eaten with almond iced coffee.', ['pasticciotto', 'caffè leccese', 'pasticceria', '奶油酥']),
+ 'rustico': ('莱切咸酥 Rustico', 'Rustico leccese', '🥟', '千层酥皮包番茄、马苏里拉和白酱。', 'Puff pastry with tomato, mozzarella and béchamel.', ['rustico', 'puccia', 'friselle', '咸酥']),
+ 'canederli': ('面包丸子 Canederli', 'Canederli', '🥟', '特伦蒂诺的面包丸子，加斑点火腿，泡清汤或浇黄油。', 'Bread dumplings with speck, in broth or butter.', ['canederl', 'strangolapreti', 'knödel', '丸子']),
+ 'trentodoc': ('特伦托起泡酒', 'Trentodoc', '🍾', '阿尔卑斯山麓的传统法起泡酒。', 'Alpine traditional-method sparkling wine.', ['trentodoc', 'ferrari', 'spumante', 'bollicine', '起泡酒']),
+ 'umbria': ('翁布里亚菜', 'Umbrian cooking', '🐗', '黑松露、野猪酱宽面、烤乳猪和小扁豆。', 'Black truffle, wild boar pasta, porchetta and lentils.', ['tartufo', 'truffle', 'cinghiale', 'porchetta', 'umbricelli', 'strangozzi', 'torta al testo', '松露']),
+ 'chocolate_pg': ('佩鲁贾巧克力', 'Perugia chocolate', '🍫', '“亲吻”巧克力的故乡，十月有巧克力节。', 'Home of Baci chocolates.', ['cioccolat', 'chocolate', 'baci', '巧克力']),
+ 'hornazo': ('萨拉曼卡肉馅饼 Hornazo', 'Hornazo', '🥧', '面包里夹香肠、火腿和鸡蛋，萨拉曼卡春季传统。', 'Bread pie with chorizo, ham and egg.', ['hornazo', 'farinato', 'empanada']),
+ 'iberico_cyl': ('伊比利亚火腿与烤肉', 'Ibérico & roasts', '🐖', '萨拉曼卡山区的伊比利亚火腿，配烤乳猪和炖肉。', 'Guijuelo ibérico ham and roast suckling pig.', ['ibérico', 'iberico', 'jamón', 'guijuelo', 'cochinillo', 'lechazo', 'chuletón', '火腿']),
+ 'carcamusas': ('托莱多炖肉 Carcamusas', 'Carcamusas', '🍲', '番茄炖猪肉和豌豆，托莱多小酒馆招牌。', 'Pork stewed in tomato with peas.', ['carcamusa', 'perdiz', 'partridge', 'venado', '炖肉']),
+ 'mazapan': ('托莱多杏仁糖', 'Mazapán de Toledo', '🍬', '修道院传下来的杏仁糖小点心。', 'Convent-made almond marzipan.', ['mazapán', 'mazapan', 'marzipan', '杏仁糖']),
+ 'manchego': ('曼切戈奶酪', 'Manchego', '🧀', '拉曼恰的羊奶酪，配葡萄酒。', 'La Mancha sheep cheese.', ['manchego', 'queso', 'cheese', '奶酪']),
+ 'arroz_ali': ('阿利坎特米饭', 'Alicante rice', '🥘', '阿利坎特以各种米饭出名：锅巴饭、墨鱼饭和海鲜饭。', 'Arroz a banda, black rice and seafood rice.', ['arroz', 'paella', 'caldero', 'a banda', '米饭']),
+ 'turron': ('杏仁牛轧糖 Turrón', 'Turrón', '🍬', '附近 Jijona 产的杏仁蜂蜜牛轧糖。', 'Almond and honey nougat from nearby Jijona.', ['turrón', 'turron', 'nougat', '牛轧糖']),
+ 'boyoz': ('伊兹密尔酥饼 Boyoz', 'Boyoz', '🥐', '犹太传统的油酥饼，配煮蛋和茶，伊兹密尔早餐。', 'Sephardic-origin pastry eaten with boiled eggs.', ['boyoz', 'gevrek', 'simit', 'bakery', 'fırın', '酥饼']),
+ 'kumru': ('伊兹密尔三明治 Kumru', 'Kumru', '🥪', '芝麻面包夹香肠和奶酪，烤得热乎。', 'Sesame bread with sausage and cheese.', ['kumru', 'sandwich', 'tost', '三明治']),
+ 'midye': ('酿青口 Midye dolma', 'Midye dolma', '🦪', '青口塞香料米饭，挤柠檬一口一个，街头小吃。', 'Mussels stuffed with spiced rice.', ['midye', 'mussel', 'seafood', 'balık', 'fish', '青口']),
  'tordelli': ('卢卡肉馅饺', 'Tordelli lucchesi', '🥟', '肉酱浇的卢卡大饺子。', 'Meat-filled pasta with ragù.', ['tordell', 'tortelli', '饺子']),
  'buccellato': ('茴香葡萄干面包', 'Buccellato', '🍞', '卢卡的环形甜面包。', 'Lucca\'s ring-shaped sweet bread.', ['buccellato', 'taddeucci']),
  'farro': ('斯佩尔特小麦汤', 'Farro soup', '🥣', '加尔法尼亚纳的斯佩尔特小麦汤。', 'Garfagnana spelt soup.', ['farro', 'zuppa di farro', 'spelt', 'garmugia']),
@@ -528,6 +544,9 @@ city('zaragoza', '萨拉戈萨：烤羔羊和 El Tubo 小吃街。', 'Ternasco l
 city('genova', '热那亚：青酱特飞面、佛卡夏、鹰嘴豆薄饼和炸海鲜。', 'Pesto, focaccia, farinata and fried seafood.', ['pesto', 'focaccia_ge', 'farinata', 'frittomisto_ge', 'gelato'])
 city('catania', '卡塔尼亚：诺尔玛茄子面、尖顶炸饭团、马肉烧烤和冰沙。', 'Pasta alla Norma, arancini, horse meat and granita.', ['norma', 'arancini_ct', 'horsemeat', 'granita', 'cannoli'])
 city('bari', '巴里：猫耳朵面、番茄佛卡夏、生海鲜和炸面饺。', 'Orecchiette, focaccia barese and raw seafood.', ['orecchiette', 'focaccia_ba', 'crudo_ba', 'gelato'])
+city('lecce', '巴洛克之城莱切：奶油酥、咸酥、猫耳朵面和杏仁奶咖啡。', 'Pasticciotto, rustico, orecchiette and almond coffee.', ['pasticciotto', 'rustico', 'orecchiette', 'gelato'])
+city('trento', '特伦托：面包丸子、斑点火腿、玉米糊和起泡酒。', 'Canederli, speck, polenta and Trentodoc.', ['canederli', 'speck', 'polenta', 'trentodoc', 'strudel'])
+city('perugia', '佩鲁贾：黑松露、野猪酱、烤乳猪和巧克力。', 'Truffle, wild boar, porchetta and chocolate.', ['umbria', 'chocolate_pg', 'gelato'])
 # Spain
 city('madrid', '首都的小吃酒吧：火腿、炸丸子、鱿鱼面包、炖菜和吉事果。', 'Jamón, croquetas, calamari rolls, cocido and churros.', ['jamon', 'croquetas', 'bravas', 'calamares', 'cocido', 'churros', 'vermut'])
 city('barcelona', '加泰罗尼亚：番茄面包、海鲜饭、土豆弹、苦艾酒和焦糖奶冻。', 'Pa amb tomàquet, seafood rice, bombas, vermut and crema catalana.', ['pantomaca', 'paella', 'bombas', 'vermut', 'seafood_es', 'cremacatalana', 'croquetas'])
@@ -536,6 +555,9 @@ city('santiago', '朝圣终点：加利西亚章鱼、海鲜、馅饼、小青�
 city('cordoba', '科尔多瓦：冷番茄汤、炸火腿肉卷、蜂蜜炸茄子和炖牛尾。', 'Salmorejo, flamenquín, honeyed aubergine and oxtail.', ['salmorejo', 'flamenquin', 'berenjenas', 'rabo', 'jamon'])
 city('palma', '帕尔马：螺旋酥、红椒软肠、马略卡烩菜和海鲜饭。', 'Ensaïmada, sobrasada, tumbet and rice dishes.', ['ensaimada', 'sobrasada', 'tumbet', 'paella', 'croquetas'])
 city('valencia', '海鲜饭的故乡：瓦伦西亚饭、面饭和油莎豆奶。', 'Home of paella, fideuà and horchata.', ['paella', 'fideua', 'horchata', 'seafood_es', 'bravas', 'croquetas'])
+city('salamanca', '萨拉曼卡：肉馅饼、伊比利亚火腿、烤乳猪和小吃。', 'Hornazo, ibérico ham, roasts and tapas.', ['hornazo', 'iberico_cyl', 'croquetas', 'freetapas'])
+city('toledo', '托莱多：番茄炖肉、杏仁糖、曼切戈奶酪和野味。', 'Carcamusas, marzipan, Manchego and game.', ['carcamusas', 'mazapan', 'manchego', 'croquetas'])
+city('alicante', '阿利坎特：各种米饭、牛轧糖、海鲜和小吃。', 'Rice dishes, turrón, seafood and tapas.', ['arroz_ali', 'turron', 'seafood_es', 'croquetas'])
 city('sansebastian', '米其林密度最高的城市之一：小吃、大牛排、烧焦芝士蛋糕。', 'Pintxos, txuleta and burnt cheesecake.', ['pintxos_es', 'txuleta', 'cheesecake_ss', 'bacalao', 'seafood_es'])
 city('bilbao', '巴斯克：小吃、蒜油鳕鱼和大牛排。', 'Basque pintxos, bacalao al pil-pil and txuleta.', ['pintxos_es', 'bacalao', 'txuleta', 'cheesecake_ss', 'croquetas'])
 city('malaga', '太阳海岸：炭烤沙丁鱼串、炸小鱼和冷番茄汤。', 'Espetos, pescaíto frito and salmorejo.', ['espetos', 'pescaito', 'salmorejo', 'seafood_es', 'churros'])
@@ -592,6 +614,7 @@ city('split', '戴克里先宫边的海港：铁钟焖烤、墨鱼汁烩饭、�
 city('dubrovnik', '古城墙内外：斯通生蚝、墨鱼汁烩饭、铁钟焖烤。', 'Ston oysters, black risotto and peka.', ['oysters_hr', 'crnirizot', 'peka', 'pasticada', 'cevapi'])
 city('helsinki', '赫尔辛基：三文鱼奶油汤、驯鹿肉、卡累利阿米派和肉桂卷。', 'Salmon soup, reindeer, Karelian pies and korvapuusti.', ['lohikeitto', 'poro', 'karjalan', 'korvapuusti', 'newnordic_fi'])
 city('istanbul', '横跨欧亚：烤肉、开胃小菜配茴香酒、果仁蜜饼、土耳其早餐和鱼肉面包。', 'Kebap, meze & rakı, baklava, Turkish breakfast and fish sandwiches.', ['kebap', 'meze', 'baklava', 'kahvalti', 'balikekmek', 'lahmacun', 'turkcoffee'])
+city('izmir', '爱琴海边的伊兹密尔：油酥饼、香肠三明治、酿青口和开胃菜。', 'Boyoz, kumru, stuffed mussels and meze.', ['boyoz', 'kumru', 'midye', 'meze', 'kebap'])
 city('ljubljana', '卢布尔雅那：卷饼、卡尼奥拉香肠、核桃卷和布莱德奶油蛋糕。', 'Štruklji, Carniolan sausage, potica and kremšnita.', ['struklji_si', 'kranjska', 'potica', 'kremsnita', 'burek'])
 city('tallinn', '塔林：黑麦面包配鳀鱼、中世纪酒馆、新北欧料理和肉桂面包。', 'Sprat sandwiches, medieval taverns, New Nordic and kringel.', ['kiluleib', 'medieval', 'newnordic_ee', 'kringel'])
 city('luxembourg', '卢森堡：烟熏猪颈配蚕豆、面疙瘩和摩泽尔起泡酒。', 'Judd mat Gaardebounen, kniddelen and Moselle crémant.', ['judd', 'kniddelen', 'cremant'])
