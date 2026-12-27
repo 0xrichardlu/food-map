@@ -401,6 +401,15 @@ D = {
  'chanfana': ('红酒炖羊 Chanfana', 'Chanfana', '🍷', '陶锅红酒炖山羊肉，科英布拉一带的农家菜。', 'Goat slow-cooked in red wine in clay pots.', ['chanfana', 'cabrito', 'goat', '羊']),
  'cataplana': ('海鲜铜锅 Cataplana', 'Cataplana', '🦐', '阿尔加维的铜锅焖海鲜、猪肉和蛤蜊。', 'Copper-pot seafood stew from the Algarve.', ['cataplana', 'arroz de marisco', 'marisco', 'seafood', '海鲜']),
  'doces_alg': ('杏仁无花果甜点', 'Algarve sweets', '🍬', '阿尔加维的杏仁蛋黄小点心和无花果糖。', 'Almond, fig and egg-yolk sweets.', ['doce', 'amêndoa', 'almond', 'figo', '杏仁']),
+ 'vlaai': ('林堡水果挞 Vlaai', 'Limburgse vlaai', '🥧', '马斯特里赫特的发酵面团水果挞，樱桃、杏和米布丁口味。', 'Yeasted fruit tart from Limburg.', ['vlaai', '水果挞']),
+ 'zuurvlees': ('酸肉炖 Zuurvlees', 'Zuurvlees', '🍖', '林堡的甜酸炖牛肉，配薯条和苹果酱。', 'Sweet-sour Limburg beef stew with fries.', ['zuurvlees', 'stoofvlees', '炖牛肉']),
+ 'boulets': ('列日肉丸 Boulets', 'Boulets à la liégeoise', '🍖', '大肉丸浇糖浆洋葱酱，配薯条。', 'Meatballs in sweet syrup gravy with fries.', ['boulet', 'liégeois', '肉丸']),
+ 'peket': ('列日金酒 Péket', 'Péket', '🥃', '列日的杜松子酒，节日里一杯接一杯。', "Liège's juniper spirit.", ['péket', 'peket', 'genièvre', 'jenever']),
+ 'smazeny': ('炸奶酪 Smažený sýr', 'Smažený sýr', '🧀', '裹面包屑炸的奶酪块，配塔塔酱和薯条，捷克酒馆必备。', 'Breaded fried cheese with tartar sauce.', ['smažený', 'fried cheese', '炸奶酪']),
+ 'fish_pl': ('波罗的海鱼', 'Baltic fish', '🐟', '格但斯克的烟熏鱼、鲱鱼和炸鳕鱼。', 'Smoked fish, herring and cod by the Baltic.', ['śledź', 'herring', 'dorsz', 'cod', 'fish', 'ryba', '鲱鱼', '鳕鱼']),
+ 'goldwasser': ('金箔酒 Goldwasser', 'Goldwasser', '🥃', '格但斯克老牌草药利口酒，里面漂着金箔。', 'Herbal liqueur with gold flakes.', ['goldwasser', 'nalewka', 'vodka', 'wódka', '伏特加']),
+ 'bougatsa': ('希腊奶油酥 Bougatsa', 'Bougatsa', '🥧', '塞萨洛尼基早餐：千层酥皮包奶油、奶酪或肉末，撒糖粉肉桂。', "Thessaloniki's filo pie with custard or cheese.", ['bougatsa', 'μπουγάτσα', 'pie', 'pita', '奶油酥']),
+ 'meze_gr': ('希腊小菜 Meze', 'Meze & ouzo', '🫒', '小酒馆的小盘菜配茴香酒或齐普罗酒。', 'Small plates with ouzo or tsipouro.', ['meze', 'ouzo', 'tsipouro', 'ouzeri', '小菜']),
  'tordelli': ('卢卡肉馅饺', 'Tordelli lucchesi', '🥟', '肉酱浇的卢卡大饺子。', 'Meat-filled pasta with ragù.', ['tordell', 'tortelli', '饺子']),
  'buccellato': ('茴香葡萄干面包', 'Buccellato', '🍞', '卢卡的环形甜面包。', 'Lucca\'s ring-shaped sweet bread.', ['buccellato', 'taddeucci']),
  'farro': ('斯佩尔特小麦汤', 'Farro soup', '🥣', '加尔法尼亚纳的斯佩尔特小麦汤。', 'Garfagnana spelt soup.', ['farro', 'zuppa di farro', 'spelt', 'garmugia']),
@@ -534,10 +543,12 @@ city('granada', '阿尔罕布拉宫脚下：点酒送小吃、冷汤和炖牛尾
 # Netherlands
 city('amsterdam', '运河城：炸肉丸、生鲱鱼、苹果派、印尼米饭桌和棕色咖啡馆。', 'Bitterballen, herring, apple pie, rijsttafel and brown cafés.', ['bitterballen', 'herring', 'appeltaart', 'pannenkoek', 'rijsttafel', 'brownbar'])
 city('rotterdam denhaag utrecht', '荷兰城市：炸肉丸、鲱鱼、松饼和焦糖华夫。', 'Bitterballen, herring, pancakes and stroopwafels.', ['bitterballen', 'herring', 'pannenkoek', 'stroopwafel', 'appeltaart', 'rijsttafel'])
+city('maastricht', '马斯特里赫特：林堡水果挞、酸肉炖、啤酒和法式风味。', 'Vlaai, zuurvlees and Burgundian Limburg.', ['vlaai', 'zuurvlees', 'frites', 'belgianbeer'])
 # Belgium
 city('bruxelles', '欧洲之都：青口薯条、华夫饼、巧克力和啤酒。', 'Moules-frites, waffles, chocolate and beer.', ['moules_be', 'frites', 'gaufre', 'chocolate_be', 'belgianbeer', 'stoemp', 'shrimpcroquette'])
 city('antwerpen', '钻石城：薯条、啤酒炖牛肉、青口和比利时啤酒。', 'Fries, stoofvlees, mussels and beer.', ['frites', 'carbonnade_be', 'moules_be', 'belgianbeer', 'chocolate_be', 'gaufre'])
 city('gent', '根特：奶油炖鸡、啤酒炖牛肉和啤酒。', 'Waterzooi, stoofvlees and beer.', ['waterzooi', 'carbonnade_be', 'frites', 'belgianbeer', 'moules_be', 'gaufre'])
+city('liege', '列日：珍珠糖华夫、列日肉丸、金酒和薯条。', 'Liège waffles, boulets, péket and fries.', ['gaufre', 'boulets', 'peket', 'frites', 'belgianbeer'])
 city('brugge', '中世纪水城：啤酒炖牛肉、青口、巧克力和华夫饼。', 'Flemish stew, mussels, chocolate and waffles.', ['carbonnade_be', 'moules_be', 'frites', 'chocolate_be', 'gaufre', 'belgianbeer'])
 # Switzerland
 city('zuerich', '苏黎世：奶油小牛肉、薯饼、奶酪火锅和巧克力。', 'Geschnetzeltes, rösti, fondue and chocolate.', ['geschnetzeltes', 'roesti', 'fondue_ch', 'chocolate_ch', 'luxemburgerli', 'bratwurst_ch'])
@@ -558,6 +569,7 @@ city('porto', '杜罗河畔：波尔图三明治、波特酒、鳕鱼和蛋挞�
 city('coimbra', '科英布拉：脆皮烤乳猪、红酒炖羊和葡式蛋挞。', 'Leitão, chanfana and pastéis de nata.', ['leitao', 'chanfana', 'bacalhau', 'nata'])
 city('faro', '法鲁：海鲜铜锅、炭烤沙丁鱼、章鱼和杏仁甜点。', 'Cataplana, sardines, octopus and almond sweets.', ['cataplana', 'sardinhas', 'polvo', 'doces_alg'])
 city('praha', '百塔之城：奶油牛肉、烤猪肘、炖牛肉、面包丸子和生啤。', 'Svíčková, pork knuckle, goulash, dumplings and pilsner.', ['svickova', 'koleno', 'gulas_cz', 'knedliky', 'pilsner', 'trdelnik'])
+city('brno', '布尔诺：奶油牛肉、炸奶酪、炖牛肉和生啤。', 'Svíčková, fried cheese, goulash and lager.', ['svickova', 'smazeny', 'gulas_cz', 'pilsner'])
 city('budapest', '多瑙河明珠：牛肉汤、红椒鸡、炸面饼、烟囱卷和托卡伊。', 'Gulyás, paprikash, lángos, chimney cake and Tokaji.', ['gulyas', 'paprikas', 'langos', 'kurtos', 'hu_cake', 'tokaji'])
 city('kobenhavn', '新北欧料理之都：开放三明治、肉桂卷、腌鲱鱼和热狗。', 'Smørrebrød, cinnamon swirls, herring and hot dogs.', ['smorrebrod', 'newnordic', 'kanelsnegl', 'sild', 'polse', 'flaeskesteg'])
 city('aarhus', '奥胡斯：开放三明治、新北欧料理、肉桂卷和热狗。', 'Smørrebrød, New Nordic, kanelsnegl and hot dogs.', ['smorrebrod', 'newnordic', 'kanelsnegl', 'polse'])
@@ -571,7 +583,10 @@ city('stavanger', '石油之都：奶油鱼汤、三文鱼、帝王蟹和新北�
 city('trondheim', '特隆赫姆：肉丸汤、三文鱼、肉桂卷和新北欧料理。', 'Sodd, salmon, cinnamon buns and New Nordic.', ['sodd', 'laks', 'skillingsbolle', 'newnordic_se'])
 city('warszawa', '华沙：饺子、酸黑麦汤、炸猪排和甜甜圈。', 'Pierogi, żurek, schabowy and pączki.', ['pierogi', 'zurek', 'schabowy', 'bigos', 'paczki'])
 city('krakow', '古都克拉科夫：饺子、法棍披萨、面包圈和猎人炖菜。', 'Pierogi, zapiekanka, obwarzanek and bigos.', ['pierogi', 'zapiekanka', 'obwarzanek', 'zurek', 'bigos', 'schabowy'])
+city('gdansk', '格但斯克：饺子、波罗的海鱼、酸黑麦汤和金箔酒。', 'Pierogi, Baltic fish, żurek and Goldwasser.', ['pierogi', 'fish_pl', 'zurek', 'goldwasser'])
+city('wroclaw', '弗罗茨瓦夫：饺子、酸黑麦汤、炸猪排和法棍披萨。', 'Pierogi, żurek, schabowy and zapiekanka.', ['pierogi', 'zurek', 'schabowy', 'zapiekanka'])
 city('athina', '卫城脚下：烤肉串、茄子千层、希腊沙拉、烤章鱼和蜂蜜球。', 'Souvlaki, moussaka, Greek salad, grilled octopus and loukoumades.', ['souvlaki', 'moussaka', 'horiatiki', 'grilledfish_gr', 'loukoumades', 'freddo'])
+city('thessaloniki', '塞萨洛尼基：奶油酥、烤肉串、小菜配茴香酒。', 'Bougatsa, souvlaki and meze with ouzo.', ['bougatsa', 'souvlaki', 'meze_gr', 'horiatiki'])
 city('zagreb', '萨格勒布：奶酪面卷、烤肉肠、布雷克酥饼和墨鱼汁烩饭。', 'Štrukli, ćevapi, burek and black risotto.', ['strukli', 'cevapi', 'burek', 'crnirizot', 'pasticada'])
 city('split', '戴克里先宫边的海港：铁钟焖烤、墨鱼汁烩饭、达尔马提亚炖牛肉。', 'Peka, black risotto, pašticada and ćevapi.', ['peka', 'crnirizot', 'pasticada', 'cevapi', 'burek'])
 city('dubrovnik', '古城墙内外：斯通生蚝、墨鱼汁烩饭、铁钟焖烤。', 'Ston oysters, black risotto and peka.', ['oysters_hr', 'crnirizot', 'peka', 'pasticada', 'cevapi'])
