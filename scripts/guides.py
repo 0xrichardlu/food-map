@@ -696,7 +696,7 @@ city('cluj', '特兰西瓦尼亚首府：卷心菜卷、烤肉肠、酸汤和奶
 city('plovdiv', '古城普罗夫迪夫：奶酪酥饼、保加利亚沙拉和烤肉。', 'Banitsa, shopska salad and grill.', ['banitsa', 'shopska', 'kebapche'])
 city('kaunas', '考纳斯：齐柏林土豆饺、粉红冷汤和啤酒小吃。', 'Cepelinai, pink soup and beer snacks.', ['cepelinai', 'saltibarsciai', 'kibinai', 'balticbeer'])
 city('novisad', '诺维萨德：多瑙河鱼汤、烤肉肠、大肉饼和果子白兰地。', 'Fish paprikash, ćevapi, pljeskavica and rakija.', ['fishpaprikas', 'cevapi', 'pljeskavica', 'rakija'])
-city('maribor', '马里博尔：施塔杰斯卡葡萄酒、卷饼和核桃卷。', 'Štajerska wine, štruklji and potica.', ['struklji_maribor', 'struklji_si', 'potica'])
+city('maribor', '马里博尔：施塔杰斯卡葡萄酒、卡尼奥拉香肠和烤肉肠。', 'Štajerska wine, Carniolan sausage and ćevapi.', ['struklji_maribor', 'kranjska', 'cevapi'])
 city('kosice', '科希策：羊奶酪土豆疙瘩、酸菜汤和啤酒馆。', 'Bryndzové halušky, kapustnica and beer halls.', ['halusky', 'kapustnica', 'balticbeer'])
 city('mostar', '莫斯塔尔：古桥边的烤肉、鳟鱼、卷饼和波黑咖啡。', 'Grill and trout by the Old Bridge, burek and coffee.', ['mostar_grill', 'pita_ba', 'bosniancoffee'])
 city('budva', '布德瓦：亚得里亚海鲜、墨鱼汁烩饭和涅古什火腿。', 'Adriatic seafood, black risotto and Njeguši ham.', ['kotor_fish', 'njeguski', 'cevapi'])
