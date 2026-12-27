@@ -427,18 +427,41 @@
      "must": true
     },
     {
-     "name": "青口贝",
-     "nameEn": "Mussels",
-     "must": false
+     "name": "山羊奶酪焦糖布丁",
+     "nameEn": "Goat cheese brûlée",
+     "orig": "Goat Cheese Brulee",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "香草番茄汤",
+     "nameEn": "Tomato soup",
+     "orig": "Tomato Soup with Herb Garnish",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "照烧海鳟",
+     "nameEn": "Sea trout teriyaki",
+     "orig": "Sea Trout Fillet Fried in Teriyaki",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤章鱼配烤土豆",
+     "nameEn": "Grilled octopus with roast potatoes",
+     "orig": "Grilled Octopus with Roasted Potat",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：焦糖布丁、鸭肉、青口贝",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Crème brûlée, Duck, Mussels",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -466,7 +489,28 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%8A%A0%20Domini%20Canes"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Crème brûlée",
+     "must": true
+    },
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    },
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：焦糖布丁、鸭肉、青口贝",
+    "Google reviewers often mention: Crème brûlée, Duck, Mussels"
+   ]
   },
   {
    "id": "zviedru-vrti-restaurant",
@@ -483,15 +527,43 @@
      "name": "俄式饺子",
      "nameEn": "Pelmeni",
      "must": true
+    },
+    {
+     "name": "酸模汤",
+     "nameEn": "Sorrel soup",
+     "orig": "Skābeņu Zupa",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "南瓜浓汤",
+     "nameEn": "Pumpkin soup",
+     "orig": "Ķirbju Krēmzupa",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黑麦面包汤",
+     "nameEn": "Rye bread soup",
+     "orig": "Rupjmaizes Zupa",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "血肠配越橘酱",
+     "nameEn": "Blood sausage with lingonberry",
+     "orig": "Asinsdesa Ar Brūkleņu Ievārījumu",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：俄式饺子",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Family",
-    "note": "Google reviewers often mention: Pelmeni",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -519,7 +591,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%8A%A0%20Zviedru%20v%C4%81rti%20restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "俄式饺子",
+     "nameEn": "Pelmeni",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：俄式饺子",
+    "Google reviewers often mention: Pelmeni"
+   ]
   },
   {
    "id": "restaurant-old-traditions",
@@ -543,18 +626,41 @@
      "must": true
     },
     {
-     "name": "罗宋汤",
-     "nameEn": "Borscht",
-     "must": false
+     "name": "杏仁蛋糕",
+     "nameEn": "Almond cake",
+     "orig": "Mandeļu Torte 1 3 7",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "甜菜冷汤",
+     "nameEn": "Cold beetroot soup",
+     "orig": "Auksta Biešu Zupa 1 4 7 9",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤牛骨髓",
+     "nameEn": "Roasted marrow bones",
+     "orig": "Cepti Liellopa Smadzeņu Kauli 1",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛小腿配黑麦",
+     "nameEn": "Beef shank",
+     "orig": "Liellopa Stilbs Tavrančuks Rudzu K",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：饺子 / 丸子、土豆饼 Reibekuchen、罗宋汤",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Dumplings, Potato pancakes, Borscht",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -582,7 +688,28 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%8A%A0%20Restaurant%20%22Old%20Traditions%22"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": true
+    },
+    {
+     "name": "土豆饼 Reibekuchen",
+     "nameEn": "Potato pancakes",
+     "must": true
+    },
+    {
+     "name": "罗宋汤",
+     "nameEn": "Borscht",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：饺子 / 丸子、土豆饼 Reibekuchen、罗宋汤",
+    "Google reviewers often mention: Dumplings, Potato pancakes, Borscht"
+   ]
   },
   {
    "id": "aka-latvian-cuisine",
@@ -596,18 +723,41 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "自制柠檬水",
-     "nameEn": "Homemade lemonade",
-     "must": false
+     "name": "猪肉酸奶油炖配土豆泥",
+     "nameEn": "Pork stroganoff",
+     "orig": "Pork Stroganoff with Mashed Potato",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "粉红甜菜冷汤",
+     "nameEn": "Cold beetroot soup",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黑麦面包黑香脂甜点",
+     "nameEn": "Rye bread dessert",
+     "orig": "Rye Bread Dessert with Riga Black",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "双人拉脱维亚啤酒拼盘",
+     "nameEn": "Latvian beer platter for two",
+     "orig": "Latvian Beer Plate for 2 Persons",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：自制柠檬水",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Homemade lemonade",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -635,7 +785,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%8A%A0%20AKA%20Latvian%20Cuisine"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Homemade lemonade",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：自制柠檬水",
+    "Google reviewers often mention: Homemade lemonade"
+   ]
   },
   {
    "id": "centrlais-gastro-tirgus",
@@ -649,14 +810,23 @@
    "price": "€",
    "dishes": [
     {
+     "name": "鲜鱼熏鱼拼",
+     "nameEn": "Fish selection",
+     "orig": "Fresh and Smoked Fish Selection",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "饺子",
+     "nameEn": "Dumplings",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "格鲁吉亚奶酪饼",
      "nameEn": "Khachapuri",
      "must": false
-    },
-    {
-     "name": "啤酒",
-     "nameEn": "Beer",
-     "must": true
     },
     {
      "name": "饺子 / 丸子",
@@ -669,18 +839,18 @@
      "must": false
     },
     {
-     "name": "咖喱香肠",
-     "nameEn": "Currywurst",
+     "name": "啤酒",
+     "nameEn": "Beer",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：格鲁吉亚奶酪饼、啤酒、饺子 / 丸子",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Food court",
-    "note": "Google reviewers often mention: Khachapuri, Beer, Dumplings",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -708,7 +878,38 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%8A%A0%20Centr%C4%81lais%20Gastro%20Tirgus"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "格鲁吉亚奶酪饼",
+     "nameEn": "Khachapuri",
+     "must": false
+    },
+    {
+     "name": "啤酒",
+     "nameEn": "Beer",
+     "must": true
+    },
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": false
+    },
+    {
+     "name": "格鲁吉亚饺子",
+     "nameEn": "Khinkali",
+     "must": false
+    },
+    {
+     "name": "咖喱香肠",
+     "nameEn": "Currywurst",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：格鲁吉亚奶酪饼、啤酒、饺子 / 丸子",
+    "Google reviewers often mention: Khachapuri, Beer, Dumplings"
+   ]
   },
   {
    "id": "shyu",

@@ -446,23 +446,25 @@
    "price": "€",
    "dishes": [
     {
-     "name": "苹果酒",
-     "nameEn": "Cider",
-     "must": true
+     "name": "烤香肠",
+     "nameEn": "Grilled sausage",
+     "orig": "Grilované Cigáro",
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "小麦啤酒",
-     "nameEn": "Wheat beer",
+     "name": "苹果酒",
+     "nameEn": "Cider",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：苹果酒、小麦啤酒",
+   "note": null,
    "warn": "只收现金",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Brewpub",
-    "note": "Google reviewers often mention: Cider, Wheat beer",
+    "note": null,
     "warn": "Cash only",
     "tip": null,
     "michelin": null
@@ -490,7 +492,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%83%E6%8B%89%E8%BF%AA%E6%96%AF%E6%8B%89%E5%8F%91%20V%C3%BD%C4%8Dap%20u%20Ern%C5%91ho"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "must": true
+    },
+    {
+     "name": "小麦啤酒",
+     "nameEn": "Wheat beer",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：苹果酒、小麦啤酒",
+    "Google reviewers often mention: Cider, Wheat beer"
+   ]
   },
   {
    "id": "tenis-restaurant",
@@ -504,18 +522,41 @@
    "price": "€",
    "dishes": [
     {
+     "name": "匈牙利煎锅",
+     "nameEn": "Hungarian skillet",
+     "orig": "Maďarská Panvička",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "南瓜饼",
+     "nameEn": "Pumpkin pancakes",
+     "orig": "Tekvicové Placky",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "农家炒肉卷饼",
+     "nameEn": "Farmer's sauté in pancake",
+     "orig": "Sedliacke Soté V Placke",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "可乐饼",
      "nameEn": "Croquettes",
-     "must": false
+     "orig": "Krokety",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：可乐饼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Croquettes",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -543,7 +584,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%83%E6%8B%89%E8%BF%AA%E6%96%AF%E6%8B%89%E5%8F%91%20Tenis%20restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可乐饼",
+    "Google reviewers often mention: Croquettes"
+   ]
   },
   {
    "id": "roland-slovak-restaurant",
@@ -667,15 +719,43 @@
      "name": "鞑靼生牛肉",
      "nameEn": "Steak tartare",
      "must": true
+    },
+    {
+     "name": "油渣酱",
+     "nameEn": "Crackling spread",
+     "orig": "Oškvarková Pomazánka",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巴伐利亚猪肘",
+     "nameEn": "Bavarian pork knuckle",
+     "orig": "Bavorské Koleno",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤杏仁",
+     "nameEn": "Roasted almonds",
+     "orig": "Pražené Mandle",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "培根羊奶酪土豆疙瘩",
+     "nameEn": "Bryndzové halušky with bacon",
+     "orig": "Bryndzové Halušky So Slaninou",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：肋排、鞑靼生牛肉",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Ribs, Steak tartare",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -703,7 +783,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%83%E6%8B%89%E8%BF%AA%E6%96%AF%E6%8B%89%E5%8F%91%20Hostinec%20U%20deda"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "肋排",
+     "nameEn": "Ribs",
+     "must": true
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Steak tartare",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：肋排、鞑靼生牛肉",
+    "Google reviewers often mention: Ribs, Steak tartare"
+   ]
   },
   {
    "id": "jasmin",
