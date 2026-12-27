@@ -880,123 +880,6 @@
    ]
   },
   {
-   "id": "meat-lovers-vilnius",
-   "name": "Meat Lovers Vilnius",
-   "nameZh": "",
-   "category": "local",
-   "cuisine": "Meat dish restaurant",
-   "address": "Liejyklos g. 8, Vilnius, 01121 Vilniaus m. sav., Lithuania",
-   "lat": 54.6836222,
-   "lng": 25.2830963,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "汉堡",
-     "nameEn": "Burgers",
-     "must": true
-    },
-    {
-     "name": "鸭胸",
-     "nameEn": "Duck breast",
-     "must": true
-    },
-    {
-     "name": "汉堡薯条",
-     "nameEn": "Burger and fries",
-     "orig": "Lovers Burgeris Bulvytės",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "粉红冷汤",
-     "nameEn": "Šaltibarščiai",
-     "orig": "Šaltibarsčiai",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "辣汤",
-     "nameEn": "Chilli soup",
-     "orig": "Čili Sriuba",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "牛肉沙拉",
-     "nameEn": "Beef salad",
-     "orig": "Salotos Su Jautiena",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Meat dish",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.6,
-    "count": 4384,
-    "checked": "2026-12",
-    "topics": [
-     "burgers (417)",
-     "duck breast (43)",
-     "schnitzel (45)",
-     "steak (154)",
-     "chicken wings (23)",
-     "chili soup (14)",
-     "pork ribs (16)",
-     "steak burger (11)",
-     "Beef Tartar (23)",
-     "caesar salad (16)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Meat%20Lovers%20Vilnius%20Liejyklos%20g.%208%2C%20Vilnius%2C%2001121%20Vilniaus%20m.%20sav.%2C%20Lithuania"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BB%B4%E5%B0%94%E7%BA%BD%E6%96%AF%20Meat%20Lovers%20Vilnius"
-   },
-   "dishesTopic": [
-    {
-     "name": "汉堡",
-     "nameEn": "Burgers",
-     "must": true
-    },
-    {
-     "name": "鸭胸",
-     "nameEn": "Duck breast",
-     "must": true
-    },
-    {
-     "name": "炸肉排",
-     "nameEn": "Schnitzel",
-     "must": false
-    },
-    {
-     "name": "牛排",
-     "nameEn": "Steak",
-     "must": false
-    },
-    {
-     "name": "鸡翅",
-     "nameEn": "Chicken wings",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：汉堡、鸭胸、炸肉排",
-    "Google reviewers often mention: Burgers, Duck breast, Schnitzel"
-   ]
-  },
-  {
    "id": "nekutis",
    "name": "Šnekutis",
    "nameZh": "",
@@ -2263,6 +2146,64 @@
    ]
   },
   {
+   "id": "saigon",
+   "name": "Saigon",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "越南菜",
+   "address": "A. Jakšto g. 7, Vilnius, 01105 Vilniaus m. sav., Lithuania",
+   "lat": 54.6890827,
+   "lng": 25.2759687,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "包子",
+     "nameEn": "Bao",
+     "must": true
+    },
+    {
+     "name": "越南春卷",
+     "nameEn": "Summer rolls",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：包子、越南春卷",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vietnamese",
+    "note": "Google reviewers often mention: Bao, Summer rolls",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 1116,
+    "checked": "2026-12",
+    "topics": [
+     "bao (25)",
+     "spicy beef soup (11)",
+     "bao with chicken (8)",
+     "fried rice with beef (9)",
+     "summer rolls (16)",
+     "duck bao (3)",
+     "shrimp bao (3)",
+     "beef pho (21)",
+     "seafood soup (4)",
+     "restaurant in Vilnius (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Saigon%20A.%20Jak%C5%A1to%20g.%207%2C%20Vilnius%2C%2001105%20Vilniaus%20m.%20sav.%2C%20Lithuania"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%BB%B4%E5%B0%94%E7%BA%BD%E6%96%AF%20Saigon"
+   }
+  },
+  {
    "id": "smash-by-mama-sak-paeis",
    "name": "Smash By Mama sakė paeis",
    "nameZh": "",
@@ -3195,7 +3136,7 @@
      "src": "menu"
     },
     {
-     "name": "沙拉三明治配薯条",
+     "name": "炸鹰嘴豆丸配薯条",
      "nameEn": "Falafel plate",
      "orig": "Falafelių Lėkštė Su Bulvytėmis",
      "must": false,

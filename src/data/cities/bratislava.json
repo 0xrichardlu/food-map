@@ -12,123 +12,6 @@
  ],
  "shops": [
   {
-   "id": "gatto-matto-pansk",
-   "name": "Gatto Matto Panská",
-   "nameZh": "",
-   "category": "local",
-   "cuisine": "餐厅",
-   "address": "Panská 17, 811 01 Bratislava, Slovakia",
-   "lat": 48.142329,
-   "lng": 17.107469,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "提拉米苏",
-     "nameEn": "Tiramisu",
-     "must": true
-    },
-    {
-     "name": "烩饭",
-     "nameEn": "Risotto",
-     "must": true
-    },
-    {
-     "name": "玛格丽特披萨",
-     "nameEn": "Margherita",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "自制手指饼提拉米苏",
-     "nameEn": "Tiramisù",
-     "orig": "Tiramisu S Domácou Piškótou",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "章鱼奶油烩饭",
-     "nameEn": "Octopus risotto",
-     "orig": "Krémové Rizoto S Chobotnicou",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "牛肉清汤",
-     "nameEn": "Beef broth",
-     "orig": "Vývar Z Hovädzieho Mäsa",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Restaurant",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.7,
-    "count": 5511,
-    "checked": "2026-12",
-    "topics": [
-     "italian food (300)",
-     "tiramisu (91)",
-     "bar seating (8)",
-     "risotto (126)",
-     "panna cotta (37)",
-     "Pizza Margherita (25)",
-     "lasagne (36)",
-     "kind staff (64)",
-     "pasta (84)",
-     "arancini (9)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Gatto%20Matto%20Pansk%C3%A1%20Pansk%C3%A1%2017%2C%20811%2001%20Bratislava%2C%20Slovakia"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%83%E6%8B%89%E8%BF%AA%E6%96%AF%E6%8B%89%E5%8F%91%20Gatto%20Matto%20Pansk%C3%A1"
-   },
-   "dishesTopic": [
-    {
-     "name": "提拉米苏",
-     "nameEn": "Tiramisu",
-     "must": true
-    },
-    {
-     "name": "烩饭",
-     "nameEn": "Risotto",
-     "must": true
-    },
-    {
-     "name": "意式奶冻",
-     "nameEn": "Panna cotta",
-     "must": false
-    },
-    {
-     "name": "玛格丽特披萨",
-     "nameEn": "Pizza Margherita",
-     "must": false
-    },
-    {
-     "name": "意面",
-     "nameEn": "Pasta",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：提拉米苏、烩饭、意式奶冻",
-    "Google reviewers often mention: Tiramisu, Risotto, Panna cotta"
-   ]
-  },
-  {
    "id": "factory-biela-beer-pub-resta",
    "name": "Factory Biela",
    "nameZh": "",
@@ -330,108 +213,6 @@
    "noteTopic": [
     "谷歌评论常提到：土豆饼 Reibekuchen、匈牙利炖牛肉",
     "Google reviewers often mention: Potato pancakes, Goulash"
-   ]
-  },
-  {
-   "id": "ribs-pub",
-   "name": "Ribs&Pub",
-   "nameZh": "",
-   "category": "local",
-   "cuisine": "自酿啤酒屋",
-   "address": "Hviezdoslavovo námestie 170/13, 811 02 Staré Mesto, Slovakia",
-   "lat": 48.141034,
-   "lng": 17.1057534,
-   "price": "€€",
-   "dishes": [
-    {
-     "name": "肋排",
-     "nameEn": "Ribs",
-     "must": true
-    },
-    {
-     "name": "汉堡",
-     "nameEn": "Burger",
-     "must": false
-    },
-    {
-     "name": "烧烤肋排配土豆",
-     "nameEn": "BBQ ribs",
-     "orig": "Barbecue Ribs with Potato Sides",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "椰林飘香",
-     "nameEn": "Piña colada",
-     "orig": "Piña Colada with Pineapple Garnish",
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "手撕猪肉汉堡",
-     "nameEn": "Pulled Pork Burger",
-     "orig": null,
-     "must": false,
-     "src": "menu"
-    },
-    {
-     "name": "下酒拼盘",
-     "nameEn": "Beer snack plate",
-     "orig": "Tanier K Pivu",
-     "must": false,
-     "src": "menu"
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Brewpub",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.8,
-    "count": 434,
-    "checked": "2026-12",
-    "topics": [
-     "ribs (20)",
-     "cherry beer (2)",
-     "Aperol (2)",
-     "house beer (2)",
-     "generous portions (2)",
-     "Terrace (2)",
-     "polite staff (5)",
-     "atmospheric place (10)",
-     "burger (5)",
-     "cozy place (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Ribs%26Pub%20Hviezdoslavovo%20n%C3%A1mestie%20170/13%2C%20811%2002%20Star%C3%A9%20Mesto%2C%20Slovakia"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%83%E6%8B%89%E8%BF%AA%E6%96%AF%E6%8B%89%E5%8F%91%20Ribs%26Pub"
-   },
-   "dishesTopic": [
-    {
-     "name": "肋排",
-     "nameEn": "Ribs",
-     "must": true
-    },
-    {
-     "name": "汉堡",
-     "nameEn": "Burger",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：肋排、汉堡",
-    "Google reviewers often mention: Ribs, Burger"
    ]
   },
   {
@@ -3060,6 +2841,123 @@
    ]
   },
   {
+   "id": "gatto-matto-pansk",
+   "name": "Gatto Matto Panská",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "餐厅",
+   "address": "Panská 17, 811 01 Bratislava, Slovakia",
+   "lat": 48.142329,
+   "lng": 17.107469,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "玛格丽特披萨",
+     "nameEn": "Margherita",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "自制手指饼提拉米苏",
+     "nameEn": "Tiramisù",
+     "orig": "Tiramisu S Domácou Piškótou",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼奶油烩饭",
+     "nameEn": "Octopus risotto",
+     "orig": "Krémové Rizoto S Chobotnicou",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉清汤",
+     "nameEn": "Beef broth",
+     "orig": "Vývar Z Hovädzieho Mäsa",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 5511,
+    "checked": "2026-12",
+    "topics": [
+     "italian food (300)",
+     "tiramisu (91)",
+     "bar seating (8)",
+     "risotto (126)",
+     "panna cotta (37)",
+     "Pizza Margherita (25)",
+     "lasagne (36)",
+     "kind staff (64)",
+     "pasta (84)",
+     "arancini (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gatto%20Matto%20Pansk%C3%A1%20Pansk%C3%A1%2017%2C%20811%2001%20Bratislava%2C%20Slovakia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%83%E6%8B%89%E8%BF%AA%E6%96%AF%E6%8B%89%E5%8F%91%20Gatto%20Matto%20Pansk%C3%A1"
+   },
+   "dishesTopic": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "意式奶冻",
+     "nameEn": "Panna cotta",
+     "must": false
+    },
+    {
+     "name": "玛格丽特披萨",
+     "nameEn": "Pizza Margherita",
+     "must": false
+    },
+    {
+     "name": "意面",
+     "nameEn": "Pasta",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：提拉米苏、烩饭、意式奶冻",
+    "Google reviewers often mention: Tiramisu, Risotto, Panna cotta"
+   ]
+  },
+  {
    "id": "quinsboro",
    "name": "Quinsboro",
    "nameZh": "",
@@ -3149,6 +3047,118 @@
    "noteTopic": [
     "谷歌评论常提到：压扁汉堡",
     "Google reviewers often mention: Smash burger"
+   ]
+  },
+  {
+   "id": "le-due-sicilie",
+   "name": "Le Due Sicilie",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "披萨",
+   "address": "Župné námestie 588/9, 811 03 Bratislava, Slovakia",
+   "lat": 48.1450933,
+   "lng": 17.1056511,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "哥萨克披萨",
+     "nameEn": "Pizza cosacca",
+     "orig": "Cosacca",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "那不勒斯馅饼披萨",
+     "nameEn": "Calzone",
+     "orig": "Calzone Napoli",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "无醇啤酒",
+     "nameEn": "Non-alcoholic beer",
+     "orig": "Pivo Erb Nealko",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pizza",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 2094,
+    "checked": "2026-12",
+    "topics": [
+     "Neapolitan pizza (110)",
+     "arancini (27)",
+     "outdoor seating (4)",
+     "tiramisu (49)",
+     "italian pizza (39)",
+     "Pizza Margherita (19)",
+     "Calzone Napoli (8)",
+     "tomato soup (13)",
+     "focaccia (6)",
+     "Sicilian cannoli (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Le%20Due%20Sicilie%20%C5%BDupn%C3%A9%20n%C3%A1mestie%20588/9%2C%20811%2003%20Bratislava%2C%20Slovakia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%83%E6%8B%89%E8%BF%AA%E6%96%AF%E6%8B%89%E5%8F%91%20Le%20Due%20Sicilie"
+   },
+   "dishesTopic": [
+    {
+     "name": "那不勒斯披萨",
+     "nameEn": "Neapolitan pizza",
+     "must": true
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "玛格丽特披萨",
+     "nameEn": "Pizza Margherita",
+     "must": false
+    },
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：那不勒斯披萨、提拉米苏、玛格丽特披萨",
+    "Google reviewers often mention: Neapolitan pizza, Tiramisu, Pizza Margherita"
    ]
   },
   {

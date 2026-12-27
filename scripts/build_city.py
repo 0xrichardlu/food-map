@@ -145,6 +145,22 @@ def category(*a, **k):
         c = _category(*a, **k)
         kl, nl = (kind or '').lower(), (name or '').lower()
         if any(w in kl for w in kw): return 'local'
+        r = _newc_cat(c, kl, nl, kw, nrx, trx, *a, **k)
+        if r == 'local' and CTRY in NEWC2:  # a generic 'Restaurant' found by a local query can still be Italian, Spanish, American...
+            t = ' '.join(k.get('topics') or (a[4] if len(a) > 4 else ())).lower()
+            nat = NEWC2[CTRY]
+            if nat not in t and re.search(r'italian food|italian cuisine|spanish food|spanish cuisine|paella|mexican|quesadilla|philly|tacos|american food', t): return 'world'
+            if not re.search(nat + '|' + trx, t) and re.search(r'italian|spanish|paella|pasta|pizza|carbonara|risotto|tiramisu|burger|quesadilla|taco|mexican|philly|mac and cheese|french', t): return 'world'
+        return r
+    c = _category(*a, **k)
+    if FR and c == 'german': return 'bar' if re.search(r'brew|beer|pub', (a[0] or '').lower()) else 'world'
+    if not FR and c == 'french': return 'world'
+    return c
+
+NEWC2 = {'SK': 'slovak', 'LV': 'latvian', 'LT': 'lithuanian', 'BG': 'bulgarian', 'RO': 'romanian', 'BA': 'bosnian', 'ME': 'montenegrin', 'AL': 'albanian', 'CY': 'cypriot'}
+
+def _newc_cat(c, kl, nl, kw, nrx, trx, *a, **k):
+    if True:
         nat = {'SK': 'slovak', 'LV': 'latvian', 'LT': 'lithuanian', 'BG': 'bulgarian', 'RO': 'romanian', 'BA': 'bosnian', 'ME': 'montenegrin', 'AL': 'albanian', 'CY': 'cypriot'}.get(CTRY)
         if nat and (kl in GENERIC or re.search(r'pub|european|grill|beer|brew', kl)) and re.search(nat + r'\w* (food|cuisine|dish|beer)', ' '.join(k.get('topics') or (a[4] if len(a) > 4 else ())).lower()): return 'local'
         if kl not in GENERIC and c not in ('german', 'french'): return c  # Google says it's another cuisine / a café / a bar
@@ -155,10 +171,6 @@ def category(*a, **k):
         if c in ('german', 'french'): return 'local' if CTRY in ('CH', 'AT', 'BE', 'SK', 'LV', 'LT', 'BG', 'RO', 'BA', 'ME', 'AL') else 'world'
         if c == 'world' and kl in GENERIC and re.search(trx, ' '.join(k.get('topics') or (a[4] if len(a) > 4 else ())).lower()): return 'local'
         return c
-    c = _category(*a, **k)
-    if FR and c == 'german': return 'bar' if re.search(r'brew|beer|pub', (a[0] or '').lower()) else 'world'
-    if not FR and c == 'french': return 'world'
-    return c
 
 def _category(kind, mlevel, name='', fallback='world', topics=()):
     if mlevel and ('一星' in mlevel or '二星' in mlevel or '三星' in mlevel): return 'fine'
