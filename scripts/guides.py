@@ -474,6 +474,9 @@ D = {
  'meze_cy': ('塞浦路斯开胃菜宴 Meze', 'Cypriot meze', '🫒', '二三十道小菜轮番上：哈罗米、肉串、炖羊肉一路吃到饱。', 'A parade of 20-30 small plates, from halloumi to kleftiko.', ['meze', 'mezze', 'taverna', 'tavern', '开胃菜']),
  'halloumi': ('哈罗米奶酪', 'Halloumi', '🧀', '塞浦路斯特产半硬奶酪，煎烤后外焦里韧。', 'Grilled squeaky Cypriot cheese.', ['halloumi', 'hellim', 'cheese', '奶酪']),
  'souvla': ('塞浦路斯烤肉 Souvla', 'Souvla & sheftalia', '🍖', '大块炭烤肉串和网油肉肠 sheftalia。', 'Big charcoal skewers and caul-fat sausages.', ['souvla', 'souvlaki', 'sheftalia', 'kleftiko', 'grill', '烤肉']),
+ 'fishpaprikas': ('多瑙河鱼汤 Riblja čorba', 'Fish paprikash', '🐟', '伏伊伏丁那河畔小馆的红椒鲤鱼汤，配面条或面包。', 'Paprika river-fish stew from Vojvodina riverside inns.', ['fish', 'riblja', 'paprikaš', 'paprikas', 'čorba', 'corba', '鱼汤']),
+ 'mostar_grill': ('黑塞哥维那烤肉与鳟鱼', 'Herzegovina grill & trout', '🍖', '古桥边吃烤肉肠、酿菜和内雷特瓦河鳟鱼。', 'Ćevapi, dolma and Neretva trout by the Old Bridge.', ['ćevapi', 'cevapi', 'trout', 'dolma', 'grill', '烤肉']),
+ 'struklji_maribor': ('施塔杰斯卡葡萄酒与南瓜籽油', 'Štajerska wine & pumpkin-seed oil', '🍷', '马里博尔有世界最老的葡萄藤，配南瓜籽油沙拉和农家菜。', 'Wine from the oldest vine and pumpkin-seed-oil dishes.', ['wine', 'pumpkin', 'vino', 'gostilna', '葡萄酒']),
  'tordelli': ('卢卡肉馅饺', 'Tordelli lucchesi', '🥟', '肉酱浇的卢卡大饺子。', 'Meat-filled pasta with ragù.', ['tordell', 'tortelli', '饺子']),
  'buccellato': ('茴香葡萄干面包', 'Buccellato', '🍞', '卢卡的环形甜面包。', 'Lucca\'s ring-shaped sweet bread.', ['buccellato', 'taddeucci']),
  'farro': ('斯佩尔特小麦汤', 'Farro soup', '🥣', '加尔法尼亚纳的斯佩尔特小麦汤。', 'Garfagnana spelt soup.', ['farro', 'zuppa di farro', 'spelt', 'garmugia']),
@@ -692,6 +695,12 @@ city('bucuresti', '小巴黎布加勒斯特：卷心菜卷、烤肉肠、酸汤�
 city('cluj', '特兰西瓦尼亚首府：卷心菜卷、烤肉肠、酸汤和奶酪甜甜圈。', 'Sarmale, mici, ciorbă and papanași.', ['sarmale', 'mici', 'ciorba', 'papanasi'])
 city('plovdiv', '古城普罗夫迪夫：奶酪酥饼、保加利亚沙拉和烤肉。', 'Banitsa, shopska salad and grill.', ['banitsa', 'shopska', 'kebapche'])
 city('kaunas', '考纳斯：齐柏林土豆饺、粉红冷汤和啤酒小吃。', 'Cepelinai, pink soup and beer snacks.', ['cepelinai', 'saltibarsciai', 'kibinai', 'balticbeer'])
+city('novisad', '诺维萨德：多瑙河鱼汤、烤肉肠、大肉饼和果子白兰地。', 'Fish paprikash, ćevapi, pljeskavica and rakija.', ['fishpaprikas', 'cevapi', 'pljeskavica', 'rakija'])
+city('maribor', '马里博尔：施塔杰斯卡葡萄酒、卷饼和核桃卷。', 'Štajerska wine, štruklji and potica.', ['struklji_maribor', 'struklji_si', 'potica'])
+city('kosice', '科希策：羊奶酪土豆疙瘩、酸菜汤和啤酒馆。', 'Bryndzové halušky, kapustnica and beer halls.', ['halusky', 'kapustnica', 'balticbeer'])
+city('mostar', '莫斯塔尔：古桥边的烤肉、鳟鱼、卷饼和波黑咖啡。', 'Grill and trout by the Old Bridge, burek and coffee.', ['mostar_grill', 'pita_ba', 'bosniancoffee'])
+city('budva', '布德瓦：亚得里亚海鲜、墨鱼汁烩饭和涅古什火腿。', 'Adriatic seafood, black risotto and Njeguši ham.', ['kotor_fish', 'njeguski', 'cevapi'])
+city('nicosia', '尼科西亚：开胃菜宴、哈罗米和炭烤肉串。', 'Meze, halloumi and souvla.', ['meze_cy', 'halloumi', 'souvla'])
 city('sarajevo', '东西方交汇的萨拉热窝：烤肉肠、卷饼、贝伊汤和波黑咖啡。', 'Ćevapi, burek, begova čorba and Bosnian coffee.', ['cevapi', 'pita_ba', 'begova', 'bosniancoffee'])
 city('kotor', '科托尔湾：海鲜、墨鱼汁烩饭和涅古什火腿。', 'Bay seafood, black risotto and Njeguši ham.', ['kotor_fish', 'njeguski', 'cevapi'])
 city('tirana', '地拉那：酸奶焗羊肉、酥饼、烤肉丸和果子白兰地。', 'Tavë kosi, byrek, qofte and raki.', ['tavekosi', 'byrek', 'qofte'])

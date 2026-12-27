@@ -202,7 +202,7 @@ def parse_topic(t):
     m = re.match(r'(.+?) \((\d+)\)$', t)
     return (m.group(1).strip(), int(m.group(2))) if m else (t, 0)
 
-NOPLZ_OK = {'kotor': r'Kotor|Dobrota|Muo|Prčanj|Prcanj'}
+NOPLZ_OK = {'kotor': r'Kotor|Dobrota|Muo|Prčanj|Prcanj', 'budva': r'Budva|Bečići|Becici|Rafailovići', 'maribor': r'Maribor', 'mostar': r'Mostar'}
 untranslated = {}
 shops = []
 for sid, r in scan.items():
