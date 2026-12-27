@@ -1,0 +1,3836 @@
+{
+ "id": "faro",
+ "name": "法鲁",
+ "nameEn": "Faro",
+ "state": "ALG",
+ "country": "PT",
+ "updated": "2026-12-22",
+ "minRating": 4.0,
+ "sources": [
+  "Google Maps",
+  "MICHELIN Guide 2026"
+ ],
+ "shops": [
+  {
+   "id": "m-alameda",
+   "name": "Alameda",
+   "nameZh": "",
+   "category": "fine",
+   "cuisine": "现代料理",
+   "address": "Rua da Polícia de Segurança Pública 10, 8000-151 Faro, Portugal",
+   "lat": 37.0158389,
+   "lng": -7.9286275,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "生蚝",
+     "nameEn": "Oysters",
+     "must": true
+    },
+    {
+     "name": "香草生蚝",
+     "nameEn": "Oyster with herbs",
+     "orig": "Oyster with Herb",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "柚子醋生蚝",
+     "nameEn": "Oysters in ponzu",
+     "orig": "Oysters in Ponzu Sauce",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "威灵顿牛排",
+     "nameEn": "Beef Wellington",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林一星",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林一星 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN 1 Star 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN 1 Star 2026"
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 564,
+    "checked": "2026-12",
+    "topics": [
+     "tasting menu (35)",
+     "oysters (14)",
+     "michelin star (19)",
+     "carbonara (6)",
+     "beef wellington (3)",
+     "open kitchen (12)",
+     "wine pairing (25)",
+     "salted cod (5)",
+     "7 moments menu (2)",
+     "à la carte selection (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Alameda%20Rua%20da%20Pol%C3%ADcia%20de%20Seguran%C3%A7a%20P%C3%BAblica%2010%2C%208000-151%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Alameda"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "生蚝",
+     "nameEn": "Oysters",
+     "must": true
+    },
+    {
+     "name": "卡邦尼意面",
+     "nameEn": "Carbonara",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林一星，谷歌评论常提到：品鉴套餐、生蚝、卡邦尼意面",
+    "MICHELIN 1 Star 2026. Google reviewers often mention: Tasting menu, Oysters, Carbonara"
+   ]
+  },
+  {
+   "id": "m-checkin-by-leonel-pereira",
+   "name": "Checkin Faro by Leonel Pereira",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "现代料理",
+   "address": "R. do Castelo 7 and 8, 8000-243 Faro, Portugal",
+   "lat": 37.012429,
+   "lng": -7.9341607,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "must": true
+    },
+    {
+     "name": "黑安格斯牛排",
+     "nameEn": "Black Angus",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鹅肝",
+     "nameEn": "Foie gras",
+     "must": false
+    },
+    {
+     "name": "白鱼主菜",
+     "nameEn": "White fish",
+     "orig": "White Fish Main Dish",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "天妇罗鱿鱼配土豆沙拉",
+     "nameEn": "Squid tempura with potato salad",
+     "orig": "Squids Tempura on Potato Salad",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸭胸",
+     "nameEn": "Duck Breast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Modern cuisine",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 463,
+    "checked": "2026-12",
+    "topics": [
+     "scallops (9)",
+     "wine selection (49)",
+     "michelin restaurant (41)",
+     "sommelier (13)",
+     "suckling pig (7)",
+     "cataplana (6)",
+     "foie gras (6)",
+     "tuna ceviche (4)",
+     "Chef Leonel (3)",
+     "sauteed scallops (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Checkin%20Faro%20by%20Leonel%20Pereira%20R.%20do%20Castelo%207%20and%208%2C%208000-243%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Checkin%20Faro%20by%20Leonel%20Pereira"
+   },
+   "dishesTopic": [
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "must": true
+    },
+    {
+     "name": "鹅肝",
+     "nameEn": "Foie gras",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：扇贝、鹅肝",
+    "MICHELIN Selected 2026. Google reviewers often mention: Scallops, Foie gras"
+   ]
+  },
+  {
+   "id": "restaurant-cu",
+   "name": "Restaurant Céu",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "R. Dr. Joao Lucio 5, 8000-329 Faro, Portugal",
+   "lat": 37.0168864,
+   "lng": -7.9308591,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    },
+    {
+     "name": "五花肉",
+     "nameEn": "Pork belly",
+     "must": true
+    },
+    {
+     "name": "手撕猪肉玉米饼",
+     "nameEn": "Pulled pork arepas",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤章鱼",
+     "nameEn": "Grilled Octopus",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巴厘岛香料虾",
+     "nameEn": "Balinese prawns",
+     "orig": "Boemboe Bali Prawns",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 822,
+    "checked": "2026-12",
+    "topics": [
+     "arepas (92)",
+     "pulled pork arepa (19)",
+     "gluten-free options (37)",
+     "open kitchen (33)",
+     "octopus (21)",
+     "pork belly (9)",
+     "chef's passion (22)",
+     "grilled octopus (7)",
+     "chef interaction (16)",
+     "vegan options (19)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20C%C3%A9u%20R.%20Dr.%20Joao%20Lucio%205%2C%208000-329%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Restaurant%20C%C3%A9u"
+   },
+   "dishesTopic": [
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    },
+    {
+     "name": "五花肉",
+     "nameEn": "Pork belly",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：章鱼、五花肉",
+    "Google reviewers often mention: Octopus, Pork belly"
+   ]
+  },
+  {
+   "id": "pigs-and-cows",
+   "name": "Pigs and Cows",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "R. Baptista Lopes 57, 8000-225 Faro, Portugal",
+   "lat": 37.0180975,
+   "lng": -7.933902,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "油封鸭",
+     "nameEn": "Duck confit",
+     "orig": "Confit Duck Pig'Sway",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛排",
+     "nameEn": "Steak",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "手撕猪肉",
+     "nameEn": "Pulled Pork",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "生牛肉薄片",
+     "nameEn": "Beef Carpaccio",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Crème brûlée",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 577,
+    "checked": "2026-12",
+    "topics": [
+     "shrimp curry (18)",
+     "Beef Carpaccio (4)",
+     "Confit Duck Pig'Sway (5)",
+     "Crème brûlée (7)",
+     "smoked cod (3)",
+     "refined cuisine (15)",
+     "tuna tartare (2)",
+     "speaks French (2)",
+     "beef tenderloin (2)",
+     "welcoming staff (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Pigs%20and%20Cows%20R.%20Baptista%20Lopes%2057%2C%208000-225%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Pigs%20and%20Cows"
+   },
+   "dishesTopic": [
+    {
+     "name": "焦糖布丁",
+     "nameEn": "Crème brûlée",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：焦糖布丁",
+    "Google reviewers often mention: Crème brûlée"
+   ]
+  },
+  {
+   "id": "beloponto-churrasqueira-peti",
+   "name": "Beloponto Churrasqueira & Petiscos",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "R. do Prior 6, 8000-470 Faro, Portugal",
+   "lat": 37.016877,
+   "lng": -7.9349004,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "什锦沙拉",
+     "nameEn": "Mixed salad",
+     "orig": "Salada Mista",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "葡式土豆丝炒鳕鱼",
+     "nameEn": "Bacalhau à Brás",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "橄榄油烤鳕鱼",
+     "nameEn": "Bacalhau à lagareiro",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛排煎蛋饭",
+     "nameEn": "Beef bitoque",
+     "orig": "Bitoque Vaca",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 803,
+    "checked": "2026-12",
+    "topics": [
+     "piri piri chicken (19)",
+     "portuguese food (45)",
+     "grilled chicken (29)",
+     "portuguese steak (10)",
+     "octopus salad (10)",
+     "Bacalhau à Brás (16)",
+     "woodpecker (8)",
+     "octopus rice (5)",
+     "croquettes (6)",
+     "kind staff (28)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Beloponto%20Churrasqueira%20%26%20Petiscos%20R.%20do%20Prior%206%2C%208000-470%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Beloponto%20Churrasqueira%20%26%20Petiscos"
+   },
+   "dishesTopic": [
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可乐饼",
+    "Google reviewers often mention: Croquettes"
+   ]
+  },
+  {
+   "id": "local-by-gis",
+   "name": "Local by Góis",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "葡萄牙菜",
+   "address": "Largo de São Pedro, 8000-072 Faro, Portugal",
+   "lat": 37.0183965,
+   "lng": -7.9341682,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": true
+    },
+    {
+     "name": "橄榄油蒜香虾",
+     "nameEn": "Garlic prawns",
+     "orig": "Garlic Shrimp in Olive Oil",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "布拉塔配火腿",
+     "nameEn": "Burrata with presunto",
+     "orig": "Burrata & Presunto",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蛋白雪球",
+     "nameEn": "Farófias",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Beef tartare",
+     "must": false
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Portuguese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 377,
+    "checked": "2026-12",
+    "topics": [
+     "burrata (10)",
+     "polenta (7)",
+     "Sea bass açorda (7)",
+     "beef tartare (5)",
+     "prawns (17)",
+     "Portuguese food (8)",
+     "floating island (6)",
+     "pork knuckle (5)",
+     "cataplana (7)",
+     "prawns with polenta (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Local%20by%20G%C3%B3is%20Largo%20de%20S%C3%A3o%20Pedro%2C%208000-072%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Local%20by%20G%C3%B3is"
+   },
+   "dishesTopic": [
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": true
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Beef tartare",
+     "must": false
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：布拉塔奶酪、鞑靼生牛肉、烤猪肘",
+    "Google reviewers often mention: Burrata, Beef tartare, Pork knuckle"
+   ]
+  },
+  {
+   "id": "taberna-portuguesa-decanter",
+   "name": "Taberna Portuguesa Decanter",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "Tavern",
+   "address": "Lgo do Pé da Cruz 1, 8000-154 Faro, Portugal",
+   "lat": 37.0155604,
+   "lng": -7.9300409,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤鳕鱼",
+     "nameEn": "Baked bacalhau",
+     "orig": "Bacalhau No Forno",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸭肉饭",
+     "nameEn": "Duck rice",
+     "orig": "Arroz de Pato",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "阿尔加维章鱼",
+     "nameEn": "Algarve octopus",
+     "orig": "Polvo Algarvia",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "猪脸肉",
+     "nameEn": "Pork cheeks",
+     "orig": "Bochechas de Porco",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Tavern",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1076,
+    "checked": "2026-12",
+    "topics": [
+     "cod (72)",
+     "portuguese food (36)",
+     "roast pork leg (20)",
+     "baked cod (12)",
+     "Codfish with cream (9)",
+     "pork cheeks (13)",
+     "Duck rice (9)",
+     "Algarve-style octopus (3)",
+     "bruschetta (7)",
+     "lemon mousse (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Taberna%20Portuguesa%20Decanter%20Lgo%20do%20P%C3%A9%20da%20Cruz%201%2C%208000-154%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Taberna%20Portuguesa%20Decanter"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（1,076 条评价）",
+    "Google 4.7 (1,076 reviews)"
+   ]
+  },
+  {
+   "id": "adega-amvel",
+   "name": "Adega Amável",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "Tavern",
+   "address": "Estr. da Sra. da Saude 92, 8005-150 Faro, Portugal",
+   "lat": 37.0280486,
+   "lng": -7.9397449,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "火腿与山区奶酪",
+     "nameEn": "Presunto and Serra cheese",
+     "orig": "Tapa de Presunto E Queijo da Serra",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "火腿奶酪拼盘",
+     "nameEn": "Ham and cheese board",
+     "orig": "Tábua de Presunto E Queijo",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤猪肉三明治",
+     "nameEn": "Roast pork sandwich",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Tavern",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 432,
+    "checked": "2026-12",
+    "topics": [
+     "fado (10)",
+     "ham and salami platter (2)",
+     "Portuguese dishes (3)",
+     "red wine by the glass (2)",
+     "antique decor (2)",
+     "cheeses (7)",
+     "quaint (2)",
+     "pleasant space (5)",
+     "iconic spot (4)",
+     "ambience (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Adega%20Am%C3%A1vel%20Estr.%20da%20Sra.%20da%20Saude%2092%2C%208005-150%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Adega%20Am%C3%A1vel"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（432 条评价）",
+    "Google 4.7 (432 reviews)"
+   ]
+  },
+  {
+   "id": "tasca-do-ricky",
+   "name": "Tasca do Ricky",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "葡萄牙菜",
+   "address": "R. do Forno n° 21, 8000-299 Faro, Portugal",
+   "lat": 37.0183484,
+   "lng": -7.9375363,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "炸鱿鱼",
+     "nameEn": "Calamari",
+     "must": true
+    },
+    {
+     "name": "海鲜饭",
+     "nameEn": "Seafood rice",
+     "orig": "Seafood Rice Cooked",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蛤蜊炒猪肉",
+     "nameEn": "Pork with clams",
+     "orig": "Pork with Clams Portuguese Style",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤章鱼配拍土豆",
+     "nameEn": "Grilled octopus with potatoes",
+     "orig": "Grilled Octopus with Smashed Potat",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌牛排",
+     "nameEn": "House steak",
+     "orig": "Bife à Casa",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Portuguese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1354,
+    "checked": "2026-12",
+    "topics": [
+     "cataplana (78)",
+     "Seafood Rice Cooked (20)",
+     "Razor Clams with Garlic (14)",
+     "calamari (34)",
+     "francesinha (58)",
+     "Seafood rice (15)",
+     "complimentary digestif (9)",
+     "salmon (6)",
+     "baby squids (5)",
+     "house dessert (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Tasca%20do%20Ricky%20R.%20do%20Forno%20n%C2%B0%2021%2C%208000-299%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Tasca%20do%20Ricky"
+   },
+   "dishesTopic": [
+    {
+     "name": "炸鱿鱼",
+     "nameEn": "Calamari",
+     "must": true
+    },
+    {
+     "name": "三文鱼",
+     "nameEn": "Salmon",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：炸鱿鱼、三文鱼",
+    "Google reviewers often mention: Calamari, Salmon"
+   ]
+  },
+  {
+   "id": "churrasqueira-recife",
+   "name": "Churrasqueira recife",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "Lgo das Mouras Velhas 4, 8000-134 Faro, Portugal",
+   "lat": 37.0183861,
+   "lng": -7.9324826,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "must": true
+    },
+    {
+     "name": "辣子鸡",
+     "nameEn": "Spicy chicken",
+     "must": true
+    },
+    {
+     "name": "霹雳鸡配饭薯条",
+     "nameEn": "Piri-piri chicken",
+     "orig": "Piri Piri Chicken Rice Chips",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "霹雳烤鸡",
+     "nameEn": "Piri-piri chicken",
+     "orig": "Peri Peri Chicken",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "米饭",
+     "nameEn": "Rice",
+     "orig": "Arroz",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤鸡",
+     "nameEn": "Roast chicken",
+     "orig": "Frango Assado",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 1491,
+    "checked": "2026-12",
+    "topics": [
+     "Piri Piri Chicken Rice Chips (115)",
+     "grilled chicken (98)",
+     "outdoor seating (22)",
+     "sangria (29)",
+     "fries (105)",
+     "spicy chicken (22)",
+     "portuguese chicken (8)",
+     "barbecue chicken (9)",
+     "homemade desserts (8)",
+     "juicy chicken (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Churrasqueira%20recife%20Lgo%20das%20Mouras%20Velhas%204%2C%208000-134%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Churrasqueira%20recife"
+   },
+   "dishesTopic": [
+    {
+     "name": "薯条",
+     "nameEn": "Fries",
+     "must": true
+    },
+    {
+     "name": "辣子鸡",
+     "nameEn": "Spicy chicken",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：薯条、辣子鸡",
+    "Google reviewers often mention: Fries, Spicy chicken"
+   ]
+  },
+  {
+   "id": "cantinho",
+   "name": "Cantinho",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "R. do Repouso 6, 8000-169 Faro, Portugal",
+   "lat": 37.0134529,
+   "lng": -7.9332922,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    },
+    {
+     "name": "鳕鱼",
+     "nameEn": "Cod",
+     "orig": "Cod Fish",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤章鱼",
+     "nameEn": "Roast octopus",
+     "orig": "Gebratener Oktopus",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "虾",
+     "nameEn": "Prawns",
+     "orig": "Aux Crevettes",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼铜锅",
+     "nameEn": "Octopus cataplana",
+     "orig": "Cataplana de Pulpo",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 1469,
+    "checked": "2026-12",
+    "topics": [
+     "cataplana (145)",
+     "octopus (100)",
+     "outdoor seating (15)",
+     "sangria (63)",
+     "cod (56)",
+     "Fado (37)",
+     "portuguese food (52)",
+     "seafood rice (16)",
+     "tuna steak (14)",
+     "bruschetta (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cantinho%20R.%20do%20Repouso%206%2C%208000-169%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Cantinho"
+   },
+   "dishesTopic": [
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：章鱼",
+    "Google reviewers often mention: Octopus"
+   ]
+  },
+  {
+   "id": "cantinho-da-ronha",
+   "name": "Cantinho da Ronha",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "葡萄牙菜",
+   "address": "R. do Bocage 55, 8000-273 Faro, Portugal",
+   "lat": 37.014727,
+   "lng": -7.9313035,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "金枪鱼排",
+     "nameEn": "Tuna Steak",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炭烤沙丁鱼",
+     "nameEn": "Grilled sardines",
+     "orig": "Sardines Grillées",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "米饭",
+     "nameEn": "Rice",
+     "orig": "Riz",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "超级博克啤酒",
+     "nameEn": "Super Bock",
+     "orig": "Super Bock Beer in Glass",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Portuguese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 965,
+    "checked": "2026-12",
+    "topics": [
+     "Skate in garlic sauce (15)",
+     "gilthead seabream (18)",
+     "cataplana (12)",
+     "French-speaking waiter (16)",
+     "sardines (20)",
+     "fresh fish (35)",
+     "seafood rice (14)",
+     "mackerel (6)",
+     "grilled sea bass (5)",
+     "Algarvian food (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cantinho%20da%20Ronha%20R.%20do%20Bocage%2055%2C%208000-273%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Cantinho%20da%20Ronha"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.5 分（965 条评价）",
+    "Google 4.5 (965 reviews)"
+   ]
+  },
+  {
+   "id": "cataplana-s-place",
+   "name": "Cataplana's Place",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "R. do Bocage 47, 8000-296 Faro, Portugal",
+   "lat": 37.0145664,
+   "lng": -7.9316599,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "海鲜",
+     "nameEn": "Seafood",
+     "must": true
+    },
+    {
+     "name": "鱿鱼",
+     "nameEn": "Squid",
+     "must": false
+    },
+    {
+     "name": "布丁",
+     "nameEn": "Puddings",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "豆子",
+     "nameEn": "Beans",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "什锦沙拉",
+     "nameEn": "Mixed salad",
+     "orig": "Insalata Mista",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wine",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 345,
+    "checked": "2026-12",
+    "topics": [
+     "cataplana (58)",
+     "traditional Portuguese food (11)",
+     "seafood (34)",
+     "cataplana with monkfish (2)",
+     "Catalan-style monkfish (2)",
+     "friendly owner (15)",
+     "authentic food (12)",
+     "wine (15)",
+     "squid (3)",
+     "homemade food (8)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cataplana%27s%20Place%20R.%20do%20Bocage%2047%2C%208000-296%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Cataplana%27s%20Place"
+   },
+   "dishesTopic": [
+    {
+     "name": "海鲜",
+     "nameEn": "Seafood",
+     "must": true
+    },
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wine",
+     "must": true
+    },
+    {
+     "name": "鱿鱼",
+     "nameEn": "Squid",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：海鲜、葡萄酒、鱿鱼",
+    "Google reviewers often mention: Seafood, Wine, Squid"
+   ]
+  },
+  {
+   "id": "m-pearl",
+   "name": "Restaurante Pearl",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Av. da República 50, 8000-079 Faro, Portugal",
+   "lat": 37.01696,
+   "lng": -7.9360349,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "Omakase",
+     "nameEn": "Omakase",
+     "must": true
+    },
+    {
+     "name": "握寿司",
+     "nameEn": "Nigiri",
+     "must": true
+    },
+    {
+     "name": "金枪鱼握寿司",
+     "nameEn": "Tuna nigiri",
+     "orig": "Nigiri Sushi Mit Thunfisch",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "柚子醋生蚝",
+     "nameEn": "Ria Formosa oyster with ponzu",
+     "orig": "Ostra da Ria Formosa Com Molho Pon",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "刺身",
+     "nameEn": "Sashimi",
+     "orig": "Sashimis",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "清酒",
+     "nameEn": "Sake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": "米其林推荐",
+   "warn": null,
+   "tip": null,
+   "michelin": "米其林推荐 2026",
+   "en": {
+    "cuisine": "Japanese",
+    "note": "MICHELIN Selected 2026",
+    "warn": null,
+    "tip": null,
+    "michelin": "MICHELIN Selected 2026"
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 498,
+    "checked": "2026-12",
+    "topics": [
+     "omakase (23)",
+     "Ria Formosa oysters (7)",
+     "nigiri (8)",
+     "ceviche (7)",
+     "local products (10)",
+     "Sashimi (3)",
+     "Chocolate Mousse (2)",
+     "local fish (3)",
+     "intimate setting (2)",
+     "dining experience (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Pearl%20Av.%20da%20Rep%C3%BAblica%2050%2C%208000-079%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Restaurante%20Pearl"
+   },
+   "dishesTopic": [
+    {
+     "name": "Omakase",
+     "nameEn": "Omakase",
+     "must": true
+    },
+    {
+     "name": "握寿司",
+     "nameEn": "Nigiri",
+     "must": true
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    },
+    {
+     "name": "刺身",
+     "nameEn": "Sashimi",
+     "must": false
+    },
+    {
+     "name": "巧克力慕斯",
+     "nameEn": "Chocolate Mousse",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "米其林推荐，谷歌评论常提到：Omakase、握寿司、酸橘汁腌鱼",
+    "MICHELIN Selected 2026. Google reviewers often mention: Omakase, Nigiri, Ceviche"
+   ]
+  },
+  {
+   "id": "kaira-sushi-restaurant-faro",
+   "name": "Kaira Sushi Restaurant Faro",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "R. Ferreira Neto 23, 8000-378 Faro, Portugal",
+   "lat": 37.0176283,
+   "lng": -7.9338467,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "咖喱猪排",
+     "nameEn": "Katsu curry",
+     "must": true
+    },
+    {
+     "name": "寿司拼盘",
+     "nameEn": "Sushi platter",
+     "must": true
+    },
+    {
+     "name": "黑松露金枪鱼卷",
+     "nameEn": "Tuna and truffle roll",
+     "orig": "Tuna & Black Truffle Roll",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "三文鱼波奇碗",
+     "nameEn": "Salmon poke bowl",
+     "orig": "Buddha Salmon Poke Bowl",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "武士卷",
+     "nameEn": "Samurai roll",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "辣毛豆",
+     "nameEn": "Spicy Edamame",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 2102,
+    "checked": "2026-12",
+    "topics": [
+     "sushi buffet (26)",
+     "katsu curry (19)",
+     "outdoor seating (6)",
+     "lava cake (14)",
+     "uramaki (7)",
+     "sushi platter (10)",
+     "salmon poke bowl (5)",
+     "all-you-can-eat buffet (4)",
+     "Spicy Edamame (5)",
+     "vegetarian sushi (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kaira%20Sushi%20Restaurant%20Faro%20R.%20Ferreira%20Neto%2023%2C%208000-378%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Kaira%20Sushi%20Restaurant%20Faro"
+   },
+   "dishesTopic": [
+    {
+     "name": "咖喱猪排",
+     "nameEn": "Katsu curry",
+     "must": true
+    },
+    {
+     "name": "寿司拼盘",
+     "nameEn": "Sushi platter",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：咖喱猪排、寿司拼盘",
+    "Google reviewers often mention: Katsu curry, Sushi platter"
+   ]
+  },
+  {
+   "id": "green-buddha-faro",
+   "name": "Green Buddha Faro",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "R. de Portugal 28, 8000-281 Faro, Portugal",
+   "lat": 37.0174553,
+   "lng": -7.9316276,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "泰式炒河粉",
+     "nameEn": "Pad Thai",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "沙爹",
+     "nameEn": "Satay",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "软鸡肉塔可",
+     "nameEn": "Chicken tacos",
+     "orig": "Soft Chicken Tacos",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "泰式鸡肉炒河粉",
+     "nameEn": "Chicken pad thai",
+     "orig": "Pad Thai de Frango",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 603,
+    "checked": "2026-12",
+    "topics": [
+     "vegan food (182)",
+     "banoffee pie (7)",
+     "buffet (48)",
+     "all you can eat (17)",
+     "cheesecake (8)",
+     "vegan pad thai (3)",
+     "smoothies (11)",
+     "seitan (2)",
+     "Bali Salad (3)",
+     "healthy food (14)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Green%20Buddha%20Faro%20R.%20de%20Portugal%2028%2C%208000-281%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Green%20Buddha%20Faro"
+   },
+   "dishesTopic": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：芝士蛋糕",
+    "Google reviewers often mention: Cheesecake"
+   ]
+  },
+  {
+   "id": "kaifu-table-bbq-bubble-tea",
+   "name": "KAIFU Table BBQ & Bubble Tea",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "韩式烤肉",
+   "address": "PT, R. 1º de Dezembro n15, 8000-410 Faro, Portugal",
+   "lat": 37.0157474,
+   "lng": -7.9331685,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "石锅拌饭",
+     "nameEn": "Bibimbap",
+     "must": true
+    },
+    {
+     "name": "辣炒年糕",
+     "nameEn": "Tteokbokki",
+     "must": false
+    },
+    {
+     "name": "芝士拉面",
+     "nameEn": "Cheese ramen",
+     "orig": "Cheese Xin Ramen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "韩式烤肉拼盘",
+     "nameEn": "Korean barbecue platter",
+     "orig": "Korean Barbecue Meat Platter Selec",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉拌饭配蛋",
+     "nameEn": "Beef bibimbap",
+     "orig": "Beef Bibimbap with Egg",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "珍珠奶茶",
+     "nameEn": "Bubble tea",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean barbecue",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 247,
+    "checked": "2026-12",
+    "topics": [
+     "bubble tea (6)",
+     "cook your own meat (2)",
+     "bubble waffle (2)",
+     "fresh sides (7)",
+     "metal chopsticks (2)",
+     "bibimbap (8)",
+     "tteokbokki (2)",
+     "high-quality meat (2)",
+     "fresh ingredients (6)",
+     "enriching experience (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=KAIFU%20Table%20BBQ%20%26%20Bubble%20Tea%20PT%2C%20R.%201%C2%BA%20de%20Dezembro%20n15%2C%208000-410%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20KAIFU%20Table%20BBQ%20%26%20Bubble%20Tea"
+   },
+   "dishesTopic": [
+    {
+     "name": "珍珠奶茶",
+     "nameEn": "Bubble tea",
+     "must": false
+    },
+    {
+     "name": "石锅拌饭",
+     "nameEn": "Bibimbap",
+     "must": true
+    },
+    {
+     "name": "辣炒年糕",
+     "nameEn": "Tteokbokki",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：珍珠奶茶、石锅拌饭、辣炒年糕",
+    "Google reviewers often mention: Bubble tea, Bibimbap, Tteokbokki"
+   ]
+  },
+  {
+   "id": "eat-thai-street-food-faro",
+   "name": "EAT THAI Street Food - Faro",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "泰国菜",
+   "address": "R. Caçadores Quatro 45, 8000-236 Faro, Portugal",
+   "lat": 37.0141282,
+   "lng": -7.9317294,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "菠萝炒饭",
+     "nameEn": "Pineapple fried rice",
+     "orig": "Khao Pad Sapparot",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "冬阴功米粉汤",
+     "nameEn": "Tom yum noodle soup",
+     "orig": "Kuay Tiew Tom Yum",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "打抛饭",
+     "nameEn": "Pad kra pao",
+     "orig": "Pad Kra Prao E Arroz",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "沙爹鸡",
+     "nameEn": "Chicken satay",
+     "orig": "Satay Gai",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Thai",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 204,
+    "checked": "2026-12",
+    "topics": [
+     "Tom Yum soup (10)",
+     "mango rice (4)",
+     "pad med mamuang (3)",
+     "friendly chef (6)",
+     "satay chicken (2)",
+     "Thai beer (2)",
+     "tom kha soup (5)",
+     "lovely staff (7)",
+     "authentic thai food (12)",
+     "friendly owner (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=EAT%20THAI%20Street%20Food%20-%20Faro%20R.%20Ca%C3%A7adores%20Quatro%2045%2C%208000-236%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20EAT%20THAI%20Street%20Food%20-%20Faro"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（204 条评价）",
+    "Google 4.7 (204 reviews)"
+   ]
+  },
+  {
+   "id": "himalaya-sushi-asian-food",
+   "name": "Himalaya Sushi & Asian Food",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "餐厅",
+   "address": "R. Conselheiro Bivar 22, 8000-255 Faro, Portugal",
+   "lat": 37.0170277,
+   "lng": -7.9356114,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "烤三文鱼",
+     "nameEn": "Grilled salmon",
+     "orig": "Salmão Grelhado",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "素馍馍",
+     "nameEn": "Vegetarian momo",
+     "orig": "Momo Vegetariano",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "特色炒虾",
+     "nameEn": "Sautéed prawns",
+     "orig": "Camarão Salteado Especial",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "喜马拉雅烤猪串",
+     "nameEn": "Pork sekuwa",
+     "orig": "Sekuwa de Porco Himalaya",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 162,
+    "checked": "2026-12",
+    "topics": [
+     "ramen (27)",
+     "sushi (9)",
+     "cozy atmosphere (6)",
+     "gyozas (8)",
+     "bao buns (6)",
+     "poke bowl (7)",
+     "momo (6)",
+     "okonomiyaki (2)",
+     "himalayan touch (2)",
+     "Pad thai (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Himalaya%20Sushi%20%26%20Asian%20Food%20R.%20Conselheiro%20Bivar%2022%2C%208000-255%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Himalaya%20Sushi%20%26%20Asian%20Food"
+   },
+   "dishesTopic": [
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "寿司",
+     "nameEn": "Sushi",
+     "must": true
+    },
+    {
+     "name": "刈包",
+     "nameEn": "Bao buns",
+     "must": false
+    },
+    {
+     "name": "波奇饭",
+     "nameEn": "Poke bowl",
+     "must": false
+    },
+    {
+     "name": "大阪烧",
+     "nameEn": "Okonomiyaki",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：拉面、寿司、刈包",
+    "Google reviewers often mention: Ramen, Sushi, Bao buns"
+   ]
+  },
+  {
+   "id": "sushi-ya-fusion",
+   "name": "Sushi ya fusion",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "R. Jose Estevao 13, 8000-378 Faro, Portugal",
+   "lat": 37.0174306,
+   "lng": -7.933875,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "寿司自助",
+     "nameEn": "Sushi buffet",
+     "orig": "Buffet de Sushi",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "天妇罗",
+     "nameEn": "Tempura",
+     "orig": "Tempura Louge",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "融合寿司拼盘",
+     "nameEn": "Fusion sushi platter",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自助餐",
+     "nameEn": "Buffet",
+     "orig": "Self Service Buffet",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 799,
+    "checked": "2026-12",
+    "topics": [
+     "Sushi buffet (6)",
+     "fusion sushi (4)",
+     "sangria (3)",
+     "salmon tartare (2)",
+     "all-you-can-eat buffet (2)",
+     "pork ramen (2)",
+     "gyozas (3)",
+     "sushi quality (5)",
+     "welcoming staff (4)",
+     "friendly waitress (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sushi%20ya%20fusion%20R.%20Jose%20Estevao%2013%2C%208000-378%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Sushi%20ya%20fusion"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.4 分（799 条评价）",
+    "Google 4.4 (799 reviews)"
+   ]
+  },
+  {
+   "id": "mo-na-massa-salgados",
+   "name": "Mão Na Massa Salgados",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "巴西菜",
+   "address": "R. Infante Dom Henrique 63, 8000-363 Faro, Portugal",
+   "lat": 37.019542,
+   "lng": -7.9378331,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "吉事果",
+     "nameEn": "Churros",
+     "must": true
+    },
+    {
+     "name": "巴西奶酪球",
+     "nameEn": "Cheese balls",
+     "orig": "Bolinhas de Queijo",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巴西炸饼",
+     "nameEn": "Pastel",
+     "orig": "Pastel Paulista",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "香肠可乐饼",
+     "nameEn": "Alheira croquettes",
+     "orig": "Croquetes de Alheira",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Brazilian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 665,
+    "checked": "2026-12",
+    "topics": [
+     "savory snacks (63)",
+     "churros (26)",
+     "family atmosphere (19)",
+     "real Catupiry (12)",
+     "pastel (69)",
+     "dulce de leche filling (6)",
+     "friendly owner (32)",
+     "pastels (21)",
+     "Brazilian pastel (4)",
+     "empadas (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=M%C3%A3o%20Na%20Massa%20Salgados%20R.%20Infante%20Dom%20Henrique%2063%2C%208000-363%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20M%C3%A3o%20Na%20Massa%20Salgados"
+   },
+   "dishesTopic": [
+    {
+     "name": "吉事果",
+     "nameEn": "Churros",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：吉事果",
+    "Google reviewers often mention: Churros"
+   ]
+  },
+  {
+   "id": "mani-s-mo-mo-restaurant",
+   "name": "Mani's mo:mo & restaurant",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "尼泊尔菜",
+   "address": "R. Capitao Mor nr 10, 8000-240 Faro, Portugal",
+   "lat": 37.0173888,
+   "lng": -7.9348329,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": true
+    },
+    {
+     "name": "羊肉扁豆饭套餐",
+     "nameEn": "Dal bhat with mutton",
+     "orig": "Dal Bhat Mutton",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "素炒面",
+     "nameEn": "Vegan chow mein",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "尼泊尔咖喱鸡",
+     "nameEn": "Nepali chicken curry",
+     "orig": "Nepali Style Chicken Curry",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸奶球配冰淇淋",
+     "nameEn": "Gulab jamun with ice cream",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Nepalese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1347,
+    "checked": "2026-12",
+    "topics": [
+     "dumplings (95)",
+     "vegan options (237)",
+     "outdoor seating (4)",
+     "appetizer platter (24)",
+     "vegan butter chicken (13)",
+     "pani puri (25)",
+     "shrimp curry (10)",
+     "momo soup (7)",
+     "chana masala (7)",
+     "jhol momos (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mani%27s%20mo%3Amo%20%26%20restaurant%20R.%20Capitao%20Mor%20nr%2010%2C%208000-240%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Mani%27s%20mo%3Amo%20%26%20restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "饺子 / 丸子",
+     "nameEn": "Dumplings",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：饺子 / 丸子",
+    "Google reviewers often mention: Dumplings"
+   ]
+  },
+  {
+   "id": "my-omeu-homemade-fresh-pasta",
+   "name": "My'oMeu : Homemade, Fresh Pasta and Pierogi, Restaurant in Faro",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "欧陆菜",
+   "address": "R. Conselheiro Sebastiao Teles 8, 8000-363 Faro, Portugal",
+   "lat": 37.0191893,
+   "lng": -7.9381593,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "波兰饺子",
+     "nameEn": "Pierogi",
+     "must": true
+    },
+    {
+     "name": "土豆奶酪饺子",
+     "nameEn": "Potato and cheese pierogi",
+     "orig": "Potato and Cheese Pierogi with Con",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤南瓜酱水管面",
+     "nameEn": "Rigatoni with pumpkin",
+     "orig": "Roasted Pumpkin Sauce Rigatoni",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蛤蜊细扁面",
+     "nameEn": "Linguine with clams",
+     "orig": "Clams Linguine Linguine",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "大虾",
+     "nameEn": "Prawns",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "European",
+    "note": null,
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1364,
+    "checked": "2026-12",
+    "topics": [
+     "pierogi (105)",
+     "cacio e pepe (15)",
+     "outdoor seating (4)",
+     "polish food (112)",
+     "oscypek (11)",
+     "octopus pasta (11)",
+     "truffle sauce (11)",
+     "homemade pasta (12)",
+     "cash only (11)",
+     "sauerkraut pierogi (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=My%27oMeu%20%3A%20Homemade%2C%20Fresh%20Pasta%20and%20Pierogi%2C%20Restaurant%20in%20Faro%20R.%20Conselheiro%20Sebastiao%20Teles%208%2C%208000-363%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20My%27oMeu%20%3A%20Homemade%2C%20Fresh%20Pasta%20and%20Pierogi%2C%20Restaurant%20in%20Faro"
+   },
+   "dishesTopic": [
+    {
+     "name": "波兰饺子",
+     "nameEn": "Pierogi",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：波兰饺子",
+    "Google reviewers often mention: Pierogi"
+   ]
+  },
+  {
+   "id": "bd-kebab-and-pizza",
+   "name": "BD KEBAB AND PIZZA",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "清真餐厅",
+   "address": "R. Vasco da Gama 44, 8000-442 Faro, Portugal",
+   "lat": 37.0169948,
+   "lng": -7.9325536,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner",
+     "must": true
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": true
+    },
+    {
+     "name": "烤肉盒饭",
+     "nameEn": "Döner box",
+     "orig": "Doner Box",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉香饭",
+     "nameEn": "Chicken Biryani",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鱼肉汉堡",
+     "nameEn": "Fish burger",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉盘",
+     "nameEn": "Kebab plate",
+     "orig": "Kebab Prato",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Halal",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 942,
+    "checked": "2026-12",
+    "topics": [
+     "doner (31)",
+     "durum kebab (16)",
+     "outdoor seating (4)",
+     "falafel (16)",
+     "kebab pizza (6)",
+     "big portions (14)",
+     "portuguese burger (2)",
+     "vegan pizza (2)",
+     "bbq chicken pizza (2)",
+     "Doner (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=BD%20KEBAB%20AND%20PIZZA%20R.%20Vasco%20da%20Gama%2044%2C%208000-442%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20BD%20KEBAB%20AND%20PIZZA"
+   },
+   "dishesTopic": [
+    {
+     "name": "旋转烤肉 Döner",
+     "nameEn": "Doner",
+     "must": true
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": true
+    },
+    {
+     "name": "纯素披萨",
+     "nameEn": "Vegan pizza",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：旋转烤肉 Döner、炸鹰嘴豆丸 Falafel、纯素披萨",
+    "Google reviewers often mention: Doner, Falafel, Vegan pizza"
+   ]
+  },
+  {
+   "id": "namastey",
+   "name": "Namastey",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "印度菜",
+   "address": "R. 1º de Maio 13, 8000-411 Faro, Portugal",
+   "lat": 37.0169144,
+   "lng": -7.9345847,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "蒜香烤饼",
+     "nameEn": "Garlic naan",
+     "must": true
+    },
+    {
+     "name": "鸡肉香饭",
+     "nameEn": "Chicken Biryani",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蔬菜香饭",
+     "nameEn": "Vegetable Biryani",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "唐杜里拼盘",
+     "nameEn": "Tandoori mix",
+     "orig": "Mix Tandoori",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "菠菜奶酪",
+     "nameEn": "Palak Paneer",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Indian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 3312,
+    "checked": "2026-12",
+    "topics": [
+     "Garlic naan (51)",
+     "palak chaat (26)",
+     "outdoor seating (6)",
+     "green onion (71)",
+     "crispy spinach (13)",
+     "mango chicken (9)",
+     "Dal makhani (12)",
+     "lamb rogan josh (8)",
+     "welcoming staff (84)",
+     "prawn pakora (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Namastey%20R.%201%C2%BA%20de%20Maio%2013%2C%208000-411%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Namastey"
+   },
+   "dishesTopic": [
+    {
+     "name": "蒜香烤饼",
+     "nameEn": "Garlic naan",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：蒜香烤饼",
+    "Google reviewers often mention: Garlic naan"
+   ]
+  },
+  {
+   "id": "vida-leve-vegetariano",
+   "name": "VIDA LEVE VEGETARIANO",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "素食餐厅",
+   "address": "R. Baptista Lopes 19, 8000-225 Faro, Portugal",
+   "lat": 37.0173032,
+   "lng": -7.9325044,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "沙拉",
+     "nameEn": "Salads",
+     "must": true
+    },
+    {
+     "name": "纯素自助",
+     "nameEn": "Vegan buffet",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "汤",
+     "nameEn": "Soup",
+     "orig": "Sopa",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "素椰子冰淇淋",
+     "nameEn": "Coconut gelato",
+     "orig": "Vegan Coconut Gelato",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "套餐",
+     "nameEn": "Plates",
+     "orig": "Meal Plates",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vegetarian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 392,
+    "checked": "2026-12",
+    "topics": [
+     "buffet (101)",
+     "Vegan Buffet (15)",
+     "kombucha (4)",
+     "juice of the day (5)",
+     "fresh food (29)",
+     "salads (17)",
+     "couscous (5)",
+     "all-you-can-eat buffet (2)",
+     "home-cooked food (14)",
+     "vegetarian canteen (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=VIDA%20LEVE%20VEGETARIANO%20R.%20Baptista%20Lopes%2019%2C%208000-225%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20VIDA%20LEVE%20VEGETARIANO"
+   },
+   "dishesTopic": [
+    {
+     "name": "沙拉",
+     "nameEn": "Salads",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：沙拉",
+    "Google reviewers often mention: Salads"
+   ]
+  },
+  {
+   "id": "social-vinhos-petiscos-faro",
+   "name": "SOCIAL. Vinhos & Petiscos FARO",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Tapas",
+   "address": "Tv. dos Arcos 7, 8000-470 Faro, Portugal",
+   "lat": 37.0171125,
+   "lng": -7.9353672,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "分享拼盘",
+     "nameEn": "Sharing board",
+     "orig": "Tabua Social Social Board",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "冷切奶酪拼盘",
+     "nameEn": "Cured meat and cheese board",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉粒配蔬菜",
+     "nameEn": "Beef cubes with vegetables",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "红薯片",
+     "nameEn": "Sweet potato crisps",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Tapas",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 332,
+    "checked": "2026-12",
+    "topics": [
+     "woodpecker (9)",
+     "prawn ceviche (4)",
+     "outdoor seating (3)",
+     "charcuterie board (3)",
+     "duck spring rolls (2)",
+     "wine bar (5)",
+     "wine cellar (2)",
+     "goat cheese (2)",
+     "snacks (2)",
+     "wine tasting (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=SOCIAL.%20Vinhos%20%26%20Petiscos%20FARO%20Tv.%20dos%20Arcos%207%2C%208000-470%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20SOCIAL.%20Vinhos%20%26%20Petiscos%20FARO"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（332 条评价）",
+    "Google 4.9 (332 reviews)"
+   ]
+  },
+  {
+   "id": "melbourne-lane-cafe",
+   "name": "Melbourne Lane Cafe",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "R. Manuel Belmarço 6, 8000-390 Faro, Portugal",
+   "lat": 37.014854,
+   "lng": -7.932972,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "葡式蛋挞",
+     "nameEn": "Pastel de nata",
+     "must": true
+    },
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": true
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": false
+    },
+    {
+     "name": "红薯条",
+     "nameEn": "Sweet potato fries",
+     "must": false
+    },
+    {
+     "name": "拿铁配蛋挞",
+     "nameEn": "Latte with egg tart",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "燕麦馥芮白",
+     "nameEn": "Oat flat white",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 869,
+    "checked": "2026-12",
+    "topics": [
+     "pastel de nata (21)",
+     "wraps (34)",
+     "outdoor seating (11)",
+     "banoffee pie (10)",
+     "Aussie iced coffee (9)",
+     "flat white (18)",
+     "salmon bagel (9)",
+     "welcoming staff (28)",
+     "matcha (10)",
+     "sweet potato fries (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Melbourne%20Lane%20Cafe%20R.%20Manuel%20Belmar%C3%A7o%206%2C%208000-390%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Melbourne%20Lane%20Cafe"
+   },
+   "dishesTopic": [
+    {
+     "name": "葡式蛋挞",
+     "nameEn": "Pastel de nata",
+     "must": true
+    },
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": true
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": false
+    },
+    {
+     "name": "红薯条",
+     "nameEn": "Sweet potato fries",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：葡式蛋挞、Flat White、抹茶",
+    "Google reviewers often mention: Pastel de nata, Flat white, Matcha"
+   ]
+  },
+  {
+   "id": "havana-rolls",
+   "name": "Havana Rolls",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "甜点店",
+   "address": "R. Aboim Ascensao 49, 8000-131 Faro, Portugal",
+   "lat": 37.0214303,
+   "lng": -7.9357138,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon rolls",
+     "must": true
+    },
+    {
+     "name": "柠檬水",
+     "nameEn": "Lemonade",
+     "must": false
+    },
+    {
+     "name": "焦糖饼干肉桂卷",
+     "nameEn": "Biscoff cinnamon roll",
+     "orig": "Cinnamon Roll Biscoff",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "健达肉桂卷",
+     "nameEn": "Kinder cinnamon roll",
+     "orig": "Cinnamon Roll Kinder Bueno",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "奶油肉桂卷",
+     "nameEn": "Cinnamon roll with cream",
+     "orig": "Cinnamon Roll with Cream Topping",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "红丝绒肉桂卷",
+     "nameEn": "Red velvet cinnamon roll",
+     "orig": "Cinnamon Roll Red Velvet",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pastry shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 261,
+    "checked": "2026-12",
+    "topics": [
+     "cinnamon rolls (43)",
+     "Tres leches (5)",
+     "savory rolls (6)",
+     "pistachio (13)",
+     "savory snacks (14)",
+     "pleasant space (20)",
+     "sweet rolls (4)",
+     "fresh rolls (2)",
+     "lemonade (3)",
+     "milkshakes (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Havana%20Rolls%20R.%20Aboim%20Ascensao%2049%2C%208000-131%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Havana%20Rolls"
+   },
+   "dishesTopic": [
+    {
+     "name": "肉桂卷",
+     "nameEn": "Cinnamon rolls",
+     "must": true
+    },
+    {
+     "name": "柠檬水",
+     "nameEn": "Lemonade",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：肉桂卷、柠檬水",
+    "Google reviewers often mention: Cinnamon rolls, Lemonade"
+   ]
+  },
+  {
+   "id": "vanilla-faro",
+   "name": "Vanilla Faro",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "Sundae restaurant",
+   "address": "R. Conselheiro Bivar 58, 8000-255 Faro, Portugal",
+   "lat": 37.0174424,
+   "lng": -7.9360587,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "开心果可颂",
+     "nameEn": "Pistachio croissant",
+     "must": true
+    },
+    {
+     "name": "意式冰淇淋",
+     "nameEn": "Gelato",
+     "must": true
+    },
+    {
+     "name": "煎蛋卷",
+     "nameEn": "Omelette",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "英式早餐",
+     "nameEn": "English Breakfast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鲜榨橙汁",
+     "nameEn": "Fresh orange juice",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "葡式蛋挞",
+     "nameEn": "Pastel de nata",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sundae",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1335,
+    "checked": "2026-12",
+    "topics": [
+     "pistachio croissant (90)",
+     "gelato (110)",
+     "outdoor seating (5)",
+     "pastel de nata (13)",
+     "crepes (39)",
+     "artisanal ice cream (12)",
+     "friendly staff (195)",
+     "hazelnut ice cream (6)",
+     "Passion fruit flavor (4)",
+     "piadina (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Vanilla%20Faro%20R.%20Conselheiro%20Bivar%2058%2C%208000-255%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Vanilla%20Faro"
+   },
+   "dishesTopic": [
+    {
+     "name": "开心果可颂",
+     "nameEn": "Pistachio croissant",
+     "must": true
+    },
+    {
+     "name": "意式冰淇淋",
+     "nameEn": "Gelato",
+     "must": true
+    },
+    {
+     "name": "葡式蛋挞",
+     "nameEn": "Pastel de nata",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：开心果可颂、意式冰淇淋、葡式蛋挞",
+    "Google reviewers often mention: Pistachio croissant, Gelato, Pastel de nata"
+   ]
+  },
+  {
+   "id": "ponto-expresso",
+   "name": "Ponto Expresso",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "R. Alexandre Herculano 2, 8000-269 Faro, Portugal",
+   "lat": 37.0146605,
+   "lng": -7.9328732,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "葡式蛋挞",
+     "nameEn": "Pastel de nata",
+     "must": true
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": true
+    },
+    {
+     "name": "番茄奶酪三明治",
+     "nameEn": "Cheese and tomato toastie",
+     "orig": "Cheese N'Tomato",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "沙拉煎蛋卷",
+     "nameEn": "Omelette with salad",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉烤三明治",
+     "nameEn": "Chicken toastie",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "马苏里拉青酱三明治",
+     "nameEn": "Mozzarella and pesto",
+     "orig": "Mozzarella N'pesto",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1313,
+    "checked": "2026-12",
+    "topics": [
+     "pastel de nata (77)",
+     "bifana (80)",
+     "outdoor seating (29)",
+     "toasts (71)",
+     "terrace (40)",
+     "people watching (4)",
+     "sandwiches (45)",
+     "toasties (16)",
+     "sangria (8)",
+     "tuna toast (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ponto%20Expresso%20R.%20Alexandre%20Herculano%202%2C%208000-269%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Ponto%20Expresso"
+   },
+   "dishesTopic": [
+    {
+     "name": "葡式蛋挞",
+     "nameEn": "Pastel de nata",
+     "must": true
+    },
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：葡式蛋挞、三明治",
+    "Google reviewers often mention: Pastel de nata, Sandwiches"
+   ]
+  },
+  {
+   "id": "bound-cookies",
+   "name": "Bound. Cookies",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "甜点店",
+   "address": "Tv. Castilho 37, 8000-245 Faro, Portugal",
+   "lat": 37.0153483,
+   "lng": -7.9326956,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "曲奇",
+     "nameEn": "Cookies",
+     "must": true
+    },
+    {
+     "name": "阿尔加维曲奇",
+     "nameEn": "Algarve cookie",
+     "orig": "Cookie Algarvia",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "柠檬水",
+     "nameEn": "Lemonade",
+     "must": false
+    },
+    {
+     "name": "奥利奥曲奇",
+     "nameEn": "Cookies and cream cookie",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "红丝绒曲奇",
+     "nameEn": "Red velvet cookie",
+     "orig": "Red Velvet Cookie with Cream",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力曲奇",
+     "nameEn": "Chocolate chip cookie",
+     "orig": "Chocolate Chip Cookie in Bag",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pastry shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 200,
+    "checked": "2026-12",
+    "topics": [
+     "cookies (70)",
+     "biscoff cookie (4)",
+     "Kinder Bueno (4)",
+     "peanut butter cookie (4)",
+     "red velvet (7)",
+     "coconut cookie (3)",
+     "crunchy outside (5)",
+     "lemonade (7)",
+     "KitKat cookie (2)",
+     "artisanal cookie (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bound.%20Cookies%20Tv.%20Castilho%2037%2C%208000-245%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Bound.%20Cookies"
+   },
+   "dishesTopic": [
+    {
+     "name": "曲奇",
+     "nameEn": "Cookies",
+     "must": true
+    },
+    {
+     "name": "柠檬水",
+     "nameEn": "Lemonade",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：曲奇、柠檬水",
+    "Google reviewers often mention: Cookies, Lemonade"
+   ]
+  },
+  {
+   "id": "da-nazar",
+   "name": "Á da Nazaré",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "R. Francisco Barreto 17, 8000-344 Faro, Portugal",
+   "lat": 37.0190775,
+   "lng": -7.9375362,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "葡式蛋挞",
+     "nameEn": "Pastel de nata",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    },
+    {
+     "name": "火腿奶酪烤三明治",
+     "nameEn": "Toasted Ham and Cheese Sandwich",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "火腿奶酪吐司",
+     "nameEn": "Ham and cheese toast",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "意式浓缩",
+     "nameEn": "Espresso",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 187,
+    "checked": "2026-12",
+    "topics": [
+     "pastel de nata (27)",
+     "fresh orange juice (20)",
+     "toast (42)",
+     "cash only (7)",
+     "toasted ham and cheese sandwich (3)",
+     "cappuccino (8)",
+     "toasties (3)",
+     "local cafe (8)",
+     "friendly owner (7)",
+     "authentic place (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=%C3%81%20da%20Nazar%C3%A9%20R.%20Francisco%20Barreto%2017%2C%208000-344%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20%C3%81%20da%20Nazar%C3%A9"
+   },
+   "dishesTopic": [
+    {
+     "name": "葡式蛋挞",
+     "nameEn": "Pastel de nata",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：葡式蛋挞、卡布奇诺",
+    "Google reviewers often mention: Pastel de nata, Cappuccino"
+   ]
+  },
+  {
+   "id": "faisca-henriques-pastry-shop",
+   "name": "Faisca & Henriques pastry shop",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "甜点店",
+   "address": "Rua Brites de Almeida nº27, 8000-234 Faro, Portugal",
+   "lat": 37.0152892,
+   "lng": -7.9304481,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "葡式蛋挞",
+     "nameEn": "Pastel de nata",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    },
+    {
+     "name": "蛋黄奶油甜甜圈",
+     "nameEn": "Bola de Berlim",
+     "orig": "Bolas de Berlim Com Creme de Ovos",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "水果挞",
+     "nameEn": "Fruit tart",
+     "orig": "Tarte Frutas",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "地方糕点",
+     "nameEn": "Regional cakes",
+     "orig": "Bolos Regionais",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": "只收现金",
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pastry shop",
+    "note": null,
+    "warn": "Cash only",
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 278,
+    "checked": "2026-12",
+    "topics": [
+     "pastel de nata (19)",
+     "Berliner donuts (26)",
+     "fresh cake (7)",
+     "regional cakes (5)",
+     "croissants (8)",
+     "cash only (4)",
+     "custom cakes (4)",
+     "birthday cakes (2)",
+     "sweet egg cream (4)",
+     "portuguese sweets (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Faisca%20%26%20Henriques%20pastry%20shop%20Rua%20Brites%20de%20Almeida%20n%C2%BA27%2C%208000-234%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Faisca%20%26%20Henriques%20pastry%20shop"
+   },
+   "dishesTopic": [
+    {
+     "name": "葡式蛋挞",
+     "nameEn": "Pastel de nata",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：葡式蛋挞、可颂",
+    "Google reviewers often mention: Pastel de nata, Croissants"
+   ]
+  },
+  {
+   "id": "3hb-faro",
+   "name": "3HB Faro",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "餐厅",
+   "address": "R. Vasco da Gama 33 Rooftop, 8000-442 Faro, Portugal",
+   "lat": 37.0169127,
+   "lng": -7.932579,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.9 分（1,134 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google 4.9 (1,134 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1134,
+    "checked": "2026-12",
+    "topics": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=3HB%20Faro%20R.%20Vasco%20da%20Gama%2033%20Rooftop%2C%208000-442%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%203HB%20Faro"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（1,134 条评价）",
+    "Google 4.9 (1,134 reviews)"
+   ]
+  },
+  {
+   "id": "inverso-cocktail-bar-portugu",
+   "name": "Inverso - Cocktail Bar & Portuguese Food",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "R. do Prior 17, 8000-250 Faro, Portugal",
+   "lat": 37.0172004,
+   "lng": -7.9353069,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌鸡尾酒",
+     "nameEn": "Cocktail",
+     "orig": "Craft Cocktail with Leaf Garnish",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸春卷",
+     "nameEn": "Fried Spring Rolls",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "竹荚鱼",
+     "nameEn": "Horse mackerel",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 379,
+    "checked": "2026-12",
+    "topics": [
+     "original cocktails (27)",
+     "cocktail stories (6)",
+     "innovative concept (8)",
+     "hand gesture ordering (3)",
+     "passionate staff (9)",
+     "Whisky Sour (2)",
+     "cacharoletes (2)",
+     "mocktails (6)",
+     "delicious tapas (2)",
+     "spicy cocktail (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Inverso%20-%20Cocktail%20Bar%20%26%20Portuguese%20Food%20R.%20do%20Prior%2017%2C%208000-250%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Inverso%20-%20Cocktail%20Bar%20%26%20Portuguese%20Food"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（379 条评价）",
+    "Google 4.9 (379 reviews)"
+   ]
+  },
+  {
+   "id": "game-over-eat-drink-n-play-r",
+   "name": "GAME OVER \"Eat, Drink n Play\" (Restaurant / Cocktail Bar)",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "R. do Montepio 28, 8000-410 Faro, Portugal",
+   "lat": 37.0154492,
+   "lng": -7.9332651,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "烈酒",
+     "nameEn": "Shots",
+     "orig": "Premium & Shots",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "主题鸡尾酒",
+     "nameEn": "Themed cocktails",
+     "orig": "Kirby Cocktail & Megaman Cocktail",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "桑格利亚酒",
+     "nameEn": "Sangria",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 608,
+    "checked": "2026-12",
+    "topics": [
+     "board games (36)",
+     "escape room (47)",
+     "arcade (15)",
+     "retro games (16)",
+     "karaoke (22)",
+     "PlayStation (11)",
+     "Guitar Hero (6)",
+     "cocktail of the day (3)",
+     "board game bar (3)",
+     "video games (23)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=GAME%20OVER%20%22Eat%2C%20Drink%20n%20Play%22%20%28Restaurant%20/%20Cocktail%20Bar%29%20R.%20do%20Montepio%2028%2C%208000-410%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20GAME%20OVER%20%22Eat%2C%20Drink%20n%20Play%22%20%28Restaurant%20/%20Cocktail%20Bar%29"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（608 条评价）",
+    "Google 4.8 (608 reviews)"
+   ]
+  },
+  {
+   "id": "lab-terrace-sunset-bar",
+   "name": "LAB Terrace - Sunset Bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "R. Cmte. Francisco Manuel, 8000-250 Faro, Portugal",
+   "lat": 37.0132043,
+   "lng": -7.9361186,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "阿佩罗橙光",
+     "nameEn": "Aperol Spritz",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金汤力",
+     "nameEn": "Gin Tonic",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "桑格利亚与金汤力",
+     "nameEn": "Sangria and gin tonic",
+     "orig": "Sangria & Gin and Tonic",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "阿佩罗配牛油果酱",
+     "nameEn": "Aperol spritz with guacamole",
+     "orig": "Aperol Spritz Guacamole and Chips",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1212,
+    "checked": "2026-12",
+    "topics": [
+     "sunset views (204)",
+     "sunset bar (5)",
+     "view of Ria Formosa (17)",
+     "rooftop bar (12)",
+     "magnificent view (15)",
+     "terrace (23)",
+     "sea views (3)",
+     "caipirinha (6)",
+     "view of the estuary (3)",
+     "friendly staff (86)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=LAB%20Terrace%20-%20Sunset%20Bar%20R.%20Cmte.%20Francisco%20Manuel%2C%208000-250%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20LAB%20Terrace%20-%20Sunset%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（1,212 条评价）",
+    "Google 4.7 (1,212 reviews)"
+   ]
+  },
+  {
+   "id": "epicur-wine-boutique-food",
+   "name": "Epicur Wine Boutique & Food",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "葡萄酒吧",
+   "address": "R. Alexandre Herculano 22A, 8000-204 Faro, Portugal",
+   "lat": 37.0148526,
+   "lng": -7.9322507,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "品酒组合",
+     "nameEn": "Wine flight",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "塔可",
+     "nameEn": "Taco",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "泡菜小菜",
+     "nameEn": "Kimchi",
+     "orig": "Kimchi Appetiser",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛里脊",
+     "nameEn": "Fillet of beef",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Wine bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 489,
+    "checked": "2026-12",
+    "topics": [
+     "portuguese wines (15)",
+     "tasting menu (11)",
+     "wine pairing (25)",
+     "Tuna Tartare (2)",
+     "wine shop (4)",
+     "pani puri (2)",
+     "cheese board (5)",
+     "pork belly tacos (2)",
+     "tapas (20)",
+     "wine advice (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Epicur%20Wine%20Boutique%20%26%20Food%20R.%20Alexandre%20Herculano%2022A%2C%208000-204%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Epicur%20Wine%20Boutique%20%26%20Food"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：品鉴套餐、Tapas",
+    "Google reviewers often mention: Tasting menu, Tapas"
+   ]
+  },
+  {
+   "id": "varandas-bar",
+   "name": "Varandas Bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "R. do Albergue 14, 8000-202 Faro, Portugal",
+   "lat": 37.0144933,
+   "lng": -7.9338501,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "咸焦糖",
+     "nameEn": "Salted Caramel",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "经典鸡尾酒",
+     "nameEn": "Classic cocktails",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "玛格丽特",
+     "nameEn": "Margarita",
+     "orig": "Margarita Theme Week Classic and M",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "夜间鸡尾酒",
+     "nameEn": "Cocktails",
+     "orig": "Cocktails at Night",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 373,
+    "checked": "2026-12",
+    "topics": [
+     "rooftop (30)",
+     "custom cocktails (5)",
+     "original cocktails (3)",
+     "terrace (7)",
+     "inventive drinks (4)",
+     "bars in Faro (2)",
+     "friendly staff (67)",
+     "welcoming staff (7)",
+     "playlist (2)",
+     "competent staff (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Varandas%20Bar%20R.%20do%20Albergue%2014%2C%208000-202%20Faro%2C%20Portugal"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E6%B3%95%E9%B2%81%20Varandas%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（373 条评价）",
+    "Google 4.8 (373 reviews)"
+   ]
+  }
+ ]
+}
