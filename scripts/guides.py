@@ -442,6 +442,11 @@ D = {
  'ulsterfry': ('阿尔斯特早餐 Ulster Fry', 'Ulster fry', '🍳', '北爱尔兰全套早餐，加苏打面包和土豆饼。', 'Full breakfast with soda farl and potato bread.', ['ulster fry', 'fry', 'soda bread', 'soda farl', 'potato bread', 'breakfast', '早餐']),
  'rogal': ('圣马丁牛角包 Rogal', 'St. Martin croissant', '🥐', '波兹南特产，白罂粟籽杏仁馅的大牛角包。', "Poznań's white-poppy-seed croissant.", ['rogal', 'rogale', 'croissant', '牛角包', '可颂']),
  'gzik': ('土豆配洋葱奶酪 Pyry z gzikiem', 'Pyry z gzikiem', '🥔', '波兹南家常菜：带皮土豆配洋葱香葱拌的鲜奶酪。', 'Jacket potatoes with quark, onion and chives.', ['gzik', 'pyry', 'pyra', 'szare kluski', '土豆']),
+ 'fabada': ('阿斯图里亚斯豆子炖肉 Fabada', 'Fabada & cachopo', '🫘', '白豆配血肠、腊肠和五花肉慢炖；另有巨型夹芝士炸肉排 cachopo。', 'White beans with morcilla and chorizo; cheese-stuffed cachopo.', ['fabada', 'cachopo', 'fabes', 'asturian', 'asturiana', '豆']),
+ 'sidra': ('阿斯图里亚斯苹果酒 Sidra', 'Asturian cider', '🍏', '酒馆服务员高举酒瓶倒酒，让苹果酒起泡。', 'Natural cider poured from high above the head.', ['sidra', 'sidrería', 'sidreria', 'cider', '苹果酒']),
+ 'chistorra': ('纳瓦拉细香肠 Chistorra', 'Chistorra & Navarre fare', '🌭', '纳瓦拉的细红椒香肠，常做小吃；还有春季蔬菜和红椒。', 'Thin paprika sausage, piquillo peppers and Navarre veg.', ['chistorra', 'piquillo', 'pimientos', 'menestra', 'cordero', '香肠']),
+ 'worstenbrood': ('布拉班特香肠面包 Worstenbrood', 'Brabant sausage roll', '🌭', '北布拉班特特产：面包裹调味肉馅烤成。', 'Bread roll baked around spiced minced meat.', ['worstenbrood', 'saucijzenbroodje', 'brabant', 'brabants', '香肠面包']),
+ 'kasnudeln': ('克恩顿奶酪饺 Kasnudeln', 'Kärntner Kasnudeln', '🥟', '包着鲜奶酪、土豆和薄荷的手捏大饺子，配焦黄油。', 'Hand-crimped dumplings of quark, potato and mint.', ['kasnudel', 'kärntner', 'karntner', 'nudeln', 'reindling', '饺']),
  'tordelli': ('卢卡肉馅饺', 'Tordelli lucchesi', '🥟', '肉酱浇的卢卡大饺子。', 'Meat-filled pasta with ragù.', ['tordell', 'tortelli', '饺子']),
  'buccellato': ('茴香葡萄干面包', 'Buccellato', '🍞', '卢卡的环形甜面包。', 'Lucca\'s ring-shaped sweet bread.', ['buccellato', 'taddeucci']),
  'farro': ('斯佩尔特小麦汤', 'Farro soup', '🥣', '加尔法尼亚纳的斯佩尔特小麦汤。', 'Garfagnana spelt soup.', ['farro', 'zuppa di farro', 'spelt', 'garmugia']),
@@ -546,6 +551,8 @@ city('napoli', '披萨的故乡：那不勒斯披萨、炸披萨、贝壳酥和�
 city('bologna', '"胖子城"：饺子、肉酱宽面、摩德代拉和千层面。', 'La Grassa: tortellini, ragù, mortadella and lasagne.', ['tortellini', 'ragu', 'mortadella', 'lasagne', 'gelato', 'aperitivo'])
 city('torino', '都灵：小方饺、金枪鱼酱小牛肉、Bicerin 和巴罗洛。', 'Agnolotti, vitello tonnato, bicerin and Barolo.', ['agnolotti', 'vitellotonnato', 'bicerin', 'barolo', 'aperitivo', 'gelato'])
 city('verona', '罗密欧与朱丽叶的城市：阿玛罗尼烩饭和黄金面包。', 'Amarone risotto and pandoro.', ['amarone', 'pandoro', 'tiramisu', 'aperitivo', 'gelato'])
+city('padova', '大学城帕多瓦：开胃酒斯普里茨、小吃、提拉米苏和意式冰淇淋。', 'Spritz, cicchetti, tiramisù and gelato.', ['aperitivo', 'cicchetti', 'tiramisu', 'gelato'])
+city('como', '科莫湖：湖鱼、玉米糊、藏红花烩饭和冰淇淋。', 'Lake fish, polenta, saffron risotto and gelato.', ['fishlake', 'polenta', 'risottomilanese', 'gelato'])
 city('palermo', '西西里街头小吃之都：炸饭团、奶酪卷、鹰嘴豆饼和冰沙。', 'Arancine, cannoli, panelle and granita.', ['arancine', 'cannoli', 'panelle', 'pastasarde', 'granita', 'gelato'])
 city('cagliari', '撒丁岛首府：撒丁饺子、鱼子干意面、烤乳猪和蜂蜜奶酪饼。', 'Culurgiones, bottarga, porceddu and seadas.', ['culurgiones', 'bottarga', 'porceddu', 'seadas', 'gelato'])
 city('bergamo', '贝加莫：黄油鼠尾草饺子、玉米糊和小鸟蛋糕。', 'Casoncelli, polenta and polenta e osei.', ['casoncelli', 'polenta', 'polentaosei', 'aperitivo', 'gelato'])
@@ -576,11 +583,14 @@ city('toledo', '托莱多：番茄炖肉、杏仁糖、曼切戈奶酪和野味�
 city('alicante', '阿利坎特：各种米饭、牛轧糖、海鲜和小吃。', 'Rice dishes, turrón, seafood and tapas.', ['arroz_ali', 'turron', 'seafood_es', 'croquetas'])
 city('sansebastian', '米其林密度最高的城市之一：小吃、大牛排、烧焦芝士蛋糕。', 'Pintxos, txuleta and burnt cheesecake.', ['pintxos_es', 'txuleta', 'cheesecake_ss', 'bacalao', 'seafood_es'])
 city('bilbao', '巴斯克：小吃、蒜油鳕鱼和大牛排。', 'Basque pintxos, bacalao al pil-pil and txuleta.', ['pintxos_es', 'bacalao', 'txuleta', 'cheesecake_ss', 'croquetas'])
+city('oviedo', '阿斯图里亚斯首府：豆子炖肉、苹果酒、炸肉排和奶酪。', 'Fabada, cider, cachopo and cheese.', ['fabada', 'sidra', 'croquetas'])
+city('pamplona', '奔牛节之城：小吃、细香肠、红椒和羊肉。', 'Pintxos, chistorra, piquillos and lamb.', ['pintxos_es', 'chistorra', 'croquetas'])
 city('malaga', '太阳海岸：炭烤沙丁鱼串、炸小鱼和冷番茄汤。', 'Espetos, pescaíto frito and salmorejo.', ['espetos', 'pescaito', 'salmorejo', 'seafood_es', 'churros'])
 city('granada', '阿尔罕布拉宫脚下：点酒送小吃、冷汤和炖牛尾。', 'Free tapas, cold soups and oxtail.', ['freetapas', 'salmorejo', 'rabo', 'jamon', 'churros'])
 # Netherlands
 city('amsterdam', '运河城：炸肉丸、生鲱鱼、苹果派、印尼米饭桌和棕色咖啡馆。', 'Bitterballen, herring, apple pie, rijsttafel and brown cafés.', ['bitterballen', 'herring', 'appeltaart', 'pannenkoek', 'rijsttafel', 'brownbar'])
 city('rotterdam denhaag utrecht', '荷兰城市：炸肉丸、鲱鱼、松饼和焦糖华夫。', 'Bitterballen, herring, pancakes and stroopwafels.', ['bitterballen', 'herring', 'pannenkoek', 'stroopwafel', 'appeltaart', 'rijsttafel'])
+city('eindhoven', '设计之城：布拉班特香肠面包、炸肉丸和苹果派。', 'Worstenbrood, bitterballen and apple pie.', ['worstenbrood', 'bitterballen', 'appeltaart', 'brownbar'])
 city('haarlem groningen', '荷兰古城：炸肉丸、土豆泥配香肠、苹果派和棕色咖啡馆。', 'Bitterballen, stamppot, apple pie and brown cafés.', ['bitterballen', 'stamppot', 'appeltaart', 'brownbar', 'pannenkoek'])
 city('maastricht', '马斯特里赫特：林堡水果挞、酸肉炖、啤酒和法式风味。', 'Vlaai, zuurvlees and Burgundian Limburg.', ['vlaai', 'zuurvlees', 'frites', 'belgianbeer'])
 # Belgium
@@ -592,6 +602,7 @@ city('liege', '列日：珍珠糖华夫、列日肉丸、金酒和薯条。', 'L
 city('brugge', '中世纪水城：啤酒炖牛肉、青口、巧克力和华夫饼。', 'Flemish stew, mussels, chocolate and waffles.', ['carbonnade_be', 'moules_be', 'frites', 'chocolate_be', 'gaufre', 'belgianbeer'])
 # Switzerland
 city('zuerich', '苏黎世：奶油小牛肉、薯饼、奶酪火锅和巧克力。', 'Geschnetzeltes, rösti, fondue and chocolate.', ['geschnetzeltes', 'roesti', 'fondue_ch', 'chocolate_ch', 'luxemburgerli', 'bratwurst_ch'])
+city('stgallen', '圣加仑：烤香肠、薯饼、奶酪火锅和巧克力。', 'Bratwurst, rösti, fondue and chocolate.', ['bratwurst_ch', 'roesti', 'fondue_ch', 'chocolate_ch'])
 city('geneve', '日内瓦湖畔：湖鲈鱼柳、奶酪火锅和巧克力。', 'Lake perch, fondue and chocolate.', ['perch', 'fondue_ch', 'raclette_ch', 'chocolate_ch', 'roesti'])
 city('lausanne', '日内瓦湖北岸：湖鲈鱼柳、奶酪火锅、烤奶酪和巧克力。', 'Lake perch, fondue, raclette and chocolate.', ['perch', 'fondue_ch', 'raclette_ch', 'chocolate_ch'])
 city('basel', '巴塞尔：面粉汤、奶酪火锅和薯饼。', 'Mehlsuppe, fondue and rösti.', ['mehlsuppe', 'fondue_ch', 'roesti', 'chocolate_ch', 'bratwurst_ch'])
@@ -603,6 +614,7 @@ city('wien', '咖啡馆之城：维也纳炸小牛排、清炖牛肉、萨赫蛋
 city('salzburg', '莫扎特故乡：萨尔茨堡舒芙蕾、莫扎特球、炸小牛排和啤酒。', 'Nockerl, Mozartkugeln, schnitzel and beer.', ['nockerl', 'mozartkugel', 'wienerschnitzel', 'kaiserschmarrn', 'strudel'])
 city('innsbruck', '阿尔卑斯山城：蒂罗尔丸子、奶酪面疙瘩、烟熏火腿和皇帝松饼。', 'Knödel, Kässpätzle, Speck and Kaiserschmarrn.', ['knoedel', 'kaesespaetzle_at', 'speck', 'kaiserschmarrn', 'wienerschnitzel'])
 city('graz', '施蒂利亚：炸鸡、南瓜籽油、炸小牛排和葡萄酒。', 'Backhendl, pumpkin-seed oil, schnitzel and wine.', ['backhendl', 'kuerbiskernoel', 'wienerschnitzel', 'heuriger', 'strudel'])
+city('klagenfurt', '沃尔特湖畔：奶酪饺、炸小牛排、湖鱼和苹果卷。', 'Kasnudeln, schnitzel, lake fish and strudel.', ['kasnudeln', 'wienerschnitzel', 'fishlake', 'strudel'])
 city('linz', '林茨：林茨挞、炸小牛排、面包丸子和啤酒馆。', 'Linzer Torte, schnitzel, dumplings and beer halls.', ['linzer', 'wienerschnitzel', 'knoedel', 'strudel'])
 
 # Portugal / Czechia / Hungary / Denmark

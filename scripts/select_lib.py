@@ -105,6 +105,8 @@ for _id, (_zh, _en, _lat, _lng, _r, _plz, _st, _cap, _slugs) in _NEW_FR.items():
 # ---- more countries (same tuple format; postcode ranges use that country's digit count, see POSTCODE_DIGITS) ----
 _NEW_MORE = {
  'IT': {
+  'padova': ('帕多瓦', 'Padua', 45.4064, 11.8768, 4, [(35121, 35143)], 'VEN', 40, ['veneto/padova']),
+  'como': ('科莫', 'Como', 45.8081, 9.0852, 4, [(22100, 22100)], 'LOM', 40, ['lombardia/como']),
   'roma': ('罗马', 'Rome', 41.8986, 12.4769, 7, [(118, 199)], 'LAZ', 150, ['lazio/roma']),
   'milano': ('米兰', 'Milan', 45.4642, 9.1900, 6, [(20121, 20162)], 'LOM', 100, ['lombardia/milano']),
   'firenze': ('佛罗伦萨', 'Florence', 43.7696, 11.2558, 5, [(50121, 50145)], 'TOS', 80, ['toscana/firenze']),
@@ -130,6 +132,8 @@ _NEW_MORE = {
   'bari': ('巴里', 'Bari', 41.1253, 16.8667, 4, [(70121, 70132)], 'PUG', 50, ['puglia/bari']),
  },
  'ES': {
+  'oviedo': ('奥维耶多', 'Oviedo', 43.3614, -5.8494, 4, [(33001, 33013)], 'AST', 40, ['principado-de-asturias/oviedo']),
+  'pamplona': ('潘普洛纳', 'Pamplona', 42.8125, -1.6458, 4, [(31001, 31016)], 'NAV', 40, ['comunidad-foral-de-navarra/pamplona']),
   'madrid': ('马德里', 'Madrid', 40.4168, -3.7038, 7, [(28001, 28055)], 'MAD', 150, ['comunidad-de-madrid/madrid']),
   'barcelona': ('巴塞罗那', 'Barcelona', 41.3874, 2.1686, 6, [(8001, 8042)], 'CAT', 150, ['catalunya/barcelona']),
   'sevilla': ('塞维利亚', 'Seville', 37.3891, -5.9845, 5, [(41001, 41020)], 'AND', 60, ['andalucia/sevilla']),
@@ -148,6 +152,7 @@ _NEW_MORE = {
   'granada': ('格拉纳达', 'Granada', 37.1773, -3.5986, 4, [(18001, 18015)], 'AND', 40, ['andalucia/granada']),
  },
  'NL': {
+  'eindhoven': ('埃因霍温', 'Eindhoven', 51.4416, 5.4697, 4, [(5611, 5658)], 'NBR', 40, ['noord-brabant/eindhoven']),
   'haarlem': ('哈勒姆', 'Haarlem', 52.3874, 4.6462, 3, [(2011, 2037)], 'NHO', 40, ['noord-holland/haarlem']),
   'groningen': ('格罗宁根', 'Groningen', 53.2194, 6.5665, 4, [(9711, 9747)], 'GRO', 40, ['groningen/groningen']),
   'maastricht': ('马斯特里赫特', 'Maastricht', 50.8514, 5.6910, 4, [(6211, 6229)], 'LIM', 40, ['limburg/maastricht']),
@@ -165,6 +170,7 @@ _NEW_MORE = {
   'brugge': ('布鲁日', 'Bruges', 51.2093, 3.2247, 4, [(8000, 8200)], 'VLG', 40, ['west-vlaanderen/brugge']),
  },
  'CH': {
+  'stgallen': ('圣加仑', 'St. Gallen', 47.4245, 9.3767, 3, [(9000, 9016)], 'SG', 40, ['sankt-gallen-region/st-gallen']),
   'lugano': ('卢加诺', 'Lugano', 46.0037, 8.9511, 4, [(6900, 6912)], 'TI', 40, ['ticino/lugano']),
   'zuerich': ('苏黎世', 'Zürich', 47.3769, 8.5417, 5, [(8001, 8064)], 'ZRH', 60, ['zurich-region/zurich']),
   'geneve': ('日内瓦', 'Geneva', 46.2044, 6.1432, 4, [(1201, 1209)], 'GE', 50, ['geneve-region/geneve']),
@@ -274,6 +280,7 @@ _NEW_MORE = {
   'galway': ('戈尔韦', 'Galway', 53.2719, -9.0490, 3, [(7291, 7291)], 'GAL', 40, ['galway/galway']),
  },
  'AT': {
+  'klagenfurt': ('克拉根福', 'Klagenfurt', 46.6249, 14.3050, 4, [(9020, 9073)], 'KTN', 40, []),
   'linz': ('林茨', 'Linz', 48.3069, 14.2858, 4, [(4020, 4040)], 'OOE', 40, []),
   'wien': ('维也纳', 'Vienna', 48.2082, 16.3738, 7, [(1010, 1230)], 'WIE', 100, ['vienna/wien']),
   'salzburg': ('萨尔茨堡', 'Salzburg', 47.8095, 13.0550, 4, [(5020, 5026)], 'SBG', 50, ['salzburg-region/salzburg']),
@@ -288,7 +295,7 @@ STATES.update({
  'NHO': ('北荷兰省', 'North Holland'), 'ZHO': ('南荷兰省', 'South Holland'), 'UTR': ('乌得勒支省', 'Utrecht'),
  'BRU': ('布鲁塞尔首都大区', 'Brussels-Capital'), 'VLG': ('佛兰德', 'Flanders'),
  'ZRH': ('苏黎世州', 'Canton of Zürich'), 'GE': ('日内瓦州', 'Canton of Geneva'), 'BS': ('巴塞尔城市州', 'Basel-Stadt'), 'LU': ('卢塞恩州', 'Canton of Lucerne'), 'BRN': ('伯尔尼州', 'Canton of Bern'),
- 'LIS': ('里斯本大区', 'Lisbon'), 'ANT': ('安塔利亚省', 'Antalya'), 'HAJ': ('豪伊杜-比豪尔州', 'Hajdú-Bihar'), 'UPP': ('乌普萨拉省', 'Uppsala County'), 'SDK': ('南丹麦大区', 'Southern Denmark'), 'NIR': ('北爱尔兰', 'Northern Ireland'), 'WLK': ('大波兰省', 'Greater Poland'), 'BRG': ('布拉加区', 'Braga'), 'TI': ('提契诺州', 'Ticino'), 'OOE': ('上奥地利州', 'Upper Austria'), 'GRO': ('格罗宁根省', 'Groningen'), 'VBR': ('弗拉芒布拉班特', 'Flemish Brabant'), 'ZAD': ('扎达尔县', 'Zadar County'), 'LMK': ('利默里克郡', 'County Limerick'), 'BRS': ('布里斯托', 'Bristol'), 'ESX': ('东萨塞克斯', 'East Sussex'), 'NYK': ('北约克郡', 'North Yorkshire'), 'TWR': ('泰恩-威尔', 'Tyne and Wear'), 'VSU': ('西南芬兰', 'Southwest Finland'), 'PIR': ('皮尔卡区', 'Pirkanmaa'), 'TAR': ('塔尔图县', 'Tartu County'), 'TAA': ('特伦蒂诺-上阿迪杰', 'Trentino-Alto Adige'), 'UMB': ('翁布里亚', 'Umbria'), 'CYL': ('卡斯蒂利亚-莱昂', 'Castile and León'), 'CLM': ('卡斯蒂利亚-拉曼恰', 'Castilla-La Mancha'), 'IZM': ('伊兹密尔省', 'İzmir'), 'LIM': ('林堡省', 'Limburg'), 'WAL': ('瓦隆', 'Wallonia'), 'JMK': ('南摩拉维亚州', 'South Moravia'), 'POM': ('波美拉尼亚省', 'Pomerania'), 'DSL': ('下西里西亚省', 'Lower Silesia'), 'CMA': ('中马其顿', 'Central Macedonia'), 'NOR': ('北部大区', 'Norte'), 'CEN': ('中部大区', 'Centro'), 'ALG': ('阿尔加维', 'Algarve'), 'PRG': ('布拉格', 'Prague'), 'BUD': ('布达佩斯', 'Budapest'), 'HOV': ('首都大区', 'Capital Region'),
+ 'LIS': ('里斯本大区', 'Lisbon'), 'AST': ('阿斯图里亚斯', 'Asturias'), 'NAV': ('纳瓦拉', 'Navarre'), 'NBR': ('北布拉班特省', 'North Brabant'), 'SG': ('圣加仑州', 'St. Gallen'), 'KTN': ('克恩顿州', 'Carinthia'), 'ANT': ('安塔利亚省', 'Antalya'), 'HAJ': ('豪伊杜-比豪尔州', 'Hajdú-Bihar'), 'UPP': ('乌普萨拉省', 'Uppsala County'), 'SDK': ('南丹麦大区', 'Southern Denmark'), 'NIR': ('北爱尔兰', 'Northern Ireland'), 'WLK': ('大波兰省', 'Greater Poland'), 'BRG': ('布拉加区', 'Braga'), 'TI': ('提契诺州', 'Ticino'), 'OOE': ('上奥地利州', 'Upper Austria'), 'GRO': ('格罗宁根省', 'Groningen'), 'VBR': ('弗拉芒布拉班特', 'Flemish Brabant'), 'ZAD': ('扎达尔县', 'Zadar County'), 'LMK': ('利默里克郡', 'County Limerick'), 'BRS': ('布里斯托', 'Bristol'), 'ESX': ('东萨塞克斯', 'East Sussex'), 'NYK': ('北约克郡', 'North Yorkshire'), 'TWR': ('泰恩-威尔', 'Tyne and Wear'), 'VSU': ('西南芬兰', 'Southwest Finland'), 'PIR': ('皮尔卡区', 'Pirkanmaa'), 'TAR': ('塔尔图县', 'Tartu County'), 'TAA': ('特伦蒂诺-上阿迪杰', 'Trentino-Alto Adige'), 'UMB': ('翁布里亚', 'Umbria'), 'CYL': ('卡斯蒂利亚-莱昂', 'Castile and León'), 'CLM': ('卡斯蒂利亚-拉曼恰', 'Castilla-La Mancha'), 'IZM': ('伊兹密尔省', 'İzmir'), 'LIM': ('林堡省', 'Limburg'), 'WAL': ('瓦隆', 'Wallonia'), 'JMK': ('南摩拉维亚州', 'South Moravia'), 'POM': ('波美拉尼亚省', 'Pomerania'), 'DSL': ('下西里西亚省', 'Lower Silesia'), 'CMA': ('中马其顿', 'Central Macedonia'), 'NOR': ('北部大区', 'Norte'), 'CEN': ('中部大区', 'Centro'), 'ALG': ('阿尔加维', 'Algarve'), 'PRG': ('布拉格', 'Prague'), 'BUD': ('布达佩斯', 'Budapest'), 'HOV': ('首都大区', 'Capital Region'),
  'STO': ('斯德哥尔摩省', 'Stockholm County'), 'VGO': ('西约塔兰省', 'Västra Götaland'), 'SKA': ('斯科讷省', 'Skåne'), 'MJY': ('中日德兰大区', 'Central Denmark'), 'VLD': ('韦斯特兰郡', 'Vestland'), 'ROG': ('罗加兰郡', 'Rogaland'), 'TRL': ('特伦德拉格郡', 'Trøndelag'), 'VD': ('沃州', 'Vaud'), 'OSL': ('奥斯陆', 'Oslo'), 'MAZ': ('马佐夫舍省', 'Masovia'), 'MPL': ('小波兰省', 'Lesser Poland'), 'ATT': ('阿提卡', 'Attica'),
  'ZAG': ('萨格勒布', 'City of Zagreb'), 'MLT': ('马耳他', 'Malta'), 'SPL': ('斯普利特-达尔马提亚', 'Split-Dalmatia'), 'DBK': ('杜布罗夫尼克-内雷特瓦', 'Dubrovnik-Neretva'), 'UUS': ('新地区', 'Uusimaa'), 'IST': ('伊斯坦布尔省', 'Istanbul'), 'LJU': ('中斯洛文尼亚', 'Central Slovenia'), 'HAR': ('哈尔尤县', 'Harju'), 'LUX': ('卢森堡区', 'Luxembourg'), 'REY': ('首都地区', 'Capital Region'), 'BEG': ('贝尔格莱德市', 'City of Belgrade'),
  'LDN': ('大伦敦', 'Greater London'), 'EDH': ('苏格兰', 'Scotland'), 'MAN': ('大曼彻斯特', 'Greater Manchester'), 'DUB': ('都柏林郡', 'County Dublin'), 'WMD': ('西米德兰兹', 'West Midlands'), 'MSY': ('默西赛德', 'Merseyside'), 'SOM': ('萨默塞特', 'Somerset'), 'OXF': ('牛津郡', 'Oxfordshire'), 'CAM': ('剑桥郡', 'Cambridgeshire'), 'COR': ('科克郡', 'County Cork'), 'GAL': ('戈尔韦郡', 'County Galway'),
