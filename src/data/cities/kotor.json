@@ -31,15 +31,43 @@
      "name": "章鱼",
      "nameEn": "Octopus",
      "must": true
+    },
+    {
+     "name": "墨鱼汁烩饭",
+     "nameEn": "Black risotto",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "生蚝",
+     "nameEn": "Oysters",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "苹果蛋糕",
+     "nameEn": "Apple Cake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜烩饭",
+     "nameEn": "Seafood risotto",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：鱼汤、章鱼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google reviewers often mention: Fish soup, Octopus",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -67,7 +95,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Konoba%20Portun"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "鱼汤",
+     "nameEn": "Fish soup",
+     "must": true
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鱼汤、章鱼",
+    "Google reviewers often mention: Fish soup, Octopus"
+   ]
   },
   {
    "id": "restaurant-mondo",
@@ -193,23 +237,39 @@
      "must": true
     },
     {
+     "name": "烤海鲜拼盘配土豆",
+     "nameEn": "Grilled seafood platter with potatoes",
+     "orig": "Grilled Seafood Platter with Potat",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鱼拼",
+     "nameEn": "Fish platter",
+     "orig": "Fish Plate",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤章鱼配烤蔬菜",
+     "nameEn": "Grilled octopus with roasted vegetables",
+     "orig": "Grilled Octopus with Roasted Veget",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "炸鱿鱼",
      "nameEn": "Calamari",
      "must": false
-    },
-    {
-     "name": "海鲜",
-     "nameEn": "Seafood",
-     "must": false
     }
    ],
-   "note": "谷歌评论常提到：青口贝、烩饭、炸鱿鱼",
+   "note": null,
    "warn": "只收现金",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Family",
-    "note": "Google reviewers often mention: Mussels, Risotto, Calamari",
+    "note": null,
     "warn": "Cash only",
     "tip": null,
     "michelin": null
@@ -237,7 +297,33 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Restaurant%20City"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": true
+    },
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "炸鱿鱼",
+     "nameEn": "Calamari",
+     "must": false
+    },
+    {
+     "name": "海鲜",
+     "nameEn": "Seafood",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：青口贝、烩饭、炸鱿鱼",
+    "Google reviewers often mention: Mussels, Risotto, Calamari"
+   ]
   },
   {
    "id": "mediterranean-nights",
@@ -251,18 +337,46 @@
    "price": "€€€",
    "dishes": [
     {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜烩饭",
+     "nameEn": "Seafood risotto",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "藏红花虾仁烩饭",
+     "nameEn": "Saffron prawn risotto",
+     "orig": "Saffron Shrimp Risotto",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "布拉塔奶酪",
      "nameEn": "Burrata",
      "must": false
+    },
+    {
+     "name": "烤鱿鱼",
+     "nameEn": "Grilled calamari",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：布拉塔奶酪",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Mediterranean",
-    "note": "Google reviewers often mention: Burrata",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -290,7 +404,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Mediterranean%20Nights"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "布拉塔奶酪",
+     "nameEn": "Burrata",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：布拉塔奶酪",
+    "Google reviewers often mention: Burrata"
+   ]
   },
   {
    "id": "konoba-timun",
@@ -314,18 +439,39 @@
      "must": true
     },
     {
+     "name": "烤章鱼配蔬菜",
+     "nameEn": "Grilled octopus",
+     "orig": "Grilled Octopus with Side Vegetabl",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "剑鱼",
+     "nameEn": "Swordfish",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "青口和大虾",
+     "nameEn": "Mussels and prawns",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "烩饭",
      "nameEn": "Risotto",
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：鱼汤、青口贝、烩饭",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Seafood",
-    "note": "Google reviewers often mention: Fish soup, Mussels, Risotto",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -353,7 +499,28 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Konoba%20Timun"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "鱼汤",
+     "nameEn": "Fish soup",
+     "must": true
+    },
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": true
+    },
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鱼汤、青口贝、烩饭",
+    "Google reviewers often mention: Fish soup, Mussels, Risotto"
+   ]
   },
   {
    "id": "the-drunken-sailor",
@@ -574,15 +741,36 @@
      "name": "章鱼",
      "nameEn": "Octopus",
      "must": true
+    },
+    {
+     "name": "墨鱼汁烩饭",
+     "nameEn": "Black risotto",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "希腊沙拉",
+     "nameEn": "Greek Salad",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸鱿鱼",
+     "nameEn": "Calamari",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：纯素披萨、章鱼",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Seafood",
-    "note": "Google reviewers often mention: Vegan pizza, Octopus",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -610,7 +798,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Ombra%20Restaurant"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "纯素披萨",
+     "nameEn": "Vegan pizza",
+     "must": true
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：纯素披萨、章鱼",
+    "Google reviewers often mention: Vegan pizza, Octopus"
+   ]
   },
   {
    "id": "restaurant-prun",
@@ -838,18 +1042,39 @@
      "must": true
     },
     {
+     "name": "汉堡",
+     "nameEn": "Burger",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤章鱼配沙拉",
+     "nameEn": "Grilled octopus",
+     "orig": "Grilled Octopus with Fresh Salad",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "玛格丽特披萨",
      "nameEn": "Pizza Margherita",
      "must": false
+    },
+    {
+     "name": "招牌披萨",
+     "nameEn": "Pizza",
+     "orig": "Lav Pizza",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：卡邦尼意面、烩饭、玛格丽特披萨",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Mediterranean",
-    "note": "Google reviewers often mention: Carbonara, Risotto, Pizza Margherita",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -877,7 +1102,28 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Lav%20Gastro%20Bar"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "卡邦尼意面",
+     "nameEn": "Carbonara",
+     "must": true
+    },
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    },
+    {
+     "name": "玛格丽特披萨",
+     "nameEn": "Pizza Margherita",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：卡邦尼意面、烩饭、玛格丽特披萨",
+    "Google reviewers often mention: Carbonara, Risotto, Pizza Margherita"
+   ]
   },
   {
    "id": "konoba-vila-marija-prcanj",
@@ -899,15 +1145,43 @@
      "name": "烩饭",
      "nameEn": "Risotto",
      "must": true
+    },
+    {
+     "name": "大虾",
+     "nameEn": "Prawns",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "卡邦尼意面",
+     "nameEn": "Carbonara",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜烩饭",
+     "nameEn": "Seafood risotto",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "塞尔维亚葡萄酒",
+     "nameEn": "Serbian wine",
+     "orig": "сербское вино",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：土豆团子 Gnocchi、烩饭",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Seafood",
-    "note": "Google reviewers often mention: Gnocchi, Risotto",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -935,7 +1209,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Konoba%20Vila%20Marija%20Prcanj"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "土豆团子 Gnocchi",
+     "nameEn": "Gnocchi",
+     "must": true
+    },
+    {
+     "name": "烩饭",
+     "nameEn": "Risotto",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：土豆团子 Gnocchi、烩饭",
+    "Google reviewers often mention: Gnocchi, Risotto"
+   ]
   },
   {
    "id": "sorriso-restaurant-kotor",
@@ -1054,15 +1344,43 @@
      "name": "烤肉",
      "nameEn": "Bbq",
      "must": true
+    },
+    {
+     "name": "大份混合烤肉",
+     "nameEn": "Mixed grill",
+     "orig": "Mixed Meat Plate XL 650 gr",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "生肉拼",
+     "nameEn": "Raw meat selection",
+     "orig": "Fresh Raw Meat Selection",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "科托尔奶油千层",
+     "nameEn": "Kremšnita",
+     "orig": "Kotor Krempita",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉拼",
+     "nameEn": "Grilled meats",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：烤肉",
+   "note": null,
    "warn": "高峰要等位",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Chophouse",
-    "note": "Google reviewers often mention: Bbq",
+    "note": null,
     "warn": "Expect a wait at peak times",
     "tip": null,
     "michelin": null
@@ -1090,7 +1408,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20BBQ%20Tanjga"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "烤肉",
+     "nameEn": "Bbq",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：烤肉",
+    "Google reviewers often mention: Bbq"
+   ]
   },
   {
    "id": "restoran-atrium",
@@ -1107,15 +1436,43 @@
      "name": "冬阴功",
      "nameEn": "Tom Yum",
      "must": true
+    },
+    {
+     "name": "金枪鱼鞑靼",
+     "nameEn": "Tuna Tartare",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力熔岩蛋糕",
+     "nameEn": "Chocolate fondant",
+     "orig": "Chocolate Fondant Au Chocolat",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "海鲈鱼",
+     "nameEn": "Sea Bass",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：冬阴功",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Sushi",
-    "note": "Google reviewers often mention: Tom Yum",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1143,7 +1500,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Restoran%20Atrium"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "冬阴功",
+     "nameEn": "Tom Yum",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：冬阴功",
+    "Google reviewers often mention: Tom Yum"
+   ]
   },
   {
    "id": "pizza-di-tom",
@@ -1675,7 +2043,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20SPAGHETTI%20%26%20WINE%20BAR"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（869 条评价）",
+    "Google 4.6 (869 reviews)"
+   ]
   },
   {
    "id": "osteria-grano",
@@ -1689,6 +2068,34 @@
    "price": "€€€",
    "dishes": [
     {
+     "name": "熟火腿披萨",
+     "nameEn": "Ham pizza",
+     "orig": "Pizza Prosciutto Cotto",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烧烤披萨",
+     "nameEn": "BBQ pizza",
+     "orig": "Pizza BBQ",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "黑山西冷",
+     "nameEn": "Striploin steak",
+     "orig": "Striploin Montenegro",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛骨髓配夏巴塔",
+     "nameEn": "Bone marrow with ciabatta",
+     "orig": "Koštana Srž Sa Ćabatom",
+     "must": false,
+     "src": "menu"
+    },
+    {
      "name": "自制冰淇淋",
      "nameEn": "Homemade ice cream",
      "must": false
@@ -1699,13 +2106,13 @@
      "must": false
     }
    ],
-   "note": "谷歌评论常提到：自制冰淇淋、自制柠檬水",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Italian",
-    "note": "Google reviewers often mention: Homemade ice cream, Lemonades",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -1733,7 +2140,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Osteria%20Grano"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "自制冰淇淋",
+     "nameEn": "Homemade ice cream",
+     "must": false
+    },
+    {
+     "name": "自制柠檬水",
+     "nameEn": "Lemonades",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：自制冰淇淋、自制柠檬水",
+    "Google reviewers often mention: Homemade ice cream, Lemonades"
+   ]
   },
   {
    "id": "boutique-hotel-astoria",
@@ -1775,7 +2198,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Boutique%20Hotel%20Astoria"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.5 分（1,146 条评价）",
+    "Google 4.5 (1,146 reviews)"
+   ]
   },
   {
    "id": "cave-coffee-specialty",
@@ -1799,23 +2233,41 @@
      "must": true
     },
     {
-     "name": "Flat White",
-     "nameEn": "Flat white",
-     "must": false
+     "name": "杏仁糖馥芮白",
+     "nameEn": "Marzipan flat white",
+     "orig": null,
+     "must": true,
+     "src": "menu"
     },
     {
-     "name": "卡布奇诺",
-     "nameEn": "Cappuccino",
-     "must": false
+     "name": "冰抹茶拿铁",
+     "nameEn": "Iced matcha latte",
+     "orig": "Ice Matcha Latte 330 ml",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "焦糖布丁拿铁",
+     "nameEn": "Crème brûlée latte",
+     "orig": "Creme Brulee Latte",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "热巧克力",
+     "nameEn": "Hot Chocolate",
+     "orig": "Hot Chocolate 250 ml",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：精品咖啡、抹茶、Flat White",
+   "note": null,
    "warn": "只收现金",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Coffee shop",
-    "note": "Google reviewers often mention: Specialty coffee, Matcha, Flat white",
+    "note": null,
     "warn": "Cash only",
     "tip": null,
     "michelin": null
@@ -1843,7 +2295,33 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20CAVE%20Coffee%20Specialty"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "精品咖啡",
+     "nameEn": "Specialty coffee",
+     "must": true
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "Flat White",
+     "nameEn": "Flat white",
+     "must": false
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：精品咖啡、抹茶、Flat White",
+    "Google reviewers often mention: Specialty coffee, Matcha, Flat white"
+   ]
   },
   {
    "id": "donkey-kotor",
@@ -2173,15 +2651,43 @@
      "name": "冰淇淋",
      "nameEn": "Ice cream",
      "must": true
+    },
+    {
+     "name": "浓缩咖啡",
+     "nameEn": "Espresso",
+     "orig": "Hot Espresso in White Cup",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "戴吉利",
+     "nameEn": "Daiquiri",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冰咖啡和冰淇淋",
+     "nameEn": "Iced coffee and ice cream",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "果昔和冰咖啡",
+     "nameEn": "Smoothie and iced coffee",
+     "orig": "Fruit Smoothie and Iced Coffee",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：冰淇淋",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Coffee shop",
-    "note": "Google reviewers often mention: Ice cream",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2209,7 +2715,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Niente%20Cafe%20Bar"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "冰淇淋",
+     "nameEn": "Ice cream",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：冰淇淋",
+    "Google reviewers often mention: Ice cream"
+   ]
   },
   {
    "id": "perch-gelateria",
@@ -2223,18 +2740,41 @@
    "price": "€€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "蛋卷冰淇淋",
+     "nameEn": "Ice cream cones",
+     "orig": "Waffle Cones",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三球冰淇淋",
+     "nameEn": "Gelato",
+     "orig": "Three Scoops of Gelato",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力榛子冰淇淋",
+     "nameEn": "Chocolate hazelnut gelato",
+     "orig": "Chocolate and Hazelnut Gelato",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "香草冰淇淋",
+     "nameEn": "Vanilla gelato",
+     "orig": "Vanilla Scoop",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.7 分（332 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Ice cream shop",
-    "note": "Google 4.7 (332 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2262,7 +2802,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Perch%C3%A8%20Gelateria"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（332 条评价）",
+    "Google 4.7 (332 reviews)"
+   ]
   },
   {
    "id": "small-talks",
@@ -2898,15 +3449,29 @@
      "name": "鸡尾酒",
      "nameEn": "Cocktails",
      "must": true
+    },
+    {
+     "name": "阿佩罗橙光",
+     "nameEn": "Aperol Spritz",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "彩虹烈酒",
+     "nameEn": "Shot",
+     "orig": "Bob Marley Shot",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：鸡尾酒",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bar",
-    "note": "Google reviewers often mention: Cocktails",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -2934,7 +3499,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Holy%20Shot%20Bar"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒",
+    "Google reviewers often mention: Cocktails"
+   ]
   },
   {
    "id": "klub-invalida",
@@ -2948,18 +3524,27 @@
    "price": "€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "白葡萄酒",
+     "nameEn": "White wine",
+     "orig": "Belo Vino",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "葡萄酒与烈酒",
+     "nameEn": "Wine and spirits",
+     "orig": "White Wine and Spirits",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.8 分（300 条评价）",
+   "note": null,
    "warn": "只收现金",
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bar",
-    "note": "Google 4.8 (300 reviews)",
+    "note": null,
     "warn": "Cash only",
     "tip": null,
     "michelin": null
@@ -2987,7 +3572,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Klub%20Invalida"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（300 条评价）",
+    "Google 4.8 (300 reviews)"
+   ]
   },
   {
    "id": "gastro-pub-mojakafanica-koto",
@@ -3001,18 +3597,41 @@
    "price": "€",
    "dishes": [
     {
-     "name": "招牌菜（看谷歌评论高频词）",
-     "nameEn": "House specialties (see Google review topics)",
-     "must": false
+     "name": "黑山牛排",
+     "nameEn": "Montenegro steak",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉肠配薯条洋葱",
+     "nameEn": "Ćevapi with fries",
+     "orig": "Cevapi with Fries and Onion",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜意面",
+     "nameEn": "Seafood Pasta",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤肉 Kebab",
+     "nameEn": "Kebab",
+     "orig": null,
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌 4.6 分（1,794 条评价）",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Restaurant",
-    "note": "Google 4.6 (1,794 reviews)",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3029,7 +3648,18 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Gastro%20Pub%20%22%20MojaKafanica%20%22Kotor"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（1,794 条评价）",
+    "Google 4.6 (1,794 reviews)"
+   ]
   },
   {
    "id": "snack-bar-studio",
@@ -3133,18 +3763,46 @@
      "must": true
     },
     {
+     "name": "生啤",
+     "nameEn": "Draught beer",
+     "orig": "Draft Beer",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktail",
+     "orig": "Kokteyl",
+     "must": true,
+     "src": "menu"
+    },
+    {
      "name": "莫吉托",
      "nameEn": "Mojito",
      "must": false
+    },
+    {
+     "name": "玛奇朵",
+     "nameEn": "Macchiato",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "啤酒和阿佩罗",
+     "nameEn": "Beer and Aperol spritz",
+     "orig": "Bier Und Aperol Spritz",
+     "must": false,
+     "src": "menu"
     }
    ],
-   "note": "谷歌评论常提到：Aperol Spritz、莫吉托",
+   "note": null,
    "warn": null,
    "tip": null,
    "michelin": null,
    "en": {
     "cuisine": "Bar",
-    "note": "Google reviewers often mention: Aperol Spritz, Mojito",
+    "note": null,
     "warn": null,
     "tip": null,
     "michelin": null
@@ -3172,7 +3830,23 @@
     "mentions": [],
     "checked": null,
     "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E7%A7%91%E6%89%98%E5%B0%94%20Bandiera"
-   }
+   },
+   "dishesTopic": [
+    {
+     "name": "Aperol Spritz",
+     "nameEn": "Aperol Spritz",
+     "must": true
+    },
+    {
+     "name": "莫吉托",
+     "nameEn": "Mojito",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Aperol Spritz、莫吉托",
+    "Google reviewers often mention: Aperol Spritz, Mojito"
+   ]
   }
  ]
 }

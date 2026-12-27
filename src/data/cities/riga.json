@@ -699,119 +699,6 @@
    ]
   },
   {
-   "id": "centrlais-gastro-tirgus",
-   "name": "Centrālais Gastro Tirgus",
-   "nameZh": "",
-   "category": "local",
-   "cuisine": "Food court",
-   "address": "Centrāltirgus iela 3 k.2, Latgales apkaime, Rīga, LV-1050, Latvia",
-   "lat": 56.9440199,
-   "lng": 24.1149475,
-   "price": "€",
-   "dishes": [
-    {
-     "name": "鲜鱼熏鱼拼",
-     "nameEn": "Fish selection",
-     "orig": "Fresh and Smoked Fish Selection",
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "饺子",
-     "nameEn": "Dumplings",
-     "orig": null,
-     "must": true,
-     "src": "menu"
-    },
-    {
-     "name": "格鲁吉亚奶酪饼",
-     "nameEn": "Khachapuri",
-     "must": false
-    },
-    {
-     "name": "饺子 / 丸子",
-     "nameEn": "Dumplings",
-     "must": false
-    },
-    {
-     "name": "格鲁吉亚饺子",
-     "nameEn": "Khinkali",
-     "must": false
-    },
-    {
-     "name": "啤酒",
-     "nameEn": "Beer",
-     "must": false
-    }
-   ],
-   "note": null,
-   "warn": null,
-   "tip": null,
-   "michelin": null,
-   "en": {
-    "cuisine": "Food court",
-    "note": null,
-    "warn": null,
-    "tip": null,
-    "michelin": null
-   },
-   "google": {
-    "rating": 4.4,
-    "count": 1985,
-    "checked": "2026-12",
-    "topics": [
-     "khachapuri (6)",
-     "beer (32)",
-     "dumplings (9)",
-     "Khinkali (2)",
-     "Currywurst (2)",
-     "market halls (9)",
-     "food selection (20)",
-     "food hall (3)",
-     "Soups (4)",
-     "Place for foodies (2)"
-    ],
-    "url": "https://www.google.com/maps/search/?api=1&query=Centr%C4%81lais%20Gastro%20Tirgus%20Centr%C4%81ltirgus%20iela%203%20k.2%2C%20Latgales%20apkaime%2C%20R%C4%ABga%2C%20LV-1050%2C%20Latvia"
-   },
-   "xhs": {
-    "summary": null,
-    "mentions": [],
-    "checked": null,
-    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%8A%A0%20Centr%C4%81lais%20Gastro%20Tirgus"
-   },
-   "dishesTopic": [
-    {
-     "name": "格鲁吉亚奶酪饼",
-     "nameEn": "Khachapuri",
-     "must": false
-    },
-    {
-     "name": "啤酒",
-     "nameEn": "Beer",
-     "must": true
-    },
-    {
-     "name": "饺子 / 丸子",
-     "nameEn": "Dumplings",
-     "must": false
-    },
-    {
-     "name": "格鲁吉亚饺子",
-     "nameEn": "Khinkali",
-     "must": false
-    },
-    {
-     "name": "咖喱香肠",
-     "nameEn": "Currywurst",
-     "must": false
-    }
-   ],
-   "noteTopic": [
-    "谷歌评论常提到：格鲁吉亚奶酪饼、啤酒、饺子 / 丸子",
-    "Google reviewers often mention: Khachapuri, Beer, Dumplings"
-   ]
-  },
-  {
    "id": "shyu",
    "name": "Shōyu",
    "nameZh": "",
@@ -3169,6 +3056,101 @@
    "noteTopic": [
     "谷歌评论常提到：吉事果、汉堡",
     "Google reviewers often mention: Churros, Burgers"
+   ]
+  },
+  {
+   "id": "manzo",
+   "name": "Manzo",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Butcher shop deli",
+   "address": "Mūkusalas iela 29, Zemgales priekšpilsēta, Rīga, LV-1004, Rīga, LV-1029, Latvia",
+   "lat": 56.9370463,
+   "lng": 24.1020611,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "牛排",
+     "nameEn": "Steak",
+     "must": true
+    },
+    {
+     "name": "肋眼牛排",
+     "nameEn": "Ribeye Steak",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "沙拉",
+     "nameEn": "Salad",
+     "must": false
+    },
+    {
+     "name": "低温慢煮汉堡",
+     "nameEn": "Sous-vide burger",
+     "orig": "Suevid Burger",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "T 骨牛排",
+     "nameEn": "T-Bone Steak",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Butcher shop deli",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 307,
+    "checked": "2026-12",
+    "topics": [
+     "dry aged meat (3)",
+     "suvide burger (2)",
+     "steak (20)",
+     "responsive staff (3)",
+     "Cozy (3)",
+     "wine (10)",
+     "value for money (2)",
+     "selection (7)",
+     "Side dishes (2)",
+     "salad (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Manzo%20M%C5%ABkusalas%20iela%2029%2C%20Zemgales%20priek%C5%A1pils%C4%93ta%2C%20R%C4%ABga%2C%20LV-1004%2C%20R%C4%ABga%2C%20LV-1029%2C%20Latvia"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E9%87%8C%E5%8A%A0%20Manzo"
+   },
+   "dishesTopic": [
+    {
+     "name": "牛排",
+     "nameEn": "Steak",
+     "must": true
+    },
+    {
+     "name": "沙拉",
+     "nameEn": "Salad",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：牛排、沙拉",
+    "Google reviewers often mention: Steak, Salad"
    ]
   },
   {

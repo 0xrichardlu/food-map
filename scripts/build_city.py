@@ -149,7 +149,8 @@ def category(*a, **k):
         if r == 'local' and CTRY in NEWC2:  # a generic 'Restaurant' found by a local query can still be Italian, Spanish, American...
             t = ' '.join(k.get('topics') or (a[4] if len(a) > 4 else ())).lower()
             nat = NEWC2[CTRY]
-            if nat not in t and re.search(r'italian food|italian cuisine|spanish food|spanish cuisine|paella|mexican|quesadilla|philly|tacos|american food', t): return 'world'
+            if re.search(r'\bpizza \((\d{3,}|[5-9]\d)\)', t) and not re.search(nat + r'\w* (food|cuisine)', t): return 'world'
+            if not re.search(nat + r'\w* (food|cuisine)', t) and re.search(r'italian food|italian cuisine|spanish food|spanish cuisine|paella|mexican|quesadilla|philly|tacos|american food|indian|curry|paneer|wood.fired', t): return 'world'
             if not re.search(nat + '|' + trx, t) and re.search(r'italian|spanish|paella|pasta|pizza|carbonara|risotto|tiramisu|burger|quesadilla|taco|mexican|philly|mac and cheese|french', t): return 'world'
         return r
     c = _category(*a, **k)
