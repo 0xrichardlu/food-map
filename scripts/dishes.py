@@ -184,6 +184,10 @@ KIND.update({'croatian restaurant': '克罗地亚菜', 'dalmatian restaurant': '
  'anatolian restaurant': '安纳托利亚菜', 'ottoman restaurant': '奥斯曼宫廷菜', 'turkish breakfast restaurant': '土耳其早餐', 'pide restaurant': '土耳其船饼 Pide',
  'slovenian restaurant': '斯洛文尼亚菜', 'gostilna': '斯洛文尼亚小馆 Gostilna', 'istrian restaurant': '伊斯特拉菜'})
 KIND_EN.update({v: k.title() for k, v in KIND.items() if v not in KIND_EN and not any(ch in k for ch in 'äöüß')})
+# SK/LV/LT/BG/RO
+KIND.update({'slovak restaurant': '斯洛伐克菜', 'latvian restaurant': '拉脱维亚菜', 'lithuanian restaurant': '立陶宛菜', 'bulgarian restaurant': '保加利亚菜',
+ 'romanian restaurant': '罗马尼亚菜', 'mehana': '保加利亚小酒馆 Mehana', 'eastern european restaurant': '东欧菜', 'georgian restaurant': '格鲁吉亚菜'})
+KIND_EN.update({v: k.title() for k, v in KIND.items() if v not in KIND_EN and not any(ch in k for ch in 'äöüß')})
 # SE/NO/PL/GR
 KIND.update({'swedish restaurant': '瑞典菜', 'norwegian restaurant': '挪威菜', 'polish restaurant': '波兰菜', 'greek restaurant': '希腊菜', 'taverna': '希腊小酒馆 Taverna',
  'pierogi restaurant': '波兰饺子 Pierogi', 'milk bar': '波兰牛奶吧', 'ouzeri': '希腊茴香酒馆 Ouzeri', 'souvlaki restaurant': '希腊烤肉串 Souvlaki', 'gyro restaurant': '希腊烤肉 Gyros',

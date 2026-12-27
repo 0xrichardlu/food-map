@@ -27,7 +27,7 @@ class _MT:  # Maltese postcode 'VLT 1117' -> area letters as number
 class _Num:
     def __init__(self, v): self.v = str(v)
     def group(self, i): return self.v
-PCRE = _UK() if CTRY == 'GB' else _IE() if CTRY == 'IE' else _MT() if CTRY == 'MT' else re.compile(r'\b(\d{3} ?\d{2})\b' if CTRY in ('CZ', 'SE', 'GR', 'FI') else r'\b(\d{2}-\d{3})\b' if CTRY == 'PL' else r'\b(\d{%d})\b' % POSTCODE_DIGITS[CTRY])  # '110 00' / '00-950'
+PCRE = _UK() if CTRY == 'GB' else _IE() if CTRY == 'IE' else _MT() if CTRY == 'MT' else re.compile(r'\b(\d{3} ?\d{2})\b' if CTRY in ('CZ', 'SE', 'GR', 'FI', 'SK') else r'\b(\d{2}-\d{3})\b' if CTRY == 'PL' else r'\b(\d{%d})\b' % POSTCODE_DIGITS[CTRY])  # '110 00' / '00-950'
 SAME = [c for c in PLZ if COUNTRY.get(c, 'DE') == CTRY]  # 4-digit postcodes overlap across countries (Wien 1010 / Bruxelles 1000)
 # local cuisine per new country: Google 'kind' words, shop-name regex, review-topic regex
 LOCAL = {
@@ -63,6 +63,16 @@ LOCAL = {
         r'ravintola|bistro|kahvila|leipomo|kauppahalli|market hall|nordic|baari', r'salmon soup|lohikeitto|reindeer|poro|karelian|karjalanpiirakka|rye bread|ruisleipä|korvapuusti|cinnamon bun|cardamom|vendace|muikku|baltic herring|silakka|lingonberry|puolukka|meatball|lihapullat|new nordic|sauna'),
  'TR': (['turkish', 'anatolian', 'ottoman', 'kebab', 'meze', 'meyhane', 'seafood', 'mediterranean', 'traditional', 'modern cuisine', 'market cuisine', 'lokanta', 'balık'],
         r'lokanta|meyhane|kebap|kebab|ocakbaşı|ocakbasi|köfte|kofte|pide|lahmacun|börek|borek|baklava|tatlı|tatli|kahve|çay|balık|balik|dürüm|durum|simit|künefe|kunefe|mantı|manti', r'kebab|kebap|döner|doner|iskender|köfte|kofte|lahmacun|pide|meze|baklava|künefe|kunefe|simit|börek|borek|mantı|manti|balık ekmek|fish sandwich|turkish breakfast|kahvaltı|kahvalti|turkish coffee|türk kahvesi|turkish delight|lokum|raki|rakı|ayran|kokoreç|kokorec|midye|stuffed mussels|adana|urfa'),
+ 'SK': (['slovak', 'czech', 'central european', 'eastern european', 'traditional', 'modern cuisine', 'market cuisine', 'creative'],
+        r'slovak|reštaurácia|restauracia|krčma|krcma|koliba|salaš|salas|hostinec|výčap|vycap|kaviareň|kaviaren|cukráreň|cukraren', r'slovak|garlic soup|cheese dumplings|potato pancake|bryndzové|bryndzove|halušky|halusky|pirohy|kapustnica|cesnaková|cesnakova|schnitzel|vyprážaný|vyprazany|lokše|lokse|bratislavské rožky|rozky|kofola|tatratea|goulash|guláš|gulas|dumplings'),
+ 'LV': (['latvian', 'baltic', 'eastern european', 'nordic', 'traditional', 'modern cuisine', 'market cuisine', 'creative'],
+        r'latvia|krogs|restorāns|restorans|kafejnīca|kafejnica|bistro|beer|alus|central market', r'latvian|grey peas|pelēkie zirņi|pelekie zirni|rye bread|rupjmaize|rasols|sklandrausis|black balsam|balzams|herring|siļķe|silke|pīrāgi|pirāgi|pirags|kvass|kvas|smoked fish|beer'),
+ 'LT': (['lithuanian', 'baltic', 'eastern european', 'traditional', 'modern cuisine', 'market cuisine', 'creative'],
+        r'lithuan|restoranas|užeiga|uzeiga|karčema|karcema|kavinė|kavine|bistro|alaus', r'lithuanian|cepelinai|zeppelin|šaltibarščiai|saltibarsciai|cold beetroot soup|kibinai|kugelis|šakotis|sakotis|vėdarai|vedarai|potato pancake|bulviniai|kepta duona|fried bread|garlic bread|beer'),
+ 'BG': (['bulgarian', 'balkan', 'eastern european', 'traditional', 'modern cuisine', 'market cuisine', 'grill', 'creative'],
+        r'bulgar|механа|mehana|ресторант|restorant|kebapcheta|скара|skara|баничарница|banitsa|sladkarnitsa', r'bulgarian|banitsa|баница|shopska|шопска|kebapche|кебапче|kyufte|кюфте|tarator|таратор|moussaka|мусака|kavarma|каварма|lyutenitsa|лютеница|sirene|rakia|ракия|yogurt|кисело мляко|grill'),
+ 'RO': (['romanian', 'balkan', 'eastern european', 'traditional', 'modern cuisine', 'market cuisine', 'grill', 'creative'],
+        r'romanian|românesc|romanesc|restaurant tradițional|traditional|cramă|crama|berărie|berarie|hanul|han |bistro|cofetărie|cofetarie|patiserie', r'romanian|sarmale|mici|mititei|ciorbă|ciorba|papanași|papanasi|mămăligă|mamaliga|polenta|tochitură|tochitura|cozonac|covrigi|zacuscă|zacusca|plum brandy|țuică|tuica|palinca|grill'),
  'EE': (['estonian', 'nordic', 'baltic', 'traditional', 'modern cuisine', 'market cuisine', 'creative'],
         r'kõrts|korts|trahter|kohvik|pubi|tavern', r'kiluvõileib|sprat|black bread|rye bread|leib|verivorst|blood sausage|mulgipuder|kama|herring|räim|elk|wild boar|kringel|vana tallinn|marzipan|smoked fish'),
  'LU': (['luxembourgish', 'french', 'traditional', 'modern cuisine', 'market cuisine', 'classic cuisine', 'creative'],
@@ -127,10 +137,14 @@ def category(*a, **k):
         c = _category(*a, **k)
         kl, nl = (kind or '').lower(), (name or '').lower()
         if any(w in kl for w in kw): return 'local'
+        nat = {'SK': 'slovak', 'LV': 'latvian', 'LT': 'lithuanian', 'BG': 'bulgarian', 'RO': 'romanian'}.get(CTRY)
+        if nat and (kl in GENERIC or re.search(r'pub|european|grill|beer|brew', kl)) and re.search(nat + r'\w* (food|cuisine|dish|beer)', ' '.join(k.get('topics') or (a[4] if len(a) > 4 else ())).lower()): return 'local'
         if kl not in GENERIC and c not in ('german', 'french'): return c  # Google says it's another cuisine / a café / a bar
         foreign = re.search(r'indian|indiano|corean|korea|cines|chinese|giappon|japan|sushi|ramen|thai|viet|argentin|mexic|messic|peru|vegan|burger|kebab|libanes|lebanes|greek|grec|turk|sichuan|wok|poke|hindu|nepal|afric|etiop|ethiop|brazil|cuban|syri|persian|asia', nl)
         if re.search(nrx, nl) and not foreign: return 'local'
-        if c in ('german', 'french'): return 'local' if CTRY in ('CH', 'AT', 'BE') else 'world'
+        if c == 'french' and CTRY in ('SK', 'LV', 'LT', 'BG', 'RO'):  # 'Bistro' says nothing about the cuisine here
+            return 'japanese' if re.search(r'\bpho\b|vietnam|sushi|ramen|thai|asian|korean', ' '.join(a[4] if len(a) > 4 else ()).lower()) else 'world'
+        if c in ('german', 'french'): return 'local' if CTRY in ('CH', 'AT', 'BE', 'SK', 'LV', 'LT', 'BG', 'RO') else 'world'
         if c == 'world' and kl in GENERIC and re.search(trx, ' '.join(k.get('topics') or (a[4] if len(a) > 4 else ())).lower()): return 'local'
         return c
     c = _category(*a, **k)
@@ -182,7 +196,7 @@ for sid, r in scan.items():
     elif sid not in picked: continue
     elif km((r['lat'], r['lng']), (picked[sid]['lat'], picked[sid]['lng'])) > 0.5: continue  # search hit a different shop
     if r['rating'] <= 4.0 or r.get('closed'): continue
-    if re.search(r'catering|baristakurs|cloud kitchen|museum|health|sports club|hochzeitstorten|maschinen|party box|karaoke|escape|rotes kreuz|drk-|experience world|topgolf|crazy golf|innside by meli|opernhaus|kabarett|domino.s pizza|lieferservice|delikatessen|feinkost|\\bhotel\\b|ophtalmo|clinique|m[ée]dical|novotel|\\bibis\\b', (r['name'] or '').lower()) or re.search(r'caterer|museum|gym|store|supermarket|grocery|wedding|pool hall|bowling|event venue|night club|entertainment|hotel|school|supplier|^park$|barbecue area|function room|wholesaler|tourism|event management|pottery|theater|theatre|karaoke|opera|cabaret|comedy club', (r.get('kind') or '').lower()):
+    if re.search(r'catering|baristakurs|cloud kitchen|museum|health|sports club|hochzeitstorten|maschinen|party box|karaoke|escape|rotes kreuz|drk-|experience world|topgolf|crazy golf|innside by meli|opernhaus|kabarett|domino.s pizza|lieferservice|delikatessen|feinkost|\\bhotel\\b|ophtalmo|clinique|m[ée]dical|novotel|\\bibis\\b', (r['name'] or '').lower()) or re.search(r'caterer|museum|gym|store|supermarket|grocery|wedding|pool hall|bowling|event venue|night club|entertainment|hotel|school|supplier|^park$|barbecue area|function room|wholesaler|tourism|event management|pottery|theater|theatre|karaoke|opera|cabaret|comedy club|massage|\\bspa\\b|beauty|salon', (r.get('kind') or '').lower()):
         if sid not in extra: continue
     if km((r['lat'], r['lng']), (lat0, lng0)) > R + (6 if is_m or sid in extra else 0): continue
     plz = PCRE.search(r.get('address') or '')

@@ -447,6 +447,22 @@ D = {
  'chistorra': ('纳瓦拉细香肠 Chistorra', 'Chistorra & Navarre fare', '🌭', '纳瓦拉的细红椒香肠，常做小吃；还有春季蔬菜和红椒。', 'Thin paprika sausage, piquillo peppers and Navarre veg.', ['chistorra', 'piquillo', 'pimientos', 'menestra', 'cordero', '香肠']),
  'worstenbrood': ('布拉班特香肠面包 Worstenbrood', 'Brabant sausage roll', '🌭', '北布拉班特特产：面包裹调味肉馅烤成。', 'Bread roll baked around spiced minced meat.', ['worstenbrood', 'saucijzenbroodje', 'brabant', 'brabants', '香肠面包']),
  'kasnudeln': ('克恩顿奶酪饺 Kasnudeln', 'Kärntner Kasnudeln', '🥟', '包着鲜奶酪、土豆和薄荷的手捏大饺子，配焦黄油。', 'Hand-crimped dumplings of quark, potato and mint.', ['kasnudel', 'kärntner', 'karntner', 'nudeln', 'reindling', '饺']),
+ 'halusky': ('羊奶酪土豆疙瘩 Bryndzové Halušky', 'Bryndzové halušky', '🥔', '斯洛伐克国菜：土豆面疙瘩拌羊奶酪和培根。', 'Potato dumplings with sheep cheese and bacon.', ['halušky', 'halusky', 'bryndz', 'pirohy', 'gnocchi', '疙瘩']),
+ 'kapustnica': ('酸菜汤 Kapustnica', 'Kapustnica', '🍲', '酸菜配香肠和蘑菇的浓汤，冬天和圣诞必喝。', 'Sauerkraut soup with sausage and mushrooms.', ['kapustnica', 'cabbage soup', 'sauerkraut soup', 'soup', '汤']),
+ 'greypeas': ('灰豌豆配培根 Pelēkie Zirņi', 'Grey peas with bacon', '🫛', '拉脱维亚国菜：灰豌豆配烟熏培根和洋葱。', 'Latvian grey peas with smoked bacon.', ['grey peas', 'gray peas', 'zirņi', 'zirni', 'peas', '豌豆']),
+ 'blackbalsam': ('里加黑香脂酒', 'Riga Black Balsam', '🥃', '二十多种草药泡的黑色苦酒，常兑进咖啡或鸡尾酒。', 'Herbal bitter liqueur, often in coffee or cocktails.', ['balsam', 'balzams', 'black balsam', '香脂']),
+ 'rye_lv': ('波罗的海黑麦面包', 'Baltic rye bread', '🍞', '酸甜的深色黑麦面包，配黄油、鲱鱼或蒜。', 'Dark sweet-sour rye bread with butter or herring.', ['rye', 'rupjmaize', 'rudzi', 'black bread', 'herring', '黑麦']),
+ 'cepelinai': ('齐柏林土豆饺 Cepelinai', 'Cepelinai', '🥟', '立陶宛国菜：土豆泥包肉馅，浇酸奶油和培根。', 'Potato dumplings stuffed with meat, with sour cream.', ['cepelin', 'zeppelin', 'didžkukuli', 'potato dumpling', '土豆饺']),
+ 'saltibarsciai': ('粉红冷汤 Šaltibarščiai', 'Pink cold beetroot soup', '🥣', '甜菜根酪乳冷汤，粉红色，配热土豆。', 'Cold beetroot and kefir soup with hot potatoes.', ['šaltibarščiai', 'saltibarsciai', 'cold beetroot', 'beetroot soup', 'pink soup', '冷汤']),
+ 'kibinai': ('卡拉伊姆馅饼 Kibinai', 'Kibinai', '🥟', '新月形酥皮馅饼，羊肉或鸡肉馅，源自特拉凯。', 'Crescent pastries filled with lamb or chicken.', ['kibin', 'pastry', 'pie', '馅饼']),
+ 'banitsa': ('保加利亚奶酪酥饼 Banitsa', 'Banitsa', '🥧', '酥皮夹白奶酪和鸡蛋，早餐配酸奶饮料。', 'Filo pastry with white cheese and egg.', ['banitsa', 'banica', 'баница', 'burek', 'pastry', '酥饼']),
+ 'shopska': ('保加利亚沙拉 Shopska', 'Shopska salad', '🥗', '番茄黄瓜青椒，堆满擦碎的白奶酪。', 'Tomato, cucumber and peppers under grated sirene.', ['shopska', 'шопска', 'salad', 'sirene', '沙拉']),
+ 'kebapche': ('保加利亚烤肉 Kebapche', 'Kebapche & grill', '🍖', '香料肉肠和肉饼炭烤，配薯条和啤酒。', 'Grilled spiced mince sausages and patties.', ['kebapche', 'кебапче', 'kyufte', 'кюфте', 'grill', 'skara', '烤肉']),
+ 'sarmale': ('罗马尼亚卷心菜卷 Sarmale', 'Sarmale', '🥬', '酸白菜叶包肉末米饭慢炖，配玉米糊和酸奶油。', 'Cabbage rolls with polenta and sour cream.', ['sarmale', 'cabbage roll', 'mămăligă', 'mamaliga', 'polenta', '卷心菜卷']),
+ 'mici': ('罗马尼亚烤肉肠 Mici', 'Mici', '🌭', '无肠衣的蒜香烤肉肠，配芥末和啤酒。', 'Skinless garlicky grilled sausages with mustard.', ['mici', 'mititei', 'grill', '烤肉肠']),
+ 'papanasi': ('奶酪甜甜圈 Papanași', 'Papanași', '🍩', '炸奶酪甜甜圈，配酸奶油和果酱。', 'Fried cheese doughnuts with sour cream and jam.', ['papanași', 'papanasi', 'doughnut', 'donut', '甜甜圈']),
+ 'balticbeer': ('本地精酿与啤酒馆', 'Local beer halls', '🍺', '东欧啤酒便宜好喝，配下酒小吃如蒜香炸面包。', 'Cheap, good local beer with bar snacks like garlic bread.', ['beer', 'brewery', 'pivnica', 'alus', 'craft', 'pub', '啤酒']),
+ 'ciorba': ('罗马尼亚酸汤 Ciorbă', 'Ciorbă', '🍲', '微酸的汤，牛肚汤 ciorbă de burtă 最有名。', 'Sour soups, most famously tripe soup.', ['ciorbă', 'ciorba', 'soup', 'tripe', '汤']),
  'tordelli': ('卢卡肉馅饺', 'Tordelli lucchesi', '🥟', '肉酱浇的卢卡大饺子。', 'Meat-filled pasta with ragù.', ['tordell', 'tortelli', '饺子']),
  'buccellato': ('茴香葡萄干面包', 'Buccellato', '🍞', '卢卡的环形甜面包。', 'Lucca\'s ring-shaped sweet bread.', ['buccellato', 'taddeucci']),
  'farro': ('斯佩尔特小麦汤', 'Farro soup', '🥣', '加尔法尼亚纳的斯佩尔特小麦汤。', 'Garfagnana spelt soup.', ['farro', 'zuppa di farro', 'spelt', 'garmugia']),
@@ -657,6 +673,11 @@ city('istanbul', '横跨欧亚：烤肉、开胃小菜配茴香酒、果仁蜜�
 city('izmir', '爱琴海边的伊兹密尔：油酥饼、香肠三明治、酿青口和开胃菜。', 'Boyoz, kumru, stuffed mussels and meze.', ['boyoz', 'kumru', 'midye', 'meze', 'kebap'])
 city('antalya', '地中海边的安塔利亚：白豆沙拉配烤肉丸、烤肉、开胃菜和果仁蜜饼。', 'Piyaz with köfte, kebap, meze and baklava.', ['piyaz', 'kebap', 'meze', 'baklava'])
 city('ljubljana', '卢布尔雅那：卷饼、卡尼奥拉香肠、核桃卷和布莱德奶油蛋糕。', 'Štruklji, Carniolan sausage, potica and kremšnita.', ['struklji_si', 'kranjska', 'potica', 'kremsnita', 'burek'])
+city('bratislava', '多瑙河畔的布拉迪斯拉发：羊奶酪土豆疙瘩、酸菜汤、啤酒馆和葡萄酒。', 'Bryndzové halušky, kapustnica, beer halls and wine.', ['halusky', 'kapustnica', 'gulas_cz', 'balticbeer'])
+city('riga', '里加：灰豌豆配培根、黑麦面包、黑香脂酒和中央市场。', 'Grey peas, rye bread, Black Balsam and the Central Market.', ['greypeas', 'rye_lv', 'blackbalsam', 'balticbeer'])
+city('vilnius', '维尔纽斯：齐柏林土豆饺、粉红冷汤、馅饼和啤酒小吃。', 'Cepelinai, pink soup, kibinai and beer snacks.', ['cepelinai', 'saltibarsciai', 'kibinai', 'balticbeer'])
+city('sofia', '索非亚：奶酪酥饼、保加利亚沙拉、烤肉肠和酸奶。', 'Banitsa, shopska salad, kebapche and yoghurt.', ['banitsa', 'shopska', 'kebapche', 'meze'])
+city('bucuresti', '小巴黎布加勒斯特：卷心菜卷、烤肉肠、酸汤和奶酪甜甜圈。', 'Sarmale, mici, ciorbă and papanași.', ['sarmale', 'mici', 'ciorba', 'papanasi'])
 city('tallinn', '塔林：黑麦面包配鳀鱼、中世纪酒馆、新北欧料理和肉桂面包。', 'Sprat sandwiches, medieval taverns, New Nordic and kringel.', ['kiluleib', 'medieval', 'newnordic_ee', 'kringel'])
 city('tartu', '大学城塔尔图：爱沙尼亚菜、黑麦面包和肉桂面包。', 'Estonian cooking, rye bread and kringel.', ['kiluleib', 'kringel', 'newnordic_ee'])
 city('luxembourg', '卢森堡：烟熏猪颈配蚕豆、面疙瘩和摩泽尔起泡酒。', 'Judd mat Gaardebounen, kniddelen and Moselle crémant.', ['judd', 'kniddelen', 'cremant'])
