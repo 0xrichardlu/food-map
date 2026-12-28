@@ -542,6 +542,8 @@ D = {
  'krap': ('斯库台湖鲤鱼 Tavë krapi', 'Lake Shkodër carp', '🐟', '湖里的鲤鱼焗洋葱番茄，或烤鳗鱼。', 'Lake carp baked with onion, or grilled eel.', ['krap', 'carp', 'ngjal', 'eel', 'peshk', 'fish', '鲤鱼']),
  'butteries': ('阿伯丁黄油面包 Buttery', 'Butteries & Cullen skink', '🥐', '又咸又油的扁圆面包当早餐；烟熏黑线鳕浓汤。', 'Salty flaky rowies; smoked haddock soup.', ['buttery', 'butteries', 'rowie', 'cullen skink', 'haddock', 'skink', '面包']),
  'cockles': ('斯旺西鸟蛤与紫菜饼', 'Cockles & laverbread', '🐚', '高尔半岛的鸟蛤配紫菜泥、培根，威尔士早餐。', 'Gower cockles with laverbread and bacon.', ['cockle', 'laverbread', 'laver', 'welsh breakfast', '蛤']),
+ 'pasty': ('康沃尔馅饼 Pasty', 'Cornish pasty', '🥟', '牛肉、土豆、芜菁和洋葱包进酥皮，边上捏成褶。', 'Beef, potato, swede and onion in crimped pastry.', ['pasty', 'pasties', 'cornish', '馅饼']),
+ 'golden_mile': ('莱斯特印度菜 Golden Mile', 'Leicester Indian food', '🍛', '金色一英里的古吉拉特素食、甜点和街头小吃。', 'Gujarati vegetarian food, sweets and chaat.', ['curry', 'masala', 'thali', 'dosa', 'paneer', 'chaat', 'biryani', 'samosa', 'tikka', '咖喱']),
  'tordelli': ('卢卡肉馅饺', 'Tordelli lucchesi', '🥟', '肉酱浇的卢卡大饺子。', 'Meat-filled pasta with ragù.', ['tordell', 'tortelli', '饺子']),
  'buccellato': ('茴香葡萄干面包', 'Buccellato', '🍞', '卢卡的环形甜面包。', 'Lucca\'s ring-shaped sweet bread.', ['buccellato', 'taddeucci']),
  'farro': ('斯佩尔特小麦汤', 'Farro soup', '🥣', '加尔法尼亚纳的斯佩尔特小麦汤。', 'Garfagnana spelt soup.', ['farro', 'zuppa di farro', 'spelt', 'garmugia']),
@@ -835,6 +837,7 @@ city('beograd', '贝尔格莱德：烤肉肠、大肉饼、炸肉卷、卷心菜
 city('valletta', '马耳他：酥饼、炖兔肉、夹饼、鲯鳅鱼和本地拼盘。', 'Pastizzi, rabbit stew, ftira, lampuki and a Maltese platter.', ['pastizzi', 'fenek', 'ftira', 'lampuki', 'maltaplatter', 'kinnie'])
 city('london', '伦敦：炸鱼薯条、周日烤肉、下午茶、英式肉派、咖喱和美食酒馆。', 'Fish & chips, Sunday roast, afternoon tea, pies, curry and gastropubs.', ['fishchips', 'sundayroast', 'afternoontea', 'pie', 'curry_uk', 'gastropub', 'fullenglish'])
 city('edinburgh', '爱丁堡：羊杂布丁、苏格兰威士忌、炸鱼薯条和全套早餐。', 'Haggis, Scotch whisky, fish & chips and a full breakfast.', ['haggis', 'whisky', 'fishchips', 'fullenglish', 'gastropub'])
+city('inverness', '因弗内斯：高地羊杂布丁、威士忌、三文鱼和海鲜。', 'Haggis, whisky, salmon and seafood.', ['haggis', 'whisky', 'fishchips', 'gastropub'])
 city('aberdeen', '阿伯丁：黄油面包、烟熏鳕鱼汤、威士忌和海鲜。', 'Butteries, Cullen skink, whisky and seafood.', ['butteries', 'whisky', 'fishchips', 'gastropub'])
 city('manchester', '曼彻斯特：咖喱一条街、周日烤肉、肉派和酒馆。', 'Curry, Sunday roast, pies and pubs.', ['curry_uk', 'sundayroast', 'pie', 'gastropub', 'fishchips'])
 city('bristol', '布里斯托：苹果酒、精酿、周日烤肉和街头美食。', 'Cider, craft beer, Sunday roast and street food.', ['cider_uk', 'sundayroast', 'gastropub', 'pie'])
@@ -853,6 +856,10 @@ city('glasgow', '格拉斯哥：羊杂布丁、威士忌、咖喱（这里有"�
 city('birmingham', '伯明翰：巴尔蒂咖喱的发源地，还有酒馆和周日烤肉。', 'Home of the balti, plus pubs and Sunday roast.', ['balti', 'curry_uk', 'sundayroast', 'gastropub', 'fishchips'])
 city('liverpool', '利物浦：Scouse 炖菜、炸鱼薯条和老酒馆。', 'Scouse, fish & chips and old pubs.', ['scouse', 'fishchips', 'sundayroast', 'gastropub', 'fullenglish'])
 city('bath', '巴斯：莎莉露恩面包、奶油茶和古镇酒馆。', 'Sally Lunn buns, cream tea and old pubs.', ['sallylunn', 'creamtea', 'sundayroast', 'gastropub', 'pie'])
+city('exeter', '埃克塞特：德文奶油茶、周日烤肉和老酒馆。', 'Devon cream tea, Sunday roast and old pubs.', ['creamtea', 'sundayroast', 'gastropub', 'fishchips'])
+city('plymouth', '普利茅斯：康沃尔馅饼、炸鱼薯条和港口酒馆。', 'Cornish pasties, fish & chips and harbour pubs.', ['pasty', 'fishchips', 'gastropub', 'creamtea'])
+city('southampton', '南安普顿：周日烤肉、酒馆和炸鱼薯条。', 'Sunday roast, pubs and fish & chips.', ['sundayroast', 'gastropub', 'fishchips', 'curry_uk'])
+city('leicester', '莱斯特：金色一英里的印度菜、酒馆和猪肉派。', 'Golden Mile Indian food, pubs and pies.', ['golden_mile', 'gastropub', 'pie', 'fishchips'])
 city('oxford', '牛津：学院城的老酒馆、周日烤肉和下午茶。', 'Historic pubs, Sunday roast and afternoon tea.', ['gastropub', 'sundayroast', 'afternoontea', 'pie', 'fullenglish'])
 city('cambridge', '剑桥：河边酒馆、下午茶和周日烤肉。', 'Riverside pubs, afternoon tea and Sunday roast.', ['gastropub', 'afternoontea', 'sundayroast', 'fishchips', 'fullenglish'])
 city('cork', '科克：英国市场、海鲜浓汤、本地黑啤和全套早餐。', 'English Market, chowder, local stout and a full Irish.', ['englishmarket', 'oysters_ie', 'guinness', 'fullirish', 'irishstew'])
