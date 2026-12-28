@@ -519,6 +519,8 @@ D = {
  'welshcakes': ('威尔士小饼', 'Welsh cakes & bara brith', '🍪', '铁板煎的葡萄干小饼和茶味水果面包。', 'Griddled currant cakes and tea-soaked bara brith.', ['welsh cake', 'welshcake', 'bara brith', 'scone', '饼']),
  'ovosmoles': ('阿威罗蛋黄甜点 Ovos Moles', 'Ovos moles', '🥚', '威化壳里包着糖渍蛋黄，做成贝壳和鱼形。', 'Sweet egg-yolk filling in shell-shaped wafers.', ['ovos moles', 'egg', 'doce', 'pastry', '蛋']),
  'enguias': ('鳗鱼汤与海鲜', 'Eels & seafood', '🐟', '潟湖鳗鱼汤 caldeirada 和炸鳗鱼。', 'Lagoon eel stew and fried eels.', ['enguia', 'eel', 'caldeirada', 'bacalhau', 'seafood', 'fish', '鳗鱼']),
+ 'piadina': ('罗马涅薄饼 Piadina', 'Piadina romagnola', '🫓', '铁板烙的薄饼，夹火腿、斯夸克奶酪和芝麻菜。', 'Griddled flatbread with prosciutto, squacquerone and rocket.', ['piadina', 'piada', 'crescione', 'squacquerone', '薄饼']),
+ 'mykonos_sea': ('米科诺斯海鲜与小酒馆', 'Mykonos seafood & tavernas', '🐙', '港口边的烤章鱼、龙虾意面和辣奶酪 kopanisti。', 'Grilled octopus, lobster pasta and spicy kopanisti.', ['octopus', 'lobster', 'kopanisti', 'louza', 'seafood', 'fish', '海鲜']),
  'tordelli': ('卢卡肉馅饺', 'Tordelli lucchesi', '🥟', '肉酱浇的卢卡大饺子。', 'Meat-filled pasta with ragù.', ['tordell', 'tortelli', '饺子']),
  'buccellato': ('茴香葡萄干面包', 'Buccellato', '🍞', '卢卡的环形甜面包。', 'Lucca\'s ring-shaped sweet bread.', ['buccellato', 'taddeucci']),
  'farro': ('斯佩尔特小麦汤', 'Farro soup', '🥣', '加尔法尼亚纳的斯佩尔特小麦汤。', 'Garfagnana spelt soup.', ['farro', 'zuppa di farro', 'spelt', 'garmugia']),
@@ -621,6 +623,7 @@ city('firenze', '托斯卡纳：大牛排、牛肚包、面包汤和基安蒂。
 city('venezia', '水城：小酒馆小吃、糖醋沙丁鱼、墨鱼汁和提拉米苏。', 'Cicchetti, sarde in saor, squid ink and tiramisù.', ['cicchetti', 'sarde', 'nero', 'tiramisu', 'aperitivo', 'gelato'])
 city('napoli', '披萨的故乡：那不勒斯披萨、炸披萨、贝壳酥和朗姆巴巴。', 'Birthplace of pizza; sfogliatella and babà.', ['pizzanapoletana', 'pizzafritta', 'sfogliatella', 'baba', 'spaghettivongole', 'espresso'])
 city('bologna', '"胖子城"：饺子、肉酱宽面、摩德代拉和千层面。', 'La Grassa: tortellini, ragù, mortadella and lasagne.', ['tortellini', 'ragu', 'mortadella', 'lasagne', 'gelato', 'aperitivo'])
+city('rimini', '里米尼：罗马涅薄饼、海鲜炸物和意式饺。', 'Piadina, fried seafood and pasta.', ['piadina', 'tortellini', 'gelato'])
 city('torino', '都灵：小方饺、金枪鱼酱小牛肉、Bicerin 和巴罗洛。', 'Agnolotti, vitello tonnato, bicerin and Barolo.', ['agnolotti', 'vitellotonnato', 'bicerin', 'barolo', 'aperitivo', 'gelato'])
 city('verona', '罗密欧与朱丽叶的城市：阿玛罗尼烩饭和黄金面包。', 'Amarone risotto and pandoro.', ['amarone', 'pandoro', 'tiramisu', 'aperitivo', 'gelato'])
 city('padova', '大学城帕多瓦：开胃酒斯普里茨、小吃、提拉米苏和意式冰淇淋。', 'Spritz, cicchetti, tiramisù and gelato.', ['aperitivo', 'cicchetti', 'tiramisu', 'gelato'])
@@ -672,7 +675,7 @@ city('granada', '阿尔罕布拉宫脚下：点酒送小吃、冷汤和炖牛尾
 city('amsterdam', '运河城：炸肉丸、生鲱鱼、苹果派、印尼米饭桌和棕色咖啡馆。', 'Bitterballen, herring, apple pie, rijsttafel and brown cafés.', ['bitterballen', 'herring', 'appeltaart', 'pannenkoek', 'rijsttafel', 'brownbar'])
 city('rotterdam denhaag utrecht', '荷兰城市：炸肉丸、鲱鱼、松饼和焦糖华夫。', 'Bitterballen, herring, pancakes and stroopwafels.', ['bitterballen', 'herring', 'pannenkoek', 'stroopwafel', 'appeltaart', 'rijsttafel'])
 city('eindhoven', '设计之城：布拉班特香肠面包、炸肉丸和苹果派。', 'Worstenbrood, bitterballen and apple pie.', ['worstenbrood', 'bitterballen', 'appeltaart', 'brownbar'])
-city('haarlem groningen', '荷兰古城：炸肉丸、土豆泥配香肠、苹果派和棕色咖啡馆。', 'Bitterballen, stamppot, apple pie and brown cafés.', ['bitterballen', 'stamppot', 'appeltaart', 'brownbar', 'pannenkoek'])
+city('haarlem groningen leiden delft', '荷兰古城：炸肉丸、土豆泥配香肠、苹果派和棕色咖啡馆。', 'Bitterballen, stamppot, apple pie and brown cafés.', ['bitterballen', 'stamppot', 'appeltaart', 'brownbar', 'pannenkoek'])
 city('maastricht', '马斯特里赫特：林堡水果挞、酸肉炖、啤酒和法式风味。', 'Vlaai, zuurvlees and Burgundian Limburg.', ['vlaai', 'zuurvlees', 'frites', 'belgianbeer'])
 # Belgium
 city('bruxelles', '欧洲之都：青口薯条、华夫饼、巧克力和啤酒。', 'Moules-frites, waffles, chocolate and beer.', ['moules_be', 'frites', 'gaufre', 'chocolate_be', 'belgianbeer', 'stoemp', 'shrimpcroquette'])
@@ -727,13 +730,15 @@ city('warszawa', '华沙：饺子、酸黑麦汤、炸猪排和甜甜圈。', 'P
 city('krakow', '古都克拉科夫：饺子、法棍披萨、面包圈和猎人炖菜。', 'Pierogi, zapiekanka, obwarzanek and bigos.', ['pierogi', 'zapiekanka', 'obwarzanek', 'zurek', 'bigos', 'schabowy'])
 city('gdansk', '格但斯克：饺子、波罗的海鱼、酸黑麦汤和金箔酒。', 'Pierogi, Baltic fish, żurek and Goldwasser.', ['pierogi', 'fish_pl', 'zurek', 'goldwasser'])
 city('wroclaw', '弗罗茨瓦夫：饺子、酸黑麦汤、炸猪排和法棍披萨。', 'Pierogi, żurek, schabowy and zapiekanka.', ['pierogi', 'zurek', 'schabowy', 'zapiekanka'])
-city('lodz', '罗兹：饺子、酸黑麦汤、炸猪排和老工厂里的新馆子。', 'Pierogi, żurek, schabowy and factory-hall dining.', ['pierogi', 'zurek', 'schabowy'])
+city('lodz', '罗兹：饺子、甜甜圈、炸猪排和老工厂里的新馆子。', 'Pierogi, pączki, schabowy and factory-hall dining.', ['pierogi', 'paczki', 'schabowy', 'zapiekanka'])
 city('poznan', '波兹南：圣马丁牛角包、饺子、酸黑麦汤和炸猪排。', 'Rogal, pierogi, żurek and schabowy.', ['rogal', 'gzik', 'pierogi', 'zurek', 'schabowy'])
 city('athina', '卫城脚下：烤肉串、茄子千层、希腊沙拉、烤章鱼和蜂蜜球。', 'Souvlaki, moussaka, Greek salad, grilled octopus and loukoumades.', ['souvlaki', 'moussaka', 'horiatiki', 'grilledfish_gr', 'loukoumades', 'freddo'])
 city('chania', '哈尼亚：大麦干面包沙拉、克里特奶酪饼、烤羊肉和拉基。', 'Dakos, kalitsounia, lamb and tsikoudia.', ['cretan', 'raki_gr', 'souvlaki', 'grilledfish_gr'])
 city('heraklion', '伊拉克利翁：克里特小菜、蜗牛、烤肉串和拉基。', 'Cretan meze, snails, souvlaki and raki.', ['cretan', 'raki_gr', 'souvlaki', 'loukoumades'])
 city('rhodes', '罗得岛：古城小酒馆、烤章鱼、希腊沙拉和烤肉串。', 'Old Town tavernas, octopus, Greek salad and souvlaki.', ['grilledfish_gr', 'horiatiki', 'souvlaki', 'moussaka'])
 city('santorini', '圣托里尼：黄豌豆泥、番茄饼、海鲜和火山葡萄酒。', 'Fava, tomato fritters, seafood and Assyrtiko.', ['santorini_fava', 'grilledfish_gr', 'horiatiki'])
+city('mykonos', '米科诺斯：港口烤章鱼、龙虾意面、希腊沙拉和烤肉串。', 'Octopus, lobster pasta, Greek salad and souvlaki.', ['mykonos_sea', 'horiatiki', 'souvlaki'])
+city('nafplio', '纳夫普利奥：老城小酒馆、烤肉串、茄子千层和希腊沙拉。', 'Old-town tavernas, souvlaki, moussaka and Greek salad.', ['souvlaki', 'moussaka', 'horiatiki', 'grilledfish_gr'])
 city('corfu', '科孚：香料炖肉面、白酒蒜醋牛排和金桔。', 'Pastitsada, sofrito and kumquat.', ['corfu_pastitsada', 'grilledfish_gr', 'moussaka'])
 city('bodrum', '博德鲁姆：海鲜开胃菜、烤鱼、烤肉和土耳其甜点。', 'Seafood meze, grilled fish, kebab and baklava.', ['bodrum_meze', 'kebap', 'baklava'])
 city('rovinj', '罗维尼：伊斯特拉松露面、海鲜和烤肉肠。', 'Istrian truffle pasta, seafood and ćevapi.', ['istria_truffle', 'oysters_hr', 'cevapi'])
