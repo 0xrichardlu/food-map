@@ -536,6 +536,10 @@ D = {
  'tvaruzky': ('奥洛穆克臭奶酪 Tvarůžky', 'Olomouc tvarůžky', '🧀', '味道冲的熟成小奶酪，配啤酒、洋葱或炸着吃。', 'Pungent ripened cheese with beer, onion or fried.', ['tvarůžk', 'tvaruzk', 'syr', 'cheese', 'nakládaný', '奶酪']),
  'halaszle': ('鱼汤 Halászlé', 'Halászlé fish soup', '🐟', '红椒熬的河鱼汤，又红又辣。', 'Fiery paprika river-fish soup.', ['halászlé', 'halaszle', 'fish soup', 'harcsa', 'ponty', 'carp', '鱼汤']),
  'black_sea': ('黑海鱼 Cacao 与贻贝', 'Black Sea fish & mussels', '🐟', '炸小鱼、烤竹荚鱼和贻贝锅。', 'Fried sprats, grilled horse mackerel and mussels.', ['цаца', 'tsatsa', 'сафрид', 'миди', 'mussel', 'sprat', 'fish', 'риба', 'калкан', 'turbot', '鱼']),
+ 'pierniki': ('托伦姜饼 Pierniki', 'Toruń gingerbread', '🍪', '中世纪传下来的香料姜饼，做成各种花样。', 'Medieval spiced gingerbread in moulded shapes.', ['piernik', 'pierniki', 'gingerbread', '姜饼']),
+ 'cebularz': ('卢布林洋葱饼 Cebularz', 'Cebularz', '🧅', '扁面饼上铺洋葱和罂粟籽烤，街头早餐。', 'Flatbread topped with onion and poppy seed.', ['cebularz', 'cebularze', 'onion', 'forszmak', 'pierogi', '洋葱']),
+ 'smoked_fish_lt': ('立陶宛熏鱼', 'Baltic smoked fish', '🐟', '海边熏的鲽鱼、鳗鱼，配黑麦面包和啤酒。', 'Smoked flounder and eel with rye bread.', ['rūkyt', 'rukyt', 'smoked', 'flounder', 'eel', 'fish', 'žuv', '鱼']),
+ 'krap': ('斯库台湖鲤鱼 Tavë krapi', 'Lake Shkodër carp', '🐟', '湖里的鲤鱼焗洋葱番茄，或烤鳗鱼。', 'Lake carp baked with onion, or grilled eel.', ['krap', 'carp', 'ngjal', 'eel', 'peshk', 'fish', '鲤鱼']),
  'tordelli': ('卢卡肉馅饺', 'Tordelli lucchesi', '🥟', '肉酱浇的卢卡大饺子。', 'Meat-filled pasta with ragù.', ['tordell', 'tortelli', '饺子']),
  'buccellato': ('茴香葡萄干面包', 'Buccellato', '🍞', '卢卡的环形甜面包。', 'Lucca\'s ring-shaped sweet bread.', ['buccellato', 'taddeucci']),
  'farro': ('斯佩尔特小麦汤', 'Farro soup', '🥣', '加尔法尼亚纳的斯佩尔特小麦汤。', 'Garfagnana spelt soup.', ['farro', 'zuppa di farro', 'spelt', 'garmugia']),
@@ -761,6 +765,8 @@ city('trondheim', '特隆赫姆：肉丸汤、三文鱼、肉桂卷和新北欧�
 city('warszawa', '华沙：饺子、酸黑麦汤、炸猪排和甜甜圈。', 'Pierogi, żurek, schabowy and pączki.', ['pierogi', 'zurek', 'schabowy', 'bigos', 'paczki'])
 city('krakow', '古都克拉科夫：饺子、法棍披萨、面包圈和猎人炖菜。', 'Pierogi, zapiekanka, obwarzanek and bigos.', ['pierogi', 'zapiekanka', 'obwarzanek', 'zurek', 'bigos', 'schabowy'])
 city('gdansk', '格但斯克：饺子、波罗的海鱼、酸黑麦汤和金箔酒。', 'Pierogi, Baltic fish, żurek and Goldwasser.', ['pierogi', 'fish_pl', 'zurek', 'goldwasser'])
+city('torun', '托伦：姜饼、饺子、酸黑麦汤和炸猪排。', 'Gingerbread, pierogi, żurek and schabowy.', ['pierniki', 'pierogi', 'zurek', 'schabowy'])
+city('lublin', '卢布林：洋葱饼、饺子和酸黑麦汤。', 'Cebularz, pierogi and żurek.', ['cebularz', 'pierogi', 'zurek', 'schabowy'])
 city('wroclaw', '弗罗茨瓦夫：饺子、酸黑麦汤、炸猪排和法棍披萨。', 'Pierogi, żurek, schabowy and zapiekanka.', ['pierogi', 'zurek', 'schabowy', 'zapiekanka'])
 city('lodz', '罗兹：饺子、甜甜圈、炸猪排和老工厂里的新馆子。', 'Pierogi, pączki, schabowy and factory-hall dining.', ['pierogi', 'paczki', 'schabowy', 'zapiekanka'])
 city('poznan', '波兹南：圣马丁牛角包、饺子、酸黑麦汤和炸猪排。', 'Rogal, pierogi, żurek and schabowy.', ['rogal', 'gzik', 'pierogi', 'zurek', 'schabowy'])
@@ -798,6 +804,7 @@ city('brasov', '布拉索夫：卷心菜卷、烤肉肠、酸汤和奶酪甜甜�
 city('sibiu', '锡比乌：撒克逊老城的卷心菜卷、酸汤和奶酪甜甜圈。', 'Sarmale, ciorbă and papanași in the Saxon old town.', ['sarmale', 'ciorba', 'papanasi', 'mici'])
 city('plovdiv', '古城普罗夫迪夫：奶酪酥饼、保加利亚沙拉和烤肉。', 'Banitsa, shopska salad and grill.', ['banitsa', 'shopska', 'kebapche'])
 city('kaunas', '考纳斯：齐柏林土豆饺、粉红冷汤和啤酒小吃。', 'Cepelinai, pink soup and beer snacks.', ['cepelinai', 'saltibarsciai', 'kibinai', 'balticbeer'])
+city('klaipeda', '克莱佩达：海边熏鱼、齐柏林土豆饺和粉红冷汤。', 'Smoked fish, cepelinai and pink soup.', ['smoked_fish_lt', 'cepelinai', 'saltibarsciai', 'balticbeer'])
 city('skopje', '斯科普里：焗白豆、红椒酱、烤肉肠和老巴扎甜点。', 'Tavče gravče, ajvar, kebapi and bazaar sweets.', ['tavce', 'ajvar', 'cevapi', 'baklava'])
 city('ohrid', '奥赫里德湖畔：湖鳟鱼、焗白豆和红椒酱。', 'Ohrid trout, tavče gravče and ajvar.', ['ohridtrout', 'tavce', 'ajvar'])
 city('tbilisi', '第比利斯：汤包、奶酪饼、葡萄藤烤肉和陶罐葡萄酒。', 'Khinkali, khachapuri, mtsvadi and qvevri wine.', ['khinkali', 'khachapuri', 'mtsvadi', 'georgianwine'])
@@ -805,6 +812,7 @@ city('batumi', '黑海边的巴统：阿扎尔奶酪船、汤包和海鲜。', '
 city('yerevan', '埃里温：炭烤肉、菜叶卷、薄饼和亚拉腊白兰地。', 'Khorovats, tolma, lavash and Ararat brandy.', ['khorovats', 'tolma', 'armenianbrandy', 'gata'])
 city('chisinau', '基希讷乌：馅饼、玉米糊、酸鸡汤和葡萄酒。', 'Plăcinte, mămăligă, zeamă and wine.', ['placinte', 'mamaliga', 'moldovanwine', 'sarmale'])
 city('novisad', '诺维萨德：多瑙河鱼汤、烤肉肠、大肉饼和果子白兰地。', 'Fish paprikash, ćevapi, pljeskavica and rakija.', ['fishpaprikas', 'cevapi', 'pljeskavica', 'rakija'])
+city('nis', '尼什：塞尔维亚烤肉之都，大肉饼、烤肉肠和酥饼。', 'Serbia’s grill capital: pljeskavica, ćevapi and burek.', ['pljeskavica', 'cevapi', 'burek', 'rakija'])
 city('maribor', '马里博尔：施塔杰斯卡葡萄酒、卡尼奥拉香肠和烤肉肠。', 'Štajerska wine, Carniolan sausage and ćevapi.', ['struklji_maribor', 'kranjska', 'cevapi'])
 city('kosice', '科希策：羊奶酪土豆疙瘩、酸菜汤和啤酒馆。', 'Bryndzové halušky, kapustnica and beer halls.', ['halusky', 'kapustnica', 'balticbeer'])
 city('mostar', '莫斯塔尔：古桥边的烤肉、鳟鱼、卷饼和波黑咖啡。', 'Grill and trout by the Old Bridge, burek and coffee.', ['mostar_grill', 'pita_ba', 'bosniancoffee'])
@@ -813,6 +821,7 @@ city('nicosia', '尼科西亚：开胃菜宴、哈罗米和炭烤肉串。', 'Me
 city('sarajevo', '东西方交汇的萨拉热窝：烤肉肠、卷饼、贝伊汤和波黑咖啡。', 'Ćevapi, burek, begova čorba and Bosnian coffee.', ['cevapi', 'pita_ba', 'begova', 'bosniancoffee'])
 city('kotor', '科托尔湾：海鲜、墨鱼汁烩饭和涅古什火腿。', 'Bay seafood, black risotto and Njeguši ham.', ['kotor_fish', 'njeguski', 'cevapi'])
 city('tirana', '地拉那：酸奶焗羊肉、酥饼、烤肉丸和果子白兰地。', 'Tavë kosi, byrek, qofte and raki.', ['tavekosi', 'byrek', 'qofte'])
+city('shkoder', '斯库台：湖鲤鱼、酸奶焗羊肉和酥饼。', 'Lake carp, tavë kosi and byrek.', ['krap', 'tavekosi', 'byrek', 'qofte'])
 city('pristina', '普里什蒂纳：千层薄饼、烤肉肠、酥饼和满城的玛奇朵。', 'Flija, qebapa, byrek and macchiato everywhere.', ['flija', 'qebapa', 'byrek', 'macchiato_xk'])
 city('limassol', '利马索尔：开胃菜宴、哈罗米、炭烤肉串和海鲜。', 'Meze, halloumi, souvla and seafood.', ['meze_cy', 'halloumi', 'souvla'])
 city('paphos', '帕福斯：开胃菜宴、哈罗米、炭烤肉串和海鲜。', 'Meze, halloumi, souvla and seafood.', ['meze_cy', 'halloumi', 'souvla'])
