@@ -644,7 +644,7 @@ city('matera', '马泰拉：脆干辣椒、豆麦汤、手工面和马泰拉面�
 city('bari', '巴里：猫耳朵面、番茄佛卡夏、生海鲜和炸面饺。', 'Orecchiette, focaccia barese and raw seafood.', ['orecchiette', 'focaccia_ba', 'crudo_ba', 'gelato'])
 city('lecce', '巴洛克之城莱切：奶油酥、咸酥、猫耳朵面和杏仁奶咖啡。', 'Pasticciotto, rustico, orecchiette and almond coffee.', ['pasticciotto', 'rustico', 'orecchiette', 'gelato'])
 city('trento', '特伦托：面包丸子、斑点火腿、玉米糊和起泡酒。', 'Canederli, speck, polenta and Trentodoc.', ['canederli', 'speck', 'polenta', 'trentodoc', 'strudel'])
-city('trieste', '的里雅斯特：熟肉小馆、酸菜豆汤和咖啡馆。', 'Buffet pork, jota soup and coffee houses.', ['buffet_ts', 'caffe_ts', 'strudel'])
+city('trieste', '的里雅斯特：熟肉小馆、酸菜豆汤和咖啡馆。', 'Buffet pork, jota soup and coffee houses.', ['buffet_ts', 'caffe_ts', 'gelato'])
 city('bolzano', '博尔扎诺：面包丸子、烟熏火腿、苹果卷和南蒂罗尔酒。', 'Knödel, speck, strudel and South Tyrol wine.', ['canederli', 'speck', 'strudel'])
 city('perugia', '佩鲁贾：黑松露、野猪酱、烤乳猪和巧克力。', 'Truffle, wild boar, porchetta and chocolate.', ['umbria', 'chocolate_pg', 'gelato'])
 # Spain
