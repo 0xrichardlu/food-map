@@ -1,0 +1,4522 @@
+{
+ "id": "tenerife",
+ "name": "圣克鲁斯-德特内里费",
+ "nameEn": "Santa Cruz de Tenerife",
+ "state": "CAN",
+ "country": "ES",
+ "updated": "2026-12-22",
+ "minRating": 4.0,
+ "sources": [
+  "Google Maps",
+  "MICHELIN Guide 2026"
+ ],
+ "shops": [
+  {
+   "id": "em-barra",
+   "name": "EM BARRA",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "海鲜",
+   "address": "Av. de San Sebastián, 51, Loc 5, 38003 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4629627,
+   "lng": -16.2515552,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    },
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": true
+    },
+    {
+     "name": "辣汁生蚝",
+     "nameEn": "Oyster with aguachile",
+     "orig": "Ostra Con Aguachile",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "日式黄油白酱蛤蜊",
+     "nameEn": "Clams in beurre blanc",
+     "orig": "Almejas Con Beurre Blanc Japonesa",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "黄咖喱加利西亚青口",
+     "nameEn": "Mussels in yellow curry",
+     "orig": "Mejillón Gallego Con Curry Amarillo",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "墨鱼红虾干饭",
+     "nameEn": "Rice with cuttlefish and red prawn",
+     "orig": "Arroz Seco Con Sepia Y Gamba Roja",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Seafood",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 581,
+    "checked": "2026-12",
+    "topics": [
+     "razor clams (12)",
+     "ceviche (27)",
+     "fideuá (12)",
+     "mussels (15)",
+     "tartare (15)",
+     "oysters (16)",
+     "variegated scallops (13)",
+     "red prawns (3)",
+     "fish tartare (3)",
+     "octopus (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=EM%20BARRA%20Av.%20de%20San%20Sebasti%C3%A1n%2C%2051%2C%20Loc%205%2C%2038003%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Proper fish market delicacies, nice drinks with bubbles, very nice staff!!"
+    ],
+    "quotesZh": [
+     "正宗鱼市美味，气泡酒好喝，员工很好！！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20EM%20BARRA"
+   },
+   "dishesTopic": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    },
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": true
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": false
+    },
+    {
+     "name": "生蚝",
+     "nameEn": "Oysters",
+     "must": false
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：酸橘汁腌鱼、青口贝、鞑靼生牛肉",
+    "Google reviewers often mention: Ceviche, Mussels, Tartare"
+   ]
+  },
+  {
+   "id": "taberna-ramn",
+   "name": "Taberna Ramón",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐吧",
+   "address": "Rbla. de Sta. Cruz, 56, 38004 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4694003,
+   "lng": -16.2595676,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "伊比利亚火腿",
+     "nameEn": "Ibérico ham",
+     "orig": "Iberian Cured Ham",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "扇贝",
+     "nameEn": "Scallops",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛油果番茄",
+     "nameEn": "Tomatoes with avocado",
+     "orig": "Dressed Tomatoes with Avocados",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "orig": "Pulpo",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "小酒馆肋眼",
+     "nameEn": "Entrecôte",
+     "orig": "Entrecote Taberna",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar & grill",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 3292,
+    "checked": "2026-12",
+    "topics": [
+     "Iberian ham (29)",
+     "tavern (107)",
+     "Serrano ham (20)",
+     "tapas bar (7)",
+     "Iberian Pork Secreto with Apple Jam (5)",
+     "sunny-side up eggs (9)",
+     "baby squid with onions (4)",
+     "Gomero rolls (3)",
+     "aged cheese (5)",
+     "tuna with sweet potato (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Taberna%20Ram%C3%B3n%20Rbla.%20de%20Sta.%20Cruz%2C%2056%2C%2038004%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Lively bar/restaurant - great atmosphere and food, excellent staff and service.",
+     "Great place to enjoy wine and tapas in a small cozy bar setting."
+    ],
+    "quotesZh": [
+     "热闹的酒吧餐厅——氛围和菜都很好，员工和服务出色。",
+     "在温馨的小酒吧里享受葡萄酒和小吃的好地方。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Taberna%20Ram%C3%B3n"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（3,292 条评价）",
+    "Google 4.7 (3,292 reviews)"
+   ]
+  },
+  {
+   "id": "restaurante-lebeche",
+   "name": "Restaurante Lebeche",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "西班牙菜",
+   "address": "C. Antonio Domínguez Alfonso, 39, 38003 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4648626,
+   "lng": -16.2510536,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    },
+    {
+     "name": "海鲜饭",
+     "nameEn": "Seafood paella",
+     "orig": "Paella Mit Meeresfrüchten In Pfanne",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "orig": "Tarta de Queso",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌菜",
+     "nameEn": "House dish",
+     "orig": "Pepe",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Spanish",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1075,
+    "checked": "2026-12",
+    "topics": [
+     "arroz a banda (27)",
+     "black rice (20)",
+     "tiramisu (39)",
+     "fried pork belly (30)",
+     "rice dishes (167)",
+     "fideuá (13)",
+     "king prawn carpaccio (8)",
+     "socarrat (8)",
+     "lemon pie (9)",
+     "violet ice cream (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Lebeche%20C.%20Antonio%20Dom%C3%ADnguez%20Alfonso%2C%2039%2C%2038003%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "The fish we ordered was a way too salty and eggplant was completely burnt.",
+     "Delicious food, great staff and cozy atmosphere."
+    ],
+    "quotesZh": [
+     "我们点的鱼太咸，茄子完全烤焦了。",
+     "菜好吃，员工很好，氛围温馨。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Restaurante%20Lebeche"
+   },
+   "dishesTopic": [
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：提拉米苏",
+    "Google reviewers often mention: Tiramisu"
+   ]
+  },
+  {
+   "id": "freiduria-la-mareta",
+   "name": "Freiduria La Mareta",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "Mercado nuestra señora Del Africa, C. Darias y Padron, 38003 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4627363,
+   "lng": -16.2523775,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    },
+    {
+     "name": "鸟蛤柠汁腌",
+     "nameEn": "Cockle ceviche",
+     "orig": "Ceviche de Berberechos",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼冷盘",
+     "nameEn": "Octopus salpicón",
+     "orig": "Salpicón de Pulpo",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "腌炸鲨鱼",
+     "nameEn": "Cazón en adobo",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 382,
+    "checked": "2026-12",
+    "topics": [
+     "croquettes (41)",
+     "vermouth (20)",
+     "ceviche (15)",
+     "lobster croquettes (11)",
+     "torrija (18)",
+     "cockle ceviche (8)",
+     "artichokes (10)",
+     "Russian salad (6)",
+     "tuna tartare (5)",
+     "black rice (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Freiduria%20La%20Mareta%20Mercado%20nuestra%20se%C3%B1ora%20Del%20Africa%2C%20C.%20Darias%20y%20Padron%2C%2038003%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Fresh, fresh fish, fabulous langustino salad, wonderful Canadian wine.",
+     "Place worth visiting and trying different dishes."
+    ],
+    "quotesZh": [
+     "鱼非常新鲜，大虾沙拉很棒，加拿大葡萄酒很好。",
+     "值得一去，尝尝各种菜。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Freiduria%20La%20Mareta"
+   },
+   "dishesTopic": [
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可乐饼、酸橘汁腌鱼",
+    "Google reviewers often mention: Croquettes, Ceviche"
+   ]
+  },
+  {
+   "id": "inths",
+   "name": "INTHËÕS",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "地中海菜",
+   "address": "Av. Francisco la Roche, 19, 38001 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4712933,
+   "lng": -16.2474305,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "烤茄子",
+     "nameEn": "Roasted aubergine",
+     "orig": "Berenjenas Asadas",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    },
+    {
+     "name": "奶酪酥饼",
+     "nameEn": "Tiropita",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鲜海鲜饭",
+     "nameEn": "Seafood rice",
+     "orig": "Arroz Con Mariscos Frescos",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "墨鱼汁海鲜意面",
+     "nameEn": "Black seafood spaghetti",
+     "orig": "Espaguetis Negros Con Marisco",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mediterranean",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 374,
+    "checked": "2026-12",
+    "topics": [
+     "Greek dishes (9)",
+     "mojitos (3)",
+     "fried calamari (2)",
+     "short menu (9)",
+     "cheesecake (6)",
+     "tzatziki (2)",
+     "family business (5)",
+     "friendly service (2)",
+     "authentic flavors (3)",
+     "food presentation (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=INTH%C3%8B%C3%95S%20Av.%20Francisco%20la%20Roche%2C%2019%2C%2038001%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Great food and a genuine family business with very friendly service."
+    ],
+    "quotesZh": [
+     "菜好吃，真正的家族小店，服务非常友好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20INTH%C3%8B%C3%95S"
+   },
+   "dishesTopic": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：芝士蛋糕",
+    "Google reviewers often mention: Cheesecake"
+   ]
+  },
+  {
+   "id": "ceviboom",
+   "name": "Ceviboom",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "Glorieta Pedro de Mendoza, 1, Loc 4, 38005 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4602925,
+   "lng": -16.2565888,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    },
+    {
+     "name": "Pisco Sour",
+     "nameEn": "Pisco sour",
+     "must": true
+    },
+    {
+     "name": "玉米粽",
+     "nameEn": "Tamal",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "虎奶（腌鱼汁）",
+     "nameEn": "Leche de tigre",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "秘鲁鸡肉土豆塔",
+     "nameEn": "Chicken causa",
+     "orig": "Causa de Pollo",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "秘鲁黄辣椒酱土豆",
+     "nameEn": "Papa a la huancaína",
+     "orig": "Papa A la Huancaina",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 689,
+    "checked": "2026-12",
+    "topics": [
+     "ceviche (283)",
+     "Peruvian food (148)",
+     "Papa a la Huancaína (11)",
+     "chicha morada (22)",
+     "causa (42)",
+     "arroz chaufa (25)",
+     "pisco sour (14)",
+     "passion fruit ceviche (10)",
+     "tiger's milk (11)",
+     "tamale (18)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ceviboom%20Glorieta%20Pedro%20de%20Mendoza%2C%201%2C%20Loc%204%2C%2038005%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Authentic ceviche, big portions, and super friendly service!",
+     "The staff is very kind, and the food is freshly prepared while you wait."
+    ],
+    "quotesZh": [
+     "正宗柠汁腌鱼，分量大，服务超级友好！",
+     "员工很亲切，菜现点现做。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Ceviboom"
+   },
+   "dishesTopic": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    },
+    {
+     "name": "Pisco Sour",
+     "nameEn": "Pisco sour",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：酸橘汁腌鱼、Pisco Sour",
+    "Google reviewers often mention: Ceviche, Pisco sour"
+   ]
+  },
+  {
+   "id": "rincn-atlntico",
+   "name": "Rincón Atlántico",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "海鲜",
+   "address": "P.º Milicias de Garachico, 1, Loc 9, 38002 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4681864,
+   "lng": -16.2483308,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "炸小鱿鱼",
+     "nameEn": "Chopitos",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "加那利式章鱼",
+     "nameEn": "Canarian octopus",
+     "orig": "Pulpo Estilo Canario",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海扇贝",
+     "nameEn": "Queen scallops",
+     "orig": "Zamburiñas",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "加利西亚章鱼",
+     "nameEn": "Pulpo A la Gallega",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Seafood",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 620,
+    "checked": "2026-12",
+    "topics": [
+     "Galician-style octopus (8)",
+     "octopus salad (8)",
+     "croquettes (9)",
+     "chickpea croquettes (6)",
+     "fish croquettes (3)",
+     "Fried baby squid (7)",
+     "welds (3)",
+     "secret (3)",
+     "stewed octopus (2)",
+     "clams in garlic sauce (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Rinc%C3%B3n%20Atl%C3%A1ntico%20P.%C2%BA%20Milicias%20de%20Garachico%2C%201%2C%20Loc%209%2C%2038002%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Feels like you come to eat to your grandma 🙂 fresh food, very kind staff.",
+     "The fish was fresh, tasty and filling and the chips filled a whole plate."
+    ],
+    "quotesZh": [
+     "像去外婆家吃饭 🙂 食物新鲜，员工很亲切。",
+     "鱼新鲜好吃，分量足，薯条铺满一整盘。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Rinc%C3%B3n%20Atl%C3%A1ntico"
+   },
+   "dishesTopic": [
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可乐饼",
+    "Google reviewers often mention: Croquettes"
+   ]
+  },
+  {
+   "id": "bodegon-el-puntero",
+   "name": "bodegon el puntero",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "C. San Clemente, 13, 38003 Santa Cruz de Tenerife, Spain",
+   "lat": 28.468176,
+   "lng": -16.2538736,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    },
+    {
+     "name": "猪蹄鹰嘴豆",
+     "nameEn": "Chickpeas with pork trotters",
+     "orig": "Chickpeas with Pork Hands",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤沙丁鱼",
+     "nameEn": "Grilled sardines",
+     "orig": "Grilled Sardines with Lemon Wedges",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炖章鱼和沙拉",
+     "nameEn": "Octopus stew",
+     "orig": "Pulpo Guisado Y Ensalada",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "皱皮土豆配莫霍酱",
+     "nameEn": "Papas with mojo",
+     "orig": "Papas Arrugadas Y Mojito",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 2205,
+    "checked": "2026-12",
+    "topics": [
+     "octopus (211)",
+     "typical Canarian food (79)",
+     "guachinche (50)",
+     "wrinkled potatoes (55)",
+     "cuttlefish (47)",
+     "wreckfish (29)",
+     "eggs with mole (20)",
+     "fresh fish (42)",
+     "sardines (21)",
+     "Chickpeas (34)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=bodegon%20el%20puntero%20C.%20San%20Clemente%2C%2013%2C%2038003%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "A small local place, amazing fresh food for great prices and great service.",
+     "It is a fresh fish eatery with a very simple setup, kind staff and tasty dishes."
+    ],
+    "quotesZh": [
+     "本地小店，新鲜食物很棒，价格好，服务好。",
+     "简单的鲜鱼小馆，员工亲切，菜好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20bodegon%20el%20puntero"
+   },
+   "dishesTopic": [
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：章鱼",
+    "Google reviewers often mention: Octopus"
+   ]
+  },
+  {
+   "id": "d-tapas-26-tapas-restaurant-",
+   "name": "D'Tapas,26 - tapas restaurant Santa Cruz",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "Tapas",
+   "address": "C. Teobaldo Power, 26, 38002 Santa Cruz de Tenerife, Spain",
+   "lat": 28.468358,
+   "lng": -16.2514734,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": true
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    },
+    {
+     "name": "烤牛脸颊",
+     "nameEn": "Beef cheek",
+     "orig": "Carrillera Roasted Beef Cheek",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "伊比利亚火腿",
+     "nameEn": "Ibérico ham",
+     "orig": "Jamón Ibérico Iberian Ham",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "加利西亚式章鱼",
+     "nameEn": "Pulpo a la gallega",
+     "orig": "Pulpo A la Gallega Galician-style",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼俄式沙拉",
+     "nameEn": "Ensaladilla",
+     "orig": "Ensaladilla Con Melva Russian Sala",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Tapas bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 994,
+    "checked": "2026-12",
+    "topics": [
+     "tartare (11)",
+     "sangria (23)",
+     "outdoor seating (6)",
+     "pedestrian street location (10)",
+     "octopus (22)",
+     "cod (12)",
+     "Galician-style octopus (4)",
+     "beef cheeks (4)",
+     "barraquito (3)",
+     "Iberian pork secreto (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=D%27Tapas%2C26%20-%20tapas%20restaurant%20Santa%20Cruz%20C.%20Teobaldo%20Power%2C%2026%2C%2038002%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Great service by very friendly staff, tasty food at reasonable prices",
+     "It was delicious, the added fruits and nuts gave it a wealth of flavors."
+    ],
+    "quotesZh": [
+     "员工非常友好，服务好，菜好吃，价格合理",
+     "很好吃，加入的水果和坚果让味道很丰富。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20D%27Tapas%2C26%20-%20tapas%20restaurant%20Santa%20Cruz"
+   },
+   "dishesTopic": [
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": true
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    },
+    {
+     "name": "牛脸肉",
+     "nameEn": "Beef cheeks",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鞑靼生牛肉、章鱼、牛脸肉",
+    "Google reviewers often mention: Tartare, Octopus, Beef cheeks"
+   ]
+  },
+  {
+   "id": "taberna-puerto-libre",
+   "name": "Taberna Puerto Libre",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "Tavern",
+   "address": "C. de Carmen Monteverde, 50, 38003 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4667924,
+   "lng": -16.2551522,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    },
+    {
+     "name": "墨西哥青柠辣虾",
+     "nameEn": "Aguachile",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "阿根廷小馅饼",
+     "nameEn": "Empanadas",
+     "orig": "Empanadillas Argentinas",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Tavern",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 365,
+    "checked": "2026-12",
+    "topics": [
+     "empanadillas (35)",
+     "ceviche (13)",
+     "pork knuckle (11)",
+     "squid sandwich (10)",
+     "aguachile (7)",
+     "beef empanadas (6)",
+     "eggplants (6)",
+     "Argentine empanadas (3)",
+     "Angus ribeye (3)",
+     "picanha (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Taberna%20Puerto%20Libre%20C.%20de%20Carmen%20Monteverde%2C%2050%2C%2038003%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "We ate ceviche- salad with fish, it was so fresh and aromatic.",
+     "Quality of the food, drinks, service and location is the best."
+    ],
+    "quotesZh": [
+     "我们吃了柠汁腌鱼沙拉，非常新鲜，香气十足。",
+     "菜、饮品、服务和位置都是最好的。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Taberna%20Puerto%20Libre"
+   },
+   "dishesTopic": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：酸橘汁腌鱼、烤猪肘",
+    "Google reviewers often mention: Ceviche, Pork knuckle"
+   ]
+  },
+  {
+   "id": "la-churrera-tradicional",
+   "name": "La Churrería Tradicional",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "吉事果",
+   "address": "de, C Valentin Sanz, 3, 38003 Santa Cruz de Tenerife, Spain",
+   "lat": 28.465753,
+   "lng": -16.2515292,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "吉事果配巧克力",
+     "nameEn": "Churros with chocolate",
+     "orig": "Media de Churros Con Chocolate",
+     "must": true,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Churreria",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 880,
+    "checked": "2026-12",
+    "topics": [
+     "thin churros (5)",
+     "churros with chocolate (15)",
+     "dulce de leche (5)",
+     "size of the churros (3)",
+     "crispy churros (6)",
+     "non-greasy churros (3)",
+     "cozy churro shop (2)",
+     "golden churros (2)",
+     "churro dough (2)",
+     "thick dark chocolate (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Churrer%C3%ADa%20Tradicional%20de%2C%20C%20Valentin%20Sanz%2C%203%2C%2038003%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Just well executed, tasty churros with chocolate here.",
+     "The best around town, quality food, at reasonable prices."
+    ],
+    "quotesZh": [
+     "这里的吉事果配巧克力做得很好吃。",
+     "城里最好，菜品质高，价格合理。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20La%20Churrer%C3%ADa%20Tradicional"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（880 条评价）",
+    "Google 4.6 (880 reviews)"
+   ]
+  },
+  {
+   "id": "la-jama",
+   "name": "La Jama",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "Tapas",
+   "address": "Calle José Hernández Alfonso, 1 Puestos 12 y 13 exteriores, 38003 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4629299,
+   "lng": -16.2525538,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "章鱼碎炖",
+     "nameEn": "Octopus ropa vieja",
+     "orig": "Ropa Vieja de Pulpo",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "曼切戈芝士蛋糕",
+     "nameEn": "Manchego cheesecake",
+     "orig": "Tarta de Queso Manchego",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Tapas bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 137,
+    "checked": "2026-12",
+    "topics": [
+     "artichokes (10)",
+     "gluten-free bread (4)",
+     "cozy atmosphere (11)",
+     "octopus ropa vieja (2)",
+     "eggplant toast (2)",
+     "tasty tapas (3)",
+     "El Hierro local products (4)",
+     "Rebeca's service (2)",
+     "train track (2)",
+     "ham croquettes (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Jama%20Calle%20Jos%C3%A9%20Hern%C3%A1ndez%20Alfonso%2C%201%20Puestos%2012%20y%2013%20exteriores%2C%2038003%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Best food and fastest service we’ve experienced on all of the Canary Islands!",
+     "Amazing coffee, great flavor."
+    ],
+    "quotesZh": [
+     "在加那利群岛吃过最好的菜、最快的服务！",
+     "咖啡很棒，风味好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20La%20Jama"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（137 条评价）",
+    "Google 4.9 (137 reviews)"
+   ]
+  },
+  {
+   "id": "bodeguita-canaria",
+   "name": "Bodeguita Canaria",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "西班牙菜",
+   "address": "C. Imeldo Serís, 18, 38003 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4658969,
+   "lng": -16.2493572,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "加那利蛋饼配奶酪酱",
+     "nameEn": "Tortilla with almogrote",
+     "orig": "Tortilla Chácaras Y Silvo Almogrote",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "节日炖肉",
+     "nameEn": "Carne fiesta",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "酱汁小鱿鱼",
+     "nameEn": "Squid in sauce",
+     "orig": "Potas En Salsa",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "洋葱鳕鱼",
+     "nameEn": "Salt cod with onions",
+     "orig": "Bacalao Encebollado",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Spanish",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 3700,
+    "checked": "2026-12",
+    "topics": [
+     "ropa vieja (137)",
+     "typical Canarian food (366)",
+     "almogrote (116)",
+     "mojo (156)",
+     "wrinkled potatoes (59)",
+     "potatoes with mojo (29)",
+     "Canarian food (135)",
+     "Polvito Uruguayo (19)",
+     "cuttlefish (21)",
+     "grilled cheese (39)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Bodeguita%20Canaria%20C.%20Imeldo%20Ser%C3%ADs%2C%2018%2C%2038003%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "I especially enjoyed the self cooked beef on stone."
+    ],
+    "quotesZh": [
+     "我特别喜欢自己在石板上烤的牛肉。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Bodeguita%20Canaria"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.5 分（3,700 条评价）",
+    "Google 4.5 (3,700 reviews)"
+   ]
+  },
+  {
+   "id": "punto-brocheta",
+   "name": "Punto Brocheta",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "C. Bethencourt Alfonso, 38002 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4672695,
+   "lng": -16.2481158,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "小牛肉",
+     "nameEn": "Veal",
+     "must": true
+    },
+    {
+     "name": "肉鱼串",
+     "nameEn": "Skewers",
+     "orig": "Meat and Fish Skewers",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "西班牙海鲜饭",
+     "nameEn": "Paella",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "桑格利亚酒",
+     "nameEn": "Sangria",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 401,
+    "checked": "2026-12",
+    "topics": [
+     "skewers (57)",
+     "empanadillas (28)",
+     "tapas (16)",
+     "seafood skewer (9)",
+     "beef skewers (7)",
+     "baby squids (6)",
+     "beef empanadas (5)",
+     "veal (15)",
+     "vegetable tempura (3)",
+     "Caprese empanadilla (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Punto%20Brocheta%20C.%20Bethencourt%20Alfonso%2C%2038002%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Very nice place with very tasty food and nice service.",
+     "Small restaurant with amazing skills in preparing meat dishes."
+    ],
+    "quotesZh": [
+     "很好的地方，菜很好吃，服务不错。",
+     "小餐厅，肉菜做得很厉害。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Punto%20Brocheta"
+   },
+   "dishesTopic": [
+    {
+     "name": "Tapas",
+     "nameEn": "Tapas",
+     "must": true
+    },
+    {
+     "name": "小牛肉",
+     "nameEn": "Veal",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Tapas、小牛肉",
+    "Google reviewers often mention: Tapas, Veal"
+   ]
+  },
+  {
+   "id": "santo-pecado-restaurante",
+   "name": "Santo Pecado restaurante",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "Calle de S. Francisco, 16, 38002 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4681486,
+   "lng": -16.248812,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    },
+    {
+     "name": "大虾塔可",
+     "nameEn": "Prawn tacos",
+     "orig": "Tacos de Langostinos",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "脆章鱼",
+     "nameEn": "Crispy octopus",
+     "orig": "Pulpo Crujiente",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "碎肉塔可",
+     "nameEn": "Ropa vieja tacos",
+     "orig": "Tacos de Ropa Vieja",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 991,
+    "checked": "2026-12",
+    "topics": [
+     "croquettes (15)",
+     "prawn tacos (8)",
+     "outdoor seating (4)",
+     "tuna tartare (6)",
+     "octopus (10)",
+     "sangria (5)",
+     "terrace (13)",
+     "Chicken Wok (3)",
+     "moroccan style chicken curry (2)",
+     "black pork tacos (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Santo%20Pecado%20restaurante%20Calle%20de%20S.%20Francisco%2C%2016%2C%2038002%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Tasty dishes, local wine, sweet barraquito coffee & lovely service."
+    ],
+    "quotesZh": [
+     "菜好吃，本地葡萄酒，甜的 barraquito 咖啡，服务很好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Santo%20Pecado%20restaurante"
+   },
+   "dishesTopic": [
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可乐饼、章鱼",
+    "Google reviewers often mention: Croquettes, Octopus"
+   ]
+  },
+  {
+   "id": "dragon-kitchen-tenerife",
+   "name": "Dragon Kitchen Tenerife",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "中餐",
+   "address": "Av. de San Sebastián, 60, 38005 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4638349,
+   "lng": -16.2522706,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    },
+    {
+     "name": "牛肝菌鸭肉饺",
+     "nameEn": "Duck dumplings",
+     "orig": "Jiaozi Pato Con Boletus",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸭肉炒饭",
+     "nameEn": "Duck fried rice",
+     "orig": "Arroz Frito Pato",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸭胸炒面",
+     "nameEn": "Stir-fried noodles with duck",
+     "orig": "Tallarines Salteados Con Magret de",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酸辣汤",
+     "nameEn": "Hot and sour soup",
+     "orig": "Sopa Agripicante",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "青岛啤酒",
+     "nameEn": "Tsingtao",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chinese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 522,
+    "checked": "2026-12",
+    "topics": [
+     "dragon egg (8)",
+     "Ku-bak rice (9)",
+     "duck (17)",
+     "award-winning rice (5)",
+     "food presentation (9)",
+     "Peking Duck with Pancakes (4)",
+     "sweet and sour pork (4)",
+     "bao bun (2)",
+     "Beef Pad Thai (2)",
+     "vegetable wontons (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Dragon%20Kitchen%20Tenerife%20Av.%20de%20San%20Sebasti%C3%A1n%2C%2060%2C%2038005%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Very good food, great service, and cozy place."
+    ],
+    "quotesZh": [
+     "菜很好，服务棒，地方舒适。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Dragon%20Kitchen%20Tenerife"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸭肉",
+     "nameEn": "Duck",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸭肉",
+    "Google reviewers often mention: Duck"
+   ]
+  },
+  {
+   "id": "restaurante-jia",
+   "name": "Restaurante Jia",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "中餐",
+   "address": "Emilio Calzadilla, 5, 38002 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4686669,
+   "lng": -16.2485967,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "牛肉饭",
+     "nameEn": "Beef rice",
+     "orig": "Arroz Con Ternera",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "糖醋虾",
+     "nameEn": "Sweet and sour prawns",
+     "orig": "Gambas Agridulce",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "裙带菜沙拉",
+     "nameEn": "Wakame salad",
+     "orig": "Ensalada de Wakame",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "沙茶鸡",
+     "nameEn": "Sha cha chicken",
+     "orig": "Pollo Sha Cha",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Chinese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 311,
+    "checked": "2026-12",
+    "topics": [
+     "Singapore noodles (4)",
+     "sweet and sour chicken (5)",
+     "house rolls (4)",
+     "pork dumplings (2)",
+     "teriyaki chicken (3)",
+     "gluten-free options (3)",
+     "terrace (4)",
+     "food presentation (3)",
+     "vegan options (3)",
+     "rice with beef (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Jia%20Emilio%20Calzadilla%2C%205%2C%2038002%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "That Spicy Crispy Chicken is the bomb!"
+    ],
+    "quotesZh": [
+     "那道辣脆炸鸡太绝了！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Restaurante%20Jia"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "kazoku-izakaya",
+   "name": "Kazoku Izakaya",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "C. San Clemente, 43, 38002 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4694977,
+   "lng": -16.2524212,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "握寿司",
+     "nameEn": "Nigiri",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "奶油甜点",
+     "nameEn": "Cream dessert",
+     "orig": "Crema",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力慕斯",
+     "nameEn": "Chocolate mousse",
+     "orig": "Mousse de Chocolate Con",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鱼籽三文鱼卷",
+     "nameEn": "Salmon roll",
+     "orig": "Roll de Salmón Con Huevas",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Steak tartare",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1154,
+    "checked": "2026-12",
+    "topics": [
+     "eel uramaki (4)",
+     "Nigiri (43)",
+     "scallop nigiri (12)",
+     "tuna tartare (7)",
+     "food presentation (22)",
+     "gyoza (8)",
+     "steak tartare (4)",
+     "deconstructed croquette (3)",
+     "terrace (14)",
+     "smoked tempura octopus (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kazoku%20Izakaya%20C.%20San%20Clemente%2C%2043%2C%2038002%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Lovely place, delicious food, excellent service and atmosphere!",
+     "We were looking for Japanese food and found this place."
+    ],
+    "quotesZh": [
+     "可爱的地方，菜好吃，服务和氛围都很棒！",
+     "我们想吃日本菜，找到了这里。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Kazoku%20Izakaya"
+   },
+   "dishesTopic": [
+    {
+     "name": "握寿司",
+     "nameEn": "Nigiri",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Steak tartare",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：握寿司、煎饺、鞑靼生牛肉",
+    "Google reviewers often mention: Nigiri, Gyoza, Steak tartare"
+   ]
+  },
+  {
+   "id": "kiki-restaurante-japons",
+   "name": "Kiki Restaurante Japonés",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Hotel Urban Anaga, C. Imeldo Serís, 19, 38003 Santa Cruz de Tenerife, Spain",
+   "lat": 28.465792,
+   "lng": -16.249505,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "握寿司",
+     "nameEn": "Nigiri",
+     "must": true
+    },
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    },
+    {
+     "name": "炙烤牛肉握寿司",
+     "nameEn": "Beef nigiri",
+     "orig": "UDS Nigiri Niku Crunchy Smoked",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "天妇罗",
+     "nameEn": "Tempura",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鲜果奶油甜点",
+     "nameEn": "Cream dessert",
+     "orig": "Creamy Dessert with Fresh Fruit",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 828,
+    "checked": "2026-12",
+    "topics": [
+     "truffle hotate nigiri (5)",
+     "nigiri (28)",
+     "tasting menu (40)",
+     "short menu (55)",
+     "Kiki menu (21)",
+     "sommelier (14)",
+     "cocktails (57)",
+     "food presentation (16)",
+     "usuzukuri and sake tasting (3)",
+     "gyoza (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Kiki%20Restaurante%20Japon%C3%A9s%20Hotel%20Urban%20Anaga%2C%20C.%20Imeldo%20Ser%C3%ADs%2C%2019%2C%2038003%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "It was really delicious, very high quality food and for a decent price."
+    ],
+    "quotesZh": [
+     "真的很好吃，品质很高，价格也合理。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Kiki%20Restaurante%20Japon%C3%A9s"
+   },
+   "dishesTopic": [
+    {
+     "name": "握寿司",
+     "nameEn": "Nigiri",
+     "must": true
+    },
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：握寿司、品鉴套餐、煎饺",
+    "Google reviewers often mention: Nigiri, Tasting menu, Gyoza"
+   ]
+  },
+  {
+   "id": "dareshasu",
+   "name": "Dareshasu",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "C. Suárez Guerra, 47, 38002 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4686511,
+   "lng": -16.2521798,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "大阪烧",
+     "nameEn": "Okonomiyaki",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    }
+   ],
+   "note": "谷歌评论常提到：大阪烧、煎饺",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": "Google reviewers often mention: Okonomiyaki, Gyoza",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1754,
+    "checked": "2026-12",
+    "topics": [
+     "maki rolls (34)",
+     "Filipino food (61)",
+     "cozy atmosphere (33)",
+     "vegan options (76)",
+     "okonomiyaki (13)",
+     "gyoza (15)",
+     "portions (38)",
+     "Philippine beer (5)",
+     "Tempura ice cream (4)",
+     "mochis (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Dareshasu%20C.%20Su%C3%A1rez%20Guerra%2C%2047%2C%2038002%20Santa%20Cruz%20de%20Tenerife%2C%20Spain"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Dareshasu"
+   },
+   "dishesTopic": [
+    {
+     "name": "大阪烧",
+     "nameEn": "Okonomiyaki",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：大阪烧、煎饺",
+    "Google reviewers often mention: Okonomiyaki, Gyoza"
+   ]
+  },
+  {
+   "id": "pezka-sushi-fusin",
+   "name": "PEZKA Sushi Fusión",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "寿司",
+   "address": "Calle de Sta. Teresita, 3, 38001 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4738001,
+   "lng": -16.251973,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼寿司卷",
+     "nameEn": "Tuna sushi roll",
+     "orig": "Rollo de Sushi Con Atún",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "黑烤肉煎饺",
+     "nameEn": "Gyoza",
+     "orig": "Gyozas de Asado Negro",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "握寿司",
+     "nameEn": "Nigiris",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Sushi",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 382,
+    "checked": "2026-12",
+    "topics": [
+     "gyoza (28)",
+     "scallop nigiri (10)",
+     "Ebi pomelo (11)",
+     "ceviche (17)",
+     "macho maki (7)",
+     "nigiri (10)",
+     "uramaki (6)",
+     "niku maki (4)",
+     "salmon roll (4)",
+     "explanation of the dishes (15)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=PEZKA%20Sushi%20Fusi%C3%B3n%20Calle%20de%20Sta.%20Teresita%2C%203%2C%2038001%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Attentive service explaining the dishes well and without pretense.",
+     "Truly amazing food and such a charming place in general!"
+    ],
+    "quotesZh": [
+     "服务周到，菜讲解得清楚，毫不做作。",
+     "菜真的很惊艳，整个地方也很迷人！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20PEZKA%20Sushi%20Fusi%C3%B3n"
+   },
+   "dishesTopic": [
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    },
+    {
+     "name": "握寿司",
+     "nameEn": "Nigiri",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：煎饺、酸橘汁腌鱼、握寿司",
+    "Google reviewers often mention: Gyoza, Ceviche, Nigiri"
+   ]
+  },
+  {
+   "id": "ramen-kagura-santa-cruz",
+   "name": "Ramen Kagura Santa Cruz",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "餐厅",
+   "address": "C. Bethencourt Alfonso, 5, 38002 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4673516,
+   "lng": -16.2485804,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "炸虾咖喱",
+     "nameEn": "Ebi fry curry",
+     "orig": "Ebifry Kurry",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "泡菜",
+     "nameEn": "Kimchi",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼小丸子",
+     "nameEn": "Takoyaki",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "米饭",
+     "nameEn": "Rice",
+     "orig": "Arroz",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 726,
+    "checked": "2026-12",
+    "topics": [
+     "ramen (155)",
+     "gyoza (26)",
+     "Takoyaki (23)",
+     "katsu curry (7)",
+     "ramen sukiyaki (7)",
+     "Tantanmen (6)",
+     "Japanese food (36)",
+     "seasonal ramen (6)",
+     "vegan options (11)",
+     "karaage (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ramen%20Kagura%20Santa%20Cruz%20C.%20Bethencourt%20Alfonso%2C%205%2C%2038002%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Then Tonkutsu Ramen, the broth was great (the portion was a bit small).",
+     "We ordered miso and soya ramen, plus gyoza – it was absolutely delicious!"
+    ],
+    "quotesZh": [
+     "然后是豚骨拉面，汤底很棒（分量有点小）。",
+     "我们点了味噌和酱油拉面，还有煎饺——太好吃了！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Ramen%20Kagura%20Santa%20Cruz"
+   },
+   "dishesTopic": [
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": false
+    },
+    {
+     "name": "咖喱猪排",
+     "nameEn": "Katsu curry",
+     "must": false
+    },
+    {
+     "name": "担担面",
+     "nameEn": "Tantanmen",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：拉面、煎饺、章鱼烧",
+    "Google reviewers often mention: Ramen, Gyoza, Takoyaki"
+   ]
+  },
+  {
+   "id": "hanbok-bar",
+   "name": "Hanbok bar",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "韩餐",
+   "address": "C. la Marina, 61, 38001 Santa Cruz de Tenerife, Spain",
+   "lat": 28.472137,
+   "lng": -16.2475991,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "紫菜包饭",
+     "nameEn": "Kimbap",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "泡菜煎饺",
+     "nameEn": "Kimchi gyoza",
+     "orig": "Gyozas Kimchi",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "辣炸鸡",
+     "nameEn": "Spicy fried chicken",
+     "orig": "Pollo Frito Picante",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "韩式杂菜",
+     "nameEn": "Japchae",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸酱面",
+     "nameEn": "Jajangmyeon",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Korean",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 345,
+    "checked": "2026-12",
+    "topics": [
+     "spicy fried chicken (13)",
+     "kimbap (11)",
+     "gyoza (8)",
+     "explanation of the dishes (25)",
+     "Korean BBQ (5)",
+     "ceviche (4)",
+     "pork bibimbap (3)",
+     "tteokbokki (7)",
+     "Jajangmyeon (4)",
+     "Japchae (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Hanbok%20bar%20C.%20la%20Marina%2C%2061%2C%2038001%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Excellent food, staff, and authentic Korean experience."
+    ],
+    "quotesZh": [
+     "菜、员工都很棒，正宗韩国体验。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Hanbok%20bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "紫菜包饭",
+     "nameEn": "Kimbap",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "韩式烤肉",
+     "nameEn": "Korean BBQ",
+     "must": false
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    },
+    {
+     "name": "辣炒年糕",
+     "nameEn": "Tteokbokki",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：紫菜包饭、煎饺、韩式烤肉",
+    "Google reviewers often mention: Kimbap, Gyoza, Korean BBQ"
+   ]
+  },
+  {
+   "id": "avila-tei-japanese-restauran",
+   "name": "Avila-Tei Japanese Restaurant",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "Calle Cineasta Miguel Brito, 2, 38007 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4632025,
+   "lng": -16.2638154,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "松露油鱼握寿司",
+     "nameEn": "Butterfish nigiri",
+     "orig": "Nigiri de Pez Mantequilla Con Trufa",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "日式披萨",
+     "nameEn": "Okonomiyaki",
+     "orig": "Pizza Japonesa",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "白鱼柠汁腌鱼",
+     "nameEn": "Ceviche",
+     "orig": "Ceviche de Pescado Blanco",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸弹沙拉",
+     "nameEn": "Dynamite salad",
+     "orig": "Ensalada Dinamita",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 555,
+    "checked": "2026-12",
+    "topics": [
+     "citrus maki (8)",
+     "Japanese pizza (6)",
+     "prawn taco (5)",
+     "maki rolls (8)",
+     "Tuna tartare (3)",
+     "scallop nigiri (2)",
+     "eel nigiri (2)",
+     "ceviche (3)",
+     "food presentation (8)",
+     "gyoza (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Avila-Tei%20Japanese%20Restaurant%20Calle%20Cineasta%20Miguel%20Brito%2C%202%2C%2038007%20Santa%20Cruz%20de%20Tenerife%2C%20Spain"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Avila-Tei%20Japanese%20Restaurant"
+   },
+   "dishesTopic": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": false
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：酸橘汁腌鱼、煎饺",
+    "Google reviewers often mention: Ceviche, Gyoza"
+   ]
+  },
+  {
+   "id": "ghios-burger-crafters",
+   "name": "Ghio’s Burger Crafters",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "汉堡",
+   "address": "Calle, Emilio Calzadilla, 4, 38002 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4688878,
+   "lng": -16.2482504,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownie",
+     "must": true
+    },
+    {
+     "name": "招牌汉堡",
+     "nameEn": "Burger",
+     "orig": "Oasis Burger",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸鸡柳",
+     "nameEn": "Chicken fingers",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "柠檬派",
+     "nameEn": "Lemon pie",
+     "orig": "Pie de Limón",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hamburger",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 3315,
+    "checked": "2026-12",
+    "topics": [
+     "cheesecake (110)",
+     "bee gees burger (12)",
+     "rock music (9)",
+     "craft beers (71)",
+     "variety of beers (79)",
+     "outdoor seating (4)",
+     "tequeños (55)",
+     "brownie (49)",
+     "sweet potato chips (22)",
+     "homemade bread (16)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Ghio%E2%80%99s%20Burger%20Crafters%20Calle%2C%20Emilio%20Calzadilla%2C%204%2C%2038002%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Great burgers, beer and music, really cool place Fast and professional service 👌",
+     "The meat — juicy, the buns — soft, the potato wedges — outstanding."
+    ],
+    "quotesZh": [
+     "汉堡、啤酒和音乐都很棒，很酷的地方，服务快又专业 👌",
+     "肉多汁，面包软，薯角出色。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Ghio%E2%80%99s%20Burger%20Crafters"
+   },
+   "dishesTopic": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownie",
+     "must": true
+    },
+    {
+     "name": "自制面包",
+     "nameEn": "Homemade bread",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：芝士蛋糕、布朗尼、自制面包",
+    "Google reviewers often mention: Cheesecake, Brownie, Homemade bread"
+   ]
+  },
+  {
+   "id": "quebracho-asador-parrilla",
+   "name": "Quebracho asador, parrilla",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "阿根廷菜",
+   "address": "C. Ramón y Cajal, 9, 38004 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4659483,
+   "lng": -16.2572364,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "烤香肠",
+     "nameEn": "Grilled sausage",
+     "orig": "Con Salsiccia Grigliata",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉馅饼",
+     "nameEn": "Empanada de Carne",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "小馅饺",
+     "nameEn": "Empanadillas",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "肋眼牛排",
+     "nameEn": "Ojo de bife (ribeye)",
+     "orig": "Ojo de Bife",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Argentinian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 2660,
+    "checked": "2026-12",
+    "topics": [
+     "Beef Empanada (31)",
+     "chorizo criollo (25)",
+     "Argentine beef (72)",
+     "provoleta (56)",
+     "chorizo (46)",
+     "cheesecake (29)",
+     "dulce de leche (17)",
+     "skirt steak (22)",
+     "Ribeye (24)",
+     "picanha (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Quebracho%20asador%2C%20parrilla%20C.%20Ram%C3%B3n%20y%20Cajal%2C%209%2C%2038004%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Small restaurant, meat was amazing and service fast and super friendly",
+     "Very good quality of the food amazing atmosphere and attention."
+    ],
+    "quotesZh": [
+     "小餐厅，肉很棒，服务快又超级友好",
+     "菜品质很好，氛围和服务都很棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Quebracho%20asador%2C%20parrilla"
+   },
+   "dishesTopic": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：芝士蛋糕",
+    "Google reviewers often mention: Cheesecake"
+   ]
+  },
+  {
+   "id": "etreo-by-pedro-nel",
+   "name": "Etéreo by Pedro Nel",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Fine Dining",
+   "address": "C. San Antonio, 63, 38001 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4733955,
+   "lng": -16.2520925,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Steak tartare",
+     "must": true
+    },
+    {
+     "name": "菠萝柠汁腌鱼",
+     "nameEn": "Ceviche with pineapple",
+     "orig": "Rock Sama Ceviche with Pineapple",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "加那利金枪鱼鞑靼",
+     "nameEn": "Tuna tartare",
+     "orig": "Tartar de Atún Canario",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼意式饺",
+     "nameEn": "Octopus tortellini",
+     "orig": "Tortellini Con Pulpo Compuesto",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "兔肉酥皮派",
+     "nameEn": "Rabbit pâté en croûte",
+     "orig": "Pâté En Croûte de Conejo",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Fine dining",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 2589,
+    "checked": "2026-12",
+    "topics": [
+     "empanadillas (40)",
+     "ceviche (44)",
+     "steak tartare (24)",
+     "wreckfish (16)",
+     "croquettes (16)",
+     "suckling pig (10)",
+     "foie gras toast (8)",
+     "carpaccio (10)",
+     "entrecôte (8)",
+     "Tenderloin (13)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Et%C3%A9reo%20by%20Pedro%20Nel%20C.%20San%20Antonio%2C%2063%2C%2038001%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Great Food, Great Setting, Great Staff, Great Service .....",
+     "The food I ordered went like so, starters with bread service and taco starter."
+    ],
+    "quotesZh": [
+     "菜好，环境好，员工好，服务好……",
+     "我点的菜是先上面包，再上塔可前菜。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Et%C3%A9reo%20by%20Pedro%20Nel"
+   },
+   "dishesTopic": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    },
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Steak tartare",
+     "must": true
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    },
+    {
+     "name": "生牛肉片",
+     "nameEn": "Carpaccio",
+     "must": false
+    },
+    {
+     "name": "肋眼牛排",
+     "nameEn": "Entrecôte",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：酸橘汁腌鱼、鞑靼生牛肉、可乐饼",
+    "Google reviewers often mention: Ceviche, Steak tartare, Croquettes"
+   ]
+  },
+  {
+   "id": "tlaxcallan-by-hern-sedeo",
+   "name": "TLAXCALLAN by Herón Sedeño",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "墨西哥菜",
+   "address": "C. Viera y Clavijo, 38, 38002 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4695225,
+   "lng": -16.2541451,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    },
+    {
+     "name": "牛油果酱配猪皮",
+     "nameEn": "Guacamole with chicharrón",
+     "orig": "Guacamole Con Chicharron",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "辣盐玛格丽特",
+     "nameEn": "Margarita",
+     "orig": "Margarita Con Borde de Chile",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛油果辣酱卷饼",
+     "nameEn": "Enchiladas",
+     "orig": "Enchiladas Con Salsa Y Aguacate",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "酱料拼",
+     "nameEn": "Salsas",
+     "orig": "Surtido de Salsas",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mexican",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 685,
+    "checked": "2026-12",
+    "topics": [
+     "cochinita pibil (21)",
+     "ceviche (24)",
+     "chicken with mole (8)",
+     "Guacamole with Chicharron (5)",
+     "tuna toast (6)",
+     "corn cake (5)",
+     "rack of veal (6)",
+     "prawns (7)",
+     "Michoacán-style carnitas (2)",
+     "Tres leches cake (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=TLAXCALLAN%20by%20Her%C3%B3n%20Sede%C3%B1o%20C.%20Viera%20y%20Clavijo%2C%2038%2C%2038002%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Lovely staff, great food and great vibes!",
+     "The green sauce was our favorite so tasty I wanted it on all the dishes!"
+    ],
+    "quotesZh": [
+     "员工可爱，菜好吃，氛围棒！",
+     "绿酱是我们的最爱，好吃到想每道菜都蘸！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20TLAXCALLAN%20by%20Her%C3%B3n%20Sede%C3%B1o"
+   },
+   "dishesTopic": [
+    {
+     "name": "酸橘汁腌鱼",
+     "nameEn": "Ceviche",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：酸橘汁腌鱼",
+    "Google reviewers often mention: Ceviche"
+   ]
+  },
+  {
+   "id": "tapas-del-huerto",
+   "name": "Tapas del Huerto",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "Juice shop",
+   "address": "Mercado La Recova, Av. de San Sebastián, 51, planta baja puesto 1, 38003 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4627202,
+   "lng": -16.2520458,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": true
+    },
+    {
+     "name": "巴西莓碗",
+     "nameEn": "Açaí bowl",
+     "orig": "Açaí Cup",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "蔬菜三明治",
+     "nameEn": "Vegetable sandwiches",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Juice shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 339,
+    "checked": "2026-12",
+    "topics": [
+     "acai (26)",
+     "vegan options (22)",
+     "sandwiches (51)",
+     "healthy juices (7)",
+     "natural juices (5)",
+     "cold pressed juices (2)",
+     "friendly owners (7)",
+     "smoothies (19)",
+     "fresh juices (8)",
+     "fresh fruit (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Tapas%20del%20Huerto%20Mercado%20La%20Recova%2C%20Av.%20de%20San%20Sebasti%C3%A1n%2C%2051%2C%20planta%20baja%20puesto%201%2C%2038003%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "They have full menu in English and offer 100% vegan.",
+     "Great natural fruit juices and fresh fruit salad!"
+    ],
+    "quotesZh": [
+     "有完整英文菜单，也有 100% 纯素选择。",
+     "天然果汁很棒，鲜果沙拉也好！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Tapas%20del%20Huerto"
+   },
+   "dishesTopic": [
+    {
+     "name": "三明治",
+     "nameEn": "Sandwiches",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：三明治",
+    "Google reviewers often mention: Sandwiches"
+   ]
+  },
+  {
+   "id": "con-limn-y-sal-santa-cruz",
+   "name": "Con Limón y Sal Santa Cruz",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "墨西哥菜",
+   "address": "Av. Francisco la Roche, 7, 38001 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4700426,
+   "lng": -16.2476607,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "尤卡坦手撕猪肉玉米片",
+     "nameEn": "Cochinita nachos",
+     "orig": "Nachos de Cochinita Pibil",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "墨西哥芝士饼",
+     "nameEn": "Quesadilla",
+     "orig": "Quesadilla Frida Kahlo",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉玉米片",
+     "nameEn": "Chicken nachos",
+     "orig": "Nachos Pollo Chavito",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "塔可",
+     "nameEn": "Tacos",
+     "orig": "Tacos 5uds",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mexican",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 2733,
+    "checked": "2026-12",
+    "topics": [
+     "waitress Candi (23)",
+     "margaritas (105)",
+     "quesadilla (48)",
+     "cocktails (105)",
+     "terrace (22)",
+     "tortilla chips (15)",
+     "tacos al pastor (10)",
+     "pleasant staff (34)",
+     "cochinita pibil (4)",
+     "strawberry margarita (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Con%20Lim%C3%B3n%20y%20Sal%20Santa%20Cruz%20Av.%20Francisco%20la%20Roche%2C%207%2C%2038001%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "The decor and customer service were great, I wished more flavour for the tacos.",
+     "Lovey food, juicy and tasty with a lovely service by our server Candy."
+    ],
+    "quotesZh": [
+     "装修和服务都很好，只是希望塔可味道再足一点。",
+     "菜多汁好吃，服务员 Candy 服务很贴心。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Con%20Lim%C3%B3n%20y%20Sal%20Santa%20Cruz"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "delhi-darbar",
+   "name": "Delhi Darbar",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "印度菜",
+   "address": "Av. Francisco la Roche, 31, 38001 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4726552,
+   "lng": -16.2472728,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "招牌特色菜",
+     "nameEn": "House special",
+     "orig": "Delhi Darbar Especial",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "萨莫萨酸辣小吃",
+     "nameEn": "Samosa Chaat",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "坦都里烤肉拼盘",
+     "nameEn": "Tandoori mixed grill",
+     "orig": "Parrillada Mixta Tandoori",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "肉咖喱角",
+     "nameEn": "Meat samosa",
+     "orig": "Samosa de Carne",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Indian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 2155,
+    "checked": "2026-12",
+    "topics": [
+     "coconut rice (12)",
+     "vegan options (29)",
+     "samosa chaat (6)",
+     "chicken with mango (3)",
+     "sangria (4)",
+     "pilau rice (3)",
+     "staff friendliness (15)",
+     "terrace (8)",
+     "spice level (15)",
+     "samosas (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Delhi%20Darbar%20Av.%20Francisco%20la%20Roche%2C%2031%2C%2038001%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Food quality is excellent and service also very nice and staff behavior good....",
+     "Great place, nice freshly cooked Indian Cuisine, reasonably priced also"
+    ],
+    "quotesZh": [
+     "菜品质出色，服务也很好，员工态度好……",
+     "好地方，现做的印度菜，价格也合理"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Delhi%20Darbar"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "porsabor",
+   "name": "Porsabor",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "冰淇淋店",
+   "address": "C. el Pilar, 2, 38002 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4682803,
+   "lng": -16.2509852,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "开心果冰淇淋",
+     "nameEn": "Pistachio ice cream",
+     "must": true
+    },
+    {
+     "name": "冰淇淋",
+     "nameEn": "Ice Cream",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "双球甜筒",
+     "nameEn": "Ice cream cone",
+     "orig": "Two Scoop Ice Cream Cone",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "阿芙佳朵",
+     "nameEn": "Affogato",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "开心果巧克力冰淇淋",
+     "nameEn": "Ice cream",
+     "orig": "Helado de Pistacho Y de Chocolate",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Ice cream shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 2062,
+    "checked": "2026-12",
+    "topics": [
+     "pistachio ice cream (99)",
+     "sugar-free ice cream (30)",
+     "cozy atmosphere (16)",
+     "gluten-free cones (31)",
+     "gluten-free options (57)",
+     "Italian ice cream (23)",
+     "artisan ice cream (26)",
+     "variety of flavors (185)",
+     "ice cream quality (25)",
+     "hazelnut ice cream (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Porsabor%20C.%20el%20Pilar%2C%202%2C%2038002%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Best ice cream in town , lovely personal serving u"
+    ],
+    "quotesZh": [
+     "城里最好的冰淇淋，服务很贴心"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Porsabor"
+   },
+   "dishesTopic": [
+    {
+     "name": "开心果冰淇淋",
+     "nameEn": "Pistachio ice cream",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：开心果冰淇淋",
+    "Google reviewers often mention: Pistachio ice cream"
+   ]
+  },
+  {
+   "id": "restaurante-rincn-de-pedro",
+   "name": "Restaurante Rincón de Pedro",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "餐厅",
+   "address": "C. los Molinos, 73, 38005 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4603696,
+   "lng": -16.2551047,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    },
+    {
+     "name": "虾仁饭",
+     "nameEn": "Prawn rice",
+     "orig": "Arroz Con Gambas",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "自制甜点",
+     "nameEn": "Homemade desserts",
+     "orig": "Postres Caseros",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wine",
+     "orig": "Vino",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "招牌菜",
+     "nameEn": "House dish",
+     "orig": "Zaperoco",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 2802,
+    "checked": "2026-12",
+    "topics": [
+     "rice with prawns (72)",
+     "homemade desserts (48)",
+     "tres leches cake (22)",
+     "croquettes (26)",
+     "wreckfish (18)",
+     "fried rabbit (15)",
+     "house pork tenderloin (15)",
+     "terrace (41)",
+     "barraquito (16)",
+     "huevos moles (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Rinc%C3%B3n%20de%20Pedro%20C.%20los%20Molinos%2C%2073%2C%2038005%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Tasty food with great price and excellent service!",
+     "The Spanish flavors were flavorful, a bit spicy, and incredibly filling."
+    ],
+    "quotesZh": [
+     "菜好吃，价格好，服务出色！",
+     "西班牙风味浓郁，微辣，非常管饱。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Restaurante%20Rinc%C3%B3n%20de%20Pedro"
+   },
+   "dishesTopic": [
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可乐饼",
+    "Google reviewers often mention: Croquettes"
+   ]
+  },
+  {
+   "id": "la-deliziosa",
+   "name": "La Deliziosa",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "甜点店",
+   "address": "Rbla. de Sta. Cruz, 64, 38004 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4695675,
+   "lng": -16.2595061,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "西西里奶酪卷",
+     "nameEn": "Cannoli",
+     "must": true
+    },
+    {
+     "name": "那不勒斯贝壳酥",
+     "nameEn": "Sfogliatella",
+     "orig": "Sfogliatella Pastry with Powdered",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": false
+    },
+    {
+     "name": "榛子杏仁饼干",
+     "nameEn": "Hazelnut cookies",
+     "orig": "Galletas de Avellana Y Almendra",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pastry shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 5,
+    "count": 241,
+    "checked": "2026-12",
+    "topics": [
+     "sfogliatelle (8)",
+     "cannoli (14)",
+     "cozy atmosphere (13)",
+     "pistachio cream (8)",
+     "Neapolitan sweets (6)",
+     "focaccia (5)",
+     "borbone coffee (3)",
+     "Italian pastry shop (8)",
+     "doughnuts (3)",
+     "arancini (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Deliziosa%20Rbla.%20de%20Sta.%20Cruz%2C%2064%2C%2038004%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "A true gem for anyone who loves real Italian coffee and pastries!",
+     "In my opinion, it’s the best place for a coffee break in Santa Cruz!"
+    ],
+    "quotesZh": [
+     "热爱正宗意大利咖啡和点心的人的宝藏店！",
+     "我认为这是圣克鲁斯喝咖啡歇脚的最佳去处！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20La%20Deliziosa"
+   },
+   "dishesTopic": [
+    {
+     "name": "西西里奶酪卷",
+     "nameEn": "Cannoli",
+     "must": true
+    },
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：西西里奶酪卷、佛卡夏",
+    "Google reviewers often mention: Cannoli, Focaccia"
+   ]
+  },
+  {
+   "id": "finde-caf",
+   "name": "Finde Café",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "意式咖啡吧",
+   "address": "P.º Milicias de Garachico, 6, 38002 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4684458,
+   "lng": -16.2485181,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado Toast",
+     "must": true
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    },
+    {
+     "name": "培根鸡蛋布里欧",
+     "nameEn": "Egg and bacon brioche",
+     "orig": "Egg Bacon Brioche",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "红薯碗",
+     "nameEn": "Sweet potato bowl",
+     "orig": "Bowl de Boniatos",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "无花果酱吐司",
+     "nameEn": "Fig toast",
+     "orig": "Tosta de Mermelada de Higos",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Espresso bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 933,
+    "checked": "2026-12",
+    "topics": [
+     "banana pancakes (7)",
+     "Avocado Toast (27)",
+     "brioche (27)",
+     "toasts (30)",
+     "matcha (21)",
+     "arepitas (3)",
+     "gluten-free brownie (4)",
+     "mango bowl (4)",
+     "protein smoothie (3)",
+     "barraquito (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Finde%20Caf%C3%A9%20P.%C2%BA%20Milicias%20de%20Garachico%2C%206%2C%2038002%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Great location, delicious food and the staff and service was faultless!",
+     "My favorite place to enjoy quality coffee and tasty food in Santa Cruz."
+    ],
+    "quotesZh": [
+     "位置很好，菜好吃，员工和服务无可挑剔！",
+     "在圣克鲁斯喝好咖啡、吃好东西我最喜欢这里。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Finde%20Caf%C3%A9"
+   },
+   "dishesTopic": [
+    {
+     "name": "牛油果吐司",
+     "nameEn": "Avocado Toast",
+     "must": true
+    },
+    {
+     "name": "抹茶",
+     "nameEn": "Matcha",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：牛油果吐司、抹茶",
+    "Google reviewers often mention: Avocado Toast, Matcha"
+   ]
+  },
+  {
+   "id": "d-panas-coffee-bar",
+   "name": "D' Panas Coffee Bar",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "餐厅",
+   "address": "Calle Fernández Navarro #20 con, C. de Leoncio Rodríguez, 47, 38005 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4615527,
+   "lng": -16.2539796,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "must": true
+    },
+    {
+     "name": "烤猪肉",
+     "nameEn": "Roast pork",
+     "must": true
+    },
+    {
+     "name": "玉米片",
+     "nameEn": "Nachos",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "奶酪香蕉馅饼",
+     "nameEn": "Cheese and plantain empanada",
+     "orig": "Empanada Queso Y Platano",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蒜香鸡胸",
+     "nameEn": "Garlic chicken",
+     "orig": "Chicken Breast with Garlic",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "啤酒",
+     "nameEn": "Beers",
+     "orig": "Cervezas",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 758,
+    "checked": "2026-12",
+    "topics": [
+     "arepas (94)",
+     "empanadas (82)",
+     "roast pork (21)",
+     "Venezuelan food (31)",
+     "pabellón empanada (15)",
+     "shredded beef (16)",
+     "nachos (34)",
+     "Russian salad (5)",
+     "reina pepiada (4)",
+     "nachos d'panas (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=D%27%20Panas%20Coffee%20Bar%20Calle%20Fern%C3%A1ndez%20Navarro%20%2320%20con%2C%20C.%20de%20Leoncio%20Rodr%C3%ADguez%2C%2047%2C%2038005%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "A good place with good food and excellent service.",
+     "Great atmosphere in the morning for a coffee."
+    ],
+    "quotesZh": [
+     "好地方，菜好，服务出色。",
+     "早上来喝咖啡氛围很好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20D%27%20Panas%20Coffee%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "must": true
+    },
+    {
+     "name": "烤猪肉",
+     "nameEn": "Roast pork",
+     "must": true
+    },
+    {
+     "name": "玉米片",
+     "nameEn": "Nachos",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：阿根廷馅饼、烤猪肉、玉米片",
+    "Google reviewers often mention: Empanadas, Roast pork, Nachos"
+   ]
+  },
+  {
+   "id": "cachitos-realfood-sin-gluten",
+   "name": "Cachitos Realfood. Sin gluten - Sin azúcar",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "意式咖啡吧",
+   "address": "Rbla. de Sta. Cruz, 44, 38004 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4689072,
+   "lng": -16.2601477,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "开心果巧克力咖啡",
+     "nameEn": "Pistachio coffee",
+     "orig": "Cafe Pistacho Y Chocolate",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownie",
+     "must": false
+    },
+    {
+     "name": "烤蛋饼",
+     "nameEn": "Baked tortilla",
+     "orig": "Tortilla Al Horno",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "咖喱手撕鸡吐司",
+     "nameEn": "Curry chicken toast",
+     "orig": "Tosta de Pollo Desmenuzado Al Curry",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Espresso bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 746,
+    "checked": "2026-12",
+    "topics": [
+     "sugar-free options (29)",
+     "gluten-free options (42)",
+     "healthy food (113)",
+     "workshops (53)",
+     "toasts (41)",
+     "barraquito (10)",
+     "pastry workshop (7)",
+     "healthy sweets (10)",
+     "brownie (6)",
+     "salmon toast (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cachitos%20Realfood.%20Sin%20gluten%20-%20Sin%20az%C3%BAcar%20Rbla.%20de%20Sta.%20Cruz%2C%2044%2C%2038004%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Super cute and quirky place with delectable service and delicious food.",
+     "Great choice of sugar and gluten-free produce, freshly cooked."
+    ],
+    "quotesZh": [
+     "超可爱又有个性的小店，服务贴心，菜好吃。",
+     "无糖和无麸质选择多，现做现卖。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Cachitos%20Realfood.%20Sin%20gluten%20-%20Sin%20az%C3%BAcar"
+   },
+   "dishesTopic": [
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownie",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：布朗尼",
+    "Google reviewers often mention: Brownie"
+   ]
+  },
+  {
+   "id": "aqu-s-caf-y-merienda",
+   "name": "Aquí, Sí - Café y Merienda",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡店",
+   "address": "C/ San Lucas, C. Pi y Margall, 13, esq, 38003 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4680702,
+   "lng": -16.2534696,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "加那利分层咖啡",
+     "nameEn": "Barraquito",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "短浓缩与摩泰台拉可颂",
+     "nameEn": "Cortado and croissant",
+     "orig": "Cortado Y Cruasán Con Mortadela Y",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": false
+    },
+    {
+     "name": "牛油果鸡蛋吐司",
+     "nameEn": "Avocado toast",
+     "orig": "Tostada de Aguacate Con Huevo",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自制蛋糕",
+     "nameEn": "Homemade cakes",
+     "orig": "Tartas Caseras",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 363,
+    "checked": "2026-12",
+    "topics": [
+     "bocadillo (18)",
+     "homemade cakes (9)",
+     "cozy atmosphere (26)",
+     "toasts (21)",
+     "sponge cakes (5)",
+     "croissants (5)",
+     "Cortado and Mortadella and Cheese Croissant (2)",
+     "XL cappuccinos (3)",
+     "Serrano ham toast (2)",
+     "cozy cafe (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Aqu%C3%AD%2C%20S%C3%AD%20-%20Caf%C3%A9%20y%20Merienda%20C/%20San%20Lucas%2C%20C.%20Pi%20y%20Margall%2C%2013%2C%20esq%2C%2038003%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Excellent coffee, super tasty food and delicious sweet desserts."
+    ],
+    "quotesZh": [
+     "咖啡出色，食物超好吃，甜点也美味。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Aqu%C3%AD%2C%20S%C3%AD%20-%20Caf%C3%A9%20y%20Merienda"
+   },
+   "dishesTopic": [
+    {
+     "name": "可颂",
+     "nameEn": "Croissants",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可颂",
+    "Google reviewers often mention: Croissants"
+   ]
+  },
+  {
+   "id": "iberostar-heritage-grand-men",
+   "name": "Iberostar Heritage Grand Mencey",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "餐厅",
+   "address": "Calle Dr. Jose Naveiras, 38, 38004 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4745031,
+   "lng": -16.253194,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.8 分（9,877 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": "Google 4.8 (9,877 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 9877,
+    "checked": "2026-12",
+    "topics": [],
+    "url": "https://www.google.com/maps/search/?api=1&query=Iberostar%20Heritage%20Grand%20Mencey%20Calle%20Dr.%20Jose%20Naveiras%2C%2038%2C%2038004%20Santa%20Cruz%20de%20Tenerife%2C%20Spain"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Iberostar%20Heritage%20Grand%20Mencey"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（9,877 条评价）",
+    "Google 4.8 (9,877 reviews)"
+   ]
+  },
+  {
+   "id": "monchys-cocteleria",
+   "name": "Monchys Cocteleria",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "Santo Domingo, 17, 38003 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4653576,
+   "lng": -16.249664,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "布里欧面包",
+     "nameEn": "Brioche",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktail",
+     "orig": "Coctel Ohana",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "辣味土豆",
+     "nameEn": "Patatas bravas",
+     "must": false
+    },
+    {
+     "name": "西班牙法式吐司",
+     "nameEn": "Torrija",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "百香果",
+     "nameEn": "Passion fruit",
+     "orig": "Maracuya",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 196,
+    "checked": "2026-12",
+    "topics": [
+     "original cocktails (12)",
+     "quiet terrace (3)",
+     "brioche (6)",
+     "macerated rum cocktail (2)",
+     "mozzarella sticks xl (2)",
+     "variety of cocktails (4)",
+     "elaborate dishes (3)",
+     "cocktail explanation (2)",
+     "patatas bravas (3)",
+     "pork rinds (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Monchys%20Cocteleria%20Santo%20Domingo%2C%2017%2C%2038003%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Cocktails, food and service are brilliant!!",
+     "Tasty and pretty cocktail and very friendly staff!"
+    ],
+    "quotesZh": [
+     "鸡尾酒、菜和服务都很棒！！",
+     "鸡尾酒好喝又好看，员工非常友好！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Monchys%20Cocteleria"
+   },
+   "dishesTopic": [
+    {
+     "name": "辣味土豆",
+     "nameEn": "Patatas bravas",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：辣味土豆",
+    "Google reviewers often mention: Patatas bravas"
+   ]
+  },
+  {
+   "id": "rambla-46",
+   "name": "Rambla 46",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "Rbla. de Sta. Cruz, 46, 38004 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4689569,
+   "lng": -16.2600693,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "must": true
+    },
+    {
+     "name": "炸鸡柳配薯条",
+     "nameEn": "Chicken fingers",
+     "orig": "Chicken Fingers with Fries",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉三明治",
+     "nameEn": "Chicken sandwich",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "米兰式牛排",
+     "nameEn": "Milanesa",
+     "orig": "Milanesa de Ternera",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "洋葱披萨",
+     "nameEn": "Onion pizza",
+     "orig": "Pizza Con Cebolla",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 357,
+    "checked": "2026-12",
+    "topics": [
+     "milanesas (71)",
+     "empanadas (28)",
+     "pizzas (47)",
+     "Argentine food (11)",
+     "Neapolitan milanesa (7)",
+     "Polvito Uruguayo (3)",
+     "beef empanadas (2)",
+     "goat cheese salad (2)",
+     "fugazzeta (5)",
+     "amount of food (17)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Rambla%2046%20Rbla.%20de%20Sta.%20Cruz%2C%2046%2C%2038004%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Amazing food, great service, very nice people.",
+     "Excellent food and massive portions, good choice of meals."
+    ],
+    "quotesZh": [
+     "菜很棒，服务好，人很好。",
+     "菜很出色，分量巨大，选择多。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Rambla%2046"
+   },
+   "dishesTopic": [
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：阿根廷馅饼",
+    "Google reviewers often mention: Empanadas"
+   ]
+  },
+  {
+   "id": "13-cielos-skybar",
+   "name": "13 Cielos Skybar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "餐厅",
+   "address": "C. el Pilar, 3, Planta Ático, 38002 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4681436,
+   "lng": -16.2510966,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "灯光桌",
+     "nameEn": "House special",
+     "orig": "Table Lumineuse",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 288,
+    "checked": "2026-12",
+    "topics": [
+     "cocktails (93)",
+     "rooftop (6)",
+     "views (21)",
+     "bartender Alessio (2)",
+     "cheese board (2)",
+     "city view (2)",
+     "kind staff (3)",
+     "grab a bite (4)",
+     "waiter service (3)",
+     "celebrations (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=13%20Cielos%20Skybar%20C.%20el%20Pilar%2C%203%2C%20Planta%20%C3%81tico%2C%2038002%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Amazing view, good prices, great cocktails and Alessio is an outstanding Waiter!",
+     "Great space, sun, pool, good food, great atmosphere and great staff."
+    ],
+    "quotesZh": [
+     "景色绝佳，价格好，鸡尾酒很棒，服务员 Alessio 非常出色！",
+     "空间好，有阳光和泳池，菜好，氛围好，员工棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%2013%20Cielos%20Skybar"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒",
+    "Google reviewers often mention: Cocktails"
+   ]
+  },
+  {
+   "id": "vinoteca-el-gusto-por-el-vin",
+   "name": "Vinoteca El Gusto por el Vino",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "葡萄酒吧",
+   "address": "Av. de San Sebastián, 55, 38005 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4635503,
+   "lng": -16.2531031,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "威士忌",
+     "nameEn": "Whiskey",
+     "must": false
+    },
+    {
+     "name": "青酱石斑鱼",
+     "nameEn": "Cherne in green sauce",
+     "orig": "Cherne En Salsa Verde",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "自制肉酱",
+     "nameEn": "Pâté",
+     "orig": "Paté Casero",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "胸腺",
+     "nameEn": "Sweetbreads",
+     "orig": "Mollejas",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "烟熏鳀鱼",
+     "nameEn": "Smoked anchovies",
+     "orig": "Anchoas Ahumadas",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Wine bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 286,
+    "checked": "2026-12",
+    "topics": [
+     "Canarian wines (4)",
+     "wine cellar (2)",
+     "variety of wines (17)",
+     "pleasant staff (4)",
+     "whiskey (3)",
+     "pleasant atmosphere (3)",
+     "online order (2)",
+     "drink selection (2)",
+     "denominations (2)",
+     "good quality (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Vinoteca%20El%20Gusto%20por%20el%20Vino%20Av.%20de%20San%20Sebasti%C3%A1n%2C%2055%2C%2038005%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "The wine shop is great and the people working there are so professional!"
+    ],
+    "quotesZh": [
+     "酒铺很棒，员工非常专业！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Vinoteca%20El%20Gusto%20por%20el%20Vino"
+   },
+   "dishesTopic": [
+    {
+     "name": "威士忌",
+     "nameEn": "Whiskey",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：威士忌",
+    "Google reviewers often mention: Whiskey"
+   ]
+  },
+  {
+   "id": "lone-star",
+   "name": "Lone Star",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒馆",
+   "address": "Av. Francisco la Roche, 11, 38001 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4706796,
+   "lng": -16.2475247,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "啤酒",
+     "nameEn": "Beer",
+     "orig": "Cerveza Y",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "健力士",
+     "nameEn": "Guinness",
+     "orig": "Pinta de Guiness",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "苦艾小杯",
+     "nameEn": "Marianito",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "朗姆可乐",
+     "nameEn": "Rum and Coke",
+     "orig": "Cubata Ron Con Coca Cola",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pub",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 711,
+    "checked": "2026-12",
+    "topics": [
+     "billiards (53)",
+     "pool table (13)",
+     "70s music (5)",
+     "bourbon (7)",
+     "live music (33)",
+     "darts (8)",
+     "rock bands (2)",
+     "local bands (2)",
+     "bar with personality (2)",
+     "unbeatable service (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Lone%20Star%20Av.%20Francisco%20la%20Roche%2C%2011%2C%2038001%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Very nice place, good atmosphere, decent prices, Guinness and a pool table."
+    ],
+    "quotesZh": [
+     null
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20Lone%20Star"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.5 分（711 条评价）",
+    "Google 4.5 (711 reviews)"
+   ]
+  },
+  {
+   "id": "el-bar-de-las-chicas-copas-c",
+   "name": "El Bar de las Chicas copas café’s",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "PLAZA DEL PATRIOTISMO, 4, Edif Hollywood Local 4, 38002 Santa Cruz de Tenerife, Spain",
+   "lat": 28.4689165,
+   "lng": -16.2504305,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "疯狂薯条",
+     "nameEn": "Papas locas",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "桑格利亚酒",
+     "nameEn": "Sangria",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冰冻草莓代基里",
+     "nameEn": "Strawberry daiquiri",
+     "orig": "Daiquiri Fresa Frozen",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "辣酱土豆",
+     "nameEn": "Patatas bravas",
+     "orig": "Papas Bravas",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 198,
+    "checked": "2026-12",
+    "topics": [
+     "mojitos (5)",
+     "terrace (11)",
+     "papas bravas (3)",
+     "homemade chicken croquettes (2)",
+     "cocktails (20)",
+     "1906 draft beers (2)",
+     "crazy fries (2)",
+     "staff friendliness (6)",
+     "staff service (5)",
+     "cozy place (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=El%20Bar%20de%20las%20Chicas%20copas%20caf%C3%A9%E2%80%99s%20PLAZA%20DEL%20PATRIOTISMO%2C%204%2C%20Edif%20Hollywood%20Local%204%2C%2038002%20Santa%20Cruz%20de%20Tenerife%2C%20Spain",
+    "quotes": [
+     "Great Tapas and small plates, brilliant cocktails and super friendly service!",
+     "Amazing food and very nice and attentive staff😍"
+    ],
+    "quotesZh": [
+     "小吃和小盘菜很好，鸡尾酒一流，服务超级友好！",
+     "菜很棒，员工非常好又周到😍"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A3%E5%85%8B%E9%B2%81%E6%96%AF-%E5%BE%B7%E7%89%B9%E5%86%85%E9%87%8C%E8%B4%B9%20El%20Bar%20de%20las%20Chicas%20copas%20caf%C3%A9%E2%80%99s"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒",
+    "Google reviewers often mention: Cocktails"
+   ]
+  }
+ ]
+}

@@ -497,6 +497,18 @@ D = {
  'corfu_pastitsada': ('科孚威尼斯风味菜', 'Pastitsada & sofrito', '🍝', '威尼斯遗风：香料炖肉配面 pastitsada、白酒蒜醋牛排 sofrito。', 'Venetian-legacy pastitsada and sofrito.', ['pastitsada', 'sofrito', 'bourdeto', 'kumquat', '炖肉']),
  'bodrum_meze': ('博德鲁姆海鲜与开胃菜', 'Bodrum seafood & meze', '🐟', '海边小酒馆的爱琴海开胃菜、烤鱼和茴香酒。', 'Aegean meze, grilled fish and rakı by the sea.', ['fish', 'seafood', 'meze', 'octopus', 'rakı', 'raki', '海鲜']),
  'istria_truffle': ('伊斯特拉松露与手卷面', 'Istrian truffles & fuži', '🍄', '伊斯特拉白松露、黑松露配手卷面 fuži 和 pljukanci。', 'Truffles over hand-rolled fuži and pljukanci.', ['truffle', 'tartufi', 'fuži', 'fuzi', 'pljukanci', '松露']),
+ 'espetada': ('马德拉月桂烤牛肉串 Espetada', 'Espetada & bolo do caco', '🍖', '月桂枝串烤牛肉，配大蒜黄油石板面包 bolo do caco。', 'Beef on bay-laurel skewers with garlic bolo do caco.', ['espetada', 'bolo do caco', 'picado', 'beef skewer', '烤肉']),
+ 'poncha': ('马德拉朗姆鸡尾酒 Poncha', 'Poncha & Madeira wine', '🍹', '甘蔗酒加蜂蜜柠檬现搅的 poncha，以及马德拉加强酒。', 'Cane-spirit poncha and fortified Madeira wine.', ['poncha', 'madeira wine', 'rum', 'wine', '酒']),
+ 'scabbard': ('黑刀鱼配香蕉', 'Black scabbardfish', '🐟', '深海黑刀鱼排配炸香蕉和百香果，马德拉特色。', 'Espada fillet with banana and passion fruit.', ['espada', 'scabbard', 'black scabbard', 'tuna', 'limpets', 'lapas', '鱼']),
+ 'furnas': ('火山温泉炖菜 Cozido', 'Cozido das Furnas', '🌋', '埋在火山地热里慢炖的肉菜锅。', 'Meat stew slow-cooked in volcanic ground.', ['cozido', 'furnas', 'stew', '炖']),
+ 'azores_sea': ('亚速尔帽贝与海鲜', 'Azorean limpets & seafood', '🦪', '蒜香黄油烤帽贝 lapas、金枪鱼和本地奶酪。', 'Garlic-butter limpets, tuna and island cheese.', ['lapas', 'limpets', 'tuna', 'octopus', 'cheese', 'seafood', '海鲜']),
+ 'papas': ('皱皮土豆配莫霍酱', 'Papas arrugadas & mojo', '🥔', '盐水煮小土豆配红绿莫霍酱，加那利必点。', 'Salt-crusted potatoes with red and green mojo.', ['papas arrugadas', 'mojo', 'potatoes', 'gofio', '土豆']),
+ 'canary_fish': ('加那利鲜鱼与山羊奶酪', 'Canarian fish & goat cheese', '🐟', '炭烤鹦嘴鱼、煎山羊奶酪配棕榈蜜。', 'Grilled vieja fish and fried goat cheese with palm honey.', ['vieja', 'cherne', 'fish', 'queso', 'goat cheese', 'carne de cabra', '鱼']),
+ 'ibiza_fish': ('伊维萨鱼汤 Bullit de peix', 'Bullit de peix & sofrit', '🐟', '鱼汤配藏红花饭 arroz a banda，和农家炖肉 sofrit pagès。', 'Fish stew with arroz a banda; sofrit pagès.', ['bullit', 'arroz', 'paella', 'fish', 'sofrit', 'seafood', '鱼']),
+ 'flao': ('伊维萨薄荷奶酪挞 Flaó', 'Flaó & greixonera', '🥧', '薄荷羊奶酪挞和面包布丁 greixonera。', 'Mint cheese tart and ensaïmada pudding.', ['flaó', 'flao', 'greixonera', 'cheesecake', '甜点']),
+ 'ricci': ('海胆意面与锡拉库萨海鲜', 'Sea-urchin pasta & Ortigia fish', '🦔', '奥提伽岛市场旁的海胆意面、生红虾和箭鱼。', 'Sea-urchin pasta, raw red prawns and swordfish.', ['ricci', 'sea urchin', 'pesce spada', 'swordfish', 'gamberi', 'crudo', '海胆']),
+ 'lucana': ('巴西利卡塔农家菜', 'Lucanian cucina', '🌶️', '脆干辣椒 peperoni cruschi、豆麦汤 crapiata 和手工面 cavatelli。', 'Crispy peppers, crapiata soup and cavatelli.', ['cruschi', 'crapiata', 'cavatelli', 'orecchiette', 'lucan', 'peperoni', '辣椒']),
+ 'pane_matera': ('马泰拉面包', 'Pane di Matera', '🍞', 'IGP 硬粒小麦大面包，配橄榄油和腌菜。', 'IGP durum-wheat bread with olive oil.', ['bread', 'pane', 'focaccia', '面包']),
  'tordelli': ('卢卡肉馅饺', 'Tordelli lucchesi', '🥟', '肉酱浇的卢卡大饺子。', 'Meat-filled pasta with ragù.', ['tordell', 'tortelli', '饺子']),
  'buccellato': ('茴香葡萄干面包', 'Buccellato', '🍞', '卢卡的环形甜面包。', 'Lucca\'s ring-shaped sweet bread.', ['buccellato', 'taddeucci']),
  'farro': ('斯佩尔特小麦汤', 'Farro soup', '🥣', '加尔法尼亚纳的斯佩尔特小麦汤。', 'Garfagnana spelt soup.', ['farro', 'zuppa di farro', 'spelt', 'garmugia']),
@@ -616,6 +628,8 @@ city('cadiz', '加的斯：炸小鱼、炸虾饼和红金枪鱼。', 'Fried fish
 city('zaragoza', '萨拉戈萨：烤羔羊和 El Tubo 小吃街。', 'Ternasco lamb and tapas in El Tubo.', ['ternasco', 'tapas_zgz', 'jamon'])
 city('genova', '热那亚：青酱特飞面、佛卡夏、鹰嘴豆薄饼和炸海鲜。', 'Pesto, focaccia, farinata and fried seafood.', ['pesto', 'focaccia_ge', 'farinata', 'frittomisto_ge', 'gelato'])
 city('catania', '卡塔尼亚：诺尔玛茄子面、尖顶炸饭团、马肉烧烤和冰沙。', 'Pasta alla Norma, arancini, horse meat and granita.', ['norma', 'arancini_ct', 'horsemeat', 'granita', 'cannoli'])
+city('siracusa', '锡拉库萨：海胆意面、生红虾、炸饭团和冰沙。', 'Sea-urchin pasta, raw prawns, arancini and granita.', ['ricci', 'arancini_ct', 'granita', 'cannoli'])
+city('matera', '马泰拉：脆干辣椒、豆麦汤、手工面和马泰拉面包。', 'Peperoni cruschi, crapiata, cavatelli and bread.', ['lucana', 'pane_matera', 'orecchiette'])
 city('bari', '巴里：猫耳朵面、番茄佛卡夏、生海鲜和炸面饺。', 'Orecchiette, focaccia barese and raw seafood.', ['orecchiette', 'focaccia_ba', 'crudo_ba', 'gelato'])
 city('lecce', '巴洛克之城莱切：奶油酥、咸酥、猫耳朵面和杏仁奶咖啡。', 'Pasticciotto, rustico, orecchiette and almond coffee.', ['pasticciotto', 'rustico', 'orecchiette', 'gelato'])
 city('trento', '特伦托：面包丸子、斑点火腿、玉米糊和起泡酒。', 'Canederli, speck, polenta and Trentodoc.', ['canederli', 'speck', 'polenta', 'trentodoc', 'strudel'])
@@ -627,6 +641,9 @@ city('sevilla', '安达卢西亚：冷番茄汤、火腿、炖牛尾和炸小鱼
 city('santiago', '朝圣终点：加利西亚章鱼、海鲜、馅饼、小青椒和杏仁蛋糕。', 'Pulpo, seafood, empanada, Padrón peppers and almond cake.', ['pulpo', 'marisco', 'empanada_ga', 'padron', 'tartasantiago'])
 city('cordoba', '科尔多瓦：冷番茄汤、炸火腿肉卷、蜂蜜炸茄子和炖牛尾。', 'Salmorejo, flamenquín, honeyed aubergine and oxtail.', ['salmorejo', 'flamenquin', 'berenjenas', 'rabo', 'jamon'])
 city('palma', '帕尔马：螺旋酥、红椒软肠、马略卡烩菜和海鲜饭。', 'Ensaïmada, sobrasada, tumbet and rice dishes.', ['ensaimada', 'sobrasada', 'tumbet', 'paella', 'croquetas'])
+city('ibiza', '伊维萨：鱼汤配海鲜饭、农家炖肉和薄荷奶酪挞。', 'Bullit de peix, sofrit pagès and flaó.', ['ibiza_fish', 'flao', 'sobrasada', 'croquetas'])
+city('laspalmas', '大加那利：皱皮土豆、莫霍酱、炭烤鲜鱼和山羊奶酪。', 'Papas arrugadas, mojo, fresh fish and goat cheese.', ['papas', 'canary_fish', 'croquetas'])
+city('tenerife', '特内里费：皱皮土豆、山羊肉、乡村小馆 guachinche 和葡萄酒。', 'Papas arrugadas, goat, guachinches and wine.', ['papas', 'canary_fish', 'croquetas'])
 city('valencia', '海鲜饭的故乡：瓦伦西亚饭、面饭和油莎豆奶。', 'Home of paella, fideuà and horchata.', ['paella', 'fideua', 'horchata', 'seafood_es', 'bravas', 'croquetas'])
 city('salamanca', '萨拉曼卡：肉馅饼、伊比利亚火腿、烤乳猪和小吃。', 'Hornazo, ibérico ham, roasts and tapas.', ['hornazo', 'iberico_cyl', 'croquetas', 'freetapas'])
 city('toledo', '托莱多：番茄炖肉、杏仁糖、曼切戈奶酪和野味。', 'Carcamusas, marzipan, Manchego and game.', ['carcamusas', 'mazapan', 'manchego', 'croquetas'])
@@ -673,6 +690,8 @@ city('porto', '杜罗河畔：波尔图三明治、波特酒、鳕鱼和蛋挞�
 city('coimbra', '科英布拉：脆皮烤乳猪、红酒炖羊和葡式蛋挞。', 'Leitão, chanfana and pastéis de nata.', ['leitao', 'chanfana', 'bacalhau', 'nata'])
 city('braga', '布拉加：鳕鱼、波尔图三明治、蛋挞和炭烤章鱼。', 'Bacalhau, francesinha, nata and octopus.', ['bacalhau', 'francesinha', 'nata', 'polvo'])
 city('faro', '法鲁：海鲜铜锅、炭烤沙丁鱼、章鱼和杏仁甜点。', 'Cataplana, sardines, octopus and almond sweets.', ['cataplana', 'sardinhas', 'polvo', 'doces_alg'])
+city('funchal', '马德拉：月桂烤牛肉串、石板面包、黑刀鱼和 poncha。', 'Espetada, bolo do caco, espada and poncha.', ['espetada', 'scabbard', 'poncha', 'nata'])
+city('pontadelgada', '亚速尔：火山温泉炖菜、帽贝、金枪鱼和菠萝。', 'Cozido das Furnas, limpets, tuna and pineapple.', ['furnas', 'azores_sea', 'nata'])
 city('praha', '百塔之城：奶油牛肉、烤猪肘、炖牛肉、面包丸子和生啤。', 'Svíčková, pork knuckle, goulash, dumplings and pilsner.', ['svickova', 'koleno', 'gulas_cz', 'knedliky', 'pilsner', 'trdelnik'])
 city('brno', '布尔诺：奶油牛肉、炸奶酪、炖牛肉和生啤。', 'Svíčková, fried cheese, goulash and lager.', ['svickova', 'smazeny', 'gulas_cz', 'pilsner'])
 city('budapest', '多瑙河明珠：牛肉汤、红椒鸡、炸面饼、烟囱卷和托卡伊。', 'Gulyás, paprikash, lángos, chimney cake and Tokaji.', ['gulyas', 'paprikas', 'langos', 'kurtos', 'hu_cake', 'tokaji'])
@@ -701,7 +720,7 @@ city('rhodes', '罗得岛：古城小酒馆、烤章鱼、希腊沙拉和烤肉�
 city('santorini', '圣托里尼：黄豌豆泥、番茄饼、海鲜和火山葡萄酒。', 'Fava, tomato fritters, seafood and Assyrtiko.', ['santorini_fava', 'grilledfish_gr', 'horiatiki'])
 city('corfu', '科孚：香料炖肉面、白酒蒜醋牛排和金桔。', 'Pastitsada, sofrito and kumquat.', ['corfu_pastitsada', 'grilledfish_gr', 'moussaka'])
 city('bodrum', '博德鲁姆：海鲜开胃菜、烤鱼、烤肉和土耳其甜点。', 'Seafood meze, grilled fish, kebab and baklava.', ['bodrum_meze', 'kebap', 'baklava'])
-city('rovinj', '罗维尼：伊斯特拉松露面、海鲜和达尔马提亚炖牛肉。', 'Istrian truffle pasta, seafood and pašticada.', ['istria_truffle', 'oysters_hr', 'pasticada'])
+city('rovinj', '罗维尼：伊斯特拉松露面、海鲜和烤肉肠。', 'Istrian truffle pasta, seafood and ćevapi.', ['istria_truffle', 'oysters_hr', 'cevapi'])
 city('thessaloniki', '塞萨洛尼基：奶油酥、烤肉串、小菜配茴香酒。', 'Bougatsa, souvlaki and meze with ouzo.', ['bougatsa', 'souvlaki', 'meze_gr', 'horiatiki'])
 city('zagreb', '萨格勒布：奶酪面卷、烤肉肠、布雷克酥饼和墨鱼汁烩饭。', 'Štrukli, ćevapi, burek and black risotto.', ['strukli', 'cevapi', 'burek', 'crnirizot', 'pasticada'])
 city('split', '戴克里先宫边的海港：铁钟焖烤、墨鱼汁烩饭、达尔马提亚炖牛肉。', 'Peka, black risotto, pašticada and ćevapi.', ['peka', 'crnirizot', 'pasticada', 'cevapi', 'burek'])
