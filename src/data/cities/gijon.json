@@ -1,0 +1,4061 @@
+{
+ "id": "gijon",
+ "name": "希洪",
+ "nameEn": "Gijón",
+ "state": "AST",
+ "country": "ES",
+ "updated": "2026-12-22",
+ "minRating": 4.0,
+ "sources": [
+  "Google Maps",
+  "MICHELIN Guide 2026"
+ ],
+ "shops": [
+  {
+   "id": "restaurante-la-tierra",
+   "name": "Restaurante La Tierra",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "C. Menéndez Valdés, 36, Centro, Centro, 33201 Gijón, Asturias, Spain",
+   "lat": 43.5398545,
+   "lng": -5.6586143,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "沙威玛",
+     "nameEn": "Shawarma",
+     "must": true
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": true
+    },
+    {
+     "name": "鹰嘴豆泥",
+     "nameEn": "Hummus",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鸡肉沙威玛配鹰嘴豆泥",
+     "nameEn": "Chicken shawarma",
+     "orig": "Chicken Shawarma with Hummus Platt",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "红椒核桃酱",
+     "nameEn": "Muhammara",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "中东小吃拼",
+     "nameEn": "Meze",
+     "orig": "Mezze Hummus Tapas Orientales",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 801,
+    "checked": "2026-12",
+    "topics": [
+     "shawarma (55)",
+     "muhammara (26)",
+     "Mutabal (18)",
+     "falafel (31)",
+     "hummus (41)",
+     "Palestinian food (38)",
+     "Chicken Shawarma with Hummus Platter (10)",
+     "shish taouk (8)",
+     "baklava (6)",
+     "vegetarian options (20)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurante%20La%20Tierra%20C.%20Men%C3%A9ndez%20Vald%C3%A9s%2C%2036%2C%20Centro%2C%20Centro%2C%2033201%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "There are vegan options, like falafel and hummus, tasty 😋",
+     "Fresh ingredients, flavorful healthy food at a good price."
+    ],
+    "quotesZh": [
+     "有纯素选择，比如炸鹰嘴豆丸和鹰嘴豆泥，好吃 😋",
+     "食材新鲜，健康又有味，价格好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Restaurante%20La%20Tierra"
+   },
+   "dishesTopic": [
+    {
+     "name": "沙威玛",
+     "nameEn": "Shawarma",
+     "must": true
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "must": true
+    },
+    {
+     "name": "鹰嘴豆泥",
+     "nameEn": "Hummus",
+     "must": false
+    },
+    {
+     "name": "果仁蜜饼",
+     "nameEn": "Baklava",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：沙威玛、炸鹰嘴豆丸 Falafel、鹰嘴豆泥",
+    "Google reviewers often mention: Shawarma, Falafel, Hummus"
+   ]
+  },
+  {
+   "id": "sidrera-acueducto",
+   "name": "Sidrería Acueducto",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "C. Llaranes, 10, Centro, 33207 Gijón, Asturias, Spain",
+   "lat": 43.5342559,
+   "lng": -5.6693814,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "米布丁",
+     "nameEn": "Rice pudding",
+     "orig": "Arroz Con Leche",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "醋汁青口",
+     "nameEn": "Mussels vinaigrette",
+     "orig": "Mejillones Vinagreta",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "风干牛肉配山羊奶酪",
+     "nameEn": "Cecina with goat cheese",
+     "orig": "Cecina Y Queso de Cabra",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "风干牛肉山羊奶酪炸肉排",
+     "nameEn": "Cachopo",
+     "orig": "Cachopo de Cecina Y Queso Cabra",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 635,
+    "checked": "2026-12",
+    "topics": [
+     "Fabada (102)",
+     "cachopo (169)",
+     "family atmosphere (57)",
+     "rice pudding (36)",
+     "cider (30)",
+     "croquettes (20)",
+     "aqueduct cachopo (12)",
+     "scorpionfish pate (8)",
+     "baby squids (8)",
+     "homemade food (45)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sidrer%C3%ADa%20Acueducto%20C.%20Llaranes%2C%2010%2C%20Centro%2C%2033207%20Gij%C3%B3n%2C%20Asturias%2C%20Spain"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Sidrer%C3%ADa%20Acueducto"
+   },
+   "dishesTopic": [
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "must": true
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：苹果酒、可乐饼",
+    "Google reviewers often mention: Cider, Croquettes"
+   ]
+  },
+  {
+   "id": "inferno-gastrobar",
+   "name": "Inferno Gastrobar",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "C. Melquiades Álvarez, 3, Centro, 33201 Gijón, Asturias, Spain",
+   "lat": 43.5445072,
+   "lng": -5.6628245,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": true
+    },
+    {
+     "name": "生牛肉片",
+     "nameEn": "Carpaccio",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "浓汁饭",
+     "nameEn": "Creamy rice",
+     "orig": "Arroz Meloso",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "猪颈肉塔可",
+     "nameEn": "Pork tacos",
+     "orig": "Tacos de Papada",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "金枪鱼刺身配土豆泥",
+     "nameEn": "Tuna tataki",
+     "orig": "Tataki de Atún Con Puré",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 523,
+    "checked": "2026-12",
+    "topics": [
+     "brioche (16)",
+     "tataki (13)",
+     "fried pork belly (12)",
+     "artichokes (13)",
+     "Chef Carolina (5)",
+     "tartare (12)",
+     "scallop tartare (4)",
+     "competition pincho (4)",
+     "sweetbreads (6)",
+     "croquettes (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Inferno%20Gastrobar%20C.%20Melquiades%20%C3%81lvarez%2C%203%2C%20Centro%2C%2033201%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Nice food, try the artichokes with mushroom ice cream and the tuna tataki.",
+     "Pleasant staff, stylish dish-ware and amazing fusion of flavours."
+    ],
+    "quotesZh": [
+     "菜好，试试洋蓟配蘑菇冰淇淋和金枪鱼刺身。",
+     "员工愉快，餐具时髦，风味融合很惊艳。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Inferno%20Gastrobar"
+   },
+   "dishesTopic": [
+    {
+     "name": "鞑靼生牛肉",
+     "nameEn": "Tartare",
+     "must": true
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鞑靼生牛肉、可乐饼",
+    "Google reviewers often mention: Tartare, Croquettes"
+   ]
+  },
+  {
+   "id": "la-nueva-piedra",
+   "name": "La Nueva Piedra",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "C. Cervantes, 21, Centro, 33206 Gijón, Asturias, Spain",
+   "lat": 43.5419832,
+   "lng": -5.6659469,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "五道菜套餐",
+     "nameEn": "5-course menu",
+     "must": true
+    },
+    {
+     "name": "阿斯图里亚斯白豆炖",
+     "nameEn": "Fabada asturiana",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "海鲜汤",
+     "nameEn": "Seafood soup",
+     "orig": "Sopa de Marisco",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "细面汤",
+     "nameEn": "Noodle soup",
+     "orig": "Sopa de Fideos Con Caldo",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸鳀鱼",
+     "nameEn": "Fried anchovies",
+     "orig": "Boquerones Fritos En Plato",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1356,
+    "checked": "2026-12",
+    "topics": [
+     "Fabada (56)",
+     "homemade food (261)",
+     "cozy atmosphere (122)",
+     "seafood soup (35)",
+     "menu of the day (89)",
+     "rice pudding (19)",
+     "tasting menu (39)",
+     "generous portions (29)",
+     "5-course menu (14)",
+     "cozy place (41)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Nueva%20Piedra%20C.%20Cervantes%2C%2021%2C%20Centro%2C%2033206%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Absolutely amazing home-cooked food served by the loveliest people.",
+     "The food and service were incredible, and for a great price."
+    ],
+    "quotesZh": [
+     "非常棒的家常菜，端菜的人最可爱。",
+     "菜和服务都不可思议，价格还很好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20La%20Nueva%20Piedra"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "五道菜套餐",
+     "nameEn": "5-course menu",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：品鉴套餐、五道菜套餐",
+    "Google reviewers often mention: Tasting menu, 5-course menu"
+   ]
+  },
+  {
+   "id": "taberna-el-perejil",
+   "name": "Taberna El Perejil",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "C. Cean Bermúdez, 3, Centro, 33208 Gijón, Asturias, Spain",
+   "lat": 43.5363127,
+   "lng": -5.6633305,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "牛肉刺身配杏仁蒜冷汤",
+     "nameEn": "Beef tataki",
+     "orig": "Tataki de Vaca Sobre Ajoblanco de",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "巧克力熔岩蛋糕",
+     "nameEn": "Chocolate fondant",
+     "orig": "Coulant de Chocolate Con Sorbete d",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "虾仁鞑靼配冷番茄汤",
+     "nameEn": "Prawn tartare",
+     "orig": "Tartar de Langostinos Y Salmorejo",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "藏红花鲣鱼柠汁腌",
+     "nameEn": "Bonito ceviche",
+     "orig": "Ceviche de Bonito Estilo Azafrán",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": false
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 377,
+    "checked": "2026-12",
+    "topics": [
+     "mussels (6)",
+     "roast beef (7)",
+     "cozy atmosphere (37)",
+     "artichokes (11)",
+     "elaborate dishes (19)",
+     "lamb taco (6)",
+     "passion fruit noodles (5)",
+     "hake (5)",
+     "cheesecake (7)",
+     "gyoza (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Taberna%20El%20Perejil%20C.%20Cean%20Berm%C3%BAdez%2C%203%2C%20Centro%2C%2033208%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Excellent plates, wine and service."
+    ],
+    "quotesZh": [
+     "菜、酒和服务都出色。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Taberna%20El%20Perejil"
+   },
+   "dishesTopic": [
+    {
+     "name": "青口贝",
+     "nameEn": "Mussels",
+     "must": false
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：青口贝、芝士蛋糕、煎饺",
+    "Google reviewers often mention: Mussels, Cheesecake, Gyoza"
+   ]
+  },
+  {
+   "id": "cervecera-bar-la-mina",
+   "name": "Cervecería bar La Mina",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "啤酒馆",
+   "address": "C. Sta. Lucía, 7, Bajo, Centro, 33206 Gijón, Asturias, Spain",
+   "lat": 43.5429794,
+   "lng": -5.6637711,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "健力士",
+     "nameEn": "Guinness",
+     "orig": "Guiness",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "啤酒",
+     "nameEn": "Beer",
+     "orig": "Birra",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Beer hall",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 620,
+    "checked": "2026-12",
+    "topics": [
+     "rock (71)",
+     "rock bar (15)",
+     "metal (8)",
+     "gluten-free beer (3)",
+     "variety of beers (22)",
+     "imported beer (3)",
+     "craft beers (9)",
+     "terrace (5)",
+     "central location (2)",
+     "decor (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Cervecer%C3%ADa%20bar%20La%20Mina%20C.%20Sta.%20Luc%C3%ADa%2C%207%2C%20Bajo%2C%20Centro%2C%2033206%20Gij%C3%B3n%2C%20Asturias%2C%20Spain"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Cervecer%C3%ADa%20bar%20La%20Mina"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.7 分（620 条评价）",
+    "Google 4.7 (620 reviews)"
+   ]
+  },
+  {
+   "id": "sidrera-la-costa",
+   "name": "Sidrería La Costa",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "Grill",
+   "address": "Av. de la Costa, 32, Centro, 33209 Gijón, Asturias, Spain",
+   "lat": 43.5366123,
+   "lng": -5.6619947,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "炭烤章鱼",
+     "nameEn": "Grilled octopus",
+     "orig": "Pulpo A la Brasa",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "阿根廷里脊和安格斯臀肉",
+     "nameEn": "Steaks",
+     "orig": "Solomillo Argentino Y Picaña Angus",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "铁板扇贝",
+     "nameEn": "Grilled scallops",
+     "orig": "Zamburiñas A la Plancha Espectacul",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "石板烤肉",
+     "nameEn": "Hot-stone beef",
+     "orig": "Carne A la Piedra",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Grill",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 2182,
+    "checked": "2026-12",
+    "topics": [
+     "cider house (55)",
+     "variegated scallops (60)",
+     "meat on a hot stone (28)",
+     "flank steak (25)",
+     "rice pudding (19)",
+     "picanha (23)",
+     "grilled octopus (18)",
+     "Angus tasting (12)",
+     "cecina (20)",
+     "Argentine beef (14)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Sidrer%C3%ADa%20La%20Costa%20Av.%20de%20la%20Costa%2C%2032%2C%20Centro%2C%2033209%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Extremely nice service, very tasty food and wide selection of meet dishes.",
+     "Good menu serving abundant seafood soup and steak with fries."
+    ],
+    "quotesZh": [
+     "服务极好，菜很好吃，肉菜选择多。",
+     "套餐不错，有丰盛的海鲜汤和牛排薯条。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Sidrer%C3%ADa%20La%20Costa"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（2,182 条评价）",
+    "Google 4.6 (2,182 reviews)"
+   ]
+  },
+  {
+   "id": "mesn-sancho",
+   "name": "Mesón Sancho",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "Calle Begoña, 18, Centro, 33201 Gijón, Asturias, Spain",
+   "lat": 43.5426092,
+   "lng": -5.6630915,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "血肠",
+     "nameEn": "Blood sausage",
+     "must": true
+    },
+    {
+     "name": "牛排配红椒",
+     "nameEn": "T-bone with peppers",
+     "orig": "Chuletón de Ternera Con Pimientos",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "铁板海鲈",
+     "nameEn": "Grilled sea bass",
+     "orig": "Lubina A la Plancha",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "青酱蛤蜊",
+     "nameEn": "Clams in green sauce",
+     "orig": "Almejas En Salsa Verde",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "克里奥尔香肠和血肠",
+     "nameEn": "Chorizo and morcilla",
+     "orig": "Chorizo Criollo Y Morcilla Matacha",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 1899,
+    "checked": "2026-12",
+    "topics": [
+     "sweetbreads (177)",
+     "ribeye steak (159)",
+     "tuna belly (32)",
+     "Creole (29)",
+     "blood sausage (27)",
+     "kidneys (23)",
+     "Gijón classic (15)",
+     "Matachana blood sausage (11)",
+     "monkfish (12)",
+     "cecina (15)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Mes%C3%B3n%20Sancho%20Calle%20Bego%C3%B1a%2C%2018%2C%20Centro%2C%2033201%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Best place for eat local what a meat !!!what a queso !!!",
+     "Cosy , excellent food and service"
+    ],
+    "quotesZh": [
+     "吃本地菜最好的地方，肉太棒了！！！奶酪太棒了！！！",
+     "温馨，菜和服务都出色"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Mes%C3%B3n%20Sancho"
+   },
+   "dishesTopic": [
+    {
+     "name": "血肠",
+     "nameEn": "Blood sausage",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：血肠",
+    "Google reviewers often mention: Blood sausage"
+   ]
+  },
+  {
+   "id": "alalunga-taberna",
+   "name": "Alalunga Taberna",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "Calle Instituto, 7, bajo, Centro, 33201 Gijón, Asturias, Spain",
+   "lat": 43.5437826,
+   "lng": -5.6631301,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "墨鱼汁鱿鱼饭配蒜泥蛋黄酱",
+     "nameEn": "Black rice",
+     "orig": "Arroz Negro Con Calamares Y Alioli",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "阿斯图里亚斯牛臀",
+     "nameEn": "Asturian beef",
+     "orig": "Cadera de Ternera Asturiana",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "生牛肉片",
+     "nameEn": "Carpaccio",
+     "must": false
+    },
+    {
+     "name": "鹅肝",
+     "nameEn": "Foie gras",
+     "must": false
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 406,
+    "checked": "2026-12",
+    "topics": [
+     "tasting menu (64)",
+     "croquettes (31)",
+     "carpaccio (7)",
+     "Russian salad (10)",
+     "foie gras (8)",
+     "tuna belly (7)",
+     "braviolis (5)",
+     "lemon dessert (5)",
+     "pepito (3)",
+     "explanation of the dishes (11)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Alalunga%20Taberna%20Calle%20Instituto%2C%207%2C%20bajo%2C%20Centro%2C%2033201%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Excited to go back here and try the rest of their menu."
+    ],
+    "quotesZh": [
+     "很期待回来尝菜单上其他菜。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Alalunga%20Taberna"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    },
+    {
+     "name": "生牛肉片",
+     "nameEn": "Carpaccio",
+     "must": false
+    },
+    {
+     "name": "鹅肝",
+     "nameEn": "Foie gras",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：品鉴套餐、可乐饼、生牛肉片",
+    "Google reviewers often mention: Tasting menu, Croquettes, Carpaccio"
+   ]
+  },
+  {
+   "id": "casa-lpulo-taproom",
+   "name": "Casa Lúpulo Taproom",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "自酿啤酒屋",
+   "address": "C. de la Merced, 4, Centro, 33201 Gijón, Asturias, Spain",
+   "lat": 43.5435543,
+   "lng": -5.6626845,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "泰式脆鸡",
+     "nameEn": "Crispy Thai chicken",
+     "orig": "Crispy Thai",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "布里欧面包",
+     "nameEn": "Brioche",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸鹰嘴豆丸 Falafel",
+     "nameEn": "Falafel",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "淡色艾尔",
+     "nameEn": "Pale Ale",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Brewpub",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 840,
+    "checked": "2026-12",
+    "topics": [
+     "variety of beers (121)",
+     "draft beers (20)",
+     "terrace (13)",
+     "imported beers (7)",
+     "gluten-free beer taps (3)",
+     "complimentary nuts (2)",
+     "specialty beers (4)",
+     "Spanish beer (2)",
+     "vegan options (5)",
+     "cider (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Casa%20L%C3%BApulo%20Taproom%20C.%20de%20la%20Merced%2C%204%2C%20Centro%2C%2033201%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Top beer place for craft beer lovers."
+    ],
+    "quotesZh": [
+     "精酿啤酒爱好者的顶级去处。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Casa%20L%C3%BApulo%20Taproom"
+   },
+   "dishesTopic": [
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：苹果酒",
+    "Google reviewers often mention: Cider"
+   ]
+  },
+  {
+   "id": "restaurante-mayador",
+   "name": "Restaurante Mayador",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "C. Río Nalón, 10, Gijon-Sur, 33210 Gijón, Asturias, Spain",
+   "lat": 43.5217055,
+   "lng": -5.6648934,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "鱼",
+     "nameEn": "Fish",
+     "must": true
+    },
+    {
+     "name": "草莓奶油千层酥",
+     "nameEn": "Mille-feuille",
+     "orig": "Milhojas de Nata Y Fresas",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "鲣鱼腹",
+     "nameEn": "Bonito belly",
+     "orig": "Ventresca de Bonito",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "烤鲷鱼",
+     "nameEn": "Baked sea bream",
+     "orig": "Besugo Al Horno",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "小虾",
+     "nameEn": "Shrimps",
+     "orig": "Quisquillas",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 801,
+    "checked": "2026-12",
+    "topics": [
+     "mille-feuille (12)",
+     "baked red seabream (8)",
+     "cider (16)",
+     "fish (81)",
+     "tuna belly (7)",
+     "sea bass (7)",
+     "turbot (6)",
+     "cider house (15)",
+     "poured cider (4)",
+     "fried calamari (4)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Mayador%20C.%20R%C3%ADo%20Nal%C3%B3n%2C%2010%2C%20Gijon-Sur%2C%2033210%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Excellent quality of fish and seafood - we had clams and turbot."
+    ],
+    "quotesZh": [
+     "鱼和海鲜品质出色——我们吃了蛤蜊和多宝鱼。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Restaurante%20Mayador"
+   },
+   "dishesTopic": [
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "must": true
+    },
+    {
+     "name": "鱼",
+     "nameEn": "Fish",
+     "must": true
+    },
+    {
+     "name": "多宝鱼",
+     "nameEn": "Turbot",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：苹果酒、鱼、多宝鱼",
+    "Google reviewers often mention: Cider, Fish, Turbot"
+   ]
+  },
+  {
+   "id": "el-restallu",
+   "name": "El Restallu",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "海鲜",
+   "address": "C. Decano Prendes Pando, 6, Centro, 33207 Gijón, Asturias, Spain",
+   "lat": 43.5374282,
+   "lng": -5.6663891,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "龙虾饭",
+     "nameEn": "Rice with lobster",
+     "orig": "Arroz Con Bogavante",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "铁板虾",
+     "nameEn": "Grilled prawns",
+     "orig": "Gambas A la Plancha",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "橡果伊比利亚火腿",
+     "nameEn": "Ibérico ham",
+     "orig": "Jamón Ibérico de Bellota",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "铁板小扇贝",
+     "nameEn": "Grilled queen scallops",
+     "orig": "Zamburiñas A la Plancha",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Seafood",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 4165,
+    "checked": "2026-12",
+    "topics": [
+     "lobster rice (313)",
+     "Rice with lobster (169)",
+     "cider (136)",
+     "grilled prawns (42)",
+     "scorpionfish pate (9)",
+     "cachopo (27)",
+     "seafood platter (60)",
+     "variegated scallops (41)",
+     "cider house (75)",
+     "Acorn-fed Iberian ham (32)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=El%20Restallu%20C.%20Decano%20Prendes%20Pando%2C%206%2C%20Centro%2C%2033207%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Great service amazing and delicious food really fresh and big portions"
+    ],
+    "quotesZh": [
+     "服务好，菜好吃，很新鲜，分量大"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20El%20Restallu"
+   },
+   "dishesTopic": [
+    {
+     "name": "苹果酒",
+     "nameEn": "Cider",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：苹果酒",
+    "Google reviewers often mention: Cider"
+   ]
+  },
+  {
+   "id": "churreria-la-milagrosa",
+   "name": "Churreria la milagrosa",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "吉事果",
+   "address": "Av. Schulz, 80, Centro, 33208 Gijón, Asturias, Spain",
+   "lat": 43.5327913,
+   "lng": -5.6658956,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "一打吉事果",
+     "nameEn": "Churros",
+     "orig": "Docenas de Churros",
+     "must": true,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Churreria",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 407,
+    "checked": "2026-12",
+    "topics": [
+     "hot chocolate with churros (30)",
+     "arepas (9)",
+     "free churrinos (3)",
+     "filling churros (3)",
+     "non-greasy churros (3)",
+     "non-greasy churros (3)",
+     "taste of the churros (2)",
+     "crispy churros (5)",
+     "churro maker (2)",
+     "size of the churros (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Churreria%20la%20milagrosa%20Av.%20Schulz%2C%2080%2C%20Centro%2C%2033208%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "A wonderful place, delicious churros, and friendly staff."
+    ],
+    "quotesZh": [
+     "很棒的地方，吉事果好吃，员工友好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Churreria%20la%20milagrosa"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.6 分（407 条评价）",
+    "Google 4.6 (407 reviews)"
+   ]
+  },
+  {
+   "id": "la-taberna-zngara-gijn",
+   "name": "La Taberna Zíngara Gijón",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "餐厅",
+   "address": "C. Linares Rivas, 1, Centro, 33206 Gijón, Asturias, Spain",
+   "lat": 43.5431525,
+   "lng": -5.6649653,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    },
+    {
+     "name": "炙烤蓝鳍金枪鱼腩配烩饭",
+     "nameEn": "Bluefin tuna",
+     "orig": "Atún Rojo Toro Braseado Y Risotto",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "新鲜炸鱿鱼",
+     "nameEn": "Fried squid",
+     "orig": "Calamares Frescos Fritos",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "阿亚蒙特小蛤蜊",
+     "nameEn": "Coquinas",
+     "orig": "Coquinas de Ayamonte Al Golpe",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "油封烤羊腿",
+     "nameEn": "Kid goat leg",
+     "orig": "Pierna de Cabrito Confitada Al Hor",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 2586,
+    "checked": "2026-12",
+    "topics": [
+     "torrija (42)",
+     "tataki (32)",
+     "croquettes (34)",
+     "bluefin tuna (36)",
+     "wedge clams (29)",
+     "Andalusian cuisine (30)",
+     "broken eggs (38)",
+     "Russian salad (24)",
+     "octopus (18)",
+     "pork knuckle (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Taberna%20Z%C3%ADngara%20Gij%C3%B3n%20C.%20Linares%20Rivas%2C%201%2C%20Centro%2C%2033206%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Very tasty - the grilled octopus starter and croquetas were delicious!",
+     "Nice place with very interesting food and a nice selection of wines too"
+    ],
+    "quotesZh": [
+     "很好吃——烤章鱼前菜和可乐饼都很棒！",
+     "不错的地方，菜很有意思，葡萄酒选择也好"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20La%20Taberna%20Z%C3%ADngara%20Gij%C3%B3n"
+   },
+   "dishesTopic": [
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    },
+    {
+     "name": "章鱼",
+     "nameEn": "Octopus",
+     "must": true
+    },
+    {
+     "name": "烤猪肘",
+     "nameEn": "Pork knuckle",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可乐饼、章鱼、烤猪肘",
+    "Google reviewers often mention: Croquettes, Octopus, Pork knuckle"
+   ]
+  },
+  {
+   "id": "la-vinatera-de-juan",
+   "name": "La Vinatería de Juan",
+   "nameZh": "",
+   "category": "local",
+   "cuisine": "Tapas",
+   "address": "C. Andalucía, 26, Gijon-Sur, 33210 Gijón, Asturias, Spain",
+   "lat": 43.5274648,
+   "lng": -5.6705029,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "冷肉拼盘",
+     "nameEn": "Charcuterie board",
+     "orig": "Tabla de Embutidos",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "一份小吃",
+     "nameEn": "Pincho",
+     "orig": "Un Pincho",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炖肉",
+     "nameEn": "Meat stew",
+     "orig": "Carne Guisada",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wines",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Tapas bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.6,
+    "count": 342,
+    "checked": "2026-12",
+    "topics": [
+     "good pinchos (3)",
+     "pleasant atmosphere (20)",
+     "wines (19)",
+     "vermouth (2)",
+     "welcoming service (2)",
+     "charming owners (2)",
+     "viki (2)",
+     "wine shop (2)",
+     "variety of wines (2)",
+     "tiny place (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Vinater%C3%ADa%20de%20Juan%20C.%20Andaluc%C3%ADa%2C%2026%2C%20Gijon-Sur%2C%2033210%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Excellent wine selection and a happy atmosphere!"
+    ],
+    "quotesZh": [
+     "葡萄酒选择出色，氛围欢乐！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20La%20Vinater%C3%ADa%20de%20Juan"
+   },
+   "dishesTopic": [
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wines",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：葡萄酒",
+    "Google reviewers often mention: Wines"
+   ]
+  },
+  {
+   "id": "la-casa-del-fideo-ranramen-d",
+   "name": "LA CASA DEL FIDEO RAN（RAMEN DE CHINA）",
+   "nameZh": "",
+   "category": "chinese",
+   "cuisine": "Wok restaurant",
+   "address": "Calle Dr. Aquilino Hurlé, 42, Gijon-Este, 33203 Gijón, Asturias, Spain",
+   "lat": 43.539812,
+   "lng": -5.6466706,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "Biangbiang 面",
+     "nameEn": "Biang biang noodles",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "油泼扯面",
+     "nameEn": "Biang biang noodles",
+     "orig": "Fideos Anchos Biang Biang",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "传统牛肉拉面",
+     "nameEn": "Beef ramen",
+     "orig": "Ramen Tradicional de Ternera",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鱼香鸡丝面",
+     "nameEn": "Yuxiang chicken noodles",
+     "orig": "Fideos de Pollo Al Estilo Yuxiang",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "手工面",
+     "nameEn": "Homemade noodles",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Wok",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 310,
+    "checked": "2026-12",
+    "topics": [
+     "biang biang noodles (22)",
+     "gyoza (26)",
+     "homemade noodles (6)",
+     "authentic Chinese food (13)",
+     "brazilian lemonade (3)",
+     "tiramisu (3)",
+     "yuxiang noodles (2)",
+     "wide noodles (4)",
+     "seaweed salad (3)",
+     "bubble tea (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=LA%20CASA%20DEL%20FIDEO%20RAN%EF%BC%88RAMEN%20DE%20CHINA%EF%BC%89%20Calle%20Dr.%20Aquilino%20Hurl%C3%A9%2C%2042%2C%20Gijon-Este%2C%2033203%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Both the food and the staff at this restaurant are just fabulous.",
+     "The soup was the most authentic we've ever had, and the noodles were homemade."
+    ],
+    "quotesZh": [
+     "这家餐厅的菜和员工都太棒了。",
+     "汤是我们喝过最正宗的，面是手工的。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20LA%20CASA%20DEL%20FIDEO%20RAN%EF%BC%88RAMEN%20DE%20CHINA%EF%BC%89"
+   },
+   "dishesTopic": [
+    {
+     "name": "Biangbiang 面",
+     "nameEn": "Biang biang noodles",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "手工面",
+     "nameEn": "Homemade noodles",
+     "must": false
+    },
+    {
+     "name": "提拉米苏",
+     "nameEn": "Tiramisu",
+     "must": false
+    },
+    {
+     "name": "珍珠奶茶",
+     "nameEn": "Bubble tea",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Biangbiang 面、煎饺、手工面",
+    "Google reviewers often mention: Biang biang noodles, Gyoza, Homemade noodles"
+   ]
+  },
+  {
+   "id": "restaurante-fumu",
+   "name": "Restaurante Fumu",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "C. Marqués de San Esteban, 5, Centro, 33206 Gijón, Asturias, Spain",
+   "lat": 43.5434234,
+   "lng": -5.6651195,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "Omakase 套餐",
+     "nameEn": "Omakase menu",
+     "must": true
+    },
+    {
+     "name": "握寿司",
+     "nameEn": "Nigiri",
+     "must": true
+    },
+    {
+     "name": "背开烤鲷鱼",
+     "nameEn": "Sea bream",
+     "orig": "Dorada A la Espalda",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉鞑靼配炒饭",
+     "nameEn": "Steak tartare",
+     "orig": "Steak Tartar Sobre Arroz Frito",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "米布丁麻糬",
+     "nameEn": "Mochi",
+     "orig": "Mochi de Arroz Con Leche",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "Omakase",
+     "nameEn": "Omakase",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1170,
+    "checked": "2026-12",
+    "topics": [
+     "omakase menu (199)",
+     "nigiri (41)",
+     "dining experience (49)",
+     "rice pudding mochi (13)",
+     "red prawn nigiri (8)",
+     "explanation of the dishes (37)",
+     "Chef Álvaro (4)",
+     "toro tuna nigiri (3)",
+     "omakase (2)",
+     "omakase experience (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Restaurante%20Fumu%20C.%20Marqu%C3%A9s%20de%20San%20Esteban%2C%205%2C%20Centro%2C%2033206%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Food was delicious, I would repeat any of the dishes without hesitation."
+    ],
+    "quotesZh": [
+     "菜很好吃，任何一道我都会毫不犹豫再点。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Restaurante%20Fumu"
+   },
+   "dishesTopic": [
+    {
+     "name": "Omakase 套餐",
+     "nameEn": "Omakase menu",
+     "must": true
+    },
+    {
+     "name": "握寿司",
+     "nameEn": "Nigiri",
+     "must": true
+    },
+    {
+     "name": "Omakase",
+     "nameEn": "Omakase",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：Omakase 套餐、握寿司、Omakase",
+    "Google reviewers often mention: Omakase menu, Nigiri, Omakase"
+   ]
+  },
+  {
+   "id": "buga-ramen-gijn",
+   "name": "Buga Ramen Gijón",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "亚洲菜",
+   "address": "C. San Antonio, 7, Centro, 33201 Gijón, Asturias, Spain",
+   "lat": 43.5436191,
+   "lng": -5.6633519,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "涩谷鸡翅",
+     "nameEn": "Chicken wings",
+     "orig": "Shibuya Chicken Wings 2 UDS",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "炸虾盖饭",
+     "nameEn": "Ebi fry don",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉拉面",
+     "nameEn": "Beef ramen",
+     "orig": "Ramen Gyuniku",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Asian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 2187,
+    "checked": "2026-12",
+    "topics": [
+     "gyoza (92)",
+     "ramen (321)",
+     "mochis (32)",
+     "dorayaki (19)",
+     "duck ramen (18)",
+     "takoyaki (16)",
+     "robot waiter (25)",
+     "anime decor (15)",
+     "original decor (18)",
+     "cat robot (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Buga%20Ramen%20Gij%C3%B3n%20C.%20San%20Antonio%2C%207%2C%20Centro%2C%2033201%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "The best ramen in gijon Variety and quality Great atmosphere",
+     "Spent my birthday here! great, amazing service, amazing staff, amazing food."
+    ],
+    "quotesZh": [
+     "希洪最好的拉面，选择多品质好，氛围好",
+     "在这里过了生日！服务、员工和菜都很棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Buga%20Ramen%20Gij%C3%B3n"
+   },
+   "dishesTopic": [
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "章鱼烧",
+     "nameEn": "Takoyaki",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：煎饺、拉面、章鱼烧",
+    "Google reviewers often mention: Gyoza, Ramen, Takoyaki"
+   ]
+  },
+  {
+   "id": "wabisabi-ramen-bar",
+   "name": "Wabisabi Ramen Bar",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "C. Valladolid, 1, Centro, 33201 Gijón, Asturias, Spain",
+   "lat": 43.5446132,
+   "lng": -5.6628818,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "豚骨拉面",
+     "nameEn": "Tonkotsu ramen",
+     "must": true
+    },
+    {
+     "name": "刈包",
+     "nameEn": "Bao buns",
+     "must": true
+    },
+    {
+     "name": "味噌拉面",
+     "nameEn": "Miso ramen",
+     "orig": "Ramen Miso",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "抹茶熔岩蛋糕",
+     "nameEn": "Matcha fondant",
+     "orig": "Coulant de Té Matcha",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "五花肉包",
+     "nameEn": "Pork belly bao",
+     "orig": "Bao de Panceta",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛脸颊烧卖",
+     "nameEn": "Shumai",
+     "orig": "Shumai de Carrilleras",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 1208,
+    "checked": "2026-12",
+    "topics": [
+     "tonkotsu ramen (40)",
+     "bao buns (46)",
+     "Miso Ramen (22)",
+     "beef cheek gyozas (23)",
+     "coulant (23)",
+     "Tantanmen (20)",
+     "spicy ramen (20)",
+     "Peking Duck Gyozas (14)",
+     "monkfish ramen (12)",
+     "Korean Fried Chicken (9)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Wabisabi%20Ramen%20Bar%20C.%20Valladolid%2C%201%2C%20Centro%2C%2033201%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "The vegan ramen here was excellent with great broth and many ingredients.",
+     "Great place for people who likes japanies food or wants to try it."
+    ],
+    "quotesZh": [
+     "纯素拉面很出色，汤底好，料很多。",
+     "喜欢日本菜或想尝试的人的好去处。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Wabisabi%20Ramen%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "豚骨拉面",
+     "nameEn": "Tonkotsu ramen",
+     "must": true
+    },
+    {
+     "name": "刈包",
+     "nameEn": "Bao buns",
+     "must": true
+    },
+    {
+     "name": "味噌拉面",
+     "nameEn": "Miso Ramen",
+     "must": false
+    },
+    {
+     "name": "担担面",
+     "nameEn": "Tantanmen",
+     "must": false
+    },
+    {
+     "name": "韩式炸鸡",
+     "nameEn": "Korean Fried Chicken",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：豚骨拉面、刈包、味噌拉面",
+    "Google reviewers often mention: Tonkotsu ramen, Bao buns, Miso Ramen"
+   ]
+  },
+  {
+   "id": "umami-gijn",
+   "name": "Umami Gijón",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "餐厅",
+   "address": "Av. Rufo García Rendueles, 8, Gijon-Este, 33203 Gijón, Asturias, Spain",
+   "lat": 43.5402778,
+   "lng": -5.6513889,
+   "price": "€€€",
+   "dishes": [
+    {
+     "name": "汤饭",
+     "nameEn": "Soupy rice",
+     "orig": "Arroz Caldoso de",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "大虾薄片",
+     "nameEn": "Prawn carpaccio",
+     "orig": "Carpaccio de Langostino",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三奶蛋糕",
+     "nameEn": "Tres leches",
+     "orig": "Tarta de Tres Leches",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鹅肝慕斯",
+     "nameEn": "Foie mousse",
+     "orig": "Mousse de Foie",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 252,
+    "checked": "2026-12",
+    "topics": [
+     "cooking classes (17)",
+     "rice cooking course (8)",
+     "sushi class (4)",
+     "Peruvian cooking class (2)",
+     "beachfront location (2)",
+     "cockles (2)",
+     "friendly chef (3)",
+     "cocktails (10)",
+     "learning to cook (6)",
+     "quality of the recipes (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Umami%20Gij%C3%B3n%20Av.%20Rufo%20Garc%C3%ADa%20Rendueles%2C%208%2C%20Gijon-Este%2C%2033203%20Gij%C3%B3n%2C%20Asturias%2C%20Spain"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Umami%20Gij%C3%B3n"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：招牌菜（看谷歌评论高频词）",
+    "Google reviewers often mention: House specialties (see Google review topics)"
+   ]
+  },
+  {
+   "id": "meet-sushi",
+   "name": "MEET SUSHI",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "自助餐",
+   "address": "Av. de los Campones, 11, Nave 2, Gijon-Oeste, 33211 Gijón, Asturias, Spain",
+   "lat": 43.5341807,
+   "lng": -5.6907624,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "三文鱼刺身",
+     "nameEn": "Salmon sashimi",
+     "orig": "Sashimi de Salmón Fresco",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "寿司卷拼",
+     "nameEn": "Sushi rolls",
+     "orig": "Variedad de Rollos de Sushi",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    },
+    {
+     "name": "什锦握寿司",
+     "nameEn": "Assorted nigiri",
+     "orig": "Surtido de Nigiris Variados",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "蒸包",
+     "nameEn": "Steamed bao",
+     "orig": "Bao Al Vapor",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Buffet",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 850,
+    "checked": "2026-12",
+    "topics": [
+     "decor (66)",
+     "wait times (18)",
+     "futuristic design (6)",
+     "food presentation (8)",
+     "bao bun (2)",
+     "gyoza (2)",
+     "sushi buffet (2)",
+     "friendliness of the waiters (3)",
+     "ordering tablet (3)",
+     "sushi quality (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=MEET%20SUSHI%20Av.%20de%20los%20Campones%2C%2011%2C%20Nave%202%2C%20Gijon-Oeste%2C%2033211%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Great sushi buffet with good prices.",
+     "The food gets cold before it's served."
+    ],
+    "quotesZh": [
+     "寿司自助很棒，价格好。",
+     "菜端上来之前就凉了。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20MEET%20SUSHI"
+   },
+   "dishesTopic": [
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：煎饺",
+    "Google reviewers often mention: Gyoza"
+   ]
+  },
+  {
+   "id": "wok-roll-sushi-gijn",
+   "name": "Wok&Roll Sushi Gijón",
+   "nameZh": "",
+   "category": "japanese",
+   "cuisine": "日料",
+   "address": "C. Marqués de Casa Valdés, 52, Centro, 33202 Gijón, Asturias, Spain",
+   "lat": 43.5391401,
+   "lng": -5.6545491,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "鸭胸",
+     "nameEn": "Duck breast",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "玉子握寿司",
+     "nameEn": "Tamago nigiri",
+     "orig": "Nigiri Tamago Con Crema de Soja",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "包子",
+     "nameEn": "Bao",
+     "must": false
+    },
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": false
+    },
+    {
+     "name": "素煎饺",
+     "nameEn": "Veggie gyoza",
+     "orig": "Gyozas Vegetales 4 Uds",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Japanese",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 814,
+    "checked": "2026-12",
+    "topics": [
+     "duck breast (11)",
+     "gyoza (14)",
+     "poke bowls (5)",
+     "bao (4)",
+     "food presentation (9)",
+     "tasting menu (5)",
+     "sushi size (2)",
+     "wine pairings (2)",
+     "yakisoba (9)",
+     "vegetarian options (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Wok%26Roll%20Sushi%20Gij%C3%B3n%20C.%20Marqu%C3%A9s%20de%20Casa%20Vald%C3%A9s%2C%2052%2C%20Centro%2C%2033202%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "The music is great, the staff is super friendly, and the food is PHENOMENAL!",
+     "A good sushi restaurant with a nice and informal atmosphere and good service."
+    ],
+    "quotesZh": [
+     "音乐很棒，员工超友好，菜太惊艳了！",
+     "不错的寿司店，氛围随意，服务好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Wok%26Roll%20Sushi%20Gij%C3%B3n"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸭胸",
+     "nameEn": "Duck breast",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "包子",
+     "nameEn": "Bao",
+     "must": false
+    },
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸭胸、煎饺、包子",
+    "Google reviewers often mention: Duck breast, Gyoza, Bao"
+   ]
+  },
+  {
+   "id": "tacojon",
+   "name": "TACOJON",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "墨西哥菜",
+   "address": "P.º Begoña, 22, Centro, 33201 Gijón, Asturias, Spain",
+   "lat": 43.5383652,
+   "lng": -5.6613157,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "墨西哥芝士饼",
+     "nameEn": "Gringa",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "红酱玉米片",
+     "nameEn": "Chilaquiles",
+     "orig": "Chilaquiles Rojos",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "冰冻玛格丽特",
+     "nameEn": "Frozen margarita",
+     "orig": "Frozen Margaritas with Chili Rims",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "太平洋啤酒",
+     "nameEn": "Pacífico beer",
+     "orig": "Cerveza Pacífico Clara Botella 35",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mexican",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1011,
+    "checked": "2026-12",
+    "topics": [
+     "cochinita tacos (22)",
+     "carnitas tacos (20)",
+     "Mexican music (3)",
+     "chocolate cake (10)",
+     "pitcher of margarita (7)",
+     "hot sauces (13)",
+     "tequila (36)",
+     "nachos with tinga (5)",
+     "tinga quesadillas (5)",
+     "tacos al pastor (10)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=TACOJON%20P.%C2%BA%20Bego%C3%B1a%2C%2022%2C%20Centro%2C%2033201%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Excellent food, great service and fun atmosphere.",
+     "Very tasty, and very good prices (paid 7€ each)."
+    ],
+    "quotesZh": [
+     "菜出色，服务好，氛围有趣。",
+     "很好吃，价格很好（每人 7 欧）。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20TACOJON"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（1,011 条评价）",
+    "Google 4.9 (1,011 reviews)"
+   ]
+  },
+  {
+   "id": "atm-burgers-hamburguesera-en",
+   "name": "ATM Burgers",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "汉堡",
+   "address": "Calle Covadonga, 5, Centro, Centro, 33201 Gijón, Asturias, Spain",
+   "lat": 43.5394722,
+   "lng": -5.6585882,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "手工布里欧",
+     "nameEn": "Brioche",
+     "orig": "Pan Brioche Artesanal",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "手撕猪肉土豆",
+     "nameEn": "Loaded potatoes",
+     "orig": "Patatas Pulled Pork",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "松露土豆",
+     "nameEn": "Truffle potatoes",
+     "orig": "Patatas Trufadas",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛肉牛油果酱玉米片",
+     "nameEn": "Nachos with meat and guacamole",
+     "orig": "Nachos Con Carne Y Guacamole",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Hamburger",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 2129,
+    "checked": "2026-12",
+    "topics": [
+     "pulled pork burrito (33)",
+     "cheesecake (27)",
+     "Pulled pork potatoes (13)",
+     "pulled pork croquettes (11)",
+     "Kinder cake (12)",
+     "gluten-free bread (9)",
+     "rib burger (14)",
+     "paradise burger (6)",
+     "Kairos burger (5)",
+     "indoor terrace (6)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=ATM%20Burgers%20Calle%20Covadonga%2C%205%2C%20Centro%2C%20Centro%2C%2033201%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Our server Sira was very kind and the food was filling and tasted amazing!"
+    ],
+    "quotesZh": [
+     "服务员 Sira 很亲切，菜管饱又好吃！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20ATM%20Burgers"
+   },
+   "dishesTopic": [
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：芝士蛋糕",
+    "Google reviewers often mention: Cheesecake"
+   ]
+  },
+  {
+   "id": "pasiones",
+   "name": "Pasiones",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "纯素餐厅",
+   "address": "C. Premio Real, 18, Gijon-Este, 33202 Gijón, Asturias, Spain",
+   "lat": 43.5401451,
+   "lng": -5.6522736,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "must": true
+    },
+    {
+     "name": "阿根廷香肠面包",
+     "nameEn": "Choripán",
+     "orig": "Choripan",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "纯素鱿鱼三明治",
+     "nameEn": "Vegan calamari sandwich",
+     "orig": "Bocadillo de Calamares Vegano",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "辣酱土豆配蒜泥蛋黄酱",
+     "nameEn": "Patatas bravas",
+     "orig": "Patatas Bravas Y Alioli",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "纯素餐",
+     "nameEn": "Vegan dishes",
+     "orig": "Vegan Restaurant",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Vegan",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 559,
+    "checked": "2026-12",
+    "topics": [
+     "alfajores (26)",
+     "empanadas (85)",
+     "choripán (35)",
+     "Neapolitan omelet (13)",
+     "tortillas (64)",
+     "squid sandwich (13)",
+     "vegan bar (16)",
+     "Argentine food (12)",
+     "Patatas bravas and aioli (4)",
+     "pet-friendly (31)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Pasiones%20C.%20Premio%20Real%2C%2018%2C%20Gijon-Este%2C%2033202%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "The perfect little vegan restaurant, great service, delicious food!",
+     "Very good place with pleasant owners and tasty food!"
+    ],
+    "quotesZh": [
+     "完美的纯素小馆，服务好，菜好吃！",
+     "很好的地方，店主愉快，菜好吃！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Pasiones"
+   },
+   "dishesTopic": [
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：阿根廷馅饼",
+    "Google reviewers often mention: Empanadas"
+   ]
+  },
+  {
+   "id": "gran-masala",
+   "name": "Gran Masala",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "印度菜",
+   "address": "Calle Dr. Aquilino Hurlé, 33, Gijon-Este, 33202 Gijón, Asturias, Spain",
+   "lat": 43.5388969,
+   "lng": -5.6480057,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "咖喱鸡 Tikka Masala",
+     "nameEn": "Chicken tikka masala",
+     "must": true
+    },
+    {
+     "name": "克什米尔饭",
+     "nameEn": "Kashmiri rice",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "印度玫瑰甜球",
+     "nameEn": "Gulab jamun",
+     "orig": "Gulab Jaman",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "炸洋葱饼",
+     "nameEn": "Onion Bhaji",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "手工芒果冰淇淋",
+     "nameEn": "Mango ice cream",
+     "orig": "Helado de Mango Artesanal",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Indian",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1190,
+    "checked": "2026-12",
+    "topics": [
+     "mango ice cream (24)",
+     "veg pakora (4)",
+     "lamb with mango (4)",
+     "chicken tikka masala (18)",
+     "tandoori mix grill (2)",
+     "generous portions (6)",
+     "chicken vindaloo (3)",
+     "pleasant staff (15)",
+     "kulfi (2)",
+     "food presentation (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Gran%20Masala%20Calle%20Dr.%20Aquilino%20Hurl%C3%A9%2C%2033%2C%20Gijon-Este%2C%2033202%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "We finished our meal with a mango ice cream, which was tasty and rich and deep.",
+     "Food, ambience, people and place ❤️."
+    ],
+    "quotesZh": [
+     "最后吃了芒果冰淇淋，浓郁好吃。",
+     "菜、氛围、人和地方 ❤️。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Gran%20Masala"
+   },
+   "dishesTopic": [
+    {
+     "name": "咖喱鸡 Tikka Masala",
+     "nameEn": "Chicken tikka masala",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：咖喱鸡 Tikka Masala",
+    "Google reviewers often mention: Chicken tikka masala"
+   ]
+  },
+  {
+   "id": "farragua-restaurante",
+   "name": "Farragua Restaurante",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "餐厅",
+   "address": "C. Contracay, 3, Centro, 33201 Gijón, Asturias, Spain",
+   "lat": 43.544457,
+   "lng": -5.6630722,
+   "price": "€€€€",
+   "dishes": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "茄子",
+     "nameEn": "Eggplant",
+     "must": true
+    },
+    {
+     "name": "意式烩饭",
+     "nameEn": "Risotto",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "古法冷番茄汤",
+     "nameEn": "Gazpacho",
+     "orig": "Gazpacho Antiguo",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "脆蛋",
+     "nameEn": "Crispy egg",
+     "orig": "Huevo Crujiente",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "班尼迪克蛋",
+     "nameEn": "Eggs Benedict",
+     "orig": "Huevo Benedictine",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1033,
+    "checked": "2026-12",
+    "topics": [
+     "wine pairing (41)",
+     "tasting menu (89)",
+     "sweetbreads (38)",
+     "pheasant (7)",
+     "Mangurrino menu (21)",
+     "Chef Ricardo (18)",
+     "eggplant (34)",
+     "explanation of the dishes (28)",
+     "Eggs Benedict (7)",
+     "elaborate dishes (22)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Farragua%20Restaurante%20C.%20Contracay%2C%203%2C%20Centro%2C%2033201%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Fantastic food in a small restaurant and super friendly waiters"
+    ],
+    "quotesZh": [
+     "小餐厅菜很棒，服务员超友好"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Farragua%20Restaurante"
+   },
+   "dishesTopic": [
+    {
+     "name": "品鉴套餐",
+     "nameEn": "Tasting menu",
+     "must": true
+    },
+    {
+     "name": "茄子",
+     "nameEn": "Eggplant",
+     "must": true
+    },
+    {
+     "name": "班尼迪克蛋",
+     "nameEn": "Eggs Benedict",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：品鉴套餐、茄子、班尼迪克蛋",
+    "Google reviewers often mention: Tasting menu, Eggplant, Eggs Benedict"
+   ]
+  },
+  {
+   "id": "camila-gastrobar",
+   "name": "Camila Gastrobar",
+   "nameZh": "",
+   "category": "world",
+   "cuisine": "墨西哥菜",
+   "address": "Calle Instituto, 21, Centro, 33201 Gijón, Asturias, Spain",
+   "lat": 43.54281,
+   "lng": -5.66272,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "尤卡坦手撕猪肉小饼",
+     "nameEn": "Cochinita volcanes",
+     "orig": "Volcanes de Cochinita Pibil",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌吐司",
+     "nameEn": "Toast",
+     "orig": "Tostada Coqueta",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "大份牧师烤肉玉米片",
+     "nameEn": "Nachos al pastor",
+     "orig": "Nachos Con Pastor Xxlarge",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牧师烤肉芝士饼",
+     "nameEn": "Quesadilla al pastor",
+     "orig": "Quesadilla Gringa Al Pastor",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Mexican",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 944,
+    "checked": "2026-12",
+    "topics": [
+     "cochinita (33)",
+     "corn pie (16)",
+     "Cochinita Pibil Volcanes (8)",
+     "charming staff (31)",
+     "chilitos en nogada (5)",
+     "tortilla chips with guacamole (5)",
+     "tacos al pastor (11)",
+     "tacos gobernador (2)",
+     "octopus tacos (2)",
+     "food presentation (7)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Camila%20Gastrobar%20Calle%20Instituto%2C%2021%2C%20Centro%2C%2033201%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Great Mexican restaurant with very tasty food and unique, interesting flavors."
+    ],
+    "quotesZh": [
+     "很棒的墨西哥餐厅，菜好吃，风味独特有趣。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Camila%20Gastrobar"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（944 条评价）",
+    "Google 4.8 (944 reviews)"
+   ]
+  },
+  {
+   "id": "primero-caf",
+   "name": "Primero Café",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡馆",
+   "address": "C. Celestino Junquera, 17, Centro, 33201 Gijón, Asturias, Spain",
+   "lat": 43.5379675,
+   "lng": -5.6582928,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "精品咖啡",
+     "nameEn": "Specialty coffee",
+     "must": true
+    },
+    {
+     "name": "冷萃咖啡",
+     "nameEn": "Cold Brew",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "馥芮白",
+     "nameEn": "Flat White",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "西班牙土豆蛋饼",
+     "nameEn": "Tortilla",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "花生马斯卡彭奶油",
+     "nameEn": "Cream dessert",
+     "orig": "Crema Marcaspone de Cacahuete Y Pl",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cafe",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 1227,
+    "checked": "2026-12",
+    "topics": [
+     "Spanish omelette slice (79)",
+     "tortilla (417)",
+     "skewers (216)",
+     "specialty coffee (72)",
+     "tostadas (29)",
+     "sponge cake (55)",
+     "chicken skewer (9)",
+     "tomato bread (9)",
+     "complimentary cake (6)",
+     "soft-cooked tortilla (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Primero%20Caf%C3%A9%20C.%20Celestino%20Junquera%2C%2017%2C%20Centro%2C%2033201%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Nice coffee shop, good specialty coffee, friendly staff, fast service.",
+     "Great atmosphere, delicious food and coffee, and excellent service."
+    ],
+    "quotesZh": [
+     "不错的咖啡店，精品咖啡好，员工友好，上得快。",
+     "氛围好，食物和咖啡好吃，服务出色。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Primero%20Caf%C3%A9"
+   },
+   "dishesTopic": [
+    {
+     "name": "精品咖啡",
+     "nameEn": "Specialty coffee",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：精品咖啡",
+    "Google reviewers often mention: Specialty coffee"
+   ]
+  },
+  {
+   "id": "limonge-pastelera",
+   "name": "Limonge Pastelería",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "甜点店",
+   "address": "Av. Salvador Allende, 27, Gijon-Sur, 33211 Gijón, Asturias, Spain",
+   "lat": 43.5180444,
+   "lng": -5.6816032,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "今日奶油泡芙",
+     "nameEn": "Cream puffs",
+     "orig": "Bombas de Crema del Día",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "招牌点心",
+     "nameEn": "Pastry",
+     "orig": "Https www Instagram Com Limongepas",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "小泡芙",
+     "nameEn": "Profiteroles",
+     "orig": "Petisús",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pastry shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 384,
+    "checked": "2026-12",
+    "topics": [
+     "empanadas (22)",
+     "roscones (10)",
+     "puff pastry (12)",
+     "Kinder palmiers (11)",
+     "palm trees (6)",
+     "Kinder cake (4)",
+     "lemon cake (5)",
+     "mille-feuille (4)",
+     "pistachio nougat (3)",
+     "oreo muffins (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Limonge%20Pasteler%C3%ADa%20Av.%20Salvador%20Allende%2C%2027%2C%20Gijon-Sur%2C%2033211%20Gij%C3%B3n%2C%20Asturias%2C%20Spain"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Limonge%20Pasteler%C3%ADa"
+   },
+   "dishesTopic": [
+    {
+     "name": "阿根廷馅饼",
+     "nameEn": "Empanadas",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：阿根廷馅饼",
+    "Google reviewers often mention: Empanadas"
+   ]
+  },
+  {
+   "id": "la-tinta-del-mar",
+   "name": "La Tinta del Mar",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "咖啡店",
+   "address": "C. Batería, 2, Centro, 33201 Gijón, Asturias, Spain",
+   "lat": 43.5468173,
+   "lng": -5.6619068,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    },
+    {
+     "name": "阿佩罗橙光",
+     "nameEn": "Aperol Spritz",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "牛奶咖啡",
+     "nameEn": "Café con leche",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "番茄金枪鱼吐司",
+     "nameEn": "Tuna toast",
+     "orig": "Tostada Con Tomate Y Atún",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Coffee shop",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 369,
+    "checked": "2026-12",
+    "topics": [
+     "paintings (22)",
+     "focaccia (22)",
+     "skewers (16)",
+     "croissant (13)",
+     "friendly owners (16)",
+     "tostadas (16)",
+     "Italian coffee (6)",
+     "cappuccino (8)",
+     "pet-friendly (10)",
+     "chocolate cake (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Tinta%20del%20Mar%20C.%20Bater%C3%ADa%2C%202%2C%20Centro%2C%2033201%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Tasty food, delicious coffee and nice relaxed and friendly service."
+    ],
+    "quotesZh": [
+     "菜好吃，咖啡好喝，服务轻松友好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20La%20Tinta%20del%20Mar"
+   },
+   "dishesTopic": [
+    {
+     "name": "佛卡夏",
+     "nameEn": "Focaccia",
+     "must": true
+    },
+    {
+     "name": "可颂",
+     "nameEn": "Croissant",
+     "must": true
+    },
+    {
+     "name": "卡布奇诺",
+     "nameEn": "Cappuccino",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：佛卡夏、可颂、卡布奇诺",
+    "Google reviewers often mention: Focaccia, Croissant, Cappuccino"
+   ]
+  },
+  {
+   "id": "la-excusa-perfecta",
+   "name": "La Excusa Perfecta",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "餐厅",
+   "address": "C. San Bernardo, 8, Centro, 33201 Gijón, Asturias, Spain",
+   "lat": 43.5442181,
+   "lng": -5.6625053,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "脆皮牛肉煎饺",
+     "nameEn": "Beef gyoza",
+     "orig": "Gyoza Cremosa de Buey Crujiente",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "辣酱鸡蛋",
+     "nameEn": "Spicy eggs",
+     "orig": "Huevos Cabreados",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "墨西哥风吐司",
+     "nameEn": "Toast",
+     "orig": "Tostada Mexicadiz",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "煎蛋香肠可乐饼",
+     "nameEn": "Croquetas",
+     "orig": "Croquetas de Huevo Frito Y Chorizo",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Restaurant",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 2000,
+    "checked": "2026-12",
+    "topics": [
+     "torrija (300)",
+     "croquettes (165)",
+     "gyoza (60)",
+     "fried pork belly (35)",
+     "cannelloni (37)",
+     "food presentation (46)",
+     "tortilla chips (12)",
+     "original dishes (45)",
+     "dam (12)",
+     "cheesecake (17)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=La%20Excusa%20Perfecta%20C.%20San%20Bernardo%2C%208%2C%20Centro%2C%2033201%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Really friendly place with great food aj great friendly service."
+    ],
+    "quotesZh": [
+     "很友好的地方，菜好，服务友好。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20La%20Excusa%20Perfecta"
+   },
+   "dishesTopic": [
+    {
+     "name": "可乐饼",
+     "nameEn": "Croquettes",
+     "must": true
+    },
+    {
+     "name": "煎饺",
+     "nameEn": "Gyoza",
+     "must": true
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：可乐饼、煎饺、芝士蛋糕",
+    "Google reviewers often mention: Croquettes, Gyoza, Cheesecake"
+   ]
+  },
+  {
+   "id": "donburi",
+   "name": "Donburi",
+   "nameZh": "丼",
+   "category": "cafe",
+   "cuisine": "日本餐廳",
+   "address": "Calle Príncipe, 1, Centro, 33205 Gijón, Asturias, Spain",
+   "lat": 43.5370936,
+   "lng": -5.6586373,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "鸭肉煎饺",
+     "nameEn": "Duck gyoza",
+     "orig": "Gyozas de Pato",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "日式炒面盖饭",
+     "nameEn": "Yakisoba don",
+     "orig": "Yakisoba Donburi",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "每周饭团",
+     "nameEn": "Onigiri",
+     "orig": "Onigiri de la Semana",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "覆盆子麻糬",
+     "nameEn": "Raspberry mochi",
+     "orig": "Mochis de Frambuesa",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "日本餐廳",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 490,
+    "checked": "2026-12",
+    "topics": [
+     "onigiri (20)",
+     "Yakisoba donburi (3)",
+     "ramen (129)",
+     "cheesecake (14)",
+     "banana cheesecake (6)",
+     "brownie (10)",
+     "Pork ramen (6)",
+     "homemade noodles (5)",
+     "beef ramen (4)",
+     "Tuna tataki (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Donburi%20Calle%20Pr%C3%ADncipe%2C%201%2C%20Centro%2C%2033205%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Highly recommend to anyone looking for ramen/Asian food in Gijón.",
+     "The only thing is it is a bit more salty than how I personally want my food."
+    ],
+    "quotesZh": [
+     "在希洪想吃拉面或亚洲菜的强烈推荐。",
+     "唯一的问题是对我来说有点咸。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Donburi"
+   },
+   "dishesTopic": [
+    {
+     "name": "拉面",
+     "nameEn": "Ramen",
+     "must": true
+    },
+    {
+     "name": "芝士蛋糕",
+     "nameEn": "Cheesecake",
+     "must": true
+    },
+    {
+     "name": "布朗尼",
+     "nameEn": "Brownie",
+     "must": false
+    },
+    {
+     "name": "手工面",
+     "nameEn": "Homemade noodles",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：拉面、芝士蛋糕、布朗尼",
+    "Google reviewers often mention: Ramen, Cheesecake, Brownie"
+   ]
+  },
+  {
+   "id": "duall",
+   "name": "Duall",
+   "nameZh": "",
+   "category": "cafe",
+   "cuisine": "意式咖啡吧",
+   "address": "Av. Rufo García Rendueles, 4, Centro, 33203 Gijón, Asturias, Spain",
+   "lat": 43.5405502,
+   "lng": -5.654055,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "松饼",
+     "nameEn": "Pancakes",
+     "must": true
+    },
+    {
+     "name": "精品咖啡",
+     "nameEn": "Specialty coffee",
+     "must": true
+    },
+    {
+     "name": "开心果拿铁",
+     "nameEn": "Pistachio latte",
+     "orig": "Фісташковий Лате",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "小煎饼",
+     "nameEn": "Pancake",
+     "orig": "Tortita",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "火腿吐司",
+     "nameEn": "Ham toast",
+     "orig": "Tostada Con Jamón",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "印度奶茶",
+     "nameEn": "Chai latte",
+     "must": false
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Espresso bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 749,
+    "checked": "2026-12",
+    "topics": [
+     "beach views (42)",
+     "pancakes (80)",
+     "ocean views (3)",
+     "specialty coffee (20)",
+     "chai latte (12)",
+     "beachfront location (6)",
+     "lotus coffee (3)",
+     "staff friendliness (23)",
+     "toasts (12)",
+     "cocktails (26)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Duall%20Av.%20Rufo%20Garc%C3%ADa%20Rendueles%2C%204%2C%20Centro%2C%2033203%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Amazing place with great food, service, and location.",
+     "The menu is full of options and everything was very tasty."
+    ],
+    "quotesZh": [
+     "很棒的地方，菜、服务和位置都好。",
+     "菜单选择多，样样好吃。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Duall"
+   },
+   "dishesTopic": [
+    {
+     "name": "松饼",
+     "nameEn": "Pancakes",
+     "must": true
+    },
+    {
+     "name": "精品咖啡",
+     "nameEn": "Specialty coffee",
+     "must": true
+    },
+    {
+     "name": "印度奶茶",
+     "nameEn": "Chai latte",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：松饼、精品咖啡、印度奶茶",
+    "Google reviewers often mention: Pancakes, Specialty coffee, Chai latte"
+   ]
+  },
+  {
+   "id": "tasty-poke-bar",
+   "name": "Tasty Poke Bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "Poke bar",
+   "address": "C. Corrida, 13, Centro, 33206 Gijón, Asturias, Spain",
+   "lat": 43.5428838,
+   "lng": -5.6640158,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "毛豆",
+     "nameEn": "Edamame",
+     "orig": "Snack De Edamame",
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "配料",
+     "nameEn": "Toppings",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "辣金枪鱼",
+     "nameEn": "Spicy tuna",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "牛油果酱",
+     "nameEn": "Guacamole",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Poke bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.9,
+    "count": 1165,
+    "checked": "2026-12",
+    "topics": [
+     "Jesús (82)",
+     "poke bowls (84)",
+     "staff friendliness (60)",
+     "custom poke (8)",
+     "explanation of the dishes (28)",
+     "philly salmon (5)",
+     "chicken volcano (3)",
+     "pet-friendly (17)",
+     "pleasant waiters (8)",
+     "tuna poke (3)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Tasty%20Poke%20Bar%20C.%20Corrida%2C%2013%2C%20Centro%2C%2033206%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Cosy place, tasty food (as advertised) and welcoming staff !"
+    ],
+    "quotesZh": [
+     "温馨的地方，菜好吃（名副其实），员工热情！"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Tasty%20Poke%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.9 分（1,165 条评价）",
+    "Google 4.9 (1,165 reviews)"
+   ]
+  },
+  {
+   "id": "el-andn",
+   "name": "El Andén",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "C. Marqués de Casa Valdés, 2, Centro, 33202 Gijón, Asturias, Spain",
+   "lat": 43.5405454,
+   "lng": -5.6580079,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wines",
+     "must": true
+    },
+    {
+     "name": "奶酪里脊",
+     "nameEn": "Tenderloin with cheese",
+     "orig": "Solomillo Con Queso",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鳀鱼和加利西亚章鱼",
+     "nameEn": "Anchovies and octopus",
+     "orig": "Anchoas Pulpo A la Gallega",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "章鱼串",
+     "nameEn": "Octopus pincho",
+     "orig": "Pincho de Pulpo",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "里脊配辣椒串",
+     "nameEn": "Pork pincho",
+     "orig": "Pincho de Lomo Con Piparra",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.7,
+    "count": 642,
+    "checked": "2026-12",
+    "topics": [
+     "skewers (286)",
+     "vermouth (23)",
+     "variety of skewers (14)",
+     "elaborate tapas (10)",
+     "wines (57)",
+     "complimentary snacks (7)",
+     "charming interior (4)",
+     "staff friendliness (12)",
+     "friendly owners (9)",
+     "draft beer with tapa (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=El%20And%C3%A9n%20C.%20Marqu%C3%A9s%20de%20Casa%20Vald%C3%A9s%2C%202%2C%20Centro%2C%2033202%20Gij%C3%B3n%2C%20Asturias%2C%20Spain"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20El%20And%C3%A9n"
+   },
+   "dishesTopic": [
+    {
+     "name": "葡萄酒",
+     "nameEn": "Wines",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：葡萄酒",
+    "Google reviewers often mention: Wines"
+   ]
+  },
+  {
+   "id": "caf-vinoteca-debaju-l-horru",
+   "name": "Café-Vinoteca Debaju L'horru",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "葡萄酒吧",
+   "address": "C. Juan Alvargonzález, 83, Centro, 33208 Gijón, Asturias, Spain",
+   "lat": 43.5298203,
+   "lng": -5.6644051,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "现切火腿",
+     "nameEn": "Ham",
+     "orig": "Jamón Al Corte",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "冷肉拼盘",
+     "nameEn": "Charcuterie board",
+     "orig": "Tabla de Embutidos",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "加利西亚之星啤酒",
+     "nameEn": "Estrella Galicia",
+     "orig": null,
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Wine bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.8,
+    "count": 209,
+    "checked": "2026-12",
+    "topics": [
+     "vermouths (4)",
+     "cured meats (9)",
+     "variety of beers (3)",
+     "charming owner (3)",
+     "skewers (13)",
+     "friendly service (3)",
+     "variety of wines (4)",
+     "cozy place (8)",
+     "wine advice (2)",
+     "perfect service (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9-Vinoteca%20Debaju%20L%27horru%20C.%20Juan%20Alvargonz%C3%A1lez%2C%2083%2C%20Centro%2C%2033208%20Gij%C3%B3n%2C%20Asturias%2C%20Spain"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Caf%C3%A9-Vinoteca%20Debaju%20L%27horru"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.8 分（209 条评价）",
+    "Google 4.8 (209 reviews)"
+   ]
+  },
+  {
+   "id": "utopa-cocktail-bar",
+   "name": "Utopía Cocktail Bar",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "鸡尾酒吧",
+   "address": "C. de Julio Somoza, 1, Centro, 33201 Gijón, Asturias, Spain",
+   "lat": 43.543742,
+   "lng": -5.661724,
+   "price": "€€",
+   "dishes": [
+    {
+     "name": "草莓代基里",
+     "nameEn": "Daiquiri",
+     "orig": "Daiquiri de Fresa",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "鲜果鸡尾酒",
+     "nameEn": "Cocktails",
+     "orig": "Cócteles Variados Con Fruta Fresca",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "玛格丽特和金汤力",
+     "nameEn": "Margarita and gin tonic",
+     "orig": "Margarita Y Gintonic",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Cocktail bar",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.5,
+    "count": 322,
+    "checked": "2026-12",
+    "topics": [
+     "mojitos (10)",
+     "beach views (7)",
+     "80s music (5)",
+     "retro decor (3)",
+     "cocktail presentation (4)",
+     "ocean views (3)",
+     "iconic (2)",
+     "picturesque (2)",
+     "the 80s (3)",
+     "Staff attentiveness (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Utop%C3%ADa%20Cocktail%20Bar%20C.%20de%20Julio%20Somoza%2C%201%2C%20Centro%2C%2033201%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "It is a very nice place, great cocktails and very good service high recomended",
+     "Great cocktails ... great vibe and management"
+    ],
+    "quotesZh": [
+     null,
+     null
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Utop%C3%ADa%20Cocktail%20Bar"
+   },
+   "dishesTopic": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "noteTopic": [
+    "谷歌 4.5 分（322 条评价）",
+    "Google 4.5 (322 reviews)"
+   ]
+  },
+  {
+   "id": "varsovia",
+   "name": "Varsovia",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒馆",
+   "address": "C. Cabrales, 18, Centro, 33201 Gijón, Asturias, Spain",
+   "lat": 43.5435389,
+   "lng": -5.6615721,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "无酒精鸡尾酒",
+     "nameEn": "Non-alcoholic cocktails",
+     "must": true
+    },
+    {
+     "name": "尼格罗尼",
+     "nameEn": "Negroni",
+     "orig": null,
+     "must": true,
+     "src": "menu"
+    },
+    {
+     "name": "金汤力",
+     "nameEn": "Gin and tonic",
+     "orig": "Gin Tonic Bombay Sapphire",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "苹果莫吉托",
+     "nameEn": "Apple mojito",
+     "orig": "Mojito de Manzana",
+     "must": false,
+     "src": "menu"
+    }
+   ],
+   "note": null,
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Pub",
+    "note": null,
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 4442,
+    "checked": "2026-12",
+    "topics": [
+     "cocktail bar (164)",
+     "ocean views (90)",
+     "cocktails (888)",
+     "views of San Lorenzo (3)",
+     "Beachfront (28)",
+     "spectacular views (11)",
+     "decor (119)",
+     "Cocktail preparation (13)",
+     "non-alcoholic cocktails (12)",
+     "Gijón classic (5)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Varsovia%20C.%20Cabrales%2C%2018%2C%20Centro%2C%2033201%20Gij%C3%B3n%2C%20Asturias%2C%20Spain",
+    "quotes": [
+     "Amazing place, huge selection of spirits and great cocktails."
+    ],
+    "quotesZh": [
+     "很棒的地方，烈酒选择巨多，鸡尾酒很棒。"
+    ]
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Varsovia"
+   },
+   "dishesTopic": [
+    {
+     "name": "鸡尾酒",
+     "nameEn": "Cocktails",
+     "must": true
+    },
+    {
+     "name": "无酒精鸡尾酒",
+     "nameEn": "Non-alcoholic cocktails",
+     "must": true
+    }
+   ],
+   "noteTopic": [
+    "谷歌评论常提到：鸡尾酒、无酒精鸡尾酒",
+    "Google reviewers often mention: Cocktails, Non-alcoholic cocktails"
+   ]
+  },
+  {
+   "id": "indian-caf",
+   "name": "Indian Café",
+   "nameZh": "",
+   "category": "bar",
+   "cuisine": "酒吧",
+   "address": "C. Marqués de San Esteban, 42, Centro, 33206 Gijón, Asturias, Spain",
+   "lat": 43.541808,
+   "lng": -5.668947,
+   "price": "€",
+   "dishes": [
+    {
+     "name": "招牌菜（看谷歌评论高频词）",
+     "nameEn": "House specialties (see Google review topics)",
+     "must": false
+    }
+   ],
+   "note": "谷歌 4.4 分（1,346 条评价）",
+   "warn": null,
+   "tip": null,
+   "michelin": null,
+   "en": {
+    "cuisine": "Bar",
+    "note": "Google 4.4 (1,346 reviews)",
+    "warn": null,
+    "tip": null,
+    "michelin": null
+   },
+   "google": {
+    "rating": 4.4,
+    "count": 1346,
+    "checked": "2026-12",
+    "topics": [
+     "live music (56)",
+     "foosball (12)",
+     "pizzas (64)",
+     "decor (62)",
+     "beers (34)",
+     "board games (3)",
+     "beer mugs (2)",
+     "pet-friendly (4)",
+     "homemade pizzas (4)",
+     "terrace (2)"
+    ],
+    "url": "https://www.google.com/maps/search/?api=1&query=Indian%20Caf%C3%A9%20C.%20Marqu%C3%A9s%20de%20San%20Esteban%2C%2042%2C%20Centro%2C%2033206%20Gij%C3%B3n%2C%20Asturias%2C%20Spain"
+   },
+   "xhs": {
+    "summary": null,
+    "mentions": [],
+    "checked": null,
+    "searchUrl": "https://www.xiaohongshu.com/search_result?keyword=%E5%B8%8C%E6%B4%AA%20Indian%20Caf%C3%A9"
+   }
+  }
+ ]
+}

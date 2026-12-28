@@ -521,6 +521,11 @@ D = {
  'enguias': ('鳗鱼汤与海鲜', 'Eels & seafood', '🐟', '潟湖鳗鱼汤 caldeirada 和炸鳗鱼。', 'Lagoon eel stew and fried eels.', ['enguia', 'eel', 'caldeirada', 'bacalhau', 'seafood', 'fish', '鳗鱼']),
  'piadina': ('罗马涅薄饼 Piadina', 'Piadina romagnola', '🫓', '铁板烙的薄饼，夹火腿、斯夸克奶酪和芝麻菜。', 'Griddled flatbread with prosciutto, squacquerone and rocket.', ['piadina', 'piada', 'crescione', 'squacquerone', '薄饼']),
  'mykonos_sea': ('米科诺斯海鲜与小酒馆', 'Mykonos seafood & tavernas', '🐙', '港口边的烤章鱼、龙虾意面和辣奶酪 kopanisti。', 'Grilled octopus, lobster pasta and spicy kopanisti.', ['octopus', 'lobster', 'kopanisti', 'louza', 'seafood', 'fish', '海鲜']),
+ 'laurel': ('洛格罗尼奥 Laurel 街小吃', 'Calle Laurel pinchos', '🍢', '一条街几十家小吧，每家一道招牌：蘑菇串、烤青椒、猪耳。', 'One signature pincho per bar: mushrooms, peppers, pig ear.', ['pincho', 'pintxo', 'champiñ', 'mushroom', 'oreja', 'tapa', '小吃']),
+ 'rioja_wine': ('里奥哈葡萄酒', 'Rioja wine', '🍷', '西班牙最有名的红酒产区，酒吧按杯卖。', 'Spain’s famous red, poured by the glass.', ['rioja', 'wine', 'vino', 'crianza', 'tempranillo', '葡萄酒']),
+ 'marinera': ('穆尔西亚海军面包圈 Marinera', 'Marinera & zarangollo', '🥖', '面包圈抹俄式沙拉配鳀鱼，西葫芦炒蛋 zarangollo。', 'Breadstick with Russian salad and anchovy; courgette scramble.', ['marinera', 'zarangollo', 'pastel de carne', 'ensaladilla', 'paparajote', '小吃']),
+ 'sherry': ('赫雷斯雪莉酒小馆 Tabanco', 'Sherry & tabancos', '🍷', '老酒馆从木桶里直接打雪莉酒，配火腿和奶酪。', 'Sherry drawn from the cask with ham and cheese.', ['sherry', 'jerez', 'fino', 'oloroso', 'tabanco', 'manzanilla', 'wine', '雪莉']),
+ 'alentejo': ('阿连特茹菜', 'Alentejo cooking', '🐖', '黑猪肉配蛤蜊、面包糊 migas 和香菜面包汤。', 'Pork with clams, migas and coriander bread soup.', ['porco preto', 'migas', 'açorda', 'carne de porco', 'alentejana', 'black pork', '猪肉']),
  'tordelli': ('卢卡肉馅饺', 'Tordelli lucchesi', '🥟', '肉酱浇的卢卡大饺子。', 'Meat-filled pasta with ragù.', ['tordell', 'tortelli', '饺子']),
  'buccellato': ('茴香葡萄干面包', 'Buccellato', '🍞', '卢卡的环形甜面包。', 'Lucca\'s ring-shaped sweet bread.', ['buccellato', 'taddeucci']),
  'farro': ('斯佩尔特小麦汤', 'Farro soup', '🥣', '加尔法尼亚纳的斯佩尔特小麦汤。', 'Garfagnana spelt soup.', ['farro', 'zuppa di farro', 'spelt', 'garmugia']),
@@ -638,6 +643,7 @@ city('siena', '锡耶纳：手搓粗面、野猪肉酱、面包汤和香料硬�
 city('pisa', '比萨：鹰嘴豆薄饼、托斯卡纳家常菜和冰淇淋。', 'Cecina, Tuscan home cooking and gelato.', ['cecina', 'ribollita', 'bistecca', 'gelato'])
 city('sorrento', '索伦托：焗团子、柠檬酒、海鲜和冰淇淋。', 'Gnocchi alla sorrentina, limoncello, seafood and gelato.', ['gnocchisorr', 'limone', 'seafood_amalfi', 'gelato'])
 city('cadiz', '加的斯：炸小鱼、炸虾饼和红金枪鱼。', 'Fried fish, shrimp fritters and almadraba tuna.', ['pescaito', 'tortillitas', 'atun', 'jamon'])
+city('jerez', '赫雷斯：雪莉酒小馆、炸小鱼、火腿和弗拉门戈。', 'Sherry tabancos, fried fish and ham.', ['sherry', 'pescaito', 'jamon'])
 city('zaragoza', '萨拉戈萨：烤羔羊和 El Tubo 小吃街。', 'Ternasco lamb and tapas in El Tubo.', ['ternasco', 'tapas_zgz', 'jamon'])
 city('genova', '热那亚：青酱特飞面、佛卡夏、鹰嘴豆薄饼和炸海鲜。', 'Pesto, focaccia, farinata and fried seafood.', ['pesto', 'focaccia_ge', 'farinata', 'frittomisto_ge', 'gelato'])
 city('catania', '卡塔尼亚：诺尔玛茄子面、尖顶炸饭团、马肉烧烤和冰沙。', 'Pasta alla Norma, arancini, horse meat and granita.', ['norma', 'arancini_ct', 'horsemeat', 'granita', 'cannoli'])
@@ -667,6 +673,9 @@ city('alicante', '阿利坎特：各种米饭、牛轧糖、海鲜和小吃。',
 city('sansebastian', '米其林密度最高的城市之一：小吃、大牛排、烧焦芝士蛋糕。', 'Pintxos, txuleta and burnt cheesecake.', ['pintxos_es', 'txuleta', 'cheesecake_ss', 'bacalao', 'seafood_es'])
 city('bilbao', '巴斯克：小吃、蒜油鳕鱼和大牛排。', 'Basque pintxos, bacalao al pil-pil and txuleta.', ['pintxos_es', 'bacalao', 'txuleta', 'cheesecake_ss', 'croquetas'])
 city('oviedo', '阿斯图里亚斯首府：豆子炖肉、苹果酒、炸肉排和奶酪。', 'Fabada, cider, cachopo and cheese.', ['fabada', 'sidra', 'croquetas'])
+city('gijon', '希洪：苹果酒馆、豆子炖肉、炸肉排和海鲜。', 'Cider houses, fabada, cachopo and seafood.', ['sidra', 'fabada', 'croquetas'])
+city('logrono', '洛格罗尼奥：Laurel 街小吃一条龙和里奥哈红酒。', 'Calle Laurel pinchos and Rioja wine.', ['laurel', 'rioja_wine', 'croquetas'])
+city('murcia', '穆尔西亚：海军面包圈、西葫芦炒蛋、肉派和菜园蔬菜。', 'Marineras, zarangollo, meat pies and huerta veg.', ['marinera', 'croquetas', 'tortilla'])
 city('pamplona', '奔牛节之城：小吃、细香肠、红椒和羊肉。', 'Pintxos, chistorra, piquillos and lamb.', ['pintxos_es', 'chistorra', 'croquetas'])
 city('malaga', '太阳海岸：炭烤沙丁鱼串、炸小鱼和冷番茄汤。', 'Espetos, pescaíto frito and salmorejo.', ['espetos', 'pescaito', 'salmorejo', 'seafood_es', 'churros'])
 city('marbella', '马贝拉：炸小鱼、海鲜、火腿可乐饼和土豆蛋饼。', 'Pescaíto frito, seafood, croquetas and tortilla.', ['pescaito', 'seafood_es', 'croquetas', 'tortilla'])
@@ -708,6 +717,7 @@ city('coimbra', '科英布拉：脆皮烤乳猪、红酒炖羊和葡式蛋挞。
 city('aveiro', '阿威罗：蛋黄甜点、鳗鱼汤、鳕鱼和海鲜。', 'Ovos moles, eel stew, bacalhau and seafood.', ['ovosmoles', 'enguias', 'bacalhau', 'nata'])
 city('braga', '布拉加：鳕鱼、波尔图三明治、蛋挞和炭烤章鱼。', 'Bacalhau, francesinha, nata and octopus.', ['bacalhau', 'francesinha', 'nata', 'polvo'])
 city('faro', '法鲁：海鲜铜锅、炭烤沙丁鱼、章鱼和杏仁甜点。', 'Cataplana, sardines, octopus and almond sweets.', ['cataplana', 'sardinhas', 'polvo', 'doces_alg'])
+city('evora', '埃武拉：阿连特茹黑猪、面包糊、炖菜和葡萄酒。', 'Alentejo pork, migas, stews and wine.', ['alentejo', 'bacalhau', 'nata'])
 city('funchal', '马德拉：月桂烤牛肉串、石板面包、黑刀鱼和 poncha。', 'Espetada, bolo do caco, espada and poncha.', ['espetada', 'scabbard', 'poncha', 'nata'])
 city('pontadelgada', '亚速尔：火山温泉炖菜、帽贝、金枪鱼和菠萝。', 'Cozido das Furnas, limpets, tuna and pineapple.', ['furnas', 'azores_sea', 'nata'])
 city('praha', '百塔之城：奶油牛肉、烤猪肘、炖牛肉、面包丸子和生啤。', 'Svíčková, pork knuckle, goulash, dumplings and pilsner.', ['svickova', 'koleno', 'gulas_cz', 'knedliky', 'pilsner', 'trdelnik'])
