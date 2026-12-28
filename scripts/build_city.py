@@ -1,3 +1,4 @@
+import unicodedata
 """Build src/data/cities/<city>.json from scan results.
 Usage: python3 scripts/build_city.py <cityId> [--report]
 Inputs: scripts/out/<city>.json (gmaps-scan), scripts/out/<city>-pick.json (select.py), scripts/out/michelin-levels.json
@@ -212,6 +213,9 @@ def parse_topic(t):
     m = re.match(r'(.+?) \((\d+)\)$', t)
     return (m.group(1).strip(), int(m.group(2))) if m else (t, 0)
 
+CAT_FIX = {('marbella', 'Restaurante Chino CASA MIAO MIAO'): 'chinese', ('marbella', 'The Charrúa Steakhouse'): 'world', ('marbella', 'La Costa Da Michele'): 'world',
+           ('marbella', 'La Dolce Vita - Chiringuito Marbella'): 'world', ('marbella', 'COYA Marbella'): 'world', ('marbella', 'Luxalad Salad Bar Marbella'): 'world',
+           ('marbella', 'La Cabrera Marbella'): 'world', ('marbella', 'Maraboo Marbella'): 'world', ('marbella', 'Zozoï'): 'world'}
 NOPLZ_OK = {'kotor': r'Kotor|Dobrota|Muo|Prčanj|Prcanj', 'budva': r'Budva|Bečići|Becici|Rafailovići', 'maribor': r'Maribor', 'mostar': r'Mostar', 'ohrid': r'Ohrid|Охрид', 'chisinau': r'Chișinău|Chisinau|Кишинёв|Кишинев', 'batumi': r'Batumi|ბათუმი|Батуми', 'tbilisi': r'Tbilisi|თბილისი|Тбилиси', 'yerevan': r'Yerevan|Երևան|Ереван', 'skopje': r'Skopje|Скопје', 'santorini': r'Santorini|Thira|Fira|Oia|Imerovigli|Firostefani|Kamari|Perissa|Pyrgos|Megalochori|Σαντορίνη', 'rovinj': r'Rovinj|Rovigno', 'bodrum': r'Bodrum|Gümbet|Yalıkavak|Türkbükü|Gündoğan|Bitez', 'corfu': r'Corfu|Kerkyra|Κέρκυρα', 'chania': r'Chania|Χανιά', 'rhodes': r'Rhodes|Rodos|Ρόδος', 'ibiza': r'Ibiza|Eivissa', 'matera': r'Matera', 'siracusa': r'Siracusa|Ortigia', 'pontadelgada': r'Ponta Delgada', 'pristina': r'Prishtin|Pristina|Priština', 'prizren': r'Prizren', 'taormina': r'Taormina', 'pula': r'Pula|Pola', 'paphos': r'Paphos|Pafos|Πάφος|Kato Paphos'}
 untranslated = {}
 shops = []
@@ -240,6 +244,7 @@ for sid, r in scan.items():
     if not is_m and not (sid in extra and 'match' not in extra[sid]) and not (plz and any(a <= int(re.sub(r'[ -]', '', plz.group(1))) <= b for a, b in PLZ[city])): continue  # e.g. Herne/Mülheim shop in a neighbour's search
     level = m['level'] if m else None
     cat = category(r.get('kind'), level, r['name'] or '', picked[sid]['cat'] if sid in picked and not is_m else extra.get(sid, {}).get('cat', 'world'), r.get('topics', []))
+    cat = CAT_FIX.get((city, unicodedata.normalize('NFC', re.split(r' \| | • ', r['name'] or '')[0].strip())), cat)  # hand fixes where Google gives no cuisine
     topics = [parse_topic(t) for t in r.get('topics', [])]
     food = [(TRANS[t.lower()], n, t) for t, n in topics if t.lower() in TRANS]
     for t, n in topics:

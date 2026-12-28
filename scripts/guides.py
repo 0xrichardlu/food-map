@@ -658,7 +658,7 @@ city('bilbao', '巴斯克：小吃、蒜油鳕鱼和大牛排。', 'Basque pintx
 city('oviedo', '阿斯图里亚斯首府：豆子炖肉、苹果酒、炸肉排和奶酪。', 'Fabada, cider, cachopo and cheese.', ['fabada', 'sidra', 'croquetas'])
 city('pamplona', '奔牛节之城：小吃、细香肠、红椒和羊肉。', 'Pintxos, chistorra, piquillos and lamb.', ['pintxos_es', 'chistorra', 'croquetas'])
 city('malaga', '太阳海岸：炭烤沙丁鱼串、炸小鱼和冷番茄汤。', 'Espetos, pescaíto frito and salmorejo.', ['espetos', 'pescaito', 'salmorejo', 'seafood_es', 'churros'])
-city('marbella', '马贝拉：炭烤沙丁鱼串、炸小鱼和冷番茄汤。', 'Espetos, pescaíto frito and salmorejo.', ['espetos', 'pescaito', 'salmorejo', 'seafood_es'])
+city('marbella', '马贝拉：炸小鱼、海鲜、火腿可乐饼和土豆蛋饼。', 'Pescaíto frito, seafood, croquetas and tortilla.', ['pescaito', 'seafood_es', 'croquetas', 'tortilla'])
 city('granada', '阿尔罕布拉宫脚下：点酒送小吃、冷汤和炖牛尾。', 'Free tapas, cold soups and oxtail.', ['freetapas', 'salmorejo', 'rabo', 'jamon', 'churros'])
 # Netherlands
 city('amsterdam', '运河城：炸肉丸、生鲱鱼、苹果派、印尼米饭桌和棕色咖啡馆。', 'Bitterballen, herring, apple pie, rijsttafel and brown cafés.', ['bitterballen', 'herring', 'appeltaart', 'pannenkoek', 'rijsttafel', 'brownbar'])
