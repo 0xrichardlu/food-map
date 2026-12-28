@@ -89,6 +89,8 @@ LOCAL = {
         r'armenian|tavern|pandok|lavash|khorovats|ресторан|restaurant', r'armenian|khorovats|lavash|dolma|tolma|harissa|khash|gata|ghapama|armenian brandy|armenian wine|zhingyalov'),
  'MD': (['moldovan', 'moldavian', 'eastern european', 'traditional', 'modern cuisine', 'market cuisine', 'romanian'],
         r'moldov|restaurant|casa|crama|placinte|plăcinte|ресторан', r'moldovan|moldavian|placinte|plăcinte|mamaliga|mămăligă|zeama|sarmale|moldovan wine|grill'),
+ 'XK': (['albanian', 'kosovar', 'balkan', 'traditional', 'modern cuisine', 'market cuisine', 'grill'],
+        r'albanian|kosov|tradicional|traditional|zgara|qebaptore|byrektore|furra|restorant|oda', r'albanian|kosovar|flija|flia|pite|byrek|qofte|qebapa|tavë|tave|pershut|raki|grill'),
  'EE': (['estonian', 'nordic', 'baltic', 'traditional', 'modern cuisine', 'market cuisine', 'creative'],
         r'kõrts|korts|trahter|kohvik|pubi|tavern', r'kiluvõileib|sprat|black bread|rye bread|leib|verivorst|blood sausage|mulgipuder|kama|herring|räim|elk|wild boar|kringel|vana tallinn|marzipan|smoked fish'),
  'LU': (['luxembourgish', 'french', 'traditional', 'modern cuisine', 'market cuisine', 'classic cuisine', 'creative'],
@@ -166,18 +168,18 @@ def category(*a, **k):
     if not FR and c == 'french': return 'world'
     return c
 
-NEWC2 = {'SK': 'slovak', 'LV': 'latvian', 'LT': 'lithuanian', 'BG': 'bulgarian', 'RO': 'romanian', 'BA': 'bosnian', 'ME': 'montenegrin', 'AL': 'albanian', 'CY': 'cypriot', 'MK': 'macedonian', 'GE': 'georgian', 'AM': 'armenian', 'MD': 'moldovan'}
+NEWC2 = {'SK': 'slovak', 'LV': 'latvian', 'LT': 'lithuanian', 'BG': 'bulgarian', 'RO': 'romanian', 'BA': 'bosnian', 'ME': 'montenegrin', 'AL': 'albanian', 'XK': 'kosovar', 'CY': 'cypriot', 'MK': 'macedonian', 'GE': 'georgian', 'AM': 'armenian', 'MD': 'moldovan'}
 
 def _newc_cat(c, kl, nl, kw, nrx, trx, *a, **k):
     if True:
-        nat = {'SK': 'slovak', 'LV': 'latvian', 'LT': 'lithuanian', 'BG': 'bulgarian', 'RO': 'romanian', 'BA': 'bosnian', 'ME': 'montenegrin', 'AL': 'albanian', 'CY': 'cypriot', 'MK': 'macedonian', 'GE': 'georgian', 'AM': 'armenian', 'MD': 'moldovan'}.get(CTRY)
+        nat = {'SK': 'slovak', 'LV': 'latvian', 'LT': 'lithuanian', 'BG': 'bulgarian', 'RO': 'romanian', 'BA': 'bosnian', 'ME': 'montenegrin', 'AL': 'albanian', 'XK': 'kosovar', 'CY': 'cypriot', 'MK': 'macedonian', 'GE': 'georgian', 'AM': 'armenian', 'MD': 'moldovan'}.get(CTRY)
         if nat and (kl in GENERIC or re.search(r'pub|european|grill|beer|brew', kl)) and re.search(nat + r'\w* (food|cuisine|dish|beer)', ' '.join(k.get('topics') or (a[4] if len(a) > 4 else ())).lower()): return 'local'
         if kl not in GENERIC and c not in ('german', 'french'): return c  # Google says it's another cuisine / a café / a bar
         foreign = re.search(r'indian|indiano|corean|korea|cines|chinese|giappon|japan|sushi|ramen|thai|viet|argentin|mexic|messic|peru|vegan|burger|kebab|libanes|lebanes|greek|grec|turk|sichuan|wok|poke|hindu|nepal|afric|etiop|ethiop|brazil|cuban|syri|persian|asia', nl)
         if re.search(nrx, nl) and not foreign: return 'local'
-        if c == 'french' and CTRY in ('SK', 'LV', 'LT', 'BG', 'RO', 'BA', 'ME', 'AL', 'CY', 'MK', 'GE', 'AM', 'MD'):  # 'Bistro' says nothing about the cuisine here
+        if c == 'french' and CTRY in ('SK', 'LV', 'LT', 'BG', 'RO', 'BA', 'ME', 'AL', 'XK', 'CY', 'MK', 'GE', 'AM', 'MD'):  # 'Bistro' says nothing about the cuisine here
             return 'japanese' if re.search(r'\bpho\b|vietnam|sushi|ramen|thai|asian|korean', ' '.join(a[4] if len(a) > 4 else ()).lower()) else 'world'
-        if c in ('german', 'french'): return 'local' if CTRY in ('CH', 'AT', 'BE', 'SK', 'LV', 'LT', 'BG', 'RO', 'BA', 'ME', 'AL', 'MK', 'MD') else 'world'
+        if c in ('german', 'french'): return 'local' if CTRY in ('CH', 'AT', 'BE', 'SK', 'LV', 'LT', 'BG', 'RO', 'BA', 'ME', 'AL', 'XK', 'MK', 'MD') else 'world'
         if c == 'world' and kl in GENERIC and re.search(trx, ' '.join(k.get('topics') or (a[4] if len(a) > 4 else ())).lower()): return 'local'
         return c
 
@@ -210,7 +212,7 @@ def parse_topic(t):
     m = re.match(r'(.+?) \((\d+)\)$', t)
     return (m.group(1).strip(), int(m.group(2))) if m else (t, 0)
 
-NOPLZ_OK = {'kotor': r'Kotor|Dobrota|Muo|Prčanj|Prcanj', 'budva': r'Budva|Bečići|Becici|Rafailovići', 'maribor': r'Maribor', 'mostar': r'Mostar', 'ohrid': r'Ohrid|Охрид', 'chisinau': r'Chișinău|Chisinau|Кишинёв|Кишинев', 'batumi': r'Batumi|ბათუმი|Батуми', 'tbilisi': r'Tbilisi|თბილისი|Тбилиси', 'yerevan': r'Yerevan|Երևան|Ереван', 'skopje': r'Skopje|Скопје', 'santorini': r'Santorini|Thira|Fira|Oia|Imerovigli|Firostefani|Kamari|Perissa|Pyrgos|Megalochori|Σαντορίνη', 'rovinj': r'Rovinj|Rovigno', 'bodrum': r'Bodrum|Gümbet|Yalıkavak|Türkbükü|Gündoğan|Bitez', 'corfu': r'Corfu|Kerkyra|Κέρκυρα', 'chania': r'Chania|Χανιά', 'rhodes': r'Rhodes|Rodos|Ρόδος', 'ibiza': r'Ibiza|Eivissa', 'matera': r'Matera', 'siracusa': r'Siracusa|Ortigia', 'pontadelgada': r'Ponta Delgada'}
+NOPLZ_OK = {'kotor': r'Kotor|Dobrota|Muo|Prčanj|Prcanj', 'budva': r'Budva|Bečići|Becici|Rafailovići', 'maribor': r'Maribor', 'mostar': r'Mostar', 'ohrid': r'Ohrid|Охрид', 'chisinau': r'Chișinău|Chisinau|Кишинёв|Кишинев', 'batumi': r'Batumi|ბათუმი|Батуми', 'tbilisi': r'Tbilisi|თბილისი|Тбилиси', 'yerevan': r'Yerevan|Երևան|Ереван', 'skopje': r'Skopje|Скопје', 'santorini': r'Santorini|Thira|Fira|Oia|Imerovigli|Firostefani|Kamari|Perissa|Pyrgos|Megalochori|Σαντορίνη', 'rovinj': r'Rovinj|Rovigno', 'bodrum': r'Bodrum|Gümbet|Yalıkavak|Türkbükü|Gündoğan|Bitez', 'corfu': r'Corfu|Kerkyra|Κέρκυρα', 'chania': r'Chania|Χανιά', 'rhodes': r'Rhodes|Rodos|Ρόδος', 'ibiza': r'Ibiza|Eivissa', 'matera': r'Matera', 'siracusa': r'Siracusa|Ortigia', 'pontadelgada': r'Ponta Delgada', 'pristina': r'Prishtin|Pristina|Priština', 'prizren': r'Prizren', 'taormina': r'Taormina', 'pula': r'Pula|Pola', 'paphos': r'Paphos|Pafos|Πάφος|Kato Paphos'}
 untranslated = {}
 shops = []
 for sid, r in scan.items():

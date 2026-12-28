@@ -73,6 +73,7 @@ const COUNTRIES = {
   BA: { zh: '波黑', en: 'Bosnia and Herzegovina', abbr: '波黑', unitZh: '州', unitEn: 'cantons', short: 'BA', local: { zh: '波黑菜 · 烤肉', en: 'Bosnian · Grill', color: '#c62828', icon: '🍖' } },
   ME: { zh: '黑山', en: 'Montenegro', abbr: '黑山', unitZh: '市', unitEn: 'municipalities', short: 'ME', local: { zh: '黑山菜 · 海鲜', en: 'Montenegrin · Seafood', color: '#1565c0', icon: '🐟' } },
   AL: { zh: '阿尔巴尼亚', en: 'Albania', abbr: '阿', unitZh: '州', unitEn: 'counties', short: 'AL', local: { zh: '阿尔巴尼亚菜 · 传统', en: 'Albanian · Traditional', color: '#c62828', icon: '🍲' } },
+  XK: { zh: '科索沃', en: 'Kosovo', abbr: '科', unitZh: '区', unitEn: 'districts', short: 'XK', local: { zh: '科索沃菜 · 烤肉', en: 'Kosovar · Grill', color: '#c62828', icon: '🥧' } },
   CY: { zh: '塞浦路斯', en: 'Cyprus', abbr: '塞浦路斯', unitZh: '区', unitEn: 'districts', short: 'CY', local: { zh: '塞浦路斯菜 · 小酒馆', en: 'Cypriot · Taverna', color: '#1565c0', icon: '🧀' } },
   MK: { zh: '北马其顿', en: 'North Macedonia', abbr: '北马', unitZh: '市', unitEn: 'municipalities', short: 'MK', local: { zh: '北马其顿菜 · 烤肉', en: 'Macedonian · Grill', color: '#c62828', icon: '🫑' } },
   GE: { zh: '格鲁吉亚', en: 'Georgia', abbr: '格', unitZh: '地区', unitEn: 'regions', short: 'GE', local: { zh: '格鲁吉亚菜', en: 'Georgian', color: '#c62828', icon: '🥟' } },
@@ -83,7 +84,7 @@ const COUNTRIES = {
   IE: { zh: '爱尔兰', en: 'Ireland', abbr: '爱', unitZh: '郡', unitEn: 'counties', short: 'IE', local: { zh: '爱尔兰菜 · 酒馆', en: 'Irish · Pub', color: '#2e7d32', icon: '🍀' } },
   GR: { zh: '希腊', en: 'Greece', abbr: '希', unitZh: '大区', unitEn: 'regions', short: 'GR', local: { zh: '希腊菜 · 小酒馆', en: 'Greek · Taverna', color: '#1565c0', icon: '🫒' } },
 };
-const FLAG = { DE: '🇩🇪', FR: '🇫🇷', IT: '🇮🇹', ES: '🇪🇸', NL: '🇳🇱', BE: '🇧🇪', CH: '🇨🇭', AT: '🇦🇹', PT: '🇵🇹', CZ: '🇨🇿', HU: '🇭🇺', DK: '🇩🇰', SE: '🇸🇪', NO: '🇳🇴', PL: '🇵🇱', GR: '🇬🇷', HR: '🇭🇷', FI: '🇫🇮', TR: '🇹🇷', SI: '🇸🇮', MK: '🇲🇰', GE: '🇬🇪', AM: '🇦🇲', MD: '🇲🇩', BA: '🇧🇦', ME: '🇲🇪', AL: '🇦🇱', CY: '🇨🇾', SK: '🇸🇰', LV: '🇱🇻', LT: '🇱🇹', BG: '🇧🇬', RO: '🇷🇴', EE: '🇪🇪', LU: '🇱🇺', IS: '🇮🇸', RS: '🇷🇸', MT: '🇲🇹', GB: '🇬🇧', IE: '🇮🇪' };
+const FLAG = { DE: '🇩🇪', FR: '🇫🇷', IT: '🇮🇹', ES: '🇪🇸', NL: '🇳🇱', BE: '🇧🇪', CH: '🇨🇭', AT: '🇦🇹', PT: '🇵🇹', CZ: '🇨🇿', HU: '🇭🇺', DK: '🇩🇰', SE: '🇸🇪', NO: '🇳🇴', PL: '🇵🇱', GR: '🇬🇷', HR: '🇭🇷', FI: '🇫🇮', TR: '🇹🇷', SI: '🇸🇮', MK: '🇲🇰', GE: '🇬🇪', AM: '🇦🇲', MD: '🇲🇩', BA: '🇧🇦', ME: '🇲🇪', AL: '🇦🇱', XK: '🇽🇰', CY: '🇨🇾', SK: '🇸🇰', LV: '🇱🇻', LT: '🇱🇹', BG: '🇧🇬', RO: '🇷🇴', EE: '🇪🇪', LU: '🇱🇺', IS: '🇮🇸', RS: '🇷🇸', MT: '🇲🇹', GB: '🇬🇧', IE: '🇮🇪' };
 // only countries that have data appear in the switcher
 const HAS = new Set(cityIndex.map((c) => c.country || 'DE'));
 let country = 'DE';

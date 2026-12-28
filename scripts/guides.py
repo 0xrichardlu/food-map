@@ -509,6 +509,10 @@ D = {
  'ricci': ('海胆意面与锡拉库萨海鲜', 'Sea-urchin pasta & Ortigia fish', '🦔', '奥提伽岛市场旁的海胆意面、生红虾和箭鱼。', 'Sea-urchin pasta, raw red prawns and swordfish.', ['ricci', 'sea urchin', 'pesce spada', 'swordfish', 'gamberi', 'crudo', '海胆']),
  'lucana': ('巴西利卡塔农家菜', 'Lucanian cucina', '🌶️', '脆干辣椒 peperoni cruschi、豆麦汤 crapiata 和手工面 cavatelli。', 'Crispy peppers, crapiata soup and cavatelli.', ['cruschi', 'crapiata', 'cavatelli', 'orecchiette', 'lucan', 'peperoni', '辣椒']),
  'pane_matera': ('马泰拉面包', 'Pane di Matera', '🍞', 'IGP 硬粒小麦大面包，配橄榄油和腌菜。', 'IGP durum-wheat bread with olive oil.', ['bread', 'pane', 'focaccia', '面包']),
+ 'flija': ('千层薄饼 Flija', 'Flija', '🥧', '炭火下一层层烤出的科索沃千层饼，配酸奶油和蜂蜜。', 'Layered crêpe-pie baked under embers, with cream and honey.', ['flija', 'flia', 'fli', 'pite', 'pita', '饼']),
+ 'qebapa': ('科索沃烤肉 Qebapa', 'Qebapa & grill', '🍖', '小肉肠 qebapa 配洋葱和烤饼，普里兹伦最有名。', 'Little grilled sausages with onions and flatbread.', ['qebap', 'qebapa', 'kebab', 'ćevap', 'cevap', 'grill', 'meat', '烤肉']),
+ 'macchiato_xk': ('科索沃玛奇朵', 'Kosovo macchiato', '☕', '普里什蒂纳咖啡馆文化的招牌：一杯浓缩加奶泡。', 'Pristina’s café culture runs on macchiato.', ['macchiato', 'makiato', 'espresso', 'coffee', '咖啡']),
+ 'trilece': ('三奶蛋糕 Trileçe', 'Trileçe', '🍰', '巴尔干版三奶蛋糕，焦糖顶。', 'Balkan tres leches with caramel top.', ['trileçe', 'trilece', 'tres leches', 'baklava', '蛋糕']),
  'tordelli': ('卢卡肉馅饺', 'Tordelli lucchesi', '🥟', '肉酱浇的卢卡大饺子。', 'Meat-filled pasta with ragù.', ['tordell', 'tortelli', '饺子']),
  'buccellato': ('茴香葡萄干面包', 'Buccellato', '🍞', '卢卡的环形甜面包。', 'Lucca\'s ring-shaped sweet bread.', ['buccellato', 'taddeucci']),
  'farro': ('斯佩尔特小麦汤', 'Farro soup', '🥣', '加尔法尼亚纳的斯佩尔特小麦汤。', 'Garfagnana spelt soup.', ['farro', 'zuppa di farro', 'spelt', 'garmugia']),
@@ -628,6 +632,7 @@ city('cadiz', '加的斯：炸小鱼、炸虾饼和红金枪鱼。', 'Fried fish
 city('zaragoza', '萨拉戈萨：烤羔羊和 El Tubo 小吃街。', 'Ternasco lamb and tapas in El Tubo.', ['ternasco', 'tapas_zgz', 'jamon'])
 city('genova', '热那亚：青酱特飞面、佛卡夏、鹰嘴豆薄饼和炸海鲜。', 'Pesto, focaccia, farinata and fried seafood.', ['pesto', 'focaccia_ge', 'farinata', 'frittomisto_ge', 'gelato'])
 city('catania', '卡塔尼亚：诺尔玛茄子面、尖顶炸饭团、马肉烧烤和冰沙。', 'Pasta alla Norma, arancini, horse meat and granita.', ['norma', 'arancini_ct', 'horsemeat', 'granita', 'cannoli'])
+city('taormina', '陶尔米纳：冰沙配布里欧、炸饭团、奶油卷和海鲜。', 'Granita, arancini, cannoli and seafood.', ['granita', 'arancini_ct', 'cannoli', 'ricci'])
 city('siracusa', '锡拉库萨：海胆意面、生红虾、炸饭团和冰沙。', 'Sea-urchin pasta, raw prawns, arancini and granita.', ['ricci', 'arancini_ct', 'granita', 'cannoli'])
 city('matera', '马泰拉：脆干辣椒、豆麦汤、手工面和马泰拉面包。', 'Peperoni cruschi, crapiata, cavatelli and bread.', ['lucana', 'pane_matera', 'orecchiette'])
 city('bari', '巴里：猫耳朵面、番茄佛卡夏、生海鲜和炸面饺。', 'Orecchiette, focaccia barese and raw seafood.', ['orecchiette', 'focaccia_ba', 'crudo_ba', 'gelato'])
@@ -653,6 +658,7 @@ city('bilbao', '巴斯克：小吃、蒜油鳕鱼和大牛排。', 'Basque pintx
 city('oviedo', '阿斯图里亚斯首府：豆子炖肉、苹果酒、炸肉排和奶酪。', 'Fabada, cider, cachopo and cheese.', ['fabada', 'sidra', 'croquetas'])
 city('pamplona', '奔牛节之城：小吃、细香肠、红椒和羊肉。', 'Pintxos, chistorra, piquillos and lamb.', ['pintxos_es', 'chistorra', 'croquetas'])
 city('malaga', '太阳海岸：炭烤沙丁鱼串、炸小鱼和冷番茄汤。', 'Espetos, pescaíto frito and salmorejo.', ['espetos', 'pescaito', 'salmorejo', 'seafood_es', 'churros'])
+city('marbella', '马贝拉：炭烤沙丁鱼串、炸小鱼和冷番茄汤。', 'Espetos, pescaíto frito and salmorejo.', ['espetos', 'pescaito', 'salmorejo', 'seafood_es'])
 city('granada', '阿尔罕布拉宫脚下：点酒送小吃、冷汤和炖牛尾。', 'Free tapas, cold soups and oxtail.', ['freetapas', 'salmorejo', 'rabo', 'jamon', 'churros'])
 # Netherlands
 city('amsterdam', '运河城：炸肉丸、生鲱鱼、苹果派、印尼米饭桌和棕色咖啡馆。', 'Bitterballen, herring, apple pie, rijsttafel and brown cafés.', ['bitterballen', 'herring', 'appeltaart', 'pannenkoek', 'rijsttafel', 'brownbar'])
@@ -724,6 +730,7 @@ city('rovinj', '罗维尼：伊斯特拉松露面、海鲜和烤肉肠。', 'Ist
 city('thessaloniki', '塞萨洛尼基：奶油酥、烤肉串、小菜配茴香酒。', 'Bougatsa, souvlaki and meze with ouzo.', ['bougatsa', 'souvlaki', 'meze_gr', 'horiatiki'])
 city('zagreb', '萨格勒布：奶酪面卷、烤肉肠、布雷克酥饼和墨鱼汁烩饭。', 'Štrukli, ćevapi, burek and black risotto.', ['strukli', 'cevapi', 'burek', 'crnirizot', 'pasticada'])
 city('split', '戴克里先宫边的海港：铁钟焖烤、墨鱼汁烩饭、达尔马提亚炖牛肉。', 'Peka, black risotto, pašticada and ćevapi.', ['peka', 'crnirizot', 'pasticada', 'cevapi', 'burek'])
+city('pula', '普拉：伊斯特拉松露面、海鲜和烤肉肠。', 'Istrian truffle pasta, seafood and ćevapi.', ['istria_truffle', 'oysters_hr', 'cevapi'])
 city('zadar', '扎达尔：达尔马提亚海鲜、铁钟焖烤、樱桃酒和墨鱼饭。', 'Seafood, peka, maraschino and black risotto.', ['zadar_fish', 'peka', 'maraschino', 'crnirizot'])
 city('dubrovnik', '古城墙内外：斯通生蚝、墨鱼汁烩饭、铁钟焖烤。', 'Ston oysters, black risotto and peka.', ['oysters_hr', 'crnirizot', 'peka', 'pasticada', 'cevapi'])
 city('helsinki', '赫尔辛基：三文鱼奶油汤、驯鹿肉、卡累利阿米派和肉桂卷。', 'Salmon soup, reindeer, Karelian pies and korvapuusti.', ['lohikeitto', 'poro', 'karjalan', 'korvapuusti', 'newnordic_fi'])
@@ -756,7 +763,9 @@ city('nicosia', '尼科西亚：开胃菜宴、哈罗米和炭烤肉串。', 'Me
 city('sarajevo', '东西方交汇的萨拉热窝：烤肉肠、卷饼、贝伊汤和波黑咖啡。', 'Ćevapi, burek, begova čorba and Bosnian coffee.', ['cevapi', 'pita_ba', 'begova', 'bosniancoffee'])
 city('kotor', '科托尔湾：海鲜、墨鱼汁烩饭和涅古什火腿。', 'Bay seafood, black risotto and Njeguši ham.', ['kotor_fish', 'njeguski', 'cevapi'])
 city('tirana', '地拉那：酸奶焗羊肉、酥饼、烤肉丸和果子白兰地。', 'Tavë kosi, byrek, qofte and raki.', ['tavekosi', 'byrek', 'qofte'])
+city('pristina', '普里什蒂纳：千层薄饼、烤肉肠、酥饼和满城的玛奇朵。', 'Flija, qebapa, byrek and macchiato everywhere.', ['flija', 'qebapa', 'byrek', 'macchiato_xk'])
 city('limassol', '利马索尔：开胃菜宴、哈罗米、炭烤肉串和海鲜。', 'Meze, halloumi, souvla and seafood.', ['meze_cy', 'halloumi', 'souvla'])
+city('paphos', '帕福斯：开胃菜宴、哈罗米、炭烤肉串和海鲜。', 'Meze, halloumi, souvla and seafood.', ['meze_cy', 'halloumi', 'souvla'])
 city('tallinn', '塔林：黑麦面包配鳀鱼、中世纪酒馆、新北欧料理和肉桂面包。', 'Sprat sandwiches, medieval taverns, New Nordic and kringel.', ['kiluleib', 'medieval', 'newnordic_ee', 'kringel'])
 city('tartu', '大学城塔尔图：爱沙尼亚菜、黑麦面包和肉桂面包。', 'Estonian cooking, rye bread and kringel.', ['kiluleib', 'kringel', 'newnordic_ee'])
 city('luxembourg', '卢森堡：烟熏猪颈配蚕豆、面疙瘩和摩泽尔起泡酒。', 'Judd mat Gaardebounen, kniddelen and Moselle crémant.', ['judd', 'kniddelen', 'cremant'])
