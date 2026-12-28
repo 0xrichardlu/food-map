@@ -531,6 +531,8 @@ D = {
  'cappellacci': ('南瓜帽子饺 Cappellacci', 'Cappellacci di zucca', '🎃', '费拉拉的南瓜馅大饺子，配黄油鼠尾草或肉酱。', 'Pumpkin pasta with butter and sage or ragù.', ['cappellacci', 'zucca', 'pumpkin', 'cappelletti', 'tortelli', 'ravioli', '饺']),
  'salama': ('费拉拉炖香肠 Salama da sugo', 'Salama da sugo & coppia', '🥖', '煮几小时的香料猪肉肠配土豆泥；还有麻花面包 coppia。', 'Long-cooked spiced sausage with mash; coppia bread.', ['salama', 'coppia', 'pasticcio', 'cappellacci', 'salumi', '香肠']),
  'rojoes': ('米尼奥炸猪肉 Rojões', 'Rojões & Minho cooking', '🐖', '猪肉块用猪油和葡萄酒煎，配血肠和土豆。', 'Pork fried in lard and wine, with blood sausage.', ['rojões', 'rojoes', 'cabrito', 'arroz de pato', 'porco', 'pork', '猪肉']),
+ 'extremadura': ('埃斯特雷马杜拉菜', 'Extremadura cooking', '🧀', '卡萨尔软奶酪用勺挖着吃，配面包糊 migas 和伊比利亚猪肉。', 'Spoonable Torta del Casar, migas and ibérico pork.', ['torta del casar', 'casar', 'migas', 'ibérico', 'iberico', 'presa', 'secreto', 'cheese', 'queso', '奶酪']),
+ 'sbrisolona': ('曼托瓦南瓜饺和碎饼 Sbrisolona', 'Tortelli di zucca & sbrisolona', '🎃', '南瓜杏仁饼馅的饺子配黄油；碎杏仁饼当甜点。', 'Pumpkin-amaretti tortelli; crumbly almond cake.', ['tortelli', 'zucca', 'sbrisolona', 'sbrisolona', 'risotto', 'luccio', 'cappellacci', '饺']),
  'tordelli': ('卢卡肉馅饺', 'Tordelli lucchesi', '🥟', '肉酱浇的卢卡大饺子。', 'Meat-filled pasta with ragù.', ['tordell', 'tortelli', '饺子']),
  'buccellato': ('茴香葡萄干面包', 'Buccellato', '🍞', '卢卡的环形甜面包。', 'Lucca\'s ring-shaped sweet bread.', ['buccellato', 'taddeucci']),
  'farro': ('斯佩尔特小麦汤', 'Farro soup', '🥣', '加尔法尼亚纳的斯佩尔特小麦汤。', 'Garfagnana spelt soup.', ['farro', 'zuppa di farro', 'spelt', 'garmugia']),
@@ -641,6 +643,7 @@ city('como', '科莫湖：湖鱼、玉米糊、藏红花烩饭和冰淇淋。', 
 city('palermo', '西西里街头小吃之都：炸饭团、奶酪卷、鹰嘴豆饼和冰沙。', 'Arancine, cannoli, panelle and granita.', ['arancine', 'cannoli', 'panelle', 'pastasarde', 'granita', 'gelato'])
 city('cagliari', '撒丁岛首府：撒丁饺子、鱼子干意面、烤乳猪和蜂蜜奶酪饼。', 'Culurgiones, bottarga, porceddu and seadas.', ['culurgiones', 'bottarga', 'porceddu', 'seadas', 'gelato'])
 city('bergamo', '贝加莫：黄油鼠尾草饺子、玉米糊和小鸟蛋糕。', 'Casoncelli, polenta and polenta e osei.', ['casoncelli', 'polenta', 'polentaosei', 'aperitivo', 'gelato'])
+city('mantova', '曼托瓦：南瓜饺、碎杏仁饼和香肠烩饭。', 'Tortelli di zucca, sbrisolona and risotto.', ['sbrisolona', 'gelato', 'aperitivo'])
 city('lucca', '卢卡：肉馅大饺子、小麦汤和茴香葡萄干面包。', 'Tordelli, farro soup and buccellato.', ['tordelli', 'farro', 'buccellato', 'bistecca', 'gelato'])
 city('parma', '帕尔马：火腿、帕玛森、清汤小饺子和炸面包。', 'Prosciutto, Parmigiano, anolini and torta fritta.', ['parmigiano', 'anolini', 'tortafritta', 'gelato'])
 city('ferrara', '费拉拉：南瓜帽子饺、炖香肠、麻花面包和千层派。', 'Cappellacci, salama da sugo and coppia bread.', ['cappellacci', 'salama', 'gelato'])
@@ -649,6 +652,7 @@ city('modena', '摩德纳：黑醋、肉馅小饺子和炸面饼。', 'Balsamic,
 city('siena', '锡耶纳：手搓粗面、野猪肉酱、面包汤和香料硬糕。', 'Pici, wild boar, ribollita and panforte.', ['pici', 'ribollita', 'bistecca', 'panforte', 'gelato'])
 city('pisa', '比萨：鹰嘴豆薄饼、托斯卡纳家常菜和冰淇淋。', 'Cecina, Tuscan home cooking and gelato.', ['cecina', 'ribollita', 'bistecca', 'gelato'])
 city('sorrento', '索伦托：焗团子、柠檬酒、海鲜和冰淇淋。', 'Gnocchi alla sorrentina, limoncello, seafood and gelato.', ['gnocchisorr', 'limone', 'seafood_amalfi', 'gelato'])
+city('salerno', '萨莱诺：那不勒斯披萨、阿马尔菲海鲜和柠檬。', 'Neapolitan pizza, Amalfi seafood and lemons.', ['pizzanapoletana', 'seafood_amalfi', 'limone', 'gelato'])
 city('cadiz', '加的斯：炸小鱼、炸虾饼和红金枪鱼。', 'Fried fish, shrimp fritters and almadraba tuna.', ['pescaito', 'tortillitas', 'atun', 'jamon'])
 city('jerez', '赫雷斯：雪莉酒小馆、炸小鱼、火腿和弗拉门戈。', 'Sherry tabancos, fried fish and ham.', ['sherry', 'pescaito', 'jamon'])
 city('zaragoza', '萨拉戈萨：烤羔羊和 El Tubo 小吃街。', 'Ternasco lamb and tapas in El Tubo.', ['ternasco', 'tapas_zgz', 'jamon'])
@@ -689,6 +693,8 @@ city('pamplona', '奔牛节之城：小吃、细香肠、红椒和羊肉。', 'P
 city('malaga', '太阳海岸：炭烤沙丁鱼串、炸小鱼和冷番茄汤。', 'Espetos, pescaíto frito and salmorejo.', ['espetos', 'pescaito', 'salmorejo', 'seafood_es', 'churros'])
 city('marbella', '马贝拉：炸小鱼、海鲜、火腿可乐饼和土豆蛋饼。', 'Pescaíto frito, seafood, croquetas and tortilla.', ['pescaito', 'seafood_es', 'croquetas', 'tortilla'])
 city('granada', '阿尔罕布拉宫脚下：点酒送小吃、冷汤和炖牛尾。', 'Free tapas, cold soups and oxtail.', ['freetapas', 'salmorejo', 'rabo', 'jamon', 'churros'])
+city('caceres', '卡塞雷斯：卡萨尔软奶酪、面包糊、伊比利亚火腿和猪肉。', 'Torta del Casar, migas and ibérico ham.', ['extremadura', 'jamon', 'croquetas'])
+city('almeria', '阿尔梅里亚：点酒送小吃、炸小鱼和红虾。', 'Free tapas, fried fish and red prawns.', ['freetapas', 'pescaito', 'jamon'])
 # Netherlands
 city('amsterdam', '运河城：炸肉丸、生鲱鱼、苹果派、印尼米饭桌和棕色咖啡馆。', 'Bitterballen, herring, apple pie, rijsttafel and brown cafés.', ['bitterballen', 'herring', 'appeltaart', 'pannenkoek', 'rijsttafel', 'brownbar'])
 city('rotterdam denhaag utrecht', '荷兰城市：炸肉丸、鲱鱼、松饼和焦糖华夫。', 'Bitterballen, herring, pancakes and stroopwafels.', ['bitterballen', 'herring', 'pannenkoek', 'stroopwafel', 'appeltaart', 'rijsttafel'])
@@ -727,6 +733,7 @@ city('aveiro', '阿威罗：蛋黄甜点、鳗鱼汤、鳕鱼和海鲜。', 'Ovo
 city('braga', '布拉加：鳕鱼、波尔图三明治、蛋挞和炭烤章鱼。', 'Bacalhau, francesinha, nata and octopus.', ['bacalhau', 'francesinha', 'nata', 'polvo'])
 city('guimaraes', '吉马良斯：米尼奥炸猪肉、鳕鱼、修道院甜点和蛋挞。', 'Rojões, bacalhau, convent sweets and nata.', ['rojoes', 'bacalhau', 'nata'])
 city('faro', '法鲁：海鲜铜锅、炭烤沙丁鱼、章鱼和杏仁甜点。', 'Cataplana, sardines, octopus and almond sweets.', ['cataplana', 'sardinhas', 'polvo', 'doces_alg'])
+city('lagos', '拉各斯：海鲜铜锅、炭烤沙丁鱼和章鱼。', 'Cataplana, grilled sardines and octopus.', ['cataplana', 'sardinhas', 'polvo', 'nata'])
 city('evora', '埃武拉：阿连特茹黑猪、面包糊、炖菜和葡萄酒。', 'Alentejo pork, migas, stews and wine.', ['alentejo', 'bacalhau', 'nata'])
 city('funchal', '马德拉：月桂烤牛肉串、石板面包、黑刀鱼和 poncha。', 'Espetada, bolo do caco, espada and poncha.', ['espetada', 'scabbard', 'poncha', 'nata'])
 city('pontadelgada', '亚速尔：火山温泉炖菜、帽贝、金枪鱼和菠萝。', 'Cozido das Furnas, limpets, tuna and pineapple.', ['furnas', 'azores_sea', 'nata'])
