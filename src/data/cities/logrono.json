@@ -119,6 +119,13 @@
      "orig": "Tapa de Champiñones",
      "must": true,
      "src": "menu"
+    },
+    {
+     "name": "蘑菇串",
+     "nameEn": "Mushroom pincho",
+     "orig": "Pincho de Champis",
+     "must": false,
+     "src": "menu"
     }
    ],
    "note": null,
@@ -629,6 +636,13 @@
      "name": "俄式土豆沙拉",
      "nameEn": "Ensaladilla (potato salad)",
      "orig": "Ensaladilla",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "血肠巧克力球",
+     "nameEn": "Morcilla bonbon",
+     "orig": "Ferrero Rocher de Morcilla",
      "must": false,
      "src": "menu"
     },
@@ -1590,7 +1604,7 @@
      "Great food and friendly staff."
     ],
     "quotesZh": [
-     null,
+     "炸蘑菇很棒。",
      "菜好，员工友好。"
     ]
    },
@@ -2617,9 +2631,11 @@
      "src": "menu"
     },
     {
-     "name": "酸种面包",
-     "nameEn": "Sourdough",
-     "must": false
+     "name": "双人辣酱土豆",
+     "nameEn": "Patatas bravas",
+     "orig": "Patatas Bravas Para 2",
+     "must": false,
+     "src": "menu"
     },
     {
      "name": "可乐饼",
@@ -2721,6 +2737,13 @@
      "name": "奶酪火腿土豆",
      "nameEn": "Potatoes with ham",
      "orig": "Patatas Con Queso Y Jamón Serrano",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "超级汉堡",
+     "nameEn": "Burger",
+     "orig": "Súper Hamburguesa",
      "must": false,
      "src": "menu"
     }
@@ -3019,6 +3042,13 @@
      "name": "玉米淀粉夹心饼",
      "nameEn": "Alfajor",
      "orig": "Alfajor de MAICENA",
+     "must": false,
+     "src": "menu"
+    },
+    {
+     "name": "三巧克力潘妮托尼",
+     "nameEn": "Panettone",
+     "orig": "Panettone 3 Chocolates 1 Artesanal",
      "must": false,
      "src": "menu"
     }
