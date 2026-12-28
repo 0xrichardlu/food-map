@@ -540,6 +540,8 @@ D = {
  'cebularz': ('卢布林洋葱饼 Cebularz', 'Cebularz', '🧅', '扁面饼上铺洋葱和罂粟籽烤，街头早餐。', 'Flatbread topped with onion and poppy seed.', ['cebularz', 'cebularze', 'onion', 'forszmak', 'pierogi', '洋葱']),
  'smoked_fish_lt': ('立陶宛熏鱼', 'Baltic smoked fish', '🐟', '海边熏的鲽鱼、鳗鱼，配黑麦面包和啤酒。', 'Smoked flounder and eel with rye bread.', ['rūkyt', 'rukyt', 'smoked', 'flounder', 'eel', 'fish', 'žuv', '鱼']),
  'krap': ('斯库台湖鲤鱼 Tavë krapi', 'Lake Shkodër carp', '🐟', '湖里的鲤鱼焗洋葱番茄，或烤鳗鱼。', 'Lake carp baked with onion, or grilled eel.', ['krap', 'carp', 'ngjal', 'eel', 'peshk', 'fish', '鲤鱼']),
+ 'butteries': ('阿伯丁黄油面包 Buttery', 'Butteries & Cullen skink', '🥐', '又咸又油的扁圆面包当早餐；烟熏黑线鳕浓汤。', 'Salty flaky rowies; smoked haddock soup.', ['buttery', 'butteries', 'rowie', 'cullen skink', 'haddock', 'skink', '面包']),
+ 'cockles': ('斯旺西鸟蛤与紫菜饼', 'Cockles & laverbread', '🐚', '高尔半岛的鸟蛤配紫菜泥、培根，威尔士早餐。', 'Gower cockles with laverbread and bacon.', ['cockle', 'laverbread', 'laver', 'welsh breakfast', '蛤']),
  'tordelli': ('卢卡肉馅饺', 'Tordelli lucchesi', '🥟', '肉酱浇的卢卡大饺子。', 'Meat-filled pasta with ragù.', ['tordell', 'tortelli', '饺子']),
  'buccellato': ('茴香葡萄干面包', 'Buccellato', '🍞', '卢卡的环形甜面包。', 'Lucca\'s ring-shaped sweet bread.', ['buccellato', 'taddeucci']),
  'farro': ('斯佩尔特小麦汤', 'Farro soup', '🥣', '加尔法尼亚纳的斯佩尔特小麦汤。', 'Garfagnana spelt soup.', ['farro', 'zuppa di farro', 'spelt', 'garmugia']),
@@ -833,6 +835,7 @@ city('beograd', '贝尔格莱德：烤肉肠、大肉饼、炸肉卷、卷心菜
 city('valletta', '马耳他：酥饼、炖兔肉、夹饼、鲯鳅鱼和本地拼盘。', 'Pastizzi, rabbit stew, ftira, lampuki and a Maltese platter.', ['pastizzi', 'fenek', 'ftira', 'lampuki', 'maltaplatter', 'kinnie'])
 city('london', '伦敦：炸鱼薯条、周日烤肉、下午茶、英式肉派、咖喱和美食酒馆。', 'Fish & chips, Sunday roast, afternoon tea, pies, curry and gastropubs.', ['fishchips', 'sundayroast', 'afternoontea', 'pie', 'curry_uk', 'gastropub', 'fullenglish'])
 city('edinburgh', '爱丁堡：羊杂布丁、苏格兰威士忌、炸鱼薯条和全套早餐。', 'Haggis, Scotch whisky, fish & chips and a full breakfast.', ['haggis', 'whisky', 'fishchips', 'fullenglish', 'gastropub'])
+city('aberdeen', '阿伯丁：黄油面包、烟熏鳕鱼汤、威士忌和海鲜。', 'Butteries, Cullen skink, whisky and seafood.', ['butteries', 'whisky', 'fishchips', 'gastropub'])
 city('manchester', '曼彻斯特：咖喱一条街、周日烤肉、肉派和酒馆。', 'Curry, Sunday roast, pies and pubs.', ['curry_uk', 'sundayroast', 'pie', 'gastropub', 'fishchips'])
 city('bristol', '布里斯托：苹果酒、精酿、周日烤肉和街头美食。', 'Cider, craft beer, Sunday roast and street food.', ['cider_uk', 'sundayroast', 'gastropub', 'pie'])
 city('belfast', '贝尔法斯特：阿尔斯特早餐、黑啤、炸鱼薯条和酒馆菜。', 'Ulster fry, stout, fish & chips and pub food.', ['ulsterfry', 'guinness', 'fishchips', 'gastropub'])
@@ -840,6 +843,10 @@ city('brighton', '布莱顿：海滨炸鱼薯条、素食小馆和酒馆。', 'S
 city('york', '约克：茶室下午茶、约克郡布丁和老酒馆。', 'Tea rooms, Yorkshire pudding and old pubs.', ['tearoom', 'yorkpud', 'gastropub', 'fishchips'])
 city('cardiff', '加的夫：威尔士羊肉汤、焗奶酪、威尔士小饼和酒馆。', 'Cawl, rarebit, Welsh cakes and pubs.', ['cawl', 'welsh', 'welshcakes', 'gastropub'])
 city('leeds', '利兹：约克郡布丁、周日烤肉、英式咖喱和酒馆。', 'Yorkshire pudding, Sunday roast, curry and pubs.', ['yorkpud', 'curry_uk', 'gastropub', 'fishchips'])
+city('sheffield', '谢菲尔德：周日烤肉、约克郡布丁、英式咖喱和酒馆。', 'Sunday roast, Yorkshire pudding, curry and pubs.', ['yorkpud', 'gastropub', 'curry_uk', 'fishchips'])
+city('nottingham', '诺丁汉：酒馆、周日烤肉、英式咖喱和全套早餐。', 'Pubs, Sunday roast, curry and a full breakfast.', ['gastropub', 'curry_uk', 'fishchips', 'fullenglish'])
+city('norwich', '诺里奇：老酒馆、炸鱼薯条、茶室和全套早餐。', 'Old pubs, fish & chips, tea rooms and breakfast.', ['gastropub', 'fishchips', 'tearoom', 'fullenglish'])
+city('swansea', '斯旺西：鸟蛤紫菜早餐、威尔士小饼和酒馆。', 'Cockles and laverbread, Welsh cakes and pubs.', ['cockles', 'welshcakes', 'gastropub', 'fishchips'])
 city('newcastle', '纽卡斯尔：扁面包、炸鱼薯条、周日烤肉和酒馆。', 'Stotties, fish and chips, Sunday roast and pubs.', ['stottie', 'fishchips', 'sundayroast', 'gastropub'])
 city('dublin', '都柏林：健力士、爱尔兰炖菜、生蚝和海鲜浓汤、全套早餐。', 'Guinness, Irish stew, oysters & chowder and a full Irish.', ['guinness', 'irishstew', 'oysters_ie', 'fullirish', 'fishchips'])
 city('glasgow', '格拉斯哥：羊杂布丁、威士忌、咖喱（这里有"咖喱之都"之称）和酒馆。', 'Haggis, whisky, curry and pubs.', ['haggis', 'whisky', 'curry_uk', 'fishchips', 'gastropub'])
