@@ -544,6 +544,7 @@ D = {
  'cockles': ('斯旺西鸟蛤与紫菜饼', 'Cockles & laverbread', '🐚', '高尔半岛的鸟蛤配紫菜泥、培根，威尔士早餐。', 'Gower cockles with laverbread and bacon.', ['cockle', 'laverbread', 'laver', 'welsh breakfast', '蛤']),
  'pasty': ('康沃尔馅饼 Pasty', 'Cornish pasty', '🥟', '牛肉、土豆、芜菁和洋葱包进酥皮，边上捏成褶。', 'Beef, potato, swede and onion in crimped pastry.', ['pasty', 'pasties', 'cornish', '馅饼']),
  'golden_mile': ('莱斯特印度菜 Golden Mile', 'Leicester Indian food', '🍛', '金色一英里的古吉拉特素食、甜点和街头小吃。', 'Gujarati vegetarian food, sweets and chaat.', ['curry', 'masala', 'thali', 'dosa', 'paneer', 'chaat', 'biryani', 'samosa', 'tikka', '咖喱']),
+ 'bridie': ('福弗尔馅饼 Bridie', 'Forfar bridie', '🥟', '邓迪一带的马蹄形牛肉馅酥饼。', 'Horseshoe-shaped beef pasty from Angus.', ['bridie', 'pie', 'pastry', 'bakery', '馅饼']),
  'tordelli': ('卢卡肉馅饺', 'Tordelli lucchesi', '🥟', '肉酱浇的卢卡大饺子。', 'Meat-filled pasta with ragù.', ['tordell', 'tortelli', '饺子']),
  'buccellato': ('茴香葡萄干面包', 'Buccellato', '🍞', '卢卡的环形甜面包。', 'Lucca\'s ring-shaped sweet bread.', ['buccellato', 'taddeucci']),
  'farro': ('斯佩尔特小麦汤', 'Farro soup', '🥣', '加尔法尼亚纳的斯佩尔特小麦汤。', 'Garfagnana spelt soup.', ['farro', 'zuppa di farro', 'spelt', 'garmugia']),
@@ -837,6 +838,7 @@ city('beograd', '贝尔格莱德：烤肉肠、大肉饼、炸肉卷、卷心菜
 city('valletta', '马耳他：酥饼、炖兔肉、夹饼、鲯鳅鱼和本地拼盘。', 'Pastizzi, rabbit stew, ftira, lampuki and a Maltese platter.', ['pastizzi', 'fenek', 'ftira', 'lampuki', 'maltaplatter', 'kinnie'])
 city('london', '伦敦：炸鱼薯条、周日烤肉、下午茶、英式肉派、咖喱和美食酒馆。', 'Fish & chips, Sunday roast, afternoon tea, pies, curry and gastropubs.', ['fishchips', 'sundayroast', 'afternoontea', 'pie', 'curry_uk', 'gastropub', 'fullenglish'])
 city('edinburgh', '爱丁堡：羊杂布丁、苏格兰威士忌、炸鱼薯条和全套早餐。', 'Haggis, Scotch whisky, fish & chips and a full breakfast.', ['haggis', 'whisky', 'fishchips', 'fullenglish', 'gastropub'])
+city('dundee', '邓迪：福弗尔馅饼、橘子酱的故乡、威士忌和炸鱼薯条。', 'Bridies, marmalade, whisky and fish & chips.', ['bridie', 'whisky', 'fishchips', 'gastropub'])
 city('inverness', '因弗内斯：高地羊杂布丁、威士忌、三文鱼和海鲜。', 'Haggis, whisky, salmon and seafood.', ['haggis', 'whisky', 'fishchips', 'gastropub'])
 city('aberdeen', '阿伯丁：黄油面包、烟熏鳕鱼汤、威士忌和海鲜。', 'Butteries, Cullen skink, whisky and seafood.', ['butteries', 'whisky', 'fishchips', 'gastropub'])
 city('manchester', '曼彻斯特：咖喱一条街、周日烤肉、肉派和酒馆。', 'Curry, Sunday roast, pies and pubs.', ['curry_uk', 'sundayroast', 'pie', 'gastropub', 'fishchips'])
@@ -844,6 +846,10 @@ city('bristol', '布里斯托：苹果酒、精酿、周日烤肉和街头美食
 city('belfast', '贝尔法斯特：阿尔斯特早餐、黑啤、炸鱼薯条和酒馆菜。', 'Ulster fry, stout, fish & chips and pub food.', ['ulsterfry', 'guinness', 'fishchips', 'gastropub'])
 city('brighton', '布莱顿：海滨炸鱼薯条、素食小馆和酒馆。', 'Seafront fish and chips, vegan cafés and pubs.', ['fishchips', 'gastropub', 'sundayroast', 'fullenglish'])
 city('york', '约克：茶室下午茶、约克郡布丁和老酒馆。', 'Tea rooms, Yorkshire pudding and old pubs.', ['tearoom', 'yorkpud', 'gastropub', 'fishchips'])
+city('canterbury', '坎特伯雷：老酒馆、周日烤肉和奶油茶。', 'Old pubs, Sunday roast and cream tea.', ['gastropub', 'sundayroast', 'creamtea', 'fishchips'])
+city('portsmouth', '朴茨茅斯：海边炸鱼薯条、酒馆和周日烤肉。', 'Seaside fish & chips, pubs and Sunday roast.', ['fishchips', 'gastropub', 'sundayroast', 'curry_uk'])
+city('chester', '切斯特：都铎老街的酒馆、茶室和周日烤肉。', 'Tudor-street pubs, tea rooms and Sunday roast.', ['gastropub', 'tearoom', 'sundayroast', 'fishchips'])
+city('durham', '达勒姆：大教堂旁的酒馆、周日烤肉和茶室。', 'Pubs, Sunday roast and tea rooms by the cathedral.', ['gastropub', 'sundayroast', 'tearoom', 'fishchips'])
 city('cardiff', '加的夫：威尔士羊肉汤、焗奶酪、威尔士小饼和酒馆。', 'Cawl, rarebit, Welsh cakes and pubs.', ['cawl', 'welsh', 'welshcakes', 'gastropub'])
 city('leeds', '利兹：约克郡布丁、周日烤肉、英式咖喱和酒馆。', 'Yorkshire pudding, Sunday roast, curry and pubs.', ['yorkpud', 'curry_uk', 'gastropub', 'fishchips'])
 city('sheffield', '谢菲尔德：周日烤肉、约克郡布丁、英式咖喱和酒馆。', 'Sunday roast, Yorkshire pudding, curry and pubs.', ['yorkpud', 'gastropub', 'curry_uk', 'fishchips'])
