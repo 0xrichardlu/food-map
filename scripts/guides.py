@@ -533,6 +533,9 @@ D = {
  'rojoes': ('米尼奥炸猪肉 Rojões', 'Rojões & Minho cooking', '🐖', '猪肉块用猪油和葡萄酒煎，配血肠和土豆。', 'Pork fried in lard and wine, with blood sausage.', ['rojões', 'rojoes', 'cabrito', 'arroz de pato', 'porco', 'pork', '猪肉']),
  'extremadura': ('埃斯特雷马杜拉菜', 'Extremadura cooking', '🧀', '卡萨尔软奶酪用勺挖着吃，配面包糊 migas 和伊比利亚猪肉。', 'Spoonable Torta del Casar, migas and ibérico pork.', ['torta del casar', 'casar', 'migas', 'ibérico', 'iberico', 'presa', 'secreto', 'cheese', 'queso', '奶酪']),
  'sbrisolona': ('曼托瓦南瓜饺和碎饼 Sbrisolona', 'Tortelli di zucca & sbrisolona', '🎃', '南瓜杏仁饼馅的饺子配黄油；碎杏仁饼当甜点。', 'Pumpkin-amaretti tortelli; crumbly almond cake.', ['tortelli', 'zucca', 'sbrisolona', 'sbrisolona', 'risotto', 'luccio', 'cappellacci', '饺']),
+ 'tvaruzky': ('奥洛穆克臭奶酪 Tvarůžky', 'Olomouc tvarůžky', '🧀', '味道冲的熟成小奶酪，配啤酒、洋葱或炸着吃。', 'Pungent ripened cheese with beer, onion or fried.', ['tvarůžk', 'tvaruzk', 'syr', 'cheese', 'nakládaný', '奶酪']),
+ 'halaszle': ('鱼汤 Halászlé', 'Halászlé fish soup', '🐟', '红椒熬的河鱼汤，又红又辣。', 'Fiery paprika river-fish soup.', ['halászlé', 'halaszle', 'fish soup', 'harcsa', 'ponty', 'carp', '鱼汤']),
+ 'black_sea': ('黑海鱼 Cacao 与贻贝', 'Black Sea fish & mussels', '🐟', '炸小鱼、烤竹荚鱼和贻贝锅。', 'Fried sprats, grilled horse mackerel and mussels.', ['цаца', 'tsatsa', 'сафрид', 'миди', 'mussel', 'sprat', 'fish', 'риба', 'калкан', 'turbot', '鱼']),
  'tordelli': ('卢卡肉馅饺', 'Tordelli lucchesi', '🥟', '肉酱浇的卢卡大饺子。', 'Meat-filled pasta with ragù.', ['tordell', 'tortelli', '饺子']),
  'buccellato': ('茴香葡萄干面包', 'Buccellato', '🍞', '卢卡的环形甜面包。', 'Lucca\'s ring-shaped sweet bread.', ['buccellato', 'taddeucci']),
  'farro': ('斯佩尔特小麦汤', 'Farro soup', '🥣', '加尔法尼亚纳的斯佩尔特小麦汤。', 'Garfagnana spelt soup.', ['farro', 'zuppa di farro', 'spelt', 'garmugia']),
@@ -739,8 +742,10 @@ city('funchal', '马德拉：月桂烤牛肉串、石板面包、黑刀鱼和 po
 city('pontadelgada', '亚速尔：火山温泉炖菜、帽贝、金枪鱼和菠萝。', 'Cozido das Furnas, limpets, tuna and pineapple.', ['furnas', 'azores_sea', 'nata'])
 city('praha', '百塔之城：奶油牛肉、烤猪肘、炖牛肉、面包丸子和生啤。', 'Svíčková, pork knuckle, goulash, dumplings and pilsner.', ['svickova', 'koleno', 'gulas_cz', 'knedliky', 'pilsner', 'trdelnik'])
 city('brno', '布尔诺：奶油牛肉、炸奶酪、炖牛肉和生啤。', 'Svíčková, fried cheese, goulash and lager.', ['svickova', 'smazeny', 'gulas_cz', 'pilsner'])
+city('olomouc', '奥洛穆克：臭奶酪、奶油牛肉、炸奶酪和生啤。', 'Tvarůžky, svíčková, fried cheese and lager.', ['tvaruzky', 'svickova', 'smazeny', 'pilsner'])
 city('budapest', '多瑙河明珠：牛肉汤、红椒鸡、炸面饼、烟囱卷和托卡伊。', 'Gulyás, paprikash, lángos, chimney cake and Tokaji.', ['gulyas', 'paprikas', 'langos', 'kurtos', 'hu_cake', 'tokaji'])
 city('debrecen', '德布勒森：同名香肠、牛肉汤、炸面饼和烟囱卷。', 'Debreceni sausage, gulyás, lángos and chimney cake.', ['debreceni', 'gulyas', 'langos', 'kurtos'])
+city('pecs', '佩奇：红椒鱼汤、牛肉汤、炸面饼和匈牙利甜点。', 'Halászlé, gulyás, lángos and cakes.', ['halaszle', 'gulyas', 'langos', 'hu_cake'])
 city('kobenhavn', '新北欧料理之都：开放三明治、肉桂卷、腌鲱鱼和热狗。', 'Smørrebrød, cinnamon swirls, herring and hot dogs.', ['smorrebrod', 'newnordic', 'kanelsnegl', 'sild', 'polse', 'flaeskesteg'])
 city('aarhus', '奥胡斯：开放三明治、新北欧料理、肉桂卷和热狗。', 'Smørrebrød, New Nordic, kanelsnegl and hot dogs.', ['smorrebrod', 'newnordic', 'kanelsnegl', 'polse'])
 city('odense', '安徒生故乡：开放三明治、肉桂卷和热狗。', 'Smørrebrød, cinnamon swirls and hot dogs.', ['smorrebrod', 'kanelsnegl', 'polse', 'newnordic'])
@@ -786,8 +791,11 @@ city('bratislava', '多瑙河畔的布拉迪斯拉发：羊奶酪土豆疙瘩、
 city('riga', '里加：灰豌豆配培根、黑麦面包、黑香脂酒和中央市场。', 'Grey peas, rye bread, Black Balsam and the Central Market.', ['greypeas', 'rye_lv', 'blackbalsam', 'balticbeer'])
 city('vilnius', '维尔纽斯：齐柏林土豆饺、粉红冷汤、馅饼和啤酒小吃。', 'Cepelinai, pink soup, kibinai and beer snacks.', ['cepelinai', 'saltibarsciai', 'kibinai', 'balticbeer'])
 city('sofia', '索非亚：奶酪酥饼、保加利亚沙拉、烤肉肠和酸奶。', 'Banitsa, shopska salad, kebapche and yoghurt.', ['banitsa', 'shopska', 'kebapche', 'meze'])
+city('varna', '瓦尔纳：黑海炸小鱼、贻贝、保加利亚沙拉和烤肉。', 'Black Sea sprats, mussels, shopska and grill.', ['black_sea', 'shopska', 'kebapche'])
 city('bucuresti', '小巴黎布加勒斯特：卷心菜卷、烤肉肠、酸汤和奶酪甜甜圈。', 'Sarmale, mici, ciorbă and papanași.', ['sarmale', 'mici', 'ciorba', 'papanasi'])
 city('cluj', '特兰西瓦尼亚首府：卷心菜卷、烤肉肠、酸汤和奶酪甜甜圈。', 'Sarmale, mici, ciorbă and papanași.', ['sarmale', 'mici', 'ciorba', 'papanasi'])
+city('brasov', '布拉索夫：卷心菜卷、烤肉肠、酸汤和奶酪甜甜圈。', 'Sarmale, mici, ciorbă and papanași.', ['sarmale', 'mici', 'ciorba', 'papanasi'])
+city('sibiu', '锡比乌：撒克逊老城的卷心菜卷、酸汤和奶酪甜甜圈。', 'Sarmale, ciorbă and papanași in the Saxon old town.', ['sarmale', 'ciorba', 'papanasi', 'mici'])
 city('plovdiv', '古城普罗夫迪夫：奶酪酥饼、保加利亚沙拉和烤肉。', 'Banitsa, shopska salad and grill.', ['banitsa', 'shopska', 'kebapche'])
 city('kaunas', '考纳斯：齐柏林土豆饺、粉红冷汤和啤酒小吃。', 'Cepelinai, pink soup and beer snacks.', ['cepelinai', 'saltibarsciai', 'kibinai', 'balticbeer'])
 city('skopje', '斯科普里：焗白豆、红椒酱、烤肉肠和老巴扎甜点。', 'Tavče gravče, ajvar, kebapi and bazaar sweets.', ['tavce', 'ajvar', 'cevapi', 'baklava'])
